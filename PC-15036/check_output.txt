@@ -1,0 +1,234 @@
+# check_output.txt (PC-15036): full output of `bash verify/run.sh`, mode quick (the default).
+# Run 2026-12-25 from an empty copy of verify/ (with its stored data, which quick reads), Python 3.12.16 with the pinned
+# packages of verify/requirements.txt, OMP_NUM_THREADS=1, 4 cores, no FORM: exit code 0 after 235 s. The same run in a fresh
+# virtual environment made from verify/requirements.txt: exit code 0 after 234 s, identical output apart from the timings in
+# parentheses and brackets. Lines below this header are the unchanged standard output; standard error was empty.
+# Full mode (`bash verify/run.sh full`, needs FORM 5) is not recorded here. Expected runtime: about 7 h on 6 cores, or about
+# 1.7 h on a 32-core node with up to six independent targets at a time (README.md).
+#
+near zone E scalar        F(+-eps) = 0.1666669348068754  0.1666663985256289   average 0.16666666666625 -> 1/6   (1 gauge choices)
+near zone E Weyl fermion  F(+-eps) = 0.2583343599325679  0.2583323067318002   average 0.25833333333218 -> 31/120   (1 gauge choices)
+near zone E photon        F(+-eps) = -0.06666316532132717  -0.06667016798392242   average -0.066666666652625 -> -1/15   (1 gauge choices)
+near zone E graviton      F(+-eps) = 24.19995053579208  24.20004946494951   average 24.200000000371 -> 121/5   (1 gauge choices)
+near zone E 2-form        F(+-eps) = 5.766643437293627  5.766689895762749   average 5.7666666665282 -> 173/30   (1 gauge choices)
+near zone B scalar        F(+-eps) = 0.02222235901178538  0.0222220854335451   average 0.022222222222665 -> 1/45   (1 gauge choices)
+near zone B Weyl fermion  F(+-eps) = -0.006944625469853162  -0.006944263422562684   average -0.0069444444462079 -> -1/144   (1 gauge choices)
+near zone B photon        F(+-eps) = 2.941004231624469e-7  -2.941063322564368e-7   average -2.954546994946e-12 -> 0   (1 gauge choices)
+near zone B graviton      F(+-eps) = -1.066676061436016  -1.066657271934609   average -1.0666666666853 -> -16/15   (1 gauge choices)
+near zone B 2-form        F(+-eps) = -1.977781451868855  -1.977774103671804   average -1.9777777777703 -> -89/45   (1 gauge choices)
+
+tide  field         C_near    DC        alpha     A=T+X      | C(fixed xi)    C(phys)    = 
+E     scalar        1/6       1/45      1/180     -14/225    | 1/9            2/25       = 0.080000   beta/(hbar r_h^3) = 0.006366
+E     2-form        173/30    181/45    91/180    -14/225    | 1/9            2/25       = 0.080000   beta/(hbar r_h^3) = 0.006366
+E     Weyl fermion  31/120    11/360    7/720     -49/450    | 61/360         23/200     = 0.115000   beta/(hbar r_h^3) = 0.009151
+E     photon        -1/15     0         -13/180   -28/225    | 2/15           16/225     = 0.071111   beta/(hbar r_h^3) = 0.005659
+E     graviton      121/5     0         53/45     -3388/225  | 50/3           2056/225   = 9.137778   beta/(hbar r_h^3) = 0.727161
+B     scalar        1/45      1/45      1/180     0          | 0              0          = 0.000000   beta/(hbar r_h^3) = 0.000000
+B     2-form        -89/45    -89/45    91/180    0          | 0              0          = 0.000000   beta/(hbar r_h^3) = 0.000000
+B     Weyl fermion  -1/144    7/720     7/720     1/30       | -1/120         1/120      = 0.008333   beta/(hbar r_h^3) = 0.000663
+B     photon        0         0         -13/180   0          | 0              0          = 0.000000   beta/(hbar r_h^3) = 0.000000
+B     graviton      -16/15    0         53/45     32/15      | -8/15          8/15       = 0.533333   beta/(hbar r_h^3) = 0.042441
+== closed_form_check
+E scalar   eps=+1e-6 0.166666398525628891     eps=-1e-6 0.166666934806875383     eps=1e-30: |F-limit| = 2.7e-31   limit 1/6      |difference to loop data| 2.2e-41 2.9e-41
+E Weyl     eps=+1e-6 0.258332306731800209     eps=-1e-6 0.258334359932567929     eps=1e-30: |F-limit| = 1.0e-30   limit 31/120   |difference to loop data| 4.3e-43 9.9e-42
+E photon   eps=+1e-6 -0.06667016798392242     eps=-1e-6 -0.0666631653213271682   eps=1e-30: |F-limit| = 3.5e-30   limit -1/15    |difference to loop data| 1.9e-42 3.7e-42
+E 2-form   eps=+1e-6 5.76668989576274905      eps=-1e-6 5.76664343729362661      eps=1e-30: |F-limit| = 2.3e-29   limit 173/30   |difference to loop data| 1.8e-40 2.6e-40
+B scalar   eps=+1e-6 0.0222220854335450962    eps=-1e-6 0.022222359011785376     eps=1e-30: |F-limit| = 1.4e-31   limit 1/45     |difference to loop data| 2.9e-42 2.2e-42
+B Weyl     eps=+1e-6 -0.00694426342256268397  eps=-1e-6 -0.00694462546985316167  eps=1e-30: |F-limit| = 1.8e-31   limit -1/144   |difference to loop data| 4.6e-43 1.7e-43
+B photon   eps=+1e-6 -2.94106332256436768e-7  eps=-1e-6 2.94100423162446876e-7   eps=1e-30: |F-limit| = 2.9e-31   limit 0        |difference to loop data| 3.7e-48 1.4e-47
+B 2-form   eps=+1e-6 -1.97777410367180402     eps=-1e-6 -1.97778145186885536     eps=1e-30: |F-limit| = 3.7e-30   limit -89/45   |difference to loop data| 1.3e-40 3.9e-40
+E graviton eps=+1e-6 24.2000494649495144      eps=-1e-6 24.1999505357920781      eps=1e-30: |F-limit| = 4.9e-29   limit 121/5    |difference to loop data| 3.3e-39 1.7e-39
+B graviton eps=+1e-6 -1.06665727193460878     eps=-1e-6 -1.0666760614360157      eps=1e-30: |F-limit| = 9.4e-30   limit -16/15   |difference to loop data| 6.2e-41 4.7e-40
+limit by hand:
+E scalar   t_-1 = k_0 = 0        t_0 = -5/18          k_1 = -1/9           F(3) = -t_0 + k_1 - k_0 = 1/6  ok
+E Weyl     t_-1 = k_0 = 1/15     t_0 = -33/50         k_1 = -67/200        F(3) = -t_0 + k_1 - k_0 = 31/120  ok
+E photon   t_-1 = k_0 = 3/10     t_0 = -11/18         k_1 = -17/45         F(3) = -t_0 + k_1 - k_0 = -1/15  ok
+E 2-form   t_-1 = k_0 = -4/5     t_0 = -3143/450      k_1 = -454/225       F(3) = -t_0 + k_1 - k_0 = 173/30  ok
+B scalar   t_-1 = k_0 = 0        t_0 = -4/45          k_1 = -1/15          F(3) = -t_0 + k_1 - k_0 = 1/45  ok
+B Weyl     t_-1 = k_0 = -1/360   t_0 = -773/10800     k_1 = -439/5400      F(3) = -t_0 + k_1 - k_0 = -1/144  ok
+B photon   t_-1 = k_0 = -1/9     t_0 = 28/675         k_1 = -47/675        F(3) = -t_0 + k_1 - k_0 = 0  ok
+B 2-form   t_-1 = k_0 = -16/15   t_0 = 2888/225       k_1 = 2203/225       F(3) = -t_0 + k_1 - k_0 = -89/45  ok
+E graviton t_-1 = k_0 = -473/15  t_0 = 22891/225      k_1 = 21241/225      F(3) = -t_0 + k_1 - k_0 = 121/5  ok
+B graviton t_-1 = k_0 = -28/45   t_0 = 557/135        k_1 = 329/135        F(3) = -t_0 + k_1 - k_0 = -16/15  ok
+all limits confirmed
+== stationary_engine
+E monopole: A2 = M*r*(8*M**2 - 6*M*r + 3*r**2)/5  B2 = r*(-8*M**3 - 6*M**2*r + 5*M*r**2 + r**3)/5
+  T^2 normalisation: 6
+  <sqrt(g) Riem2> at M^0..M^3 (per T^2): [8, -48/5, -24/5, 0]
+  <sqrt(g) UR2  > at M^0..M^3 (per T^2): [0, -56/5, 24/5, 224/15]
+  <sqrt(g) v2   > at M^0..M^3 (per T^2): [0, 0, 6/5, -28/15]
+  <sqrt(g) vbox > at M^0..M^3 (per T^2): [0, 0, 0, 0]
+  <sqrt(g) box2 > at M^0..M^3 (per T^2): [0, 0, 0, 0]
+  <sqrt(g) e_ij^2> = [1, -6/5, -3/5, 0]   evanescent Gauss-Bonnet, part without spatial Weyl^2: chat = 0  (add <W^2> = -64/5 for E, 0 for B)
+  scalar       T = -14/225    X = 0          T+X = -14/225       sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [1/15, -2/25, -1/25] vs alpha Riem^2 [2/45, -4/75, -2/75]
+  Weyl fermion T = -14/75     X = 7/90       T+X = -49/450       sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [1/30, -1/25, -1/50] vs alpha Riem^2 [7/90, -7/75, -7/150]
+  photon       T = 28/25      X = -56/45     T+X = -28/225       sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [-8/15, 16/25, 8/25] vs alpha Riem^2 [-26/45, 52/75, 26/75]
+  graviton     T = -1316/75   X = 112/45     T+X = -3388/225     sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [142/15, -284/25, -142/25] vs alpha Riem^2 [424/45, -848/75, -424/75]
+  2-form       T = -1694/225  X = 112/15     T+X = -14/225       sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [61/15, -122/25, -61/25] vs alpha Riem^2 [182/45, -364/75, -182/75]
+  h_mn only    T = -140/9     X = 0          T+X = -140/9        sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [26/3, -52/5, -26/5] vs alpha Riem^2 [76/9, -152/15, -76/15]
+  one vector   T = 224/225    X = -56/45     T+X = -56/225       sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [-2/5, 12/25, 6/25] vs alpha Riem^2 [-22/45, 44/75, 22/75]
+  photon through conformal invariance (Maxwell on the optical 4-metric): T^O = -28/225  X^O = 0  sum = -28/225  (must equal T+X above)
+B monopole: A2 = r**3*(-2*M + r)/20  B2 = 3*r**3*(-2*M + r)/20
+  T^2 normalisation: 3/2
+  <sqrt(g) Riem2> at M^0..M^3 (per T^2): [8, -16, 32/5, 0]
+  <sqrt(g) UR2  > at M^0..M^3 (per T^2): [0, -8, 48/5, -64/15]
+  <sqrt(g) v2   > at M^0..M^3 (per T^2): [0, 0, 0, 8/15]
+  <sqrt(g) vbox > at M^0..M^3 (per T^2): [0, 0, 2/3, -4/5]
+  <sqrt(g) box2 > at M^0..M^3 (per T^2): [0, 0, 0, 0]
+  <sqrt(g) e_ij^2> = [0, -6/5, 4/5, 16/5]   evanescent Gauss-Bonnet, part without spatial Weyl^2: chat = 0  (add <W^2> = -64/5 for E, 0 for B)
+  scalar       T = 0          X = 0          T+X = 0             sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [2/45, -76/675, 4/45] vs alpha Riem^2 [2/45, -4/45, 8/225]
+  Weyl fermion T = 4/45       X = -11/90     T+X = -1/30         sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [7/90, -73/675, -2/45] vs alpha Riem^2 [7/90, -7/45, 14/225]
+  photon       T = -16/45     X = 16/45      T+X = 0             sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [-26/45, 748/675, -16/45] vs alpha Riem^2 [-26/45, 52/45, -104/225]
+  graviton     T = 224/45     X = -64/9      T+X = -32/15        sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [424/45, -12752/675, 344/45] vs alpha Riem^2 [424/45, -848/45, 1696/225]
+  2-form       T = 32/15      X = -32/15     T+X = 0             sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [182/45, -5476/675, 148/45] vs alpha Riem^2 [182/45, -364/45, 728/225]
+  h_mn only    T = 64/15      X = -32/5      T+X = -32/15        sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [76/9, -2312/135, 328/45] vs alpha Riem^2 [76/9, -152/9, 304/45]
+  one vector   T = -16/45     X = 16/45      T+X = 0             sum rule b0+b1/2+3b2/4 at M^3 (must be 0): 0 ; lower orders [-22/45, 596/675, -8/45] vs alpha Riem^2 [-22/45, 44/45, -88/225]
+  photon through conformal invariance (Maxwell on the optical 4-metric): T^O = 16/15  X^O = -16/15  sum = 0  (must equal T+X above)
+== partial_waves
+f_++ = G*omega**4*(lambda_B + lambda_E)*(cos(theta) + 1)**2/4    f_+- = -G*omega**4*(lambda_B - lambda_E)*(cos(theta) - 1)**2/4
+delta_2^X = (2/5) G w^5 lambda_X : reproduces both helicity amplitudes
+response with radiation reaction  Q/(-lambda E0) = -5/(2*I*G*lambda_E*omega**5 - 5)
+  = 1/(1 - i tan delta) with tan delta = (2/5) G w^5 lambda_E : elastic unitarity holds with the same normalisation
+cross-section from |f|^2 equals the partial-wave sum: 8*pi*G**2*omega**8*(lambda_B**2 + lambda_E**2)/5
+C_E = 2056/225: beta/(hbar r_h^3) = 514/(225*pi) = 0.72716 ; delta_2 coefficient C/(10 pi) = 0.29086
+C_B = 8/15: beta/(hbar r_h^3) = 2/(15*pi) = 0.04244 ; delta_2 coefficient C/(10 pi) = 0.01698
+d k2/d ln mu = (3/2) beta/(r_h^2/G...) = 257/(75*pi) = 1.09074 (l_pl/r_h)^2 ; C_E+C_B = 2176/225  C_E-C_B = 1936/225
+tide of a static mass at distance d: E_ijE_ij = 6*G**2*M**2/d**6
+== graviton_operators
+d=3 tide E gauge 0  O_R :  I = -51.046670906078859   II = 51.046670906078859   I+II = -1.90e-41   (6s)
+d=3 tide E gauge 0  O_V :  I = 11.343704645795302   II = -11.343704645795302   I+II = 9.49e-42   (11s)
+== pv_local
+background: max |Ricci| at order q^0,q^1: 9.3e-15 ; angular averages of R_tautau, R_nn, R_ii at order q^2: max 7.3e-15
+L(y): {('tensor', np.float64(0.0569)): 6.704710791, ('tensor', np.float64(0.4372)): 5.85218146, ('tensor', np.float64(0.8695)): 0.533071384, ('tensor', 1.0): -0.0, ('vector', np.float64(0.0569)): 0.122545923, ('vector', np.float64(0.4372)): 0.080376194, ('vector', np.float64(0.8695)): 0.009231631, ('vector', 1.0): -0.0}
+E spin 2:  L(1) = -7.105e-15   int dxi L/kappa = 7.5288888889   required -A/2 = 7.5288888889   difference 6.8e-13   [61 s]
+background: max |Ricci| at order q^0,q^1: 9.3e-15 ; angular averages of R_tautau, R_nn, R_ii at order q^2: max 7.3e-15
+L(y): {('vector', np.float64(0.0569)): 0.122545923, ('vector', np.float64(0.4372)): 0.080376194, ('vector', np.float64(0.8695)): 0.009231631, ('vector', 1.0): -0.0, ('scalar', np.float64(0.0569)): 0.030636481, ('scalar', np.float64(0.4372)): 0.020094049, ('scalar', np.float64(0.8695)): 0.002307908, ('scalar', 1.0): -0.0}
+E spin 1:  L(1) = -2.040e-13   int dxi L/kappa = 0.0622222222   required -A/2 = 0.0622222222   difference 7.9e-13   [8 s]
+background: max |Ricci| at order q^0,q^1: 9.3e-15 ; angular averages of R_tautau, R_nn, R_ii at order q^2: max 2.9e-15
+L(y): {('tensor', np.float64(0.0569)): 0.871638367, ('tensor', np.float64(0.4372)): 0.832363983, ('tensor', np.float64(0.8695)): 0.07665666, ('tensor', 1.0): -0.0, ('vector', np.float64(0.0569)): -0.016964423, ('vector', np.float64(0.4372)): 0.010017538, ('vector', np.float64(0.8695)): 0.001520246, ('vector', 1.0): -0.0}
+B spin 2 (per Euclidean tide^2 = -B^2):  L(1) = 1.164e-13   int dxi L/kappa = 1.0666666667   required -A/2 = 1.0666666667   difference -7.7e-14   [59 s]
+background: max |Ricci| at order q^0,q^1: 9.3e-15 ; angular averages of R_tautau, R_nn, R_ii at order q^2: max 2.9e-15
+L(y): {('vector', np.float64(0.0569)): -0.016964423, ('vector', np.float64(0.4372)): 0.010017538, ('vector', np.float64(0.8695)): 0.001520246, ('vector', 1.0): -0.0, ('scalar', np.float64(0.0569)): -0.004241106, ('scalar', np.float64(0.4372)): 0.002504384, ('scalar', np.float64(0.8695)): 0.000380062, ('scalar', 1.0): -0.0}
+B spin 1 (per Euclidean tide^2 = -B^2):  L(1) = 1.013e-14   int dxi L/kappa = -0.0000000000   required -A/2 = -0.0000000000   difference -1.8e-13   [7 s]
+== de_sitter/run_sds
+background solves the field equations with Lambda exactly (orders M^2 h^2, d = 7/2 and 2.999999)
+D=4, scalar   ln det_l = 4 l(l+1) + (-11/6) for l = 1..5 , largest deviation 2.8e-32
+D=4, photon   ln det_l = 4 l(l+1) + (-5/6) for l = 1..5 , largest deviation 3.1e-32
+D=4, RW       ln det_l = 4 l(l+1) + (-59/6) for l = 2..6 , largest deviation 2.6e-32
+D=4, Zerilli  ln det_l = 4 l(l+1) + (-59/6) for l = 2..6 , largest deviation 3.0e-32
+scalar l=0: D=4 -1.1 , limit from D dimensions -2.23333333333333 , left at r -> 0: -1.13333333333333 = -17/15
+Maxwell V l=1: limit from D dimensions minus D=4: 0.0
+Maxwell S l=1: limit from D dimensions minus D=4: 0.0
+gravity V l=2: limit from D dimensions minus D=4: 0.0
+gravity S l=2: limit from D dimensions minus D=4: 0.0
+scalar   modes 79/180, r->oo -29/36, r->0 -17/15, sum -3/2 = -1.5 ;  loop: -1.4999834113054, -1.5000165889477 (eps = +-1/1000000), mean minus sum: 1.3e-10
+scalar   modes 79/180, r->oo -29/36, r->0 -17/15, sum -3/2 = -1.5 ;  loop: -1.4999999999834, -1.5000000000166 (eps = +-1/1000000000000), mean minus sum: 1.3e-22
+photon   modes 56/45, r->oo -4/9, r->0 0, sum 4/5 = 0.8 ;  loop: 0.79998979749684, 0.80001020265244 (eps = +-1/1000000), mean minus sum: 7.5e-11
+photon   modes 56/45, r->oo -4/9, r->0 0, sum 4/5 = 0.8 ;  loop: 0.7999999999898, 0.8000000000102 (eps = +-1/1000000000000), mean minus sum: 7.5e-23
+graviton modes 2587/90, r->oo -449/18, r->0 0, sum 19/5 = 3.8 ;  loop: 3.799960016741, 3.8000399837897 (eps = +-1/1000000), mean minus sum: 2.7e-10
+graviton modes 2587/90, r->oo -449/18, r->0 0, sum 19/5 = 3.8 ;  loop: 3.79999999996, 3.80000000004 (eps = +-1/1000000000000), mean minus sum: 2.7e-22
+all agree
+== de_sitter/sds_operators
+d=3  O_R  flat space        :  I = 0.000000000000000   II = 0.000000000000000   I+II = 8.6e-268   (1s)
+d=3  O_R  de Sitter, order h^2:  I = -170.155569686929539   II = 170.155569686929539   I+II = -1.9e-40   (8s)
+d=3  O_V  flat space        :  I = 7.089815403622064   II = -7.089815403622064   I+II = -3.2e-268   (9s)
+d=3  O_V  de Sitter, order h^2:  I = 0.000000000000000   II = -0.000000000000000   I+II = 9.5e-41   (16s)
+== partial_waves/pwsum
+tide E: leading coefficients, free fits (11 values of J) and the rational numbers used
+   s0  c0,c1,c2 = -1.2, 0.766666667, -1.71574124e-11   d0,d1,d2 = 4.6, -8.88333333, 3.95583333   | ('-6/5', '23/30', '23/5', '-533/60', '4747/1200')
+   v1  c0,c1,c2 = -4.8, 0.133333333, 1.02344377e-8   d0,d1,d2 = 18.4, 0.0666666664, -11.0433332   | ('-24/5', '2/15', '92/5', '1/15', '-3313/300')
+   g2  c0,c1,c2 = -12.0, 4.46666669, -1.29508594e-5   d0,d1,d2 = 46.0, -112.833377, 346.787638   | ('-12', '67/15', '46', '-677/6', '41611/120')
+   J=6, not affected by r -> 0: tensor, exact background minus regulated run: 5.99e-10 ; vector: -3.06e-11
+   n= 6  scalar 0.11111111147    photon 0.13333332252    graviton 16.666664141     | with rational d2: 0.11111111045  0.133333331983  16.6666666722
+   n= 7  scalar 0.11111111088    photon 0.13333333413    graviton 16.666668267     | with rational d2: 0.111111110361  0.133333331825  16.6666666641
+   n= 8  scalar 0.11111111091    photon 0.13333333278    graviton 16.666665618     | with rational d2: 0.111111110284  0.133333331669  16.6666666651
+   n= 9  scalar 0.1111111109     photon 0.13333333296    graviton 16.666667539     | with rational d2: 0.11111111022  0.133333331541  16.6666666648
+   n=10  scalar 0.1111111109     photon 0.13333333292    graviton 16.666665553     | with rational d2: 0.111111110169  0.133333331438  16.6666666647
+   n=11  scalar 0.1111111109     photon 0.13333333292    graviton 16.666669672     | with rational d2: 0.11111111013  0.13333333136  16.6666666646
+   free parameters of the boundary conditions, seed None  graviton 16.666667539  (without ln det v: 16.666667539)
+   free parameters of the boundary conditions, seed 5     graviton 16.666667539  (without ln det v: 25.461838156)
+   C^Killing of Sec. 6: scalar 1/9, photon 2/15, graviton 50/3 = 16.6666666667
+tide B: leading coefficients, free fits (11 values of J) and the rational numbers used
+   s0  c0,c1,c2 = -0.0444444444, 0.0111111111, 2.44677428e-13   d0,d1,d2 = -0.466666667, -0.0388888889, -0.00472222222   | ('-2/45', '1/90', '-7/15', '-7/180', '-17/3600')
+   v1  c0,c1,c2 = -0.177777778, 0.222222222, 7.67304263e-10   d0,d1,d2 = -1.86666667, -1.35555556, 0.336666676   | ('-8/45', '2/9', '-28/15', '-61/45', '101/300')
+   g2  c0,c1,c2 = -0.444444444, 1.17777777, 2.33113592e-6   d0,d1,d2 = -4.66666667, -7.58888889, 15.9527757   | ('-4/9', '53/45', '-14/3', '-683/90', '5743/360')
+   J=6, not affected by r -> 0: tensor, exact background minus regulated run: 8.35e-13 ; vector: -5.88e-14
+   n= 6  scalar 1.6347171194e-10 photon 5.6189877838e-10 graviton -0.53333260218   | with rational d2: 2.87091256919e-11  5.86710799906e-11  -0.533333331811
+   n= 7  scalar 1.8859385688e-10 photon 3.327523841e-10  graviton -0.53333343813   | with rational d2: 3.25844786174e-11  6.50460496222e-11  -0.533333333467
+   n= 8  scalar 2.1197158235e-10 photon 4.3155200049e-10 graviton -0.53333331633   | with rational d2: 3.59228226231e-11  7.18614358565e-11  -0.533333333229
+   n= 9  scalar 2.3158211583e-10 photon 4.6174273968e-10 graviton -0.5333333352    | with rational d2: 3.8697809789e-11  7.73955968882e-11  -0.533333333264
+   n=10  scalar 2.4741630891e-10 photon 4.9519265254e-10 graviton -0.53333333325   | with rational d2: 4.09180113231e-11  8.18391128434e-11  -0.53333333325
+   n=11  scalar 2.5962548597e-10 photon 5.1915352951e-10 graviton -0.53333333129   | with rational d2: 4.2617592935e-11  8.52381858433e-11  -0.53333333325
+   free parameters of the boundary conditions, seed None  graviton -0.5333333352  (without ln det v: -0.5333333352)
+   free parameters of the boundary conditions, seed 5     graviton -0.5333333352  (without ln det v: -0.63297950605)
+   C^Killing of Sec. 6: scalar 0, photon 0, graviton -8/15 = -0.533333333333
+== matter_running/lowest_wave
+spin 0: psi_static = r^1 ; flux = xi^2 [ (1/3) r^3 + (M) r^2 + (4*M**2) r^1 + (8*M**3) ln r + ... ]
+spin 1: psi_static = r^2 ; flux = xi^2 [ (1/5) r^5 + (M/2) r^4 + (4*M**2/3) r^3 + (4*M**3) r^2 + (16*M**4) r^1 + (32*M**5) ln r + ... ]
+spin 2: psi_static = r^3 ; flux = xi^2 [ (1/7) r^7 + (M/3) r^6 + (4*M**2/5) r^5 + (2*M**3) r^4 + (16*M**4/3) r^3 + (16*M**5) r^2 + (64*M**6) r^1 + (128*M**7) ln r + ... ]
+Zerilli l=2 static solutions of rational form: [r*(-6*M**3 + 3*M*r**2 + r**3)/(3*M + 2*r)]
+== state_log0
+(a) thermal gas:   coefficient of ln R = -g/(1440*pi*r_h)
+(b) radial flux:   coefficient of ln R = L*r_h
+(c) thermal gas: change of the coefficient of T2 ln R under r_h -> r_h (1 + c r_h^4 T2): c*g*r_h**3/(1440*pi)
+(c) radial flux: change of the coefficient of T2 ln R under r_h -> r_h (1 + c r_h^4 T2): -c*kappa_H*r_h**3
+(d) vacuum, density ~ hbar (GM)^k/r^(k+2) in dr, k = 0..3: [-1/r, -1/(2*r**2), -1/(3*r**3), -1/(4*r**4)]
+== internal_review/partial_waves/sums_rational
+tide E
+  pole of F_J (dl*F) : s0 ['-0.0333333', '4.14006e-16', '0.0333333', '3.30778e-14', '8.95285e-14', '1.90336e-13', '3.50144e-13', '5.84375e-13']
+  cR/(2J+1)          : s0 ['-0.1333333333', '-0.1333333333', '-0.1333333333', '-0.1333333333', '-0.1333333333', '-0.1333333333', '-0.1333333333', '-0.1333333333'] -0.133333333333
+  pole of F_J (dl*F) : v1 ['-0.4', '2.35468e-15', '0.4', '1.47661e-13', '3.79957e-13', '7.90224e-13', '1.43678e-12', '2.38129e-12']
+  cR/(2J+1)          : v1 ['-1.866666667', '-1.866666667', '-1.866666667', '-1.866666667', '-1.866666667', '-1.866666667', '-1.866666667', '-1.866666667'] -1.86666666667
+  pole of F_J (dl*F) : g2 ['-2.88889', '2.88139', '-1.11194', '-0.836111', '9.01088e-13', '1.90713e-12', '3.50568e-12', '5.84909e-12']
+  cR/(2J+1)          : g2 ['-6.666666667', '-13.06666667', '-13.33333333', '-13.33333333', '-13.33333333', '-13.33333333', '-13.33333333', '-13.33333333'] -13.3333333333
+  seed None n=7 scalar 0.11111048256 photon 0.13334159361 graviton 16.666895592  without lndetv 16.666895592 c2(tensor) -0.000733
+  seed None n=8 scalar 0.11111116677 photon 0.13333195285 graviton 16.666155503  without lndetv 16.666155503 c2(tensor) 0.000206
+  seed None n=9 scalar 0.11111109746 photon 0.13333358879 graviton 16.667334603  without lndetv 16.667334603 c2(tensor) -6.36e-5
+  seed None n=10 scalar 0.1111111047 photon 0.13333325266 graviton 16.665604562  without lndetv 16.665604562 c2(tensor) 2.43e-5
+  seed None n=11 scalar 0.11111110294 photon 0.13333333947 graviton 16.669919157  without lndetv 16.669919157 c2(tensor) -1.3e-5
+  J=4,5,6 tensor exact - regulated: ['-0.084357', '0.28286', '6.1596e-10']  vector J=3,4,5,6: ['-2.9814', '-1.4835e-11', '3.2956e-11', '-2.3765e-11']
+  seed 5 n=7 scalar 0.11111048256 photon 0.13334159361 graviton 16.666895592  without lndetv 25.462066208 c2(tensor) -0.000733
+  seed 5 n=8 scalar 0.11111116677 photon 0.13333195285 graviton 16.666155503  without lndetv 25.46132612 c2(tensor) 0.000206
+  seed 5 n=9 scalar 0.11111109746 photon 0.13333358879 graviton 16.667334603  without lndetv 25.46250522 c2(tensor) -6.36e-5
+  seed 5 n=10 scalar 0.1111111047 photon 0.13333325266 graviton 16.665604562  without lndetv 25.460775179 c2(tensor) 2.43e-5
+  seed 5 n=11 scalar 0.11111110294 photon 0.13333333947 graviton 16.669919157  without lndetv 25.465089774 c2(tensor) -1.3e-5
+  J=4,5,6 tensor exact - regulated: ['-1.0101', '0.28286', '6.1596e-10']  vector J=3,4,5,6: ['-0.5258', '1.08', '3.2956e-11', '-2.3765e-11']
+tide B
+  pole of F_J (dl*F) : s0 ['-6.45093e-724', '-1.95705e-16', '-6.41846e-16', '-1.38664e-15', '-2.32333e-15', '-3.33427e-15', '-4.26036e-15', '-4.91291e-15']
+  cR/(2J+1)          : s0 ['-1.909462952e-715', '4.448268883e-39', '-8.44653986e-39', '2.006827826e-38', '-3.233276539e-38', '4.443937113e-38', '-5.455780565e-38', '5.853905521e-38'] 6.93950162716e-36
+  pole of F_J (dl*F) : v1 ['-0.0555556', '-8.81371e-16', '0.0555556', '-6.16814e-15', '-1.02166e-14', '-1.45845e-14', '-1.86332e-14', '-2.16042e-14']
+  cR/(2J+1)          : v1 ['-1.194669666e-25', '-1.632967086e-38', '-5.092889206e-27', '-8.168480918e-40', '1.386238112e-39', '-6.790304052e-40', '-1.157556483e-39', '5.017006577e-39'] -7.12474152107e-38
+  pole of F_J (dl*F) : g2 ['0.111111', '6.35241', '3.75586', '0.336173', '-2.77727e-14', '-4.05702e-14', '-5.19625e-14', '-6.06814e-14']
+  cR/(2J+1)          : g2 ['6.992125882e-26', '1.786294994e-25', '1.169735759e-25', '-2.564377415e-27', '-6.637652793e-38', '9.088874089e-38', '-1.081970694e-37', '1.089826248e-37'] 1.32073091927e-35
+  seed None n=7 scalar -2.8736945014e-9 photon -1.2425722571e-7 graviton -0.53376599939  without lndetv -0.53376599939 c2(tensor) 0.000215
+  seed None n=8 scalar 2.0616196234e-10 photon 4.4065533611e-8 graviton -0.53323687761  without lndetv -0.53323687761 c2(tensor) -4.81e-5
+  seed None n=9 scalar 6.8084029372e-11 photon -1.1733949683e-8 graviton -0.53335777291  without lndetv -0.53335777291 c2(tensor) 1.31e-5
+  seed None n=10 scalar 8.8323139593e-11 photon 3.6464921312e-9 graviton -0.53332671527  without lndetv -0.53332671527 c2(tensor) -4.65e-6
+  seed None n=11 scalar 9.5258655544e-11 photon -1.0880843409e-9 graviton -0.53333373098  without lndetv -0.53333373098 c2(tensor) 2.33e-6
+  J=4,5,6 tensor exact - regulated: ['-0.13274', '1.6281e-13', '1.817e-13']  vector J=3,4,5,6: ['0.019163', '-2.7872e-14', '2.7055e-14', '-3.0905e-13']
+  seed 5 n=7 scalar -2.8736945014e-9 photon -1.2425722571e-7 graviton -0.53376599939  without lndetv -0.63341217025 c2(tensor) 0.000215
+  seed 5 n=8 scalar 2.0616196234e-10 photon 4.4065533611e-8 graviton -0.53323687761  without lndetv -0.63288304847 c2(tensor) -4.81e-5
+  seed 5 n=9 scalar 6.8084029372e-11 photon -1.1733949683e-8 graviton -0.53335777291  without lndetv -0.63300394377 c2(tensor) 1.31e-5
+  seed 5 n=10 scalar 8.8323139593e-11 photon 3.6464921312e-9 graviton -0.53332671527  without lndetv -0.63297288613 c2(tensor) -4.65e-6
+  seed 5 n=11 scalar 9.5258655544e-11 photon -1.0880843409e-9 graviton -0.53333373098  without lndetv -0.63297990183 c2(tensor) 2.33e-6
+  J=4,5,6 tensor exact - regulated: ['-0.13274', '1.6281e-13', '1.817e-13']  vector J=3,4,5,6: ['0.13607', '-2.7872e-14', '2.7055e-14', '-3.0905e-13']
+E 6 graviton: d2 fitted 16.666664911  d2 rational 16.6666666654  fitted d2(tensor) 346.7583154  d2(vector) -11.04333438
+E 7 graviton: d2 fitted 16.666668057  d2 rational 16.6666666563  fitted d2(tensor) 346.7583437  d2(vector) -11.04333444
+E 8 graviton: d2 fitted 16.666665564  d2 rational 16.6666666564  fitted d2(tensor) 346.7583209  d2(vector) -11.04333463
+E 9 graviton: d2 fitted 16.666667442  d2 rational 16.6666666553  fitted d2(tensor) 346.7583375  d2(vector) -11.04333477
+E 10 graviton: d2 fitted 16.666665457  d2 rational 16.6666666546  fitted d2(tensor) 346.7583194  d2(vector) -11.04333489
+E 11 graviton: d2 fitted 16.666669567  d2 rational 16.666666654  fitted d2(tensor) 346.7583562  d2(vector) -11.04333499
+B 6 graviton: d2 fitted -0.53333240379  d2 rational -0.5333333319  fitted d2(tensor) 15.95276941  d2(vector) 0.3366666597
+B 7 graviton: d2 fitted -0.53333346784  d2 rational -0.533333333567  fitted d2(tensor) 15.95277898  d2(vector) 0.3366666637
+B 8 graviton: d2 fitted -0.53333331122  d2 rational -0.533333333338  fitted d2(tensor) 15.95277757  d2(vector) 0.3366666623
+B 9 graviton: d2 fitted -0.53333333671  d2 rational -0.533333333381  fitted d2(tensor) 15.9527778  d2(vector) 0.3366666617
+B 10 graviton: d2 fitted -0.53333333313  d2 rational -0.533333333373  fitted d2(tensor) 15.95277776  d2(vector) 0.3366666612
+B 11 graviton: d2 fitted -0.53333333174  d2 rational -0.533333333377  fitted d2(tensor) 15.95277775  d2(vector) 0.3366666608
+== derived_numbers
+table of proof.md Sec. 0, rows "1/4 (alpha chat + A)" and "+1/2 A": graviton E: -113/15, -1694/225   graviton B: 8/15, 16/15   photon E: 1/5, -14/225   photon B: 0, 0
+beta_E in terms of M r_h^2 l_pl^2 (the scaling quoted in arXiv:2609.25875): C_E/(2 pi) = 1028/(225 pi) = 1.45432
+one photon: C_E = 2072/225   dk2/dln mu = 3 C_E/(8 pi) = 259/(75 pi) = 1.0992 (l_pl/r_h)^2
+counterterm of lambda_E alone, scaling R^(6 eps): 6 (C_near/6 + A/8) = 968/75   vs C_E = 2056/225   difference alpha chat/4 = -848/225
+(C_E/2 pi) / (1/(135 pi)) [arXiv:2011.03337 normalisation, their C_E = lambda_E/4] = 135 C_E/2 = 616.8
+operator identity, d = 3, c_R, E: -144/5 sqrt(pi) = -51.046670906
+relations: C_B = A_B/4: True   C_E - C_B = -4/7 A_E: photon True, graviton True   graviton C_E + C_B = 2176/225 vs -4/7 A_E = 1936/225, difference 16/15 = 2 C_B: True

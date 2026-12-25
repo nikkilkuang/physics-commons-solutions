@@ -1,0 +1,10 @@
+# Python 3.12 (tested with 3.12.16). Pinned to the versions of the environment in which check_output.txt was produced.
+numpy==2.2.6
+scipy==1.15.3
+sympy==1.14.0
+mpmath==1.3.0
+python-flint==0.9.0
+symengine==0.16.0    # part of the reference environment; no script imports it
+# Not Python packages:
+#   a C compiler (`cc`), or the PyPI package ziglang, for the kernel checks/pv_local.c (see checks/ckernel.py); needed by `quick` and `full`
+#   FORM 5 (tested with 5.0.2, https://github.com/form-dev/form/releases): `form` in PATH or its path in $FORMBIN; needed only by `full`
