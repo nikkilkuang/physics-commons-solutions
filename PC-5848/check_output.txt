@@ -1,0 +1,527 @@
+Python 3.12.16 | numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0 (backend python) | python-flint 0.9.0 | numba 0.61.2
+
+=== B1: check_B1_np_equations.py
+min |spin coeff| = 0.02779, min |Psi_i| = 0.08804
+Bianchi (1) D Psi1 - delb Psi0     residual 7.38e-57 OK
+Bianchi (2) D Psi2 - delb Psi1     residual 8.62e-57 OK
+Bianchi (3) D Psi3 - delb Psi2     residual 4.44e-57 OK
+Bianchi (4) D Psi4 - delb Psi3     residual 2.02e-57 OK
+Bianchi (5) Del Psi0 - del Psi1    residual 3.87e-57 OK
+Bianchi (6) Del Psi1 - del Psi2    residual 2.34e-57 OK
+Bianchi (7) Del Psi2 - del Psi3    residual 3.7e-57 OK
+Bianchi (8) Del Psi3 - del Psi4    residual 5.18e-57 OK
+exact nonlinear Teukolsky identity residual 7.55e-44  (|lhs|=0.2509) OK
+commutator identity residual 3.06e-56 OK
+compact exact identity (rhs has a factor Psi1 in every term) residual 7.55e-44 OK
+ALL OK
+--- ok B1
+
+=== B6: check_B6_psi1_zero.py
+roots b: ['(-1.33589 - 0.0315852j)', '(-0.357921 - 0.0669335j)', '(-4.30471 - 0.686238j)'] ; |Psi1| after rotation: 5.88e-73
+transformation of Psi0: residual 5.63e-72 ; |Psi0| = 0.0332738
+homogeneous equation: residual 3.87e-45, largest single term 0.01145
+ALL OK
+--- ok B6
+
+=== A4: check_A4_radial_solutions.py
+(a) residual: 0
+(b,c) l=2 z=1.0: ODE residual 2.4e-63, light-cone value 0.3125, 1/kappa 0.3125 OK
+(b,c) l=2 z=1.5: ODE residual 1.2e-63, light-cone value 0.294627825494, 1/kappa 0.294627825494 OK
+(b,c) l=2 z=2.0: ODE residual 6.1e-64, light-cone value 0.3125, 1/kappa 0.3125 OK
+(b,c) l=2 z=2.7: ODE residual 0.0, light-cone value 0.641221048616, 1/kappa 0.641221048617 OK
+(b,c) l=3 z=1.3: ODE residual 2.4e-63, light-cone value 0.464523429289, 1/kappa 0.464523429289 OK
+(b,c) l=4 z=1.0: ODE residual 2.4e-63, light-cone value 0.65625, 1/kappa 0.65625 OK
+(b,c) l=5 z=(1.4 + 0.8j): ODE residual 5.4e-63, light-cone value (0.924748409632 + 0.630604652265j), 1/kappa (0.924748409632 + 0.630604652265j) OK
+(b,c) l=7 z=(2.2 - 3.0j): ODE residual 1.5e-63, light-cone value (-0.719856752227 - 0.267970379374j), 1/kappa (-0.719856752227 - 0.267970379374j) OK
+kappa_2(z) closed form: ['0.0', '0.0', '0.0', '0.0']
+(d) l=2 z=1.00: ODE integration to s=0.999: 0.31250335, hypergeometric 0.31250473 OK
+(d) l=2 z=1.50: ODE integration to s=0.999: 0.29418887, hypergeometric 0.29419057 OK
+(d) l=3 z=1.30: ODE integration to s=0.999: 0.46233814, hypergeometric 0.46234040 OK
+(d) l=4 z=1.00: ODE integration to s=0.999: 0.65178437, hypergeometric 0.65178720 OK
+ALL OK
+--- ok A4
+
+=== A3_s: check_A3_indicial_curvature.py s
+s2 : #unknowns 7 , dim ker = 1
+   coefficients: ['21/32', '0', '0', '-59/32', '0', '-3/2', '1']
+   D Ric = 0: True   gauge condition: True
+   at (1, 2, 2) : E_ij/C_ij = {-21/32}  B_ij/C_ij = {0}
+   at (2, -3, 6) : E_ij/C_ij = {-21/32}  B_ij/C_ij = {0}
+ALL OK
+--- ok A3_s
+
+=== A3_v: check_A3_indicial_curvature.py v
+v2 : #unknowns 3 , dim ker = 1
+   coefficients: ['30', '1', '1']
+   D Ric = 0: True   gauge condition: True
+   at (1, 2, 2) : E_ij/C_ij = {0}  B_ij/C_ij = {-45}
+   at (2, -3, 6) : E_ij/C_ij = {0}  B_ij/C_ij = {-45}
+ALL OK
+--- ok A3_v
+
+=== F1: check_F1_symbolic_modes.py
+OK   (a) factorisation of det N_{s,l}(lambda) for symbolic l, gamma, e
+OK       det N_{s,2}(-3) = 168 e gamma^2
+OK       N_{v,2}(-3) = -lambda^2+lambda+6 at -3 = -6
+OK   (b) s2: solution space is one-dimensional for generic (gamma,e)
+OK       s2: DRic h = 0 and gauge condition hold identically in x
+    coefficients in the ansatz: [21*e/(4*(e + 1)), 0, 0, (11*e - 10)/(4*(e + 1)), 0, -3/2, 1]
+OK       E = -21 e/(4(e+1)) C, B = 0
+OK   (b) v2: solution space is one-dimensional for generic (gamma,e)
+OK       v2: DRic h = 0 and gauge condition hold identically in x
+    coefficients in the ansatz: [3/gamma, 1, 1]
+OK       E = 0, B = -9/(2 gamma) C
+ALL OK
+--- ok F1
+
+=== A1: check_A1_psi0_formula.py
+components entering R(e0,e2,e0,e3)            : [(0, 0), (0, 2), (0, 3), (2, 3)]
+components entering R(e0,e2,e0,e2)-R(e0,e3,..): [(0, 0), (0, 2), (0, 3), (2, 2), (3, 3)]
+off-diagonal identity residual: 0
+diagonal TF identity residual : 0
+formula on c(u,th,ph)/r       : 0
+formula on c r^-p             : -p*(p - 1)/8 * c r^(-p-2)
+ R(e0,e2,e0,e3) from h00 : (-Derivative(h00(u, r, theta, phi), phi, theta) + Derivative(h00(u, r, theta, phi), phi)/tan(theta))/(2*r**2*sin(theta))
+ R(e0,e2,e0,e3) from h02 : (r*Derivative(h02(u, r, theta, phi), phi, r) + Derivative(h02(u, r, theta, phi), phi))/(4*r**2*sin(theta))
+ R(e0,e2,e0,e3) from h03 : (r*Derivative(h03(u, r, theta, phi), r, theta) - r*Derivative(h03(u, r, theta, phi), r)/tan(theta) - h03(u, r, theta, phi)/tan(theta) + Derivative(h03(u, r, theta, phi), theta))/(4*r**2)
+ALL OK
+--- ok A1
+
+=== B2: check_B2_frame_orders.py curv
+kappa  measured order of deviation from flat value 2.2292   claimed >= 2.2  OK
+sigma  measured order of deviation from flat value 1.9996   claimed >= 2  OK
+nu     measured order of deviation from flat value 1.1   claimed >= 1.1  OK
+lam    measured order of deviation from flat value 1.0   claimed >= 1  OK
+tau    measured order of deviation from flat value 1.23   claimed >= 1.07  OK
+pi     measured order of deviation from flat value 1.23   claimed >= 1.07  OK
+gamma  measured order of deviation from flat value 1.07   claimed >= 1.07  OK
+eps    measured order of deviation from flat value 1.23   claimed >= 1.07  OK
+beta   measured order of deviation from flat value 1.23   claimed >= 1.07  OK
+alpha  measured order of deviation from flat value 1.23   claimed >= 1.07  OK
+mu     measured order of deviation from flat value 1.23   claimed >= 1.07  OK
+rho    measured order of deviation from flat value 2.0673   claimed >= 1.07  OK
+Psi4   measured order 1.0  claimed >= 1  OK
+Psi3   measured order 1.23  claimed >= 1.2  OK
+R0101  measured order 1.23  claimed >= 1.2  OK
+Psi2   measured order 2.2299  claimed >= 2  OK
+Psi1   measured order 2.2304  claimed >= 2  OK
+Psi0   measured order 3.2308  claimed >= 2  OK
+ALL OK
+--- ok B2
+
+=== G1: check_G1_frame_orders_generic.py
+log factor: False
+  Psi0   slope 3.0   claimed >= 2   (|value| r=1e7: 1.89e-21)
+  Psi1   slope 2.0   claimed >= 2   (|value| r=1e7: 2.447e-15)
+  Psi2   slope 2.0   claimed >= 1   (|value| r=1e7: 4.2e-15)
+  Psi3   slope 1.0   claimed >= 1   (|value| r=1e7: 1.337e-8)
+  Psi4   slope 1.0   claimed >= 1   (|value| r=1e7: 1.189e-8)
+  kappa  slope 2.0   claimed >= 2   (|value| r=1e7: 1.699e-14)
+  sigma  slope 2.0   claimed >= 2   (|value| r=1e7: 3.05e-15)
+  tau    slope 1.0   claimed >= 1   (|value| r=1e7: 1.045e-8)
+  nu     slope 1.0   claimed >= 1   (|value| r=1e7: 6.718e-9)
+  gamma  slope 1.0   claimed >= 1   (|value| r=1e7: 9.56e-9)
+  tetrad check ['3.11e-61', '3.11e-61']  one log power shifts slopes by -0.0491
+log factor: True
+  Psi0   slope 2.90672   claimed >= 2   (|value| r=1e7: 2.139e-19)
+  Psi1   slope 1.9165   claimed >= 2   (|value| r=1e7: 3.332e-14)
+  Psi2   slope 1.89672   claimed >= 1   (|value| r=1e7: 1.396e-13)
+  Psi3   slope 0.950926   claimed >= 1   (|value| r=1e7: 2.156e-7)
+  Psi4   slope 0.950927   claimed >= 1   (|value| r=1e7: 1.917e-7)
+  kappa  slope 1.86704   claimed >= 2   (|value| r=1e7: 2.339e-13)
+  sigma  slope 1.94484   claimed >= 2   (|value| r=1e7: 4.835e-14)
+  tau    slope 0.950927   claimed >= 1   (|value| r=1e7: 1.684e-7)
+  nu     slope 0.950927   claimed >= 1   (|value| r=1e7: 1.083e-7)
+  gamma  slope 0.950926   claimed >= 1   (|value| r=1e7: 1.541e-7)
+  tetrad check ['1.56e-61', '3.11e-61']  one log power shifts slopes by -0.0491
+ALL OK
+--- ok G1
+
+=== B34: check_B34_corner_and_tidal_formula.py
+B3a orders in 1/r of (Psi0,...,Psi4) for a moving Schwarzschild mass, u fixed: ['5.0', '4.0', '3.0', '3.0', '3.0'] OK
+B3b z=1.3: |Q'(w)| = 0.9732055862, A^-z |Q(w~)| = 0.9732055862  (A=0.779885) OK
+B3b z=1.8: |Q'(w)| = 0.7052473997, A^-z |Q(w~)| = 0.7052473998  (A=0.779885) OK
+B4 z=1.25: E0 from data means ['0.685217285', '0.326293945', '0.830566406', '1.37043457'] ; c1*regular solution ['0.685217285', '0.326293945', '0.830566406', '1.37043457'] ; rel. err 5.95e-12 OK
+B4 z=1.5: E0 from data means ['0.8859375', '0.421875', '1.07386364', '1.771875'] ; c1*regular solution ['0.8859375', '0.421875', '1.07386364', '1.771875'] ; rel. err 6.78e-12 OK
+B4 z=2.5: E0 from data means ['-0.8859375', '-0.421875', '-1.07386364', '-1.771875'] ; c1*regular solution ['-0.8859375', '-0.421875', '-1.07386364', '-1.771875'] ; rel. err 1.07e-11 OK
+ALL OK
+--- ok B34
+
+=== G2: check_G2_boosted_kerr.py
+t_*=-2.5 boosted Kerr a=0.8 |v|=0.4183: orders (Psi0..Psi4) = ['5.0', '4.0', '3.0', '3.0', '3.0']  |r^5 Psi0|=4.05785 |r^4 Psi1|=3.38431 |r^3 Psi2|=1.88171, Ricci/Riem=5.3e-71
+t_*=4.0 boosted Kerr a=0.8 |v|=0.4183: orders (Psi0..Psi4) = ['5.0', '4.0', '3.0', '3.0', '3.0']  |r^5 Psi0|=26.7203 |r^4 Psi1|=8.68447 |r^3 Psi2|=1.88171, Ricci/Riem=5.4e-71
+  I0 regime t_*/r=-0.1: r^3|Psi0|/(t_*/r)^2 = 1.0033306
+  I0 regime t_*/r=-0.01: r^3|Psi0|/(t_*/r)^2 = 1.0875948
+  I0 regime t_*/r=-0.001: r^3|Psi0|/(t_*/r)^2 = 1.0957707
+unboosted Kerr: orders ['5.0', '4.0', '3.0', '4.0', '5.0']
+ALL OK
+--- ok G2
+
+=== G3: check_G3_bondi_nonpeeling.py
+d_u gamma_[3/2] from the main equation: 0
+d_u gamma_[2]   from the main equation: 0
+d_u gamma_[5/2]/sin^2 = -77/100*y**2 + 3/4*y - 31/50
+d_u gamma_[3]/sin^2 has 43 terms (nonlinear in c)
+k order 1.0 ; Ricci residual order 5.5 (size at r=1e8: 4.28e-44)
+orders Psi0..Psi4 at u=0.7: ['3.5', '3.5', '3.0', '2.0', '1.0']   Lemma 5.2 with z0=3/2: >= 3 (3.5), 3 (3.5), 3, 2, 1
+ u      r^3.5 Psi0             r^3.5 Psi1            r^3 Psi2 (real)     r Psi4 (real)      r^4.5(Psi0 - Psi0^[3.5] r^-3.5)
+   hand value  -p(p-1) gamma_p , p=3/2 : -0.318985798277475
+   -3  -0.31898579832694      -1.0887918911661       -0.58402877        -0.27262968        -4.9462252
+   -1  -0.31898579830169      -1.0887918726306       -1.3794394         -0.27262968        -2.4219255
+    0  -0.31898579828907      -1.0887934087183       -1.1140482         -0.27262968        -1.1597686
+  0.7  -0.31898579828024      -1.0887930599618       -0.71978981        -0.27262968        -0.27625912
+    2  -0.31898579826383      -1.0887890672028       0.3712921          -0.27262968        1.3645355
+ALL OK
+--- ok G3
+
+=== C1: check_C1_kerr_static.py
+a=0.0   operator identity at r=3.1 : relative residual 3.55e-51 OK
+a=0.0   operator identity at r=7.9 : relative residual 1.15e-50 OK
+a=0.6   operator identity at r=3.1 : relative residual 5.03e-50 OK
+a=0.6   operator identity at r=7.9 : relative residual 6.95e-51 OK
+a=0.95  operator identity at r=3.1 : relative residual 1.56e-50 OK
+a=0.95  operator identity at r=7.9 : relative residual 4.0e-51 OK
+a=0.0   m=-2 residual 9.7e-50   R(r+)=0.0 R(3)=0.11111 R(10)=0.64 R(1e6)=0.999996 OK
+a=0.0   m=-1 residual 1.7e-49   R(r+)=0.0 R(3)=0.11111 R(10)=0.64 R(1e6)=0.999996 OK
+a=0.0   m=+0 residual 2.7e-49   R(r+)=0.0 R(3)=0.11111 R(10)=0.64 R(1e6)=0.999996 OK
+a=0.0   m=+1 residual 2.4e-49   R(r+)=0.0 R(3)=0.11111 R(10)=0.64 R(1e6)=0.999996 OK
+a=0.0   m=+2 residual 5.0e-50   R(r+)=0.0 R(3)=0.11111 R(10)=0.64 R(1e6)=0.999996 OK
+a=0.6   m=-2 residual 9.0e-50   R(r+)=(0.1541 + 0.2054j) R(3)=(0.041201 - 0.10812j) R(10)=(0.61837 - 0.16936j) R(1e6)=(0.999996 - 2.3999928e-6j) OK
+a=0.6   m=-1 residual 1.9e-49   R(r+)=(0.01852 + 0.04938j) R(3)=(0.10399 - 0.073782j) R(10)=(0.63543 - 0.085452j) R(1e6)=(0.999996 - 1.1999964e-6j) OK
+a=0.6   m=+0 residual 6.8e-51   R(r+)=0.0 R(3)=0.12886 R(10)=0.64115 R(1e6)=0.999996 OK
+a=0.6   m=+1 residual 2.5e-50   R(r+)=(0.01852 - 0.04938j) R(3)=(0.10399 + 0.073782j) R(10)=(0.63543 + 0.085452j) R(1e6)=(0.999996 + 1.1999964e-6j) OK
+a=0.6   m=+2 residual 1.0e-49   R(r+)=(0.1541 - 0.2054j) R(3)=(0.041201 + 0.10812j) R(10)=(0.61837 + 0.16936j) R(1e6)=(0.999996 + 2.3999928e-6j) OK
+a=0.95  m=-2 residual 5.3e-50   R(r+)=(1.295 + 0.4258j) R(3)=(-0.041035 - 0.1109j) R(10)=(0.58637 - 0.26346j) R(1e6)=(0.999996 - 3.7999886e-6j) OK
+a=0.95  m=-1 residual 4.5e-50   R(r+)=(0.08735 + 0.05742j) R(3)=(0.08961 - 0.12539j) R(10)=(0.62858 - 0.13476j) R(1e6)=(0.999996 - 1.8999943e-6j) OK
+a=0.95  m=+0 residual 4.6e-50   R(r+)=0.0 R(3)=0.15531 R(10)=0.64287 R(1e6)=0.999996 OK
+a=0.95  m=+1 residual 7.6e-50   R(r+)=(0.08735 - 0.05742j) R(3)=(0.08961 + 0.12539j) R(10)=(0.62858 + 0.13476j) R(1e6)=(0.999996 + 1.8999943e-6j) OK
+a=0.95  m=+2 residual 4.4e-50   R(r+)=(1.295 - 0.4258j) R(3)=(-0.041035 + 0.1109j) R(10)=(0.58637 + 0.26346j) R(1e6)=(0.999996 + 3.7999886e-6j) OK
+spin -2: a=0.0   operator identity at r=3.1 : relative residual 7.63e-51 OK
+spin -2: a=0.0   operator identity at r=7.9 : relative residual 1.14e-50 OK
+spin -2: a=0.0   m=1 static operator separates in -2Y_{2m}: theta-dependence 7.97e-51 OK
+spin -2: a=0.0   m=2 static operator separates in -2Y_{2m}: theta-dependence 1.26e-50 OK
+spin -2: a=0.6   operator identity at r=3.1 : relative residual 3.71e-51 OK
+spin -2: a=0.6   operator identity at r=7.9 : relative residual 6.14e-51 OK
+spin -2: a=0.6   m=1 static operator separates in -2Y_{2m}: theta-dependence 3.75e-51 OK
+spin -2: a=0.6   m=2 static operator separates in -2Y_{2m}: theta-dependence 1.13e-50 OK
+spin -2: a=0.95  operator identity at r=3.1 : relative residual 8.19e-51 OK
+spin -2: a=0.95  operator identity at r=7.9 : relative residual 9.05e-51 OK
+spin -2: a=0.95  m=1 static operator separates in -2Y_{2m}: theta-dependence 7.21e-51 OK
+spin -2: a=0.95  m=2 static operator separates in -2Y_{2m}: theta-dependence 1.23e-50 OK
+ALL OK
+--- ok C1
+
+=== F3: check_F3_boost.py
+OK   (a) Lam^{-1}m = e^{i chi} m~ + c l~, |e^{i chi}|=1 (error 2.3e-221)
+OK       complex law Q^Lam = A^{-z} e^{2 i chi} Q(w~), 2 fields x 2 boosts x 2 directions (rel. error 1.9e-12; expected O(d^{3-z}), d=1e-32)
+OK   (b) the five functions solve eth(2Y2m)=0, and each is a product of nonnegative factors on (0,pi)
+     z=1.2 rapidity 0: lam_m (m=-2..2) = ['1.0', '1.0', '1.0', '1.0', '1.0']
+     z=1.2 rapidity 0.5: lam_m (m=-2..2) = ['0.98048', '0.89903', '0.85349', '0.83973', '0.85644']
+     z=1.2 rapidity 1: lam_m (m=-2..2) = ['0.82536', '0.62461', '0.5401', '0.53998', '0.62321']
+     z=1.2 rapidity 2: lam_m (m=-2..2) = ['0.4416', '0.17296', '0.10701', '0.12122', '0.23756']
+     z=1.2 rapidity 4: lam_m (m=-2..2) = ['0.092569', '0.0056203', '0.00098266', '0.0020447', '0.02283']
+     z=2.0 rapidity 0: lam_m (m=-2..2) = ['1.0', '1.0', '1.0', '1.0', '1.0']
+     z=2.0 rapidity 0.5: lam_m (m=-2..2) = ['1.2963', '1.0458', '0.86833', '0.74414', '0.65984']
+     z=2.0 rapidity 1: lam_m (m=-2..2) = ['1.491', '0.88391', '0.5793', '0.43005', '0.36875']
+     z=2.0 rapidity 2: lam_m (m=-2..2) = ['1.6375', '0.42382', '0.14347', '0.07691', '0.076942']
+     z=2.0 rapidity 4: lam_m (m=-2..2) = ['1.6661', '0.060971', '0.0033163', '0.00063702', '0.001664']
+     z=2.8 rapidity 0: lam_m (m=-2..2) = ['1.0', '1.0', '1.0', '1.0', '1.0']
+     z=2.8 rapidity 0.5: lam_m (m=-2..2) = ['1.7316', '1.2391', '0.90374', '0.67398', '0.51578']
+     z=2.8 rapidity 1: lam_m (m=-2..2) = ['2.7794', '1.3338', '0.67936', '0.3757', '0.23218']
+     z=2.8 rapidity 2: lam_m (m=-2..2) = ['6.4671', '1.231', '0.26605', '0.07314', '0.031865']
+     z=2.8 rapidity 4: lam_m (m=-2..2) = ['32.275', '0.84423', '0.025744', '0.0011587', '0.00023425']
+OK       all lam_m(s) > 0 (smallest value in the table 0.000234)
+ALL OK
+--- ok F3
+
+=== flat_spin2: flat_spin2.py
+claim1 outgoing residual: 0
+claim2 ingoing residual (G=e^{qy}, all q): 0
+claim3 S(z)= z*(z - 2)*(z - 1)*(z + 1)/24  ; expected (2-z)(1-z)z(z+1)/24: True
+z=1: g=y**2*log(y)  psi at light cone = -(1/3) r^(-3);  psi(t,0)=-16/15 t^(-3)
+z=2: g=y*log(y)  psi at light cone = -(-1/2) r^(-4);  psi(t,0)=8/5 t^(-4)
+z=3: g=log(y)  psi at light cone = -(log(2*r) - 25/12) r^(-5);  psi(t,0)=-32/5 t^(-5)
+z=4: g=1/y  psi at light cone = -(5/2) r^(-6);  psi(t,0)=32 t^(-6)
+ALL OK (ratio psi(t,0) t^(2+z) / light-cone coefficient = kappa_2(z) = 2^(2+z)(3-z)/5 for z=1,2,4)
+--- ok flat_spin2
+
+=== A2: check_A2_regular_solution.py
+z=1     residuals tr 2e-159 div 1e-158 box 2e-158 vac 6e-161 | E_ij(1,0)/C_ij = -19.2 | Psi(1,0) = -38.399232, light-cone coeff = -12.0, ratio = 3.199936, predicted 3.2  OK
+z=1.25  residuals tr 6e-159 div 7e-158 box 6e-157 vac 1e-159 | E_ij(1,0)/C_ij = 3.8067627 | Psi(1,0) = 7.6133604, light-cone coeff = 2.2864951, ratio = 3.3297078, predicted 3.3297799  OK
+z=1.5   residuals tr 1e-158 div 1e-157 box 4e-157 vac 5e-160 | E_ij(1,0)/C_ij = 4.921875 | Psi(1,0) = 9.8435203, light-cone coeff = 2.9002427, ratio = 3.3940334, predicted 3.3941125  OK
+z=1.75  residuals tr 2e-158 div 1e-157 box 3e-157 vac 5e-160 | E_ij(1,0)/C_ij = 3.2991943 | Psi(1,0) = 6.5982237, light-cone coeff = 1.9617127, ratio = 3.3635016, predicted 3.3635857  OK
+z=2     residuals tr 1e-158 div 8e-158 box 8e-158 vac 1e-159 | E_ij(1,0)/C_ij = 14.4 | Psi(1,0) = 28.799232, light-cone coeff = 9.0, ratio = 3.1999147, predicted 3.2  OK
+z=2.5   residuals tr 2e-158 div 1e-157 box 2e-157 vac 1e-160 | E_ij(1,0)/C_ij = -4.921875 | Psi(1,0) = -9.8434547, light-cone coeff = -4.3503629, ratio = 2.2626744, predicted 2.2627417  OK
+ALL OK
+--- ok A2
+
+=== E4: check_E4_two_tetrads.py
+  [ok] b = -a p0/(3 p2) + O(a^2)
+  [ok] ratio = 1 - (2/3) a^2 p0/p2 + O(a^3);  every coefficient is polynomial in p0 (no 1/p0)
+    |Psi_0(T1)|=2.17 eps=0.01  |ratio-1|/eps=1.107
+    |Psi_0(T1)|=2.17 eps=0.0001  |ratio-1|/eps=1.935
+    |Psi_0(T1)|=2.17 eps=1.0e-6  |ratio-1|/eps=2.707
+    |Psi_0(T1)|=0.0157 eps=0.01  |ratio-1|/eps=1.097
+    |Psi_0(T1)|=0.0157 eps=0.0001  |ratio-1|/eps=2.183
+    |Psi_0(T1)|=0.0157 eps=1.0e-6  |ratio-1|/eps=2.222
+    |Psi_0(T1)|=6.21e-5 eps=0.01  |ratio-1|/eps=2.347
+    |Psi_0(T1)|=6.21e-5 eps=0.0001  |ratio-1|/eps=2.356
+    |Psi_0(T1)|=6.21e-5 eps=1.0e-6  |ratio-1|/eps=1.416
+    |Psi_0(T1)|=1.33e-6 eps=0.01  |ratio-1|/eps=2.573
+    |Psi_0(T1)|=1.33e-6 eps=0.0001  |ratio-1|/eps=1.474
+    |Psi_0(T1)|=1.33e-6 eps=1.0e-6  |ratio-1|/eps=0.8415
+  [ok] Psi_1 vanishes in all tetrads used (max 4.2e-51)
+  [ok] |ratio-1| <= 6 eps in all cases (max 2.76 eps), uniformly for |Psi_0| down to 1e-6
+ALL OK
+--- ok E4
+
+=== E5: check_E5_weights.py
+  23752 inequalities verified (22840 for Proposition 9.3 etc. with s=1,2,3,4, 912 for Lemma 11.6)
+  z_0=1.05, rate of Psi 3.05: s=1: a up to 3.04; 2 steps
+  z_0=1.5, rate of Psi 3.50: s=1: a up to 3.49; 2 steps
+  z_0=2.0, rate of Psi 4.00: s=1: a up to 3.99; 2 steps
+  z_0=2.95, rate of Psi 4.95: s=1: a up to 4.94; 3 steps
+  z_0=3.0, rate of Psi 5.00: s=1: a up to 4.99; s=2: a up to 4.99; 3 steps
+  z_0=3.2, rate of Psi 5.20: s=1: a up to 4.99; s=2: a up to 5.19; 4 steps
+  z_0=3.95, rate of Psi 5.95: s=1: a up to 4.99; s=2: a up to 5.94; 4 steps
+  z_0=4.0, rate of Psi 6.00: s=1: a up to 4.99; s=2: a up to 5.98; s=3: a up to 5.98; 4 steps
+  z_0=4.5, rate of Psi 6.10: s=1: a up to 4.99; s=2: a up to 5.98; s=3: a up to 6.09; 5 steps
+  z_0=4.5, rate of Psi 6.50: s=1: a up to 4.99; s=2: a up to 5.98; s=3: a up to 6.49; 5 steps
+  z_0=5.0, rate of Psi 7.00: s=1: a up to 4.99; s=2: a up to 5.98; s=3: a up to 6.99; s=4: a up to 6.99; 6 steps
+  z_0=5.5, rate of Psi 7.00: s=1: a up to 4.99; s=2: a up to 5.98; s=3: a up to 6.99; s=4: a up to 6.99; 6 steps
+  z_0=5.5, rate of Psi 7.50: s=1: a up to 4.99; s=2: a up to 5.98; s=3: a up to 6.99; s=4: a up to 7.49; 7 steps
+ALL OK
+--- ok E5
+
+=== F5: check_F5_explicit_amplitude.py
+z=(1.3+0j): max|E0(8.6)-E0(2.2)|=8.0e-14, max|B0(8.6)-B0(2.2)|=2.5e-12 relative to the largest component (|E0|=2.303,|B0|=6.766)  OK
+z=(2+0j): max|E0(8.6)-E0(2.2)|=2.1e-14, max|B0(8.6)-B0(2.2)|=2.7e-13 relative to the largest component (|E0|=7.776,|B0|=19.44)  OK
+z=(2.6+0j): max|E0(8.6)-E0(2.2)|=6.3e-14, max|B0(8.6)-B0(2.2)|=8.2e-13 relative to the largest component (|E0|=2.609,|B0|=5.543)  OK
+z=(3.2+0j): max|E0(8.6)-E0(2.2)|=7.7e-14, max|B0(8.6)-B0(2.2)|=9.0e-13 relative to the largest component (|E0|=2.207,|B0|=3.863)  OK
+z=(3.7+0j): max|E0(8.6)-E0(2.2)|=6.1e-14, max|B0(8.6)-B0(2.2)|=8.8e-13 relative to the largest component (|E0|=4.707,|B0|=6.766)  OK
+z=(2.2+0.7j): max|E0(8.6)-E0(2.2)|=2.3e-14, max|B0(8.6)-B0(2.2)|=2.3e-13 relative to the largest component (|E0|=9.789,|B0|=23.64)  OK
+z=(3.5-1.1j): max|E0(8.6)-E0(2.2)|=3.6e-15, max|B0(8.6)-B0(2.2)|=5.2e-14 relative to the largest component (|E0|=50.65,|B0|=86.46)  OK
+ALL OK
+--- ok F5
+
+=== E2: check_E2_exact.py
+(1) I^3-27J^2, orders 0..3 in (Psi0,Psi1,Psi3,Psi4): [0, 0, 81*p0*p2**4*p4, -54*p0*p2**3*p3**2 - 54*p1**2*p2**3*p4]
+  [ok] orders 0,1 vanish, order 2 = 81 p2^4 p0 p4
+  [ok] order 3 terms all contain Psi0 or Psi4
+  [ok] Kerr inverse metric
+  [ok] dm: D Ric(dg)=0 (coefficient of v in D Ric(v dg))
+   Flux_d_v[dm] = 8*pi   numerically (m=1,a=0.7) at r=3,8: ['1.0*8pi', '1.0*8pi']
+  [ok] current conserved exactly, flux independent of r
+   Flux_d_phi[dm] = -8*pi*a   numerically (m=1,a=0.7) at r=3,8: ['-0.7*8pi', '-0.7*8pi']
+  [ok] current conserved exactly, flux independent of r
+  [ok] da: D Ric(dg)=0 (coefficient of v in D Ric(v dg))
+   Flux_d_v[da] = 0   numerically (m=1,a=0.7) at r=3,8: ['-5.73112022229e-22*8pi', '-1.91198333138e-21*8pi']
+  [ok] current conserved exactly, flux independent of r
+   Flux_d_phi[da] = -8*pi*m   numerically (m=1,a=0.7) at r=3,8: ['-1.0*8pi', '-1.0*8pi']
+  [ok] current conserved exactly, flux independent of r
+  [ok] Flux matrix = 8 pi [[1,0],[-a,-m]]: exact
+  [ok] limit r->oo agrees with quadrature
+  [ok] electric tidal tensor: D Ric = 0
+   electric: Psi0 = (3*eE*(-2*m + r)**2*(x - 1)*(x + 1)/r**2) + i(0);  Psi4 = (3*eE*(x - 1)*(x + 1)/4) - i(0)
+  [ok] Psi0 = 2 f^2 E_ij m^i m^j, Psi4 = (1/2) E_ij mbar^i mbar^j
+  [ok] magnetic tidal tensor: D Ric = 0
+   magnetic: Psi0 = (0) + i(3*bB*(-2*m + r)**2*(x - 1)*(x + 1)/(2*r**2));  Psi4 = (0) - i(-3*bB*(x - 1)*(x + 1)/8)
+  [ok] Psi0 = -2 i f^2 B_ij m^i m^j with B = (-bB/2) diag(1,1,-2) constant
+  [ok] Psi4 = -(i/2) B_ij mbar^i mbar^j
+OK: all exact identities hold
+--- ok E2
+
+=== B5_J1_z1.5: check_B5_rw_evolution.py 1.5 1 0 0.1 4000 1
+z=1.5 A=1 B=0 J=1 h=0.1 tmax=4000  predicted c_z=1.250000e-01, predicted rate t^-3.500 (log t)^1
+  t=    410  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0522 1.0539 1.0567   local power: -3.321 -3.324 -3.330
+  t=    810  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0247 1.0256 1.0265   local power: -3.324 -3.325 -3.326
+  t=   1610  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0115 1.0122 1.0125   local power: -3.334 -3.336 -3.336
+  t=   2810  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0064 1.0067 1.0069   local power: -3.340 -3.345 -3.346
+  t=   4000  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0029 1.0045 1.0048   local power: -3.412 -3.363 -3.353
+t*|ratio-1| at r=10, t=410,810,1610: 22.10 20.76 19.67   OK
+--- ok B5_J1_z1.5
+
+=== B5_J1_z2.5: check_B5_rw_evolution.py 2.5 1 0.5 0.1 4000 1
+z=2.5 A=1 B=0.5 J=1 h=0.1 tmax=4000  predicted c_z=2.166667e-01, predicted rate t^-4.500 (log t)^1
+  t=    410  ratio Psi/(predicted leading term) at r=4,10,20 : 0.9861 0.9884 0.9926   local power: -4.327 -4.331 -4.341
+  t=    810  ratio Psi/(predicted leading term) at r=4,10,20 : 0.9923 0.9934 0.9946   local power: -4.351 -4.352 -4.354
+  t=   1610  ratio Psi/(predicted leading term) at r=4,10,20 : 0.9947 0.9962 0.9966   local power: -4.386 -4.367 -4.369
+  t=   2810  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0014 0.9992 0.9982   local power: -4.104 -4.295 -4.353
+  t=   4000  ratio Psi/(predicted leading term) at r=4,10,20 : 0.9856 0.9968 0.9969   local power: -2.925 -4.524 -4.433
+t*|ratio-1| at r=10, t=410,810,1610: 4.75 5.38 6.08   OK
+--- ok B5_J1_z2.5
+
+=== B5_J2_z2: check_B5_rw_evolution.py 2 1 0.5 0.1 4000 2
+z=2 A=1 B=0.5 J=2 h=0.1 tmax=4000  predicted c_z=2.000000e-01, predicted rate t^-4.000 (log t)^2
+  t=    410  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0334 1.0353 1.0385   local power: -3.629 -3.632 -3.639
+  t=    810  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0152 1.0161 1.0171   local power: -3.663 -3.664 -3.665
+  t=   1610  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0066 1.0074 1.0078   local power: -3.697 -3.695 -3.695
+  t=   2810  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0037 1.0039 1.0041   local power: -3.693 -3.715 -3.717
+  t=   4000  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0025 1.0025 1.0027   local power: -3.565 -3.724 -3.733
+t*|ratio-1| at r=10, t=410,810,1610: 14.49 13.07 11.90   OK
+--- ok B5_J2_z2
+
+=== H4: check_H4_ingoing_invariant.py
+(a) (d_t-d_r)X psi - r T_2 psi = 0
+(b) action on r^-p (log r)^j, j=0..4: ok
+(c) C/5 - kappa_2 Q = 0  (r^(2+z) X psi -> (3-z)Q and C (t+r)^(-2-z) r^(2+z) -> 2^(-2-z) C at the light cone)
+(e) (D+5/r)(Delta-1/2r)psi - T_l psi/2 + (l-1)(l+2)psi/(2r^2) = 0
+(d) ingoing solution: b_k = [3/2, -3, 3, -2, 1]
+    outgoing solution: only b_0, others [0, 0, 0, 0]
+    Taylor coefficients of r^(n-5)F^(n)(t), n=0..5: [0, 0, 0, 0, 0, 2/5]
+    z0=1.3  electric: A from the data at t=0 -10.6636257        value at r=0,t=1: -10.6636257        ratio-1: 5.7e-41; at r=1e-4: -10.6612801  kappa_2 Q/value-1: 1.2e-39
+    z0=1.3  magnetic: A from the data at t=0 -50.11904079       value at r=0,t=1: -50.11904079       ratio-1: 9.2e-41; at r=1e-4: -50.10801646  kappa_2 Q/value-1: 2.5e-40
+    z0=2    electric: A from the data at t=0 -36.0              value at r=0,t=1: -36.0              ratio-1: 0.0; at r=1e-4: -35.99040189  kappa_2 Q/value-1: 0.0
+    z0=2    magnetic: A from the data at t=0 -144.0             value at r=0,t=1: -144.0             ratio-1: 0.0; at r=1e-4: -143.9616075  kappa_2 Q/value-1: 0.0
+    z0=2.6  electric: A from the data at t=0 12.0766464         value at r=0,t=1: 12.0766464         ratio-1: 0.0; at r=1e-4: 12.07294371  kappa_2 Q/value-1: 2.3e-41
+    z0=2.6  magnetic: A from the data at t=0 41.06059776        value at r=0,t=1: 41.06059776        ratio-1: 0.0; at r=1e-4: 41.04800861  kappa_2 Q/value-1: 2.3e-41
+    z0=3    electric: A from the data at t=0 48.0               value at r=0,t=1: 48.0               ratio-1: 0.0; at r=1e-4: 47.98400377
+    z0=3    magnetic: A from the data at t=0 144.0              value at r=0,t=1: 144.0              ratio-1: 0.0; at r=1e-4: 143.9520113
+    z0=3.2  electric: A from the data at t=0 -10.2187008        value at r=0,t=1: -10.2187008        ratio-1: 0.0; at r=1e-4: -10.21515918
+    z0=3.2  magnetic: A from the data at t=0 -28.61236224       value at r=0,t=1: -28.61236224       ratio-1: 0.0; at r=1e-4: -28.6024457
+    z0=3.5  electric: A from the data at t=0 -22.1484375        value at r=0,t=1: -22.1484375        ratio-1: 0.0; at r=1e-4: -22.14031848
+    z0=3.5  magnetic: A from the data at t=0 -55.37109375       value at r=0,t=1: -55.37109375       ratio-1: 0.0; at r=1e-4: -55.3507962
+    z0=3.9  electric: A from the data at t=0 -10.4243139        value at r=0,t=1: -10.4243139        ratio-1: 0.0; at r=1e-4: -10.42021478
+    z0=3.9  magnetic: A from the data at t=0 -21.89105919       value at r=0,t=1: -21.89105919       ratio-1: 0.0; at r=1e-4: -21.88245104
+    z0=4    electric: A from the data at t=0 -120.0             value at r=0,t=1: -120.0             ratio-1: 0.0; at r=1e-4: -119.9520132
+    z0=4    magnetic: A from the data at t=0 -240.0             value at r=0,t=1: -240.0             ratio-1: 0.0; at r=1e-4: -239.9040264
+(f) l=2: z=3: -coefficient of log v / A_l -1 = 1.9e-23;  z=3.5: constant term*kappa_l -1 = 8.2e-34, 1/kappa_l=-0.220971;  z=4: coefficient of log v = 6.6297873e-35, constant term = -0.078125
+(f) l=3: z=3: -coefficient of log v / A_l -1 = 2.7e-23;  z=3.5: constant term*kappa_l -1 = 2.5e-34, 1/kappa_l=-1.85616;  z=4: coefficient of log v = 0.328125, constant term = 0.24834233
+(f) l=4: z=3: -coefficient of log v / A_l -1 = 1.8e-21;  z=3.5: constant term*kappa_l -1 = 3.7e-34, 1/kappa_l=-7.42462;  z=4: coefficient of log v = 1.96875, constant term = 3.740054
+(f) l=5: z=3: -coefficient of log v / A_l -1 = 6.6e-21;  z=3.5: constant term*kappa_l -1 = 6.6e-28, 1/kappa_l=-23.3345;  z=4: coefficient of log v = 7.734375, constant term = 19.527054
+(f) l=6: z=3: -coefficient of log v / A_l -1 = 1.6e-20;  z=3.5: constant term*kappa_l -1 = 3.0e-27, 1/kappa_l=-65.0033;  z=4: coefficient of log v = 25.136719, constant term = 74.634799
+ALL OK
+--- ok H4
+
+=== H1: check_H1_ricci_null.py
+Part A: d_u-terms of the linearised Ric(e0,e0), Ric(e0,e_a) for all 10 components: as stated
+Part B: p0=1.1 p1=1.1 : orders of the rest  Ric_00: 2.2 (claimed >= 2.2)   Ric_0a: 2.2, 2.2 (claimed >= 2.2)  ok
+Part B: p0=1.2 p1=1.1 : orders of the rest  Ric_00: 2.4 (claimed >= 2.4)   Ric_0a: 2.3, 2.3 (claimed >= 2.3)  ok
+Part B: p0=1.4 p1=1.3 : orders of the rest  Ric_00: 2.7997 (claimed >= 2.8)   Ric_0a: 2.7, 2.7 (claimed >= 2.7)  ok
+Part B: p0=2.0 p1=1.5 : orders of the rest  Ric_00: 3.0 (claimed >= 3)   Ric_0a: 3.0, 3.0 (claimed >= 3)  ok
+Part B: p0=2.0 p1=2.0 : orders of the rest  Ric_00: 3.0 (claimed >= 3)   Ric_0a: 3.0, 3.0 (claimed >= 3)  ok
+ALL OK
+--- ok H1
+
+=== H2: check_H2_orders_scri.py
+  kappa    slope 3.0      claimed >= 3   (r*|value| at r=1e8: 1.39e-16)
+  sigma    slope 2.0      claimed >= 2   (r*|value| at r=1e8: 3.04e-9)
+  rho+1/r  slope 2.0      claimed >= 2   (r*|value| at r=1e8: 2.68e-10)
+  epsilon  slope 2.0      claimed >= 2   (r*|value| at r=1e8: 1.22e-9)
+  tau      slope 2.0      claimed >= 1   (r*|value| at r=1e8: 9.14e-9)
+  pi       slope 2.0      claimed >= 1   (r*|value| at r=1e8: 9.14e-9)
+  nu       slope 1.0      claimed >= 1   (r*|value| at r=1e8: 0.0672)
+  lambda   slope 1.0      claimed >= 1   (r*|value| at r=1e8: 0.0309)
+  mu+1/2r  slope 1.0      claimed >= 1   (r*|value| at r=1e8: 0.0399)
+  gamma    slope 1.0      claimed >= 1   (r*|value| at r=1e8: 0.0956)
+  alpha    slope 2.0      claimed >= 1   (r*|value| at r=1e8: 1.16e-9)
+  beta     slope 2.0      claimed >= 1   (r*|value| at r=1e8: 1.78e-9)
+  l^u      slope 2.0      claimed >= 2   (r*|value| at r=1e8: 8.4e-10)
+  m^u      slope 2.0      claimed >= 2   (r*|value| at r=1e8: 5.54e-9)
+  Psi0     slope 4.0      claimed >= 3   (r*|value| at r=1e8: 9.37e-25)
+ALL OK
+--- ok H2
+
+=== H6: check_H6_curvature_components.py
+residuals of the four equations along l for the trace-free part of DRiem(k):
+  random k no. 1: |res_i|= ['8.6', '14.38', '13.99', '34.59'] ; |res_i - J_i|<=1.4e-38 ; trace of W0 3.7e-40 ; d^a W0_abcd - J 1.2e-39 ; control with W: 154.0
+  random k no. 2: |res_i|= ['36.82', '19.71', '25.04', '41.1'] ; |res_i - J_i|<=6.6e-39 ; trace of W0 1.5e-39 ; d^a W0_abcd - J 1.5e-39 ; control with W: 138.0
+  random k no. 3: |res_i|= ['49.48', '13.15', '8.754', '5.736'] ; |res_i - J_i|<=1.4e-39 ; trace of W0 7.3e-40 ; d^a W0_abcd - J 7.3e-40 ; control with W: 151.0
+  vacuum field (two plane waves): |res_i|= ['4.139e-41', '1.644e-40', '3.603e-40', '4.26e-40'] ; |res_i - J_i|<=4.3e-40 ; trace of W0 0.0 ; d^a W0_abcd - J 0.0
+ALL OK
+--- ok H6
+
+=== H5: check_H5_radial_gauge.py
+(a) identity for all 10 components of a random radial-gauge tensor (exact rational evaluation at 3 points): ok
+(b) d_r w_r = h_rr: True
+    contraction formulas x^i(d_i w_0+d_t w_i), x^i(d_i w_j+d_j w_i): True
+    x^j w_j = r w_r (integrand is d_s(w_r/s)): True
+ALL OK
+--- ok H5
+
+=== H7_ab: check_H7_np_constants.py ab
+(a) difference of the two sides of the identity in Step 1 of Section 12.3: 0
+(b) l=2 projection of the r^-6 coefficient (coefficients of u^k): {0: '-3392/1155'}  l=3 projection: powers of u [0, 1, 2, 3, 4, 5, 6, 7]  l=2 projection of the r^-5 coefficient: powers of u [0, 1, 2, 3, 4, 5, 6]
+ALL OK
+--- ok H7_ab
+
+=== H7_c: check_H7_np_constants.py c
+(b) l=2 projection of the r^-6 coefficient (coefficients of u^k): {0: '-3392/1155'}  l=3 projection: powers of u [0, 1, 2, 3, 4, 5, 6, 7]  l=2 projection of the r^-5 coefficient: powers of u [0, 1, 2, 3, 4, 5, 6]
+(c) closed form of Psi_0 against the curvature tensor: relative deviation 1.8e-17
+    (12.5) at u=0.7, theta=1.07: left -2.474377511, right -2.4743788 (finite difference in theta, h=1e-3)
+ALL OK
+--- ok H7_c
+
+=== H7_d: check_H7_np_constants.py d
+(d) boosted, displaced Kerr, a=0.8, v=0.4, t_*=-3: max|r^-6 coefficient| = 19.9291, its l=2 projection = 1.7e-15;  l=2 projection of the r^-5 coefficient = 3.03755  (Ricci residual 3.8e-75)
+(d) boosted, displaced Kerr, a=0.8, v=0.4, t_*=2.5: max|r^-6 coefficient| = 147.928, its l=2 projection = 6.4e-15;  l=2 projection of the r^-5 coefficient = 11.5584  (Ricci residual 3.4e-75)
+ALL OK
+--- ok H7_d
+
+=== W: check_W_homogeneous.py exact
+(12.24): 0
+kernel: coefficients of P'' and P' in d_v(r^-4 d_u K)+n(n+5)/4 r^-6 K minus rho^4/(4r^6)*(Jacobi equation): 0, 0;  Jacobi equation for P_n^(0,4), n=0..8: {0};  x-1 at v=V and at u=U, x+1 at v=U: [0, 0, 0]
+(12.27): 0 0 0
+int s^4 P_n(2s-1) ds = [1/5, 0, 0, 0, 0, 0, 0, 0, 0]
+int s^4 (1-s) P_n(2s-1) ds = [1/30, -1/42, 0, 0, 0, 0, 0, 0, 0]
+Beta-function formula, n=0..8, difference: [0, 0, 0, 0, 0, 0, 0, 0, 0]
+amplitude on scri from (13.11) against (13.5), l=2..9, six values of z0: largest relative difference 3.94e-30
+l=2, (13.4): 0
+ALL OK
+--- ok W
+
+=== B5_z1.2: check_B5_rw_evolution.py 1.2 1 1 0.1 4000
+z=1.2 A=1 B=1 J=0 h=0.1 tmax=4000  predicted c_z=-1.120000e-02, predicted rate t^-3.200 (log t)^0
+  t=    410  ratio Psi/(predicted leading term) at r=4,10,20 : 0.5126 0.5131 0.5137   local power: -1.974 -1.973 -1.969
+  t=    810  ratio Psi/(predicted leading term) at r=4,10,20 : 0.7544 0.7550 0.7555   local power: -2.850 -2.850 -2.850
+  t=   1610  ratio Psi/(predicted leading term) at r=4,10,20 : 0.8767 0.8771 0.8773   local power: -3.047 -3.055 -3.055
+  t=   2810  ratio Psi/(predicted leading term) at r=4,10,20 : 0.9271 0.9299 0.9298   local power: -3.243 -3.118 -3.123
+  t=   4000  ratio Psi/(predicted leading term) at r=4,10,20 : 0.9535 0.9518 0.9508   local power: -3.060 -3.061 -3.146
+t*|ratio-1| at r=10, t=410,810,1610: 199.68 198.44 197.90   OK
+--- ok B5_z1.2
+
+=== B5_z2: check_B5_rw_evolution.py 2 1 0.5 0.1 4000
+z=2 A=1 B=0.5 J=0 h=0.1 tmax=4000  predicted c_z=2.000000e-01, predicted rate t^-4.000 (log t)^0
+  t=    410  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0081 1.0102 1.0139   local power: -4.007 -4.011 -4.020
+  t=    810  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0042 1.0051 1.0062   local power: -4.005 -4.005 -4.007
+  t=   1610  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0017 1.0025 1.0029   local power: -4.001 -4.003 -4.003
+  t=   2810  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0025 1.0016 1.0016   local power: -3.901 -3.981 -3.998
+  t=   4000  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0032 1.0006 1.0008   local power: -4.059 -4.059 -4.012
+t*|ratio-1| at r=10, t=410,810,1610: 4.18 4.17 4.03   OK
+--- ok B5_z2
+
+=== B5_z2.5: check_B5_rw_evolution.py 2.5 1 0.5 0.1 4000
+z=2.5 A=1 B=0.5 J=0 h=0.1 tmax=4000  predicted c_z=2.166667e-01, predicted rate t^-4.500 (log t)^0
+  t=    410  ratio Psi/(predicted leading term) at r=4,10,20 : 0.9676 0.9699 0.9742   local power: -4.459 -4.464 -4.474
+  t=    810  ratio Psi/(predicted leading term) at r=4,10,20 : 0.9839 0.9850 0.9862   local power: -4.483 -4.484 -4.486
+  t=   1610  ratio Psi/(predicted leading term) at r=4,10,20 : 0.9920 0.9926 0.9928   local power: -4.513 -4.490 -4.495
+  t=   2810  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0228 0.9992 0.9967   local power: -3.391 -4.217 -4.432
+  t=   4000  ratio Psi/(predicted leading term) at r=4,10,20 : 0.9888 0.9913 0.9900   local power: -0.998 -4.739 -4.743
+t*|ratio-1| at r=10, t=410,810,1610: 12.36 12.18 11.99   OK
+--- ok B5_z2.5
+
+=== B5_z3.5: check_B5_rw_evolution.py 3.5 1 0 0.1 4000
+z=3.5 A=1 B=0 J=0 h=0.1 tmax=4000  predicted c_z=-3.750000e-01, predicted rate t^-5.500 (log t)^0
+  t=    410  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0811 1.0848 1.0919   local power: -5.583 -5.587 -5.605
+  t=    810  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0456 1.0431 1.0445   local power: -5.511 -5.543 -5.548
+  t=   1610  ratio Psi/(predicted leading term) at r=4,10,20 : 1.0314 1.0210 1.0250   local power: -6.157 -5.603 -5.478
+  t=   2810  ratio Psi/(predicted leading term) at r=4,10,20 : 0.6481 0.4716 0.9347   local power: -56.035 -45.214 -11.439
+  t=   4000  ratio Psi/(predicted leading term) at r=4,10,20 : -13.0152 0.7768 2.1690   local power: 31.229 -61.717 12.369
+t*|ratio-1| at r=10, t=410,810,1610: 34.76 34.93 33.78   OK
+--- ok B5_z3.5
+
+=== C2_z1.5: check_C2_kerr_tail.py 0.9 2 2 112 2 400 2
+Kerr a=0.9 m=2, data in l=2, z=1.5; N=112, modes l=[2, 3], NT=36 (quadrature test 9e-12),
+ tau=  400  Psi_2/(kappa_2 R_m tau^(-2-z)) at r=1.25r_+,4,10: 1.09326+0.06718i  0.98914-0.00978i  0.90139-0.00825i   |Psi_3/Psi_2|(r=4)=1.5e-03
+ tau=  800  Psi_2/(kappa_2 R_m tau^(-2-z)) at r=1.25r_+,4,10: 1.05258+0.03191i  1.00067-0.00491i  0.95452-0.00446i   |Psi_3/Psi_2|(r=4)=7.4e-04
+OK
+--- ok C2_z1.5
+
+=== C2_z2.5: check_C2_kerr_tail.py 0.9 2 2 200 1 1600 2 42 2.5
+Kerr a=0.9 m=2, data in l=2, z=2.5; N=200, modes l=[2], NT=42 (quadrature test 6e-13),
+ tau= 1600  Psi_2/(kappa_2 R_m tau^(-2-z)) at r=1.25r_+,4,10: 1.02634+0.02181i  0.99354-0.00120i  0.96370-0.00108i
+ tau= 3200  Psi_2/(kappa_2 R_m tau^(-2-z)) at r=1.25r_+,4,10: 1.01513+0.01075i  0.99871-0.00060i  0.98353-0.00055i
+OK
+--- ok C2_z2.5
+
+all runs ok

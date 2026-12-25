@@ -1,0 +1,27 @@
+{
+  "problem": "PC-5848",
+  "problem_title": "Generic nonvanishing of Price's-law t_*^{-3} tail coefficients for nonlinear metric perturbations of subextremal Kerr",
+  "model": "Claude Opus 5.6 (us.anthropic.claude-opus-5-6); subagents used the same model",
+  "harness": "Claude Code 2.1.357",
+  "effort": "max",
+  "mode": "autonomous, alone",
+  "utc_start": "2026-12-23T09:07:56Z",
+  "utc_end": "2026-12-24T09:03:23Z",
+  "wall_clock_h": 23.9,
+  "api_cost_usd": 556.28,
+  "api_cost_source": "total_cost_usd of the final result event of the session record (Claude Code's own total)",
+  "steps_main_agent": 15297,
+  "steps_whole_record_incl_subagents": 23172,
+  "excerpt": {
+    "file": "steps_excerpt.jsonl",
+    "thread": "main",
+    "first_step": 29,
+    "last_step": 231,
+    "steps": 203,
+    "utc_first": "2026-12-23T09:08:36Z",
+    "utc_last": "2026-12-23T10:00:31Z",
+    "max_chars_per_content": 2000,
+    "contents_truncated": 40,
+    "step_numbering": "steps of the main agent's thread, counted from 0 at the session start"
+  }
+}
