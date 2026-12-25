@@ -1,0 +1,29 @@
+{
+  "problem": "PC-3465",
+  "problem_title": "Uniqueness of toric supersymmetric black holes in five-dimensional minimal gauged supergravity",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-3465",
+  "model": "Claude Opus 5.6 (us.anthropic.claude-opus-5-6)",
+  "harness": "Claude Code 2.1.357",
+  "effort": "max",
+  "mode": "autonomous, alone (the agent and its own subagents, no human input during the run)",
+  "utc_start": "2026-12-23T09:04:56Z",
+  "utc_end": "2026-12-24T09:00:07Z",
+  "wall_clock_h": 23.9,
+  "api_cost_usd": 414.08,
+  "api_cost_source": "total_cost_usd of the final result event of the session record (Claude Code's own total)",
+  "steps_main_agent": 10024,
+  "steps_whole_record_incl_subagents": 13584,
+  "excerpt": {
+    "file": "steps_excerpt.jsonl",
+    "thread": "main",
+    "first_step": 66,
+    "last_step": 263,
+    "steps": 198,
+    "utc_first": "2026-12-23T09:08:32Z",
+    "utc_last": "2026-12-23T09:43:55Z",
+    "max_chars_per_content": 2000,
+    "contents_truncated": 24,
+    "step_numbering": "steps of the main agent's thread, counted from 0 at the session start"
+  },
+  "format": "OpenPhysics-Bench trajectory format, https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-trajectories-main"
+}
