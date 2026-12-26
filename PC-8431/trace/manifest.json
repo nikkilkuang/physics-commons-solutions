@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-8431",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.357",
+  "started": "2026-12-23T09:11:02Z",
+  "ended": "2026-12-23T10:13:57Z",
+  "events": 119,
+  "events_with_time": 119,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Only one window of the main agent is included: 2026-12-23 09:11:00Z to 10:14:00Z, from the first runs of the numerical axis solver and the observed pattern p c_-c_+ <= 1 to the log entry on the 100-digit verification of the hand proof. The rest of the 24-hour run (2026-12-23 09:00Z to 2026-12-24 08:56Z) and all subagent events are omitted. The full record is available on request.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (28 outputs, 316,183 characters), outputs that are mostly numbers (tables) to 400 characters (13 outputs, 27,184 characters), and string fields of tool inputs (commands, code) to 2000 characters (14 inputs, 50,590 characters). Messages and reasoning are not cut. The final code is in verify/.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and block-page identifiers were replaced; encrypted thinking signatures and base64 images or PDF pages were omitted; Claude Code heartbeat (tool_progress) and thinking-token counter events were dropped."
+  ],
+  "removed": {
+    "home directory": 2
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "4453e61ede2b5d9d51a89c6760f69a8b9fb68a752f4ea58b4e8f55124efd58d8",
+      "records": 149
+    }
+  ]
+}
