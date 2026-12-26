@@ -1,0 +1,46 @@
+{
+  "problem": "PC-3932",
+  "problem_title": "Carter-Robinson uniqueness theorem for stationary axisymmetric vacuum black holes with nonzero cosmological constant",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-3932",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T09:00:32Z",
+  "end_utc": "2026-12-25T08:59:53Z",
+  "wall_clock_h": 23.99,
+  "api_cost_usd_estimated": 729,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "stop_hook_prompts": {
+    "count": 19,
+    "first_utc": "2026-12-24T09:28:41Z",
+    "last_utc": "2026-12-25T04:34:00Z",
+    "stop_allowed_utc": "2026-12-25T08:59:50Z",
+    "in_stream": false
+  },
+  "records_in_stream": {
+    "lines": 15038,
+    "command_executions": 7048,
+    "file_changes": 329,
+    "agent_messages": 279,
+    "harness_error_items": 2,
+    "stream_reconnect_errors": 0,
+    "item_started_lines": 7377,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "ac376eb952af8cae29d4157bc3f37118c969115db842e7cf4f0095d6a801636e",
+    "sha256_uncompressed": "6ed41d63b563dff2a4daee1c591b8742985cff1022499ec3c0f585d55f36e55e",
+    "bytes_gz": 2678711,
+    "bytes_uncompressed": 9227649,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 14706,
+    "timestamps_in_stream": false,
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

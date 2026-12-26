@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-3932",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 14706,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "The whole run is included: every item of the Codex exec --json stream of the single agent, from its start at 2026-12-24T09:00:32Z to its end at 2026-12-25T08:59:53Z. The stream has no timestamps; times come from log.md and from date -u outputs in the stream. The stream does not contain the task prompt (a command-line argument of codex exec) or the 19 automated prompts with which the harness's Stop hook refused the agent's attempts to stop; see README.md.",
+    "To keep the file small, long command outputs and command strings are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (3,968 outputs, 31,551,065 characters), outputs that are mostly numbers (tables) to 400 characters (74 outputs, 245,937 characters), and command strings to 2000 characters (550 commands, 2,594,881 characters). Agent messages are not cut. File-change records in this stream carry only the paths and kinds of the changed files, no patch bodies. The 483 commands with empty output have the result text '(no output)', so that their exit code is kept.",
+    "Dropped before conversion: the 7,377 item.started lines (each repeats the later item.completed record without its output) and the thread.started, turn.started and turn.completed bookkeeping lines (3). Codex exec --json streams contain no reasoning items, so there are no reasoning events.",
+    "Redacted before conversion: e-mail addresses (489, replaced by <email>), file-system names (6, <fs>), private IP addresses (6) and public IP addresses (6), both replaced by <ip>, and the identifiers of one web block page (3, <omitted>). Keys, tokens, private paths, user and host names were also covered by the redaction. In the preparation step, 3 request-trace values were replaced by <redacted>: the Incapsula xinfo value of that block page, one Cloudflare cf-ray header value and one Cloudflare NEL report signature. During conversion, 2 home-directory paths (/home/agent inside the container) were shortened to /home/[removed]."
+  ],
+  "removed": {
+    "home directory": 2
+  },
+  "sources": [
+    {
+      "file": "prep_all.jsonl",
+      "sha256": "8cc4a1f7f65a5120e03a1c171afdb52126c55a4f56fd48f39653bf0081bb5165",
+      "records": 7658
+    }
+  ]
+}
