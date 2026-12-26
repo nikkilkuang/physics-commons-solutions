@@ -1,0 +1,62 @@
+{
+  "problem": "PC-5843",
+  "problem_title": "Classification and uniqueness of supersymmetric black holes in five-dimensional gauged supergravity without toroidal symmetry",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-5843",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T09:05:03Z",
+  "end_utc": "2026-12-25T09:04:49Z",
+  "wall_clock_h": 24.0,
+  "sessions": 1,
+  "resumes": 0,
+  "stop_hook_blocks": 5,
+  "stop_hook_note": "the Stop hook refused 5 attempts to stop (2026-12-24 at 10:07:05Z, 10:58:57Z, 12:39:16Z, 13:29:34Z and 18:30:29Z) and allowed the stop at the deadline, 2026-12-25T09:04:46Z",
+  "api_cost_usd_estimated": 794,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "tokens": {
+    "input_total": 735010785,
+    "cached_input": 700541485,
+    "cache_write_input": 34459698,
+    "output": 5948570,
+    "reasoning_output": 3671175,
+    "source": "usage of the final turn.completed record of the stream"
+  },
+  "records_in_stream": {
+    "lines": 15806,
+    "command_executions": 7640,
+    "command_executions_failed": 180,
+    "file_changes": 122,
+    "agent_messages": 276,
+    "harness_warning_items": 2,
+    "stream_reconnect_errors": 1,
+    "item_started_lines": 7762,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "a9344a9208852a46a538bb41ee54e5375a69947fe455f94f3936aa7eb446ad83",
+    "sha256_uncompressed": "6991d2f1edcb3beb87d0ec4208cf47365432491a45a9ddfafbcac7c99d470af6",
+    "bytes_gz": 2986990,
+    "bytes_uncompressed": 10320651,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 15681,
+    "events_by_type": {
+      "note": 3,
+      "message": 276,
+      "tool_call": 7762,
+      "tool_result": 7640
+    },
+    "timestamps_in_stream": false,
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

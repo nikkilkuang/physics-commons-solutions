@@ -1,0 +1,339 @@
+PC-5843 verification: Python 3.12.16 x86_64
+  numpy 2.2.6
+  scipy 1.15.3
+  sympy 1.14.0
+  mpmath 1.3.0
+
+=== horizon_casimir: python -B solution/check_horizon_casimir.py   (exit 0, 3 s)
+    backs: A0, SD §82: (470)-(471) for the coupled action (exact rows; quadrature illustrative)
+All constrained Einstein and Maxwell principal rows and the special-conformal difference and adjoint identities hold exactly.
+Finite-cut trace symbol checked with a varying link and warp. The known unequal-spin one-rotation example gives the exact slope -1/12.
+Mass diagonal: [0.02033866 0.18530304 0.01904762] angular off-diagonal: [0.02043248+6.66276868e-03j 0.00170982+1.99448978e-06j
+ 0.02043248-6.66276866e-03j 0.01472388-4.54434174e-02j
+ 0.00170982-1.99450431e-06j 0.01472388+4.54434174e-02j]
+relative shift, adjoint and imaginary-part errors: 3.814730548487363e-10 2.110443865603731e-10 3.179862483348455e-11
+uneliminated coupling norms: 0.1989782009073725 0.12491424758956983
+Order-one trace-free sector on an independent quadrature: imaginary-part discrepancy 3.74e-11, shift discrepancy 2.8e-10.
+
+=== synchronized_jets: python -B solution/check_synchronized_jets.py   (exit 0, 2 s)
+    backs: SD §§19, 21: the fixed Gaussian-null comparison (93)-(98)
+Sublevel density, moving-face gauge cancellation, and the explicit angular integral (86d) agree as symbolic identities.
+Direct lapse-level quadrature, scale 4 slope 3.207274794768913 relative difference 2.0e-22
+Direct lapse-level quadrature, scale -3 slope -2.4054560960766848 relative difference 1.125e-22
+The finite cut has the required null normal and second radial coefficient. The higher-order Gaussian-null residual is zero.
+The varying-inner-product frequency formula used in (98) holds identically in the two-mode stress test.
+
+=== angular_window: python -B solution/check_angular_window.py   (exit 0, 1 s)
+    backs: A1, SD §22: window count (104) and Schur inverse near poles (illustrative)
+84 angular thresholds: two finite-element counts and Jacobi agree. max |N-I/pi|=0.493506, max I'/pi=1.656241, max independent derivative discrepancy=3.51e-08.
+m=84 exact T=12.8432121 distance=3.675e-05 Schur inverse norm=2.517645e+12 distance^3 times norm=0.125000180
+m=224 exact T=33.4374384 distance=8.000e-07 Schur inverse norm=2.441777e+17 distance^3 times norm=0.125000001
+m=504 exact T=74.6159718 distance=3.226e-08 Schur inverse norm=3.722988e+21 distance^3 times norm=0.125000000
+
+=== mixed_resolvent: python -B solution/check_mixed_resolvent.py   (exit 0, 1 s)
+    backs: A1, SD §22: weighted second-order and transport ratios (also a module of angular_window)
+basis=12 tau= 8 full=2.913060 transport=1.142736 mass error=1.82e-12
+basis=12 tau=16 full=2.692880 transport=1.066660 mass error=2.63e-12
+basis=12 tau=32 full=2.568593 transport=1.032882 mass error=1.38e-11
+basis=12 tau=64 full=2.428788 transport=1.016426 mass error=4.80e-11
+basis=22 tau= 8 full=2.913060 transport=1.142789 mass error=2.86e-12
+basis=22 tau=16 full=2.692960 transport=1.066690 mass error=3.40e-12
+basis=22 tau=32 full=2.584948 transport=1.032882 mass error=1.94e-11
+basis=22 tau=64 full=2.520850 transport=1.016426 mass error=8.06e-11
+Across both truncations the large-frequency weighted second-order and transport ratios stay bounded, including exact cancellation of the transport phase.
+
+=== torus_frequencies: python -B solution/check_torus_frequencies.py   (exit 0, 1 s)
+    backs: A, SD §44: the primitive components of k, (226)
+Sharp-end spin Jacobian -839808/823543 and STU drift (5/36, 1/36)
+Repeated-charge pole control including degenerate positive endpoint: ['-1.93869995626893', '-0.597344765460969', '-0.318121944936772', '0.187500000000000']
+Five-dimensional stationary wave at and near zero discriminant: maximum error 4.294e-45
+Largest scaled first-order resolvent factor in the near-pole controls: 1.5268827230335915
+
+=== hopf_stu: python -B solution/check_hopf_stu.py   (exit 0, 1 s)
+    backs: A, SD §66: the STU Hopf sector, (385) (also a module of four others)
+The independent cone curvature recurrence gives the displayed quartic at arbitrary angular weights.
+All 456 coefficients in six independent variables agree for the two determinants.
+At j=m the complementary characteristic polynomial is exactly (v-q)^3 (v-3q+1).
+Four independent matrix/eigenvalue comparisons at regular parameters, maximum scaled error 8.1624e-65
+
+=== charged_modes: python -B solution/check_charged_modes.py   (exit 0, 1 s)
+    backs: A, SD §66: charged cone modes (also a module of hopf_stu)
+Quartic symmetry, four exact interlacing values, the highest-weight quadratic and a zero squared root all pass identically.
+Independent fixed complex-coordinate calculation of the full cone curvature variation agrees at five angular weights and powers.
+Ingoing frequency squared is 3(C-1)/(C^2(C+3)). A closed radial-gauge Dolbeault form with nonzero sphere period -4 pi^2 passes the homogeneity test.
+
+=== conformal_end: python -B solution/check_conformal_end.py   (exit 0, 2 s)
+    backs: A2 and B, SD §26: the conformal end of Theorem 25
+All 16 tangential Einstein coefficients give the radial indicial expression for symbolic degree m, including the trace-only fourth order.
+The STU scalar mass and the positive sum of boundary electric and magnetic squares are exact. A null Maxwell stress and a horizon two-form with arbitrary mixed radial components pass the sign tests.
+The compact and nilpotent ambient generators have the required squares and null boundary norms. A nilpotent time-angle interval has length at most pi; the round AdS Hopf norm is -ell^2 omega^2.
+The forward and reversed optical lifts are future-null. The symbolic Gaussian-null inverse and 40 independent numerical systems agree; maximum absolute discrepancy 2.2e-16.
+A compact angular generator commuting with the Hopf time has zero time-angle speed in its invariant negative complex line even after a nontrivial conformal conjugation.
+
+=== null_locus: python -B solution/check_null_locus.py   (exit 0, 1 s)
+    backs: A2, SD §28: the null locus of V
+All 30 components of the three five-dimensional dual spinor forms agree, including at f=0.
+Five homogeneous harmonic modes reconstruct their radial-gauge one-form and have exactly zero mean. The squared radius fails the same curl equation.
+The Euclidean indicial shift and variable-metric drift in (135) agree with the Cartesian Laplacian at two sites for symbolic radial degree. Both convexification derivatives agree.
+The null expansions on a bent spacelike tube cut, computed from the full physical second fundamental form, have the two strict signs and the conformal correction -3 k(z)/z.
+The spacetime Maxwell variation gives the cancellation (141) for each species, and the opposite Chern–Simons sign fails. The ring test admits three distinct positive horizon scalars.
+The reduced Beltrami example has contact density -|B|^2 and horizontal Hessian of rank two at its characteristic point. Independent ray integrals recover the harmonic term -xz.
+Five exact unit iterates at three nonsquare ratios and the finite square-ratio criterion for 3043 reduced pairs 1<=b<a<=100 agree with direct triangular-number tests. All 1237 pairs with prime-power numerator of the square root fail; 36 has the resonance (n,j)=(1,8).
+In the rotating-string flux convention T^2/L=Theta^2/Pi. At p=(2,2,-5) the independent scalar ratio 2:2:9 gives 169/9.
+The gauged soliton gives a simple zero and contact density 4 P(x)^(2/3)/g^2 directly from its time potential.
+
+=== null_sheet: python -B solution/check_null_sheet.py   (exit 0, 2 s)
+    backs: A2, SD §80: continuation through a null sheet
+The orthotoric soliton has exact normal electric slope squared 4g² and zero normal tilt of the contact plane.
+Signed normal geodesics at distance 1e-7 give the rescaled diagonal 6.760001567, 6.759998433, and mixed entries -2.982098185, -2.982097041.
+Localized commutator on 90 contact-chart inputs down to psi=1e-8: minimum corrected gradient eigenvalue 0.249284238, minimum rescaled mass 3.999999999.
+Exact integrated scalar identity. Largest independent quadrature discrepancy at the three vertical frequencies: 6.66e-16.
+The removable-subbundle projector equation holds for a nonmetric, curved connection whose rank-two restriction is flat.
+
+=== neutral_charges: python -B solution/check_neutral_charges.py   (exit 0, 1 s)
+    backs: B, SD §46: the neutral system and (245)
+Full Hermitian density variations and radial adjoints give G/3, -G/6 and -L²/2.
+Independent finite-metric Maxwell differentiation on an unequal-spin cone, max error 8.9683e-44
+Exact species identities and two noncommuting Schur checks passed.
+At a=b=1/2, w=5/32 the exact discriminant is 59535/1048576 and three neutral exchange-odd modes have (n,j) = [(12, 17), (420, 594), (14280, 20195)]
+
+=== quadratic_exchange: python -B solution/check_quadratic_exchange.py   (exit 0, 2 s)
+    backs: B, SD §45: STU repeated charges
+Six cofactor degrees and leading coefficients: [(6, '740/9'), (5, '-200/3'), (4, '-1440'), (6, '1480/3'), (5, '-4160/3'), (4, '2880')]
+Eleven exact positive-coefficient tests passed for every N^2 >= 196. Orders 2 through 6 have empty neutral spectral brackets.
+Homogeneous mean coefficients at order one: [1719/1675, 2199/1675]
+Exact explicit resolvent, charge, Fourier and quadratic-mean margins passed.
+Full coordinate Hessian checks both diagonal and both mixed Hermitian test entries.
+Order-two neutral gravitational residual after the Maxwell solve: 0.218809683241
+
+=== positive_size_roots: python -B solution/check_positive_size_roots.py   (exit 0, 3 s)
+    backs: B, SD §164: exact Sturm root distributions
+Exact n=1 zero coefficient at A^2 is 16 J^2(e2^2-e3). At A=1 the four squared exponents have multiplicities 1,3,3,1.
+92 exact Sturm root distributions agree with both inertia endpoints and two independent interior matrix evaluations per case.
+j=40, n=41. Degree 3 irreducible at prime 11 primitive coefficients [2012283, -6251513, 6461931, -2222199] ; intervals from [952376, 1050432, 1103868]
+j=40, n=41. Degree 4 irreducible at prime 17 primitive coefficients [34342963200, -142770484665, 222366300257, -153780770976, 39841559352] ; intervals from [952376, 1050320, 1050634, 1103866]
+j=40, n=41. Degree 5 irreducible at prime 11 primitive coefficients [556356003840000, -2897229505046400, 6031582747299481, -6274824948762889, 3262022677927188, -677906622473724] ; intervals from [952376, 1050211, 1050421, 1050634, 1103866]
+
+=== fixed_moduli_strength: python -B solution/check_fixed_moduli_strength.py   (exit 0, 2 s)
+    backs: B, SD §164: size polynomials (also a module of positive_size_roots and fixed_electric_cubic)
+For every scalar ray the size polynomial has top coefficient J^6(J-2)^2. At J=2 its seventh coefficient is -576 n^2(e2-e3). The repeated sector splits exactly into degrees six and two.
+At n=40, j=80, the degree 4, 6 and 8 physical factors are irreducible modulo 29, 43 and 151. All 18 isolated roots pass exact rational signs. The least root in each row passes the nonlinear spectral gap inequalities.
+Sphere degree 80 has 16 least-branch crossings and 128 total crossings counted with spectral multiplicity.
+Sphere degree 160 has 32 least-branch crossings and 256 total crossings counted with spectral multiplicity.
+Sphere degree 320 has 64 least-branch crossings and 512 total crossings counted with spectral multiplicity.
+
+=== point_horizon: python -B solution/check_point_horizon.py   (exit 0, 1 s)
+    backs: B, SD §168: one-point horizon reconstruction
+Electric projector, unrestricted transverse Maxwell entries and the three null-curvature blocks verified.
+Curvature, two-species magnetism and the electric two-jet invert the same two coefficients identically.
+Published primitive-angle metric and gauge fields: 15 samples, 25 distinct-species pairs, maximum absolute reconstruction discrepancy 9.6988e-79
+
+=== measured_rotations: python -B solution/check_measured_rotations.py   (exit 0, 1 s)
+    backs: B, SD §169: measured rotations
+Both generators of the cubic-root permutation group and both quadratic-factor exceptions agree exactly.
+Rational three-species spacetime fixture (0,576,-6); independent primitive-angle direction 7.64493258091910598
+All 798 small reduced displacements with a denominator obstruction give irreducible cubics.
+
+=== fixed_electric_cubic: python -B solution/check_fixed_electric_cubic.py   (exit 0, 1 s)
+    backs: B, SD §170: continuation path (margins are sampled)
+Cubic tangencies, strict negative-spin edge squares, and the smooth eighth-order angular principal term verified.
+Formal common spin -0.250889708524956 ; path margin 0.012867457
+Formal common spin -0.13591378289598 ; path margin 0.01961023
+Formal common spin -0.284615652265566 ; path margin 0.0095938588
+Tracked three cubic-root permutations, including the A=1/6 physical resonance; 195 nonprojected neutral matrix tests, plus three order-one projections.
+Smallest sampled relative ellipticity margin 0.0095938588 maximum normalized root residual 2.413e-16
+
+=== toric_separation: python -B solution/check_toric_separation.py   (exit 0, 0 s)
+    backs: B, SD §170: separation of the toric system, (245) (also a module of fixed_electric_cubic and one_point_laplacian)
+Unequal-spin minimal curvature equation equals its angular cone pencil in the radial operator, identically in nine Laurent variables.
+Distinct full monomials: 650 ; cone coefficient lengths: [168, 81, 24, 6, 1]
+Coupled STU matter-to-metric, metric-to-matter and metric-stress entries also separate; full term counts: [38, 13, 38]
+All-weight coupling B, its transpose, and the L^2-q^2 stress identity agree; restriction to zero Hopf momentum gives (245).
+
+=== one_point_laplacian: python -B solution/check_one_point_laplacian.py   (exit 0, 1 s)
+    backs: B, SD §171: the one-point Laplacian test
+Flat metric and Maxwell factorizations, the real parameter curve, and both limiting short roots verified exactly.
+Twelve independent primitive-angle measurements, including both axes. Maximum absolute discrepancy 2.6534e-62
+Order 1 projected inverse times physical angular change for w=80,160,320: 0.2718536, 0.1386539, 0.07002742
+Order 2 projected inverse times physical angular change for w=80,160,320: 0.1665271, 0.0845514, 0.04264245
+Order 4 projected inverse times physical angular change for w=80,160,320: 0.1973567, 0.1007171, 0.05085941
+
+=== horizon_periods: python -B solution/check_horizon_periods.py   (exit 0, 1 s)
+    backs: B, SD §84: periods of the homogeneous and quotient cuts
+Axis Gram matrix, both polar normalizations, affine-null conversion and both primitive drift components agree symbolically.
+Numerical proper-distance test, including a collapsing drift orbit and three distinct scalars: maximum relative error 1.869498e-15
+Free cyclic spherical quotients checked by explicit axes and angular lattices: 307
+
+=== peak_area_bound: python -B solution/check_peak_area_bound.py   (exit 0, 1 s)
+    backs: B, SOL §198: (1077)-(1082), sign certificate, R values, Sturm counts
+Envelope, sharp fold parametrization, degree-six direction and minimal cubic direction map, and both divided-difference identities verified symbolically.
+Two-reference sign certificate at e=27 and scaled area 3 sqrt(3): [-1, 215/2304, -133/80]
+Irreducible quartic modulo 13 and septic modulo 7 certify irrational directions at the sharp minimal e=28 and nonminimal e=32 bounds.
+Direct stationary-area solve at e 28.0 S 2.8173896145573585 scaled area 1.3075608929541398 R -41.8150841872500521 one-sided area deficits ['1.607698e-5', '1.499915e-5']
+Direct stationary-area solve at e 32.0 S 3.388621934209249 scaled area 0.784876125127733405 R -40.662751784037277 one-sided area deficits ['5.589827e-6', '5.335451e-6']
+Equal area and peak, distinct value of S = 2.16494945263154 measured R = -154.9086006878468
+Equal area and peak, distinct value of S = 2.29895342619755 measured R = -104.5279104800805
+Maximum absolute discrepancy of the independent physical controls: 2.16313e-68
+Sturm counts of strict physical roots across the homogeneous area, including the exact critical endpoint: [[2, 1, 1], [2, 1], [2, 1]]
+
+=== rotation_electric_inverse: python -B solution/check_rotation_electric_inverse.py   (exit 0, 2 s)
+    backs: B, SOL §193: rotation-electric inverse (also a module of peak_area_bound)
+Primitive rotation and shape equations, all seven derivative coefficients, convexity, and the signed three-branch certificate are exact.
+Positive-slope pair has R = 82/35 and electric contrast 25/16. Its electric squares are 59/4 and 236375/24336
+Exact resultant, unique energy root above 27, and rational box: 27.186336 < e_cusp < 27.186337 and -94.670 < R_cusp < -94.669.
+Independent physical cusp solve: squared spin parameters 0.33529525438436 0.10328408066834 e = 27.186336108758959 R = -94.669768601617974
+  w = 0.4217811124931 squared spin parameters = 0.341279683723 0.12409459666 electric minimum = 0.847813585526
+  w = 0.518089329551 squared spin parameters = 0.331720276642 0.10351011055 electric minimum = 0.795519998203
+  w = 1.239161331539 squared spin parameters = 0.315230877278 0.0509902629277 electric minimum = 0.624269210909
+Sturm/isolation and raw horizon controls for R = -128 e = 27 gave 3 physical roots. Maximum scaled field discrepancy 1.32126e-78
+  w = 0.09785487671691 squared spin parameters = 0.336264246973 0.142965310622 electric minimum = 0.850297778257
+  w = 0.4714532247283 squared spin parameters = 0.282627611574 0.0323536733942 electric minimum = 0.614138623142
+  w = 1.403630029513 squared spin parameters = 0.285864420062 0.0130882904628 electric minimum = 0.509086322456
+Sturm/isolation and raw horizon controls for R = -512 e = 119/4 gave 3 physical roots. Maximum scaled field discrepancy 7.19473e-78
+Sturm/isolation and raw horizon controls for R = -13/2 e = 1/4 gave 1 physical roots. Maximum scaled field discrepancy 1.01056e-79
+Independent fields and positive/infinite-slope monotonicity on 305 regular evaluations; maximum scaled error 7.75486e-72
+
+=== homogeneous_sizes: python -B solution/check_homogeneous_sizes.py   (exit 0, 1 s)
+    backs: B, SOL 'Geometric input and notation': homogeneous sizes
+The curvature linearization gives the shifted quartic, its exact discriminant, exceptional shift and limiting conjugate roots.
+For both roots of 2*C^2-32*C+75, elimination leaves only (n,j)=(1,3) in gravity and no traceless matter orders.
+Independent unshifted operator checks on 12 sizes, 40 orders and 400 angular degrees agree with the finite divisor tests.
+First C=6 matter modes with n<=100: [(1, 1), (3, 6), (6, 15), (26, 64), (63, 153)]
+Congruence-preserving unit iteration and dyadic density samples passed.
+The unequal-charge seed discriminant and integral angular ladder basis, including both parities, are checked.
+
+=== linearized_base: python -B solution/check_linearized_base.py   (exit 0, 1 s)
+    backs: B, SOL 'Geometric input and notation': linearized base (also a module of homogeneous_sizes)
+Both endpoint polynomials, the obstruction at infinity and the physical dipole response and pure gauge mode agree exactly.
+All five radial polynomials match the positive energy decomposition identically in exponent, angular eigenvalue, radius scale and squashing.
+
+=== review_e27: python -B review/e27_count.py   (exit 0, 1 s)
+    backs: B, review: exact real roots of (1078) at e = 27, h = u = 3; T_h = 1/36
+T= 1/100  roots S>sqrt(sigma): 1
+T= 1/50  roots S>sqrt(sigma): 1
+T= 1/37  roots S>sqrt(sigma): 1
+T= 1/36  roots S>sqrt(sigma): 1
+T= 1/35  roots S>sqrt(sigma): 2
+T= 1/20  roots S>sqrt(sigma): 2
+T= 1  roots S>sqrt(sigma): 2
+T= 10  roots S>sqrt(sigma): 2
+T= 1000  roots S>sqrt(sigma): 2
+T_h=16/(e+h^2-4u)^2 = 1/36
+
+all programs finished after 34 s
+
+Exit status of every program
+PASS horizon_casimir: exit status 0
+PASS horizon_casimir: no Python traceback in the output
+PASS synchronized_jets: exit status 0
+PASS synchronized_jets: no Python traceback in the output
+PASS angular_window: exit status 0
+PASS angular_window: no Python traceback in the output
+PASS mixed_resolvent: exit status 0
+PASS mixed_resolvent: no Python traceback in the output
+PASS torus_frequencies: exit status 0
+PASS torus_frequencies: no Python traceback in the output
+PASS hopf_stu: exit status 0
+PASS hopf_stu: no Python traceback in the output
+PASS charged_modes: exit status 0
+PASS charged_modes: no Python traceback in the output
+PASS conformal_end: exit status 0
+PASS conformal_end: no Python traceback in the output
+PASS null_locus: exit status 0
+PASS null_locus: no Python traceback in the output
+PASS null_sheet: exit status 0
+PASS null_sheet: no Python traceback in the output
+PASS neutral_charges: exit status 0
+PASS neutral_charges: no Python traceback in the output
+PASS quadratic_exchange: exit status 0
+PASS quadratic_exchange: no Python traceback in the output
+PASS positive_size_roots: exit status 0
+PASS positive_size_roots: no Python traceback in the output
+PASS fixed_moduli_strength: exit status 0
+PASS fixed_moduli_strength: no Python traceback in the output
+PASS point_horizon: exit status 0
+PASS point_horizon: no Python traceback in the output
+PASS measured_rotations: exit status 0
+PASS measured_rotations: no Python traceback in the output
+PASS fixed_electric_cubic: exit status 0
+PASS fixed_electric_cubic: no Python traceback in the output
+PASS toric_separation: exit status 0
+PASS toric_separation: no Python traceback in the output
+PASS one_point_laplacian: exit status 0
+PASS one_point_laplacian: no Python traceback in the output
+PASS horizon_periods: exit status 0
+PASS horizon_periods: no Python traceback in the output
+PASS peak_area_bound: exit status 0
+PASS peak_area_bound: no Python traceback in the output
+PASS rotation_electric_inverse: exit status 0
+PASS rotation_electric_inverse: no Python traceback in the output
+PASS homogeneous_sizes: exit status 0
+PASS homogeneous_sizes: no Python traceback in the output
+PASS linearized_base: exit status 0
+PASS linearized_base: no Python traceback in the output
+PASS review_e27: exit status 0
+PASS review_e27: no Python traceback in the output
+
+Claim A0: the shift identity (470)-(471), SD §82
+PASS horizon_casimir: prints 'All constrained Einstein and Maxwell principal rows and the special-conformal difference and adjoint identities hold exactly.'
+PASS horizon_casimir: prints 'The known unequal-spin one-rotation example gives the exact slope -1/12.'
+PASS horizon_casimir: illustrative quadrature: relative shift, adjoint and imaginary-part errors below 1e-9 ([3.814730548487363e-10, 2.110443865603731e-10, 3.179862483348455e-11])
+PASS horizon_casimir: illustrative order-one sector discrepancies below 1e-9 ([3.74e-11, 2.8e-10])
+
+Claim A1: Theorem 21 and (103)-(104), SD §§21-22 (floating-point parts illustrative)
+PASS synchronized_jets: prints 'agree as symbolic identities.'
+PASS synchronized_jets: prints 'The higher-order Gaussian-null residual is zero.'
+PASS synchronized_jets: prints 'The varying-inner-product frequency formula used in (98) holds identically in the two-mode stress test.'
+PASS angular_window: prints '84 angular thresholds: two finite-element counts and Jacobi agree.'
+PASS angular_window: prints 'max |N-I/pi|=0.493506'
+PASS angular_window: window count deviation max |N-I/pi| = [0.493506] < 1/2
+PASS angular_window: Schur inverse norm times distance^3 within 1e-6 of 1/8 at three poles ([0.12500018, 0.125000001, 0.125])
+PASS mixed_resolvent: prints 'Across both truncations the large-frequency weighted second-order and transport ratios stay bounded, including exact cancellation of the transport phase.'
+PASS mixed_resolvent: 16 illustrative weighted ratios, largest 2.91306 < 3
+
+Claim A: k is nonzero, (226) and (385), SD §§44, 66
+PASS torus_frequencies: prints 'Sharp-end spin Jacobian -839808/823543 and STU drift (5/36, 1/36)'
+PASS hopf_stu: prints 'All 456 coefficients in six independent variables agree for the two determinants.'
+PASS hopf_stu: prints 'At j=m the complementary characteristic polynomial is exactly (v-q)^3 (v-3q+1).'
+PASS charged_modes: prints 'Quartic symmetry, four exact interlacing values, the highest-weight quadratic and a zero squared root all pass identically.'
+
+Claim A2 and B: the conformal end, null locus and null sheet, SD §§26, 28, 80
+PASS conformal_end: prints 'All 16 tangential Einstein coefficients give the radial indicial expression for symbolic degree m'
+PASS conformal_end: prints 'The forward and reversed optical lifts are future-null.'
+PASS null_locus: prints 'All 30 components of the three five-dimensional dual spinor forms agree, including at f=0.'
+PASS null_sheet: prints 'Exact integrated scalar identity.'
+PASS null_sheet: prints 'The removable-subbundle projector equation holds for a nonmetric, curved connection whose rank-two restriction is flat.'
+
+Claim B: toric angular system and continuation, SD §§45-46, 164, 168-171, 84
+PASS neutral_charges: prints 'Exact species identities and two noncommuting Schur checks passed.'
+PASS quadratic_exchange: prints 'Eleven exact positive-coefficient tests passed for every N^2 >= 196.'
+PASS quadratic_exchange: prints 'Exact explicit resolvent, charge, Fourier and quadratic-mean margins passed.'
+PASS positive_size_roots: prints '92 exact Sturm root distributions agree with both inertia endpoints'
+PASS fixed_moduli_strength: prints 'All 18 isolated roots pass exact rational signs.'
+PASS point_horizon: prints 'Curvature, two-species magnetism and the electric two-jet invert the same two coefficients identically.'
+PASS measured_rotations: prints 'Both generators of the cubic-root permutation group and both quadratic-factor exceptions agree exactly.'
+PASS fixed_electric_cubic: prints 'Smallest sampled relative ellipticity margin 0.0095938588'
+PASS fixed_electric_cubic: three sampled path margins, all positive, smallest 0.0095938588 ([0.012867457, 0.01961023, 0.0095938588])
+PASS toric_separation: prints 'restriction to zero Hopf momentum gives (245).'
+PASS one_point_laplacian: prints 'Flat metric and Maxwell factorizations, the real parameter curve, and both limiting short roots verified exactly.'
+PASS horizon_periods: prints 'Axis Gram matrix, both polar normalizations, affine-null conversion and both primitive drift components agree symbolically.'
+
+Claim B: the model count, SOL §§193, 198 and the e = 27 example
+PASS peak_area_bound: prints 'Two-reference sign certificate at e=27 and scaled area 3 sqrt(3): [-1, 215/2304, -133/80]'
+PASS peak_area_bound: prints 'Sturm counts of strict physical roots across the homogeneous area, including the exact critical endpoint: [[2, 1, 1], [2, 1], [2, 1]]'
+PASS peak_area_bound: the two exteriors at e = 27, scaled area 3 sqrt(3) have directions -154.909 and -104.528 ([-154.9086006878468, -104.5279104800805])
+PASS rotation_electric_inverse: prints 'Primitive rotation and shape equations, all seven derivative coefficients, convexity, and the signed three-branch certificate are exact.'
+PASS homogeneous_sizes: prints 'The curvature linearization gives the shifted quartic, its exact discriminant, exceptional shift and limiting conjugate roots.'
+PASS linearized_base: prints 'Both endpoint polynomials, the obstruction at infinity and the physical dipole response and pure gauge mode agree exactly.'
+PASS review_e27: one root of (1078) at T = 1/100, 1/50, 1/37, 1/36
+PASS review_e27: two roots of (1078) at T = 1/35, 1/20, 1, 10, 1000
+PASS review_e27: prints 'T_h=16/(e+h^2-4u)^2 = 1/36'
+
+Arithmetic stated in proof.md, Part I (minimal theory, h = u = 3)
+PASS part1: s_h = 2 solves s^3 - h s - 2 = 0 (the positive root, since s^3-3s-2 = (s-2)(s+1)^2)
+PASS part1: e_crit = 4u + 8 s_h - 4/s_h^2 = 12 + 16 - 1 = 27 (1077)
+PASS part1: e = 27 satisfies e > 4u - h^2 = 3
+PASS part1: T_h = 16/(e + h^2 - 4u)^2 = 16/24^2 = 1/36
+PASS part1: scaled area V = 3 sqrt(3) at e = 27 gives T^2 = V^2/e = 27/27 = 1, so T = 1
+
+all tests passed
