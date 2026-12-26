@@ -1,0 +1,41 @@
+{
+  "problem": "PC-1668",
+  "problem_title": "Angular momentum in a sharp Kerr–Newman Penrose inequality",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-1668",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T08:57:28Z",
+  "end_utc": "2026-12-25T08:55:49Z",
+  "wall_clock_h": 23.97,
+  "api_cost_usd_estimated": 719,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "stop_hook": {"refused_stops": 50, "first_refusal_utc": "2026-12-24T09:26:10Z", "last_refusal_utc": "2026-12-25T08:32:56Z", "allowed_utc": "2026-12-25T08:55:46Z", "prompts_in_stream": false},
+  "records_in_stream": {
+    "lines": 13893,
+    "command_executions": 6464,
+    "file_changes": 308,
+    "agent_messages": 344,
+    "agent_messages_final_answer_phase": 51,
+    "harness_error_items": 2,
+    "item_started_lines": 6772,
+    "bookkeeping_lines": 3,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "c25a8c3b440dba6fa319c176e923d5797ff977de39b24b4e9931ed7478b13f2c",
+    "bytes_gz": 2502532,
+    "sha256_uncompressed": "a46f2ba1a6cc32653f72eabad9fe6d169861a2703b2f21390e386658c212d684",
+    "bytes_uncompressed": 9017789,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 13582,
+    "timestamps_in_stream": false,
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

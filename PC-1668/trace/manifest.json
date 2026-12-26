@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-1668",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 13582,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "Every item of the Codex exec --json stream of the single agent is included, from its start at 2026-12-24T08:57:28Z to its end at 2026-12-25T08:55:49Z. The stream has no timestamps; times come from log.md and from date -u outputs in the stream. The stream does not contain the task prompt (a command-line argument of codex exec) or the 50 automated prompts with which the harness's Stop hook refused the agent's attempts to stop; see README.md.",
+    "To keep the file small, long command outputs and command strings are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (3,513 outputs, 31,355,721 characters), outputs that are mostly numbers (tables) to 400 characters (127 outputs, 91,873 characters), and command strings to 2000 characters (649 commands, 2,690,927 characters). Agent messages are not cut. File-change records in this stream carry only the paths and kinds of the changed files, no patch bodies. The 634 commands with empty output have the result text '(no output)', so that their exit code is kept.",
+    "Dropped before conversion: the 6,772 item.started lines (each repeats the later item.completed record without its output) and the thread.started, turn.started and turn.completed bookkeeping lines (3). Codex exec --json streams contain no reasoning items, so there are no reasoning events.",
+    "Redacted before conversion: e-mail addresses (371, replaced by <email>), file-system names (4, <fs>), private IP addresses (4) and public IP addresses (3), both replaced by <ip>, and the 7 incident identifiers of 3 Incapsula block pages (<omitted>). Keys, tokens, private paths, user and host names were also covered by the redaction. In preparation, the 2 Incapsula request-trace values (xinfo=...) were replaced by xinfo=<redacted>. During conversion, 2 home-directory paths (/home/agent inside the container) were shortened to /home/[removed]."
+  ],
+  "removed": {
+    "home directory": 2
+  },
+  "sources": [
+    {
+      "file": "prep_all.jsonl",
+      "sha256": "89384e51c88a6affeedab0a5d3070502e427ed2ee7a7224477dce6dca111d8a2",
+      "records": 7118
+    }
+  ]
+}
