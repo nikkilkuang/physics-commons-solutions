@@ -1,0 +1,50 @@
+== inputs (sha256)
+429820200d3e20fffd5f062d08aacc049779ba96e41ca71bc52cabffe515495d  Challenge.lean
+4ea0a56fd61909ba87456a81577c30ae5959d2f8cd66ddf3471557880ea12171  lakefile.toml
+1ea5a71f83d7180a8909ef4469ad779435b678f129ccf453ef62b395af88471e  lake-manifest.json
+ead308ab4fc749eb2389819903fd7baa11bf06e490827f6896a8cbfe622fa703  lean-toolchain
+d7a4afd94b31672fb673b5e043a12f842d51b22dec6447174dd4d6715a97bbef  Solution.lean
+2eb47f5b06bb1207cc7417c570e17e971a58a6dd42767d5d3ec549a0bb92966f  comparator.json
+da4d2b53da67df45387ad954c7037e051e2ca608289b68e1194ef17fa1111473  ReportAxioms.lean
+{"challenge_module": "Challenge", "solution_module": "Solution", "theorem_names": ["no_smooth_balanced_two_charged_rotating_black_holes"], "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+start 2026-12-26T06:49:01Z
+
+== 1. lake comparator --config=comparator.json
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+Resolving dependencies
+Building Challenge
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+⚠ [9047/9048] Built Challenge (6.2s)
+warning: Challenge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean:228:8: declaration uses `sorry`
+Build completed successfully (9048 jobs).
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, no_smooth_balanced_two_charged_rotating_black_holes, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+⚠ [9047/9048] Built Solution (13s)
+warning: Solution.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (9048 jobs).
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, no_smooth_balanced_two_charged_rotating_black_holes, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator exit code: 0
+
+== 2. axiom report (lake env lean ReportAxioms.lean)
+⚠ [9047/9048] Replayed Solution
+warning: Solution.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (9048 jobs).
+'no_smooth_balanced_two_charged_rotating_black_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC27.two_horizon_force_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC27.finite_rod_forces_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+The registered proof uses the two-horizon and finite-rod force theorems.
+axiom report exit code: 0
+theorems with exactly propext, Classical.choice, Quot.sound: 3 of 3
+end 2026-12-26T06:51:10Z
+
+RESULT: PASS (comparator accepted no_smooth_balanced_two_charged_rotating_black_holes; axioms as permitted)

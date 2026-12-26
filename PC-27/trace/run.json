@@ -1,0 +1,54 @@
+{
+  "problem": "PC-27",
+  "problem_title": "Stationary balance of two non-extremal charged rotating black holes",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-27",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T09:10:49Z",
+  "end_utc": "2026-12-25T09:06:53Z",
+  "wall_clock_h": 23.93,
+  "api_cost_usd_estimated": 801,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "session_resumes": 0,
+  "stop_hook": {
+    "refusals": 70,
+    "first_refusal_utc": "2026-12-24T09:30:07Z",
+    "last_refusal_utc": "2026-12-25T08:47:25Z",
+    "allowed_utc": "2026-12-25T09:06:45Z",
+    "allowed_reason": "deadline",
+    "prompts_in_stream": false,
+    "task_prompt_in_stream": false
+  },
+  "records_in_stream": {
+    "lines": 20203,
+    "command_executions": 9484,
+    "file_changes": 398,
+    "agent_messages": 433,
+    "harness_error_items": 2,
+    "stream_reconnect_errors": 1,
+    "item_started_lines": 9882,
+    "bookkeeping_lines": 3,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "be961c1b5165a34136941928fe9b6d4193b25a78f2b129846acb7f39c676977e",
+    "sha256_uncompressed": "21e61479f6678e44c1da6e342d0d4234f0b83e8e50b2b223672ade559eb98f21",
+    "bytes_gz": 3282854,
+    "bytes_uncompressed": 11973369,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 19802,
+    "timestamps_in_stream": false,
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

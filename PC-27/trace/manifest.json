@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-27",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 19802,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "The whole run is included: every item of the Codex exec --json stream of the single agent, from its start at 2026-12-24T09:10:49Z to its end at 2026-12-25T09:06:53Z. The stream has no timestamps; times come from log.md and from date -u outputs in the stream. The stream does not contain the task prompt (a command-line argument of codex exec), and it does not contain the 70 automated prompts that the harness's Stop hook sent each time it refused the agent's attempt to stop (2026-12-24T09:30Z to 2026-12-25T08:47Z; the stop was allowed at 09:06:45Z, at the deadline); see README.md.",
+    "To keep the file small, long command outputs and command strings are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (4,717 outputs, 31,914,018 characters), outputs that are mostly numbers (tables) to 400 characters (141 outputs, 154,725 characters), and command strings to 2000 characters (570 commands, 2,013,057 characters). Agent messages are not cut. File-change records in this stream carry only the paths and kinds of the changed files, no patch bodies. The 1,339 commands with empty output have the result text '(no output)', so that their exit code is kept.",
+    "Dropped before conversion: the 9,882 item.started lines (each repeats the later item.completed record without its output) and the thread.started, turn.started and turn.completed bookkeeping lines (3). Codex exec --json streams contain no reasoning items, so there are no reasoning events.",
+    "Redacted before conversion (placeholder counts in the item.completed and error records of the redacted record): e-mail addresses (315, replaced by <email>), file-system names (20, <fs>) and IP addresses (20, <ip>). Keys, tokens, private paths, user and host names were also covered by the redaction. During conversion, 27 home-directory paths (/home/agent inside the container) were shortened to /home/[removed]."
+  ],
+  "removed": {
+    "home directory": 27
+  },
+  "sources": [
+    {
+      "file": "prep_all.jsonl",
+      "sha256": "f516d38f553cad92696a7304d70107c3eafdec805e3954a0426c4908a133927b",
+      "records": 10318
+    }
+  ]
+}
