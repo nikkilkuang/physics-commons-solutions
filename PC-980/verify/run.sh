@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Entry point of the checks for PC-980.   Usage:  bash run.sh [quick|full]      (default: quick)
 #   Python: the interpreter named by $PYTHON, else `python` on PATH, with the packages of requirements.txt.
-#   quick (about 3 minutes on one core per program):
+#   quick (about 4 minutes on one core per program):
 #     A. eight programs of the solver run on the critical path of (R15), with their helper modules, unchanged;
 #        their outputs are compared with the run's own stored transcript (expected/);
 #     B. independent checks written by a separate review agent (Claude, not the solver): the algebraic identities
@@ -12,7 +12,9 @@
 #        all 1290 cases of the audit (m = 1 to 256 and retrograde m = -1 to -128); the summaries are compared with
 #        expected/green_sweep_full.txt and expected/audit_r3_full.txt.  Runtime: 892 s with 16 cores and NPROC=12;
 #        test C needs about 2600 CPU-seconds, so expect about 25 minutes with 4 cores.
-#   The tests in B and C are numerical evidence; they are not part of the proof.
+#     D. (revision 1) the symbolic and numerical checks of Appendix A of proof.md, written by a further review agent
+#        (Claude, same model family; not the solver): identities, constants and examples (about one minute).
+#   The tests in B and C are numerical evidence; they are not part of the proof. Nor are the checks in D.
 # Outputs go to ./out (recreated). Exit status 0 and the last line "ALL CHECKS PASSED" only if every check passed.
 set -u
 cd "$(dirname "$0")"
@@ -72,6 +74,9 @@ echo; echo "=== summary of the (R3) test (R = sup |K|/(B w w') on the computed c
 "$PY" -B audit_r3/summarize_r3.py $FL $AJ > out/audit_r3_$MODE.txt || fail=1
 cat out/audit_r3_$MODE.txt
 "$PY" -B compare_outputs.py out audit_r3_$MODE || fail=1
+
+echo; echo "##### D. Checks of Appendix A of proof.md (revision 1), by a further review agent (Claude, same model family; not the solver). Not part of the proof"
+step appendix_a appendix_a check_appendix_a.py
 
 echo
 echo "total time $(( $(date +%s) - T0 )) s"

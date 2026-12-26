@@ -6,7 +6,7 @@
 
 The proof was written by GPT-6.2 Astra in a single autonomous 24-hour run in the Codex CLI. The checks made since then are listed in §I.6, and the status of each step is given in §I.0. The result concerns only the region r ≥ M+δ on exactly extremal Kerr. **Nothing is claimed on or near the horizon.**
 
-Part I was written for this submission by the preparing agent. Part II copies the run's proof verbatim (see its header). The notation is the run's.
+Part I was written for this submission by the preparing agent, except Appendix A at its end, which a further review agent added in revision 1 (§I.6, item 6). Part II copies the run's proof verbatim (see its header); revision 1 does not change it. The notation is the run's.
 
 ## I.0 Proof map (start here)
 
@@ -14,14 +14,14 @@ Part I was written for this submission by the preparing agent. Part II copies th
 
 **Route.** The run gives the shortest route itself (Part II, §0, second paragraph). The proof of (R15) is the proof of the variant (R1) in §§1–6, with the source estimates of §5 replaced by those of §7. The table below lists the steps.
 
-Two agents checked these steps after the run (§I.6): a review agent, which read §§0–7, and a later targeted audit agent, which re-derived steps (A)–(C) only. The status column gives the audit's verdict where there is one. "Routine" is the audit's word: a referee could fill the gap without a new idea; it does not mean that the gap has been filled.
+Two agents checked these steps after the run (§I.6): a review agent, which read §§0–7, and a later targeted audit agent, which re-derived steps (A)–(C) only. The status column gives the audit's verdict where there is one. "Routine" is the audit's word: a referee could fill the gap without a new idea; it does not mean that the gap has been filled. **Revision 1.** After the review of the issue, a further review agent wrote out these gaps of steps 2–4 in Appendix A, one lemma per item of the review, and found no step that fails (§I.6, item 6). A separate audit agent then checked Appendix A and also found no step that fails (§I.6, item 7).
 
 | # | Step | Where in Part II | Status |
 |---|---|---|---|
 | 1 | Teukolsky separation in log radius, (R2); holomorphic groups of angular levels at scale B | §1; notes derivations §5.1, §35.1 | standard; (R2) re-derived by the review for both spins |
-| 2 | **(A) Mode-uniform real Green bound (R3)**, \|K\| ≤ CB w(y)w(y′), including superradiance, trapping and detuning d → 0 | §2; notes derivations §14.1, §5.1; sharper §50.1 | **audit: proved with gaps, all routine** (large-index part, including the 09:05Z closure). The bounded-index part reduces to step 3. |
-| 3 | **(B) Bounded-index matching at the two thresholds ω = 0 and ω = m/(2M)** (Whittaker columns; real, zero and imaginary indicial roots; Wronskian floor) | §3 from its start to "…use compactness and the real mode theorem"; notes sharper §58 | **audit: proved with gaps, routine.** The imaginary-index Wronskian floor: **proved**. |
-| 4 | **(C) Causal identification** of the real inverse with forward evolution: Galerkin compression at m/2, Teixeira da Costa's mode stability applied to compressed eigenvalues, (R53)–(R54), (R55)–(R56), and the horizon particular of §5 | §3 from "For the passage to forward evolution" to the end of §3; last two paragraphs of §5; notes sharper §42.3 | **audit: proved with gaps, routine but long** (the §5 horizon particular was not audited) |
+| 2 | **(A) Mode-uniform real Green bound (R3)**, \|K\| ≤ CB w(y)w(y′), including superradiance, trapping and detuning d → 0 | §2; notes derivations §14.1, §5.1; sharper §50.1 | **audit: proved with gaps, all routine** (large-index part, including the 09:05Z closure). The bounded-index part reduces to step 3. **Revision 1:** written out in Appendix A1–A9 (bounded-index part: A7, B5). |
+| 3 | **(B) Bounded-index matching at the two thresholds ω = 0 and ω = m/(2M)** (Whittaker columns; real, zero and imaginary indicial roots; Wronskian floor) | §3 from its start to "…use compactness and the real mode theorem"; notes sharper §58 | **audit: proved with gaps, routine.** The imaginary-index Wronskian floor: **proved**. **Revision 1:** written out in Appendix B1–B5 and C1. |
+| 4 | **(C) Causal identification** of the real inverse with forward evolution: Galerkin compression at m/2, Teixeira da Costa's mode stability applied to compressed eigenvalues, (R53)–(R54), (R55)–(R56), and the horizon particular of §5 | §3 from "For the passage to forward evolution" to the end of §3; last two paragraphs of §5; notes sharper §42.3 | **audit: proved with gaps, routine but long** (the §5 horizon particular was not audited). **Revision 1:** written out in Appendix C1–C3; the §5 horizon particular is not treated there. |
 | 5 | Two real frequency derivatives, including derivatives of the radiation conditions, (R4)–(R9) | §4; notes derivations §36.2, §5.2 | argued; not audited |
 | 6 | Cauchy data that reach the future horizon: penetrating phase, two-row Taylor particular, (R10)–(R12) | §5; notes derivations §8.1 | argued; not audited; the review re-derived the determinant identity |
 | 7 | Fourier inversion lemma (R14); dyadic and azimuthal sums giving k⁻² | §6 | argued; not audited; the review checked the arithmetic |
@@ -30,24 +30,24 @@ Two agents checked these steps after the run (§I.6): a review agent, which read
 
 **Coverage of the audit.** The targeted audit covered steps 2–4 only. §§4–7 (steps 5–9: the two frequency derivatives, the horizon-reaching data, the inversion lemma (R14) and the Maxwell reconstruction) were outside it; the review read them. On steps 2–4 the audit found no error, no circular dependence and no constant that depends on m, and it concluded that (R15) needs no added hypothesis there.
 
-**Gaps named by the audit** (all routine; Part II has not been changed to fill them):
+**Gaps named by the audit** (all routine). Part II has not been changed to fill them. In revision 1 they are written out in Appendix A, at the places named in brackets:
 - **(A).**
-  - The order of the constants is never stated. A consistent order exists: the §1 group multiplier C₀, then ε ≲ C₀⁻², then K₀(ε), then C₂, the collar width, and finally B_*. In the first group ℓ can be close to |m| and much smaller than B₀, so "λ ≳ B² in superradiance" holds only with a constant of order C₀⁻².
-  - The bounded-B part ("real nonthreshold mode stability and continuous dependence") is one sentence. It is correct only because §3 supplies the two thresholds: [a₀, b₀] grows as d → 0 or α → 0, so the parameter set is not compact without §3.
-  - The arm estimates (|K| ≲ B⁻²√|k(y)k(z)| up to |k| = T) are stated, not proved. In the numerical test this is where the supremum sits for small m.
-  - Wording and symbols. "The end on the same side of the impulse" should read "the end beyond q, away from the impulse". W denotes w_*(z) in §2 and the Wronskian in §3, besides the data norm W₂₉ of the statement; q is first an interval centre, then B⁻²√|k(z)|; b is the half-width and also √C/(2k).
+  - The order of the constants is never stated. A consistent order exists: the §1 group multiplier C₀, then ε ≲ C₀⁻², then K₀(ε), then C₂, the collar width, and finally B_*. In the first group ℓ can be close to |m| and much smaller than B₀, so "λ ≳ B² in superradiance" holds only with a constant of order C₀⁻². [A1, A2]
+  - The bounded-B part ("real nonthreshold mode stability and continuous dependence") is one sentence. It is correct only because §3 supplies the two thresholds: [a₀, b₀] grows as d → 0 or α → 0, so the parameter set is not compact without §3. [A7, B5]
+  - The arm estimates (|K| ≲ B⁻²√|k(y)k(z)| up to |k| = T) are stated, not proved. In the numerical test this is where the supremum sits for small m. [A3, A5, A8]
+  - Wording and symbols. "The end on the same side of the impulse" should read "the end beyond q, away from the impulse". W denotes w_*(z) in §2 and the Wronskian in §3, besides the data norm W₂₉ of the statement; q is first an interval centre, then B⁻²√|k(z)|; b is the half-width and also √C/(2k). [A0 renames the symbols; A4(vii) uses the corrected wording]
 - **(B).**
-  - The closed-sector error E_* and the Duhamel–Grönwall propagation are sketched (§3; sharper §58).
-  - At the double root μ = 0 the error bound (1+|log|D||)³ is asserted, not shown. This case cannot be tested on physical levels.
-  - The extensions from |t_e| = 1 to T are one sentence.
-  - The uniformity of the leading vector across integer root differences, for compressed zero-frequency levels, is argued in one paragraph.
-  - The o(1) in the imaginary-index floor is not uniform in ν, so the floor is used, as the text says, only for bounded indices; at large m the flux and collar argument of §2 covers synchrony.
+  - The closed-sector error E_* and the Duhamel–Grönwall propagation are sketched (§3; sharper §58). [B1–B3]
+  - At the double root μ = 0 the error bound (1+|log|D||)³ is asserted, not shown. This case cannot be tested on physical levels. [B3, B4(b): the bound is (1+L)², one logarithm better, so the cube holds a fortiori]
+  - The extensions from |t_e| = 1 to T are one sentence. [B2, B5]
+  - The uniformity of the leading vector across integer root differences, for compressed zero-frequency levels, is argued in one paragraph. [B4(a), C1]
+  - The o(1) in the imaginary-index floor is not uniform in ν, so the floor is used, as the text says, only for bounded indices; at large m the flux and collar argument of §2 covers synchrony. [unchanged: the floor is used only at bounded index, in B5 and C1; large indices are covered by A9]
 - **(C).**
-  - Real bounds near zero frequency, uniform in the compression dimension n, for the low compressed levels.
-  - The Rayleigh–Ritz convergence of eigenprojections and the dominated-convergence step are asserted.
-  - The regularity of the causal synthesis needed for uniqueness in (R56) is one clause.
-  - The step uses Teixeira da Costa's theorems as a black box, including at extremality and for s > 0.
-  - Convention: the angular eigenvalue in Teixeira da Costa's paper equals A_s + s, while the parameter of their radial equation (2.10) is A_s, as Part II says. The audit found this harmless: the strict inequality required by their Definition 2.1 also holds with A_s + s in place of A_s, so the theorems apply under either reading.
+  - Real bounds near zero frequency, uniform in the compression dimension n, for the low compressed levels. [C1]
+  - The Rayleigh–Ritz convergence of eigenprojections and the dominated-convergence step are asserted. [C2]
+  - The regularity of the causal synthesis needed for uniqueness in (R56) is one clause. [C3]
+  - The step uses Teixeira da Costa's theorems as a black box, including at extremality and for s > 0. [still used as a black box, with the cited passages checked: A7, C1, C2 and §R of Appendix A]
+  - Convention: the angular eigenvalue in Teixeira da Costa's paper equals A_s + s, while the parameter of their radial equation (2.10) is A_s, as Part II says. The audit found this harmless: the strict inequality required by their Definition 2.1 also holds with A_s + s in place of A_s, so the theorems apply under either reading. [A7 needs only that the parameter is real, which holds under either reading]
 
 **A stale cross-reference outside Part II.** The run's supplement §2.3 (not included; it proves (R57), which is not claimed) says that "§2 bounds the normalized current at the zero by \(CN^{-3}[e^{-cN}(N^{3/2}A+1)+1]^2\)". This is the bound of the version of §2 before the 09:05Z rewrite; that version survives in (401)–(402) of the run's sharper notes, which are not in this document. The present §2 bounds the current at the point q of the collar, without the "+1". The audit found that the inequality used there follows from either version. Part II does not contain the sentence, and it does not cite the old bound.
 
@@ -96,7 +96,7 @@ In particular, the ordinary energy on every fixed exterior annulus is O((1+τ/M)
 
 **Remark (original data; Part II §7).** W₂₉(f) ≤ C_M W₂₉(f_orig), so the right-hand side can be written with the original measured data f_orig. For the tail, the charge field has zero projection, so (R15) applies to P f_orig directly.
 
-**Status.** The proof is a pencil-and-paper analytic argument, not computer-assisted. Steps (A)–(C) of §I.0 are argued in condensed form; §I.0 gives the audit verdict for each and the gaps the audit names. No step uses floating-point data as a bound. The programs check identities, end asymptotics and finite examples (§I.6).
+**Status.** The proof is a pencil-and-paper analytic argument, not computer-assisted. Steps (A)–(C) of §I.0 are argued in condensed form in Part II; §I.0 gives the audit verdict for each and the gaps the audit names. In revision 1, Appendix A writes these gaps out; a separate audit agent checked it (§I.6, item 7). No step uses floating-point data as a bound. The programs check identities, end asymptotics and finite examples (§I.6).
 
 **Not part of the claim.**
 - The run also states (R1), a variant with 24 derivatives and the extra weight (1+r/M)⁴. Its proof in Part II §§1–6 is the base that §7 modifies. It is not claimed separately here.
@@ -129,7 +129,7 @@ An expert who needs a tagged section can ask for the full notes. This is the mai
 
 ## I.3 Limits
 
-- **Checks.** The checks made are listed in §I.6. The targeted audit covered steps (A)–(C) only; §§4–7 were outside it (§I.0).
+- **Checks.** The checks made are listed in §I.6. The targeted audit covered steps (A)–(C) only; §§4–7 were outside it (§I.0). Appendix A, added in revision 1, was checked by a separate audit agent (§I.6, item 7).
 - **Region.** Only r ≥ M+δ on exactly extremal Kerr is covered.
   - Nothing is claimed on or near the horizon.
   - Nothing is claimed uniformly as δ → 0 or as |a| → M.
@@ -142,7 +142,7 @@ An expert who needs a tagged section can ask for the full notes. This is the mai
   - The **local energy** (weight (1+r/M)⁻⁴) decays as **(1+τ/M)⁻²**.
 - **Sharpness.** No sharpness of the rate (1+τ/M)⁻¹ is claimed for general data. Gralla–Zimmerman (arXiv:1804.04753) argue from the near-horizon symmetry that the rate 1/t off the horizon commonly occurs for extremal perturbations. This is consistent with (R15), but it is not used.
 - **Frames.** All norms use the unit normal of the stated slices. The extreme components are converted to this frame on r ≥ M+δ (Part II §§1, 6).
-- **Steps deferred to supporting notes.** Step (A) is argued on about one page. Steps (B) and (C) take a few dense paragraphs each, with many "sufficiently large" constants. The details linked from §§1–7 are reproduced in Part II; deeper references in the notes are not (§I.2).
+- **Steps deferred to supporting notes.** Step (A) is argued on about one page. Steps (B) and (C) take a few dense paragraphs each, with many "sufficiently large" constants. In revision 1, Appendix A writes out the gaps in these steps that the audit names, and fixes the order of the constants (Lemma A1). The details linked from §§1–7 are reproduced in Part II; deeper references in the notes are not (§I.2).
 - **Numerical programs.** They check identities and examples only (§I.6). They are not part of the proof.
 
 ## I.4 Prior and related work
@@ -248,11 +248,12 @@ These statements of the run are not part of this submission. Their sections are 
      - This is numerical evidence and cannot prove (R3). The suprema are over a finite set of levels and frequencies; levels ℓ > m + 30 at m = 256 were not sampled.
    - The code of this test is in `verify/audit_r3/` (part C of `run.sh`). The quick mode runs m = 1, 2, 4, 8 (420 cases, including the worst case); the full mode runs all 1290 cases. The audit's other scripts are not included.
 4. **Reproduction.**
-   - `bash verify/run.sh` (quick mode) was run from an empty copy of `verify/` in two environments: the solver container's pinned versions plus numba (149 s), and a fresh virtual environment built only from `verify/requirements.txt` (156 s). Both exited with status 0. Their outputs are identical apart from run times. The first is `check_output.txt`.
+   - `bash verify/run.sh` (quick mode) was run from an empty copy of `verify/` in two environments: the solver container's pinned versions plus numba (149 s), and a fresh virtual environment built only from `verify/requirements.txt` (156 s). Both exited with status 0. Their outputs are identical apart from run times. These two runs were made before revision 1.
    - Part A runs eight of the run's programs on the critical path, with their helper modules. Their outputs match the run's stored transcript exactly, except for one contour residual of `verify_gauss_correction.py`: 4.12·10⁻¹⁷ against the stored 4.09·10⁻¹⁷, where the program asserts a value below 3·10⁻¹⁴.
    - Part B reproduces the review agent's test with identical per-case output: m = 2 and 8 in the quick mode, and also m = 32 and 64 in the full mode. That is 190 of its 198 cases; its 8 partial cases at m = 128 are not run.
    - Part C reproduces the audit's test: the same summary at m = 1, 2, 4, 8 in the quick mode, and the same summary for all 1290 cases in the full mode (largest value 5.01; at most 0.276 for |m| ≥ 32).
-   - The full mode (`bash verify/run.sh full`) took 892 s on 16 cores with `NPROC=12`, in the fresh environment. It exited with status 0, and all comparisons agreed as in the quick mode.
+   - The full mode (`bash verify/run.sh full`) took 892 s on 16 cores with `NPROC=12`, in the fresh environment. It exited with status 0, and all comparisons agreed as in the quick mode. The full mode was not rerun in revision 1; part D is the same in both modes.
+   - **Revision 1.** Part D runs `verify/appendix_a/check_appendix_a.py`, the checks of Appendix A (item 6). The quick mode, now with part D, was run again from an empty copy of `verify/` in the fresh environment (224 s, `NPROC=4`). It exited with status 0, and the outputs of parts A–C are identical to those of the earlier runs apart from run times. Its output is `check_output.txt`.
    - Separately, the run's complete offline suite was replayed offline in a container built like the run's. Its transcript matched the run's `verification.txt` byte for byte. That replay is not part of this package.
 5. **By the preparing agent** (Claude; same model family as the review and audit agents).
    - It built Part II by script from the run's files.
@@ -260,6 +261,17 @@ These statements of the run are not part of this submission. Their sections are 
    - It opened every work cited in Part I.
    - It ran `verify/`.
    - It did not check the mathematics.
+6. **By a further review agent, in revision 1** (Claude, run on 2026-12-26; not the solver, and not the agents of items 2, 3 and 5; same model family).
+   - After the review of the issue (#8644), it wrote Appendix A. Appendix A writes out the gaps of steps (A)–(C) that the audit names (§I.0), one lemma per item of the review. It quotes four passages of the run's write-up verbatim; two of them are parts of longer paragraphs, as marked there.
+   - It worked from Part II and from the passages of the run's notes that each lemma names. It opened the cited parts of Teixeira da Costa's paper and of DLMF §13.14 in the run's copies.
+   - It found no step that fails. Two steps come out slightly stronger than Part II states: the double-root error and the arm estimates (Appendix A, "Outcome"). The constants are fixed in an explicit order (Lemma A1); the large-scale threshold B_* is at least 10⁵ C₀ and otherwise depends only on C₀, ε and K₀.
+   - Its program `verify/appendix_a/check_appendix_a.py` (part D of `run.sh`, 76 checks) checks identities, constants and examples; it is not part of the proof. It shares no code with the run or with the other agents.
+   - It did not change Part II.
+7. **By a separate audit agent, in revision 1** (Claude, run on 2026-12-26; not the solver, and not the agents of items 2, 3, 5 and 6; same model family).
+   - It read Appendix A step by step against Part II and against the run passages that each lemma names. It checked the four quotations against the run's files, and that Part II is unchanged byte for byte.
+   - With its own code, independent of part D, it re-derived the identities of A3, A4 and B1–B2 (sympy) and the inequalities of A1, A2, A9, C1(b) and C2(b). It checked the leading vector of B4(a) for μ ∈ [3/2, 4], including 2μ ∈ ℤ; the double-root propagation of B3 and the double-root Wronskian of B4(b), by its own integrations for |D| down to about 10⁻¹⁰; and the bounds of C1 on the compressed levels for m ≤ 8 and n ≤ 40, in its own spin-weighted basis.
+   - It ran `bash verify/run.sh` (quick mode), and part D alone, from empty copies of `verify/` in a fresh virtual environment built from `verify/requirements.txt`. Both exited with status 0, and the output agrees with `check_output.txt` apart from run times.
+   - It found no step that fails. It proposed corrections of wording, which are included. Its scripts are not part of this package.
 
 ## I.7 Timing and history (from `log.md`)
 
@@ -276,6 +288,497 @@ These statements of the run are not part of this submission. Their sections are 
   
   In the Codex event stream in `trace/`, these steps are events 13711–13939 (`trace/README.md`).
 - **Last edits.** The last edits of §2 (09:05:55Z and 09:09:41Z) are described in §I.0. They came after the run's final 133-program replay at 08:55:37Z. Neither edit changes a program.
+
+## Appendix A (revision 1). The routine gaps of steps (A)–(C), written out
+
+*[Added in revision 1, after the review of the issue. Written by a further review agent (Claude; not the solver, and not the review or audit agents of §I.6, items 2–3; see item 6). Part II is unchanged. This appendix writes out the argument that Part II §§2–3 gives in condensed form, one lemma per item of the review. Each lemma names the passage of the run that it expands. Four short passages of the run's write-up are quoted verbatim, as block quotes, each with its source and the setting for which the run wrote it; everything else is the review agent's text. A separate audit agent checked it afterwards (§I.6, item 7). The results it takes as given, and its programs, are listed in §R.]*
+
+**Where each item of the review is answered.**
+
+| Item | Content | Here |
+|---|---|---|
+| 1a | the order of C₂, K₀, ε, the group multiplier C₀ and the large-B threshold | A1 |
+| 1b | every large superradiant level has λ ≥ εB², also in the first group, where ℓ ≪ B is possible | A2 |
+| 1c | the arm estimates up to \|k\| = T, with constants independent of m | A3, A5, A8 |
+| 2a | the closed-sector error E∗ and its propagation, including the double root | B1–B4; B5 for the extended kernel |
+| 2b | real bounds near ω = 0, uniform in the compression dimension n | C1 |
+| 2c | convergence of the Rayleigh–Ritz eigenprojections; the limit that gives (R54) | C2 |
+| 2d | the regularity needed for the uniqueness argument with (R56) | C3 |
+
+**Outcome.** No step failed. Two steps come out slightly stronger than Part II states.
+- At the double root, the propagated error in value and log derivative is O((1+L)²E∗), with L = \|log\|D\|\| (Lemma B3). Part II's (1+L)³ therefore holds a fortiori. In the Wronskian the error is O((1+L)³(E∗ + δ₀)) (Lemma B4).
+- For an arm source, all four combinations of source and observation are obtained directly (Lemma A5). The symmetry of the scalar kernel, which Part II uses at this point, is not needed there. It is used only for derivatives in the second argument (Lemma A8).
+
+The appendix relies on statements of Part II that it does not re-prove, and on standard results; they are listed in §R at the end, with the checks.
+
+### A0. Conventions
+
+*[added in revision 1, after the review of the issue: written by a review agent]*
+
+- Part II's units M = a = 1, x = r − 1, y = log x. In A1–A9, Part II's reflection makes $\alpha>0$. Then $k=k_b=\alpha e^y+2\alpha+de^{-y}$, $d=2\alpha-m$, $d_0=\lambda-1/4$, and $\mathfrak C:=d_0^2+4\alpha(m-\alpha)$ is the constant that Part II §2 calls $C$.
+- $C$ and $c$ denote positive constants that depend only on the constants already fixed at that point of the list in A1. They never depend on $m$, $j$, $\alpha$, $\ell$, $\lambda$ or $B$. They may change from line to line.
+- Symbols renamed to avoid the clashes named by the audit. $\mathrm{Wr}(f,g)=f\,\partial_yg-g\,\partial_yf$ is the Wronskian. Part II's $W$ of §2 is $w_{\ast}(z)$. Part II's $q$ and $b$ of the collar paragraph are the centre $\tilde y$ and half-width $\tilde b$. Part II's $q=B^{-2}\sqrt{|k_b(z)|}$ is $q_z$. The ratio $b/h$ of the arm symmetrizer is $\vartheta$.
+- Labels. For the $k$-th real eigenvalue, in increasing order, of $A(\alpha)$ or of a compression of $A(\alpha)$, the label is $\ell=\max(|m|,1)+k-1$. This is the label of the $k$-th eigenvalue $(\ell+1/2)^2$ of $A_0$. Put $N=1+\ell+\alpha$ and $m_+=\max(m,0)$.
+- Groups (Part II §1). $I_j=[j/2,(j+1)/2]$, $H=2+|m|+|j|$, $B_0$ is the least power of two $\ge C_0H$, and $B=2^qB_0$. The group of scale $B$ consists of the levels inside the circle of radius $r_B\in[B^2,2B^2]$ and, for $B>B_0$, outside the circle of radius $r_{B/2}$. Further $T=C_2B^2$, and $a_0,b_0,w$ are as in Part II §2.
+- Core and arms. The sections $l_{\ast}<r_{\ast}$ are the two points where $|k|=K_0B$ (A1 shows there are exactly two). The arms are $y\le l_{\ast}$ and $y\ge r_{\ast}$; the core is $[l_{\ast},r_{\ast}]$. On the core $w_{\ast}(y)=1+\min(|y|,\,y-l_{\ast},\,r_{\ast}-y)$. $A_L,A_R$ are the normalized end amplitudes (limits of $|\psi|$ on the arms) and $A=A_L+A_R$.
+- Case I means $\lambda\ge\varepsilon B^2$, and Case II means $\lambda<\varepsilon B^2$.
+
+### A1. Group facts and the order of the constants (item 1a)
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.54–56 (Part II §1, the groups), l.66–79 and l.89 (Part II §2: T, a₀, b₀, ε, K₀, C₂), l.112 and l.119]*
+
+**Group facts.** Fix $m$, $j$, a group of scale $B$, $\alpha\in I_j$ with $\alpha>0$, and a level $\lambda$ of the group with label $\ell$.
+
+- (G1) $1+|m|+\alpha\le H\le B/C_0$, and $|d|\le2\alpha+|m|\le2B/C_0$.
+- (G2) $\lambda<2B^2$. For $B>B_0$, $\lambda>B^2/4$. Negative levels belong to the first group.
+- (G3) $B/(4C_0)\le N\le4B$.
+- (G4) $\lambda\ge(\ell+1/2)^2-2\alpha-2m_+\alpha$ and $\lambda\ge5/4-4\alpha$. Both bounds hold for every eigenvalue of every compression of $A(\alpha)$ to a subspace of the form domain, with $\ell$ its label.
+
+*Proof.* (G1): $\alpha\in I_j$ gives $(|j|-1)/2\le\alpha\le(|j|+1)/2$. This also holds after the reflection of Part II §2, which maps $I_j$ to $I_{-j-1}$. Also $B\ge B_0\ge C_0H$.
+
+(G2): This is the construction of Part II §1. There the circles have distance at least $cB$ from the spectrum, no level crosses them on $I_j$, and the negative spectrum has modulus at most $CH^2<B_0^2$ for $C_0$ large.
+
+(G4): $A(\alpha)-A_0=\alpha^2\sin^2\theta+2s\alpha\cos\theta-2m\alpha\ge-2\alpha-2m_+\alpha$. Min–max relative to $A_0$ gives the first bound. On a subspace, the $k$-th compressed eigenvalue is at least the $k$-th eigenvalue of $A(\alpha)$, by min–max. For the second bound: the multiplication part of the shifted angular form is $(m+s\cos\theta-\alpha\sin^2\theta)^2/\sin^2\theta+4s\alpha\cos\theta+5/4\ge5/4-4\alpha$ (Part II §1; check A.2), and the derivative part is nonnegative.
+
+(G3): Upper bound. $(\ell+1/2)^2\le\lambda+2(1+|m|)\alpha<2B^2+2H^2\le3B^2$, so $N\le1+\sqrt3B+B/C_0\le4B$. Lower bound in the first group: $\ell\ge\max(|m|,1)$ and $\alpha\ge(|j|-1)/2$ give $N\ge H/2>B_0/(4C_0)$. Lower bound in later groups: upper min–max gives $\lambda\le(\ell+1/2)^2+\alpha^2+2\alpha+2|m|\alpha\le(\ell+1/2)^2+2H^2$. Hence $(\ell+1/2)^2\ge B^2/4-2B^2/C_0^2\ge B^2/8$ and $N\ge B/3$. ∎
+
+**Lemma A1 (order of the constants).** The constants of Part II §2 can be fixed in the following order. Each depends only on those before it.
+
+1. $C_0\ge8$ is the multiplier of Part II §1. It is absolute (§1 allows any sufficiently large multiple). It is used in (G1)–(G4).
+2. $\varepsilon:=10^{-4}C_0^{-2}$. It is used in A2 and in Case I below.
+3. $K_0:=100$. It is absolute; it depends neither on $\varepsilon$ nor on $C_0$. It is used in (K1)–(K3) below.
+4. $C_2\ge3K_0$. It is used in (C1)–(C2) below. It may be enlarged later, for the end construction (R5) of Part II §4 ("by increasing $C_2$"), or so that a given compact set $Y$ of radii lies in $[a_0,b_0]$. This changes nothing in A2–A5, because no inequality there involves $C_2$; in A6–A8 it changes only the final constants. For $Y$, note $a_0\le-\log(C_0C_2/2)$ and $b_0\ge\log(C_0C_2)$, by (G1).
+5. The collar: $|y-y_0|\le\log(5/4)$ about the zero $y_0$ of $k$ (when $d<0$), with the subintervals $I_\pm=y_0\pm[0.05,0.2]$ and $\gamma=(\varepsilon/2)^{1/2}B$. The numbers are absolute.
+6. $B_{\ast}\ge10^5C_0$. This gives $\varepsilon B^2\ge10^6$, which Case I below uses, and it covers the explicit conditions $B\ge240C_0$ of A2(b) and $\alpha\ge32$ of A2(c). It is also so large that $\gamma\tilde b\ge1$, $1/B\le\tilde b/2$, and the absorption conditions of A4(vii) and A5 hold for $B\ge B_{\ast}$. Those conditions involve only constants that depend on $C_0,\varepsilon,K_0$, so $B_{\ast}$ does not depend on $C_2$.
+7. The constant of (R3). It depends on all of the above, including $C_2$ and the finitely many cases $B<B_{\ast}$ of A7.
+
+No item uses a constant that is fixed after it.
+
+*Consequences used below.* Let $B\ge B_{\ast}$.
+
+- (Case I) If $\lambda\ge\varepsilon B^2$, then $0<d_0<2B^2$ and $\varepsilon^2B^4/4\le\mathfrak C\le9B^4$. Indeed $|4\alpha(m-\alpha)|\le4\alpha(\alpha+|m|)\le8B^2/C_0^2=8\cdot10^4\,\varepsilon B^2$ by (G1). With $x=\varepsilon B^2\ge10^6$, $\mathfrak C\ge(x-1/4)^2-8\cdot10^4x\ge x^2/4$. The upper bound follows from $d_0<2B^2$.
+- (K1) $|k(y)|\le(B/C_0)(e^y+2+2e^{-y})<K_0B$ for $|y|\le2$. So $[-2,2]$ lies in the core.
+- (K2) If $d>0$, then $k_0=\min k=2\alpha+2\sqrt{\alpha d}<B<K_0B$. Thus, for $d>0$, the convex function $k$ takes the value $K_0B$ exactly once on each side of its minimum and never takes $-K_0B$; for $d<0$, the increasing function $k$ takes each value $\pm K_0B$ exactly once. In both cases there are exactly two sections. On each arm $|k|$ is monotone and tends to $\infty$.
+- (K3) In Case I, on the arms, $|\vartheta|=\sqrt{\mathfrak C}/(2k^2-d_0)\le3B^2/(2K_0^2B^2-2B^2)\le3/K_0^2\le1/2$. Since $\vartheta$ is a monotone function of $k^2$ on each arm and tends to zero at the end, its total variation on each arm is at most $3/K_0^2$.
+- (C1) $|k(a_0)|\ge T-2\alpha-\alpha|d|/T>K_0B$ and $k(b_0)\ge T>K_0B$, so $a_0\le l_{\ast}$ and $r_{\ast}\le b_0$.
+- (C2) $|k|\le2T$ on $[a_0,b_0]$, and $w_{\ast}\le w$ on the core.
+
+### A2. Superradiant levels and small levels at large scale (item 1b)
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.47–52 (Part II §1, the shifted angular potential) and l.112 (Part II §2, "For λ < εB² at large scale…")]*
+
+**Lemma A2.**
+- (a) Let $m\ge24$ and $0<\alpha<m/2$ (superradiance, $d<0$). Then every eigenvalue of $A(\alpha)$, and every eigenvalue of every compression of $A(\alpha)$, is at least $m^2/8$.
+- (b) Let $B\ge B_{\ast}$. Then every superradiant level of a group of scale $B$ has $\lambda\ge\varepsilon B^2$. This includes first-group levels with $\ell\ll B$: there $\ell\ge m>B/(10C_0)$, and $\lambda\ge m^2/8>B^2/(800C_0^2)\ge\varepsilon B^2$. It is the parameter $m$, not $\ell$, that controls $\lambda$.
+- (c) Let $B\ge B_{\ast}$ and $\lambda<\varepsilon B^2$. Then the level belongs to the first group, $d>0$, and $\alpha\ge B/(33C_0)$ (so $\alpha>3000$). Moreover $k_0\ge2\alpha$, $|d_0|\le k_0^2/32$ and $|\mathfrak C|\le k_0^4/256$.
+
+*Proof.* (a) For $0<\alpha<m/2$ and $0<\theta<\pi$ we have $m+s\cos\theta-\alpha\sin^2\theta\ge m/2-1\ge0$. Hence $(m+s\cos\theta-\alpha\sin^2\theta)^2/\sin^2\theta\ge(m/2-1)^2$, and $4s\alpha\cos\theta\ge-4\alpha>-2m$. So the multiplication part of the angular form is at least
+```math
+\Big(\frac m2-1\Big)^2-2m+\frac54=\frac{m^2}8+\frac{m^2-24m+18}8\ \ge\ \frac{m^2}{8}\qquad(m\ge24),
+```
+since the roots of $m^2-24m+18$ are $12\pm\sqrt{126}\approx0.78,\ 23.22$. The derivative part is nonnegative. So every Rayleigh quotient, on any subspace, is at least $m^2/8$.
+
+(b) First group. $\alpha\in I_j$ and $\alpha<m/2$ give $|j|\le2\alpha+1<m+1$. So $H<3+2m\le5m$, and $B=B_0<2C_0H<10C_0m$. As $B\ge240C_0$, this gives $m>24$, and (a) applies. Later groups: $\lambda>B^2/4$ by (G2).
+
+(c) By (G2) the level is in the first group. By (b) it is not superradiant, and $\alpha d\ne0$, so $d>0$, that is $m<2\alpha$ and $m_+<2\alpha$. Suppose $\alpha<B/(33C_0)$. By (G3), $\ell+1/2=N-\alpha-1/2\ge B/(4C_0)-B/(33C_0)-1/2\ge0.2B/C_0$. Then (G4) gives
+```math
+\lambda\ \ge\ (\ell+\tfrac12)^2-2\alpha-4\alpha^2\ \ge\ 0.04\,B^2/C_0^2-4B^2/(1089\,C_0^2)-2B/(33C_0)\ \ge\ 0.03\,B^2/C_0^2\ >\ \varepsilon B^2 ,
+```
+a contradiction. So $\alpha\ge B/(33C_0)\ge10^5/33$.
+
+Now $k_0=2\alpha+2\sqrt{\alpha d}\ge2\alpha$, and $-4\alpha<d_0<\varepsilon B^2$ by (G4). Thus $|d_0|\le\max(\varepsilon B^2,4\alpha)$. Here $\varepsilon B^2\le10^{-4}(33\alpha)^2<\alpha^2/8\le k_0^2/32$, and $4\alpha\le\alpha^2/8\le k_0^2/32$ because $\alpha\ge32$. Next, $|4\alpha(m-\alpha)|\le k_0^2$: if $m\le\alpha$ it equals $4\alpha(\alpha-m)\le4\alpha(\alpha+d)\le k_0^2$, and if $\alpha<m<2\alpha$ it is at most $4\alpha^2$. Hence $|\mathfrak C|\le k_0^4/1024+k_0^2\le k_0^4/256$, because $k_0\ge2\alpha>19$. ∎
+
+Part II proves the angular lower bound of this case through $\lambda\ge\ell^2/8$ for $\ell\ge16$, which the review and the audit re-derived (§I.6). The route above uses (G4) instead and does not need that bound.
+
+### A3. The arms (item 1c)
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.89, l.91 and l.93–98 (Part II §2: the arm system, the amplitudes and the flux signs)]*
+
+**Lemma A3.** Assume Case I and $B\ge B_{\ast}$. On each arm, with $v$ and $\psi=|k|^{-1/2}(u,v/\sqrt{\mathfrak C})^t$ as in Part II §2, $h=k-d_0/(2k)$, $b=\sqrt{\mathfrak C}/(2k)$ and $\vartheta=b/h$:
+
+- (a) The system is
+```math
+\psi'=-is\begin{pmatrix}h&b\\-b&-h\end{pmatrix}\psi+\big(0,\ 2is\,\mathrm{sgn}(k)|k|^{1/2}g/\sqrt{\mathfrak C}\big)^t .
+```
+- (b) If $\psi$ is homogeneous on an arm interval with end points $y_1,y_2$ (possibly infinite), then $|\psi(y_1)|^2\le3e\,|\psi(y_2)|^2$. **The constant $3e$ does not depend on the length of the arm, nor on $m,\alpha,\ell,B$.**
+- (c) If the solution is homogeneous on the whole arm and radiating at its end, then $|\psi|$ has a limit $A_e$ there. On the arm $4J/\mathfrak C=\mathrm{sgn}(k)\,(|\psi_2|^2-|\psi_1|^2)$, and $4J_R/\mathfrak C=sA_R^2$, $4J_L/\mathfrak C=-s\,\mathrm{sgn}(d)A_L^2$.
+- (d) At a section, $|u|\le(K_0B)^{1/2}|\psi|$, $|u'|\le CB^{3/2}|\psi|$, and $\sqrt E\le CB^{3/2}|\psi|$, where $E=|u'|^2+(k^2-\lambda)|u|^2$.
+- (e) At a unit impulse at $z$ on the arm, $\psi$ jumps by $\big(0,\ 2is\,\mathrm{sgn}(k(z))|k(z)|^{1/2}/\sqrt{\mathfrak C}\big)^t$, of norm at most $(4/\varepsilon)\,q_z$, where $q_z:=B^{-2}|k(z)|^{1/2}$.
+
+*Proof.* (a) Direct differentiation; check A.3 verifies both rows of (120), with the forcing.
+
+(b) Let $H$ be the real matrix in (a), and $P$ the real symmetric matrix with diagonal entries $1$ and off-diagonal entries $\vartheta$. Then $PH=H^tP$ (check A.3). Hence for homogeneous $\psi$, $(\psi^{\ast}P\psi)'=2\vartheta'\,\mathrm{Re}(\bar\psi_1\psi_2)$. Since $|\vartheta|\le1/2$ (A1 (K3)), $(1-|\vartheta|)|\psi|^2\le\psi^{\ast}P\psi\le(1+|\vartheta|)|\psi|^2$, and so $|(\psi^{\ast}P\psi)'|\le2|\vartheta'|\,\psi^{\ast}P\psi$. The total variation of $\vartheta$ on the arm is at most $1/2$. Grönwall gives $|\psi(y_1)|^2\le\frac{3/2}{1/2}e^{2\cdot1/2}|\psi(y_2)|^2=3e|\psi(y_2)|^2$.
+
+(c) $\psi^{\ast}P\psi$ has an integrable logarithmic derivative, so it has a limit at the end; since $\vartheta\to0$, so does $|\psi|^2$. The identity $4kJ=|v|^2-\mathfrak C|u|^2$ (Part II (121); check A.3) equals $|k|\mathfrak C(|\psi_2|^2-|\psi_1|^2)$. The flux signs are those of Part II §2 (display before "To see the signs"); the audit re-derived them, also numerically (§I.6, item 3).
+
+(d) $|u|=|k|^{1/2}|\psi_1|$ and $|v|=|k|^{1/2}\sqrt{\mathfrak C}|\psi_2|\le3B^2(K_0B)^{1/2}|\psi|$. Also $2isku'=v-(d_0-2k^2-isk')u$. At a section $|k|=K_0B$, $|d_0|\le2B^2$, and $|k'|\le(K_0+6)B$, because $(k')^2=(k-2\alpha)^2-4\alpha d$ (check A.3). Hence $|u'|\le(5B^2+2K_0^2B^2+(K_0+6)B)(K_0B)^{1/2}|\psi|/(2K_0B)$, and $\sqrt E\le|u'|+|k||u|$.
+
+(e) $u$ is continuous and $u'$ jumps by one, so $v$ jumps by $2isk(z)$. Use $\sqrt{\mathfrak C}\ge\varepsilon B^2/2$. ∎
+
+### A4. A unit impulse in the core
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.100, l.102 and l.104–108 (Part II §2, from "For a unit impulse in the core…" to "…an arm observation costs only…")]*
+
+**Lemma A4.** Assume Case I and $B\ge B_{\ast}$. Let $z\in[l_{\ast},r_{\ast}]$, and let $u=K(\cdot,z)$ be the scalar radiating solution with unit derivative jump at $z$ (it exists by A8(a)). Then $A\le CB^{-1/2}w_{\ast}(z)$. Moreover $|u(y)|\le CBw_{\ast}(y)w_{\ast}(z)$ on the core, and $|u(y)|\le C(|k(y)|/B)^{1/2}w_{\ast}(z)$ on the arms.
+
+*Proof.* (i) *Section data.* The solution is homogeneous on each arm. By A3(b)–(d), $|\psi(y_e)|\le(3e)^{1/2}A_e$, so $\sqrt{E(y_e)}\le CB^{3/2}A$ and $|u(y_e)|\le CB^{1/2}A$.
+
+(ii) *Allowed parts.* For (R2) one has (check A.4)
+```math
+E'=(k^2)'|u|^2+4sk'\,\mathrm{Im}(\bar u'u)+2\,\mathrm{Re}(\bar u'g).
+```
+Consider the part of the core between a section and the nearest turning point. If $k^2>\lambda$ on the whole core, which is possible only for $d>0$, go instead to the minimum of $k$. On this part $|k|$ decreases inward and $k^2>\lambda$. Write $\tau$ for arclength in the inward direction. Since $4|k'||u'||u|\le2|k'|(k^2-\lambda)^{-1/2}E$, we get $d\sqrt E/d\tau\le|k'|(k^2-\lambda)^{-1/2}\sqrt E+|g|$. The integrating factor is $\exp\int|k'|(k^2-\lambda)^{-1/2}d\tau=\exp\operatorname{arcosh}(K_0B/\sqrt\lambda)\le2K_0/\sqrt\varepsilon$. The impulse changes $\sqrt E$ by at most one. Hence $\sqrt E\le D_1:=C_1(B^{3/2}A+1)$ on all allowed parts of the core, with $C_1=C_1(C_0,\varepsilon,K_0)\ge1$.
+
+(iii) *Forbidden part.* The set $\lbrace k^2<\lambda\rbrace$ meets the core in at most one interval $[p_1,p_2]$, because $k$ is convex and positive for $d>0$ and increasing for $d<0$. Its end points are turning points, where $|u'|\le\sqrt E\le D_1$. Let $f=|u|$; regularize by $(|u|^2+\eta^2)^{1/2}$ and let $\eta\to0$. Then $f''\ge\mathrm{Re}(\bar uu'')/|u|=(\lambda-k^2)f+\mathrm{Re}(\bar ug)/|u|\ge(\lambda-k^2)f-\delta_z$, since $\mathrm{Re}(\bar u\cdot2isk'u)=0$. So on $[p_1,p_2]$, $f'$ is nondecreasing except for a drop of at most one at $z$, and $|f'|\le D_1+1\le2D_1$ there. On the allowed parts $|f'|\le|u'|\le D_1$. Thus $|f'|\le2D_1$ on the whole core.
+
+(iv) *Anchors.* At the sections, $f(y_e)\le CD_1$ by (i). At $0$, put $a=\alpha/B$, $d'=d/B$, $\Lambda=\lambda/B^2$. By (G1) and Case I, $(a,d',\Lambda)$ lies in the compact set $Q=[0,1]\times[-2,2]\times[\varepsilon,2]$. The function $F(y)=(ae^y+2a+d'e^{-y})^2-\Lambda$ does not vanish identically on $[-1,1]$ for any point of $Q$. Otherwise $ae^y+2a+d'e^{-y}$ would be a nonzero constant, which forces $a=d'=0$, and then the constant is $2a=0$. So $\sup_{[-1,1]}|F|$, which is continuous on $Q$, is at least some $c_1(\varepsilon)>0$, and $|\partial_yF|$ is bounded on $[-1,1]\times Q$. Hence there is an interval $J_0\subset[-1,1]$ of length $\ell_1(\varepsilon)>0$ on which $|k^2-\lambda|\ge c_1B^2/2$, with a fixed sign. By (K1), $J_0$ lies in the core.
+- If $k^2-\lambda\ge c_1B^2/2$ on $J_0$, then $(k^2-\lambda)f^2\le E\le D_1^2$ gives $f\le CD_1/B$ there.
+- If $\lambda-k^2\ge c_1B^2/2$ on $J_0=[j_1,j_2]$, then integrating the inequality of (iii) gives $(c_1B^2/2)\int_{J_0}f\le f'(j_2)-f'(j_1)+1\le5D_1$, so $\min_{J_0}f\le CD_1/B^2$.
+
+In both cases the slope bound gives $f(0)\le CD_1$.
+
+(v) *Values and slopes.* Start from the nearest of $l_{\ast},0,r_{\ast}$. This gives $f(y)\le CD_1+2D_1\min(|y|,y-l_{\ast},r_{\ast}-y)\le CD_1w_{\ast}(y)$. On the core $|V|\le k^2+\lambda+2|k'|\le CB^2$, and $w_{\ast}$ changes by at most a factor two over length $1/B$. Integrated Taylor on a core segment of length $1/B$, crossing the unit derivative jump at most once, gives $|u'(y)|\le CBD_1w_{\ast}(y)+1$.
+
+(vi) *The jump of the current.* At a derivative jump $g$ the current jumps by $2k\,\mathrm{Re}(\bar u'_{\rm av}g)-s(d_0-2k^2)\mathrm{Im}(\bar ug)-k'\mathrm{Re}(\bar ug)$, where $u'_{\rm av}$ is the average of the two traces (check A.3). On the core $|k|\le K_0B$, $|k'|\le CB$ and $|d_0|\le2B^2$. With (v) and $\mathfrak C\ge\varepsilon^2B^4/4$ this gives
+```math
+|\Delta J|/\mathfrak C\le C\big(B^{-2}D_1w_{\ast}(z)+B^{-3}\big).
+```
+
+(vii) *Closing the estimate.* $J$ is constant on each side of $z$. Its values are the end currents $J_L$ (left of $z$) and $J_R$, so $\Delta J=J_R-J_L$. Use the signs of A3(c).
+- *Opposite signs* ($d>0$): $4\Delta J/\mathfrak C=s(A_R^2+A_L^2)$, so $A^2\le2(A_L^2+A_R^2)=8|\Delta J|/\mathfrak C$.
+- *Equal signs* ($d<0$): $4\Delta J/\mathfrak C=s(A_R^2-A_L^2)$, which controls only the difference. Here $k$ has a zero $y_0$, and $k(y_0+v)=k'(y_0)\sinh v+2\alpha(1-\cosh v)$ with $0<k'(y_0)=(4\alpha(m-\alpha))^{1/2}\le m$ (check A.4). For $|v|\le\log(5/4)$ this gives $|k|\le m(|\sinh v|+\cosh v-1)\le m/4$.
+  - If $m\ge24$, then $\lambda\ge m^2/8\ge2k^2$ by A2(a).
+  - If $m<24$, the level is not in the first group (proof of A2(b)), so $\lambda>B^2/4>72>2k^2$.
+  
+  Either way $\lambda-k^2\ge\lambda/2\ge\gamma^2:=\varepsilon B^2/2$ on the collar, which lies in the core by (K1)–(K2). The disjoint intervals $I_\pm=y_0\pm[0.05,0.2]$ have half-width $\tilde b=0.075$ and centres $\tilde y_\pm=y_0\pm0.125$. At least one of them, call it $I$, does not contain $z$. On $I$, $f''\ge\gamma^2f$, and $|f'|\le2D_1$ at both end points. The comparison function
+  ```math
+  h(y)=\frac{2D_1\cosh(\gamma(y-\tilde y))}{\gamma\sinh(\gamma\tilde b)}
+  ```
+  satisfies $h''=\gamma^2h$ and $h'=\pm2D_1$ at $\tilde y\pm\tilde b$. Put $\varphi=f-h$. Then $\int_I\varphi''\varphi_+\ge\gamma^2\int_I\varphi_+^2$. After integration by parts the boundary terms are nonpositive, so $\varphi_+=0$ and $f\le h$ on $I$. On the middle half of $I$, $h\le D_1/(\gamma\sinh(\gamma\tilde b/2))\le4D_1e^{-\gamma\tilde b/2}/\gamma$ (as $\gamma\tilde b\ge1$). Taylor's formula on length $1/B\le\tilde b/2$ gives $|u'(\tilde y)|\le CD_1e^{-\gamma\tilde b/2}$. On the collar $|k|,|k'|,|k''|\le2B$ and $|d_0|+2k^2\le3B^2$. Inserting the two bounds in all terms of $J$ gives $|J(\tilde y)|\le CBD_1^2e^{-\gamma\tilde b}$, that is $|J(\tilde y)|/\mathfrak C\le CB^{-3}D_1^2e^{-\gamma\tilde b}$.
+
+  Since $I$ lies on one side of $z$, $J(\tilde y)$ is the current on that side. It is **the end current at the end beyond $\tilde y$, away from the impulse**; this is the wording the audit corrected (§I.0). That end amplitude squared is $4|J(\tilde y)|/\mathfrak C$, and the other one is at most $4(|J(\tilde y)|+|\Delta J|)/\mathfrak C$.
+
+In both cases
+```math
+A^2\ \le\ C\big(B^{-2}D_1w_{\ast}(z)+B^{-3}\big)+CB^{-3}D_1^2e^{-\gamma\tilde b}.
+```
+Insert $D_1=C_1(B^{3/2}A+1)$, so that $B^{-3}D_1^2\le2C_1^2(A^2+B^{-3})$. Take $B_{\ast}$ so large that $2CC_1^2e^{-\gamma\tilde b}\le1/2$ for $B\ge B_{\ast}$. This gives $A^2\le C(B^{-1/2}w_{\ast}A+B^{-2}w_{\ast}+B^{-3})$. Young's inequality on the first term gives $A\le CB^{-1/2}w_{\ast}(z)$, and then $D_1\le CBw_{\ast}(z)$. Now (v) gives the core bound. On an arm, A3(b) gives $|u(y)|=|k(y)|^{1/2}|\psi_1(y)|\le(3e)^{1/2}|k(y)|^{1/2}A_e$. ∎
+
+### A5. A unit impulse on an arm (item 1c)
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.110 (Part II §2, "For a unit arm source set q=…"), with the run's own version quoted from sharper_estimates.md l.600]*
+
+The run wrote this step out once, for its sharper bound (400). That bound is not included and not claimed; $\mathfrak C$ there is the constant $\mathfrak C$ here, and $q$ is $q_z$. Verbatim (sharper_estimates.md, line 600, in §43.1):
+
+> Now place the impulse at $z$ on either arm. In $\psi$ its jump has norm $2\sqrt{|k(z)|}/\sqrt{\mathfrak C}\lesssim q$, where $q=B^{-2}\sqrt{|k(z)|}$. At either section the difference from the pure end wave of the same end amplitude is $O(q)$ in $\psi$ by the arm symmetrizer. Its normalized quadratic flux changes by $O((A+q)q)$. The core is homogeneous, with energy and slope scale $D_1=CB^{3/2}(A+q)$ from the two sections. For opposite flux signs this gives $A^2\lesssim(A+q)q$ by conservation there. For equal signs, the same forbidden-collar comparison with *zero* source in the core gives the additional $O(e^{-cB}(A+q)^2)$ term. Thus $A\lesssim q$. At every arm observation this yields $|u(y)|\lesssim\sqrt{|k(y)|}\,q$, exactly the two-arm bound in (400). Core observations follow by radial symmetry of the ordered scalar Green kernel. Approximation from either side and continuity allow a source or observation on a natural section.
+
+**Lemma A5.** Assume Case I and $B\ge B_{\ast}$, and let $z$ lie on an arm. Then $A\le Cq_z$. Moreover
+```math
+|u(y)|\le CB^{-2}|k(y)k(z)|^{1/2}\ \ (y\ \text{on an arm}),\qquad |u(y)|\le C(|k(z)|/B)^{1/2}w_{\ast}(y)\ \ (y\ \text{in the core}).
+```
+
+*Proof.* Let $z>r_{\ast}$; the left arm is symmetric. Let $\Psi$ be the homogeneous solution that equals $u$ on $(z,\infty)$. It radiates at the right end with amplitude $A_R$, and $|\Psi|\le(3e)^{1/2}A_R$ on $[r_{\ast},\infty)$ by A3(b). On $[r_{\ast},z)$, $u-\Psi$ is homogeneous with jump $-\Delta\psi$ at $z$. So by A3(b),(e), $|\psi-\Psi|\le(3e)^{1/2}(4/\varepsilon)q_z$ there.
+
+The current of $u$ on $(-\infty,z)$ is $J_L$, and the current of $\Psi$ is $J_R$. At $r_{\ast}$, where $k>0$, A3(c) gives $4J_L/\mathfrak C=|\psi_2|^2-|\psi_1|^2$ and $4J_R/\mathfrak C=|\Psi_2|^2-|\Psi_1|^2$. Hence $4|J_L-J_R|/\mathfrak C\le2|\psi-\Psi|(|\psi|+|\Psi|)\le Cq_z(A+q_z)$.
+- If $d>0$: $4(J_L-J_R)/\mathfrak C=-s(A_L^2+A_R^2)$, so $A_L^2+A_R^2\le Cq_z(A+q_z)$.
+- If $d<0$: the core is source-free, and its section data satisfy $|\psi(r_{\ast})|\le C(A+q_z)$ and $|\psi(l_{\ast})|\le CA$. So A4(ii)–(v) hold with $D_1'=CB^{3/2}(A+q_z)$ and no impulse term. A4(vii), with either collar subinterval, gives $A_L^2=4|J_L|/\mathfrak C\le CB^{-3}D_1'^2e^{-\gamma\tilde b}=C(A+q_z)^2e^{-\gamma\tilde b}$. Also $A_R^2=4|J_R|/\mathfrak C\le A_L^2+Cq_z(A+q_z)$.
+
+In both cases $A^2\le C[q_z(A+q_z)+e^{-\gamma\tilde b}(A+q_z)^2]$, and for $B\ge B_{\ast}$ this gives $A\le Cq_z$.
+
+*Observations.* On the left arm $|\psi|\le(3e)^{1/2}A_L$. On $[r_{\ast},z]$, $|\psi|\le|\Psi|+Cq_z$. Beyond $z$, $\psi=\Psi$. So $|\psi|\le Cq_z$ on both arms, and $|u(y)|=|k(y)|^{1/2}|\psi_1(y)|\le Cq_z|k(y)|^{1/2}$. In the core, A4(iv)–(v) with $D_1'$ give $|u(y)|\le CD_1'w_{\ast}(y)\le CB^{3/2}q_zw_{\ast}(y)=C(|k(z)|/B)^{1/2}w_{\ast}(y)$. A source or an observation exactly on a section follows by continuity. ∎
+
+Part II and the quoted passage obtain core observations "by radial symmetry". The direct argument above does not need it.
+
+### A6. The small-level case λ < εB²
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.112–117 (Part II §2, last paragraph before "At bounded B") and (448) of sharper §50.1, which Part II reproduces]*
+
+**Lemma A6.** Let $B\ge B_{\ast}$ and $\lambda<\varepsilon B^2$. Then on $[a_0,b_0]^2$, $|K|\le C(C_0,C_2)$ and $T^{-1}|\partial_yK|\le C(C_0,C_2)$.
+
+*Proof.* By A2(c), the hypotheses of (448) hold with room: $d>0$, $k_0\ge1$, $|d_0|\le k_0^2/8$, $|\mathfrak C|\le k_0^4/256$. (448) gives $|K|\le37\sqrt{k(y)k(z)}/k_0^2$ and $|\partial_yK|\le60\,k(y)\sqrt{k(y)k(z)}/k_0^2$. On $[a_0,b_0]$, $0<k\le2T$ by A1 (C2), and $k_0\ge2\alpha\ge2B/(33C_0)$. Hence $|K|\le74T/k_0^2\le74C_2(33C_0)^2/4$ and $T^{-1}|\partial_yK|\le240T/k_0^2\le C$. ∎
+
+### A7. Bounded scale
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.119 (Part II §2, "At bounded B, real nonthreshold mode stability…") and l.160 (Part II §3, "For the extended real kernel…")]*
+
+**Lemma A7.** For $B<B_{\ast}$, (R3) holds with a constant that depends on $C_0$, $C_2$ and $B_{\ast}$.
+
+*Proof.* Since $B\ge C_0H$, the condition $B<B_{\ast}$ leaves finitely many $(m,j)$ and finitely many dyadic $B$. Every group is finite-dimensional. Fix one, and $s$. At real $\alpha$ the group matrix is Hermitian, and by A8(b) it suffices to bound the scalar kernels $K(y,y';\alpha,\lambda_k(\alpha))$ at its eigenvalues. The ordered eigenvalues are Lipschitz in $\alpha$ by Weyl's inequality.
+
+The parameter set is not compact, because $[a_0,b_0]$ grows as $d\to0$ or $\alpha\to0$ (the audit's remark, §I.0). The thresholds are handled separately.
+- For $|\alpha-\zeta|\le\delta_1$, with $\zeta\in\lbrace0,m/2\rbrace$, Lemma B5 gives the bound $Cw(y)w(y')$ for each of the finitely many level branches, each with its own index $\mu$.
+- On the rest of $\bar I_j$, $|\alpha|$ and $|d|$ are bounded below. So $[a_0,b_0]$ stays in a fixed compact interval, and the pairs $(\alpha,\lambda_k(\alpha))$ stay in a compact set $\Lambda$ of real parameters with $\alpha\notin\lbrace0,m/2\rbrace$. The two radiating end columns depend continuously on $(\alpha,\lambda)\in\Lambda$, by (R5) and finite-interval ODE dependence. Their Wronskian does not vanish: a zero would give a nontrivial outgoing solution of the homogeneous radial equation at a real frequency $\alpha\ne0$, $\alpha\ne m/2$ (the extremal superradiant threshold $m\omega_+$ in these units) with a real radial parameter. Teixeira da Costa's Theorem 4.1 excludes this for every real value of the parameter (their Definition 2.1, items 4–5, and their remark after Theorem 4.2). Part II §3 identifies that parameter as $A_s=\lambda-(s+1/2)^2-\alpha^2+2m\alpha$, which is real. So the kernel and its first derivatives are continuous on $\Lambda\times[a_0,b_0]^2$, hence bounded, and $w\ge1$. ∎
+
+### A8. Assembly of (R3); derivatives; independence of m
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.110 (last two sentences) and l.119 (Part II §2)]*
+
+**Lemma A8.**
+- (a) *Existence.* For $B\ge B_{\ast}$ in Case I, a radiating solution without source vanishes. Indeed A4 with $\Delta J=0$ and no impulse gives $A=0$ for opposite signs, and $A^2\le Ce^{-\gamma\tilde b}A^2$ for equal signs. So $\psi\equiv0$ on the arms by A3(b), and $u\equiv0$. Hence the Wronskian of the two radiating columns is nonzero and $K$ exists. In Case II, (448) constructs the unique outgoing solution. For $B<B_{\ast}$, use A7.
+- (b) *Group bound.* At real $\alpha$, $A(\alpha)$ restricted to the group range is Hermitian. With its spectral decomposition $\sum\lambda\,\Pi_\lambda$, the group kernel is $\sum K(\cdot,\cdot;\alpha,\lambda)\Pi_\lambda$, because the radial operators commute with the angular matrix. Its operator norm is therefore the largest scalar value, and the same holds for each derivative entry.
+- (c) *Symmetry.* $K(y,y')=H_L(y_<)H_R(y_>)/\mathrm{Wr}(H_L,H_R)$ is symmetric in $(y,y')$.
+- (d) *Derivatives.* On $[a_0,b_0]$, $|V|\le k^2+\lambda+2|k'|\le CT^2$, since $|k|\le2T$, $|k'|\le3T$ and $\lambda<T$. For $y\in[a_0,b_0]$, take a segment $S\subset[a_0,b_0]$ of length $h=c/T$ with end point $y$. The weight $w$ changes by at most a factor two on $S$. For $u=K(\cdot,y')$, integrated Taylor on $S$, with a derivative jump of size one if $y'\in S$, gives $|u'(y)|\le2\sup_S|u|/h+h\,CT^2\sup_S|u|+1$. So $T^{-1}|\partial_yK|\le C\sup|K|+T^{-1}$. By (c) the same bound holds for $\partial_{y'}$. As a function of $y$, $G=\partial_{y'}K(\cdot,y')$ solves the homogeneous equation off $y'$. It has a value jump $-1$ at $y'$ and a continuous derivative, from the product formula in (c). The same Taylor argument gives $T^{-1}|\partial_yG|\le C(\sup_S|G|+1)$. Hence every entry of (R3) is bounded by $C\sup|K|$ plus lower-order terms.
+- (e) *(R3) and independence of m.* On $[a_0,b_0]^2$ the bounds are as follows.
+  - Core–core: A4 gives $CBw_{\ast}w_{\ast}\le CBww'$.
+  - Arm–core and core–arm: A4 and A5 give $C(|k|/B)^{1/2}w_{\ast}\le C(2C_2B)^{1/2}w\le CBww'$.
+  - Arm–arm: A5 gives $CB^{-2}\cdot2T=2CC_2\le CBww'$.
+  - Case II: A6. $B<B_{\ast}$: A7.
+
+  So (R3) holds in value, and by (d) for all four entries. All constants depend only on $C_0,\varepsilon,K_0,C_2,B_{\ast}$, and none on $m$, $j$, $\alpha$, $\ell$ or $B$. In particular the arm estimates hold up to $|k|=2T$ with the transfer constant $3e$ of A3(b). That constant depends on the total variation of $\vartheta$, not on the length of the arm, which grows like $\log B$.
+
+### A9. A per-level version
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.164 (Part II §3, "On the real line the large-index proof of (R3) applies uniformly to these trial spaces")]*
+
+**Lemma A9.** Let $\lambda$ be the $k$-th eigenvalue of $A(\alpha)$, or of its compression to a subspace $V$ of the form domain ($k\le\dim V$), with label $\ell$ and $N=1+\ell+|\alpha|$. Assume $\lambda\le10N^2$; this holds for physical levels and for the synchronous compressions of C1, see C1(b). Then there are absolute constants $\varepsilon'$ and $N_{\ast}$ such that for $N\ge N_{\ast}$ and any $C_2\ge3K_0$ the scalar kernel $K(\cdot,\cdot;\alpha,\lambda)$ satisfies (R3) with $B$ replaced by $N$ and $T=C_2N^2$, with a constant $C$ that depends only on $C_2$.
+
+*Proof.* Proofs A3–A6 and A8 use the group only through three facts:
+- (P1) $\alpha\le N$, $|m|\le\ell\le N$ and $|d|\le2N$;
+- (P2) $\lambda\le10N^2$ together with the two bounds of (G4);
+- (P3) A2(a).
+
+These facts hold here. Fix $K_0=100$ and $\varepsilon'=1/800$, and let $N_{\ast}\ge10^4$ be so large that the absorption conditions of A4(vii) and A5 hold with $\varepsilon'$ in place of $\varepsilon$ (as for $B_{\ast}$ in A1, item 6). Like $B_{\ast}$, it depends only on these fixed constants.
+- *Case I* ($\lambda\ge\varepsilon'N^2$): $\varepsilon'^2N^4/4\le\mathfrak C\le121N^4$, because $|4\alpha(m-\alpha)|\le8N^2$.
+- *Superradiant levels are in Case I.*
+  - If $\ell\ge2m$, then $\lambda\ge(\ell+1/2)^2-m-m^2\ge3\ell^2/4\ge N^2/3$.
+  - If $\ell<2m$ and $m\ge24$, then $\lambda\ge m^2/8\ge N^2/72$, because $N\le3m$.
+  - If $m<24$, then $\ell>N-13$ and $\lambda\ge(N-13)^2-600\ge N^2/72$.
+- *The collar.* $\lambda-k^2\ge\lambda/2$ as in A4(vii); for $m<24$ use $k^2<36\le\lambda/2$.
+- *Case II* ($\lambda<\varepsilon'N^2$): $d>0$. If $\alpha<N/10$, then $\ell+1/2>0.9N-1/2$ and $\lambda\ge0.7N^2$, a contradiction. So $\alpha\ge N/10\ge1000$, $k_0\ge N/5$, $|d_0|\le\max(\varepsilon'N^2,4\alpha)\le k_0^2/32$ and $|\mathfrak C|\le k_0^4/256$, and A6 applies.
+- *The anchor.* $(\alpha/N,d/N,\lambda/N^2)\in[0,1]\times[-2,2]\times[\varepsilon',10]$.
+- *The arms.* $|k|\le(e^y+2+2e^{-y})N<K_0N$ on $[-2,2]$, $k_0<5N<K_0N$, and $|\vartheta|\le11/(2K_0^2-11)<1/2$.
+
+With these replacements the proofs go through unchanged. ∎
+
+### B0. Step (B): setting for B1–B5
+
+*[added in revision 1, after the review of the issue: written by a review agent; the setting is that of solution.md l.123–128 (Part II §3, first paragraph)]*
+
+**Setting.** By reflection $m\ge0$. Fix $s=\pm1$, a threshold $\zeta\in\lbrace0,m/2\rbrace$, and a level branch $\lambda(z)$ with $|\lambda(z)-\lambda(\zeta)|\le\Lambda_1|z-\zeta|$. Either $z$ ranges over the closed upper half-disk $\lbrace|z-\zeta|\le\delta_1,\ \mathrm{Im}\,z\ge0\rbrace$ and $\lambda$ is a holomorphic scalar branch, or $z$ is real and $\lambda$ is a real Lipschitz function. Put $\mu^2=\lambda(\zeta)-4\zeta^2$ with $\mu\ge0$ or $\mu=i\nu$, $\nu>0$. Further $D=z(2z-m)$, $L=|\log|D||$, $t_R=zx$ and $t_L=(2z-m)/x$, so $\arg t_e\in[0,\pi]$ on the fixed rays $x>0$. Then $|z-\zeta|\le C\sqrt{|D|}$, and $|z-\zeta|\le C|D|$ if $m>0$.
+
+In B1–B5, $C$ depends on $(m,s,\zeta,\Lambda_1,\delta_1)$ and $\mu$. For $\mu>0$ it is uniform for $\mu$ in compact subsets of $(0,\infty)$ in B1–B3, and of $(1/2,\infty)$ in B4(a). This uniformity is what C1 needs.
+
+**End equations.** At end $e$, $\partial_y=e\,t_e\partial_{t_e}$, $k=t+2z+D/t$ and $k'=e(t-D/t)$ (check B.1). So homogeneous (R2) reads $(t\partial_t)^2u+P(t)u=0$, with
+```math
+P(t)=(t+2z+D/t)^2+2ies(t-D/t)-\lambda(z),\qquad P_0(t)=(t+2\zeta)^2+2iest-\lambda(\zeta)=-\mu^2+(4\zeta+2ies)t+t^2 .
+```
+
+### B1. The closed-sector error E∗ (item 2a)
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.130–134 (Part II §3, "On √|D_z| ≤ |t| ≤ 1, inserting the exact potential…")]*
+
+**Lemma B1.** On every ray with $\sqrt{|D|}\le|t|\le1$,
+```math
+P-P_0=\big(2(z-\zeta)+D/t\big)\big(2t+2z+2\zeta+D/t\big)-2iesD/t-\big(\lambda(z)-\lambda(\zeta)\big)
+```
+(check B.1). Hence $|P-P_0|\le C(|z-\zeta|+|D|/|t|)$, and
+```math
+E_{\ast}:=\int_{\sqrt{|D|}}^{1}|P-P_0|\,\frac{dr}{r}\ \le\ C\big(|z-\zeta|(1+L)+\sqrt{|D|}\big)\ \le\ C\sqrt{|D|}\,(1+L),
+```
+using $\int_{\sqrt{|D|}}^1|D|r^{-2}dr=\sqrt{|D|}-|D|$. This is Part II's $E_{\ast}$. In particular $E_{\ast}(1+L)^j\to0$ for every $j$.
+
+### B2. End data at |t| = 1
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.123–128 (Part II §3, first paragraph) and the end construction (R5), solution.md l.286–300 (Part II §4)]*
+
+**Lemma B2.** Let $H_e^{\rm ex}$ be the outgoing column of the exact end equation constructed by (R5), with $p=\rho=1$ and $l=t_e$, normalized by $h_1(t)=t^{-1/2-es}e^{i(t+2z\log t-D/t)}$. Let $H_e$ be the same construction for the model ($z=\zeta$, $D=0$, $\lambda=\lambda(\zeta)$).
+- (a) $H_e(t)=(-2i)^{-\kappa_e}t^{-1/2}W_{\kappa_e,\mu}(-2it)$ with $\kappa_e=2i\zeta-es$.
+- (b) On every ray $0\le\arg t\le\pi$, at $|t|=1$: $|H^{\rm ex}_e-H_e|+|t\partial_t(H^{\rm ex}_e-H_e)|\le\delta_0\le C(|z-\zeta|+|D|)\le C\sqrt{|D|}$.
+
+*Proof.* (a) $u=\xi^{-1/2}f(\xi)$, with $f$ a solution of Whittaker's equation and $\xi=-2it$, solves the model equation (check B.1). For $0\le\arg t\le\pi$ we have $|\mathrm{ph}\,\xi|\le\pi/2$, so DLMF 13.14.21 gives $(-2i)^{-\kappa}t^{-1/2}W_{\kappa,\mu}(-2it)=t^{-1/2-es}e^{i(t+2\zeta\log t)}(1+o(1))$. Its $t$-derivative has the differentiated asymptotics, by Cauchy's formula in a slightly smaller sector. The (R5) column has the same leading term, with its differentiated remainder (Part II §4). On the vertical line $t_0+iu$, $u\to\infty$, both decay like $|t|^{C}e^{-u}$, so their Wronskian, which is constant in $t\partial_t$, tends to zero. They are therefore proportional, and the leading terms show that they are equal.
+
+(b) For base points $|t_0|=T_0$ with $T_0$ large, the (R5) integral operator on $t_0+iu$, $u\ge0$, is a contraction. At bounded parameters the coupling in (R5) is $O(|l|^{-2})$ in $dl$, so the operator norm is $O(1/T_0)$. This holds uniformly for $\arg t_0\in[0,\pi]$, since $|t_0+iu|\ge(|t_0|+u)/\sqrt2$, and for the parameters $(\beta,D,\lambda)=(2z,D,\lambda(z))$ in a fixed polydisk about $(2\zeta,0,\lambda(\zeta))$ (Part II §4). The fixed point is a uniform limit of iterates that are holomorphic in the parameters, so it is holomorphic. By Cauchy's estimate it is Lipschitz on a smaller polydisk, and so is $h_1$ at $|t|=T_0$. Hence at $|t|=T_0$ the exact and model data differ by $C(|z-\zeta|+|D|+|\lambda(z)-\lambda(\zeta)|)$. Then propagate along the ray to $|t|=1$. There $|P-P_0|\le C(|z-\zeta|+|D|)$ on $1\le|t|\le T_0$, by the identity of B1, and Grönwall on this fixed interval gives (b). ∎
+
+### B3. Propagation to the matching point; the double root (item 2a)
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.135 (Part II §3, "The limiting inward propagator…")]*
+
+**Lemma B3.** Put $v=-\log|t|\in[0,L/2]$ on a ray and $X=(u,\,t\partial_tu)^t$. Then $\partial_vX=M(v)X$, where $M$ has first row $(0,-1)$ and second row $(P,0)$. Let $\Phi_0(v,v')$ be the propagator of the model system, with $P_0$ in place of $P$.
+- (a) For $0\le v'\le v$: $\Vert \Phi_0(v,v')\Vert \le Ce^{\mu(v-v')}$ if $\mu>0$; $\Vert \Phi_0(v,v')\Vert \le C$ if $\mu=i\nu$; $\Vert \Phi_0(v,v')\Vert \le C(1+v-v')$ if $\mu=0$.
+- (b) Let $X$ solve the exact system and $X_0$ the model system, with $|X(0)-X_0(0)|\le\delta_0$ and $|X_0(0)|\le1$, and assume $(1+L)E_{\ast}\le1$. Then for $0\le v\le L/2$,
+```math
+|X(v)-X_0(v)|\ \le\ \begin{cases}C(\delta_0+E_{\ast})\,e^{\mu v}, & \mu>0,\\ C(\delta_0+E_{\ast}), & \mu=i\nu,\\ C(1+v)\,\delta_0+C(1+v)(1+L)\,E_{\ast}, & \mu=0.\end{cases}
+```
+At the matching point of the double root, $v=L/2$, the error in value and in log derivative is therefore at most $C(1+L)\delta_0+C(1+L)^2E_{\ast}\le C\sqrt{|D|}(1+L)^3$. This is one logarithm better than the $O(E_{\ast}(1+L)^3)$ of Part II, which holds a fortiori. The same bounds hold for a second solution with any prescribed bounded data at $|t|=1$.
+
+*Proof.* (a) The constant part $M_\mu$, with rows $(0,-1)$ and $(-\mu^2,0)$, has $\Vert e^{vM_\mu}\Vert \le C_\mu e^{\mu v}$ for $\mu>0$ (eigenvalues $\pm\mu$, with a diagonalizer whose condition number is at most $C(\mu+\mu^{-1})$); $\Vert e^{vM_\mu}\Vert \le C_\nu$ for $\mu=i\nu$; and $e^{vM_0}=I+vM_0$. The model remainder is $|P_0+\mu^2|\le Ce^{-v}$. For $\mu=0$, divide the Duhamel inequality by $1+v-v'$ and use $(1+v-w)(1+w-v')/(1+v-v')\le1+w-v'$ and $\int_0^\infty(1+w)e^{-w}dw=2$ (check B.3). Grönwall gives the bound; the other cases are the same with the weights $e^{\mu(v-v')}$ and $1$.
+
+(b) $\Delta=X-X_0$ satisfies $\Delta(v)=\Phi_0(v,0)\Delta(0)+\int_0^v\Phi_0(v,w)R(w)(X_0+\Delta)(w)\,dw$, with $\Vert R(w)\Vert =\rho(w):=|P-P_0|$ and $\int_0^{L/2}\rho=E_{\ast}$. For $\mu=0$, $|X_0(w)|\le C(1+w)$. Using $(1+v-w)\le1+v$ and $1+w\le1+v$, the function $\psi(v)=|\Delta(v)|/(1+v)$ satisfies
+```math
+\psi(v)\le C\delta_0+C(1+v)E_{\ast}+C\int_0^v\rho(w)(1+w)\psi(w)\,dw .
+```
+Grönwall gives $\psi\le C(\delta_0+(1+L)E_{\ast})\exp(C(1+L)E_{\ast})$. For $\mu>0$ apply the same argument to $e^{-\mu v}|\Delta|$, and for $\mu=i\nu$ to $|\Delta|$. ∎
+
+A numerical test of (b) at the double root (check B.3): the exact and model systems were integrated from $|t|=1$ to $|t|=\sqrt{|D|}$, for $|D|$ from $10^{-4}$ to $10^{-12}$ in 180 cases. The ratio error$/(E_{\ast}(1+L)^2)$ stays below 4.4 and does not grow as $|D|\to0$.
+
+### B4. The Wronskian at the matching point (item 2a)
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.137–158 (Part II §3, the three leading terms, and "These formulas follow by taking the determinant…")]*
+
+**Lemma B4.** At the radius where $|t_L|=|t_R|=\sqrt{|D|}$, let $\mathrm{Wr}=\mathrm{Wr}(H_L^{\rm ex},H_R^{\rm ex})$ and $\mathcal L=\log z+\log(2z-m)$ (upper determinations, so that $\log t_L+\log t_R=\mathcal L$).
+- (a) If $\mu>0$: $\mathrm{Wr}=-2\mu C_LC_Re^{-\mu\mathcal L}(1+o(1))$ with $C_e=(-2i)^{1/2-\mu-\kappa_e}\Gamma(2\mu)/\Gamma(1/2+\mu-\kappa_e)$. The $o(1)$ is $O(\sqrt{|D|}+\delta_0+E_{\ast})$, uniformly for $\mu$ in compact subsets of $(1/2,\infty)$.
+- (b) If $\mu=0$ (possible only at $\zeta=m/2>0$):
+```math
+\mathrm{Wr}=b_Lb_R\mathcal L+a_Lb_R+b_La_R+O\big((1+L)^3(\delta_0+E_{\ast})+\sqrt{|D|}(1+L)^2\big),\qquad b_e=-\frac{(-2i)^{1/2-\kappa_e}}{\Gamma(1/2-\kappa_e)}\ne0 ,
+```
+and $|\mathrm{Wr}|\ge c(1+L)$ for $|D|$ small. The error, even multiplied by one more factor $1+L$, tends to zero, since $\delta_0+E_{\ast}\le C\sqrt{|D|}(1+L)$.
+- (c) If $\mu=i\nu$: $\mathrm{Wr}=2i\nu(A_LA_Re^{i\nu\mathcal L}-B_LB_Re^{-i\nu\mathcal L})+O(\sqrt{|D|}+\delta_0+E_{\ast})$, with $A_e,B_e$ as in Part II §3.
+
+*Proof.* *Model expansions at small $t$.* The model equation has the regular singular point $t=0$ with indices $\pm\mu$. For $\mu\ge0$, $p_\mu(t)=t^\mu\sum_ja_jt^j$, $a_0=1$, with $j(j+2\mu)a_j=-(4\zeta+2ies)a_{j-1}-a_{j-2}$, converges with $p_\mu=t^\mu(1+O(t))$ and $t\partial_t(t^{-\mu}p_\mu)=O(t)$, uniformly for $\mu\ge0$ and $|t|\le1$. A second solution is $q_\mu=2\mu\,p_\mu\int_t^{t_0}p_\mu^{-2}dr/r$, with the integral taken along the ray. It satisfies $p_\mu\,t\partial_tq_\mu-q_\mu\,t\partial_tp_\mu=-2\mu$ (check C.1).
+- For $\mu>0$: $q_\mu=t^{-\mu}(1+o(1))$ and $t\partial_tq_\mu=-\mu t^{-\mu}(1+o(1))$. For $2\mu>1$ the error is $O(t)$ uniformly on compact $\mu$-sets: bound $\int_t^{t_0}r^{-2\mu}dr\le C|t|^{1-2\mu}/(2\mu-1)$. For $0<2\mu\le1$ the error is $O(t^{2\mu}(1+|\log t|))$. Write $H_e=a_eq_\mu+b_ep_\mu$. As $t\to0$ along a ray, $t^\mu H_e\to a_e$, so DLMF 13.14.15–13.14.18 give $a_e=C_e$, including when $2\mu$ is an integer. (In the exceptional case of 13.14.15, $1/2-\kappa-\mu=-n$, that formula gives the same coefficient.) At zero frequency $\mu\ge3/2$, for physical levels and by C1(c) for compressed ones, so $1/2+\mu-\kappa_e=1/2+\mu+es\ge1$ and $C_e\ne0$. At $\zeta=m/2>0$ it is not a pole, since $\mathrm{Im}\,\kappa_e=m\ne0$. The coefficient $b_e=-\mathrm{Wr}_t(H_e,q_\mu)/(2\mu)$, evaluated at a fixed $t_0$, is continuous in $\mu$, because $W_{\kappa,\mu}$ is entire in $\mu$ (DLMF 13.14 (ii)). Hence $H_e=C_et^{-\mu}(1+O(t))$ and $t\partial_tH_e=-\mu C_et^{-\mu}(1+O(t))$, uniformly for $\mu$ in compact subsets of $(1/2,\infty)$. This is the uniformity of the leading vector across integer root differences that the audit asked for; see also the quotation in C1.
+- For $\mu=0$: in the same way $H_e=b_e\log t+a_e+O(t(1+|\log t|))$ and $t\partial_tH_e=b_e+O(t(1+|\log t|))$, with the coefficients of DLMF 13.14.19. Here $1/\Gamma(1/2-\kappa_e)\ne0$, since $\mathrm{Im}\,\kappa_e=m\ne0$.
+- For $\mu=i\nu$: $H_e=A_ep_{i\nu}+B_ep_{-i\nu}$, by DLMF 13.14.18 (the denominators $j(j\pm2i\nu)$ do not vanish).
+
+*The determinant.* $\partial_y=t_R\partial_{t_R}=-t_L\partial_{t_L}$, so $\mathrm{Wr}=H_L\cdot t_R\partial H_R+H_R\cdot t_L\partial H_L$. Insert the expansions at $|t_e|=\sqrt{|D|}$ and $t_Lt_R=D$, so $(t_Lt_R)^{\pm\mu}=e^{\pm\mu\mathcal L}$. In case (c) the cross terms cancel. The exact columns differ from the model columns by B2–B3. In case (b) the model value is $O(1+L)$ and the slope $O(1)$, and the exact–model error is $O((1+L)\delta_0+(1+L)^2E_{\ast})$ by B3(b). The product gives the stated error. Since $\mathrm{Re}\,\mathcal L=-L$ and $\mathrm{Im}\,\mathcal L$ is bounded, $|b_Lb_R\mathcal L|\ge|b_Lb_R|L$. ∎
+
+### B5. The extended real kernel at bounded scale: the bounded-index part of (R3)
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.160 (Part II §3, "For the extended real kernel…"), with the run's double-root argument quoted from derivations.md l.1618–1622]*
+
+**Lemma B5.** Let $B$ be bounded, $z=\alpha$ real with $0<|\alpha-\zeta|\le\delta_1$, and $\lambda(\alpha)$ a real level branch as in the setting. Then $|K|+T^{-1}|\partial_yK|+T^{-1}|\partial_{y'}K|+T^{-2}|\partial_y\partial_{y'}K|\le Cw(y)w(y')$ on $[a_0,b_0]^2$.
+
+*Proof.* *Overlap.* On the overlap $\lbrace|t_L|\le1,\ |t_R|\le1\rbrace$ put $v=\log(1/|t_L|)\in[0,S_1]$, $S_1=-\log|D|$. Then $\log(1/|t_R|)=S_1-v$ and $D/t_L=t_R$. So $P=(t_L+2z+t_R)^2+2ies(t_L-t_R)-\lambda(z)$ differs from $-\mu^2$ by $O(e^{-v}+e^{v-S_1}+|z-\zeta|)$, whose integral over $[0,S_1]$ is bounded uniformly ($S_1|z-\zeta|\le C$).
+- For $\mu>0$: by B2 and Grönwall with the constant indicial matrix, $|H_L|+|\partial_yH_L|\le Ce^{\mu v}$ and $|H_R|+|\partial_yH_R|\le Ce^{\mu(S_1-v)}$. By B4(a), $|\mathrm{Wr}|\ge ce^{\mu S_1}$. So $|H_L(y_<)H_R(y_>)|/|\mathrm{Wr}|\le Ce^{-\mu(v_>-v_<)}\le C$.
+- For $\mu=i\nu$: the columns are bounded, and B4(c) with the floor of Part II §3 bounds $1/|\mathrm{Wr}|$.
+- For $\mu=0$ the run's argument is complete. Verbatim (derivations.md, lines 1618–1622, in §8.2a):
+
+> For the double root, which is possible only at nonzero synchrony, put $S=-\log|D|$, $v'=\log(1/|t_L|)$, so $0\le v'\le S$. On this interval the potential obeys
+> $$
+>  |V(v')|\le C\big(e^{-v'}+e^{v'-S}+|z-z_*|\big),\qquad |z-z_*|\le Ce^{-S}.
+> $$
+> The signed complex variables only enter by their moduli in this inequality. The free equation is $U''=0$. For the left column its integral equation divided by $1+v'$ has perturbation kernel bounded by $(1+\min(q,S-q))|V(q)|$ at $0\le q\le v'$, since $(v'-q)(1+q)/(1+v')\le1+\min(q,S-q)$. The displayed majorant has bounded integral independent of $S$. Thus $|H_L|\le C(1+v')$, and the differentiated integral equation gives $|\partial_y H_L|\le C(1+v')$ as well. For the derivative one may divide its integral by $1+v'$ and use $(1+q)/(1+v')\le1$. Starting at the other end gives $C(1+S-v')$ for the right column and derivative. The denominator has $|W_*|\gtrsim1+S$ by the logarithmic matching in §7.2. At a compact observation near positive synchrony $S-v'=-\log |t_R|$ is bounded whenever the observer lies in this overlap. The ordered product divided by $W_*$, with one observer derivative, is consequently bounded for any source point in the overlap. This argument also bounds $H_L/W_*$ and its derivative throughout the overlap.
+
+The quotation is from the proof of Proposition 9a of the notes, which is stated for a fixed physical level on the closed upper half-disk; the quoted argument uses only the scalar radial equation, so it applies on the real lips to any real Lipschitz branch as in B0. In the quotation, $z_{\ast}$ is the threshold $\zeta$, $H_L$ is the left outgoing column, and $W_{\ast}$ is the Wronskian. "The logarithmic matching in §7.2" refers to a section of the run's notes that is not included; the bound it supplies, $|W_{\ast}|\gtrsim1+S$, is Lemma B4(b). The inequality $(v'-q)(1+q)/(1+v')\le1+\min(q,S-q)$ is check B.4.
+
+The quotation bounds $|K|$ by $C(1+v_<)(1+S_1-v_>)/(1+S_1)$. Since $\max(1+v_<,1+S_1-v_>)\le1+S_1$, this is at most $C\min(1+v_<,1+S_1-v_>)\le C\min(1+v_<,1+S_1-v_<)$. On the overlap, $1+v\le1+y-a_0$, and $1+S_1-v=1-\log|z|-y\le C(1+|y|)$. If $b_0-y$ is the smallest of the three distances in $w(y)$, then $y$ is bounded, because the overlap ends at the bounded radius $|t_R|=1$. Hence $\min(1+v,1+S_1-v)\le Cw(y)$, and $|K|\le Cw(y_<)\le Cw(y)w(y')$.
+
+*Outside the overlap.* At bounded $B$, the pieces $1\le|t_e|\le T$ have log length at most $\log T\le C$. Value and slope are carried across them by finite-interval propagation at a constant cost, as in the last paragraph of the quotation. A source beyond a section enters through its own pure column. The derivative entries follow from the column bounds, which include the log derivatives, and from A8(c)–(d). ∎
+
+### C0. Step (C): setting for C1–C3
+
+*[added in revision 1, after the review of the issue: written by a review agent]*
+
+Throughout C1–C3, $m$ and $s$ are fixed. $V_n$ is the span of the first $n$ eigenfunctions of $A(m/2)$ at azimuth $m$, $P_n$ the orthogonal projection onto $V_n$, and $A_n(\alpha)=P_nA(\alpha)|_{V_n}$. Its eigenvalues are $\lambda^{(n)}_1(\alpha)\le\dots\le\lambda^{(n)}_n(\alpha)$, with spectral projections $P^{(n)}_k(\alpha)$ and labels $\ell_k=\max(|m|,1)+k-1$. $\lambda_k(\alpha)$ and $\Pi_k(\alpha)$ are the physical eigenvalues and eigenprojections. $Y$ is a compact set of radii, and $C_2=C_2(Y)$ (A1, item 4). At real $\alpha$ the compressed radial system diagonalizes on the eigenvectors of $A_n(\alpha)$, so its kernel is $K^{(n)}(\alpha)=\sum_kK(\cdot,\cdot;\alpha,\lambda_k^{(n)}(\alpha))P^{(n)}_k(\alpha)$. **The scalar kernel $K(y,y';\alpha,\lambda)$ depends only on $(\alpha,\lambda)$, not on $n$.**
+
+### C1. Real bounds near zero frequency, uniformly in n (item 2b)
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.164 (Part II §3, "For the passage to forward evolution…"), with the run's uniformity argument quoted from derivations.md l.5780–5781]*
+
+Part II keeps its synchronous trial spaces. What is needed is a compactness lemma for the compressed static indices, and a Lipschitz bound that is uniform in $n$.
+
+**Lemma C1.** For all $n\ge k$ and real $\alpha$:
+- (a) $\lambda_k(\alpha)\le\lambda^{(n)}_k(\alpha)$. In particular $(\ell_k+1/2)^2\le\lambda^{(n)}_k(0)$.
+- (b) $\lambda^{(n)}_k(\alpha)\le\lambda_k(m/2)+\Vert A(\alpha)-A(m/2)\Vert \le10N_k^2$, with $N_k=1+\ell_k+|\alpha|$.
+- (c) *(compactness)* $\mu^{(n)}_k:=\lambda^{(n)}_k(0)^{1/2}\in[\ell_k+1/2,\ \bar\mu_k]\subset[3/2,\bar\mu_k]$, where $\bar\mu_k^2=\lambda_k(m/2)+\Vert A(m/2)-A_0\Vert $ does not depend on $n$.
+- (d) *(Lipschitz, uniformly in n)* $|\lambda^{(n)}_k(\alpha)-\lambda^{(n)}_k(\alpha')|\le\Vert A(\alpha)-A(\alpha')\Vert \le(2+2|m|+|\alpha|+|\alpha'|)|\alpha-\alpha'|$.
+- (e) $\lambda^{(n)}_k(m/2)=\lambda_k(m/2)$: at synchrony the compressed indices are the physical ones, a finite set for bounded $k$.
+- (f) For $y,y'\in Y$ and $\alpha\notin\lbrace0,m/2\rbrace$, $|K(y,y';\alpha,\lambda^{(n)}_k(\alpha))|\le C_{m,Y}(1+\ell_k+|\alpha|)$ and $|\partial_yK|\le C_{m,Y}(1+\ell_k+|\alpha|)^3$, with $C_{m,Y}$ independent of $n$ and $k$.
+
+*Proof.* (a) is min–max on the subspace $V_n$ (Cauchy interlacing). (b) and (d) are Weyl's inequality for the compressions: $\Vert P_n(A(\alpha)-A(\alpha'))P_n\Vert \le\Vert A(\alpha)-A(\alpha')\Vert $, and $A_n(m/2)$ has exactly the eigenvalues $\lambda_1(m/2),\dots,\lambda_n(m/2)$. The bound $10N_k^2$ uses $|m|\le\ell_k$ (check A.9). (c) follows from (a) and (b) at $\alpha=0$, and (e) is the case $\alpha=m/2$.
+
+(f) *Large $N_k$* ($N_k\ge N_{\ast}$): by (a), (b) and A2(a), Lemma A9 applies, with $w\le1+\sup_Y|y|$ on $Y$.
+
+*Bounded $N_k$*: then $k$ is bounded, and $\alpha$ lies in a compact set; but $n$ is arbitrary. By (b), (c), (d), (e) the pairs $(\alpha,\lambda^{(n)}_k(\alpha))$ lie in a compact set of $\mathbb R^2$ that does not depend on $n$.
+- Away from the thresholds, the scalar kernel is continuous there by the argument of A7. That argument needs Teixeira da Costa's Theorem 4.1 for **every real** radial parameter, not only physical eigenvalues.
+- Near $\zeta=m/2$ the branches $\lambda^{(n)}_k$ are Lipschitz with a constant independent of $n$, by (d). Their indices at $\zeta$ are physical, by (e), and so lie in a finite set; B1–B5 apply.
+- Near $\zeta=0$ the branches are Lipschitz uniformly in $n$, by (d). Their indices $\mu^{(n)}_k$ lie in the compact set $[3/2,\bar\mu_k]$, by (c). On this set the constants of B1–B5 are uniform: the propagator by B3(a), the leading vector by B4(a), and $C_e\ne0$ because $1/2+\mu+es\ge1$.
+
+Hence $|K|\le C$ for bounded $N_k$, uniformly in $n$. The derivative bound follows by A8(d). ∎
+
+The run's own version of the uniformity at bounded index (derivations.md, part of lines 5780–5781, in §33.3). §33 of the run's notes concerns compressions to round spin harmonics, not the synchronous trial spaces of Part II §3, and the quoted sentences were written for those compressions. They are quoted only for the uniformity of the leading expansions on a compact set of positive roots, which uses the scalar radial equation alone; for the synchronous spaces, the compact parameter sets are supplied by Lemma C1. In it, $[\alpha,\beta]$ is an interval of indices, not a frequency; (46)–(48) are equations of the run's notes that are not included, with the leading coefficient $D_e$ playing the role of $C_e$ in B4(a). Verbatim:
+
+> At either threshold $\omega_*$, the ordered eigenvalues of $A_n$ are uniformly Lipschitz in $\omega$ locally, by min–max applied to the difference of the bounded multiplication terms. The limiting parameters at a fixed nonzero synchrony consequently range in a compact real interval. For imaginary roots bounded away from zero, the coefficients in (48), their strict modulus ratio, and the matching errors are uniform on compact $\delta$ intervals. For positive roots in a compact interval $[\alpha,\beta]\subset(0,\infty)$, the leading expansions in (47) are uniform even at resonant integer differences. To see this explicitly, construct $p_\mu(t)=t^\mu(1+O(t))$ by the regular singular series with denominators $j(j+2\mu)$. A second solution on a fixed small interval is
+> $2\mu p_\mu(t)\int_t^{t_0}p_\mu(r)^{-2}dr/r$. After multiplication by $t^\mu$ its value and logarithmic derivative tend uniformly to $1,-\mu$ (the derivative here is taken before the multiplication). For any $0<\eta<\min(1,2\alpha)$ the relative integral error is $O(t^\eta)$, by bounding the $O(r)$ series error by $C r^\eta$. The leading coefficient $D_e$ from (47) is continuous and nonzero, and the coefficient of $p_\mu$ is bounded by matching at fixed $t_0$. The inward propagator proof of (46) is uniform on this interval of positive roots.
+
+### C2. Ritz convergence and the passage to (R54) (item 2c)
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.223 (Part II §3, from "At fixed nonsingular real frequency the trial spaces…" to (R54)), with the run's Ritz argument quoted from solution.md l.1524]*
+
+The run states the convergence of the trial eigenvalues and eigenprojections in a later supplement, for a frequency cap near a threshold. The first part of that paragraph, verbatim (solution.md line 1524; its last two sentences, which refer to the unclaimed (R65), are omitted):
+
+> For each retained low label let \(\lambda_n(\alpha),\lambda(\alpha)\) be the trial and exact real eigenvalues. They converge uniformly on the fixed frequency cap: Ritz convergence at every fixed point and the common Lipschitz bound from the pencil give this by a finite covering. Their spectral projections converge uniformly in operator norm there as well. At each fixed \(\alpha\) the physical meridional eigenvalue is simple, and the associated normalized trial eigenspace converges by angular form compactness. On the compact cap the finitely many physical levels have a positive gap from their neighbors. Uniform eigenvalue convergence gives a common gap for large cutoffs, including the first level above the cap. The resolvent identity on circles of a fixed fraction of that gap and bounded pencil variation give equicontinuity of these projections. The two scalar parameters have the same value at \(\zeta=m/2\), since the trial contains the actual synchronous eigenfunction. Both consequently satisfy \(|\lambda_n(\alpha)-\lambda_*|+|\lambda(\alpha)-\lambda_*|\le C|\alpha-\zeta|\).
+
+For (R54), convergence at each fixed real frequency suffices, together with a majorant that is uniform in $n$.
+
+**Lemma C2.**
+- (a) For every real $\alpha$ and every $k$: $\lambda^{(n)}_k(\alpha)\downarrow\lambda_k(\alpha)$, and $\Vert P^{(n)}_k(\alpha)-\Pi_k(\alpha)\Vert \to0$ as $n\to\infty$.
+- (b) Let $\alpha\notin\lbrace0,m/2\rbrace$, $y,y'\in Y$, and let $f,g$ be smooth angular functions at azimuth $m$. Then $\langle g,K^{(n)}(\alpha)P_nf\rangle\to\langle g,K(\alpha)f\rangle$, and for all $n$
+```math
+|\langle g,K^{(n)}(\alpha)P_nf\rangle|+|\langle g,K(\alpha)f\rangle|\le C_{m,Y}(1+|\alpha|)^2\Vert f\Vert _{H^2}\Vert g\Vert .
+```
+- (c) The physical kernel satisfies (R54).
+
+*Proof.* (a) *Eigenvalues.* The spaces $V_n$ are nested, and their union is dense in the form domain $\mathrm{Dom}(A_0^{1/2})$: they are spectral subspaces of $A(m/2)$, and $A(m/2)-A_0$ is bounded. By min–max, $\lambda^{(n)}_k$ decreases in $n$ and is at least $\lambda_k$. Since $P_n\Phi_j\to\Phi_j$ in form norm for the first $k$ physical eigenfunctions, the Rayleigh quotients on $\mathrm{span}\lbrace P_n\Phi_1,\dots,P_n\Phi_k\rbrace$ converge, so $\lambda^{(n)}_k\to\lambda_k$.
+
+*Eigenprojections.* At fixed $m$ and real $\alpha$ the physical eigenvalues are simple (§R). For large $n$, $\lambda_k^{(n)}$ is therefore isolated, and $P^{(n)}_k=|e_n\rangle\langle e_n|$ with $\Vert e_n\Vert =1$. The form norms of $e_n$ are bounded by $\lambda_k^{(k)}+C(1+\alpha^2)$. By compactness of the embedding of the form domain in $L^2$, every subsequence has a further subsequence with $e_n\to e$ weakly in the form domain and strongly in $L^2$, and $\Vert e\Vert =1$. For $v\in V_N$ and $n\ge N$, $a_\alpha(e_n,v)=\lambda^{(n)}_k\langle e_n,v\rangle$. In the limit $a_\alpha(e,v)=\lambda_k\langle e,v\rangle$ for $v$ in a dense set, so $e$ is an eigenvector for $\lambda_k$ and $|e\rangle\langle e|=\Pi_k$. As the limit does not depend on the subsequence, $P^{(n)}_k\to\Pi_k$ in norm (rank one).
+
+(b) Put $c_\alpha=16(1+\alpha^2)$. By (G4) and $|m|\le\ell$,
+```math
+\lambda+c_\alpha\ \ge\ (\ell+\tfrac12)^2-2(1+\ell)|\alpha|+16(1+\alpha^2)\ \ge\ \tfrac16(1+\ell+|\alpha|)^2
+```
+(check C.2). This holds for every physical level and, by C1(a), for every compressed level with label $\ell$. With C1(f) and A9, each scalar kernel then satisfies $|K_k|/(\lambda_k^{(n)}+c_\alpha)\le C_{m,Y}(1+\ell_k+|\alpha|)^{-1}$. Since the $P^{(n)}_k$ are orthogonal, for every $L$
+```math
+\Big\Vert \sum_{k>L}K_kP^{(n)}_kP_nf\Big\Vert \le\sup_{k>L}\frac{|K_k|}{\lambda^{(n)}_k+c_\alpha}\,\big\Vert (A_n(\alpha)+c_\alpha)P_nf\big\Vert \le\frac{C_{m,Y}}{1+L}\big\Vert (A_n(\alpha)+c_\alpha)P_nf\big\Vert  .
+```
+Now $A_n(\alpha)P_nf=P_nA(m/2)f+P_n(A(\alpha)-A(m/2))P_nf$, because $P_n$ commutes with $A(m/2)$. So $\Vert (A_n+c_\alpha)P_nf\Vert \le C_m(1+|\alpha|)^2\Vert f\Vert _{H^2}$. With $L=0$ this is the majorant, and the physical kernel is bounded in the same way. For convergence, the levels $k\le L$ converge by (a) and by the continuity of $K(y,y';\alpha,\lambda)$ in real $\lambda$. That continuity holds because the end columns are analytic in $\lambda$ by (R5) and the Wronskian is nonzero for every real $\lambda$ by Teixeira da Costa's Theorem 4.1. The levels $k>L$ cost $O(1/L)$ uniformly in $n$, for the compressed and for the physical kernel. Let $n\to\infty$, then $L\to\infty$.
+
+(c) At each cutoff $n$, Part II §3 shows that $\mathcal F^{-1}\langle P_ng,K^{(n)}P_nf\rangle$ is supported in $[d_{\rm opt}(y,y'),\infty)$. It uses (R53), which holds for every compression since $d_U\ge d_{\rm opt}$; holomorphy at collisions; and the small arcs at the thresholds, Proposition 68 of sharper §58. The proof of Proposition 68 uses analytic eigenvalue germs of a fixed finite angular matrix. The round levels enter it at two points only: the nonvanishing of $C_e$ at zero frequency, where the gamma argument $1/2+\mu+es$ is at least $1$, which holds on $V_n$ because $\mu\ge3/2$ (C1(c)); and the case $m=0$, where $V_n$ is itself a round compression. So the proof applies to $V_n$ as well as to the round compressions named there.
+
+Let $\varphi\in C_c^\infty((-\infty,d_{\rm opt}))$ and let $\check\varphi$ be its Fourier transform in the convention of Part II. Then $\int\check\varphi(\alpha)\langle P_ng,K^{(n)}(\alpha)P_nf\rangle\,d\alpha=0$ for every $n$. By (b), the integrand converges for every $\alpha\notin\lbrace0,m/2\rbrace$ and is dominated by $C(1+|\alpha|)^2|\check\varphi(\alpha)|\in L^1$. Dominated convergence gives $\int\check\varphi\langle g,K(\alpha)f\rangle\,d\alpha=0$. Since $f,g$ range over a dense set, this is (R54). ∎
+
+### C3. Regularity of the synthesis, and uniqueness (item 2d)
+
+*[added in revision 1, after the review of the issue: written by a review agent, expanding solution.md l.275 (Part II §3, "For the local uniqueness used on the real axis…" to "…it coincides with forward evolution"), using (R56) of solution.md l.240–254]*
+
+**Lemma C3.** Let $g$ be a smooth source at azimuth $m$, compactly supported in $(t,y,\theta)$, with $t\ge t_0$ on its support. Let $\hat g(\alpha,y)$ be its time transform, and define
+```math
+\hat U(\alpha,y)=\int K_\alpha(y,y')\,\hat g(\alpha,y')\,dy',\qquad U_{\rm syn}(t,y)=\frac1{2\pi}\int e^{-i\alpha t}\,\hat U(\alpha,y)\,d\alpha .
+```
+Then $U_{\rm syn}$ is smooth, solves the time-domain spin equation with source $g$ classically, vanishes for $t<t_0$, and equals the forward solution.
+
+*Proof.* *Bounds.* Fix a compact $Y$ containing the $y$-support of $g$ and the observation point, and take $C_2=C_2(Y)$. For each physical level, (R3) (Lemma A8(e), including its bounded-scale part A7 and B5), applied per level through A8(b) and with $B\le4C_0(1+\ell+|\alpha|)$ by (G3), gives for $y,y'\in Y$ and $\alpha\notin\lbrace0,m/2\rbrace$
+```math
+|K_\ell(\alpha;y,y')|\le C_Y(1+\ell+|\alpha|),\qquad |\partial_yK_\ell(\alpha;y,y')|\le C_Y(1+\ell+|\alpha|)^3 .
+```
+*Angular decay.* For every $j$, $|\langle\Phi_\ell(\alpha),\hat g(\alpha,y')\rangle|\le(\lambda_\ell+c_\alpha)^{-j}\Vert (A(\alpha)+c_\alpha)^j\hat g(\alpha,y')\Vert \le C_j(1+\ell+|\alpha|)^{-2j}(1+|\alpha|)^{2j}\Vert \hat g(\alpha,y')\Vert _{H^{2j}}$, using the bound of C2(b). Also $\Vert \hat g(\alpha,\cdot)\Vert _{H^{2j}}\le C_{j,M}(1+|\alpha|)^{-M}$ for every $M$, since $g$ is smooth and compactly supported. Hence the level sums defining $\hat U$, $\partial_y\hat U$, $(A(\alpha)+c_\alpha)^i\hat U$ and $(A(\alpha)+c_\alpha)^i\partial_y\hat U$ converge absolutely. Each is $O((1+|\alpha|)^{-M})$ for every $M$, uniformly for $y\in Y$. Further $y$-derivatives come from the ODE, $\partial_y^2\hat U=-(k_\alpha^2-A(\alpha)+2isk_\alpha')\hat U+\hat g$, whose coefficients are polynomial in $\alpha$. No smoothness in $\alpha$ is used.
+
+*Smoothness and the equation.* By these bounds, $\partial_t^i\partial_y^jU_{\rm syn}=(2\pi)^{-1}\int(-i\alpha)^ie^{-i\alpha t}\partial_y^j\hat U\,d\alpha$ converges absolutely in every angular Sobolev norm. So $U_{\rm syn}\in C^\infty$, and differentiation under the integral is allowed. The time-domain equation at azimuth $m$ (Part II §3, the display before (R56)) has, as its Fourier image at frequency $\alpha$, the separated equation (R2) on all angular levels. Its coefficients are polynomials of degree two in $\alpha$. Since $\hat U(\alpha,\cdot)$ solves the frequency equation with source $\hat g(\alpha,\cdot)$ for every $\alpha\notin\lbrace0,m/2\rbrace$, by the unit derivative jump of $K_\alpha$, $U_{\rm syn}$ solves the time equation with source $g$ classically.
+
+*Support.* For fixed $y,y'$ and smooth angular $f$, $\alpha\mapsto K_\alpha(y,y')f$ is polynomially bounded, and $\mathcal F^{-1}[K_\alpha\hat g(\alpha,y')]=(\mathcal F^{-1}K)(\cdot;y,y')\ast_tg(\cdot,y')$. For $t<t_0$ the test function $\sigma\mapsto g(t-\sigma,y')$ is supported in $\sigma\le t-t_0<0\le d_{\rm opt}(y,y')$. By (R54) (Lemma C2(c)) the pairing vanishes, so $U_{\rm syn}(t,y)=0$ for $t<t_0$.
+
+*Uniqueness.* The forward solution $U_{\rm fwd}$ for the same source is smooth and vanishes for $t<t_0$ (well-posedness; §R). The difference $w=U_{\rm syn}-U_{\rm fwd}$ is a smooth solution of the homogeneous equation that vanishes for $t<t_0$. Let $\tau(y)=\int_0^y\kappa$ with $\kappa=\sqrt{p^2-1}>4$. Then $\tau$ is a bijection of $\mathbb R$, since $\int\kappa$ diverges at both ends; this is "both ends are at infinite optical distance". Fix $(t_1,y_1)$. For $t_0\le t\le t_1$, let $[y_-(t),y_+(t)]=\tau^{-1}([\tau(y_1)-(t_1-t),\ \tau(y_1)+(t_1-t)])$, so that $\dot y_\pm=\mp1/\kappa(y_\pm)$. With $e,J$ as in Part II §3 and $\mathcal E(t)=\int_{y_-}^{y_+}e\,dy$, (R56) with zero source and $|J|\le e/\kappa$ give
+```math
+\mathcal E'(t)\le J(y_+)-J(y_-)-\frac{e(y_+)}{\kappa(y_+)}-\frac{e(y_-)}{\kappa(y_-)}+6\,\mathcal E(t)\le6\,\mathcal E(t).
+```
+Since $\mathcal E(t_0)=0$, Grönwall gives $\mathcal E\equiv0$ on $[t_0,t_1)$. As $e\ge\langle w,B_{\ast}w\rangle\ge(1+m^2/8)\Vert w\Vert ^2$, $w$ vanishes on the domain of dependence for $t<t_1$, and by continuity $w(t_1,y_1)=0$. All quantities here are finite, because $w$ is smooth on the compact domain of dependence. ∎
+
+This is the regularity route that Part II indicates.
+
+### R. Results relied on, and checks
+
+*[added in revision 1, after the review of the issue: written by a review agent]*
+
+**Taken from Part II, not re-proved here.**
+- The group construction of §1 (circles, Riesz projections and group norms).
+- The flux signs and the pure end expansions of §2.
+- The end construction (R5) of §4.
+- (448) of sharper §50.1.
+- At each finite cutoff: (R53), holomorphy at collisions and Proposition 68 (sharper §58).
+- The imaginary-index floor of §3, which the audit found proved.
+- (R56), with $e\ge(1+m^2/8)\Vert u\Vert ^2$.
+
+**Standard results, used without proof here.**
+- Min–max, Cauchy interlacing and Weyl's inequality for Hermitian forms.
+- Compactness of the embedding of $\mathrm{Dom}(A_0^{1/2})$ in $L^2$.
+- Simplicity of the angular eigenvalues at fixed $m$ and real $\alpha$ (a one-dimensional Sturm–Liouville problem on $(0,\pi)$; also used by the run, solution.md l.1524).
+- Continuous and holomorphic dependence of ODE solutions on parameters, and Grönwall's inequality.
+- Well-posedness, smoothness and finite propagation speed of forward evolution for smooth compactly supported sources.
+
+**From sources that the review agent opened** (the run's copies in its `sources/`).
+- Teixeira da Costa (arXiv:1910.02854): Definition 2.1, and Theorem 4.1 with the remark after Theorem 4.2. The radial parameter may take any real value on the real axis; the real frequencies $0$ and $m\omega_+$ are excluded at extremality.
+- DLMF §13.14: 13.14.15–13.14.19 (limiting forms as $z\to0$), 13.14.21 (large $z$), and the statement of §13.14(ii) that $W_{\kappa,\mu}$ is entire in $\kappa$ and $\mu$.
+
+**Checks.** `verify/appendix_a/check_appendix_a.py`, written by the review agent that wrote this appendix and sharing no code with the run, checks with sympy, mpmath and scipy the identities and elementary inequalities used above. It runs as part D of `verify/run.sh`. Its 76 checks all pass. Among them are: the current identities, the system (120) and the jump of the current, for $s=\pm1$; the factorisation of $P-P_0$ and the Whittaker model equation at both ends; the residual identity of (R5); the arm transfer constant $3e$; the elementary inequalities of A1, A2, A9, B3 and C2 and of the quotation in B5; the Case I and Case II consequences of A1 and A9 at random admissible points, with no violation; the double-root propagation of B3 on the model system, where error$/(E_{\ast}(1+L)^2)$ stays below 4.4 for $|D|$ from $10^{-4}$ down to $10^{-12}$; the leading vector of B4(a) for $\mu\in[3/2,4]$, including $2\mu\in\mathbb Z$; and, for $m\le8$ and $n\le40$, the bounds of C1 on the compressed levels (smallest compressed static index 1.5000), Weyl's bound and the convergence of the Ritz values. These are checks of identities, constants and examples. They are not part of the proof.
 
 ## References (Part I)
 

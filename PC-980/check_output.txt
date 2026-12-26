@@ -1,14 +1,17 @@
-PC-980: full output of 'bash verify/run.sh' (quick mode), run from an empty copy of verify/.
-Date: 2026-12-26 (UTC), start time printed below. Interpreter: Python 3.12.16 with numpy 2.2.6, scipy 1.15.3, sympy 1.14.0, mpmath 1.3.0 (the pinned
-environment of the solver's container) plus numba 0.61.2 (needed by one helper module). Runtime 149 s, one core per program (part C uses 4 processes). Exit code 0.
-The same quick run in a fresh virtual environment built only from verify/requirements.txt (Python 3.12.16) also exited 0 (156 s);
-its output is identical to this one apart from the lines with run times.
-The full mode ('bash verify/run.sh full', 892 s on 16 cores with NPROC=12 in the fresh venv, exit 0) adds test B at m = 32 and 64 and test C on all
-1290 cases; their summaries matched verify/expected/green_sweep_full.txt and verify/expected/audit_r3_full.txt exactly (MATCH).
+PC-980: full output of 'bash verify/run.sh' (quick mode, revision 1, with part D), run from an empty copy of verify/.
+Date: 2026-12-26 (UTC), start time printed below. Interpreter: Python 3.12.16 with numpy 2.2.6, scipy 1.15.3, sympy 1.14.0, mpmath 1.3.0 and
+numba 0.61.2, in a fresh virtual environment built only from verify/requirements.txt. Runtime 224 s, one core per program (part C uses 4
+processes, NPROC=4). Exit code 0.
+Before revision 1, parts A-C were run in the same way in the pinned environment of the solver's container plus numba 0.61.2 (149 s) and in the
+same fresh environment (156 s); both exited 0. The output of parts A-C below is identical to both apart from the lines with run times.
+The full mode ('bash verify/run.sh full', 892 s on 16 cores with NPROC=12 in the fresh venv, exit 0; run before revision 1 and not rerun) adds
+test B at m = 32 and 64 and test C on all 1290 cases; their summaries matched verify/expected/green_sweep_full.txt and
+verify/expected/audit_r3_full.txt exactly (MATCH). Part D is the same in both modes.
 Part A programs are the solver's, unchanged apart from spaces around '@' on four lines (syntax trees unchanged). Part B was written by a separate
-review agent and part C by a separate audit agent (both Claude, same model family), not by the solver. B and C are numerical tests, not part of the proof.
+review agent, part C by a separate audit agent and part D (revision 1) by a further review agent (all Claude, same model family), not by the
+solver. B and C are numerical tests, and D checks identities, constants and examples; none of them is part of the proof.
 ----------------------------------------------------------------------------------------------------------------------------
-PC-980 checks, mode quick, started 2026-12-26T05:07:11Z
+PC-980 checks, mode quick, started 2026-12-26T22:25:58Z
 Python 3.12.16 | numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0 | numba 0.61.2
 
 ##### A. Programs of the solver run (unchanged), outputs compared with the run's transcript
@@ -17,7 +20,7 @@ Python 3.12.16 | numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0 | numb
 Angular square, separated radial equation, spin reversal, current and determinant: exact.
 Both end expansions satisfy the three-term recurrence exactly.
 
-=== verify_paired_inverse: exit 0, 21 s
+=== verify_paired_inverse: exit 0, 19 s
 Forced system, opposite-spin square, flux matrix and both symmetrizers: exact
 trapping top, s=-1, m=2, ell=6, w=1.6231384706, C=1.3602434e+03, |K|=0.251975274, scaled error=4.709e-12, flux defect=3.743e-11, kmin^2 max|psi_small,1|/sqrt(C)=1.32494
 trapping top, s=+1, m=2, ell=6, w=1.6231384706, C=1.3602434e+03, |K|=0.24128813, scaled error=8.578e-12, flux defect=3.743e-11, kmin^2 max|psi_small,1|/sqrt(C)=1.26019
@@ -33,7 +36,7 @@ Angular dimension 31/38 at w=10: relative C difference 2.985e-14
 small constant, s=-1, m=1, ell=1, w=10, C=6.8068117e-15, |K|=0.010402459, scaled error=8.637e-12, flux defect=5.613e-11, kmin^2 max|psi_small,1|/sqrt(C)=0.248988
 small constant, s=+1, m=1, ell=1, w=10, C=6.8068117e-15, |K|=0.0102806802, scaled error=1.176e-11, flux defect=5.614e-11, kmin^2 max|psi_small,1|/sqrt(C)=0.248988
 
-=== verify_real_axis_proof: exit 0, 24 s
+=== verify_real_axis_proof: exit 0, 25 s
 Four residuals in (R5), both conjugations in (R10) and the two-row determinant: exact.
 Six radial source scales and thirty observer caps; maximum normalized inner-integral discrepancy 0.000e+00. Axial summation and derivative count exact.
 s=-1, m=1, 2w-m=-0.26000000, scaled errors K,K',K''/2 8.387e-11 6.845e-09 7.928e-07, frozen-boundary discrepancy 4.419e+00.
@@ -50,7 +53,7 @@ m=+0, s=-1, dimension 5, arg(z)=1.17: coupled/raw normalized Green discrepancy 2
 m=-2, s=+1, dimension 4, arg(z)=2.64: coupled/raw normalized Green discrepancy 1.098e-13, wall refinement 1.451e-13, largest ratio to R53 0.006566.
 Defective test at z=8192i: coupled Green versus scalar value plus its nilpotent derivative, relative to the nilpotent term 3.369e-07.
 
-=== verify_all_mode_laplace: exit 0, 4 s
+=== verify_all_mode_laplace: exit 0, 5 s
 Exact rotating-time conjugation, angular lower bound, derivative of the rotation, four energy costs, both flux traces and prefactor 2 passed.
 100 stationary complex Maxwell-spin jets from the unshifted equation: max energy-identity residual/e 3.610e-14, least margin J'/(2e)-(Im z-3) 2.761788.
 m=+0, spin=+1, z=+7.000+4.500j, n=4: coupled/original radial Green discrepancy 6.830e-15, wall/order change 1.331e-15, largest ratio to R55 0.008460.
@@ -67,7 +70,7 @@ m=+1, ell=1, s=+1, R=16384, relative scaled errors K,K',K''/2 1.619e-11 2.915e-1
 m=-2, ell=3, s=-1, R=65536, relative scaled errors K,K',K''/2 1.145e-11 9.462e-11 9.869e-08; radial-grid change 2.021e-14.
 m=+2, ell=2, s=+1, R=262144, relative scaled errors K,K',K''/2 1.402e-11 3.340e-11 8.855e-10; radial-grid change 2.254e-14.
 
-=== verify_threshold_subspaces: exit 0, 23 s
+=== verify_threshold_subspaces: exit 0, 28 s
 Exact diagonalization at all three signs, off-diagonal bound 1/30, contraction 2/29, value constant 992/27 and derivative constant below 60.
 Five exact pairs of Hodge-inverse sums and 24 independent evaluations of the angular addition formula passed.
 24 real two-ended comparisons against the original radial Teukolsky ODE, both spins and both zero-constant branches. Max normalized value/derivative discrepancy 3.828e-04.
@@ -77,7 +80,7 @@ Independent 75-digit dipole compression at h=2^-40 gives (lambda_trial-lambda_re
 At throat log-length 1455.14802562, two rank-two angular spaces give reflection differences 0.585417610 (round) and 4.158e-12 (both exact finite-model endpoint modes). Maximum direct/gamma reflection discrepancy 5.276e-11.
 Time-window logarithm: exact integral and three independent quadratures. Nine displaced leading reflection comparisons have minimum gap 0.58008969; pi times the finite-reference dipole index is 1.2061079255.
 
-=== verify_gauss_correction: exit 0, 6 s
+=== verify_gauss_correction: exit 0, 8 s
 grid 20/16: horizon normal trace moment 0.59690441, max |d b0-q| 1.144e-16, max |d S_c| 7.051e-06, min |d s| 9.507e-01, physical evolution residual 1.102e-05
 evolved normal component, rectangle R=24: vertical absolute integral 1.1305e-04, contour residual 5.89e-17
 evolved normal component, rectangle R=48: vertical absolute integral 4.4933e-06, contour residual 2.48e-18
@@ -89,7 +92,7 @@ v=0.003, v^3 integral R^2 exp(-2v(R+2log R)) dR = 0.232531104
 v=0.0003, v^3 integral R^2 exp(-2v(R+2log R)) dR = 0.247510143
 v=3e-05, v^3 integral R^2 exp(-2v(R+2log R)) dR = 0.249680886
 
-=== verify_real_axis_proof_radiation: exit 0, 18 s
+=== verify_real_axis_proof_radiation: exit 0, 20 s
 32 pure-end flux traces covering both spins and both signs of the horizon frequency: largest deviation of 4J/(C a^2) from its limiting sign 5.898e-08, at end-variable radius 350 at most 9.444e-10, original/log cross-check 3.708e-14.
 m=1, ell=1: normalized physical Wronskian vs both Whittaker coefficients on three upper rays, relative errors 5.761e-10 and 4.479e-10.
 m=2, ell=2: normalized physical Wronskian vs both Whittaker coefficients on three upper rays, relative errors 8.718e-11 and 5.699e-11.
@@ -136,7 +139,7 @@ R56: min kappa 4.7237 (>4), max 4|p'|/kappa^2 0.3436 (<=1), max p/kappa 1.02216 
 int p^-2 dy = 0.10730091830065083 (claimed <= 1/4)
 independent identity checks: all printed identities hold
 
-=== green_sweep_m2_m8: exit 0, 21 s
+=== green_sweep_m2_m8: exit 0, 23 s
 {"tag": "thr-super", "s": 1, "m": 2, "alpha": 0.98, "d": -0.040000000000000036, "lev": 0, "lam": 2.2842, "B": 2.0, "KB": 0.64803, "K_over_B": 0.162, "Wspread": 9e-12}
 {"tag": "thr-nonsuper", "s": 1, "m": 2, "alpha": 1.02, "d": 0.040000000000000036, "lev": 0, "lam": 2.1459, "B": 2.0, "KB": 0.49173, "K_over_B": 0.1229, "Wspread": 8e-12}
 {"tag": "thr-super", "s": 1, "m": 2, "alpha": 0.99998, "d": -4.0000000000040004e-05, "lev": 0, "lam": 2.2149, "B": 2.0, "KB": 0.59916, "K_over_B": 0.1498, "Wspread": 8e-12}
@@ -259,7 +262,7 @@ MATCH    green_sweep_quick
 
 ##### C. Targeted test of (R3) by a separate audit agent (Claude, same model family; not the solver). A test, not part of the proof
 
-=== audit_r3_sweep: exit 0, 9 s
+=== audit_r3_sweep: exit 0, 10 s
 cases 420
 done
 
@@ -275,5 +278,86 @@ largest Wronskian spread 5e-11
 (R3) test: PASS
 MATCH    audit_r3_quick
 
-total time 149 s
+##### D. Checks of Appendix A of proof.md (revision 1), by a further review agent (Claude, same model family; not the solver). Not part of the proof
+
+=== appendix_a: exit 0, 64 s
+OK   A.2 shifted angular potential identity, s=+1               
+OK   A.2 shifted angular potential identity, s=-1               
+OK   A.2 (m/2-1)^2-2m+5/4-m^2/8 = (m^2-24m+18)/8                
+OK   A.2 largest root of m^2-24m+18 is < 24                     [0.775028, 23.2250]
+OK   A.2 grid: min potential/(m^2/8) over 0<alpha<m/2, 24<=m<=1024 min ratio 1.9758
+OK   A.2 H = 2+m+j <= 5m whenever I_j meets (0, m/2)            max H/(5m) = 0.600
+OK   A.3 k''' = k'                                              
+OK   A.3 k'' = k - 2 alpha                                      
+OK   A.3 (k')^2 = (k-2alpha)^2 - 4 alpha d                      
+OK   A.3 (120) u-row, s=+1                                      
+OK   A.3 (120) v-row incl. forcing 2isk G, s=+1                 
+OK   A.3 4kJ = |v|^2 - C|u|^2, s=+1                             
+OK   A.3 forced variation of J, s=+1                            
+OK   A.3 jump formula (402) at a derivative jump g, s=+1        
+OK   A.3 (120) u-row, s=-1                                      
+OK   A.3 (120) v-row incl. forcing 2isk G, s=-1                 
+OK   A.3 4kJ = |v|^2 - C|u|^2, s=-1                             
+OK   A.3 forced variation of J, s=-1                            
+OK   A.3 jump formula (402) at a derivative jump g, s=-1        
+OK   A.3 P H = H^T P (so d/dy psi*P psi = psi* P' psi)          
+OK   A.3 3/(2K0^2-2) <= 3/K0^2 for K0 >= sqrt2                  
+OK   A.3 arm transfer constant (1+1/2)/(1-1/2) e^{2*1/2} = 3e   3e = 8.1548
+OK   A.4 k(y0+v) = k(y0)cosh v + k'(y0) sinh v + 2alpha(1-cosh v) 
+OK   A.4 4 alpha(m-alpha) <= m^2                                
+OK   A.4 m(e^{|v|}-1) <= m/4 on |v| <= log(5/4)                 
+OK   A.4 comparison h has slopes -D, +D at q-b, q+b             
+OK   A.4 cosh(g b/2)/sinh(g b) = 1/(2 sinh(g b/2))              
+OK   A.1 Case II consequences on 7779 random admissible points  violations 0
+OK   B.1 P - P0 factorisation, e=+1 s=+1                        
+OK   B.1 P - P0 factorisation, e=+1 s=-1                        
+OK   B.1 P - P0 factorisation, e=-1 s=+1                        
+OK   B.1 P - P0 factorisation, e=-1 s=-1                        
+OK   B.1 k_r = t + 2z + D_z/t at end e=+1                       
+OK   B.1 2isk' = 2ies(t - D_z/t) at end e=+1                    
+OK   B.1 k_r = t + 2z + D_z/t at end e=-1                       
+OK   B.1 2isk' = 2ies(t - D_z/t) at end e=-1                    
+OK   B.1 t^{-1/2} W_{kappa,mu}(-2it) solves the model, e=+1 s=+1 
+OK   B.1 t^{-1/2} W_{kappa,mu}(-2it) solves the model, e=+1 s=-1 
+OK   B.1 t^{-1/2} W_{kappa,mu}(-2it) solves the model, e=-1 s=+1 
+OK   B.1 t^{-1/2} W_{kappa,mu}(-2it) solves the model, e=-1 s=-1 
+OK   B.1 int_{sqrt D}^1 (D/r) dr/r = sqrt D - D                 
+OK   B.2 residual identity of (R5), vs=+1 nu=+1                 
+OK   B.2 residual identity of (R5), vs=+1 nu=-1                 
+OK   B.2 residual identity of (R5), vs=-1 nu=+1                 
+OK   B.2 residual identity of (R5), vs=-1 nu=-1                 
+OK   B.2 W(h+,h-) = h+h-(gamma_- - gamma_+ - 2iq), vs=+1        
+OK   B.2 W(h+,h-) = h+h-(gamma_- - gamma_+ - 2iq), vs=-1        
+OK   B.3 (1+v-w)(1+w) <= (1+v)^2 on 0<=w<=v                     
+OK   B.3 (1+v-w)(1+w-v')/(1+v-v') <= 1+w-v' on v'<=w<=v         
+OK   B.4 (v'-q)(1+q)/(1+v') <= 1+min(q,S-q)  (derivations l.1618) 
+OK   B.3 int_0^inf (1+w) e^{-w} dw = 2                          
+OK   C.1 W_D(p_mu, q_mu) = -2 mu                                
+OK   C.1 |H/(C_e t^-mu) - 1| + |DH/(C_e t^-mu) + mu| <= C|t|, mu in [3/2,4] incl. 2mu in Z max relative error/|t| = 1.00
+OK   C.1 C_e != 0 on mu in [3/2, 4], kappa = -es                
+OK   B.3 double root: error/(E_*(1+L)^2) bounded as |D| -> 1e-12 (180 runs) max 4.353; max at |D|=1e-4: 3.319, at |D|=1e-12: 3.755
+OK   C.1 the constructed sYlm are eigenfunctions of A_s(0) with (l-s)(l+s+1) max residual 3.7e-40
+OK   C.1 cos(theta) matrix elements: closed form vs quadrature  max dev 5.6e-17
+OK   C.1 compressed static levels in [(l+1/2)^2, lambda_l(m/2)+||A(m/2)-A(0)||], m<=8, n<=40, 6 labels min mu 1.5000, n=1 m=1 lowest mu 1.5145
+OK   C.2 Ritz values decrease in n and converge to the round static values deviation at n=40: 1.4e-14
+OK   C.1 Weyl: |lambda_k^(n)(alpha)-lambda_k^(n)(0)| <= ||A(alpha)-A(0)|| for all n max ratio 0.8593
+OK   A.2 lowest superradiant level / (m^2/8) >= 1 for m = 24, 32, 48 (any compression) min ratio 2.141
+OK   A.4 energy identity E' for (R2), s=+1                      
+OK   A.4 energy identity E' for (R2), s=-1                      
+OK   A.4 exp(arcosh x) <= 2x for x >= 1                         
+OK   A.4 sinh(x) >= e^x/4 for x >= log(2)/2 (so h <= 4 D1 e^{-gamma b/2}/gamma when gamma b >= 1) 
+OK   A.1 (K1) sup of e^y+2+2e^{-y} on [-2,2] < 17               
+OK   A.1 Case I: eps^2 B^4/4 <= C <= 9 B^4 (300000 random points) violations 0
+OK   A.1 (x-1/4)^2 - 8e4 x >= x^2/4 for x >= 1e6                
+OK   A.2(c) 0.04 - 4/1089 - 2/(33*1e5) >= 0.03 and 1e-4*33^2 < 1/8 
+OK   A.9 superradiant levels have lambda >= N^2/72 (N >= 10^4; 181331 points) violations 0
+OK   A.9 Case II: alpha >= N/10, |d0| <= k0^2/32, |C| <= k0^4/256 (16553 points) violations 0
+OK   A.9 Case I: eps'^2 N^4/4 <= C <= 121 N^4                   violations 0
+OK   C.1(b) compressed levels <= 10 N_k^2 (m<=24, n<=60, |alpha|<=40) max ratio 0.098
+OK   C.2 lambda_k^(n) + 16(1+alpha^2) >= (1+l_k+|alpha|)^2/6 on the same set min ratio 5.486
+OK   C.2 (l+1/2)^2 - 2(1+l)a + 16(1+a^2) - (1+l+a)^2/6 > 0 (Hessian positive definite; grid) grid min 17.58
+OK   B.4(b) mu=0 model column: |H - b log t - a| + |t H' - b| <= C|t|(1+|log t|) max ratio 8.80
+ALL 76 CHECKS PASSED
+
+total time 224 s
 ALL CHECKS PASSED
