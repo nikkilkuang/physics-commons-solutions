@@ -1,0 +1,4 @@
+S=5, mass=12: gauge jets 627, with parameters 630 of 840; Ricci rows 85, with curvature first jets 210. Products vanish exactly modulo 1009.
+All 25 wave rows reduce to the 410 old rows in this independent finite-field test.
+S=85/9, mass=16: gauge jets 627, with parameters 630 of 840; Ricci rows 85, with curvature first jets 210. Products vanish exactly modulo 1009.
+All 25 wave rows reduce to the 410 old rows in this independent finite-field test.

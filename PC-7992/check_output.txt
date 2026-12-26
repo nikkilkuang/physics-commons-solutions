@@ -1,0 +1,547 @@
+PC-7992 verification: Python 3.12.16 x86_64
+  numpy 2.2.6
+  scipy 1.15.3
+  sympy 1.14.0
+  mpmath 1.3.0
+  flint 0.9.0
+  gmpy2 2.3.2
+
+=== weyl_fifth_equation: python -B solution/check_weyl_fifth_equation.py   (exit 0, 2 s)
+[standard output identical to solution/weyl-fifth-equation-check.txt]
+Two rows of F and the first row of J give z=4(4c/x-k)/3 and G=nu-3k/x+12c/x^2 identically.
+Independent five-component ODE, prime 1009: 60 radial germs satisfy the scalar identity and its first three derivatives.
+Independent five-component ODE, prime 1013: 60 radial germs satisfy the scalar identity and its first three derivatives.
+In the Carter metric the highest operator is a nonzero base multiple of q L^2 (symbol(F)+3 k(partial_w)/r).
+
+=== weyl_plane_jets: python -B solution/check_weyl_plane_jets.py   (exit 0, 477 s)
+[standard output identical to solution/weyl-plane-jets-check.txt]
+Cartesian dyads, prime 1013, total <= 4, time <= 4: rank 630/630.
+Cartesian dyads, prime 1013, total <= 11, time <= 2: rank 15405/15405.
+Cartesian dyads, prime 1013, total <= 12, time <= 2: rank 20930/20930.
+
+=== weyl_mode_jets: python -B solution/check_weyl_mode_jets.py   (exit 0, 1052 s)
+[standard output identical to solution/weyl-mode-jets-check.txt]
+Separated ODEs, (S,c,mu)=(5, 2, 12), prime 1009, total <= 4, time <= 4: rank 630/630.
+Separated ODEs, (S,c,mu)=(5, 2, 12), prime 1009, total <= 6, time <= 2: rank 2030/2030.
+Separated ODEs, (S,c,mu)=(0, 0, 0), prime 1009, total <= 11, time <= 2: rank 15405/15405.
+Separated ODEs, (S,c,mu)=(0, 0, 0), prime 1009, total <= 12, time <= 2: rank 20930/20930.
+
+=== weyl_wave_transforms: python -B solution/check_weyl_wave_transforms.py   (exit 0, 8 s)
+[standard output identical to solution/weyl-wave-transforms-check.txt]
+Flat Cartesian waves, prime 1013: order <=4 rank 630, with q^2 times each covector component rank 655.
+Separated waves, (S,c,mu)=(0, 0, 0), prime 1009: ranks 630 and 655.
+Separated waves, (S,c,mu)=(5, 2, 12), prime 1009: ranks 630 and 655.
+
+=== weyl_spacetime_jets: python -B solution/check_weyl_spacetime_jets.py   (exit 0, 24 s)
+[standard output identical to solution/weyl-spacetime-jets-check.txt]
+order 3 Ricci 735 of 840 Weyl jet 280 of 280 missing 0
+Lower + Ricci 840 after L wave 845
+order 4 Ricci 1610 of 1890 Weyl jet 630 of 630 missing 0
+
+=== extreme_reconstruction: python -B solution/check_extreme_reconstruction.py   (exit 0, 1 s)
+[standard output identical to solution/extreme-reconstruction-check.txt]
+Four full coefficient rows agree with the original angular pencil. The second differentiated divisor is 24c/x^4.
+The eigenvector on z=2s is (1,t,t^2,-t^3/2,t^4/4); its two-coordinate products span dimension 25.
+Prime 1009: five radial slots and four derivatives recovered on 36 generic, 36 double-zero G, and 36 zero-frequency germs.
+Prime 1013: five radial slots and four derivatives recovered on 36 generic, 36 double-zero G, and 36 zero-frequency germs.
+
+=== separated_helicities: python -B solution/check_separated_helicities.py   (exit 0, 3 s)
+[standard output identical to solution/separated-helicities-check.txt]
+The angular principal polynomial is z(z^2-h)(z^2-4h). The ++ cyclic determinant is -216 bplus^10.
+The scaled polynomial and first root corrections agree symbolically for general cyclic labels.
+Both original ODEs at (r,y)=(4,3/2) have real physical momenta. All five ++ leading coefficients are nonzero; the Fourier labels can be integral along multiples of nine.
+
+=== kernel: python -B solution/check_kernel.py   (exit 0, 2 s)
+[standard output identical to solution/kernel-check.txt]
+D=5: transverse combined rank 10, aligned rank 5, aligned kernel 5, sampled horizontal twist ranks 2..2.
+D=6: transverse combined rank 15, aligned rank 6, aligned kernel 9, sampled horizontal twist ranks 2..4.
+D=7: transverse combined rank 21, aligned rank 7, aligned kernel 14, sampled horizontal twist ranks 4..4.
+D=8: transverse combined rank 28, aligned rank 8, aligned kernel 20, sampled horizontal twist ranks 4..6.
+D=9: transverse combined rank 36, aligned rank 9, aligned kernel 27, sampled horizontal twist ranks 6..6.
+Twist-free control: Ricci and outgoing extreme zero for any profile, opposite extreme proportional to its second derivative.
+
+=== square_bianchi: python -B solution/check_square_bianchi.py   (exit 0, 1 s)
+[standard output identical to solution/square-bianchi-check.txt]
+Connected block 12 by 7: order-6 minor -8192*t*(t**2 + 1)*(t**2 + 4).
+Connected block 12 by 7: order-6 minor -12288*t*(t**2 + 1).
+Connected block 12 by 7: order-6 minor 4096*t**2*(t**2 + 1)*(4*t**2 + 7).
+Connected block 12 by 4: order-3 minor 256*t.
+Connected block 16 by 6: order-6 minor 32768*t*(t**2 + 1)**2.
+Connected block 12 by 6: order-6 minor -24576*t*(t**2 + 1)**2.
+Connected block 12 by 6: order-6 minor 24576*t*(t**2 + 1)**2.
+Connected block 12 by 7: order-6 minor -4096*(t**2 + 1)*(t**2 + 2)*(t**2 + 4).
+These minors give rank at least 45 of 50 at every real t>0.
+Homogeneous cubic metric jets: curvature-derivative rank 175, Ricci-derivative rank 70; the vacuum difference is 105.
+
+=== curvature_closure: python -B solution/check_curvature_closure.py   (exit 0, 20 s)
+[standard output identical to solution/curvature-closure-check.txt]
+S=5, mass=12: gauge jets 627, with parameters 630 of 840; Ricci rows 85, with curvature first jets 210. Products vanish exactly modulo 1009.
+All 25 wave rows reduce to the 410 old rows in this independent finite-field test.
+S=85/9, mass=16: gauge jets 627, with parameters 630 of 840; Ricci rows 85, with curvature first jets 210. Products vanish exactly modulo 1009.
+All 25 wave rows reduce to the 410 old rows in this independent finite-field test.
+
+=== cartesian_axis: python -B solution/check_cartesian_axis.py   (exit 0, 25 s)
+[standard output identical to solution/cartesian-axis-check.txt]
+Cartesian rotation axis 1: gauge rank 627, with parameter jets 630; measured+Ricci third-jet rank 210; all 25 wave rows reduce to the 410 old rows modulo 1009.
+Cartesian rotation axis 2: gauge rank 627, with parameter jets 630; measured+Ricci third-jet rank 210; all 25 wave rows reduce to the 410 old rows modulo 1009.
+
+=== local_rigidity: python -B solution/check_local_rigidity.py   (exit 0, 34 s)
+[standard output identical to solution/local-rigidity-check.txt]
+Symbolic Carter metric: R_rQrQ/W(F)_rQrQ = -6 mu/Sigma^3; the kernel-line twist on the Lorentzian plane is 2c/(r^2 y).
+Intrinsic first-derivative inversion recovers sqrt(mu), c^2, S symbolically; Jacobian of the five observables is -8*c*r*y/(m**8*(r**2 + y**2)).
+At y/r=3/8 the symmetric second prolongation of the square Bianchi equations has full column rank 150 of 150 (verified inverse modulo 1009).
+S=5, mass=12: full metric four-jet rank 630 on 1890 columns, homogeneous rank 420; every row kills all three parameter jets.
+S=85/9, mass=16: full metric four-jet rank 630 on 1890 columns, homogeneous rank 420; every row kills all three parameter jets.
+
+=== curvature_gauge_orbits: python -B solution/check_curvature_gauge_orbits.py   (exit 0, 4 s)
+[standard output identical to solution/curvature-gauge-orbits-check.txt]
+Mixed curvature ratios, single-plane sections and the five-dimensional eigenvalue difference agree symbolically.
+D=5, prime 1009: frame orbit 8, transverse rank 2, curvature quotient 25, Killing jet kernels 5 and 3.
+D=6, prime 1009: frame orbit 12, transverse rank 3, curvature quotient 69, Killing jet kernels 6 and 3.
+D=7, prime 1009: frame orbit 18, transverse rank 3, curvature quotient 147, Killing jet kernels 7 and 4.
+D=8, prime 1009: frame orbit 24, transverse rank 4, curvature quotient 272, Killing jet kernels 8 and 4.
+D=9, prime 1009: frame orbit 32, transverse rank 4, curvature quotient 459, Killing jet kernels 9 and 5.
+D=5, prime 1013: frame orbit 8, transverse rank 2, curvature quotient 25, Killing jet kernels 5 and 3.
+D=6, prime 1013: frame orbit 12, transverse rank 3, curvature quotient 69, Killing jet kernels 6 and 3.
+D=7, prime 1013: frame orbit 18, transverse rank 3, curvature quotient 147, Killing jet kernels 7 and 4.
+D=8, prime 1013: frame orbit 24, transverse rank 4, curvature quotient 272, Killing jet kernels 8 and 4.
+D=9, prime 1013: frame orbit 32, transverse rank 4, curvature quotient 459, Killing jet kernels 9 and 5.
+
+=== review_448_pt1_K9: python -B review/jetcheck.py --K=9   (exit 0, 45 s)
+p=20089 i=3263 params a=3 b=1 mu=20 r0=5 y0=2 labels om=2/7 kP=5/3 kw=-3/11 K=9
+background Ricci-flat to order 7
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 825
+linearized done 7.9 s
+Ricci rows 540 rank 400
+Omega done 15.9 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+E448 done 17.1 s
+(448) rows: 30 (orders<= 2); rank gain over Ricci span = 0  (0 means (448) holds on all vacuum jets)
+(448) rows on gauge jet zero: True
+(448) rows nonzero as functionals: 30
+
+=== review_448_pt2: python -B review/jetcheck.py --K=7 --a=2 --b=1 --mu=12 --r0=4 --y0=3/2 --om=-5/13 --kP=7/2 --kw=9/5   (exit 0, 23 s)
+p=20129 i=9633 params a=2 b=1 mu=12 r0=4 y0=3/2 labels om=-5/13 kP=7/2 kw=9/5 K=7
+background Ricci-flat to order 5
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 540
+linearized done 3.5 s
+Ricci rows 315 rank 240
+Omega done 7.3 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+E448 done 7.9 s
+(448) rows: 5 (orders<= 0); rank gain over Ricci span = 0  (0 means (448) holds on all vacuum jets)
+(448) rows on gauge jet zero: True
+(448) rows nonzero as functionals: 5
+
+=== review_448_pt3: python -B review/jetcheck.py --K=7 --a=7/2 --b=3/2 --mu=31 --r0=6 --y0=5/2 --om=3/4 --kP=-2/9 --kw=4/3   (exit 0, 22 s)
+p=20029 i=9444 params a=7/2 b=3/2 mu=31 r0=6 y0=5/2 labels om=3/4 kP=-2/9 kw=4/3 K=7
+background Ricci-flat to order 5
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 540
+linearized done 3.6 s
+Ricci rows 315 rank 240
+Omega done 7.4 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+E448 done 7.9 s
+(448) rows: 5 (orders<= 0); rank gain over Ricci span = 0  (0 means (448) holds on all vacuum jets)
+(448) rows on gauge jet zero: True
+(448) rows nonzero as functionals: 5
+
+=== review_448_zero_labels: python -B review/jetcheck.py --K=7 --om=0 --kP=0 --kw=0   (exit 0, 22 s)
+p=20089 i=3263 params a=3 b=1 mu=20 r0=5 y0=2 labels om=0 kP=0 kw=0 K=7
+background Ricci-flat to order 5
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 540
+linearized done 3.4 s
+Ricci rows 315 rank 240
+Omega done 7.2 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+E448 done 7.7 s
+(448) rows: 5 (orders<= 0); rank gain over Ricci span = 0  (0 means (448) holds on all vacuum jets)
+(448) rows on gauge jet zero: True
+(448) rows nonzero as functionals: 5
+
+=== review_448_extremal: python -B review/jetcheck.py --K=7 --a=3 --b=1 --mu=16 --r0=5 --y0=2 --om=1/3 --kP=1/5 --kw=-1/2   (exit 0, 22 s)
+p=20089 i=3263 params a=3 b=1 mu=16 r0=5 y0=2 labels om=1/3 kP=1/5 kw=-1/2 K=7
+background Ricci-flat to order 5
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 540
+linearized done 3.6 s
+Ricci rows 315 rank 240
+Omega done 7.5 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+E448 done 8.0 s
+(448) rows: 5 (orders<= 0); rank gain over Ricci span = 0  (0 means (448) holds on all vacuum jets)
+(448) rows on gauge jet zero: True
+(448) rows nonzero as functionals: 5
+
+=== review_448_pt4_K8: python -B review/jetcheck.py --K=8 --a=5 --b=2 --mu=60 --r0=7 --y0=3 --om=-1/6 --kP=11/4 --kw=-7/3   (exit 0, 32 s)
+p=20129 i=9633 params a=5 b=2 mu=60 r0=7 y0=3 labels om=-1/6 kP=11/4 kw=-7/3 K=8
+background Ricci-flat to order 6
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 675
+linearized done 5.5 s
+Ricci rows 420 rank 315
+Omega done 11.1 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+E448 done 11.9 s
+(448) rows: 15 (orders<= 1); rank gain over Ricci span = 0  (0 means (448) holds on all vacuum jets)
+(448) rows on gauge jet zero: True
+(448) rows nonzero as functionals: 15
+
+=== review_448_control_G11: python -B review/jetcheck.py --K=7 --variant=G11   (exit 0, 23 s)
+p=20089 i=3263 params a=3 b=1 mu=20 r0=5 y0=2 labels om=2/7 kP=5/3 kw=-3/11 K=7
+background Ricci-flat to order 5
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 540
+linearized done 3.6 s
+Ricci rows 315 rank 240
+Omega done 7.5 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+E448 done 8.1 s
+(448) rows: 5 (orders<= 0); rank gain over Ricci span = 5  (0 means (448) holds on all vacuum jets)
+(448) rows on gauge jet zero: True
+(448) rows nonzero as functionals: 5
+
+=== review_448_control_d33alt: python -B review/jetcheck.py --K=7 --variant=d33alt   (exit 0, 22 s)
+p=20089 i=3263 params a=3 b=1 mu=20 r0=5 y0=2 labels om=2/7 kP=5/3 kw=-3/11 K=7
+background Ricci-flat to order 5
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 540
+linearized done 3.5 s
+Ricci rows 315 rank 240
+Omega done 7.4 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+E448 done 7.9 s
+(448) rows: 5 (orders<= 0); rank gain over Ricci span = 5  (0 means (448) holds on all vacuum jets)
+(448) rows on gauge jet zero: True
+(448) rows nonzero as functionals: 5
+
+=== review_449_symbol: python -B review/symbol449.py   (exit 0, 3 s)
+a,b,mu,r,y = (3, 1, 20, 5, 2)
+   latitude dy deg 5 roots ['+0.0000+0.0000i', '+0.0000-0.6371i', '+0.0000+0.6371i', '+0.0000+0.7421i', '+0.0000-0.7421i']
+   radial dr deg 5 roots ['-0.0000+0.0000i', '+0.0000+0.0000i', '-0.0000+0.0000i', '+0.0000-0.0000i', '+0.0000+0.0000i']
+   mixed dy+dP/3+dr/2 deg 5 roots ['+0.0000+0.0000i', '-0.0361-0.6386i', '-0.0361+0.6386i', '-0.0489-0.7434i', '-0.0489+0.7434i']
+a,b,mu,r,y = (2, 1, 12, 4, 3/2)
+   latitude dy deg 5 roots ['+0.0000+0.0000i', '+0.0000-0.4410i', '+0.0000+0.4410i', '+0.0000-0.5418i', '+0.0000+0.5418i']
+   radial dr deg 5 roots ['-0.0000+0.0000i', '+0.0000+0.0000i', '-0.0000+0.0000i', '+0.0000-0.0000i', '+0.0000+0.0000i']
+   mixed dy+dP/3+dr/2 deg 5 roots ['+0.0000+0.0000i', '-0.0667-0.4614i', '-0.0667+0.4614i', '-0.1006-0.5638i', '-0.1006+0.5638i']
+
+=== review_104_m0: python -B review/jetcheck.py --K=10 --test=104 --om=0 --kP=0 --kw=0 --variant=save:m0.npz   (exit 0, 74 s)
+p=20089 i=3263 params a=3 b=1 mu=20 r0=5 y0=2 labels om=0 kP=0 kw=0 K=10
+background Ricci-flat to order 8
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 990
+linearized done 10.6 s
+Ricci rows 675 rank 495
+Omega done 22.5 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+struct: RB0[+3][--]==0 True  RB1[+3][-3]==0 True  RB1[33][--]==0 True
+SW done 27.9 s
+slot u: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot um: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot v: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot vm: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot Z: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+25 SW rows: rank on vacuum jets (gain over Ricci) = 15 (25 = C invertible)
+done 29.9 s
+orbit rank (translations + rotations) 10
+T rows 615 rank on vacuum jets = 15
+SW+T joint rank on vacuum = 15
+T rows zero on gauge: True
+saved m0.npz (625, 495) (25, 495)
+
+=== review_104_m1: python -B review/jetcheck.py --K=10 --test=104 --om=2/7 --kP=5/3 --kw=-3/11 --variant=save:m1.npz   (exit 0, 74 s)
+p=20089 i=3263 params a=3 b=1 mu=20 r0=5 y0=2 labels om=2/7 kP=5/3 kw=-3/11 K=10
+background Ricci-flat to order 8
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 990
+linearized done 10.9 s
+Ricci rows 675 rank 495
+Omega done 22.8 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+struct: RB0[+3][--]==0 True  RB1[+3][-3]==0 True  RB1[33][--]==0 True
+SW done 28.2 s
+slot u: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot um: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot v: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot vm: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot Z: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+25 SW rows: rank on vacuum jets (gain over Ricci) = 23 (25 = C invertible)
+done 30.2 s
+orbit rank (translations + rotations) 10
+T rows 615 rank on vacuum jets = 23
+SW+T joint rank on vacuum = 23
+T rows zero on gauge: True
+saved m1.npz (625, 495) (25, 495)
+
+=== review_104_m2: python -B review/jetcheck.py --K=10 --test=104 --om=-5/13 --kP=7/2 --kw=9/5 --variant=save:m2.npz   (exit 0, 73 s)
+p=20089 i=3263 params a=3 b=1 mu=20 r0=5 y0=2 labels om=-5/13 kP=7/2 kw=9/5 K=10
+background Ricci-flat to order 8
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 990
+linearized done 10.9 s
+Ricci rows 675 rank 495
+Omega done 22.9 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+struct: RB0[+3][--]==0 True  RB1[+3][-3]==0 True  RB1[33][--]==0 True
+SW done 28.4 s
+slot u: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot um: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot v: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot vm: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot Z: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+25 SW rows: rank on vacuum jets (gain over Ricci) = 23 (25 = C invertible)
+done 30.4 s
+orbit rank (translations + rotations) 10
+T rows 615 rank on vacuum jets = 23
+SW+T joint rank on vacuum = 23
+T rows zero on gauge: True
+saved m2.npz (625, 495) (25, 495)
+
+=== review_104_m3: python -B review/jetcheck.py --K=10 --test=104 --om=3/4 --kP=-2/9 --kw=4/3 --variant=save:m3.npz   (exit 0, 75 s)
+p=20089 i=3263 params a=3 b=1 mu=20 r0=5 y0=2 labels om=3/4 kP=-2/9 kw=4/3 K=10
+background Ricci-flat to order 8
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 990
+linearized done 11.0 s
+Ricci rows 675 rank 495
+Omega done 23.2 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+struct: RB0[+3][--]==0 True  RB1[+3][-3]==0 True  RB1[33][--]==0 True
+SW done 28.7 s
+slot u: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot um: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot v: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot vm: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot Z: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+25 SW rows: rank on vacuum jets (gain over Ricci) = 23 (25 = C invertible)
+done 30.7 s
+orbit rank (translations + rotations) 10
+T rows 615 rank on vacuum jets = 23
+SW+T joint rank on vacuum = 23
+T rows zero on gauge: True
+saved m3.npz (625, 495) (25, 495)
+
+=== review_104_m4: python -B review/jetcheck.py --K=10 --test=104 --om=1/9 --kP=13/5 --kw=-8/7 --variant=save:m4.npz   (exit 0, 75 s)
+p=20089 i=3263 params a=3 b=1 mu=20 r0=5 y0=2 labels om=1/9 kP=13/5 kw=-8/7 K=10
+background Ricci-flat to order 8
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 990
+linearized done 10.9 s
+Ricci rows 675 rank 495
+Omega done 23.1 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+struct: RB0[+3][--]==0 True  RB1[+3][-3]==0 True  RB1[33][--]==0 True
+SW done 28.6 s
+slot u: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot um: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot v: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot vm: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+slot Z: rank gain over Ricci+2-jets = 0 (0 = order two on vacuum); zero on gauge: True
+25 SW rows: rank on vacuum jets (gain over Ricci) = 23 (25 = C invertible)
+done 30.5 s
+orbit rank (translations + rotations) 10
+T rows 615 rank on vacuum jets = 23
+SW+T joint rank on vacuum = 23
+T rows zero on gauge: True
+saved m4.npz (625, 495) (25, 495)
+
+=== review_450_labels: python -B review/jetcheck.py --K=12 --test=450 --om=2/7 --kP=5/3 --kw=-3/11   (exit 0, 127 s)
+p=20089 i=3263 params a=3 b=1 mu=20 r0=5 y0=2 labels om=2/7 kP=5/3 kw=-3/11 K=12
+background Ricci-flat to order 10
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 1365
+linearized done 19.8 s
+Ricci rows 990 rank 715
+Omega done 41.3 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+vacuum jets with W-jets(<=K-2)=0: dim 525
+param jets: W rows vanish: False  Ricci vanish: False
+proj to 2-jets: dim gauge=50, dim kerW=50, excess of kerW over gauge=0, over gauge+params=0 (params add 3)
+proj to 3-jets: dim gauge=75, dim kerW=75, excess of kerW over gauge=0, over gauge+params=0 (params add 3)
+proj to 4-jets: dim gauge=105, dim kerW=105, excess of kerW over gauge=0, over gauge+params=0 (params add 3)
+proj to 5-jets: dim gauge=140, dim kerW=140, excess of kerW over gauge=0, over gauge+params=0 (params add 3)
+linear-cyclic gauges: Ricci vanish False  W vanish False
+proj 2: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0
+proj 3: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0
+proj 4: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0
+proj 5: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0
+
+=== review_450_zero_labels: python -B review/jetcheck.py --K=12 --test=450 --om=0 --kP=0 --kw=0   (exit 0, 126 s)
+p=20089 i=3263 params a=3 b=1 mu=20 r0=5 y0=2 labels om=0 kP=0 kw=0 K=12
+background Ricci-flat to order 10
+frame normalized
+L aligned: boost weights +2,+1 vanish
+unknowns 1365
+linearized done 19.4 s
+Ricci rows 990 rank 715
+Omega done 40.5 s
+gauge invariance of Omega and Ricci verified on a random gauge jet
+Omega values at p: rank gain over Ricci 5 (expect 5)
+vacuum jets with W-jets(<=K-2)=0: dim 534
+param jets: W rows vanish: True  Ricci vanish: True
+proj to 2-jets: dim gauge=47, dim kerW=59, excess of kerW over gauge=12, over gauge+params=9 (params add 3)
+proj to 3-jets: dim gauge=72, dim kerW=84, excess of kerW over gauge=12, over gauge+params=9 (params add 3)
+proj to 4-jets: dim gauge=102, dim kerW=114, excess of kerW over gauge=12, over gauge+params=9 (params add 3)
+proj to 5-jets: dim gauge=137, dim kerW=149, excess of kerW over gauge=12, over gauge+params=9 (params add 3)
+linear-cyclic gauges: Ricci vanish True  W vanish True
+proj 2: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0
+proj 3: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0
+proj 4: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0
+proj 5: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0
+
+=== review_104_combine: python -B review/combine104.py m0.npz m1.npz m2.npz m3.npz m4.npz   (exit 0, 1 s)
+files ['m0.npz', 'm1.npz', 'm2.npz', 'm3.npz', 'm4.npz']
+orbit rank 10 | T-values span (mod orbit): 25 | graph rank (T,SW): 25 | SW-values span: 25
+SW is a function of T across labels: True | C invertible (rank 25): True
+
+all programs finished after 1055 s
+
+PASS cartesian_axis: exit status 0
+PASS curvature_closure: exit status 0
+PASS curvature_gauge_orbits: exit status 0
+PASS extreme_reconstruction: exit status 0
+PASS kernel: exit status 0
+PASS local_rigidity: exit status 0
+PASS review_104_combine: exit status 0
+PASS review_104_m0: exit status 0
+PASS review_104_m1: exit status 0
+PASS review_104_m2: exit status 0
+PASS review_104_m3: exit status 0
+PASS review_104_m4: exit status 0
+PASS review_448_control_G11: exit status 0
+PASS review_448_control_d33alt: exit status 0
+PASS review_448_extremal: exit status 0
+PASS review_448_pt1_K9: exit status 0
+PASS review_448_pt2: exit status 0
+PASS review_448_pt3: exit status 0
+PASS review_448_pt4_K8: exit status 0
+PASS review_448_zero_labels: exit status 0
+PASS review_449_symbol: exit status 0
+PASS review_450_labels: exit status 0
+PASS review_450_zero_labels: exit status 0
+PASS separated_helicities: exit status 0
+PASS square_bianchi: exit status 0
+PASS weyl_fifth_equation: exit status 0
+PASS weyl_mode_jets: exit status 0
+PASS weyl_plane_jets: exit status 0
+PASS weyl_spacetime_jets: exit status 0
+PASS weyl_wave_transforms: exit status 0
+PASS cartesian_axis: standard output identical to the run's recorded output
+PASS curvature_closure: standard output identical to the run's recorded output
+PASS curvature_gauge_orbits: standard output identical to the run's recorded output
+PASS extreme_reconstruction: standard output identical to the run's recorded output
+PASS kernel: standard output identical to the run's recorded output
+PASS local_rigidity: standard output identical to the run's recorded output
+PASS separated_helicities: standard output identical to the run's recorded output
+PASS square_bianchi: standard output identical to the run's recorded output
+PASS weyl_fifth_equation: standard output identical to the run's recorded output
+PASS weyl_mode_jets: standard output identical to the run's recorded output
+PASS weyl_plane_jets: standard output identical to the run's recorded output
+PASS weyl_spacetime_jets: standard output identical to the run's recorded output
+PASS weyl_wave_transforms: standard output identical to the run's recorded output
+PASS weyl_fifth_equation: prints 'Two rows of F and the first row of J give z=4(4c/x-k)/3 and G=nu-3k/x+12c/x^2 id'
+PASS weyl_fifth_equation: prints 'Independent five-component ODE, prime 1009: 60 radial germs satisfy the scalar i'
+PASS weyl_fifth_equation: prints 'Independent five-component ODE, prime 1013: 60 radial germs satisfy the scalar i'
+PASS review_448_pt1_K9: prints 'Omega values at p: rank gain over Ricci 5 (expect 5)'
+PASS review_448_pt1_K9: prints 'gauge invariance of Omega and Ricci verified on a random gauge jet'
+PASS review_448_pt1_K9: (448): 30 rows, rank gain 0 over the Ricci span, zero on gauge, nonzero as functionals
+PASS review_448_pt2: prints 'Omega values at p: rank gain over Ricci 5 (expect 5)'
+PASS review_448_pt2: prints 'gauge invariance of Omega and Ricci verified on a random gauge jet'
+PASS review_448_pt2: (448): 5 rows, rank gain 0 over the Ricci span, zero on gauge, nonzero as functionals
+PASS review_448_pt3: prints 'Omega values at p: rank gain over Ricci 5 (expect 5)'
+PASS review_448_pt3: prints 'gauge invariance of Omega and Ricci verified on a random gauge jet'
+PASS review_448_pt3: (448): 5 rows, rank gain 0 over the Ricci span, zero on gauge, nonzero as functionals
+PASS review_448_zero_labels: prints 'Omega values at p: rank gain over Ricci 5 (expect 5)'
+PASS review_448_zero_labels: prints 'gauge invariance of Omega and Ricci verified on a random gauge jet'
+PASS review_448_zero_labels: (448): 5 rows, rank gain 0 over the Ricci span, zero on gauge, nonzero as functionals
+PASS review_448_extremal: prints 'Omega values at p: rank gain over Ricci 5 (expect 5)'
+PASS review_448_extremal: prints 'gauge invariance of Omega and Ricci verified on a random gauge jet'
+PASS review_448_extremal: (448): 5 rows, rank gain 0 over the Ricci span, zero on gauge, nonzero as functionals
+PASS review_448_pt4_K8: prints 'Omega values at p: rank gain over Ricci 5 (expect 5)'
+PASS review_448_pt4_K8: prints 'gauge invariance of Omega and Ricci verified on a random gauge jet'
+PASS review_448_pt4_K8: (448): 15 rows, rank gain 0 over the Ricci span, zero on gauge, nonzero as functionals
+PASS review_448_control_G11: the deliberately wrong variant fails (rank gain 5)
+PASS review_448_control_d33alt: the deliberately wrong variant fails (rank gain 5)
+PASS weyl_plane_jets: prints 'Cartesian dyads, prime 1013, total <= 4, time <= 4: rank 630/630.'
+PASS weyl_mode_jets: prints 'Separated ODEs, (S,c,mu)=(5, 2, 12), prime 1009, total <= 4, time <= 4: rank 630'
+PASS weyl_spacetime_jets: prints 'order 4 Ricci 1610 of 1890 Weyl jet 630 of 630 missing 0'
+PASS review_449_symbol: (3, 1, 20, 5, 2), covector latitude dy + tau dt: five roots tau, four with |Im| > 0.1
+PASS review_449_symbol: (3, 1, 20, 5, 2), covector mixed dy+dP/3+dr/2 + tau dt: five roots tau, four with |Im| > 0.1
+PASS review_449_symbol: (2, 1, 12, 4, 3/2), covector latitude dy + tau dt: five roots tau, four with |Im| > 0.1
+PASS review_449_symbol: (2, 1, 12, 4, 3/2), covector mixed dy+dP/3+dr/2 + tau dt: five roots tau, four with |Im| > 0.1
+PASS extreme_reconstruction: prints the divisor 24c/x^4
+PASS extreme_reconstruction: prints span 25
+PASS extreme_reconstruction: prints 'Prime 1009: five radial slots and four derivatives recovered on 36 generic, 36 d'
+PASS extreme_reconstruction: prints 'Prime 1013: five radial slots and four derivatives recovered on 36 generic, 36 d'
+PASS review_104_m0: all five slots
+PASS review_104_m0: prints 'struct: RB0[+3][--]==0 True  RB1[+3][-3]==0 True  RB1[33][--]==0 True'
+PASS review_104_m0: prints 'orbit rank (translations + rotations) 10'
+PASS review_104_m0: prints 'T rows zero on gauge: True'
+PASS review_104_m1: all five slots
+PASS review_104_m1: prints 'struct: RB0[+3][--]==0 True  RB1[+3][-3]==0 True  RB1[33][--]==0 True'
+PASS review_104_m1: prints 'orbit rank (translations + rotations) 10'
+PASS review_104_m1: prints 'T rows zero on gauge: True'
+PASS review_104_m2: all five slots
+PASS review_104_m2: prints 'struct: RB0[+3][--]==0 True  RB1[+3][-3]==0 True  RB1[33][--]==0 True'
+PASS review_104_m2: prints 'orbit rank (translations + rotations) 10'
+PASS review_104_m2: prints 'T rows zero on gauge: True'
+PASS review_104_m3: all five slots
+PASS review_104_m3: prints 'struct: RB0[+3][--]==0 True  RB1[+3][-3]==0 True  RB1[33][--]==0 True'
+PASS review_104_m3: prints 'orbit rank (translations + rotations) 10'
+PASS review_104_m3: prints 'T rows zero on gauge: True'
+PASS review_104_m4: all five slots
+PASS review_104_m4: prints 'struct: RB0[+3][--]==0 True  RB1[+3][-3]==0 True  RB1[33][--]==0 True'
+PASS review_104_m4: prints 'orbit rank (translations + rotations) 10'
+PASS review_104_m4: prints 'T rows zero on gauge: True'
+PASS review_104_combine: prints 'orbit rank 10 | T-values span (mod orbit): 25 | graph rank (T,SW): 25 | SW-value'
+PASS review_104_combine: prints 'SW is a function of T across labels: True | C invertible (rank 25): True'
+PASS separated_helicities: prints 'The ++ cyclic determinant is -216 bplus^10.'
+PASS review_450_labels: projection to 2-jets: excess of ker W over gauge 0
+PASS review_450_labels: projection to 3-jets: excess of ker W over gauge 0
+PASS review_450_labels: projection to 4-jets: excess of ker W over gauge 0
+PASS review_450_labels: projection to 5-jets: excess of ker W over gauge 0
+PASS review_450_zero_labels: zero labels, 2- to 5-jets: excess 12 over gauge and 9 over gauge+parameters
+PASS review_450_zero_labels: prints 'proj 2: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0'
+PASS review_450_zero_labels: prints 'proj 3: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0'
+PASS review_450_zero_labels: prints 'proj 4: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0'
+PASS review_450_zero_labels: prints 'proj 5: excess of kerW over gauge(+params+linear-cyclic gauges if labels 0) = 0'
+PASS local_rigidity: prints 'S=5, mass=12: full metric four-jet rank 630 on 1890 columns, homogeneous rank 42'
+PASS curvature_closure: prints 'gauge jets 627, with parameters 630 of 840' 2 times
+PASS cartesian_axis: prints 'gauge rank 627, with parameter jets 630' 2 times
+PASS square_bianchi: prints 'These minors give rank at least 45 of 50 at every real t>0.'
+PASS curvature_gauge_orbits: prints 'D=5, prime 1009: frame orbit 8, transverse rank 2, curvature quotient 25, Killin'
+PASS kernel: prints 'D=5: transverse combined rank 10, aligned rank 5, aligned kernel 5'
+
+115/115 tests passed

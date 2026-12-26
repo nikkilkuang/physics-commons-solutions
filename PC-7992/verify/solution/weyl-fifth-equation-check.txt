@@ -1,0 +1,4 @@
+Two rows of F and the first row of J give z=4(4c/x-k)/3 and G=nu-3k/x+12c/x^2 identically.
+Independent five-component ODE, prime 1009: 60 radial germs satisfy the scalar identity and its first three derivatives.
+Independent five-component ODE, prime 1013: 60 radial germs satisfy the scalar identity and its first three derivatives.
+In the Carter metric the highest operator is a nonzero base multiple of q L^2 (symbol(F)+3 k(partial_w)/r).

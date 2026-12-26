@@ -1,0 +1,6 @@
+D=5: transverse combined rank 10, aligned rank 5, aligned kernel 5, sampled horizontal twist ranks 2..2.
+D=6: transverse combined rank 15, aligned rank 6, aligned kernel 9, sampled horizontal twist ranks 2..4.
+D=7: transverse combined rank 21, aligned rank 7, aligned kernel 14, sampled horizontal twist ranks 4..4.
+D=8: transverse combined rank 28, aligned rank 8, aligned kernel 20, sampled horizontal twist ranks 4..6.
+D=9: transverse combined rank 36, aligned rank 9, aligned kernel 27, sampled horizontal twist ranks 6..6.
+Twist-free control: Ricci and outgoing extreme zero for any profile, opposite extreme proportional to its second derivative.

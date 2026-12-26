@@ -1,0 +1,3 @@
+order 3 Ricci 735 of 840 Weyl jet 280 of 280 missing 0
+Lower + Ricci 840 after L wave 845
+order 4 Ricci 1610 of 1890 Weyl jet 630 of 630 missing 0

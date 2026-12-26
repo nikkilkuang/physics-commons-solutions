@@ -1,0 +1,11 @@
+Mixed curvature ratios, single-plane sections and the five-dimensional eigenvalue difference agree symbolically.
+D=5, prime 1009: frame orbit 8, transverse rank 2, curvature quotient 25, Killing jet kernels 5 and 3.
+D=6, prime 1009: frame orbit 12, transverse rank 3, curvature quotient 69, Killing jet kernels 6 and 3.
+D=7, prime 1009: frame orbit 18, transverse rank 3, curvature quotient 147, Killing jet kernels 7 and 4.
+D=8, prime 1009: frame orbit 24, transverse rank 4, curvature quotient 272, Killing jet kernels 8 and 4.
+D=9, prime 1009: frame orbit 32, transverse rank 4, curvature quotient 459, Killing jet kernels 9 and 5.
+D=5, prime 1013: frame orbit 8, transverse rank 2, curvature quotient 25, Killing jet kernels 5 and 3.
+D=6, prime 1013: frame orbit 12, transverse rank 3, curvature quotient 69, Killing jet kernels 6 and 3.
+D=7, prime 1013: frame orbit 18, transverse rank 3, curvature quotient 147, Killing jet kernels 7 and 4.
+D=8, prime 1013: frame orbit 24, transverse rank 4, curvature quotient 272, Killing jet kernels 8 and 4.
+D=9, prime 1013: frame orbit 32, transverse rank 4, curvature quotient 459, Killing jet kernels 9 and 5.

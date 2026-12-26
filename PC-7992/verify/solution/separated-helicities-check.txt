@@ -1,0 +1,3 @@
+The angular principal polynomial is z(z^2-h)(z^2-4h). The ++ cyclic determinant is -216 bplus^10.
+The scaled polynomial and first root corrections agree symbolically for general cyclic labels.
+Both original ODEs at (r,y)=(4,3/2) have real physical momenta. All five ++ leading coefficients are nonzero; the Fourier labels can be integral along multiples of nine.

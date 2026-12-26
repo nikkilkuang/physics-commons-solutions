@@ -1,0 +1,10 @@
+Connected block 12 by 7: order-6 minor -8192*t*(t**2 + 1)*(t**2 + 4).
+Connected block 12 by 7: order-6 minor -12288*t*(t**2 + 1).
+Connected block 12 by 7: order-6 minor 4096*t**2*(t**2 + 1)*(4*t**2 + 7).
+Connected block 12 by 4: order-3 minor 256*t.
+Connected block 16 by 6: order-6 minor 32768*t*(t**2 + 1)**2.
+Connected block 12 by 6: order-6 minor -24576*t*(t**2 + 1)**2.
+Connected block 12 by 6: order-6 minor 24576*t*(t**2 + 1)**2.
+Connected block 12 by 7: order-6 minor -4096*(t**2 + 1)*(t**2 + 2)*(t**2 + 4).
+These minors give rank at least 45 of 50 at every real t>0.
+Homogeneous cubic metric jets: curvature-derivative rank 175, Ricci-derivative rank 70; the vacuum difference is 105.

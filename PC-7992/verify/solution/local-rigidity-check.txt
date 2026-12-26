@@ -1,0 +1,5 @@
+Symbolic Carter metric: R_rQrQ/W(F)_rQrQ = -6 mu/Sigma^3; the kernel-line twist on the Lorentzian plane is 2c/(r^2 y).
+Intrinsic first-derivative inversion recovers sqrt(mu), c^2, S symbolically; Jacobian of the five observables is -8*c*r*y/(m**8*(r**2 + y**2)).
+At y/r=3/8 the symmetric second prolongation of the square Bianchi equations has full column rank 150 of 150 (verified inverse modulo 1009).
+S=5, mass=12: full metric four-jet rank 630 on 1890 columns, homogeneous rank 420; every row kills all three parameter jets.
+S=85/9, mass=16: full metric four-jet rank 630 on 1890 columns, homogeneous rank 420; every row kills all three parameter jets.

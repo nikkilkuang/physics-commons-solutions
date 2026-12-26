@@ -1,0 +1,4 @@
+Separated ODEs, (S,c,mu)=(5, 2, 12), prime 1009, total <= 4, time <= 4: rank 630/630.
+Separated ODEs, (S,c,mu)=(5, 2, 12), prime 1009, total <= 6, time <= 2: rank 2030/2030.
+Separated ODEs, (S,c,mu)=(0, 0, 0), prime 1009, total <= 11, time <= 2: rank 15405/15405.
+Separated ODEs, (S,c,mu)=(0, 0, 0), prime 1009, total <= 12, time <= 2: rank 20930/20930.

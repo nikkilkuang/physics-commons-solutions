@@ -1,0 +1,4 @@
+Four full coefficient rows agree with the original angular pencil. The second differentiated divisor is 24c/x^4.
+The eigenvector on z=2s is (1,t,t^2,-t^3/2,t^4/4); its two-coordinate products span dimension 25.
+Prime 1009: five radial slots and four derivatives recovered on 36 generic, 36 double-zero G, and 36 zero-frequency germs.
+Prime 1013: five radial slots and four derivatives recovered on 36 generic, 36 double-zero G, and 36 zero-frequency germs.

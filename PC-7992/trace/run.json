@@ -1,0 +1,42 @@
+{
+  "problem": "PC-7992",
+  "problem_title": "Gauge-invariant master evolution for generically rotating Myers–Perry black holes",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-7992",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T21:26:42Z",
+  "end_utc": "2026-12-25T21:25:38Z",
+  "wall_clock_h": 23.98,
+  "codex_sessions": 2,
+  "codex_resumes": 1,
+  "api_cost_usd_estimated": 669,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "records_in_stream": {
+    "lines": 14134,
+    "command_executions": 6799,
+    "commands_never_completed": 1,
+    "file_changes": 143,
+    "agent_messages": 238,
+    "harness_error_items": 4,
+    "stream_reconnect_errors": 2,
+    "item_started_lines": 6943,
+    "bookkeeping_lines": 5,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "189019050ef6d0ca95ea73eda4e28144d8ea55cee8d40d2fd2751d721fda3588",
+    "sha256_uncompressed": "03d3cc59929daedf9c8a7c276ef698b3488cf3bfcd22f47bf426ad3f8645e2f5",
+    "bytes_uncompressed": 8391313,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 13986,
+    "timestamps_in_stream": false,
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

@@ -1,0 +1,2 @@
+Cartesian rotation axis 1: gauge rank 627, with parameter jets 630; measured+Ricci third-jet rank 210; all 25 wave rows reduce to the 410 old rows modulo 1009.
+Cartesian rotation axis 2: gauge rank 627, with parameter jets 630; measured+Ricci third-jet rank 210; all 25 wave rows reduce to the 410 old rows modulo 1009.
