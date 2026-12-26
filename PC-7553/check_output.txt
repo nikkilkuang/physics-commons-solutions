@@ -1,0 +1,639 @@
+PC-7553 verification: bash verify/run.sh 16
+Python 3.12.16 | numpy 2.2.6 | sympy 1.14.0 | mpmath 1.3.0 | jax 0.12.2 | jaxlib 0.12.2
+started 2026-12-26T05:10:32Z, 16 checks at a time
+
+==================== check_variation (exit code 0)
+$ python3 check_variation.py
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+max residual: d theta_k along l 1.1e-15 ; d theta_l along k 1.1e-15 ; controls: without G_kl 0.508, without theta_k theta_l 0.116 ; sizes: variation 0.99, G_kl 0.51, theta_k theta_l 0.18
+
+==================== check_graph_formula (exit code 0)
+$ python3 check_graph_formula.py
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=4: max|formula - direct| = 4.4e-16   size of theta 1.33   controls: Kb coefficient 1 instead of 2: 1.2e-02 ; without |dU|^2 thb/2: 1.4e-02   (A.1): second form 4.4e-16, connection 1.1e-16
+D=5: max|formula - direct| = 8.9e-16   size of theta 1.90   controls: Kb coefficient 1 instead of 2: 3.9e-02 ; without |dU|^2 thb/2: 5.6e-02   (A.1): second form 4.4e-16, connection 2.2e-16
+
+==================== check_main_theorem_1 (exit code 0)
+$ python3 check_main_theorem.py 1 21
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+seed 1, 21 points per direction, (a1,a2,a3) = (0.07,-0.11,0.05)
+equilibrium cut: max|theta_k| 0.0e+00  theta_l in [-1.517,-0.123]  max|k-d_v| 0.0e+00
+Lemma 3: max|V-psi| 1.65e-07 ; principal eigenvalue of -L 0.8016 ; control (L instead of L^dagger): max|V-psi| 2.09e-01
+Wald entropy 2pi int Q = 7.610085941476   RHS = delta Q part 0.223242040 - theta part 0.744643705 = -0.5214016650  [25s]
+equilibrium: max |S - Wald entropy| over the five functionals below 3.7e-12
+h=0.004: |U|max/h 0.456  |V_T-psi|max/h 1.055  residual 1e-13
+h=0.002: |U|max/h 0.455  |V_T-psi|max/h 1.057  residual 6e-14
+  S[g;C]  (T(C), V)                          dS/de = -0.5214016652   minus RHS: h=4e-3 -1.41e-09, h=2e-3 -1.29e-10
+  S_on    (C, V_C)                           dS/de = -0.5214016650   minus RHS: h=4e-3 -2.70e-09, h=2e-3 8.94e-11
+  control: clock 1.1 V                       dS/de = -0.5018565597   minus RHS: h=4e-3 1.95e-02, h=2e-3 1.95e-02
+  control: L in place of L^dagger            dS/de = -0.5511230167   minus RHS: h=4e-3 -2.97e-02, h=2e-3 -2.97e-02
+  control: no clock term (Dong form on T)    dS/de = -0.7168527200   minus RHS: h=4e-3 -1.95e-01, h=2e-3 -1.95e-01
+time 44s
+
+==================== check_main_theorem_2 (exit code 0)
+$ python3 check_main_theorem.py 2 19 0.2,0.1,-0.15
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+seed 2, 19 points per direction, (a1,a2,a3) = (0.2,0.1,-0.15)
+equilibrium cut: max|theta_k| 0.0e+00  theta_l in [-1.839,-0.313]  max|k-d_v| 0.0e+00
+Lemma 3: max|V-psi| 4.35e-09 ; principal eigenvalue of -L 0.9949 ; control (L instead of L^dagger): max|V-psi| 3.42e-01
+Wald entropy 2pi int Q = 17.891364835373   RHS = delta Q part -0.674643316 - theta part -2.967665278 = 2.2930219615  [27s]
+equilibrium: max |S - Wald entropy| over the five functionals below 3.6e-15
+h=0.004: |U|max/h 0.929  |V_T-psi|max/h 0.501  residual 2e-14
+h=0.002: |U|max/h 0.929  |V_T-psi|max/h 0.501  residual 5e-14
+  S[g;C]  (T(C), V)                          dS/de = 2.2930219614   minus RHS: h=4e-3 -6.21e-09, h=2e-3 -8.98e-11
+  S_on    (C, V_C)                           dS/de = 2.2930219616   minus RHS: h=4e-3 -3.17e-09, h=2e-3 8.51e-11
+  control: clock 1.1 V                       dS/de = 2.4185718358   minus RHS: h=4e-3 1.26e-01, h=2e-3 1.26e-01
+  control: L in place of L^dagger            dS/de = 2.8913920759   minus RHS: h=4e-3 5.98e-01, h=2e-3 5.98e-01
+  control: no clock term (Dong form on T)    dS/de = 1.0375232180   minus RHS: h=4e-3 -1.26e+00, h=2e-3 -1.26e+00
+time 38s
+
+==================== check_main_theorem_3 (exit code 0)
+$ python3 check_main_theorem.py 2 19
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+seed 2, 19 points per direction, (a1,a2,a3) = (0.07,-0.11,0.05)
+equilibrium cut: max|theta_k| 0.0e+00  theta_l in [-1.839,-0.313]  max|k-d_v| 0.0e+00
+Lemma 3: max|V-psi| 4.35e-09 ; principal eigenvalue of -L 0.9949 ; control (L instead of L^dagger): max|V-psi| 3.42e-01
+Wald entropy 2pi int Q = 6.781030317897   RHS = delta Q part 2.895828275 - theta part -0.991374464 = 3.8872027393  [27s]
+equilibrium: max |S - Wald entropy| over the five functionals below 1.8e-15
+h=0.004: |U|max/h 0.929  |V_T-psi|max/h 0.501  residual 2e-14
+h=0.002: |U|max/h 0.929  |V_T-psi|max/h 0.501  residual 5e-14
+  S[g;C]  (T(C), V)                          dS/de = 3.8872027391   minus RHS: h=4e-3 -2.37e-09, h=2e-3 -1.51e-10
+  S_on    (C, V_C)                           dS/de = 3.8872027392   minus RHS: h=4e-3 -1.12e-09, h=2e-3 -8.35e-11
+  control: clock 1.1 V                       dS/de = 4.0895371861   minus RHS: h=4e-3 2.02e-01, h=2e-3 2.02e-01
+  control: L in place of L^dagger            dS/de = 3.7629812982   minus RHS: h=4e-3 -1.24e-01, h=2e-3 -1.24e-01
+  control: no clock term (Dong form on T)    dS/de = 1.8638582695   minus RHS: h=4e-3 -2.02e+00, h=2e-3 -2.02e+00
+time 38s
+
+==================== check_main_theorem_form24 (exit code 0)
+$ python3 check_main_theorem_form24.py 2 21 0.15
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+N 21 e 0.15 seed 2 max|theta_k| 0.264 max|theta_l| 1.803 max|omega| 0.311
+  (5.1) max error 5.87e-07 of 4.16 ;  (5.2) max error 7.46e-07 of 3.95
+  adjointness of measured variations: -6.652e-09 (terms of size 7.89)
+  (2.4): S(0) = 6.7810303179, dS/de = 3.8872027391
+time 17s
+
+==================== check_main_theorem_clock (exit code 0)
+$ python3 check_main_theorem_clock.py 2 15
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+seed 2 N 15 nodes 11 S(0): [6.78103032 6.78103032 6.78103032 6.78103032]
+  clock of the pair, a=1                     dS/de = 3.887202737   minus first line 0.00e+00
+  a(x) not constant, full s^A                dS/de = 3.887202736   minus first line -3.76e-10
+  control: coefficient of d_v omega halved   dS/de = 3.989458733   minus first line 1.02e-01
+  control: s^A dropped                       dS/de = 4.249996859   minus first line 3.63e-01
+time 13s
+
+==================== check_main_theorem_balance (exit code 0)
+$ python3 check_main_theorem_balance.py 2 21 0.15
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+seed 2 N 21 e 0.15 : max|theta_k| on C 0.264, |U| max 0.141, V in [0.679,1.331], max|K_AB on T| 0.096
+  d/ds A[T]/4 = 0.0303318403 ; right side of (6.4) = 0.0303318403 ; difference 9.3e-12 ; controls: 1.1V -3.0e-03, L instead of L^dagger 3.2e-02
+time 12s
+
+==================== check_main_theorem_seed7_N19 (exit code 0)
+$ python3 check_main_theorem.py 7 19 0.3,-0.2,0.1
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+seed 7, 19 points per direction, (a1,a2,a3) = (0.3,-0.2,0.1)
+equilibrium cut: max|theta_k| 0.0e+00  theta_l in [-3.143,-0.428]  max|k-d_v| 0.0e+00
+Lemma 3: max|V-psi| 6.77e-05 ; principal eigenvalue of -L 1.0200 ; control (L instead of L^dagger): max|V-psi| 2.60e-01
+Wald entropy 2pi int Q = 1.601371982583   RHS = delta Q part -5.244497772 - theta part -3.211479297 = -2.0330184747  [25s]
+equilibrium: max |S - Wald entropy| over the five functionals below 1.5e-07
+h=0.004: |U|max/h 0.910  |V_T-psi|max/h 0.831  residual 4e-09
+h=0.002: |U|max/h 0.910  |V_T-psi|max/h 0.829  residual 2e-09
+  S[g;C]  (T(C), V)                          dS/de = -2.0330127284   minus RHS: h=4e-3 5.69e-06, h=2e-3 5.75e-06
+  S_on    (C, V_C)                           dS/de = -2.0329698881   minus RHS: h=4e-3 4.86e-05, h=2e-3 4.86e-05
+  control: clock 1.1 V                       dS/de = -1.7847935345   minus RHS: h=4e-3 2.48e-01, h=2e-3 2.48e-01
+  control: L in place of L^dagger            dS/de = -1.8252432054   minus RHS: h=4e-3 2.08e-01, h=2e-3 2.08e-01
+  control: no clock term (Dong form on T)    dS/de = -4.5152046679   minus RHS: h=4e-3 -2.48e+00, h=2e-3 -2.48e+00
+time 39s
+
+==================== check_main_theorem_seed7_N27 (exit code 0)
+$ python3 check_main_theorem.py 7 27 0.3,-0.2,0.1
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+seed 7, 27 points per direction, (a1,a2,a3) = (0.3,-0.2,0.1)
+equilibrium cut: max|theta_k| 0.0e+00  theta_l in [-3.263,-0.427]  max|k-d_v| 0.0e+00
+Lemma 3: max|V-psi| 2.20e-06 ; principal eigenvalue of -L 1.0200 ; control (L instead of L^dagger): max|V-psi| 2.58e-01
+Wald entropy 2pi int Q = 1.601371900844   RHS = delta Q part -5.244489649 - theta part -3.211484943 = -2.0330047061  [28s]
+equilibrium: max |S - Wald entropy| over the five functionals below 7.2e-10
+h=0.004: |U|max/h 0.911  |V_T-psi|max/h 0.833  residual 1e-10
+h=0.002: |U|max/h 0.911  |V_T-psi|max/h 0.830  residual 6e-11
+  S[g;C]  (T(C), V)                          dS/de = -2.0330045126   minus RHS: h=4e-3 1.35e-07, h=2e-3 1.94e-07
+  S_on    (C, V_C)                           dS/de = -2.0330044679   minus RHS: h=4e-3 2.26e-07, h=2e-3 2.38e-07
+  control: clock 1.1 V                       dS/de = -1.7847849374   minus RHS: h=4e-3 2.48e-01, h=2e-3 2.48e-01
+  control: L in place of L^dagger            dS/de = -1.8252341542   minus RHS: h=4e-3 2.08e-01, h=2e-3 2.08e-01
+  control: no clock term (Dong form on T)    dS/de = -4.5152002646   minus RHS: h=4e-3 -2.48e+00, h=2e-3 -2.48e+00
+time 79s
+
+==================== check_main_theorem_seed7_N35 (exit code 0)
+$ python3 check_main_theorem.py 7 35 0.3,-0.2,0.1
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+seed 7, 35 points per direction, (a1,a2,a3) = (0.3,-0.2,0.1)
+equilibrium cut: max|theta_k| 0.0e+00  theta_l in [-3.236,-0.426]  max|k-d_v| 0.0e+00
+Lemma 3: max|V-psi| 7.63e-08 ; principal eigenvalue of -L 1.0200 ; control (L instead of L^dagger): max|V-psi| 2.60e-01
+Wald entropy 2pi int Q = 1.601371900815   RHS = delta Q part -5.244489450 - theta part -3.211484881 = -2.0330045695  [28s]
+equilibrium: max |S - Wald entropy| over the five functionals below 1.0e-12
+h=0.004: |U|max/h 0.913  |V_T-psi|max/h 0.831  residual 6e-12
+h=0.002: |U|max/h 0.913  |V_T-psi|max/h 0.829  residual 2e-12
+  S[g;C]  (T(C), V)                          dS/de = -2.0330045831   minus RHS: h=4e-3 -7.17e-08, h=2e-3 -1.36e-08
+  S_on    (C, V_C)                           dS/de = -2.0330045802   minus RHS: h=4e-3 -2.31e-08, h=2e-3 -1.07e-08
+  control: clock 1.1 V                       dS/de = -1.7847850098   minus RHS: h=4e-3 2.48e-01, h=2e-3 2.48e-01
+  control: L in place of L^dagger            dS/de = -1.8252342298   minus RHS: h=4e-3 2.08e-01, h=2e-3 2.08e-01
+  control: no clock term (Dong form on T)    dS/de = -4.5152003158   minus RHS: h=4e-3 -2.48e+00, h=2e-3 -2.48e+00
+time 184s
+
+==================== check_main_theorem_seed11_N27 (exit code 0)
+$ python3 check_main_theorem.py 11 27 -0.25,0.15,0.2
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+seed 11, 27 points per direction, (a1,a2,a3) = (-0.25,0.15,0.2)
+equilibrium cut: max|theta_k| 0.0e+00  theta_l in [-1.266,-0.186]  max|k-d_v| 0.0e+00
+Lemma 3: max|V-psi| 2.80e-09 ; principal eigenvalue of -L 0.7499 ; control (L instead of L^dagger): max|V-psi| 1.51e-01
+Wald entropy 2pi int Q = -5.088809459733   RHS = delta Q part -0.808101990 - theta part 0.146070425 = -0.9541724142  [27s]
+equilibrium: max |S - Wald entropy| over the five functionals below 1.6e-14
+h=0.004: |U|max/h 0.686  |V_T-psi|max/h 0.681  residual 1e-13
+h=0.002: |U|max/h 0.685  |V_T-psi|max/h 0.681  residual 6e-14
+  S[g;C]  (T(C), V)                          dS/de = -0.9541724147   minus RHS: h=4e-3 -3.18e-09, h=2e-3 -4.52e-10
+  S_on    (C, V_C)                           dS/de = -0.9541724141   minus RHS: h=4e-3 4.18e-09, h=2e-3 6.69e-11
+  control: clock 1.1 V                       dS/de = -0.8287964177   minus RHS: h=4e-3 1.25e-01, h=2e-3 1.25e-01
+  control: L in place of L^dagger            dS/de = -0.9165515677   minus RHS: h=4e-3 3.76e-02, h=2e-3 3.76e-02
+  control: no clock term (Dong form on T)    dS/de = -2.2079323845   minus RHS: h=4e-3 -1.25e+00, h=2e-3 -1.25e+00
+time 79s
+
+==================== check_kerr_equilibrium_local (exit code 0)
+$ python3 check_kerr_equilibrium.py local
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+local: max|theta_k| on C                     = 6.4e-16
+local: theta_l range on C                    = -0.412 .. -0.083
+local: max|L^dag V - theta_l|                = 8.6e-16   control (L instead of L^dag): 0.268
+local: max|L b - d(theta_k)/de|              = 7.8e-16   control (L^dag instead of L): 0.479   size of L b: 1.030
+  [local done in 16s]
+
+==================== check_kerr_equilibrium_critical (exit code 0)
+$ python3 check_kerr_equilibrium.py critical 12 18
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+critical 12x18: F[C]=45.044772477654  F-Wald=-7.1e-15  dF/de at Killing generator=-7.8e-11  control (wrong V')=4.9312
+critical: F[C,V']-F[C,V_K]=0.0e+00
+  [critical done in 59s]
+
+==================== check_kerr_equilibrium_hwz (exit code 0)
+$ python3 check_kerr_equilibrium.py hwz 16 24
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+hwz 16x24: F[C]=45.0447724777  (2pi/kappa)Q[xi]=45.0447724777
+hwz: dF/de=-8.086108150235   HWZ (2pi/kappa)int(dQ - xi.theta)=-8.086108150235   diff=1.8e-15
+hwz: controls: omit xi.theta -> diff 11.3850 ;  wrong generator V' -> dF/de=-6.642448
+  [hwz done in 31s]
+
+==================== check_two_forms_n10 (exit code 0)
+$ python3 check_two_forms.py 4 10
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=4 n=10  HWZ functional (2.4):    S0 = 3.639161874890   dS/deps = -4.969372363884   [9s]
+           form (2.3) from HKR:     S0 = 3.639161874890   dS/deps = -4.969363442955   [28s]   differences +8.9e-16  +8.9e-06
+  control without d_v beta in s^A    dS/deps = -5.144731314803  (off by -0.1754)  [43s]
+  control without th thb in s^v      dS/deps = -4.813862304834  (off by +0.1555)  [56s]
+  control without s^A                dS/deps = -4.543502039719  (off by +0.4259)  [69s]
+
+==================== check_two_forms_n14 (exit code 0)
+$ python3 check_two_forms.py 4 14
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=4 n=14  HWZ functional (2.4):    S0 = 3.639161894257   dS/deps = -4.969372965319   [6s]
+           form (2.3) from HKR:     S0 = 3.639161894257   dS/deps = -4.969372962907   [15s]   differences -4.4e-16  +2.4e-09
+  control without d_v beta in s^A    dS/deps = -5.144740777049  (off by -0.1754)  [22s]
+  control without th thb in s^v      dS/deps = -4.813871824682  (off by +0.1555)  [28s]
+  control without s^A                dS/deps = -4.543501625932  (off by +0.4259)  [35s]
+
+==================== check_grad_curvature (exit code 0)
+$ python3 check_grad_curvature.py
+4D Ricci scalar check: 0
+F0 = 249.484344597077447,  2 pi Q0 = 249.484344597077447
+dF/de = 1617.2177734508134659
+HWZ   = 1617.2177734508134659
+difference = 0
+control: without xi.theta, difference = -316.10102 ; other generator khat=(v0+1/3) d_v at e=0: difference = 631.19191
+
+==================== check_cone_kerr_l6 (exit code 0)
+$ python3 check_cone_kerr.py 6 10 16 0.5 0.15
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+lmax=6 grid 10x16 amp=0.50 offset=0.15: Newton residuals 4e-01 4e-02 6e-04 1e-07 2e-13
+   u on T: 0.090..0.191   v on T: -0.478..0.511   V_T: 4.500..4.525
+   max|r_T - r_+| = 6.0e-07   max|kappa V k - xi| = 6.6e-06   area/A_H - 1 = 8.3e-12   [29s]
+
+==================== check_cone_kerr_l10 (exit code 0)
+$ python3 check_cone_kerr.py 10 14 24 0.5 0.15
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+lmax=10 grid 14x24 amp=0.50 offset=0.15: Newton residuals 4e-01 4e-02 6e-04 1e-07 7e-15
+   u on T: 0.090..0.192   v on T: -0.476..0.508   V_T: 4.500..4.526
+   max|r_T - r_+| = 1.9e-09   max|kappa V k - xi| = 2.7e-08   area/A_H - 1 = 3.4e-14   [33s]
+
+==================== check_cone_kerr_l14 (exit code 0)
+$ python3 check_cone_kerr.py 14 18 32 0.5 0.15
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+lmax=14 grid 18x32 amp=0.50 offset=0.15: Newton residuals 4e-01 4e-02 6e-04 1e-07 6e-15
+   u on T: 0.090..0.192   v on T: -0.478..0.509   V_T: 4.500..4.526
+   max|r_T - r_+| = 8.0e-12   max|kappa V k - xi| = 1.7e-10   area/A_H - 1 = 3.2e-14   [31s]
+
+==================== check_flow (exit code 0)
+$ python3 check_flow.py 7 10 18 0.5 0.2
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+Kerr a = 0.6 M, r_+ = 1.8000; lmax = 7, grid 10x18
+cut C: r - r_+ between -0.153 and 0.134
+from C,               r - r_+ in [-0.153, 0.134]: theta_k in [-0.1827, 0.1464] at t = 0, [-7.9e-05, 7.3e-05] at t = 50; rate of approach 0.19193; max|r - r_+| at the end 3.8e-06
+from W2: r = r_+ + d, r - r_+ in [ 0.200, 0.200]: theta_k in [0.0207, 0.0539] at t = 0, [-7.7e-05, 7.5e-05] at t = 50; rate of approach 0.19216; max|r - r_+| at the end 1.5e-05
+from W1: r = r_+ - d, r - r_+ in [-0.200,-0.200]: theta_k in [-0.0767, -0.0201] at t = 0, [-8.1e-05, 7.1e-05] at t = 50; rate of approach 0.19245; max|r - r_+| at the end 1.2e-05
+principal eigenvalue of -L on T: lambda_1 = 0.23455; for the discrete flow this gives the rate ln(1 + dt lambda_1)/dt = 0.19233
+largest difference of the three limits: 1.2e-05   [61s]
+
+==================== check_limit (exit code 0)
+$ python3 check_limit.py 7 10 16
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+equilibrium: 2pi int Q[xi/kappa] = 13.134902659694 ; HWZ first variation = 1.674164978390   [41s]
+eps=0.000  S=13.134902659694  S-S0=+0.000e+00  remainder=+0.0000e+00  remainder/eps^2=-   u on T 0.0000..0.0000 [74s]
+eps=0.400  S=14.496503793143  S-S0=+1.362e+00  remainder=+6.9194e-01  remainder/eps^2=+4.32459   u on T -0.0227..0.0555 [88s]
+eps=0.200  S=13.611406076033  S-S0=+4.765e-01  remainder=+1.4167e-01  remainder/eps^2=+3.54176   u on T -0.0102..0.0292 [102s]
+eps=0.100  S=13.333197438523  S-S0=+1.983e-01  remainder=+3.0878e-02  remainder/eps^2=+3.08783   u on T -0.0048..0.0150 [114s]
+eps=0.050  S=13.225718107167  S-S0=+9.082e-02  remainder=+7.1072e-03  remainder/eps^2=+2.84288   u on T -0.0023..0.0076 [127s]
+eps=0.025  S=13.178454019188  S-S0=+4.355e-02  remainder=+1.6972e-03  remainder/eps^2=+2.71558   u on T -0.0012..0.0038 [137s]
+
+==================== slope_from_limit (exit code 0)
+$ python3 slope_from_limit.py check_limit.txt
+points 3 (eps<=0.050): slope 1.667799810  slope-HWZ -6.4e-03  second-order coefficient 2.9702
+points 4 (eps<=0.100): slope 1.673843043  slope-HWZ -3.2e-04  second-order coefficient 2.6076
+points 5 (eps<=0.200): slope 1.674139576  slope-HWZ -2.5e-05  second-order coefficient 2.5868
+points 6 (eps<=0.400): slope 1.674161792  slope-HWZ -3.2e-06  second-order coefficient 2.5852
+HWZ first variation 1.674164978
+
+==================== check_oncut_l5 (exit code 0)
+$ python3 check_oncut.py 5 9 14
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+(a) eps=0.2: S_on = 13.627974612966 and 13.627969311931 with a different frame, difference 5.3e-06   [77s]
+eps=0.0000 S_on=13.134902675496 | GR: S_on 12.9898377027 = 12.9898377027, S=A[T]/4 12.9898377027, (S-S_on)/eps^2 - | max|theta_k(C)| 0.000, V_C 1.385..2.555, principal eigenvalue of -L_C 0.253, max theta_l 0.118 [82s]
+eps=0.0125 S_on=13.156321823007 | GR: S_on 13.0191433467 = 13.0191433467, S=A[T]/4 13.0191504486, (S-S_on)/eps^2 0.04545 | max|theta_k(C)| 0.002, V_C 1.380..2.554, principal eigenvalue of -L_C 0.252, max theta_l 0.119 [91s]
+eps=0.0250 S_on=13.178762748696 | GR: S_on 13.0484086837 = 13.0484086837, S=A[T]/4 13.0484366918, (S-S_on)/eps^2 0.04481 | max|theta_k(C)| 0.004, V_C 1.375..2.552, principal eigenvalue of -L_C 0.251, max theta_l 0.119 [100s]
+eps=0.0500 S_on=13.226926516528 | GR: S_on 13.1068212181 = 13.1068212181, S=A[T]/4 13.1069301419, (S-S_on)/eps^2 0.04357 | max|theta_k(C)| 0.008, V_C 1.364..2.549, principal eigenvalue of -L_C 0.250, max theta_l 0.120 [109s]
+eps=0.1000 S_on=13.337807640081 | GR: S_on 13.2231913245 = 13.2231913245, S=A[T]/4 13.2236035019, (S-S_on)/eps^2 0.04122 | max|theta_k(C)| 0.015, V_C 1.343..2.541, principal eigenvalue of -L_C 0.247, max theta_l 0.122 [119s]
+eps=0.2000 S_on=13.627974612966 | GR: S_on 13.4542275396 = 13.4542275396, S=A[T]/4 13.4557076218, (S-S_on)/eps^2 0.03700 | max|theta_k(C)| 0.030, V_C 1.301..2.520, principal eigenvalue of -L_C 0.242, max theta_l 0.125 [128s]
+eps=0.4000 S_on=14.547400551624 | GR: S_on 13.9100937645 = 13.9100937645, S=A[T]/4 13.9149210836, (S-S_on)/eps^2 0.03017 | max|theta_k(C)| 0.056, V_C 1.215..2.463, principal eigenvalue of -L_C 0.233, max theta_l 0.132 [137s]
+(b) slope at eps=0 from 2 values of S_on: 1.672660674
+(b) slope at eps=0 from 3 values of S_on: 1.674104553
+(b) slope at eps=0 from 4 values of S_on: 1.674147482
+(b) slope at eps=0 from 5 values of S_on: 1.674149630
+(b) slope at eps=0 from 6 values of S_on: 1.674149827
+
+==================== check_oncut_l7 (exit code 0)
+$ python3 check_oncut.py 7 11 18
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+(a) eps=0.2: S_on = 13.627967053495 and 13.627966837753 with a different frame, difference 2.2e-07   [84s]
+eps=0.0000 S_on=13.134902658301 | GR: S_on 12.9898377027 = 12.9898377027, S=A[T]/4 12.9898377027, (S-S_on)/eps^2 - | max|theta_k(C)| 0.000, V_C 1.379..2.554, principal eigenvalue of -L_C 0.253, max theta_l 0.122 [92s]
+eps=0.0125 S_on=13.156321956091 | GR: S_on 13.0191433454 = 13.0191433454, S=A[T]/4 13.0191504474, (S-S_on)/eps^2 0.04545 | max|theta_k(C)| 0.002, V_C 1.374..2.553, principal eigenvalue of -L_C 0.252, max theta_l 0.123 [109s]
+eps=0.0250 S_on=13.178762957770 | GR: S_on 13.0484086789 = 13.0484086789, S=A[T]/4 13.0484366870, (S-S_on)/eps^2 0.04481 | max|theta_k(C)| 0.004, V_C 1.369..2.551, principal eigenvalue of -L_C 0.251, max theta_l 0.123 [126s]
+eps=0.0500 S_on=13.226926639746 | GR: S_on 13.1068212001 = 13.1068212001, S=A[T]/4 13.1069301240, (S-S_on)/eps^2 0.04357 | max|theta_k(C)| 0.008, V_C 1.359..2.547, principal eigenvalue of -L_C 0.250, max theta_l 0.124 [141s]
+eps=0.1000 S_on=13.337806563605 | GR: S_on 13.2231912596 = 13.2231912596, S=A[T]/4 13.2236034404, (S-S_on)/eps^2 0.04122 | max|theta_k(C)| 0.016, V_C 1.338..2.538, principal eigenvalue of -L_C 0.247, max theta_l 0.125 [155s]
+eps=0.2000 S_on=13.627967053495 | GR: S_on 13.4542273313 = 13.4542273313, S=A[T]/4 13.4557074465, (S-S_on)/eps^2 0.03700 | max|theta_k(C)| 0.031, V_C 1.295..2.516, principal eigenvalue of -L_C 0.242, max theta_l 0.129 [170s]
+eps=0.4000 S_on=14.547380473665 | GR: S_on 13.9100933015 = 13.9100933015, S=A[T]/4 13.9149208762, (S-S_on)/eps^2 0.03017 | max|theta_k(C)| 0.058, V_C 1.209..2.461, principal eigenvalue of -L_C 0.233, max theta_l 0.135 [185s]
+(b) slope at eps=0 from 2 values of S_on: 1.672675668
+(b) slope at eps=0 from 3 values of S_on: 1.674119447
+(b) slope at eps=0 from 4 values of S_on: 1.674162363
+(b) slope at eps=0 from 5 values of S_on: 1.674164514
+(b) slope at eps=0 from 6 values of S_on: 1.674164711
+
+==================== check_gb_symbol_D5 (exit code 0)
+$ python3 check_gb_symbol.py 5
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=5 GB: max|symbol - (q/4 - lam G)| = 1.1e-16   (sizes: |lam G| 0.113, |K| 0.77, |Kb| 0.40)
+D=5 JM: max|symbol - (q/4 - lam G)| = 1.2e-01   (sizes: |lam G| 0.113, |K| 0.77, |Kb| 0.40)
+
+==================== check_gb_symbol_D6 (exit code 0)
+$ python3 check_gb_symbol.py 6
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=6 GB: max|symbol - (q/4 - lam G)| = 1.7e-16   (sizes: |lam G| 0.268, |K| 1.27, |Kb| 0.49)
+D=6 JM: max|symbol - (q/4 - lam G)| = 2.8e-01   (sizes: |lam G| 0.268, |K| 1.27, |Kb| 0.49)
+
+==================== check_gb_symbol_D7 (exit code 0)
+$ python3 check_gb_symbol.py 7
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=7 GB: max|symbol - (q/4 - lam G)| = 1.4e-16   (sizes: |lam G| 0.351, |K| 1.14, |Kb| 0.33)
+D=7 JM: max|symbol - (q/4 - lam G)| = 3.4e-01   (sizes: |lam G| 0.351, |K| 1.14, |Kb| 0.33)
+
+==================== check_gb_identity_D4 (exit code 0)
+$ python3 check_gb_identity.py 4
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=4: (B.7) first part, residual 1.4e-16 (size 1.81e-02)   second part, residual 5.2e-17 (size 2.15e-02; control without the cubic terms 5.6e-17)
+
+==================== check_gb_identity_D5 (exit code 0)
+$ python3 check_gb_identity.py 5
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=5: (B.7) first part, residual 1.3e-16 (size 4.88e-03)   second part, residual 6.2e-17 (size 5.62e-02; control without the cubic terms 1.1e-03)
+
+==================== check_gb_identity_kerr (exit code 0)
+$ python3 check_gb_identity.py kerr
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+Kerr: (B.3) residual 7.2e-16 (size 0.57; control without Z 0.81)
+
+==================== check_gb_balance_D5_2 (exit code 0)
+$ python3 check_gb_balance.py 5 2 10,14
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=5 n=10 lhs 0.6394867344 rhs 0.6394866634 diff +7.1e-08 | terms E -0.497085 shear 1.089413 A0 0.026238 Cub 0.003065 WZ 0.003728 WE 0.014127 | p=3 identities (should vanish in D=5): -6.8e-18 -1.7e-18
+D=5 n=14 lhs 0.6394872189 rhs 0.6394872189 diff -1.5e-11 | terms E -0.497085 shear 1.089414 A0 0.026238 Cub 0.003065 WZ 0.003728 WE 0.014127 | p=3 identities (should vanish in D=5): -4.0e-18 1.6e-18
+
+==================== check_gb_balance_D6_2 (exit code 0)
+$ python3 check_gb_balance.py 6 2 10,14
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=6 n=10 lhs 0.8031340662 rhs 0.8031360255 diff -2.0e-06 | terms E -0.801404 shear 1.574614 A0 -0.003758 Cub 0.000037 WZ 0.016007 WE 0.017640 | p=3 identities (should vanish in D=5): 9.1e-03 -1.1e-03
+D=6 n=14 lhs 0.8031317215 rhs 0.8031317179 diff +3.6e-09 | terms E -0.801405 shear 1.574609 A0 -0.003757 Cub 0.000037 WZ 0.016008 WE 0.017640 | p=3 identities (should vanish in D=5): 9.1e-03 -1.1e-03
+
+==================== check_gb_balance_D5_3a (exit code 0)
+$ python3 check_gb_balance.py 5 3 6,8
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=5 n= 6 lhs 11.6163417519 rhs 11.6293868471 diff -1.3e-02 | terms E -2.605984 shear 14.273444 A0 -0.116057 Cub -0.037484 WZ 0.012692 WE 0.102777 | p=3 identities (should vanish in D=5): 3.4e-17 -1.8e-17
+D=5 n= 8 lhs 11.6115636710 rhs 11.6116785169 diff -1.1e-04 | terms E -2.606996 shear 14.261463 A0 -0.116139 Cub -0.038227 WZ 0.012054 WE 0.099524 | p=3 identities (should vanish in D=5): 4.2e-17 3.9e-17
+
+==================== check_gb_balance_D5_3b (exit code 0)
+$ python3 check_gb_balance.py 5 3 10
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=5 n=10 lhs 11.6116063144 rhs 11.6116694008 diff -6.3e-05 | terms E -2.607158 shear 14.261490 A0 -0.116393 Cub -0.038105 WZ 0.012042 WE 0.099794 | p=3 identities (should vanish in D=5): -1.1e-17 4.8e-18
+
+==================== check_gb_balance_D5_3c (exit code 0)
+$ python3 check_gb_balance.py 5 3 12
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+D=5 n=12 lhs 11.6116565363 rhs 11.6116569714 diff -4.4e-07 | terms E -2.607165 shear 14.261504 A0 -0.116401 Cub -0.038105 WZ 0.012036 WE 0.099787 | p=3 identities (should vanish in D=5): 1.5e-17 -1.2e-17
+
+==================== check_bending (exit code 0)
+$ python3 check_bending.py
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+lam=0.0  A' (HWZ, JM, GB) = -1.45110788 -1.45110788 -1.45110788   predicted for GB -1.45110815   [10s]
+   n=(1, 0, 0)  G.n.n measured: HWZ +0.00000020 JM +0.00000020 GB +0.00000020 | formula: HWZ +0.00000000 JM +0.00000000 GB 0
+   n=(0, 1, 0)  G.n.n measured: HWZ +0.00000020 JM +0.00000020 GB +0.00000020 | formula: HWZ +0.00000000 JM +0.00000000 GB 0
+   n=(0, 0, 1)  G.n.n measured: HWZ +0.00000020 JM +0.00000020 GB +0.00000020 | formula: HWZ +0.00000000 JM +0.00000000 GB 0
+   n=(1, 1, 0)  G.n.n measured: HWZ +0.00000020 JM +0.00000020 GB +0.00000020 | formula: HWZ +0.00000000 JM +0.00000000 GB 0
+   n=(1, 0, 1)  G.n.n measured: HWZ +0.00000020 JM +0.00000020 GB +0.00000020 | formula: HWZ +0.00000000 JM +0.00000000 GB 0
+   n=(0, 1, 1)  G.n.n measured: HWZ +0.00000020 JM +0.00000020 GB +0.00000020 | formula: HWZ +0.00000000 JM +0.00000000 GB 0
+lam=0.2  A' (HWZ, JM, GB) = -1.69475916 -1.45110788 -1.34393663   predicted for GB -1.34393668   [14s]
+   n=(1, 0, 0)  G.n.n measured: HWZ -0.15340282 JM +0.22342859 GB +0.00000009 | formula: HWZ -0.15340320 JM +0.22342864 GB 0
+   n=(0, 1, 0)  G.n.n measured: HWZ +0.15240465 JM -0.02848311 GB +0.00000009 | formula: HWZ +0.15240440 JM -0.02848333 GB 0
+   n=(0, 0, 1)  G.n.n measured: HWZ +0.14288996 JM +0.00985995 GB +0.00000009 | formula: HWZ +0.14288979 JM +0.00985973 GB 0
+   n=(1, 1, 0)  G.n.n measured: HWZ +0.09147712 JM +0.13083320 GB +0.00000009 | formula: HWZ +0.09147680 JM +0.13083315 GB 0
+   n=(1, 0, 1)  G.n.n measured: HWZ -0.03937872 JM +0.25846694 GB +0.00000009 | formula: HWZ -0.03937906 JM +0.25846699 GB 0
+   n=(0, 1, 1)  G.n.n measured: HWZ +0.29490125 JM -0.03934076 GB +0.00000009 | formula: HWZ +0.29490073 JM -0.03934097 GB 0
+
+==================== indep_gb_bd (exit code 0)
+$ python3 indep_gb_balance.py bd
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+BD at r=1.70: max|G_ab + lam H_ab| = 4.00e-15   (max|G_ab| = 0.501, max|lam H_ab| = 0.501; with -lam H: 1.002)
+BD at r=2.90: max|G_ab + lam H_ab| = 5.63e-15   (max|G_ab| = 0.042, max|lam H_ab| = 0.042; with -lam H: 0.085)
+
+==================== indep_gb_killing (exit code 0)
+$ python3 indep_gb_balance.py killing 8
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+Killing horizon, bent cut, 512 points: max|Kb - DcDc psi + Z psi| = 4.44e-16  (sizes |Kb| 0.828, |Z psi| 0.973; |K| = 0.0e+00; control with +Z: 1.946)
+
+==================== indep_gb_balance_seed9 (exit code 0)
+$ python3 indep_gb_balance.py balance 16,24,32 9 0.3 1.2
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+N=16  dF/ds = 0.431218170396   rhs = 0.431223254462   diff = -5.08e-06
+      terms: fTheta 0.273287  E_kk -4.756588  (KK-th^2) 5.407769  W.(Kb-DDV) -0.243456  -W.Z V -0.249788
+      sizes of single terms: W.Kb -2.82e-04  W.DcDcV 2.43e-01  W.Z V 2.50e-01  omega-part of DcDc 2.45e-02
+      controls: diff if Z dropped -2.50e-01 ; if 2W.Z used +2.50e-01 ; if omega sign flipped in DcDc -4.89e-02 ; if W.Kb/V term dropped -2.87e-04
+      frame checks (max abs): l.l 1.9e-17, l.k+1 0.0e+00, l.e 8.3e-17, Kb asym 1.4e-16, K asym 1.1e-16
+N=24  dF/ds = 0.431223257521   rhs = 0.431223259148   diff = -1.63e-09
+      terms: fTheta 0.273287  E_kk -4.756588  (KK-th^2) 5.407769  W.(Kb-DDV) -0.243456  -W.Z V -0.249788
+      sizes of single terms: W.Kb -2.82e-04  W.DcDcV 2.43e-01  W.Z V 2.50e-01  omega-part of DcDc 2.45e-02
+      controls: diff if Z dropped -2.50e-01 ; if 2W.Z used +2.50e-01 ; if omega sign flipped in DcDc -4.89e-02 ; if W.Kb/V term dropped -2.82e-04
+      frame checks (max abs): l.l 2.1e-17, l.k+1 0.0e+00, l.e 6.9e-17, Kb asym 1.9e-16, K asym 1.1e-16
+N=32  dF/ds = 0.431223258928   rhs = 0.431223258927   diff = +5.07e-13
+      terms: fTheta 0.273287  E_kk -4.756588  (KK-th^2) 5.407769  W.(Kb-DDV) -0.243456  -W.Z V -0.249788
+      sizes of single terms: W.Kb -2.82e-04  W.DcDcV 2.43e-01  W.Z V 2.50e-01  omega-part of DcDc 2.45e-02
+      controls: diff if Z dropped -2.50e-01 ; if 2W.Z used +2.50e-01 ; if omega sign flipped in DcDc -4.89e-02 ; if W.Kb/V term dropped -2.82e-04
+      frame checks (max abs): l.l 2.4e-17, l.k+1 0.0e+00, l.e 8.3e-17, Kb asym 2.2e-16, K asym 1.4e-16
+
+==================== indep_gb_balance_seed3_amp035 (exit code 0)
+$ python3 indep_gb_balance.py balance 16,20,24,32 3 0.35 1.5
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+N=16  dF/ds = -8.292729962540   rhs = -8.292790148577   diff = +6.02e-05
+      terms: fTheta -2.113795  E_kk -11.662985  (KK-th^2) 5.421468  W.(Kb-DDV) -0.011165  -W.Z V 0.073686
+      sizes of single terms: W.Kb 1.14e-02  W.DcDcV 2.26e-02  W.Z V -7.37e-02  omega-part of DcDc -2.28e-01
+      controls: diff if Z dropped +7.37e-02 ; if 2W.Z used -7.36e-02 ; if omega sign flipped in DcDc +4.56e-01 ; if W.Kb/V term dropped +1.15e-02
+      frame checks (max abs): l.l 1.6e-17, l.k+1 0.0e+00, l.e 1.0e-16, Kb asym 3.9e-16, K asym 2.8e-16
+N=20  dF/ds = -8.292814178272   rhs = -8.292814345438   diff = +1.67e-07
+      terms: fTheta -2.113808  E_kk -11.662993  (KK-th^2) 5.421468  W.(Kb-DDV) -0.011166  -W.Z V 0.073684
+      sizes of single terms: W.Kb 1.14e-02  W.DcDcV 2.26e-02  W.Z V -7.37e-02  omega-part of DcDc -2.28e-01
+      controls: diff if Z dropped +7.37e-02 ; if 2W.Z used -7.37e-02 ; if omega sign flipped in DcDc +4.56e-01 ; if W.Kb/V term dropped +1.14e-02
+      frame checks (max abs): l.l 1.7e-17, l.k+1 0.0e+00, l.e 1.2e-16, Kb asym 5.0e-16, K asym 2.8e-16
+N=24  dF/ds = -8.292814501738   rhs = -8.292814664312   diff = +1.63e-07
+      terms: fTheta -2.113808  E_kk -11.662993  (KK-th^2) 5.421468  W.(Kb-DDV) -0.011166  -W.Z V 0.073684
+      sizes of single terms: W.Kb 1.14e-02  W.DcDcV 2.26e-02  W.Z V -7.37e-02  omega-part of DcDc -2.28e-01
+      controls: diff if Z dropped +7.37e-02 ; if 2W.Z used -7.37e-02 ; if omega sign flipped in DcDc +4.56e-01 ; if W.Kb/V term dropped +1.14e-02
+      frame checks (max abs): l.l 1.6e-17, l.k+1 0.0e+00, l.e 1.0e-16, Kb asym 6.1e-16, K asym 5.0e-16
+N=32  dF/ds = -8.292814663246   rhs = -8.292814662640   diff = -6.06e-10
+      terms: fTheta -2.113808  E_kk -11.662993  (KK-th^2) 5.421468  W.(Kb-DDV) -0.011166  -W.Z V 0.073684
+      sizes of single terms: W.Kb 1.14e-02  W.DcDcV 2.26e-02  W.Z V -7.37e-02  omega-part of DcDc -2.28e-01
+      controls: diff if Z dropped +7.37e-02 ; if 2W.Z used -7.37e-02 ; if omega sign flipped in DcDc +4.56e-01 ; if W.Kb/V term dropped +1.14e-02
+      frame checks (max abs): l.l 2.0e-17, l.k+1 0.0e+00, l.e 1.0e-16, Kb asym 5.6e-16, K asym 4.0e-16
+
+==================== indep_gb_balance_D6_N16 (exit code 0)
+$ PD=4 python3 indep_gb_balance_D.py balance 16 3 0.3 1.2
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+N=16  dF/ds = 0.686096629215   rhs = 0.686054344091   diff = +4.23e-05
+      terms: fTheta -4.880688  E_kk -20.502102  (KK-th^2) 34.982808  W.(Kb-DDV) -1.286363  -W.Z V -0.378378
+      sizes of single terms: W.Kb 9.20e-02  W.DcDcV 1.38e+00  W.Z V 3.78e-01  omega-part of DcDc -1.21e+00
+      4-index term -7.249222e+00 (control: diff without it -7.25e+00)
+      controls: diff if Z dropped -3.78e-01 ; if 2W.Z used +3.78e-01 ; if omega sign flipped in DcDc +2.41e+00 ; if W.Kb/V term dropped +9.21e-02
+      frame checks (max abs): l.l 2.9e-17, l.k+1 0.0e+00, l.e 1.2e-16, Kb asym 4.4e-16, K asym 3.3e-16
+
+==================== indep_gb_balance_D6_N20 (exit code 0)
+$ PD=4 python3 indep_gb_balance_D.py balance 20 3 0.3 1.2
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+N=20  dF/ds = 0.686026381788   rhs = 0.686029124579   diff = -2.74e-06
+      terms: fTheta -4.880694  E_kk -20.502122  (KK-th^2) 34.982808  W.(Kb-DDV) -1.286363  -W.Z V -0.378377
+      sizes of single terms: W.Kb 9.20e-02  W.DcDcV 1.38e+00  W.Z V 3.78e-01  omega-part of DcDc -1.21e+00
+      4-index term -7.249222e+00 (control: diff without it -7.25e+00)
+      controls: diff if Z dropped -3.78e-01 ; if 2W.Z used +3.78e-01 ; if omega sign flipped in DcDc +2.41e+00 ; if W.Kb/V term dropped +9.20e-02
+      frame checks (max abs): l.l 3.0e-17, l.k+1 0.0e+00, l.e 1.2e-16, Kb asym 5.6e-16, K asym 3.1e-16
+
+==================== indep_gb_balance_D6_N24 (exit code 0)
+$ PD=4 python3 indep_gb_balance_D.py balance 24 3 0.3 1.2
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+N=24  dF/ds = 0.686027752181   rhs = 0.686027916046   diff = -1.64e-07
+      terms: fTheta -4.880694  E_kk -20.502123  (KK-th^2) 34.982808  W.(Kb-DDV) -1.286363  -W.Z V -0.378377
+      sizes of single terms: W.Kb 9.20e-02  W.DcDcV 1.38e+00  W.Z V 3.78e-01  omega-part of DcDc -1.21e+00
+      4-index term -7.249222e+00 (control: diff without it -7.25e+00)
+      controls: diff if Z dropped -3.78e-01 ; if 2W.Z used +3.78e-01 ; if omega sign flipped in DcDc +2.41e+00 ; if W.Kb/V term dropped +9.20e-02
+      frame checks (max abs): l.l 3.6e-17, l.k+1 0.0e+00, l.e 1.5e-16, Kb asym 4.7e-16, K asym 2.8e-16
+
+==================== sym_bending (exit code 0)
+$ python3 sym_bending.py
+3D curvature done 1s
+Kb on bent background cut: Matrix([[-P/5 + P_xx, P_xy, P_xz], [P_xy, -P/5 + P_yy, P_yz], [P_xz, P_yz, -P/5 + P_zz]])
+densities done 2s
+EL done 7s
+5D Christoffels done 7s
+5D Riemann done 12s
+E_vv orders 0,1 (should vanish): 0 0
+E_vv^(2) done 13s
+random jets #0: EL[F_GB] - prediction = -4.341e-165  (prediction -0.275813;  EL[F_JM] - prediction = -0.0455)
+random jets #1: EL[F_GB] - prediction = 5.427e-166  (prediction -0.373961;  EL[F_JM] - prediction = 0.1388)
+random jets #2: EL[F_GB] - prediction = 5.427e-166  (prediction -0.489213;  EL[F_JM] - prediction = -0.4228)
+random jets #3: EL[F_GB] - prediction = 8.683e-165  (prediction -0.075077;  EL[F_JM] - prediction = 0.0283)
+random jets #4: EL[F_GB] - prediction = 1.060e-168  (prediction -0.437662;  EL[F_JM] - prediction = -0.1261)
+random jets #5: EL[F_GB] - prediction = -1.357e-166  (prediction -0.225152;  EL[F_JM] - prediction = 0.2945)
+max |EL[F_GB] - psi(E_vv/4 + (1/4 + lam c/2)|K|^2)| over random jets: 8.68e-165
+EL[F_JM] depends on 3rd/4th jets: False ; EL[F_GB]: False
+   P_xx: EL coefficient 0.00747243   (10.11): 0.00747243
+   P_xy: EL coefficient 0.01763439   (10.11): 0.01763439
+   P_xz: EL coefficient 0.12980264   (10.11): 0.12980264
+   P_yy: EL coefficient 0.02227498   (10.11): 0.02227498
+   P_yz: EL coefficient 0.02699756   (10.11): 0.02699756
+   P_zz: EL coefficient 0.02870325   (10.11): 0.02870325
+max |coef of psi_CD in EL[F_JM] - G^CD of (10.11)| at d psi = 0, trial 0: 1.34e-138
+max |coef of psi_CD in EL[F_JM] - G^CD of (10.11)| at d psi = 0, trial 1: 3.39e-167
+max |coef of psi_CD in EL[F_JM] - G^CD of (10.11)| at d psi = 0, trial 2: 1.34e-138
+total 258s
+
+==================== sym_7770 (exit code 0)
+$ python3 sym_7770.py
+c(9.3) - c(B.4c quadratic form) = 0
+kappa R from BD minus formula used: 0
+D=5: c = 1/(4*(4*lambda + 1))   with y = 2 lambda_7770
+D=5: kappa = 1/(R_h*(4*lambda + 1))  (#7770: 1/(r_h (1+4 lambda)))
+Theorem 9(d) rate in #7770 units: 2*v*Derivative(h0(v), v)**2/(4*lambda + 1)    (#7770 integrated shift: 2/(1+4 lambda) * v (h0')^2)
+E-MOTS rate - Thm 9(d) rate = 8*lambda*v*(v*Derivative(h0(v), (v, 2)) + Derivative(h0(v), v))*Derivative(h0(v), v)/(4*lambda + 1) ;  minus d/dv[4 lam/(1+4 lam) v^2 h0'^2] = 0
+predicted S_GB - S_EMOTS (units Omega_3 R^3/4, R=1): -4*lambda*v**2*Derivative(h0(v), v)**2/(4*lambda + 1)
+check d/dv(S_GB - S_EMOTS) + (rate_E - rate_GB) =  0
+planar D=5: c(9.8) = 0.333333333333333*Lambda*lam + 0.25 ; with lambda_AdS = -4/3 Lambda alpha: 0.25 - 0.25*lambda_AdS
+their square completion identity: 0
+
+==================== tests of the numbers (check.py)
+47 jobs, 47 with exit code 0
+
+test                                                                       | value                              | requirement                | result
+(5.1) d theta_k along l: residual                                          | 1.1e-15                            | < 1e-10                    | PASS
+(5.2) d theta_l along k: residual                                          | 1.1e-15                            | < 1e-10                    | PASS
+(5.1),(5.2) controls: without G_kl, without theta_k theta_l                | 0.508, 0.116                       | both > 1e-2                | PASS
+(6.1) D=4: max|formula - direct|                                           | 4.4e-16                            | < 1e-10                    | PASS
+(6.1) D=4: controls (one term changed or dropped)                          | 0.012, 0.014                       | both > 1e-3                | PASS
+(6.1) D=5: max|formula - direct|                                           | 8.9e-16                            | < 1e-10                    | PASS
+(6.1) D=5: controls (one term changed or dropped)                          | 0.039, 0.056                       | both > 1e-3                | PASS
+check_main_theorem_1: Lemma 3, max|V - psi| on the equilibrium cut         | 1.65e-07                           | < 1e-6                     | PASS
+check_main_theorem_1: Lemma 3 control (L instead of L^dagger)              | 0.209                              | > 1e-1                     | PASS
+check_main_theorem_1: equilibrium, max|S - Wald entropy|                   | 3.7e-12                            | < 1e-9                     | PASS
+check_main_theorem_1: dS/de of S[g;C] minus (3.1), h=2e-3                  | -1.29e-10                          | < 1e-8                     | PASS
+check_main_theorem_1: dS/de of S_on minus (3.1), h=2e-3                    | 8.94e-11                           | < 1e-8                     | PASS
+check_main_theorem_1: control 'clock 1.1 V' minus (3.1)                    | 0.0195                             | > 5e-3                     | PASS
+check_main_theorem_1: control 'L in place of L^dagger' minus (3.1)         | -0.0297                            | > 5e-3                     | PASS
+check_main_theorem_1: control 'no clock term' minus (3.1)                  | -0.195                             | > 5e-3                     | PASS
+check_main_theorem_2: Lemma 3, max|V - psi| on the equilibrium cut         | 4.35e-09                           | < 1e-6                     | PASS
+check_main_theorem_2: Lemma 3 control (L instead of L^dagger)              | 0.342                              | > 1e-1                     | PASS
+check_main_theorem_2: equilibrium, max|S - Wald entropy|                   | 3.6e-15                            | < 1e-9                     | PASS
+check_main_theorem_2: dS/de of S[g;C] minus (3.1), h=2e-3                  | -8.98e-11                          | < 1e-8                     | PASS
+check_main_theorem_2: dS/de of S_on minus (3.1), h=2e-3                    | 8.51e-11                           | < 1e-8                     | PASS
+check_main_theorem_2: control 'clock 1.1 V' minus (3.1)                    | 0.126                              | > 5e-3                     | PASS
+check_main_theorem_2: control 'L in place of L^dagger' minus (3.1)         | 0.598                              | > 5e-3                     | PASS
+check_main_theorem_2: control 'no clock term' minus (3.1)                  | -1.26                              | > 5e-3                     | PASS
+check_main_theorem_3: Lemma 3, max|V - psi| on the equilibrium cut         | 4.35e-09                           | < 1e-6                     | PASS
+check_main_theorem_3: Lemma 3 control (L instead of L^dagger)              | 0.342                              | > 1e-1                     | PASS
+check_main_theorem_3: equilibrium, max|S - Wald entropy|                   | 1.8e-15                            | < 1e-9                     | PASS
+check_main_theorem_3: dS/de of S[g;C] minus (3.1), h=2e-3                  | -1.51e-10                          | < 1e-8                     | PASS
+check_main_theorem_3: dS/de of S_on minus (3.1), h=2e-3                    | -8.35e-11                          | < 1e-8                     | PASS
+check_main_theorem_3: control 'clock 1.1 V' minus (3.1)                    | 0.202                              | > 5e-3                     | PASS
+check_main_theorem_3: control 'L in place of L^dagger' minus (3.1)         | -0.124                             | > 5e-3                     | PASS
+check_main_theorem_3: control 'no clock term' minus (3.1)                  | -2.02                              | > 5e-3                     | PASS
+seed 7, N = 19, 27, 35: dS/de of S[g;C] minus (3.1) decreases              | 5.75e-06, 1.94e-07, -1.36e-08      | decreasing in |.|          | PASS
+seed 7, N = 35: dS/de of S[g;C] minus (3.1)                                | -1.36e-08                          | < 1e-7                     | PASS
+seed 7: dS/de of S[g;C], N = 35 minus N = 27                               | -7.05e-08                          | < 1e-6                     | PASS
+seed 7, N = 19, 27, 35: equilibrium max|S - Wald entropy| decreases        | 1.5e-07, 7.2e-10, 1e-12            | decreasing in |.|          | PASS
+seed 7, N = 19, 27, 35: Lemma 3 max|V - psi| decreases                     | 6.77e-05, 2.2e-06, 7.63e-08        | decreasing in |.|          | PASS
+seed 11, N = 27: dS/de of S[g;C] minus (3.1), h=2e-3                       | -4.52e-10                          | < 1e-8                     | PASS
+seed 11, N = 27: dS/de of S_on minus (3.1), h=2e-3                         | 6.69e-11                           | < 1e-8                     | PASS
+check_main_theorem_seed7_N19: smallest |control minus (3.1)|               | 0.208                              | > 5e-3                     | PASS
+check_main_theorem_seed7_N27: smallest |control minus (3.1)|               | 0.208                              | > 5e-3                     | PASS
+check_main_theorem_seed7_N35: smallest |control minus (3.1)|               | 0.208                              | > 5e-3                     | PASS
+check_main_theorem_seed11_N27: smallest |control minus (3.1)|              | 0.0376                             | > 5e-3                     | PASS
+form24: (5.1) at finite departure, max error (finite differences)          | 5.87e-07                           | < 1e-5                     | PASS
+form24: (5.2) at finite departure, max error (finite differences)          | 7.46e-07                           | < 1e-5                     | PASS
+form24: dS/de with the form (2.4) minus that with (2.3) (main_theorem_3)   | 0                                  | < 1e-8                     | PASS
+form24: S(0) with (2.4) minus the Wald entropy (main_theorem_3)            | 3e-12                              | < 1e-8                     | PASS
+clock: normalisation a(x) not constant, change of dS/de                    | -3.76e-10                          | < 1e-7                     | PASS
+clock: controls (d_v omega coefficient halved, s^A dropped)                | 0.102, 0.363                       | both > 1e-2                | PASS
+balance (6.4) in GR at eps=0.15: difference of the two sides               | 9.3e-12                            | < 1e-8                     | PASS
+balance: controls (1.1 V, L instead of L^dagger)                           | -0.003, 0.032                      | both > 1e-3                | PASS
+Kerr: max|L^dag V - theta_l| with V k = xi/kappa                           | 8.6e-16                            | < 1e-10                    | PASS
+Kerr: control L instead of L^dag                                           | 0.268                              | > 1e-1                     | PASS
+Kerr: max|L b - d(theta_k)/de|                                             | 7.8e-16                            | < 1e-10                    | PASS
+Kerr: F[C] minus Wald entropy                                              | -7.1e-15                           | < 1e-9                     | PASS
+Kerr: dF/de when the surface moves off H (Killing generator)               | -7.8e-11                           | < 1e-7                     | PASS
+Kerr: control (other generator)                                            | 4.931                              | > 1                        | PASS
+Kerr: dF/de for a random ungauged perturbation minus (3.1)                 | 1.8e-15                            | < 1e-9                     | PASS
+Kerr: control without xi.theta                                             | 11.38                              | > 1                        | PASS
+Kerr: control other generator, dF/de minus (3.1)                           | 1.444                              | > 1                        | PASS
+check_two_forms_n10: value of (2.3) minus value of (2.4)                   | 8.9e-16                            | < 1e-10                    | PASS
+check_two_forms_n10: controls (without th thb, without s^A)                | 0.155, 0.426                       | both > 1e-1                | PASS
+check_two_forms_n14: value of (2.3) minus value of (2.4)                   | -4.4e-16                           | < 1e-10                    | PASS
+check_two_forms_n14: controls (without th thb, without s^A)                | 0.155, 0.426                       | both > 1e-1                | PASS
+two forms: first variations of (2.3) and (2.4) differ by, n = 10, 14       | 8.9e-06, 2.4e-09                   | decreasing in |.|          | PASS
+two forms: n = 14, first variations of (2.3) minus (2.4)                   | 2.4e-09                            | < 1e-7                     | PASS
+(nabla R)^2, exact: dF/de minus (3.1)                                      | 0                                  | = 0 (< 1e-12)              | PASS
+(nabla R)^2: F0 minus 2 pi Q0                                              | 0                                  | < 1e-12                    | PASS
+(nabla R)^2: controls (without xi.theta, other generator)                  | -316, 631                          | both > 1                   | PASS
+cone Kerr: max|kappa V k - xi| at lmax = 6, 10, 14 decreases               | 6.6e-06, 2.7e-08, 1.7e-10          | decreasing in |.|          | PASS
+cone Kerr, lmax = 14: max|kappa V k - xi|                                  | 1.7e-10                            | < 1e-8                     | PASS
+cone Kerr, lmax = 14: max|r_T - r_+|                                       | 8e-12                              | < 1e-9                     | PASS
+cone Kerr, lmax = 14: area of T / area of horizon - 1                      | 3.2e-14                            | < 1e-10                    | PASS
+flow: largest difference of the three limits                               | 1.2e-05                            | < 1e-4                     | PASS
+flow: max|r - r_+| at the end, three starting sections                     | 3.8e-06, 1.5e-05, 1.2e-05          | all < 1e-4                 | PASS
+flow: rates of approach minus the rate from lambda_1                       | -0.0004, -0.00017, 0.00012         | all |.| < 1e-3             | PASS
+limit: S at eps=0 minus 2 pi int Q                                         | 0                                  | < 1e-9                     | PASS
+limit: slope from S alone minus HWZ, 3 to 6 points                         | -0.0064, -0.00032, -2.5e-05, -3.2e-06 | decreasing in |.|          | PASS
+limit: slope from S alone (6 points) minus HWZ                             | -3.2e-06                           | < 2e-5                     | PASS
+check_oncut_l5: S_on at eps=0 minus 2 pi int Q (check_limit)               | 1.58e-08                           | < 1e-6                     | PASS
+check_oncut_l7: S_on at eps=0 minus 2 pi int Q (check_limit)               | -1.393e-09                         | < 1e-6                     | PASS
+on cut: slope from 6 values of S_on minus HWZ, lmax = 5, 7                 | -1.52e-05, -2.67e-07               | decreasing in |.|          | PASS
+on cut, lmax = 7: slope from 6 values of S_on minus HWZ                    | -2.674e-07                         | < 1e-5                     | PASS
+on cut: change of S_on under a change of frame, lmax = 5, 7                | 5.3e-06, 2.2e-07                   | decreasing in |.|          | PASS
+GB D=5: principal part of L_GB minus (q/4 - lam G)                         | 1.1e-16                            | < 1e-10                    | PASS
+GB D=5: control, the same for Theta_JM                                     | 0.12                               | > 1e-2                     | PASS
+GB D=6: principal part of L_GB minus (q/4 - lam G)                         | 1.7e-16                            | < 1e-10                    | PASS
+GB D=6: control, the same for Theta_JM                                     | 0.28                               | > 1e-2                     | PASS
+GB D=7: principal part of L_GB minus (q/4 - lam G)                         | 1.4e-16                            | < 1e-10                    | PASS
+GB D=7: control, the same for Theta_JM                                     | 0.34                               | > 1e-2                     | PASS
+GB D=4: (B.7), generic surface, both parts (not used in a proof)           | 1.4e-16, 5.2e-17                   | both < 1e-10               | PASS
+GB D=5: (B.7), generic surface, both parts (not used in a proof)           | 1.3e-16, 6.2e-17                   | both < 1e-10               | PASS
+GB D=5: (B.7) control without the cubic terms                              | 0.0011                             | > 1e-4                     | PASS
+GB: (B.3) on a non-round Kerr cut, residual                                | 7.2e-16                            | < 1e-10                    | PASS
+GB: (B.3) control without Z                                                | 0.81                               | > 1e-1                     | PASS
+check_gb_balance_D5_2: (9.2) lhs minus rhs, n = 10, 14                     | 7.1e-08, -1.5e-11                  | decreasing in |.|          | PASS
+check_gb_balance_D5_2: (9.2) lhs minus rhs, n = 14                         | -1.5e-11                           | < 1e-09                    | PASS
+check_gb_balance_D6_2: (9.2) lhs minus rhs, n = 10, 14                     | -2e-06, 3.6e-09                    | decreasing in |.|          | PASS
+check_gb_balance_D6_2: (9.2) lhs minus rhs, n = 14                         | 3.6e-09                            | < 1e-07                    | PASS
+check_gb_balance_D5_2: the two p=3 identities (vanish in D=5)              | -4e-18, 1.6e-18                    | both < 1e-12               | PASS
+check_gb_balance D=5, 3 directions: lhs minus rhs, n = 6, 8, 10, 12        | -0.013, -0.00011, -6.3e-05, -4.4e-07 | decreasing in |.|          | PASS
+check_gb_balance D=5, 3 directions, n = 12: lhs minus rhs                  | -4.4e-07                           | < 1e-5                     | PASS
+bending, lam=0.2: max|JM coefficient measured - (10.11)|, 6 directions     | 2.2e-07                            | < 1e-5                     | PASS
+bending, lam=0.2: max|(10.11)| over the 6 directions (JM bends)            | 0.2585                             | > 1e-2                     | PASS
+bending, lam=0.2: max|GB coefficient measured|, 6 directions               | 9e-08                              | < 1e-5                     | PASS
+bending, lam=0.2: second-order rate of F_GB minus prediction               | 5e-08                              | < 1e-5                     | PASS
+audit: Boulware-Deser, max|G_ab + lam H_ab| at two radii                   | 4e-15, 5.63e-15                    | both < 1e-12               | PASS
+audit: Boulware-Deser control (sign of H flipped)                          | 0.085                              | > 1e-2                     | PASS
+audit: (B.3) on a bent cut of a random Killing horizon                     | 4.44e-16                           | < 1e-12                    | PASS
+audit: (B.3) control (+Z)                                                  | 1.946                              | > 1e-1                     | PASS
+audit D=5 seed9: dF/ds minus rhs, N = 16, 24, 32                           | -5.08e-06, -1.63e-09, 5.07e-13     | decreasing in |.|          | PASS
+audit D=5 seed9: dF/ds minus rhs, N = 32                                   | 5.07e-13                           | < 1e-09                    | PASS
+audit D=5 seed9: smallest control at N = 32                                | 0.000282                           | > 0.0001                   | PASS
+audit D=5 seed3_amp035: dF/ds minus rhs, N = 16, 24, 32                    | 6.02e-05, 1.63e-07, -6.06e-10      | decreasing in |.|          | PASS
+audit D=5 seed3_amp035: dF/ds minus rhs, N = 32                            | -6.06e-10                          | < 1e-08                    | PASS
+audit D=5 seed3_amp035: smallest control at N = 32                         | 0.0114                             | > 0.001                    | PASS
+audit D=6: dF/ds minus rhs, N = 16, 20, 24                                 | 4.23e-05, -2.74e-06, -1.64e-07     | decreasing in |.|          | PASS
+audit D=6, N = 24: dF/ds minus rhs                                         | -1.64e-07                          | < 2e-6                     | PASS
+audit D=6, N = 24: control without the 4-index term                        | -7.25                              | > 1                        | PASS
+audit D=6, N = 24: smallest other control                                  | 0.092                              | > 1e-2                     | PASS
+audit, exact: E_vv at orders 0 and 1                                       | 0, 0                               | both = 0                   | PASS
+audit, exact: max|EL[F_GB] - psi(E_vv/4 + (1/4 - lam Z0)|K|^2)|            | 8.68e-165                          | < 1e-20                    | PASS
+audit, exact: smallest |EL[F_JM] - the same| (JM differs)                  | 0.0283                             | > 1e-3                     | PASS
+audit, exact: EL depends on 3rd/4th jets (JM, GB)                          | 0                                  | False, False               | PASS
+audit, exact: coefficient of psi_CD in EL[F_JM] minus (10.11), 3 trials    | 1.34e-138                          | < 1e-20                    | PASS
+audit, sympy: c of (9.3) minus c from the quadratic form of B.4(c)         | 0                                  | = 0                        | PASS
+audit, sympy: kappa R of Boulware-Deser minus the formula used             | 0                                  | = 0                        | PASS
+audit, sympy: D=5, #7770 units: E-MOTS rate - Thm 9(d) rate - d/dv[4lam/(1+4lam) v^2 h0'^2] | 0                                  | = 0                        | PASS
+audit, sympy: d/dv(S_GB - S_E-MOTS) + (rate_E - rate_GB)                   | 0                                  | = 0                        | PASS
+audit, sympy: D=5 value of c is 1/(4(1+4 lambda))                          | 0                                  | found                      | PASS
+
+176 tests and job checks, 0 failed
+ALL PASSED
+
+finished 2026-12-26T05:14:51Z, wall clock 262 s, exit code 0
