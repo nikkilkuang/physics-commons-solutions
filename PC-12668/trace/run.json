@@ -1,0 +1,55 @@
+{
+  "problem": "PC-12668",
+  "problem_title": "Nonlinear endpoint of an inward-growing distortion of an extremal AdS horizon",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-12668",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T21:20:28Z",
+  "end_utc": "2026-12-25T21:18:07Z",
+  "wall_clock_h": 23.96,
+  "sessions": 2,
+  "resume_note": "one codex exec resume of the same thread after an API failure at about 2026-12-25T09:11Z, started by the harness with an automated continuation prompt",
+  "stop_hook_blocks": 6,
+  "api_cost_usd_estimated": 703,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "tokens": {
+    "input_total": 653713982,
+    "cached_input": 626190020,
+    "cache_write_input": 27515294,
+    "output": 5802454,
+    "reasoning_output": 3580345,
+    "source": "usage of the final turn.completed record of the stream (cumulative over both sessions)"
+  },
+  "records_in_stream": {
+    "lines": 12172,
+    "command_executions": 5873,
+    "file_changes": 91,
+    "agent_messages": 232,
+    "harness_warning_items": 4,
+    "stream_reconnect_errors": 1,
+    "item_started_lines": 5966,
+    "item_started_never_completed": 2,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "f7061276b958f6f0c685aea61f2ea70976a2ffc39709adcfe065b4be0bc7a953",
+    "sha256_uncompressed": "6aa618dbfed8077340a8dbba031223c9a44a0394ab161fd0102186ee9ee5f2cf",
+    "bytes_gz": 2438703,
+    "bytes_uncompressed": 8405628,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 12077,
+    "timestamps_in_stream": false,
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

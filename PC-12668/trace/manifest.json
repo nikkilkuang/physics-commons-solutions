@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-12668",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 12077,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "The whole run is included: every item of the Codex exec --json stream of the single agent, from its start at 2026-12-24T21:20:28Z to its end at 2026-12-25T21:18:07Z. The stream has two sessions of the same thread: after an API failure at about 2026-12-25T09:11Z the harness resumed the session (codex exec resume); a [prep note] record at seq 5114 marks the point. The stream has no timestamps; times come from log.md and from date -u outputs in the stream. The stream does not contain these inputs of the agent: the task prompt (a command-line argument of codex exec), the automated continuation prompt with which the harness resumed the session, the 6 automated prompts with which the harness's Stop hook refused the agent's attempts to stop, the 54 context-compaction summaries that Codex fed back to the agent, Codex's 2 environment-context messages (at the start and at the change of date), and the other inputs that Codex adds by itself (its built-in system instructions, 3 developer messages at the start, 1,649 status notes on background command sessions and the notice of the aborted turn). It has no item for the code of the agent's 4,268 code-mode exec cells or for their 766 polls of background commands, 7 image views, 3 clock reads and 5 wait calls; it records the shell commands and file changes that the cells made. See README.md.",
+    "To keep the file small, long command outputs and command strings are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (3,102 outputs, 31,966,994 characters), outputs that are mostly numbers (tables) to 400 characters (333 outputs, 247,648 characters), and command strings to 2000 characters (762 commands, 3,747,876 characters). Agent messages are not cut. File-change records in this stream carry only the paths and kinds of the changed files, no patch bodies. The 705 commands with empty output have the result text '(no output)', so that their exit code is kept.",
+    "Dropped before conversion: 5,964 item.started lines (each repeats the later item.completed record without its output) and 5 bookkeeping lines (2 thread.started, 2 turn.started, 1 turn.completed; the token usage of turn.completed is in run.json). Two commands of the first session that were started but never completed are kept as interrupted calls without a result. Codex exec --json streams contain no reasoning items, so there are no reasoning events.",
+    "Redacted before conversion: e-mail addresses (433, replaced by <email>; the pattern also matches some Python matrix products written with @), file-system names (12, <fs>) and private IP addresses (12, <ip>), all in disk-usage outputs or author lists of downloaded papers. Keys, tokens, private paths, user and host names were also covered by the redaction; none was found. During conversion, home-directory paths (/home/agent inside the container) were shortened to /home/[removed]."
+  ],
+  "removed": {
+    "home directory": 2
+  },
+  "sources": [
+    {
+      "file": "prep_all.jsonl",
+      "sha256": "1efc0d5b4a216e3b7567c3c113df16b7774d113c24d1161e4194cf1e715d6b03",
+      "records": 6204
+    }
+  ]
+}

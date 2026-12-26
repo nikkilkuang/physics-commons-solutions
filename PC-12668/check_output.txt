@@ -1,0 +1,504 @@
+PC-12668 verification: Python 3.12.16 x86_64
+  numpy 2.2.6
+  scipy 1.15.3
+  sympy 1.14.0
+  mpmath 1.3.0
+
+=== pencil_algebra: python -B solution/scalar_test.py   (exit 0, 1 s)
+    backs: der. §7: the rotation-independent constrained scalar test (angular Hessian, warp condition, flux identity)
+Angular Hessian, general-dimensional warp condition and zero-mean flux identity verified.
+Round test and independent mass product agree for ell>=2. D=5 lower index bounds [25, 86, 199]
+Quartic Legendre transformation and exact round quadrupole trial verified.
+
+=== pencil_5d_components: python -B solution/coordinate_mode.py   (exit 0, 7 s)
+    backs: der. §§6-7: pointwise 5D linearization of the original electric equations on off-shell trials
+Full Einstein-tensor trace correction of the unrestricted test verified.
+k=1, gamma=-0.14: off-shell 5D Einstein/Maxwell relative errors 1.52e-14, 2.63e-16
+k=2, gamma=(-0.5+1.03j): off-shell 5D Einstein/Maxwell relative errors 1.73e-14, 7.32e-16
+k=5/4, gamma=0.71: off-shell 5D Einstein/Maxwell relative errors 1.44e-14, 1.08e-15
+
+=== pencil_axial_physical: python -B solution/axial_physical_mass.py   (exit 0, 2 s)
+    backs: §110: physical mass pencil on axial throats (Schur complements)
+finite quartic p=.003, basis 5/9, physical masses 2.28479927294e-07, 0.24953393, 0.31730613; warp-block test 6.8e-16.
+finite quartic p=.003, basis 8/12, physical masses 2.28479978048e-07, 0.24953393, 0.31730613; warp-block test 1.3e-15.
+finite quartic p=.003, basis 12/17, physical masses 2.28479939947e-07, 0.24953393, 0.31730613; warp-block test 1.2e-15.
+finite quartic p=.003, stationary ground 1.8930670934e-05, physical/stationary 0.0120692996, last refinement 3.8e-14.
+finite quartic p=.006, basis 5/9, physical masses 8.93511118592e-07, 0.2490732, 0.31660365; warp-block test 1.6e-15.
+finite quartic p=.006, basis 8/12, physical masses 8.93511131701e-07, 0.2490732, 0.31660365; warp-block test 1.5e-15.
+finite quartic p=.006, basis 12/17, physical masses 8.93511141353e-07, 0.2490732, 0.31660365; warp-block test 1.7e-15.
+finite quartic p=.006, stationary ground 7.4058155305e-05, physical/stationary 0.0120649932, last refinement 9.7e-15.
+Maxwell mild, basis 5/9, physical masses -0.0597436412366, 1.6955916, 1.7117966; warp-block test 2.3e-15.
+Maxwell mild, basis 8/12, physical masses -0.0597436412367, 1.6955916, 1.7117966; warp-block test 1.4e-15.
+Maxwell mild, basis 12/17, physical masses -0.0597436412367, 1.6955916, 1.7117966; warp-block test 1.9e-15.
+Maxwell mild, stationary ground -0.91526126049, physical/stationary 0.065274959, last refinement 7.7e-15.
+Maxwell distorted, basis 5/9, physical masses -0.137675693366, 0.55711104, 0.62443895; warp-block test 1.1e-14.
+Maxwell distorted, basis 8/12, physical masses -0.137712799976, 0.55675364, 0.62311583; warp-block test 6.8e-15.
+Maxwell distorted, basis 12/17, physical masses -0.137712952736, 0.55675205, 0.62310752; warp-block test 6.7e-15.
+Maxwell distorted, stationary ground -14.99584334, physical/stationary 0.00918340834, last refinement 1.5e-07.
+Maxwell larger, basis 5/9, physical masses -0.0496919123379, 0.24795104, 0.34579209; warp-block test 1.7e-14.
+Maxwell larger, basis 8/12, physical masses -0.0501832910716, 0.2474606, 0.32795361; warp-block test 7.3e-15.
+Maxwell larger, basis 12/17, physical masses -0.0502168009967, 0.24743245, 0.32677262; warp-block test 1.3e-14.
+Maxwell larger, basis 18/24, physical masses -0.0502176355721, 0.2474319, 0.3267403; warp-block test 6.7e-15.
+Maxwell larger, basis 22/28, physical masses -0.0502176384388, 0.2474319, 0.32674017; warp-block test 2.3e-14.
+Maxwell larger, stationary ground -42.133659901, physical/stationary 0.00119186509, last refinement 2.9e-09.
+
+=== pencil_axial_unreduced: python -B solution/axial_mass_equations.py   (exit 0, 5 s)
+    backs: §110: unreduced five-dimensional rows (cross-check of the pencil)
+p=.003, 3 polar basis functions, original five-dimensional mass 2.28205912781e-07, independent row residual 6.96e-08, pencil affinity 1.2e-13, variational discrepancy 2.7e-10.
+p=.003, 5 polar basis functions, original five-dimensional mass 2.28479947814e-07, independent row residual 7.07e-13, pencil affinity 1.2e-13, variational discrepancy 3e-14.
+Maxwell, 4 polar basis functions, original five-dimensional mass -0.0597405816714, independent row residual 9.42e-05, pencil affinity 1.2e-14, variational discrepancy 3.1e-06.
+Maxwell, 8 polar basis functions, original five-dimensional mass -0.0597436411765, independent row residual 1.75e-09, pencil affinity 1.2e-14, variational discrepancy 6e-11.
+
+=== static_electric: python -B solution/magnetic_inheritance.py   (exit 0, 1 s)
+    backs: §145: aligned near-horizon and static electric-level equations
+Null alignment, cubic response, invariants and radial divergence verified symbolically.
+36 arbitrary warped-curvature samples: largest mixed/algebraic discrepancy 4.44e-16.
+Level-set Hodge weight and the positive-temperature collar barrier verified.
+Independent inverse-metric and field variations on 24 static samples: worst error 5.3e-15.
+
+=== cotton: python -B solution/cotton_horizon.py   (exit 0, 4 s)
+    backs: der. §58 and §110: Cotton condition and constant-curvature leaves
+Nonaxial electric two-circle metric at k=2, x=1/2, two intrinsic Cotton components: -864/3125 55296/3125
+Independent full-coordinate Cotton discrepancy 3.77e-09.
+The physical angular Einstein identity and the logarithmic concavity identity hold for arbitrary leaf curvature.
+
+=== axial_rigidity: python -B solution/axial_rigidity.py   (exit 0, 2 s)
+    backs: der. §57: polynomial evolution (169), weighted identity, pole barrier, bound 73/39; pole shootings
+Polynomial evolution, weighted identity and pole barrier verified; global bracket lower bound 73/39
+Pole u=-3, first equator t=-0.1321295775, maximum b'=1.3389604, integrated identity/constraint errors 5.25e-14/1.81e-14, refinement 4.2e-12.
+Pole u=-1, first equator t=-0.1698030909, maximum b'=1.1668473, integrated identity/constraint errors 4.44e-12/3.29e-13, refinement 5.17e-12.
+Pole u=-0.45, first equator t=-0.0916472378, maximum b'=1.0263141, integrated identity/constraint errors 8.09e-13/2.27e-14, refinement 5.61e-11.
+Pole u=-0.2, first equator t=-0.0306460555, maximum b'=1.0000000, integrated identity/constraint errors 6.88e-14/4.11e-15, refinement 6.3e-12.
+Pole u=0.2, first equator t=-0.0746581962, maximum b'=1.0000000, integrated identity/constraint errors 4.27e-14/3.49e-15, refinement 1.21e-11.
+Pole u=0.8, first equator t=-0.4979496274, maximum b'=1.0000000, integrated identity/constraint errors 3.95e-15/2.32e-14, refinement 7.75e-12.
+Pole u=2.5, first equator t=-0.6349974215, maximum b'=1.0000000, integrated identity/constraint errors 4.68e-15/1.99e-14, refinement 2.12e-12.
+
+=== axial_lift: python -B solution/axial_jacobi_index.py   (exit 0, 2 s)
+    backs: §110: exact ADM Hessian, warp cross row, Jacobi identities; the three scalar quotients
+Exact ADM Hessian, physical warp cross row, both Jacobi identities, weighted potential identity, and discriminant 7/32 verified.
+Maxwell pole w=0.045, reference sigma=0.0566065927, log field contrast=0.059978585, stationary trial=-0.896677672, shooting/collocation/form disagreement 7.9e-13.
+Maxwell pole w=0.360, reference sigma=0.8505898078, log field contrast=0.467858362, stationary trial=-11.263926870, shooting/collocation/form disagreement 3.3e-12.
+Maxwell pole w=0.600, reference sigma=2.2700077467, log field contrast=0.747387375, stationary trial=-24.544304837, shooting/collocation/form disagreement 2.7e-12.
+
+=== axial_dipole: python -B solution/axial_dipole_trial.py   (exit 0, 2 s)
+    backs: §110: dipole trial with the physical lift
+Four-lobed Maxwell, pole w=0.045, sigma=2.121807496, interior northern critical point at 0.590486663 of half-length, dipole mass trial N/K=-0.0413303954. Refinement 7.5e-15, independent covariant action and warp residuals 2.8e-15, 1.1e-15.
+Four-lobed Maxwell, pole w=0.165, sigma=2.558247317, interior northern critical point at 0.618815165 of half-length, dipole mass trial N/K=-0.0391407189. Refinement 2.1e-15, independent covariant action and warp residuals 1.5e-15, 1.9e-15.
+
+=== axial_turns: python -B solution/axial_ads_turns.py   (exit 0, 1 s)
+    backs: §150: exact axial dynamics, current, pole barrier, integrand sign; six cap integrations
+Exact axial dynamics, cosmological current, pole barrier, and integrand sign verified.
+s=0.007, pole u=-0.4: smallest sampled t=-0.083342896, equatorial t=-0.083342896, integrated-current error 9.8e-13.
+s=0.06, pole u=-0.55: smallest sampled t=-0.142000580, equatorial t=-0.142000580, integrated-current error 2.7e-12.
+s=0.12, pole u=0.42: smallest sampled t=-0.175557377, equatorial t=-0.092819372, integrated-current error 4.9e-13.
+s=0.17, pole u=-0.12: smallest sampled t=-0.129751155, equatorial t=-0.128906532, integrated-current error 4e-13.
+s=0.218, pole u=-0.15: smallest sampled t=-0.159194124, equatorial t=0.108160499, integrated-current error 5.7e-11.
+s=0.22, pole u=0.45: smallest sampled t=-0.030631293, equatorial t=0.027707917, integrated-current error 1.3e-12.
+
+=== axial_minimum: python -B solution/axial_hessian_test.py   (exit 0, 4 s)
+    backs: §153: identity (555), signed-source margin, unequal-pole checks
+Exact conjugated Jacobi operator, pole current and barrier with signed electromagnetic quartic.
+Rational signed-source margin at least 0.9747989197 after multiplying by exp(4u).
+Unequal poles 0.075,-0.0884884818, sigma=0.8779789923, peak |alpha|f²=0, form=-2.479688535, integrated operator=-2.479688535, refinement=1.5e-09.
+Unequal poles 0.13,-0.1771778514, sigma=0.8848944081, peak |alpha|f²=1.34e-05, form=-4.473917186, integrated operator=-4.473917186, refinement=8.3e-10.
+Unequal poles 0.12,-0.1590060129, sigma=0.8834544712, peak |alpha|f²=1.94e-05, form=-4.097413919, integrated operator=-4.097413919, refinement=1.5e-09.
+
+=== review_555: python -B review/check555.py   (exit 0, 3 s)
+    backs: review: identity (555) for arbitrary U, bounds (556), error bound at e = 10^-4
+identity (555) residual: 0
+A_u = 3*y/(4*(y + 1)**2)  A^2-12 numerator: -23*y**2 - 124*y - 92
+A(A^2-12)/8 - A_uu = -(299*y**3 + 1458*y**2 + 2820*y + 920)/(512*(y + 1)**3)
+matches claim: True
+C2 = (23*y**2 + 82*y + 80)/(96*(y + 1)**2)
+C6 = -(205*y**2 + 794*y + 568)/(32*(y + 1)**2)
+first  = (23*y**4 - 82*y**3 + 112*y**2 - 284*y - 312)/(32*(y + 1)**2)  matches: True
+second = -(18*y**2 - 85*y + 158)/(8*(y + 1))  matches: True
+C2 at 0: 5/6  at oo: 23/96  dC/dy numerator roots>0: []
+C6 at 0: -71/4  at oo: -205/32  dC/dy numerator roots>0: []
+first+1 numerator: 23*y**4 - 82*y**3 + 144*y**2 - 220*y - 280  real roots in [0,2]: []
+first+1 at y=0,1,2: [-35/4, -415/128, -3/2]
+disc(18y^2-93y+150) = -2151
+error bound 36e/(1-3e)+216e = 0.02520108032409723
+
+=== toric_profile: python -B solution/toric_charge_profile.py   (exit 0, 3 s)
+    backs: §147: integrals 17/6, 411/5, slope 75/76, exact reductions, round value 8pd/3, six numerical tests
+Quartic round sign and finite k=2 mass slope: integrals 17/6, 411/5, mass slope 75/76.
+Trace-reversed circle equation, full constrained three-field action, axis terms and trial reduction: exact.
+pole w=+0.05, Legendre degree 2, quartic x/sigma=0, sigma_E=2.180251307, p=0.092808748, max d=0.449500823, S=0.097046312, physical upper mass -0.040060570; covariant discrepancy 7.6e-17, orbit row 6.1e-16.
+pole w=-0.05, Legendre degree 2, quartic x/sigma=0, sigma_E=1.824433829, p=0.107087453, max d=0.413490919, S=0.114907102, physical upper mass -0.047220838; covariant discrepancy 2e-16, orbit row 5e-16.
+pole w=-0.2, Legendre degree 3, quartic x/sigma=0, sigma_E=4.670943031, p=0.041604331, max d=0.673280652, S=0.040765549, physical upper mass -0.016494445; covariant discrepancy 1.3e-13, orbit row 2.8e-15.
+pole w=+0.03, Legendre degree 4, quartic x/sigma=0, sigma_E=9.187048687, p=0.025676230, max d=0.503514763, S=0.032329785, physical upper mass -0.013023087; covariant discrepancy 2.3e-16, orbit row 6.1e-16.
+pole w=+0.06, Legendre degree 3, quartic x/sigma=0.45, sigma_E=3.432512240, p=0.103378844, max d=0.810372367, S=0.123486868, physical upper mass -0.035244047; covariant discrepancy 3e-15, orbit row 1e-15.
+pole w=-0.06, Legendre degree 2, quartic x/sigma=-0.2, sigma_E=2.255108905, p=0.077418158, max d=0.374542014, S=0.082618860, physical upper mass -0.037235852; covariant discrepancy 5.6e-16, orbit row 5e-16.
+Round control at four radii, together with the analytic RN value 8 p d/3.
+
+=== toric_small_slope: python -B solution/toric_slope_gap.py   (exit 0, 3 s)
+    backs: §148: trial (534), certificate (535) at z = 11/18, threshold bracket
+Constrained square factorization, both cap terms, and cap-density comparison: exact.
+Rational threshold bracket (0.41549373045,0.41549373059); independent p*=0.415493730515, z*=0.601693796174, M(1/2)=0.211797522085, M(1)=0.355898761044.
+Area/planar < 0.4111113462, contrast > 3.2914193813.
+pole w=0.05, n=2: p=0.092808748, trial mass upper bound -0.058802248, independent covariant numerator discrepancy 1.2e-11.
+pole w=-0.2, n=3: p=0.041604331, trial mass upper bound -0.029749174, independent covariant numerator discrepancy -4e-11.
+pole w=0.03, n=4: p=0.025676230, trial mass upper bound -0.019413957, independent covariant numerator discrepancy 2.4e-11.
+
+=== toric_large_slope: python -B solution/toric_covering.py   (exit 0, 2 s)
+    backs: §148: meridian potentials and densities exact, bounds 27/11 and 4/3 at m = 2/9; cap tests
+Original meridian potentials, all three densities and forcing order exact; length <= 27/11 and positive integrated potential <= 4/3 at m=2/9.
+w=+0.05, n=2, p=0.092808748, shifted warp zeros 2, cap sums 12.837277248, 12.837277248, smallest nodal product 9.047120007, independent integrated-row error 5.8e-14.
+w=-0.05, n=2, p=0.107087453, shifted warp zeros 2, cap sums 10.976952922, 10.976952922, smallest nodal product 9.208454313, independent integrated-row error 8.4e-14.
+w=-0.2, n=3, p=0.041604331, shifted warp zeros 3, cap sums 11.363750917, 20.146421328, smallest nodal product 9.045390310, independent integrated-row error 3.5e-10.
+w=+0.03, n=4, p=0.025676230, shifted warp zeros 4, cap sums 16.344343742, 16.344343742, smallest nodal product 9.719761542, independent integrated-row error 8.4e-13.
+
+=== toric_quartic: python -B solution/toric_quartic_covering.py   (exit 0, 2 s)
+    backs: §149: margins at max |alpha| f^2 <= 10^-4
+Exact rationals: low-slope margin 0.0118081939, large-slope nodal product <= 3.6027037202 < 4.
+Shifted source order and the root polynomial derivative verified for either quartic sign.
+Nonround w=+0.05, quartic x/sigma=8e-05, max |alpha|f^2=1.13773018e-05, p=0.092820658, smaller cap sum 12.837163833, CDF error 1e-13.
+Nonround w=-0.12, quartic x/sigma=-7e-05, max |alpha|f^2=1.34503401e-05, p=0.044051923, smaller cap sum 12.392803765, CDF error 7.8e-12.
+Monotone selected throat: maximum |alpha| f^2=2.80702256e-05, axis values of |alpha| L^2 f^4 are 0.002055741 and 134.737323632.
+
+=== review_toric: python -B review/check_toric.py   (exit 0, 9 s)
+    backs: review: M(11/18), p*, large-slope arithmetic, (544)-(545), barrier, §150 polynomials
+M(11/18) = 0.2534083217561329409336277743343432284605  > 1/4: True
+M(1) = 0.355898761042008502835371430101720691336
+p* = 0.4154937305132487706020046995308908918321  claimed in (0.41549373045,0.41549373059)
+M(11/18) at 60 dps = 0.253408321756132940933627774334343228460530376605054702287997
+m = 2/9  delta = 1/4  bound(538) = 5/6
+x' >= 11/54 ; length <= 27/11 ; int q+ <= 4/3 ; product = 36/11
+constraint v=R0-3q+3w residual on-shell: 0
+xdot residual on-shell: 0
+tdot residual on-shell: 0
+qdot residual on-shell: 0
+wdot residual on-shell: 0
+(hJ)' residual on-shell: 0
+Zdot formula residual: 0
+contact expression (without -3v/2): -111*t**2/128 + 7*t*w/(2*sqrt(4*w + 1)) - 3*w/2 ; claimed: -111t^2/128 - 3w/2 + 7wt/(2B)  diff = 0
+lead = -256*d**3 + 1361*d**2 - 1249*d + 1521/4 ; mid = -64*d**2 + 446*d - 127 ; disc = 32*(2*d - 5)**2*(32*d**2 + 106*d - 73)
+lead roots: [4.25086167118988, 0.532772289405062 - 0.256080707266225*I, 0.532772289405062 + 0.256080707266225*I] ; mid roots: [0.297449500302054, 6.67130049969795] ; -146+212d+64d^2 roots: [-3.89777048005366, 0.585270480053662]
+
+=== lifting: python -B solution/lifting.py   (exit 0, 2 s)
+    backs: der. (1) and §2: averages of the eight invariants on (4), coefficients of W(X)-W(0)
+Averages of p^2 times the eight invariants in R-F^2 conventions:
+1 4*k**4/5 + 4*k**2/5 + 4/5 + 4/(5*k**2) + 4/(5*k**4)
+2 44*k**4/5 + 44*k**2/5 + 44/5 + 44/(5*k**2) + 44/(5*k**4)
+3 36*k**4 - 20*k**2 + 44 - 20/k**2 + 36/k**4
+4 12*k**4/5 + 12*k**2/5 + 12/5 + 12/(5*k**2) + 12/(5*k**4)
+5 24*k**4/5 + 24*k**2/5 + 24/5 + 24/(5*k**2) + 24/(5*k**4)
+6 12*k**4/5 + 72*k**2/5 + 72/5 + 72/(5*k**2) + 12/(5*k**4)
+7 36*k**4/5 + 36*k**2/5 + 36/5 + 36/(5*k**2) + 36/(5*k**4)
+8 18*k**4/5 + 18*k**2/5 + 18/5 + 18/(5*k**2) + 18/(5*k**4)
+Coefficients of W(X)-W(0):
+1 8*(2*c1*z + 22*c2*z + 62*c3*z + 12*c4*z + 24*c5*z + 24*c6*z + 72*c7*z + 36*c8*z + s)
+2 32*z*(c1 + 11*c2 + 45*c3 + 6*c4 + 12*c5 + 6*c6 + 36*c7 + 18*c8)/5
+
+=== review_kl_k2: python -B review/check_KL3.py 2   (exit 0, 2 s)
+    backs: review: metric (4) at k = 2 solves Einstein-Maxwell; the six rows of the der. §2 table
+I = -96/(3*x + 1)**4 ; Einstein-Maxwell residuals all zero: True
+Maxwell residual (rho-independent density, x-independent): [0, 0] 12*sqrt(3)/(27*x**3 + 27*x**2 + 9*x + 1)
+R = -32/(3*x + 1)**4  Ric^2 = 11264/(3*x + 1)**8
+k = 2 R^2 : <p^2 O> = 341/20 | matches table at t=log k: True
+k = 2 Ric^2 : <p^2 O> = 3751/20 | matches table at t=log k: True
+k = 2 Riem^2 : <p^2 O> = 2149/4 | matches table at t=log k: True
+k = 2 RFF : <p^2 O> = 2283/20 | matches table at t=log k: True
+k = 2 I^2 : <p^2 O> = 3069/20 | matches table at t=log k: True
+k = 2 1 : <p^2 O> = 7/4 | matches table at t=log k: True
+
+=== selection_shooting: python -B solution/torus.py   (exit 0, 4 s)
+    backs: der. §3: (S,A) = (1,-10/171), t* = log 2, the table of e^t (also a helper of toric_quartic_covering)
+Liouville equations, constraint, full 5D Ricci equations and projected source verified.
+S=1, A=-10/171, limiting t=log(2)
+eps=0.004 t=0.6976593837 k=2.0090447970 window/tolerance change=1.7e-13 independent shooting difference=6.7e-12
+eps=0.002 t=0.6953683096 k=2.0044471951 window/tolerance change=1.7e-13 independent shooting difference=1.6e-11
+eps=0.001 t=0.6942492244 k=2.0022053026 window/tolerance change=1.6e-13 independent shooting difference=3.4e-11
+eps=0.0005 t=0.6936960992 k=2.0010981387 window/tolerance change=1.6e-13 independent shooting difference=7.6e-11
+
+=== part1_algebra: python -B prep/part1_checks.py   (exit 0, 1 s)
+    backs: Part I: sign identity, ray (487), X* = 9/8, k = 2, ratio 16, Gauss-Bonnet variant
+Coefficient sign identities
+  c0 - 2J = -[(c1+11c2+59c3)/2 + 3c4 + 6c5 + 9(2c7+c8)]: exact
+  with c1=c2=c4=c5=0: J = (c0 + 59c3/2 + 9(2c7+c8))/2: exact
+  J = c1/2 + 11*c2/2 + 45*c3/2 + 3*c4 + 6*c5 + 3*c6 + 18*c7 + 9*c8 ; all coefficients positive: True -> J < 0 needs at least one negative c_i
+Lifting potential (1) against the coefficients printed by solution/lifting.py
+  X coefficient = 8 delta, X^2 coefficient = (64/5) z J, delta = s + 4 z c0: exact
+  dW/dX = 0 at X* = -5 delta/(16 z J); X* > 0 with delta > 0 iff z J < 0
+Single-(F^2)^2 ray (487): only c7 nonzero, a = alpha/r0^2 = 8 z c7 = -10 eps/171, s = eps
+  delta = 9 eps/19, z J = -5 eps/38 (< 0: CdRT c < 0), X* = 9/8, k = e^t = 2 (t = log 2): exact
+  round upper exponent -(2/3) delta = -6*epsilon/19
+Metric (4) at k = 2: time warp B = r^2 p^2/4 with p = k x + (1-x)/k, 0 <= x <= 1
+  B_max/B_min = (p_max/p_min)^2 = 16 = k^4; at k = 2 the ratio is 16: True
+Gauss-Bonnet variant (derivations §28): c1 = c3 = beta, c2 = -4 beta, plus the quartic c7
+  c0 = -6 beta + 18 c7, J = beta + 18 c7, i.e. 4zc0 = -6b + 9a, 4zJ = b + 9a: exact
+  c0 > 0 and J < 0 imply 7b < b + 9a < 0, so b < 0: a negative Gauss-Bonnet coefficient
+  example of §28: b = -s, a = -61 s/171 gives z c0 = 53*s/76 and 4zJ = -80*s/19; X* = 9/8
+BF bound on unit AdS2: lambda = gamma(gamma+1) < -1/4 gives complex gamma with real part -1/2
+  at lambda = -1.2195995: gamma = -1/2 +- i*0.984682
+All Part I algebra checks passed.
+
+=== family_certificate: python -B solution/family_instability.py   (exit 0, 1 s)
+    backs: der. §6: rational certificate for (21), every 0 < t < infinity
+Conformal constrained variation and integration by parts verified.
+Integral/h is at least 394252/70945875 - 16/51975 > 1/200 for all 0<h<=1.
+
+=== family_covariant: python -B solution/conformal_check.py   (exit 0, 3 s)
+    backs: der. §6: conformal trial (20) against the tensor/flux form (19) (not linked from the text)
+k=1: full divergence constraint zero, N(19)=-5.28176955737e-18, N(20)=-2.03331382733e-14, K=5.5
+k=1.25: full divergence constraint zero, N(19)=-0.411327056936, N(20)=-0.411327056936, K=3.12718418097
+k=2: full divergence constraint zero, N(19)=-0.0778214909521, N(20)=-0.0778214909521, K=11.4263030652
+k=4: full divergence constraint zero, N(19)=-0.0163928455384, N(20)=-0.0163928455384, K=483.782714138
+
+=== family_tensor: python -B solution/tensor_check.py   (exit 0, 1 s)
+    backs: der. §6: independent coordinate Riemann tensor of (4) and quadrature (not linked from the text)
+n=48 k=1.00   lift error=0   Einstein residual=1.28e-13
+n=48 k=1.25   lift error=1.84e-14   Einstein residual=3.73e-13
+n=48 k=2.00   lift error=2.86e-14   Einstein residual=4.76e-12
+n=48 k=3.00   lift error=7.2e-14   Einstein residual=2.57e-12
+n=96 k=1.00   lift error=0   Einstein residual=1.43e-12
+n=96 k=1.25   lift error=1.21e-14   Einstein residual=2.43e-12
+n=96 k=2.00   lift error=1.33e-14   Einstein residual=4.82e-12
+n=96 k=3.00   lift error=3.38e-14   Einstein residual=2.31e-11
+
+=== k2_bound: python -B solution/finite_bound.py   (exit 0, 1 s)
+    backs: der. §6: the exact bound (15) at k = 2
+N -(-77515739853 + 189687070720*log(2))/1083553873920 K (-2209994571 + 5183252480*log(2))/33861058560
+N/K -1.21959951811589421912402 N+K/4 -(-3989052219 + 9881403392*log(2))/72236924928
+
+=== k2_galerkin: python -B solution/spectrum_check.py   (exit 0, 2 s)
+    backs: der. §6: Galerkin root -1.2973380864 at k = 2 (not linked from the text)
+k=1, n=6, gauge=1: lambda=-0.000000000000, raw residuals mixed=3.61e-15, angular=1.27e-13, fibre/Maxwell=1.9e-15
+k=1.01, n=8, gauge=1: lambda=-0.045488240788, raw residuals mixed=6.12e-15, angular=3.36e-13, fibre/Maxwell=7.91e-15
+k=2, n=16, gauge=1: lambda=-1.297338086449, raw residuals mixed=8.29e-09, angular=8.22e-07, fibre/Maxwell=6.69e-08
+k=2, n=24, gauge=1: lambda=-1.297338086449, raw residuals mixed=1.87e-12, angular=2.66e-10, fibre/Maxwell=2.19e-11
+k=2, n=20, gauge=0.7: lambda=-1.297338086448, raw residuals mixed=2.12e-10, angular=1.77e-08, fibre/Maxwell=1.24e-09
+Symmetric form k=2, n=8: lambda=-1.297338084661, relative antisymmetric part=1.47e-14
+
+=== index: python -B solution/instability_index.py   (exit 0, 3 s)
+    backs: der. §15: round eigenvalues and the starting index (its last four lines concern (46), not included)
+Round scalar eigenvalues ell(ell-2)/4 and (ell+2)(ell+4)/4. Only the latter is present at ell=1.
+k=1.002, n=7, gauge=1: lambda=-0.009294516452, raw residuals mixed=1.78e-14, angular=2.58e-13, fibre/Maxwell=3.91e-15
+k=0.998002, n=7, gauge=1: lambda=0.009372443220, raw residuals mixed=7.81e-15, angular=9.44e-14, fibre/Maxwell=7.17e-15
+t=0.002: physical mass slope from opposite axes -4.666739918
+k=1.0005, n=7, gauge=1: lambda=-0.002330900436, raw residuals mixed=1.58e-14, angular=2.59e-13, fibre/Maxwell=7.65e-15
+k=0.9995, n=7, gauge=1: lambda=0.002335770809, raw residuals mixed=9.84e-15, angular=1.15e-13, fibre/Maxwell=1e-14
+t=0.0005: physical mass slope from opposite axes -4.666671245
+c=2.6225021618: exact ground mass relative to 8 in [-2.7071473e-10,-2.62445e-10]
+c=2.6225021620: exact ground mass relative to 8 in [3.2736849e-10,3.3563822e-10]
+Independent singular-limit shooting from 0.075: c=2.622502161889
+Independent singular-limit shooting from 0.05: c=2.622502161887
+
+=== bf_enclosures: python -B solution/warped_bf_spectrum.py   (exit 0, 13 s)
+    backs: §214: enclosures (734) for m = 2..39 (the last lines concern §222, not claimed)
+k=2, n=22, gauge=0.93: lambda=-1.297338086449, raw residuals mixed=1.77e-11, angular=2.13e-09, fibre/Maxwell=1.65e-10
+m=2, mass in [-1.2973380866,-1.2973380864]; independent electric mass -1.297338086449; strong residual norm 9.547e-06
+k=2, n=22, gauge=0.93: lambda=-1.655538341815, raw residuals mixed=1.94e-11, angular=2.24e-09, fibre/Maxwell=1.84e-10
+m=3, mass in [-1.6555383419,-1.6555383418]; independent electric mass -1.655538341815; strong residual norm 1.032e-05
+k=2, n=22, gauge=0.93: lambda=-1.938979463398, raw residuals mixed=1.8e-11, angular=2.03e-09, fibre/Maxwell=1.7e-10
+m=4, mass in [-1.9389794635,-1.9389794633]; independent electric mass -1.938979463398; strong residual norm 9.403e-06
+k=2, n=22, gauge=0.93: lambda=-2.170529744981, raw residuals mixed=1.55e-11, angular=1.68e-09, fibre/Maxwell=1.45e-10
+m=5, mass in [-2.1705297451,-2.1705297449]; independent electric mass -2.170529744981; strong residual norm 7.991e-06
+k=2, n=22, gauge=0.93: lambda=-2.362664086993, raw residuals mixed=1.23e-11, angular=1.33e-09, fibre/Maxwell=1.18e-10
+m=6, mass in [-2.3626640871,-2.3626640869]; independent electric mass -2.362664086993; strong residual norm 6.55e-06
+k=2, n=22, gauge=0.93: lambda=-2.523062855957, raw residuals mixed=9.7e-12, angular=1.04e-09, fibre/Maxwell=9.35e-11
+m=7, mass in [-2.5230628560,-2.5230628559]; independent electric mass -2.523062855957; strong residual norm 5.257e-06
+k=2, n=22, gauge=0.93: lambda=-2.656843134431, raw residuals mixed=7.45e-12, angular=8.03e-10, fibre/Maxwell=7.28e-11
+m=8, mass in [-2.6568431345,-2.6568431344]; independent electric mass -2.656843134431; strong residual norm 4.165e-06
+k=2, n=22, gauge=0.93: lambda=-2.767610026347, raw residuals mixed=5.86e-12, angular=5.98e-10, fibre/Maxwell=5.6e-11
+m=9, mass in [-2.7676100264,-2.7676100263]; independent electric mass -2.767610026347; strong residual norm 3.272e-06
+k=2, n=22, gauge=0.93: lambda=-2.858011456007, raw residuals mixed=4.05e-12, angular=4.18e-10, fibre/Maxwell=4.3e-11
+m=10, mass in [-2.8580114561,-2.8580114560]; independent electric mass -2.858011456007; strong residual norm 2.555e-06
+k=2, n=22, gauge=0.93: lambda=-2.930056134989, raw residuals mixed=3.21e-12, angular=3.44e-10, fibre/Maxwell=3.22e-11
+m=11, mass in [-2.9300561350,-2.9300561349]; independent electric mass -2.930056134989; strong residual norm 1.983e-06
+k=2, n=22, gauge=0.93: lambda=-2.985307653411, raw residuals mixed=2.63e-12, angular=2.52e-10, fibre/Maxwell=2.44e-11
+m=12, mass in [-2.9853076535,-2.9853076534]; independent electric mass -2.985307653411; strong residual norm 1.524e-06
+k=2, n=22, gauge=0.93: lambda=-3.025009010744, raw residuals mixed=2.13e-12, angular=2.04e-10, fibre/Maxwell=1.84e-11
+m=13, mass in [-3.0250090108,-3.0250090107]; independent electric mass -3.025009010744; strong residual norm 1.152e-06
+k=2, n=22, gauge=0.93: lambda=-3.050165814261, raw residuals mixed=1.64e-12, angular=1.73e-10, fibre/Maxwell=1.37e-11
+m=14, mass in [-3.0501658143,-3.0501658142]; independent electric mass -3.050165814261; strong residual norm 8.466e-07
+k=2, n=22, gauge=0.93: lambda=-3.061603757620, raw residuals mixed=1.05e-12, angular=8.23e-11, fibre/Maxwell=1.05e-11
+m=15, mass in [-3.0616037577,-3.0616037576]; independent electric mass -3.061603757620; strong residual norm 6.206e-07
+k=2, n=22, gauge=0.93: lambda=-3.060009467252, raw residuals mixed=8.16e-13, angular=7.73e-11, fibre/Maxwell=8.19e-12
+m=16, mass in [-3.0600094673,-3.0600094672]; independent electric mass -3.060009467252; strong residual norm 5.78e-07
+k=2, n=22, gauge=0.93: lambda=-3.045960237335, raw residuals mixed=6.09e-13, angular=5.61e-11, fibre/Maxwell=6.01e-12
+m=17, mass in [-3.0459602374,-3.0459602373]; independent electric mass -3.045960237335; strong residual norm 8.376e-07
+k=2, n=22, gauge=0.93: lambda=-3.019946131354, raw residuals mixed=6.63e-13, angular=5.99e-11, fibre/Maxwell=1.06e-11
+m=18, mass in [-3.0199461314,-3.0199461313]; independent electric mass -3.019946131354; strong residual norm 1.353e-06
+k=2, n=22, gauge=0.93: lambda=-2.982386711006, raw residuals mixed=8.51e-13, angular=8.99e-11, fibre/Maxwell=4.21e-12
+m=19, mass in [-2.9823867111,-2.9823867110]; independent electric mass -2.982386711006; strong residual norm 2.094e-06
+k=2, n=22, gauge=0.93: lambda=-2.933643902516, raw residuals mixed=6.76e-13, angular=4.2e-11, fibre/Maxwell=2.95e-12
+m=20, mass in [-2.9336439026,-2.9336439025]; independent electric mass -2.933643902516; strong residual norm 3.088e-06
+k=2, n=22, gauge=0.93: lambda=-2.874032033503, raw residuals mixed=6.95e-13, angular=7.65e-11, fibre/Maxwell=1.17e-11
+m=21, mass in [-2.8740320336,-2.8740320335]; independent electric mass -2.874032033503; strong residual norm 4.383e-06
+k=2, n=22, gauge=0.93: lambda=-2.803825762323, raw residuals mixed=7.1e-13, angular=9.27e-11, fibre/Maxwell=9.13e-12
+m=22, mass in [-2.8038257624,-2.8038257623]; independent electric mass -2.803825762323; strong residual norm 6.034e-06
+k=2, n=22, gauge=0.93: lambda=-2.723266414025, raw residuals mixed=6.8e-13, angular=4.43e-11, fibre/Maxwell=3.2e-12
+m=23, mass in [-2.7232664141,-2.7232664140]; independent electric mass -2.723266414025; strong residual norm 8.1e-06
+k=2, n=22, gauge=0.93: lambda=-2.632567095322, raw residuals mixed=7.64e-13, angular=1.19e-10, fibre/Maxwell=2.52e-12
+m=24, mass in [-2.6325670954,-2.6325670953]; independent electric mass -2.632567095322; strong residual norm 1.064e-05
+k=2, n=22, gauge=0.93: lambda=-2.531916862489, raw residuals mixed=8.12e-13, angular=7.84e-11, fibre/Maxwell=3.52e-12
+m=25, mass in [-2.5319168626,-2.5319168624]; independent electric mass -2.531916862489; strong residual norm 1.37e-05
+k=2, n=22, gauge=0.93: lambda=-2.421484146490, raw residuals mixed=9.37e-13, angular=6.23e-11, fibre/Maxwell=3.96e-12
+m=26, mass in [-2.4214841467,-2.4214841464]; independent electric mass -2.421484146490; strong residual norm 1.732e-05
+k=2, n=22, gauge=0.93: lambda=-2.301419589622, raw residuals mixed=7.69e-13, angular=5.67e-11, fibre/Maxwell=5.17e-12
+m=27, mass in [-2.3014195899,-2.3014195896]; independent electric mass -2.301419589622; strong residual norm 2.155e-05
+k=2, n=22, gauge=0.93: lambda=-2.171858411616, raw residuals mixed=9.48e-13, angular=7.04e-11, fibre/Maxwell=2.77e-12
+m=28, mass in [-2.1718584120,-2.1718584116]; independent electric mass -2.171858411616; strong residual norm 2.639e-05
+k=2, n=22, gauge=0.93: lambda=-2.032922396250, raw residuals mixed=1.27e-12, angular=1.4e-10, fibre/Maxwell=1.02e-11
+m=29, mass in [-2.0329223968,-2.0329223962]; independent electric mass -2.032922396250; strong residual norm 3.183e-05
+k=2, n=22, gauge=0.93: lambda=-1.884721569493, raw residuals mixed=1.08e-12, angular=1.37e-10, fibre/Maxwell=5.6e-12
+m=30, mass in [-1.8847215703,-1.8847215694]; independent electric mass -1.884721569493; strong residual norm 3.784e-05
+k=2, n=22, gauge=0.93: lambda=-1.727355625105, raw residuals mixed=1.02e-12, angular=5.77e-11, fibre/Maxwell=1.54e-12
+m=31, mass in [-1.7273556263,-1.7273556250]; independent electric mass -1.727355625105; strong residual norm 4.433e-05
+k=2, n=22, gauge=0.93: lambda=-1.560915142045, raw residuals mixed=9.59e-13, angular=6.16e-11, fibre/Maxwell=2.27e-12
+m=32, mass in [-1.5609151438,-1.5609151420]; independent electric mass -1.560915142045; strong residual norm 5.119e-05
+k=2, n=22, gauge=0.93: lambda=-1.385482629180, raw residuals mixed=4.29e-12, angular=9.82e-10, fibre/Maxwell=1.71e-11
+m=33, mass in [-1.3854826317,-1.3854826291]; independent electric mass -1.385482629180; strong residual norm 5.825e-05
+k=2, n=22, gauge=0.93: lambda=-1.201133425902, raw residuals mixed=1.73e-12, angular=2.98e-10, fibre/Maxwell=7.38e-12
+m=34, mass in [-1.2011334295,-1.2011334258]; independent electric mass -1.201133425902; strong residual norm 6.528e-05
+k=2, n=22, gauge=0.93: lambda=-1.007936481850, raw residuals mixed=2.08e-12, angular=4.27e-10, fibre/Maxwell=9.31e-12
+m=35, mass in [-1.0079364870,-1.0079364818]; independent electric mass -1.007936481850; strong residual norm 7.203e-05
+k=2, n=22, gauge=0.93: lambda=-0.805955034672, raw residuals mixed=1.08e-12, angular=1.24e-10, fibre/Maxwell=4.36e-12
+m=36, mass in [-0.8059550423,-0.8059550346]; independent electric mass -0.805955034672; strong residual norm 7.829e-05
+k=2, n=22, gauge=0.93: lambda=-0.595247201399, raw residuals mixed=3.26e-12, angular=7.74e-10, fibre/Maxwell=1.5e-11
+m=37, mass in [-0.5952472133,-0.5952472013]; independent electric mass -0.595247201399; strong residual norm 8.407e-05
+k=2, n=22, gauge=0.93: lambda=-0.375866496273, raw residuals mixed=1.33e-12, angular=2.24e-10, fibre/Maxwell=6.32e-12
+m=38, mass in [-0.3758665178,-0.3758664962]; independent electric mass -0.375866496273; strong residual norm 8.991e-05
+k=2, n=22, gauge=0.93: lambda=-0.147862285702, raw residuals mixed=1.49e-12, angular=1.09e-10, fibre/Maxwell=1.21e-11
+m=39, mass in [-0.1478623489,-0.1478622856]; independent electric mass -0.147862285702; strong residual norm 9.663e-05
+Limiting coefficient in (32.42309673, 32.42309678) by rational comparisons; independent electric sum 32.423096737814.
+Exact-product log length 16: 484 negative Dirichlet directions in the 74 channels; count/length 30.25000000.
+Exact-product log length 64: 2042 negative Dirichlet directions in the 74 channels; count/length 31.90625000.
+Exact-product log length 144: 4632 negative Dirichlet directions in the 74 channels; count/length 32.16666667.
+Exact-product log length 256: 8260 negative Dirichlet directions in the 74 channels; count/length 32.26562500.
+74 oscillatory real polarizations, two with distinct real inward roots; largest -lambda at weight 15. All exact rational comparisons passed.
+
+all programs finished after 87 s
+
+Exit status of every program
+PASS pencil_algebra: exit status 0
+PASS pencil_5d_components: exit status 0
+PASS pencil_axial_physical: exit status 0
+PASS pencil_axial_unreduced: exit status 0
+PASS static_electric: exit status 0
+PASS cotton: exit status 0
+PASS axial_rigidity: exit status 0
+PASS axial_lift: exit status 0
+PASS axial_dipole: exit status 0
+PASS axial_turns: exit status 0
+PASS axial_minimum: exit status 0
+PASS review_555: exit status 0
+PASS toric_profile: exit status 0
+PASS toric_small_slope: exit status 0
+PASS toric_large_slope: exit status 0
+PASS toric_quartic: exit status 0
+PASS review_toric: exit status 0
+PASS lifting: exit status 0
+PASS review_kl_k2: exit status 0
+PASS selection_shooting: exit status 0
+PASS part1_algebra: exit status 0
+PASS family_certificate: exit status 0
+PASS family_covariant: exit status 0
+PASS family_tensor: exit status 0
+PASS k2_bound: exit status 0
+PASS k2_galerkin: exit status 0
+PASS index: exit status 0
+PASS bf_enclosures: exit status 0
+
+Theorem A: the static mass pencil and its lifts (der. §§6-7, §110)
+PASS pencil_algebra: prints 'Angular Hessian, general-dimensional warp condition and zero-mean flux identity verified.'
+PASS pencil_algebra: prints 'Quartic Legendre transformation and exact round quadrupole trial verified.'
+PASS pencil_5d_components: prints 'Full Einstein-tensor trace correction of the unrestricted test verified.'
+PASS pencil_5d_components: 6 off-shell 5D residuals, largest 1.73e-14
+PASS pencil_axial_physical: prints 'finite quartic p=.003, basis 8/12, physical masses 2.28479978048e-07'
+PASS pencil_axial_physical: prints 'Maxwell mild, basis 12/17, physical masses -0.0597436412367'
+PASS pencil_axial_physical: prints 'Maxwell larger, basis 22/28, physical masses -0.0502176384388'
+PASS pencil_axial_unreduced: prints 'original five-dimensional mass 2.28479947814e-07'
+PASS pencil_axial_unreduced: prints 'original five-dimensional mass -0.0597436411765'
+PASS pencil_axial_unreduced: unreduced 5D mass at p=.003 within 3.1e-14 of the 8/12 estimate (3.02e-14)
+PASS axial_lift: prints 'Exact ADM Hessian, physical warp cross row, both Jacobi identities, weighted potential identity, and discriminant 7/32 verified.'
+PASS axial_lift: prints 'stationary trial=-0.896677672'
+PASS axial_lift: prints 'stationary trial=-11.263926870'
+PASS axial_lift: prints 'stationary trial=-24.544304837'
+PASS axial_dipole: prints 'dipole mass trial N/K=-0.0413303954'
+PASS axial_dipole: prints 'dipole mass trial N/K=-0.0391407189'
+
+Theorem A: staticity, symmetry alternatives (§145, der. §58)
+PASS static_electric: prints 'Null alignment, cubic response, invariants and radial divergence verified symbolically.'
+PASS static_electric: two numerical cross-checks, largest error 5.3e-15
+PASS cotton: prints 'two intrinsic Cotton components: -864/3125 55296/3125'
+PASS cotton: prints 'The physical angular Einstein identity and the logarithmic concavity identity hold for arbitrary leaf curvature.'
+
+Theorem A: axial (cohomogeneity-one) throats (der. §57, §§150, 153)
+PASS axial_rigidity: prints 'Polynomial evolution, weighted identity and pole barrier verified; global bracket lower bound 73/39'
+PASS axial_rigidity: 7 pole shots, t < 0 at the first equator (largest -0.0306460555)
+PASS axial_turns: prints 'Exact axial dynamics, cosmological current, pole barrier, and integrand sign verified.'
+PASS axial_turns: prints 's=0.218, pole u=-0.15: smallest sampled t=-0.159194124, equatorial t=0.108160499'
+PASS axial_minimum: prints 'Rational signed-source margin at least 0.9747989197'
+PASS axial_minimum: prints 'form=-2.479688535'
+PASS axial_minimum: prints 'form=-4.473917186'
+PASS axial_minimum: prints 'form=-4.097413919'
+PASS review_555: prints 'identity (555) residual: 0'
+PASS review_555: prints 'matches claim: True'
+PASS review_555: error bound 0.02520108032409723 < 0.026 at e = 10^-4 (claim of §153)
+
+Theorem A: toric (two-circle) throats and the round throat (§§147-149)
+PASS toric_profile: prints 'integrals 17/6, 411/5, mass slope 75/76'
+PASS toric_profile: prints 'Trace-reversed circle equation, full constrained three-field action, axis terms and trial reduction: exact.'
+PASS toric_profile: prints 'Round control at four radii, together with the analytic RN value 8 p d/3.'
+PASS toric_profile: 6 nonround tests, all mass upper bounds negative (largest -0.013023087)
+PASS toric_profile: -[17/6-(10/171)(411/5)]/2 = 75/76 (§147)
+PASS toric_small_slope: prints 'Constrained square factorization, both cap terms, and cap-density comparison: exact.'
+PASS toric_small_slope: prints 'Rational threshold bracket (0.41549373045,0.41549373059); independent p*=0.415493730515'
+PASS toric_small_slope: independent p* lies in the rational bracket
+PASS toric_small_slope: p <= 9/22 gives z = 1/(4p) >= 11/18, and the cutoff 9/22 lies below p* (§148)
+PASS review_toric: prints 'M(11/18) = 0.2534083217561329409336277743343432284605  > 1/4: True'
+PASS review_toric: prints 'p* = 0.4154937305132487706020046995308908918321  claimed in (0.41549373045,0.41549373059)'
+PASS review_toric: prints 'length <= 27/11 ; int q+ <= 4/3 ; product = 36/11'
+PASS review_toric: six on-shell residuals of §150 are 0
+PASS review_toric: nodal product 36/11 < 4
+PASS toric_large_slope: prints 'length <= 27/11 and positive integrated potential <= 4/3 at m=2/9'
+PASS toric_large_slope: prints 'cap sums 11.363750917, 20.146421328, smallest nodal product 9.045390310'
+PASS toric_quartic: prints 'Exact rationals: low-slope margin 0.0118081939, large-slope nodal product <= 3.6027037202 < 4.'
+PASS toric_quartic: the 3 tested backgrounds have max |alpha| f^2 <= 10^-4 (2.81e-05)
+
+Theorem B: lifting potential and selection (der. (1)-(2), §§2-3)
+PASS lifting: prints '1 8*(2*c1*z + 22*c2*z + 62*c3*z + 12*c4*z + 24*c5*z + 24*c6*z + 72*c7*z + 36*c8*z + s)'
+PASS lifting: prints '2 32*z*(c1 + 11*c2 + 45*c3 + 6*c4 + 12*c5 + 6*c6 + 36*c7 + 18*c8)/5'
+PASS review_kl_k2: prints 'Einstein-Maxwell residuals all zero: True'
+PASS review_kl_k2: prints 'Maxwell residual (rho-independent density, x-independent): [0, 0]'
+PASS review_kl_k2: all six rows of the der. §2 table at k = 2
+PASS part1_algebra: prints 'c0 - 2J = -[(c1+11c2+59c3)/2 + 3c4 + 6c5 + 9(2c7+c8)]: exact'
+PASS part1_algebra: prints 'X coefficient = 8 delta, X^2 coefficient = (64/5) z J, delta = s + 4 z c0: exact'
+PASS part1_algebra: prints 'delta = 9 eps/19, z J = -5 eps/38 (< 0: CdRT c < 0), X* = 9/8, k = e^t = 2 (t = log 2): exact'
+PASS part1_algebra: prints 'round upper exponent -(2/3) delta = -6*epsilon/19'
+PASS part1_algebra: prints 'at k = 2 the ratio is 16: True'
+PASS part1_algebra: prints 'c0 > 0 and J < 0 imply 7b < b + 9a < 0, so b < 0'
+PASS part1_algebra: prints 'example of §28: b = -s, a = -61 s/171 gives z c0 = 53*s/76 and 4zJ = -80*s/19; X* = 9/8'
+PASS part1_algebra: prints 'All Part I algebra checks passed.'
+PASS selection_shooting: prints 'Liouville equations, constraint, full 5D Ricci equations and projected source verified.'
+PASS selection_shooting: prints 'S=1, A=-10/171, limiting t=log(2)'
+PASS selection_shooting: e^t at eps=0.004 agrees with the der. §3 table value 2.0090448; shooting difference < 8e-11
+PASS selection_shooting: e^t at eps=0.002 agrees with the der. §3 table value 2.0044472; shooting difference < 8e-11
+PASS selection_shooting: e^t at eps=0.001 agrees with the der. §3 table value 2.0022053; shooting difference < 8e-11
+PASS selection_shooting: e^t at eps=0.0005 agrees with the der. §3 table value 2.00109814; shooting difference < 8e-11
+
+Theorem B: instability of the limit (488) (der. §6 (15), §214)
+PASS family_certificate: prints 'Conformal constrained variation and integration by parts verified.'
+PASS family_certificate: prints 'Integral/h is at least 394252/70945875 - 16/51975 > 1/200 for all 0<h<=1.'
+PASS family_certificate: 394252/70945875 - 16/51975 > 1/200
+PASS family_covariant: prints 'k=2: full divergence constraint zero, N(19)=-0.0778214909521, N(20)=-0.0778214909521'
+PASS family_tensor: 8 lift errors and 8 Einstein residuals, largest 2.31e-11
+PASS k2_bound: prints 'N/K -1.21959951811589421912402'
+PASS k2_bound: N/K = -1.2195995181158943 of the exact trial (15) at k = 2 is below -1/4
+PASS k2_galerkin: prints 'k=2, n=24, gauge=1: lambda=-1.297338086449'
+PASS k2_galerkin: prints 'Symmetric form k=2, n=8: lambda=-1.297338084661'
+PASS index: prints 'Round scalar eigenvalues ell(ell-2)/4 and (ell+2)(ell+4)/4. Only the latter is present at ell=1.'
+PASS bf_enclosures: enclosures for every weight m = 2..39
+PASS bf_enclosures: upper bounds below -1/4 at m = 2..38: 37 weights, two phases each = 74 polarizations
+PASS bf_enclosures: m = 39: -1/4 < lower bound and upper bound < 0 (growing, real exponents)
+PASS bf_enclosures: all 38 upper bounds negative: 76 growing polarizations
+PASS bf_enclosures: all interval widths below 1e-7
+PASS bf_enclosures: most negative mass at m = 15
+PASS bf_enclosures: prints 'm=20, mass in [-2.9336439026,-2.9336439025]; independent electric mass -2.933643902516'
+PASS bf_enclosures: prints 'm=39, mass in [-0.1478623489,-0.1478622856]; independent electric mass -0.147862285702'
+PASS bf_enclosures: prints '74 oscillatory real polarizations, two with distinct real inward roots; largest -lambda at weight 15. All exact rational comparisons passed.'
+
+check.py: all tests passed.
