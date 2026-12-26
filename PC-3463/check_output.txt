@@ -1,0 +1,635 @@
+# check_output.txt (PC-3463): full output of `bash verify/run.sh` (4 parallel jobs; there is only one mode).
+# Run 2026-12-26 from an empty copy of verify/, Python 3.12.16 with the pinned packages of verify/requirements.txt
+# (numpy 2.2.6, scipy 1.15.3, sympy 1.14.0, mpmath 1.3.0, python-flint 0.9.0), OMP_NUM_THREADS=1, 4 cores:
+# exit code 0 after 157 s. The same run in a fresh virtual environment made from verify/requirements.txt: exit code 0
+# after 157 s, with identical result files apart from the run times they print. The order of the "done:" lines depends
+# on the parallel scheduling. Lines below this header are the unchanged output (standard output and standard error).
+#
+== PC-3463 checks: Python 3.12.16
+numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0 | python-flint 0.9.0
+done: 02_perturbation_theory.py  (exit code 0)
+done: 39_small_charge_weyl.py A  (exit code 0)
+done: 20_full_pde.py nearmp .5 .3 16 8  (exit code 0)
+done: 40_small_charge_thermo.py E  (exit code 0)
+done: 01_reduction_check.py  (exit code 0)
+done: 20_full_pde.py nearmp .7 .2 16 8  (exit code 0)
+done: 07_first_law_check.py  (exit code 0)
+done: 04_cclp_check.py  (exit code 0)
+done: 09_nonlinear_shooting.py 1 0.4 0  (exit code 0)
+done: 40_small_charge_thermo.py C  (exit code 0)
+done: 09_nonlinear_shooting.py 1 0.1 0  (exit code 0)
+done: 08_existence_system_check.py  (exit code 0)
+done: 09_nonlinear_shooting.py 1 0.7 0  (exit code 0)
+done: 10_hand_derivation_check.py  (exit code 0)
+done: 15_static_potentials_check.py  (exit code 0)
+done: 03_full5D_order3_check.py  (exit code 0)
+done: 16_perturbative_uniqueness_check.py  (exit code 0)
+done: 17_unequal_spins.py BCEF  (exit code 0)
+done: 17_unequal_spins.py D  (exit code 0)
+done: 18_full5D_unequal_spins_check.py 2 1 1 1 6 3/10  (exit code 0)
+done: 18_full5D_unequal_spins_check.py 2 1 1 0 6 3/10  (exit code 0)
+done: 17_unequal_spins.py A  (exit code 0)
+done: 25_myers_perry.py A  (exit code 0)
+done: 18_full5D_unequal_spins_check.py 5/2 2 0 1 7 3/5  (exit code 0)
+done: 25_myers_perry.py B 1  (exit code 0)
+done: 25_myers_perry.py C  (exit code 0)
+done: 25_myers_perry.py B 2  (exit code 0)
+done: 25_myers_perry.py B 0  (exit code 0)
+done: 28_angular_sectors.py B  (exit code 0)
+done: 18_full5D_unequal_spins_check.py 3 2 2 -1 19/2 1/4  (exit code 0)
+done: 28_angular_sectors.py C  (exit code 0)
+done: 28_angular_sectors.py A  (exit code 0)
+done: 32_sector_classes.py A  (exit code 0)
+done: 29_sector_monodromy.py 1/4  (exit code 0)
+done: 29_sector_monodromy.py 1/2  (exit code 0)
+done: 28_angular_sectors.py D  (exit code 0)
+done: 32_sector_classes.py C  (exit code 0)
+done: 33_weyl_coordinates.py A  (exit code 0)
+done: 36_no_algebraic_solution.py B  (exit code 0)
+done: 36_no_algebraic_solution.py C  (exit code 0)
+done: 36_no_algebraic_solution.py A  (exit code 0)
+done: 32_sector_classes.py B  (exit code 0)
+done: 40_small_charge_thermo.py B  (exit code 0)
+done: 36_no_algebraic_solution.py D  (exit code 0)
+done: 40_small_charge_thermo.py A  (exit code 0)
+done: 40_small_charge_thermo.py D  (exit code 0)
+
+================ 01_reduction_check.txt
+EL[F  ] reduced - direct 5D = -1.10e-39   (value -16.334260)
+EL[G  ] reduced - direct 5D = -3.67e-40   (value -7.3560768)
+EL[A  ] reduced - direct 5D = -1.10e-39   (value 27.204844)
+EL[B  ] reduced - direct 5D = -8.72e-40   (value 2.6885049)
+EL[w  ] reduced - direct 5D = -1.84e-40   (value -9.3860008)
+EL[phi] reduced - direct 5D = 0   (value -34.846562)
+EL[a  ] reduced - direct 5D = 0   (value -62.581402)
+CS: A sqrt(B/(FG)) Ec + kappa a^2 = const with kappa = 2 lam/sqrt3 :  d(kappa a^2)=2 kappa a a' = (4 lam/sqrt3) a a'  OK
+time 1.9s
+exit code 0
+================ 02_perturbation_theory.txt
+order 0 : [0, 0, 0, 0]
+order 1 (b-eq): 0
+expanded 8s
+structure checks (0,0): 0 0
+second-order residual of F equation: [0]
+second-order residual of P equation: [0]
+second-order residual of B equation: [0]
+second-order residual of A equation: [0]
+h2 = [16*(-2*lambda**2*u**2*x**2 + 4*lambda**2*x**3 - 2*lambda*u**3*v*x - u**4*v**2 + u**4*x + u**2*v**2*x + 2*u**2*x**2 - 4*x**3)/(u**2*x**3), 32*(lambda - 1)*(lambda + 1)*(-u**2 - v**2 + 2*x)/(u**2*v**2)]
+W  = [16*(-4*lambda**2*u**2*v**2*x**2 + 2*lambda**2*u**2*x**3 + 2*lambda**2*v**2*x**3 - 6*lambda*u**3*v**3*x + 6*lambda*u**3*v*x**2 - 3*u**4*v**4 + 6*u**4*v**2*x - 3*u**4*x**2 + 3*u**2*v**4*x + u**2*v**2*x**2 - 2*u**2*x**3 - 2*v**2*x**3)/(3*u**2*x**3*(-v**2 + x)), 32*(lambda - 1)*(lambda + 1)*(u**2 + v**2)/(3*u**2*v**2)]
+(Delta/x)F2 + const = [-16*(-6*lambda**2*u**2*v**2*x**2 + 2*lambda**2*u**2*x**3 + 10*lambda**2*v**2*x**3 - 6*lambda*u**3*v**3*x + 6*lambda*u**3*v*x**2 + 6*lambda*u*v**3*x**2 - 3*u**4*v**4 + 6*u**4*v**2*x - 3*u**4*x**2 + 6*u**2*v**4*x - 3*u**2*v**2*x**2 - 2*u**2*x**3 - 3*v**4*x**2 - 10*v**2*x**3)/(3*x**4), 32*(lambda - 1)*(lambda + 1)*(-u**2 - v**2 + 2*x)*(-2*u**2*v**2 + u**2*x + v**2*x)/(3*u**2*v**2*x)]
+b3 operator check (0,0): 0 0
+S31 = -64*(lambda - 1)*(lambda + 1)*(3*lambda*u**3*v + 3*lambda*u*v**3 - 6*lambda*u*v*x - u**4 - u**2*v**2 - v**4 + 3*x**2)/(3*u*v*x**3)
+S30 = -32*(6*lambda**3*u**3*v**3*x - 12*lambda**3*u*v**3*x**2 + 2*lambda**2*lp*u**4*x**2 - 4*lambda**2*lp*u**2*v**2*x**2 + 2*lambda**2*lp*v**4*x**2 + 5*lambda**2*u**4*v**4 - 2*lambda**2*u**4*v**2*x - 2*lambda**2*u**2*v**4*x + 2*lambda**2*u**2*v**2*x**2 + 3*lambda**2*v**4*x**2 + 6*lambda**2*v**2*x**3 - 6*lambda*u**3*v**3*x + 6*lambda*u*v**3*x**2 - 2*lp*u**4*x**2 + 4*lp*u**2*v**2*x**2 - 2*lp*v**4*x**2 - 5*u**4*v**4 + 2*u**4*v**2*x + 2*u**2*v**4*x + u**2*v**2*x**2 - 6*v**2*x**3)/(3*u*v*x**5)
+ell-degree of S3: 1
+time 16s
+exit code 0
+================ 03_full5D_order3_check.txt
+u,v,lam,x0= ('2', '1', '0', '6')  max|Einstein|, max|Maxwell|(two orientations): ['5.611e-24', '9.225e-30', '9.225e-30']  ratio(2a/a): ['16.0', '32.0', '32.0']
+u,v,lam,x0= ('3', '2', '0', '19/2')  max|Einstein|, max|Maxwell|(two orientations): ['1.671e-24', '1.099e-30', '1.099e-30']  ratio(2a/a): ['16.0', '32.0', '32.0']
+u,v,lam,x0= ('2', '1', '1/3', '6')  max|Einstein|, max|Maxwell|(two orientations): ['3.194e-24', '6.539e-30', '1.14e-7']  ratio(2a/a): ['16.0', '32.0', '2.0']
+u,v,lam,x0= ('2', '1', '1', '7')  max|Einstein|, max|Maxwell|(two orientations): ['2.626e-24', '1.866e-30', '1.847e-7']  ratio(2a/a): ['16.0', '32.0', '2.0']
+CONTROL, S3 spoiled by 1%: ['5.611e-24', '1.066e-20', '1.066e-20']  ratio: ['16.0', '8.0', '8.0']
+time 18s
+exit code 0
+================ 04_cclp_check.txt
+P^2 is a perfect square: (2*j**2*m + 2*j**2*q_c - 2*m*x + q_c**2 + x**2)**2/16
+P check: 0
+lambda 1  Q= -sqrt(3)*q_c/8  J= -j*(2*m + q_c)/4
+lambda -1  Q= -sqrt(3)*q_c*(2*j**2*q_c + x**2)/(8*x**2)  J= -j*(2*j**2*q_c**3 + 2*m*x**3 + q_c*x**3)/(4*x**3)
+horizon check P(x_+)=0: 0
+alpha = -1/4 j + O(j^3)
+l-components at lambda=1 (must vanish): [0, 0, 0, 0]
+h2 : 0
+F2 : 0
+P2 : 0
+b1 : 0   b3(CCLP)= 16*v*(u - v)**2/(u*x*(u**2 - u*v + v**2))
+L_1 b3 - S3 : 0
+exit code 0
+================ 07_first_law_check.txt
+mu (shift of 2m at fixed x_+,Q) = 16*(2*lambda**2*lp*u**4 - 4*lambda**2*lp*u**2*v**2 + 2*lambda**2*lp*v**4 + 2*lambda**2*u**2*v**2 - 6*lambda*u*v**3 - 2*lp*u**4 + 4*lp*u**2*v**2 - 2*lp*v**4 + u**2*v**2 + 3*v**4)/(3*u**2*v**2)
+h2(x_+) = 16*(2*lambda**2*lp*u**3 - 2*lambda**2*lp*u*v**2 + 2*lambda**2*u*v**2 - 2*lambda*v**3 - 2*lp*u**3 + 2*lp*u*v**2 - u*v**2)/(u**3*v**2)
+T0 = (u**2 - v**2)*sqrt(u**2)/(2*pi*u**4)  ; dM0/dx+ - T0 dS0/dx+ (fixed q):
+    0
+Omega_1 = -8*(-lambda*v + u)/u**3
+(M2 - T0 S2)/(Omega_1 J_1/2) = -pi   (must be a pure number: normalisation of J)
+exit code 0
+================ 08_existence_system_check.txt
+EL[F] vanishes identically at 4 random rational points: True
+EL[B] vanishes identically at 4 random rational points: True
+EL[A] vanishes identically at 4 random rational points: True
+EL[P] vanishes identically at 4 random rational points: True
+EL[b] vanishes identically at 4 random rational points: True
+linearisation: h-eq - (x^2/16)[(Delta H')'-2H] = 0 ;  b-eq - (x^3/16) L_lam Y = 0
+U-equation on RNT:  0
+SP (lam=0) = 3*(E**2*x**2 + 32*E*b0**2*x - 2*E*x**2 + q**2)/16   -- independent of J: True
+exit code 0
+================ 09_nonlinear_shooting_1_0.1_0.txt
+x_+=1 x_-=0.1 lambda=0
+   sigma4+(6s-2lam q)c_-2 - Ob(formula) = 3.87e-13  Ob=-9.81264341
+   x          : [1.05 1.5  3.   8.  ]
+   h2 nonlinear (Richardson): [13.08426783  6.62906585  1.72057798  0.24750592]
+   h2 formula               : [13.08447588  6.62914735  1.72059599  0.24750856]
+   b3 nonlinear (Richardson): [3.75320132 2.72765139 1.40845601 0.53593159]
+   b3 explicit formula      : [3.75329582 2.72772271 1.40849773 0.53595965]
+   g*                       : [-0.35742557 -0.2176925  -0.09038659 -0.02966716]
+exit code 0
+================ 09_nonlinear_shooting_1_0.4_0.txt
+x_+=1 x_-=0.4 lambda=0
+   sigma4+(6s-2lam q)c_-2 - Ob(formula) = 1.85e-13  Ob=-61.67947284
+   x          : [1.05 1.5  3.   8.  ]
+   h2 nonlinear (Richardson): [8.12118421 5.09242221 1.57962806 0.24806713]
+   h2 formula               : [8.12118266 5.09242342 1.57962898 0.24806784]
+   b3 nonlinear (Richardson): [2.52958745 2.75002534 1.75366525 0.71631012]
+   b3 explicit formula      : [2.52958763 2.75003808 1.75369482 0.71638903]
+   g*                       : [-0.29007442 -0.16784707 -0.06574514 -0.02077719]
+exit code 0
+================ 09_nonlinear_shooting_1_0.7_0.txt
+x_+=1 x_-=0.7 lambda=0
+   sigma4+(6s-2lam q)c_-2 - Ob(formula) = 2.70e-13  Ob=-117.59174647
+   x          : [1.05 1.5  3.   8.  ]
+   h2 nonlinear (Richardson): [1.56161747 3.46102131 1.5037249  0.26190664]
+   h2 formula               : [1.56132161 3.46101832 1.50372494 0.26190751]
+   b3 nonlinear (Richardson): [-1.99307551  1.54671022  1.68953286  0.75754832]
+   b3 explicit formula      : [-1.99331967  1.5467215   1.68957377  0.75767645]
+   g*                       : [-0.2480642  -0.13480755 -0.04974446 -0.01515054]
+exit code 0
+================ 10_hand_derivation_check.txt
+O(a): L0 b1 = (2/x^3) q s ... source (16/x^3)(q/8) J1 with J1=s : True
+h2-source = -(64/x^5)(s^2x^2-15/4 q^2 s x+3q^4): True
+(Delta h2')'-2h2 = source : True
+(U2/x)' equation : True
+V2 agrees with CAS result for one constant C1 = (2*lp*u**4 - 4*lp*u**2*v**2 + 2*lp*v**4 - u**2*v**2 - 3*v**4)/(3*u**2*v**2) : True
+compact S3 = CAS S3 : True
+S31 = 64(3x^2-s^2+q^2)/(3 q x^3): True
+S30 coefficients  x^-5: 160q^3/3 -> True   x^-4: -64qs/3 -> True   x^-2: 64 x_-/q -> True   x^-3 = 32*v*(C1*u**2 + v**2)/u
+L0 y1 = S31 : True
+T formula : True
+sigma5=160q^3/3: True  sigma4=-(64/3)qs-(128/3)q(s^2+8q^2)/s: True  sigma2=0: True
+sigma4+6 s (32 q/3) = -(1024/3) q^3/s : True
+b3 = y1 l + 32q/(3x^2) + c1/x + Ob g*,  L0 g*=x^-4  solves L0 b3=S3 : True
+c1 = -16*(2*lp*u**6 - 2*lp*u**4*v**2 - 2*lp*u**2*v**4 + 2*lp*v**6 + 11*u**4*v**2 + 38*u**2*v**4 + 3*v**6)/(3*u*v*(u**2 + v**2)**2)
+explicit F2, P2 of (2.6): True
+Heun form of L0 (y=u/x): True
+exit code 0
+================ 15_static_potentials_check.txt
+  vector V+ : V+fS'-S^2-Vt = 0
+  vector V- : V+fS'-S^2-Vt = 0
+  vector V-: Vt - (f/r^2) m_V h/((n^2-1)M+Delta) = 0
+  scalar S+ : V+fS'-S^2-Vt = 0
+  scalar S- : V+fS'-S^2-Vt = 0
+  check delta: 4d(1+md)-c = 0
+  min over 0<Q/M<1, l=2..20 of  2m-4(1+m delta)x_H  (S-) = 0.1967 ; extremal l=2 value = 0
+  min of 1-6 delta x_H (H_+>0) = 0.4120
+  min of h(r_H)/M (V-) = 7.3745
+exit code 0
+================ 16_perturbative_uniqueness_check.txt
+  A l=1,+  E_ti = (f/2r^3)[Omega-eq] V_i , M^i = (1/r^3)[a-eq] V^i , all other components 0 : True
+  A l=1,-  E_ti = (f/2r^3)[Omega-eq] V_i , M^i = (1/r^3)[a-eq] V^i , all other components 0 : True
+  A l=2    E_ti = (f/2r^3)[Omega-eq] V_i , M^i = (1/r^3)[a-eq] V^i , all other components 0 : True
+  A l=3    E_ti = (f/2r^3)[Omega-eq] V_i , M^i = (1/r^3)[a-eq] V^i , all other components 0 : True
+  A l=5    E_ti = (f/2r^3)[Omega-eq] V_i , M^i = (1/r^3)[a-eq] V^i , all other components 0 : True
+  B l=1 : M^r = (l(l+2) f/r^2) YY S : True ; E_tr = (l(l+2) f/2r^2) XX S : True   with XX=w_s'-w_r , YY=a_s'-a_r-A_t' w_s
+  B l=2 : M^r = (l(l+2) f/r^2) YY S : True ; E_tr = (l(l+2) f/2r^2) XX S : True   with XX=w_s'-w_r , YY=a_s'-a_r-A_t' w_s
+  C  R_tt-eq. = N^3 [box~ ln N - |du|~^2/N^2] : True ; Maxwell eq. = -(sqrt3/2) N div~(du/N^2) x sqrt(-g) : True ; R_ij-eq. = [Ric~ - (3/2)(dN^2-du^2)/N^2]_ij + (N/2) g_ij [box~ ln N - ...] : True
+     Moebius invariance of d chi_+ d chi_-/(chi_+-chi_-)^2 : True
+  D  N_S/N even in N: True ; u_S even in N: True ; M(1),M(-1) = 1 -1
+     on RNT (u=-q/x, N^2=f):  N_S^2 - (x-x_+)/(x-x_-) = 0 ;  u_S = 0
+     same gt = N g (angular part, radial part): True True
+exit code 0
+================ 17_unequal_spins_A.txt
+A  7 non-trivial components of the 5D equations at order e1 e2; all vanish for the closed forms: True   (21s)
+exit code 0
+================ 17_unequal_spins_BCEF.txt
+B  co-rotating lapse H0-2x Om^2/f has no pole at x_+: True ; H2 has no pole at x_+: True ; difference at x_+ (constant surface gravity): 0 ; Phi-4 b1 Om1 at x_+ (constant potential): 0
+   expansion at infinity: K = -32*y**2*(3*u**2 + v**2)*(3*u**2 + 5*v**2)/(9*u**2) (y=1/x) ; H0 = 64*y**2*(3*u**2 + v**2)*(3*u**2 + 5*v**2)/(9*u**2) ; H2 = -32*y**2*(3*u**2 + v**2)*(3*u**2 + 5*v**2)/(9*u**2) ; Phi = 32*v*y**2*(3*u**2 + 2*v**2)/(3*u)   (1s)
+C  third order, l=1, j_L^3: b = y1 l + y0 + c1/x + Ob g_* , Ob = -1024*u**3*v**3/(3*(u**2 + v**2)) , solves both projected equations: True   (4s)
+E  l=1: M = 2[(Delta b'/x)'-(l+1)^2 b/(4x)]-(q/2)Om' : True ; E = (f/x)[(x^3 Om')'-12 q b'] - m Om/(4) : True
+E  l=3: M = 2[(Delta b'/x)'-(l+1)^2 b/(4x)]-(q/2)Om' : True ; E = (f/x)[(x^3 Om')'-12 q b'] - m Om/(4) : True
+F  printed forms of E_2, N_2, G_2, Phi_2, phi_2 agree: [True, True, True, True, True]
+   coefficient of g_* in planes 1, 2: -512*j1*u**3*v**3*(j1**2 + 5*j2**2)/(9*(u**2 + v**2)) , -512*j2*u**3*v**3*(5*j1**2 + j2**2)/(9*(u**2 + v**2))
+   decoupling of (7.1), psi=Psi/r^2 : True True
+   l=3: leading term of the mismatch for the decaying solution of L_0: r^2 * -16*sqrt(3)/(3*u*v) (non-zero)   (5s)
+exit code 0
+================ 17_unequal_spins_D.txt
+D  third order, l=1, j_L j_R^2: b = y1 l + y0 + c1/x + Ob g_* , Ob = 1024*u**3*v**3/(9*(u**2 + v**2)) , solves both projected equations: True   (16s)
+exit code 0
+================ 18_full5D_unequal_spins_check_2_1_1_0_6_3_10.txt
+projected third-order sources (s_M,s_E): {'1+': ('1.4072994', '8.9634946'), '1-': ('1.4072994', '8.9634946'), '3+': ('-0.67843547', '-1.3481944'), '3-': ('-0.67843547', '-1.3481944')}  7s
+taylor 8s
+solution (j1,j2)=(1,0): |Einstein even|,|Einstein odd|,|Maxwell t|,|Maxwell phi| = ['2.251e-22', '1.268e-28', '1.085e-23', '1.172e-30']  ratios: ['16.0', '32.0', '16.0', '32.0']  9s
+CONTROL (1% spoiled) (j1,j2)=(1,0): |Einstein even|,|Einstein odd|,|Maxwell t|,|Maxwell phi| = ['2.251e-22', '1.268e-28', '1.075e-23', '3.25e-20']  ratios: ['16.0', '32.0', '16.0', '8.0']  9s
+exit code 0
+================ 18_full5D_unequal_spins_check_2_1_1_1_6_3_10.txt
+projected third-order sources (s_M,s_E): {'1+': ('4.3811992', '27.631457'), '1-': ('0.0', '0.0'), '3+': ('0.0', '0.0'), '3-': ('0.0', '0.0')}  4s
+taylor 5s
+solution (j1,j2)=(1,1): |Einstein even|,|Einstein odd|,|Maxwell t|,|Maxwell phi| = ['2.263e-22', '1.267e-27', '5.593e-23', '2.599e-29']  ratios: ['16.0', '32.0', '16.0', '32.0']  6s
+CONTROL (1% spoiled) (j1,j2)=(1,1): |Einstein even|,|Einstein odd|,|Maxwell t|,|Maxwell phi| = ['2.263e-22', '1.267e-27', '5.54e-23', '5.059e-20']  ratios: ['16.0', '32.0', '16.0', '8.0']  6s
+exit code 0
+================ 18_full5D_unequal_spins_check_3_2_2_-1_19_2_1_4.txt
+projected third-order sources (s_M,s_E): {'1+': ('305.66391', '1037.109'), '1-': ('609.33247', '2074.9275'), '3+': ('-150.86708', '-441.13669'), '3-': ('-452.60124', '-1323.4101')}  16s
+taylor 17s
+solution (j1,j2)=(2,-1): |Einstein even|,|Einstein odd|,|Maxwell t|,|Maxwell phi| = ['1.177e-19', '3.99e-24', '4.27e-20', '3.134e-26']  ratios: ['16.0', '32.0', '16.0', '32.0']  18s
+CONTROL (1% spoiled) (j1,j2)=(2,-1): |Einstein even|,|Einstein odd|,|Maxwell t|,|Maxwell phi| = ['1.177e-19', '3.99e-24', '4.206e-20', '6.673e-18']  ratios: ['16.0', '32.0', '16.0', '8.0']  18s
+exit code 0
+================ 18_full5D_unequal_spins_check_5_2_2_0_1_7_3_5.txt
+projected third-order sources (s_M,s_E): {'1+': ('40.137146', '84.435701'), '1-': ('-40.137146', '-84.435701'), '3+': ('38.475735', '49.971025'), '3-': ('-38.475735', '-49.971025')}  10s
+taylor 11s
+solution (j1,j2)=(0,1): |Einstein even|,|Einstein odd|,|Maxwell t|,|Maxwell phi| = ['6.122e-21', '4.215e-26', '1.708e-21', '6.516e-28']  ratios: ['16.0', '32.0', '16.0', '32.0']  12s
+CONTROL (1% spoiled) (j1,j2)=(0,1): |Einstein even|,|Einstein odd|,|Maxwell t|,|Maxwell phi| = ['6.122e-21', '4.215e-26', '1.682e-21', '7.945e-19']  ratios: ['16.0', '32.0', '16.0', '8.0']  12s
+exit code 0
+================ 20_full_pde_nearmp_.5_.3_16_8.txt
+Myers-Perry black hole with kappa=1, Omega=(0.50,0.30): a1=0.356808 a2=0.186304 m=0.755862, (|a1|+|a2|)^2/m=0.390, N=(16,8)
+  Q=0: numerical-exact: mh +4.1e-07 J1h -1.4e-06 J2h -6.6e-07 Ah +2.1e-06 | xi^2 1e-08 (26s)
+  (qh/mh)^2=0.002485: mh=0.757752 J1h^2/mh^3=0.1672 J2h^2/mh^3=0.0456 (g_i/3-1)/(qh/mh)^2 = +0.00366 +0.17388 | Smarr -8e-07 xi^2 1e-08 (31s)
+  (qh/mh)^2=0.009770: mh=0.763415 J1h^2/mh^3=0.1635 J2h^2/mh^3=0.0446 (g_i/3-1)/(qh/mh)^2 = +0.00277 +0.17113 | Smarr -8e-07 xi^2 1e-08 (34s)
+  (qh/mh)^2=0.021363: mh=0.772841 J1h^2/mh^3=0.1574 J2h^2/mh^3=0.0430 (g_i/3-1)/(qh/mh)^2 = +0.00261 +0.16787 | Smarr -7e-07 xi^2 1e-08 (37s)
+  (qh/mh)^2=0.036528: mh=0.786023 J1h^2/mh^3=0.1494 J2h^2/mh^3=0.0408 (g_i/3-1)/(qh/mh)^2 = +0.00256 +0.16339 | Smarr -5e-07 xi^2 1e-08 (40s)
+PASS charged solutions exist near this Myers-Perry black hole and g_i/3-1=O(Q^2)
+exit code 0
+================ 20_full_pde_nearmp_.7_.2_16_8.txt
+Myers-Perry black hole with kappa=1, Omega=(0.70,0.20): a1=0.453105 a2=0.090018 m=0.659161, (|a1|+|a2|)^2/m=0.448, N=(16,8)
+  Q=0: numerical-exact: mh -8.9e-06 J1h +2.3e-06 J2h -6.4e-08 Ah +6.2e-06 | xi^2 1e-07 (30s)
+  (qh/mh)^2=0.002484: mh=0.660800 J1h^2/mh^3=0.3092 J2h^2/mh^3=0.0122 (g_i/3-1)/(qh/mh)^2 = -0.08553 +0.38855 | Smarr -2e-05 xi^2 1e-07 (34s)
+  (qh/mh)^2=0.009744: mh=0.665736 J1h^2/mh^3=0.3023 J2h^2/mh^3=0.0119 (g_i/3-1)/(qh/mh)^2 = -0.07940 +0.38819 | Smarr -1e-05 xi^2 1e-07 (37s)
+  (qh/mh)^2=0.021243: mh=0.673945 J1h^2/mh^3=0.2911 J2h^2/mh^3=0.0115 (g_i/3-1)/(qh/mh)^2 = -0.07684 +0.38096 | Smarr -1e-05 xi^2 9e-08 (40s)
+  (qh/mh)^2=0.036193: mh=0.685417 J1h^2/mh^3=0.2762 J2h^2/mh^3=0.0110 (g_i/3-1)/(qh/mh)^2 = -0.07428 +0.36975 | Smarr -8e-06 xi^2 7e-08 (43s)
+PASS charged solutions exist near this Myers-Perry black hole and g_i/3-1=O(Q^2)
+exit code 0
+================ 25_myers_perry_A.txt
+PASS A1 det Phi=1   (0.1s)
+PASS A2 w^T Phi w = G^ij a_i a_j + E^2/G   (0.1s)
+PASS A3 row 0 of div(Phi dw) = Maxwell(E) - a_i VY^i   (0.7s)
+PASS A4 row 1 of div(Phi dw) = Y_i row0 + G_ij Maxwell^j - VG_i^j a_j   (1.7s)
+PASS A4 row 2 of div(Phi dw) = Y_i row0 + G_ij Maxwell^j - VG_i^j a_j   (2.7s)
+PASS A5 formula for Phi^-1   (2.8s)
+PASS A6 VY=VG=0 implies div(Phi^-1 dPhi)=0 and the remaining component of VG   (8.4s)
+exit code 0
+================ 25_myers_perry_B_0.txt
+PASS [a1=1/3,a2=-2/5,m=2] B1 -det(gamma)=Delta zeta(1-zeta)   (0.2s)
+PASS [a1=1/3,a2=-2/5,m=2] B2 dY_i closed   (0.5s)
+PASS [a1=1/3,a2=-2/5,m=2] B3 Y_i constant on both axes, jump = const*mu*a_i: [1, 1]   (1.0s)
+PASS [a1=1/3,a2=-2/5,m=2] B4 div(G^-1 G^ij dY_j)=0   (1.9s)
+PASS [a1=1/3,a2=-2/5,m=2] B5 div(dG G^-1)+G^-1<dY,dY>G^-1=0   (4.4s)
+PASS [a1=1/3,a2=-2/5,m=2] B6 A0 solves the Maxwell equations div(gamma^AB dA_B)=0   (5.2s)
+PASS [a1=1/3,a2=-2/5,m=2] B7 dE closed   (5.3s)
+PASS [a1=1/3,a2=-2/5,m=2] B8 E constant on both axes, jump (charge) -1   (5.4s)
+PASS [a1=1/3,a2=-2/5,m=2] B9 div(Phi dw)=0 for this field   (11.5s)
+PASS [a1=1/3,a2=-2/5,m=2] B10 g(dt,dt)=-x Sigma Delta/Pi^2, g(dt,theta_i)=a_i mu_i^2 Delta/Pi in the frame theta_i   (11.6s)
+PASS [a1=1/3,a2=-2/5,m=2] B11 A0(d_t+omega_i d_i)=x/Pi = 1/mu on the horizon   (11.6s)
+PASS [a1=1/3,a2=-2/5,m=2] B12 all components of the 5D Ricci tensor vanish at two rational points   (12.2s)
+PASS [a1=1/3,a2=-2/5,m=2] B13 control: with g_xx multiplied by 101/100 the Ricci tensor does not vanish   (12.2s)
+exit code 0
+================ 25_myers_perry_B_1.txt
+PASS [a1=3/4,a2=0,m=1] B1 -det(gamma)=Delta zeta(1-zeta)   (0.1s)
+PASS [a1=3/4,a2=0,m=1] B2 dY_i closed   (0.2s)
+PASS [a1=3/4,a2=0,m=1] B3 Y_i constant on both axes, jump = const*mu*a_i: [1, 0]   (0.5s)
+PASS [a1=3/4,a2=0,m=1] B4 div(G^-1 G^ij dY_j)=0   (0.5s)
+PASS [a1=3/4,a2=0,m=1] B5 div(dG G^-1)+G^-1<dY,dY>G^-1=0   (0.7s)
+PASS [a1=3/4,a2=0,m=1] B6 A0 solves the Maxwell equations div(gamma^AB dA_B)=0   (0.9s)
+PASS [a1=3/4,a2=0,m=1] B7 dE closed   (1.0s)
+PASS [a1=3/4,a2=0,m=1] B8 E constant on both axes, jump (charge) -1   (1.1s)
+PASS [a1=3/4,a2=0,m=1] B9 div(Phi dw)=0 for this field   (2.1s)
+PASS [a1=3/4,a2=0,m=1] B10 g(dt,dt)=-x Sigma Delta/Pi^2, g(dt,theta_i)=a_i mu_i^2 Delta/Pi in the frame theta_i   (2.1s)
+PASS [a1=3/4,a2=0,m=1] B11 A0(d_t+omega_i d_i)=x/Pi = 1/mu on the horizon   (2.2s)
+PASS [a1=3/4,a2=0,m=1] B12 all components of the 5D Ricci tensor vanish at two rational points   (2.4s)
+PASS [a1=3/4,a2=0,m=1] B13 control: with g_xx multiplied by 101/100 the Ricci tensor does not vanish   (2.4s)
+exit code 0
+================ 25_myers_perry_B_2.txt
+PASS [a1=a2=1/2,m=5/4] B1 -det(gamma)=Delta zeta(1-zeta)   (0.1s)
+PASS [a1=a2=1/2,m=5/4] B2 dY_i closed   (0.2s)
+PASS [a1=a2=1/2,m=5/4] B3 Y_i constant on both axes, jump = const*mu*a_i: [1, 1]   (0.2s)
+PASS [a1=a2=1/2,m=5/4] B4 div(G^-1 G^ij dY_j)=0   (0.3s)
+PASS [a1=a2=1/2,m=5/4] B5 div(dG G^-1)+G^-1<dY,dY>G^-1=0   (0.9s)
+PASS [a1=a2=1/2,m=5/4] B6 A0 solves the Maxwell equations div(gamma^AB dA_B)=0   (1.1s)
+PASS [a1=a2=1/2,m=5/4] B7 dE closed   (1.2s)
+PASS [a1=a2=1/2,m=5/4] B8 E constant on both axes, jump (charge) -1   (1.2s)
+PASS [a1=a2=1/2,m=5/4] B9 div(Phi dw)=0 for this field   (1.6s)
+PASS [a1=a2=1/2,m=5/4] B10 g(dt,dt)=-x Sigma Delta/Pi^2, g(dt,theta_i)=a_i mu_i^2 Delta/Pi in the frame theta_i   (1.7s)
+PASS [a1=a2=1/2,m=5/4] B11 A0(d_t+omega_i d_i)=x/Pi = 1/mu on the horizon   (1.7s)
+PASS [a1=a2=1/2,m=5/4] B12 all components of the 5D Ricci tensor vanish at two rational points   (2.0s)
+PASS [a1=a2=1/2,m=5/4] B13 control: with g_xx multiplied by 101/100 the Ricci tensor does not vanish   (2.0s)
+exit code 0
+================ 25_myers_perry_C.txt
+PASS C0 Omega1/kappa, Omega2/kappa as functions of A,B   (0.0s)
+PASS C1 d(Omega1/kappa,Omega2/kappa)/d(A,B)=(1+A^2)(1+B^2)/(1-A^2B^2)^2   (0.1s)
+PASS C2 d(x_+-x_-)^2/dm at fixed m a_i = 2(m-a1^2-a2^2)(1+2(a1^2+a2^2)/m)+16a1^2a2^2/m > 0   (0.1s)
+PASS C3 *d rho = -dz for rho^2=Delta zeta(1-zeta), z=(x-s/2)(1-2 zeta)/2   (0.1s)
+PASS C4 vector field X=Delta p d_x+zeta(1-zeta) q d_zeta: X(ln rho^2)=-2f, X(z)=-g   (0.1s)
+PASS C5 denominator (x-s/2)^2-4sigma^2(1-2zeta)^2 = Delta+16 sigma^2 zeta(1-zeta), sigma=(x_+-x_-)/4   (0.1s)
+PASS C6 (delta *)d rho has coefficients that are polynomial in x, zeta, p_i and 1/Sigma   (0.2s)
+exit code 0
+================ 28_angular_sectors_A.txt
+PASS RNT background
+PASS (9.18) for harmonics of type (n,n-1), |kappa|-2 = 0 (controls detected)
+PASS (9.18) for harmonics of type (n,n-1), |kappa|-2 = 2 (controls detected)
+PASS (9.18) for harmonics of type (n,n-1), |kappa|-2 = random (controls detected)
+PASS (9.18) for harmonics of type (n-1,n), |kappa|-2 = 0 (controls detected)
+PASS (9.18) for harmonics of type (n-1,n), |kappa|-2 = 2 (controls detected)
+PASS (9.18) for harmonics of type (n-1,n), |kappa|-2 = random (controls detected)
+PASS odd sector: 4-dimensional solution space
+PASS (9.20) gravitational type, degree m = 1 (control detected)
+PASS (9.20) electromagnetic type, degree m = 1 (control detected)
+PASS even sector, degree 1: the equations imply zeta=-n-c/2; then n'',p'',c,c',c'' are functions of (n,n',p,p'), which are free: 4-dimensional solution space
+PASS (9.20) gravitational type, degree m = 2 (control detected)
+PASS (9.20) electromagnetic type, degree m = 2 (control detected)
+PASS even sector, degree 2: the equations imply zeta=-n-c/2; then n'',p'',c,c',c'' are functions of (n,n',p,p'), which are free: 4-dimensional solution space
+PASS (9.20) gravitational type, degree m = 5 (control detected)
+PASS (9.20) electromagnetic type, degree m = 5 (control detected)
+PASS even sector, degree 5: the equations imply zeta=-n-c/2; then n'',p'',c,c',c'' are functions of (n,n',p,p'), which are free: 4-dimensional solution space
+PASS (9.20) gravitational type, degree m = random (control detected)
+PASS (9.20) electromagnetic type, degree m = random (control detected)
+PASS even sector, degree random: the equations imply zeta=-n-c/2; then n'',p'',c,c',c'' are functions of (n,n',p,p'), which are free: 4-dimensional solution space
+PASS even sector, degree 0 (zeta=0; c'' does not occur in the equations): n'',p'',c,c' are functions of (n,n',p,p'), which are free
+PASS tensor modes (m+2,m), m = 0: (Delta tau')'=(m+1)(m+2) tau (control detected)
+PASS tensor modes (m,m+2), m = 0: (Delta tau')'=(m+1)(m+2) tau (control detected)
+PASS tensor modes (m+2,m), m = 1: (Delta tau')'=(m+1)(m+2) tau (control detected)
+PASS tensor modes (m,m+2), m = 1: (Delta tau')'=(m+1)(m+2) tau (control detected)
+PASS tensor modes (m+2,m), m = 3: (Delta tau')'=(m+1)(m+2) tau (control detected)
+PASS tensor modes (m,m+2), m = 3: (Delta tau')'=(m+1)(m+2) tau (control detected)
+PASS tensor modes (m+2,m), m = random: (Delta tau')'=(m+1)(m+2) tau (control detected)
+PASS tensor modes (m,m+2), m = random: (Delta tau')'=(m+1)(m+2) tau (control detected)
+ALL PASS 6 s
+exit code 0
+================ 28_angular_sectors_B.txt
+PASS (9.23),(9.24): gravitational even mode of degree 1 x odd mode with kappa_1-2 = 0 (controls detected)
+PASS (9.23),(9.24): electromagnetic even mode of degree 1 x odd mode with kappa_1-2 = 0 (controls detected)
+PASS (9.23),(9.24): gravitational even mode of degree 1 x odd mode with kappa_1-2 = random (controls detected)
+PASS (9.23),(9.24): electromagnetic even mode of degree 1 x odd mode with kappa_1-2 = random (controls detected)
+PASS (9.23),(9.24): gravitational even mode of degree 2 x odd mode with kappa_1-2 = 4 (controls detected)
+PASS (9.23),(9.24): gravitational even mode of degree random x odd mode with kappa_1-2 = random (controls detected)
+PASS (9.23),(9.24): electromagnetic even mode of degree random x odd mode with kappa_1-2 = random (controls detected)
+PASS tensor mode V_+ x V_+ x odd mode of the other chirality, |kappa_1|-2 = 0: (9.23),(9.24) with (n,p,c)=(0,0,4 tau) (controls detected)
+PASS tensor mode V_- x V_- x odd mode of the other chirality, |kappa_1|-2 = 0: (9.23),(9.24) with (n,p,c)=(0,0,4 tau) (controls detected)
+PASS tensor mode V_+ x V_+ x odd mode of the other chirality, |kappa_1|-2 = 2: (9.23),(9.24) with (n,p,c)=(0,0,4 tau) (controls detected)
+PASS tensor mode V_- x V_- x odd mode of the other chirality, |kappa_1|-2 = 2: (9.23),(9.24) with (n,p,c)=(0,0,4 tau) (controls detected)
+PASS tensor mode V_+ x V_+ x odd mode of the other chirality, |kappa_1|-2 = random: (9.23),(9.24) with (n,p,c)=(0,0,4 tau) (controls detected)
+PASS tensor mode V_- x V_- x odd mode of the other chirality, |kappa_1|-2 = random: (9.23),(9.24) with (n,p,c)=(0,0,4 tau) (controls detected)
+ALL PASS 2 s
+exit code 0
+================ 28_angular_sectors_C.txt
+PASS (9.19) solves (9.18)
+PASS (9.25): dG/dx = C for arbitrary functions
+PASS log part of (7.4): n*=N2/2, p*=Phi2, c*=G2-E2, and E2=-n*-c*/2
+PASS it is the combination -(32s/(q^2 delta^2)) [ delta^2 (grav., y=xi) - (4q/(3s)) (e.m., y=xi) ] of the modes (9.20)
+PASS log part of h2 (2.3): tau* solves (Delta tau')'=2 tau
+   scalar type (n*,p*,c*), kappa_1=2n : residue on (Y_dec,zeta_gr) = -4096*q**2 ; coefficients of x^j, j>=-1, on (Y_gr,zeta_dec): [0]
+PASS (9.27) scalar type (n*,p*,c*), kappa_1=2n
+   tensor type (0,0,-2 tau*), kappa_1=-2n : residue on (Y_dec,zeta_gr) = -12288*q**2 ; coefficients of x^j, j>=-1, on (Y_gr,zeta_dec): [0]
+PASS (9.27) tensor type (0,0,-2 tau*), kappa_1=-2n
+ALL PASS 4 s
+exit code 0
+================ 28_angular_sectors_D.txt
+PASS V_1^+- = z dphi1 +- (1-z) dphi2
+PASS n=1: top[V_+-<V_+-,V_n^-+>] = -V_{n+1}^+- , V_{n+1}^+-:=top[S V_n^+-]; axis values equal resp. opposite, non-zero
+PASS n=2: top[V_+-<V_+-,V_n^-+>] = -V_{n+1}^+- , V_{n+1}^+-:=top[S V_n^+-]; axis values equal resp. opposite, non-zero
+PASS n=3: top[V_+-<V_+-,V_n^-+>] = -V_{n+1}^+- , V_{n+1}^+-:=top[S V_n^+-]; axis values equal resp. opposite, non-zero
+PASS n=4: top[V_+-<V_+-,V_n^-+>] = -V_{n+1}^+- , V_{n+1}^+-:=top[S V_n^+-]; axis values equal resp. opposite, non-zero
+PASS n=5: top[V_+-<V_+-,V_n^-+>] = -V_{n+1}^+- , V_{n+1}^+-:=top[S V_n^+-]; axis values equal resp. opposite, non-zero
+PASS n=6: top[V_+-<V_+-,V_n^-+>] = -V_{n+1}^+- , V_{n+1}^+-:=top[S V_n^+-]; axis values equal resp. opposite, non-zero
+PASS n=7: top[V_+-<V_+-,V_n^-+>] = -V_{n+1}^+- , V_{n+1}^+-:=top[S V_n^+-]; axis values equal resp. opposite, non-zero
+PASS n=8: top[V_+-<V_+-,V_n^-+>] = -V_{n+1}^+- , V_{n+1}^+-:=top[S V_n^+-]; axis values equal resp. opposite, non-zero
+ALL PASS 15 s
+exit code 0
+================ 29_sector_monodromy_1_2.txt
+PASS tr T(n,+-) at x_-/x_+=0.9999 equals -2cos(pi sqrt(D)) to 8.3e-09 (n<=7)
+   traces at x_-/x_+ = 1/2: (1,+) -1.824596 (2,+) -1.983898 (3,+) -1.883975 (4,+) -1.794021 (5,+) -1.725710 (6,+) -1.673840 (7,+) -1.633578 (2,-) 0.754557 (3,-) -0.153627 (4,-) -0.525733 (5,-) -0.719287 (6,-) -0.838436 (7,-) -0.919147
+PASS at x_-/x_+=1/2: traces real, different from 2, pairwise distinct (smallest distance 3.1e-02)
+PASS level 1+ -> 2+: relative size of the obstruction 7.1e-04; ratio scalar/tensor 0.3333333 (parallel to 3e-10)
+PASS level 1+ -> 2-: relative size of the obstruction 5.6e-03; ratio scalar/tensor 0.3333333 (parallel to 1e-10)
+PASS level 2+ -> 3+: relative size of the obstruction 1.7e-05; ratio scalar/tensor 0.3333333 (parallel to 3e-09)
+PASS level 2+ -> 3-: relative size of the obstruction 1.9e-04; ratio scalar/tensor 0.3333333 (parallel to 3e-09)
+PASS level 2- -> 3+: relative size of the obstruction 1.1e-07; ratio scalar/tensor 0.3333333 (parallel to 4e-07)
+PASS level 2- -> 3-: relative size of the obstruction 6.9e-05; ratio scalar/tensor 0.3333333 (parallel to 5e-09)
+PASS level 3+ -> 4+: relative size of the obstruction 3.9e-07; ratio scalar/tensor 0.3333333 (parallel to 1e-07)
+PASS level 3+ -> 4-: relative size of the obstruction 4.8e-06; ratio scalar/tensor 0.3333333 (parallel to 4e-08)
+PASS level 3- -> 4+: relative size of the obstruction 9.6e-10; ratio scalar/tensor 0.3333334 (parallel to 7e-05)
+PASS level 3- -> 4-: relative size of the obstruction 1.7e-06; ratio scalar/tensor 0.3333333 (parallel to 7e-08)
+ALL PASS 5 s
+exit code 0
+================ 29_sector_monodromy_1_4.txt
+PASS tr T(n,+-) at x_-/x_+=0.9999 equals -2cos(pi sqrt(D)) to 8.3e-09 (n<=7)
+   traces at x_-/x_+ = 1/4: (1,+) -1.677826 (2,+) -1.994033 (3,+) -1.921527 (4,+) -1.837090 (5,+) -1.768543 (6,+) -1.714683 (7,+) -1.671966 (2,-) 1.398014 (3,-) 0.366603 (4,-) -0.236406 (5,-) -0.539115 (6,-) -0.709098 (7,-) -0.817919
+PASS at x_-/x_+=1/4: traces real, different from 2, pairwise distinct (smallest distance 5.9e-03)
+PASS level 1+ -> 2+: relative size of the obstruction 2.7e-03; ratio scalar/tensor 0.3333333 (parallel to 4e-11)
+PASS level 1+ -> 2-: relative size of the obstruction 2.4e-02; ratio scalar/tensor 0.3333333 (parallel to 3e-11)
+PASS level 2+ -> 3+: relative size of the obstruction 6.8e-05; ratio scalar/tensor 0.3333333 (parallel to 5e-10)
+PASS level 2+ -> 3-: relative size of the obstruction 3.5e-03; ratio scalar/tensor 0.3333333 (parallel to 9e-11)
+PASS level 2- -> 3+: relative size of the obstruction 7.0e-07; ratio scalar/tensor 0.3333333 (parallel to 1e-07)
+PASS level 2- -> 3-: relative size of the obstruction 2.1e-04; ratio scalar/tensor 0.3333333 (parallel to 7e-10)
+PASS level 3+ -> 4+: relative size of the obstruction 1.2e-06; ratio scalar/tensor 0.3333333 (parallel to 5e-09)
+PASS level 3+ -> 4-: relative size of the obstruction 1.8e-04; ratio scalar/tensor 0.3333333 (parallel to 2e-09)
+PASS level 3- -> 4+: relative size of the obstruction 1.1e-07; ratio scalar/tensor 0.3333333 (parallel to 9e-08)
+PASS level 3- -> 4-: relative size of the obstruction 8.1e-06; ratio scalar/tensor 0.3333333 (parallel to 6e-09)
+ALL PASS 5 s
+exit code 0
+================ 32_sector_classes_A.txt
+PASS L(x^k)=(k^2-n^2)x^(k-1)-(s k(k-1)+sigma)x^(k-2)+q^2(k-3)(k+1)x^(k-3)
+PASS solution x^-1-(sigma+2s)/(3q^2)+0 x+n^2(sigma+2s)x^2/(9q^4)+...+mu ln(x) Y_[0], mu=n^2(sigma+2s)^2/(36q^6)
+PASS Wronskians <Y_[0],second solution>=-4q^2, <Y_[-],Y_[-]ln(x-x_-)+...>=-delta/x_-
+PASS tr T_0T_-=2-alpha beta<Y_[0],Y_[-]>^2, i.e. (9.37)
+PASS positivity of V_{n,-}: x^3V at x_- is x_-(2x_++Nx_--R), (2x_++Nx_-)^2-R^2=3x_+^2+(N-2)x_+x_-+(N^2-1)x_-^2; double zero condition 3X^2-4sX+3q^2<=0
+PASS formulas for A',C,(A+D)' in the case n'=n+2
+PASS (9.39): (A+D)^2-4(AD-BC)=4b^2 Delta (a^2x^2-(s+kappa)x+4q^2)
+PASS coefficients of x^3,x^2,x
+PASS elimination: (varsigma-2as)(a(2a^2-5)varsigma-2(a^4-4)s)=0 and the two values of q^2
+PASS second value minus s^2/4 for a=2+e: numerator 4(a^4-4)(a^2-1)-a^2(2a^2-5)^2=(4a^2-3a-4)(4a^2+3a-4) has only positive coefficients in e, so it is positive for a>=2; first value >=s^2
+PASS complete elimination for n<=6, all signs: an equivalence of sectors with the levels n, n+2 requires q^2=n(n+2)s^2/3
+PASS solutions y^3 2F1(2,3;5;y), sigma=0, and (4/y)int_0^y t^3/(1-t)dt, sigma=-2, of the limit equation; limits 12=Gamma(5)/(Gamma(2)Gamma(3)) and 4
+PASS sigma_++2s=2+O(x_-), |sigma_-+2s|=(3/2)(n^2-1)x_-+O(x_-^2)
+ALL PASS 2 s
+exit code 0
+================ 32_sector_classes_B.txt
+   x_-/x_+=0.1: tr T_0T_- = (1,+) 31.612134 (2,+) 280.33128 (2,-) 2.2002553 (3,+) 1824.0289 (3,-) 4.0245005 (5,+) 53584.276 (5,-) 34.180717
+PASS x_-/x_+=0.1: (9.37) agrees with the monodromy matrices, relative difference 4.8e-29
+   x_-/x_+=0.25: tr T_0T_- = (1,+) 205.89653 (2,+) 4695.1878 (2,-) 4.2348402 (3,+) 76095.433 (3,-) 27.495541 (5,+) 13376345.0 (5,-) 1211.2911
+PASS x_-/x_+=0.25: (9.37) agrees with the monodromy matrices, relative difference 9.2e-30
+   x_-/x_+=0.4: tr T_0T_- = (1,+) 1035.127 (2,+) 51404.135 (2,-) 11.132326 (3,+) 1812363.0 (3,-) 160.05789 (5,+) 1.5149667e+9 (5,-) 29704.636
+PASS x_-/x_+=0.4: (9.37) agrees with the monodromy matrices, relative difference 6.8e-30
+   x_-/x_+=0.7: tr T_0T_- = (1,+) 47070.927 (2,+) 13394426.0 (2,-) 128.15824 (3,+) 2.8810733e+9 (3,-) 9862.2474 (5,+) 9.4612855e+13 (5,-) 66126883.0
+PASS x_-/x_+=0.7: (9.37) agrees with the monodromy matrices, relative difference 4.0e-30
+ALL PASS 17 s
+exit code 0
+================ 32_sector_classes_C.txt
+PASS P_*>0; n(sigma+2s)P_* increasing in n for eps=+; smaller for (n,-) than for (n,+)  (n<=24, 150 values of x_-/x_+ in [1e-04,0.99])
+PASS n|sigma+2s|P_* increasing in n for eps=- as well (same levels and values of x_-/x_+): smallest quotient of neighbours 1.108
+PASS (9.38): leading coefficients 24n and 6n(n^2-1), n<=6, extrapolated from x_-=1e-4, 5e-5: relative error 1e-05
+   coincidences of tr T_0T_- for (n,+) and (m,-): 231, for 231 of 276 pairs; |<Y_-,Y_+>(n,+)/<Y_-,Y_+>(m,-)| there between 1.032 (n=21,m=24,x_-/x_+=0.9470) and 1.332 (n=4,m=21,x_-/x_+=0.0042)
+PASS where the traces of T_0T_- of (n,+) and (m,-) agree, those of T_-T_+ differ; with the monotonicity for equal signs: no equivalent sectors with levels <=24 in this range
+ALL PASS 10 s
+exit code 0
+================ 33_weyl_coordinates_A.txt
+PASS R_ij=-(1/2)e^{-2nu}[ rho^{-1}d_a(rho d_a G)-d_a G G^{-1} d_a G ]_ij, rho^2=-det G, for random G,nu (3 samples)
+PASS R_ir=R_iz=0
+PASS F_{i mu}F_j^mu=e^{-2nu}d_a A_i d_a A_j, F^2=2e^{-2nu}d_a A^T G^{-1} d_a A
+PASS nabla_mu F^{mu j}=e^{-2nu}rho^{-1}d_a(rho G^{jk}d_a A_k)
+PASS R_ab=2(F_acF_b^c-g_ab F^2/6) implies F^2=3R, F_acF_b^c=(R_ab+R g_ab)/2
+PASS Liouville equation: u_ww-u_w^2/2 does not depend on v (relation (9.43) with B=2), 3 random solutions
+ALL PASS   time 9 s
+exit code 0
+================ 36_no_algebraic_solution_A.txt
+PASS (h),(b) as in Section 1
+PASS (C): V K + w = 0
+PASS (P): x^2 S_P/(3V) = 1-a+4y
+PASS (h): x^2 S_h/V = D eta+(a-1) eta+12 y
+PASS (C): -x^2 w/V = m(eta+3)/2+eta+3/2-6y
+PASS (H): x^3 B/(2V) = D(m+eta)+(a-1)(m+eta+2) (the Weyl radius is harmonic)
+PASS (9.57): 12 y = 3(1-a)-D eta-(a-1) eta+m(eta+3)+2 eta+3
+PASS control: Myers-Perry satisfies the equations, J^2 =  a**2*mu**2/16
+PASS control: lambda=1, b=b1/x, B=x/4+be/x-4b1^2/x^2, q be=-4 b1(J+b1): all equations hold
+PASS control: this is the solution [CCLP] with equal rotation parameters
+PASS    there V ~ x^(-1), F ~ x, P -> const at x=0 (exponents used as a control in part B)
+time 5s
+ALL PASS
+exit code 0
+================ 36_no_algebraic_solution_B.txt
+PASS leading coefficients of w, S_h, S_P, R_b/b (divided by B^2) for b^2/B -> r, with the Chern-Simons terms
+   X=0 Z=0 r=0        family: [u, -L + nu]
+PASS X=0 Z=0 r=0: b ~ B, so b^2/B is not bounded: excluded
+   X=0 Z=0 r!=0       L + 1 ; rational: [{'L': -1, 'X': 0, 'Z': 0, 'm': 1, 'nu': -2, 'r': -1/4, 'u': -1}]
+   X=0 Z!=0 r=0       (2*L + 1)/2 ; rational: [{'L': -1/2, 'X': 0, 'Z': 1, 'm': 0, 'nu': 0, 'r': 0, 'u': 1/2}]
+   X=0 Z!=0 r!=0      L - 1 ; rational: [{'L': 1, 'X': 0, 'Z': 4, 'm': -1, 'nu': 2, 'r': -1/4, 'u': 1}]
+   X!=0 Z=0 r=0       (L - 1)*(L + 1) ; rational: [{'L': -1, 'X': 1, 'Z': 0, 'm': 0, 'nu': -1, 'r': 0, 'u': -1}, {'L': 1, 'X': 1, 'Z': 0, 'm': 0, 'nu': -1, 'r': 0, 'u': -1}]
+   X!=0 Z=0 r!=0      (4*L**2 + 7*L + 1)*(7*L**2 + 4*L - 1)/28 ; rational: []
+   X!=0 Z!=0 r=0      (L - 1)*(L + 1) ; rational: [{'L': -1, 'X': 1, 'Z': 4, 'm': 0, 'nu': 1, 'r': 0, 'u': 1}, {'L': 1, 'X': 1, 'Z': 4, 'm': 0, 'nu': 1, 'r': 0, 'u': 1}]
+   X!=0 Z!=0 r!=0     (2*L - 1)/2 ; rational: []
+PASS x0=0 and x0=infinity: no rational exponents are compatible with a pole of b  []
+   x0 finite, X=0 r=0    [s1, s3, p*s4 - 1, X, m0, r, l - n + p - 1, -n*(-n + p)]
+   x0 finite, X=0 r!=0   no solution
+   x0 finite, X!=0 r=0   no solution
+   x0 finite, X!=0 r!=0  no solution
+PASS x0 != 0, infinity: no solution, or n=p or n=0 in contradiction to n<=2p<0
+PASS control lambda^2=1: the four leading coefficients have the common zero r=-1/4 (so x^2B^2/V need not be bounded: [CCLP])  [(4*r + 1)**2/16]
+time 0s
+ALL PASS
+exit code 0
+================ 36_no_algebraic_solution_C.txt
+   R_b=0: J = -b0*(16*B0**2 + 3*q**2)/(2*q) ;  S_P-3S_h = 3*(-4*B0 + q)*(4*B0 + q)*(-64*B0*b0**2 + q**2)/(16*q**2)
+PASS constant B, b: (B^2-q^2/16)(1-64 B b^2/q^2)=0
+PASS general solution V=B x^3+c x^(5/2)+2(2 alpha-beta)x^2
+PASS family I: B=q/4, b=-J/(2q): R_b=0, S_P=3S_h, alpha=beta  A0 = J**2/q**2 + q/4
+PASS family II: b=q/(8 sqrt B), J=-B^(3/2)-3q^2/(16 sqrt B): R_b=0, S_P=3S_h, alpha=beta  A0 = B0/2 + 3*q**2/(32*B0)
+PASS 5D field equations (Einstein, Maxwell), family I, q=4, J=-8/3, M=5/3  (True, True)
+PASS 5D field equations (Einstein, Maxwell), family II, q=8, J=-14, M=5/3  (True, True)
+PASS control: changed b violates them  (False, False)
+time 2s
+ALL PASS
+exit code 0
+================ 36_no_algebraic_solution_D.txt
+   number of terms of D eta, D^2 eta, D^3 eta: [12, 136, 938]
+PASS formal solution at a flat end with free b1, beta1, v1; no obstruction at the resonance; recursion with 4(n-1)(n+2), n^2-1, -(n-1)
+   Jacobian: x^-5 (18432*b1*be*(8*J*q - b1*v1)), x^-6 (9216*b1*be*(-40*J*q*v1 + 128*b1*be + 64*b1*q**2 + 11*b1*v1**2))
+PASS Jacobian begins with 18432 b1 beta1 (8qJ-b1 v1) x^-5
+   b1=0: x^-8: -65536*J**2*be*q**4 ; beta1=0: x^-9: 534528*J**4*q**2*v1**2/5 ; v1=0: x^-11: 1310720*J**4*q**6/3
+PASS b1=0: beta1=0, then v1=0, then the coefficient of x^-11 is not zero
+PASS b1!=0, beta1=0 (J=1 by scaling): coefficients of x^-7,...,x^-10 have no common zero with q b1!=0
+PASS b1!=0, beta1!=0: v1=8qJ/b1, beta1=-q^2(6J^2+b1^2)/(2b1^2) from x^-5, x^-6; then x^-7, x^-8, x^-9 have no common zero (q=1)
+   numerical Jacobian at x=10^5: -2.32768804927627e-21, series: -2.32768804927627e-21
+PASS independent numerical Jacobian agrees with the series (relative deviation < 1e-20)  8.48e-27
+time 11s
+ALL PASS
+exit code 0
+================ 39_small_charge_weyl_A.txt
+PASS [CCLP], two rotation parameters: -det G=Delta zeta(1-zeta) (exact, 4 parameter sets)
+PASS    first equation (9.40), i.e. the Einstein equations of pure Einstein-Maxwell theory, holds (exact, random rational points)
+PASS    Maxwell equation: source -2 q^2 (a1 a2, a2, a1)/Sigma^3 instead of 0 (exact, random rational points)
+PASS for fixed M,J1,J2, at fixed (X,Y): G=G_0+O(q^2), A=q p/Sigma+q^2 nu/(m Sigma)+q^3 A_3+..., and P[A_3]+P_2[p/Sigma]=(2/m)(a1^2+a2^2,a1,a2)/Sigma^3  4 of 4
+ALL PASS 4 checks, 38 s
+exit code 0
+================ 40_small_charge_thermo_A.txt
+PASS P[p/Sigma]=0 and P[G0 e_k]=0 for the three Killing fields e_k (exact)
+PASS r.p/Sigma=-x/Pi (=-1/m at the horizon), r^T G0=(Delta/Pi)p^T (=0 at the horizon)
+PASS fluxes of the t-component at infinity: 2 for p/Sigma, -2 m a_i for G0 e_i
+PASS W_H=(1/2) int(p.S/Sigma - S_t/m)=-2(a1^2+a2^2-x_-)/(3 m^3 x_+)  (9.74)
+PASS int (G0 S)_phi1=(4 a1/3)[2/(m c_2)-((c_1-c_2)/c_2-ln(c_1/c_2))/(c_1-c_2)^2], c_i=x_++a_i^2  (9.74)
+PASS slow rotation: (g_i-3)/q^2=(-(2/3)a_i^2+(8/3)a_k^2)/m^3+..., equal to the limit q->0 of (7.11), where gamma=-1/(4 s^2)
+PASS equal spins: (g-3)/q^2=rho(2-rho)/m^2, rho=x_-/x_+ in the coordinate x of Section 1
+PASS [NL, (13)] times 1/3 = rho(2-rho)/m^2; [NL, (12)]: q_NL^2/(12 nu^4) for e=0, m=4 nu^2
+PASS potential of the horizon of extremal black holes, with M(J,q) from [NL, (6)]: q_NL/(4 nu^2)+q_NL^3/(72 nu^6)=[NL, (10)]
+PASS one spin (a_2=0, y=a_1^2/m): (g_1-3)/q^2=(1+2/y+2 ln(1-y)/y^2)/m^2  (9.72)
+PASS [CCLP]: first law dm=(2 kappa/3)dA+(2/3)Omega_i dJ_i+2 phi dq (exact)
+PASS m b_1+q b_2=m a_1, m b_2+q b_1=m a_2
+PASS [CCLP] at fixed M,J1,J2: phi=q/m+q^2 a1 a2/(m^2 x_+)+q^3/m^3+...
+PASS [CCLP] at fixed M,J1,J2: kappa=(delta/(m sqrt x_+))(1-q^2(x_+^2+16x_+x_-+7x_-^2+3(x_++3x_-)(a1^2+a2^2))/(2m^2 delta^2)+...)
+PASS corollary: d*dA=0, d*dpsi=0; boundary term psi^*dA-A^*dpsi = -4 mu (c1^2+c2^2)/R^5, integral over the sphere -4 pi^2 mu
+ALL PASS 15 checks, 29 s
+exit code 0
+================ 40_small_charge_thermo_B.txt
+PASS m=1 a1=0.50 a2=+0.20: coefficients of 1/x of the regular solution of P[w]=S: 0.264150612 -0.646652749 -0.194169023; closed formulas 0.264150612 -0.646652749 -0.194169023  largest deviation 2e-14  (1 s)
+PASS m=1 a1=0.40 a2=-0.30: coefficients of 1/x of the regular solution of P[w]=S: 0.210221724 -0.462622598 0.316099569; closed formulas 0.210221724 -0.462622598 0.316099569  largest deviation 3e-14  (2 s)
+PASS m=1 a1=0.60 a2=+0.00: coefficients of 1/x of the regular solution of P[w]=S: 0.375000000 -0.891318218 -0.000000000; closed formulas 0.375000000 -0.891318218 -0.000000000  largest deviation 4e-14  (3 s)
+PASS m=1 a1=0.45 a2=+0.45: coefficients of 1/x of the regular solution of P[w]=S: 0.420924289 -0.544707965 -0.544707965; closed formulas 0.420924289 -0.544707965 -0.544707965  largest deviation 4e-14  (4 s)
+PASS L0: trace of the continuation around both points x_+-: -1.851835 -1.844234 -1.806484 for delta=0.05,0.2,0.4 (real), limit 2cos(2 pi lambda0)=-1.852281
+PASS gamma(delta=0.2)=-0.3046180; after one turn of delta around 0: -0.3061398+0.0036333i (path from x_+ dragged along), -0.3061398+0.0036333i (extra turn of the path)
+PASS    change after n=1..8 turns: 0.0039 0.0073 0.0095 0.0102 0.0093 0.0070 0.0036 0.0004; divided by |sin(pi n sqrt17)|: 0.0104 0.0104 0.0103 0.0102 0.0100 0.0096 0.0085 0.0078
+ALL PASS 7 checks, 6 s
+exit code 0
+================ 40_small_charge_thermo_C.txt
+PASS J1=J2, m=1, a=0.30, nonlinear black holes at fixed M,J: (g-3)/q^2 = 0.222789, 0.212917, 0.210626 for q=0.16, 0.08, 0.04, extrapolated 0.209878, formula 0.209877  relative deviation 7e-06
+PASS    area: (A-A_0-A_2 q^2)/q^4 = -1.91319, -1.81042, -1.78687, extrapolated -1.77921, formula (9.71) -1.77919  relative deviation 1e-05  (6 s)
+PASS J1=J2, m=1, a=0.45, nonlinear black holes at fixed M,J: (g-3)/q^2 = 0.715373, 0.649519, 0.635777 for q=0.16, 0.08, 0.04, extrapolated 0.631439, formula 0.631386  relative deviation 8e-05
+PASS    area: (A-A_0-A_2 q^2)/q^4 = -10.04090, -8.29866, -7.97521, extrapolated -7.87736, formula (9.71) -7.87438  relative deviation 4e-04  (12 s)
+ALL PASS 4 checks, 12 s
+exit code 0
+================ 40_small_charge_thermo_D.txt
+PASS a1=0.356808 a2=0.186304 m=0.755862: (g_i/3-1)/(q/m)^2 of nonlinear black holes, extrapolated to q=0: +0.0028 +0.1740; formula (9.70): +0.0024 +0.1732
+PASS a1=0.453105 a2=0.090018 m=0.659161: (g_i/3-1)/(q/m)^2 of nonlinear black holes, extrapolated to q=0: -0.0812 +0.3953; formula (9.70): -0.0794 +0.3956
+ALL PASS 2 checks, 0 s
+exit code 0
+================ 40_small_charge_thermo_E.txt
+   (q/m)^2=0.00249: (phi_H-q/m)(m/q)^3=1.1832, formula 1.1740; (1-kappa_H/kappa_0)/q^2=1.8543, formula 1.8353; (A-A_0-A_2 q^2)/q^4=-3.5670, formula -3.8397
+   (q/m)^2=0.00977: (phi_H-q/m)(m/q)^3=1.1999, formula 1.1693; (1-kappa_H/kappa_0)/q^2=1.8414, formula 1.7724; (A-A_0-A_2 q^2)/q^4=-3.7991, formula -3.7105
+   (q/m)^2=0.02136: (phi_H-q/m)(m/q)^3=1.2296, formula 1.1617; (1-kappa_H/kappa_0)/q^2=1.8229, formula 1.6754; (A-A_0-A_2 q^2)/q^4=-3.7306, formula -3.5106
+   (q/m)^2=0.03653: (phi_H-q/m)(m/q)^3=1.2714, formula 1.1518; (1-kappa_H/kappa_0)/q^2=1.8000, formula 1.5539; (A-A_0-A_2 q^2)/q^4=-3.6243, formula -3.2593
+PASS two different spins, Omega_i/kappa=(0.5,0.3): numerical/formula, extrapolated to q=0, for phi_H, kappa_H, area: 0.9973 0.9942 0.9920  (40 s)
+ALL PASS 1 checks, 40 s
+exit code 0
+
+================ check_results.py
+PASS 01_reduction_check.txt
+PASS 02_perturbation_theory.txt
+PASS 03_full5D_order3_check.txt
+PASS 04_cclp_check.txt
+PASS 07_first_law_check.txt
+PASS 08_existence_system_check.txt
+PASS 09_nonlinear_shooting_1_0.1_0.txt
+PASS 09_nonlinear_shooting_1_0.4_0.txt
+PASS 09_nonlinear_shooting_1_0.7_0.txt
+PASS 10_hand_derivation_check.txt
+PASS 15_static_potentials_check.txt
+PASS 16_perturbative_uniqueness_check.txt
+PASS 17_unequal_spins_A.txt
+PASS 17_unequal_spins_BCEF.txt
+PASS 17_unequal_spins_D.txt
+PASS 18_full5D_unequal_spins_check_2_1_1_0_6_3_10.txt
+PASS 18_full5D_unequal_spins_check_2_1_1_1_6_3_10.txt
+PASS 18_full5D_unequal_spins_check_3_2_2_-1_19_2_1_4.txt
+PASS 18_full5D_unequal_spins_check_5_2_2_0_1_7_3_5.txt
+PASS 20_full_pde_nearmp_.5_.3_16_8.txt
+PASS 20_full_pde_nearmp_.7_.2_16_8.txt
+PASS 25_myers_perry_A.txt
+PASS 25_myers_perry_B_0.txt
+PASS 25_myers_perry_B_1.txt
+PASS 25_myers_perry_B_2.txt
+PASS 25_myers_perry_C.txt
+PASS 28_angular_sectors_A.txt
+PASS 28_angular_sectors_B.txt
+PASS 28_angular_sectors_C.txt
+PASS 28_angular_sectors_D.txt
+PASS 29_sector_monodromy_1_2.txt
+PASS 29_sector_monodromy_1_4.txt
+PASS 32_sector_classes_A.txt
+PASS 32_sector_classes_B.txt
+PASS 32_sector_classes_C.txt
+PASS 33_weyl_coordinates_A.txt
+PASS 36_no_algebraic_solution_A.txt
+PASS 36_no_algebraic_solution_B.txt
+PASS 36_no_algebraic_solution_C.txt
+PASS 36_no_algebraic_solution_D.txt
+PASS 39_small_charge_weyl_A.txt
+PASS 40_small_charge_thermo_A.txt
+PASS 40_small_charge_thermo_B.txt
+PASS 40_small_charge_thermo_C.txt
+PASS 40_small_charge_thermo_D.txt
+PASS 40_small_charge_thermo_E.txt
+46 result files, 0 failed
+wall clock 157 s; exit code 0

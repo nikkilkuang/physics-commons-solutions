@@ -1,0 +1,24 @@
+{
+  "problem": "PC-3463",
+  "problem_title": "Exact charged rotating Myers-Perry black hole in five-dimensional pure Einstein-Maxwell theory",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-3463",
+  "model": "Claude Opus 5.6",
+  "harness": "Claude Code 2.1.357",
+  "effort": "max",
+  "mode": "autonomous, single agent with its own subagents, no human input during the run",
+  "start_utc": "2026-12-23T09:01:56Z",
+  "end_utc": "2026-12-24T08:56:24Z",
+  "wall_clock_h": 23.91,
+  "api_cost_usd": 535,
+  "steps_in_record": {"main_agent": 8639, "main_agent_and_subagents": 12223},
+  "trace": {
+    "file": "session.jsonl",
+    "manifest": "manifest.json",
+    "thread": "main",
+    "events": 133,
+    "t_first_utc": "2026-12-23T19:03:00Z",
+    "t_last_utc": "2026-12-23T19:59:10Z",
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

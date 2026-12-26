@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-3463",
+  "models": [
+    "Claude Opus 5.6 (effort max)"
+  ],
+  "harness": "Claude Code 2.1.357",
+  "started": "2026-12-23T19:03:00Z",
+  "ended": "2026-12-23T19:59:10Z",
+  "events": 133,
+  "events_with_time": 133,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Only one window of the main agent is included: 2026-12-23 19:02:59Z to 19:59:11Z, from the idea of a stronger result for J1 != +-J2 (the logarithm of the second-order metric couples the angular sectors) to the log entry that records the computer checks (scripts 28 and 29) of the inputs of the new Theorem 7. The rest of the 24-hour run (2026-12-23 09:01Z to 2026-12-24 08:56Z) and all subagent events are omitted. The full record is available on request.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (38 outputs, 265,600 characters), outputs that are mostly numbers (tables) to 400 characters (10 outputs, 18,318 characters), and string fields of tool inputs (commands, code) to 2000 characters (18 inputs, 52,965 characters). Messages and reasoning are not cut. The final code is in verify/.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and block-page identifiers were replaced; encrypted thinking signatures and base64 images or PDF pages were omitted; Claude Code heartbeat (tool_progress) and thinking-token counter events were dropped."
+  ],
+  "removed": {
+    "home directory": 7
+  },
+  "sources": [
+    {
+      "file": "PC-3463.claude-code.redacted.window.jsonl",
+      "sha256": "d6d622af53dc08495a8bc1f24f30b93dd4f09f9af2a41d9227556aa83816c6e0",
+      "records": 181
+    }
+  ]
+}
