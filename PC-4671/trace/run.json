@@ -1,0 +1,42 @@
+{
+  "problem": "PC-4671",
+  "problem_title": "Existence of asymptotically AdS_5 supersymmetric black lenses and multi-black holes via the symplectic-potential PDE",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-4671",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T09:06:03Z",
+  "end_utc": "2026-12-25T09:05:12Z",
+  "wall_clock_h": 23.99,
+  "api_cost_usd_estimated": 805,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "stop_hook": {"blocks": 22, "first_block_utc": "2026-12-24T09:36:03Z", "last_block_utc": "2026-12-25T07:22:13Z", "allowed_utc": "2026-12-25T09:05:09Z", "allowed_reason": "deadline", "prompts_in_stream": false},
+  "records_in_stream": {
+    "lines": 16571,
+    "command_executions": 7927,
+    "file_changes": 206,
+    "agent_messages": 299,
+    "harness_error_items": 2,
+    "stream_reconnect_errors": 1,
+    "item_started_lines": 8133,
+    "bookkeeping_lines": 3,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "bytes_gz": 3112373,
+    "sha256_gz": "1f5678a0d8b677960c16808dae75eb35815552e85da06caa9b3ca8500dafcf55",
+    "bytes_uncompressed": 10582519,
+    "sha256_uncompressed": "0b02c8a67a3438fd0ba2f3bbf67b479ca077a1c6212e732b18b34c0f186a86c6",
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 16362,
+    "events_by_type": {"note": 3, "message": 299, "tool_call": 8133, "tool_result": 7927},
+    "timestamps_in_stream": false,
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

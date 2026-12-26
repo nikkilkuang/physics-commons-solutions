@@ -1,0 +1,451 @@
+PC-4671 verification: Python 3.12.16 x86_64
+  numpy 2.2.6
+  scipy 1.15.3
+  sympy 1.14.0
+  mpmath 1.3.0
+  flint 0.9.0
+
+=== indicial: python -B solution/indicial.py   (exit 0, 2 s)
+General comparison Hessian and nonlinear reference flux verified.
+Unequal parameters: leading coefficients and degree-two radial kernel verified.
+Equal parameters: Legendre eigenvalue identity verified.
+degree 2 eigenvalues:
+  l=0  0
+  l=1  -16*k**2*(k - 1)/3
+  l=2  48*k**2*(k - 1)*(6*k - 1)
+degree 3 eigenvalues:
+  l=0  -48*(k - 1)
+  l=1  -16*(k - 1)*(4*k**2 - 30*k + 9)/3
+  l=2  48*(k - 1)*(6*k**3 - 22*k**2 + 10*k - 1)
+  l=3  48*(k - 1)*(150*k**3 - 106*k**2 + 20*k - 1)
+Radial Euler equation: affine solution and indicial polynomial verified.
+
+=== resonance: python -B solution/resonance.py   (exit 0, 3 s)
+Top-degree resultant, normalized quotient: degree 20
+Residues for m=0,...,6 modulo 7: [5, 1, 3, 1, 3, 3, 3]
+High odd modes: opposite signs at k=1-5/n and 1-3/n for all n>=9.
+Resonance (3,2) in (1/7,1/6); polynomial: 6*k**3 - 22*k**2 + 10*k - 1
+For s=0, eps^2*r^5 correction coefficients modulo the cubic:
+  P_0: 3*(2778*k**2 + 5093*k + 25680)/193375
+  P_2: -6*(3327546*k**2 + 7585789*k - 26079906)/263346727
+  P_4: -18*(218595186*k**2 - 550817357*k - 718551756)/14011041625
+k in (143573873253/10^12, 143573873254/10^12) by exact rational bisection.
+Resonance (4,3) in (2/7,3/10); polynomial: -75*k**3 + 213*k**2 - 135*k + 23
+For s=0, eps^2*r^7 correction coefficients modulo the cubic:
+  P_0: 6*(249132*k**2 + 754679*k + 2029304)/22382465
+  P_2: 2*(9109222952300*k**2 + 6702026596443*k + 277485550958960)/734407749942307
+  P_4: -18*(334720764900*k**2 + 238918941169*k - 649876434744)/11993078269711
+  P_6: -50*(520851020*k**2 - 1074638897*k - 46480664)/10174939621
+k in (287854226376/10^12, 287854226377/10^12) by exact rational bisection.
+
+=== global_charges: python -B solution/global_charges.py   (exit 0, 3 s)
+CCLP: all divergent star flux coefficients vanish; outer electric and both Komar densities verified.
+GR: direct finite-radius electric and Komar fluxes satisfy both signed-area identities for every r,k.
+Direct magnetic polygons agree at lens orders 2,5 and double orders (1,1),(2,3).
+
+=== energy_check: python -B solution/energy_check.py   (exit 0, 3 s)
+Round Lorentzian boundary: all Weyl components vanish; flat-frame charged-twistor commutators have rank 22/22 for a real gauge field and leave three complex components when Maxwell reality is dropped.
+GR: independent vacuum-subtracted boundary stress gives 16 pi G M + 2 L_R = 2 sqrt(3) Q_R at ell=1.
+Temporal-slice proof: null-frame Hessian identity and Maxwell timelike Ricci signs verified.
+The outward past expansion of the horizon cut has strictly the sign of the radial scale.
+Two orthogonal boosts mix the time charge and one axial rotation with weights cosh^2 and +/-sinh^2.
+Spin-independent lens bound g(k) >= 8 q^2/3; spin bound g(k) >= 14 q^2/3.
+For smooth affine lens data these exclude q>=3 and leave only the first odd root for q=2.
+Hopf direction average yields ell E >= sqrt(3)/2 times |J1 +/- J2|.
+Double spherical equal-parameter data require min(k_1,k_2) <= k_D; 0.825141479803 < k_D < 0.825141479804.
+q=2 candidate Q, L1, L2, mass, area: all five intervals verified by rational root bisection plus interval arithmetic.
+
+=== lens_horizon_flux: python -B solution/lens_horizon_flux.py   (exit 0, 3 s)
+Continuous q=2 test gives the factor (b-4)(4b^2+25b+46)/90 at t=4/5.
+For any smooth equal-parameter q=2 horizon the stronger upper endpoint for k is 0.14585003265476307098206937
+The actual horizon-section Hodge duals and all three magnetic boundary integrals give the stated Q and both L_i for symbolic k,q.
+Independent Sturm tests of the complete horizon/rod computation put the q=2 combination strictly in (-3.4,-3.3).
+Over the unequal sector alpha<=beta the physical q=2 charge test is bounded above by its diagonal alpha comparison.
+All smooth q=2 horizon data require alpha < 0.5599572006733657169415885 and beta < 0.42289413664985678097130932
+Independent original-variable endpoint pairs: 0.55995720067336572 0.40602919388445741 0.53107220394947369 0.42289413664985678
+General order and support cap: kappa, the positive charge, and the monotonic radical comparison pass exactly.
+All-order spin-c constraint checked symbolically against (14)-(15), including the modulo-three horizon ordering inequality.
+Exact root crossing, strict Y*>2q/3, and Y*/X*<2 certify beta<1/(2q-3) at every order.
+q=2, a/ell^2=0: finite-rod beta endpoint 0.4228941366498567809713093, independent original-flux solve agrees.
+q=3, a/ell^2=0: finite-rod beta endpoint 0.2614061030036135000406496, independent original-flux solve agrees.
+q=6, a/ell^2=0.125: finite-rod beta endpoint 0.1048679750467723851282823, independent original-flux solve agrees.
+q=13, a/ell^2=0.33333333: finite-rod beta endpoint 0.04294037039249540275161337, independent original-flux solve agrees.
+q=40, a/ell^2=0: finite-rod beta endpoint 0.01298603331810758955797604, independent original-flux solve agrees.
+Direct support-envelope monotonicity stress test passed for six orders on 61 product values each.
+Unequal spherical covering area from the full LNO angular determinant: 0.88191710368819686350054 in pi^2 ell^3 units.
+Ordered horizon area lower bound and its q^2 growth use the discriminant directly, with no affine smoothness.
+
+=== mixed_energy_core: python -B ./mixed_energy_core.py   (exit 0, 3 s)
+Intrinsic Clifford expansion for arbitrary symmetric K, electric E and magnetic B passed.
+Extrinsic and Maxwell cross terms, gauge cancellation, Gauss and spatial Bianchi derivatives, and the electric boundary coefficient passed.
+The uncontracted extrinsic boundary term, scaled formal adjoint, and all four end charge eigenvalues passed.
+The sharp pointwise stress/Pfaffian bound reduces identically to a square and a nonnegative term.
+Full electric-only point jets: 27 nonzero Pfaffians, both adjoints and charge signs; largest matrix error 1.42e-14. Two mixed-field equality controls passed.
+
+=== charged_bound_core: python -B ./charged_bound_core.py   (exit 0, 3 s)
+Arbitrary electric and magnetic data give M=M'=0 and the stated Dirac formal adjoint in dimension five.
+Four boundary eigenvalues give the charged sum and difference angular inequalities.
+
+=== corner_check: python -B solution/corner_check.py   (exit 0, 9 s)
+Equal cone: shifted high-angular multiplier has exactly fourth order and the two advertised quadratic factors.
+Zero weight shift at cubic odd: both pairs of limiting real roots stay at least 1/50 of an angular spacing from every integer.
+Zero weight shift at dipole: both pairs of limiting real roots stay at least 1/50 of an angular spacing from every integer.
+Zero weight shift at quadrupole: both pairs of limiting real roots stay at least 1/50 of an angular spacing from every integer.
+Eight real frequency roots: four disjoint rational brackets and their negatives at k=1/4 for every j>=4096. [(1, -1), (-1, 1), (1, -1), (-1, 1)]
+Signed quartic factors independently give the four offsets +/-sqrt(V/12) and +/-3sqrt(V/12).
+Entire unequal-cone pencil: all eight ordered coefficients agree identically for arbitrary cubic G, cost <=4; direct complex-frequency angular check passed.
+All physical cubic cones: limiting fourth-order equation is the symmetric cube, periodic product 2+G'' and negative Wronskian square verified symbolically.
+Unequal cone (3/8,5/12), physical discriminant 50983/331776: phase/(2*pi)=0.613641409793845114; independent transported Hill trace agrees within 2e-11.
+Unequal cone (2/7,3/7), physical discriminant 36/343: phase/(2*pi)=0.626387256147322561; independent transported Hill trace agrees within 2e-11.
+Unequal cone u=4/9, d=1/27, z=0: the unabridged operator cancels powers L^8 through L^5 for the characteristic phase.
+Unequal cone u=83/180, d=-1/36, z=3/5: the unabridged operator cancels powers L^8 through L^5 for the characteristic phase.
+Angular matrix: all 11 bands have the predicted continuous Fourier multiplier in an exact variable-coefficient third-order test.
+
+=== characteristic_jet: python -B solution/characteristic_jet.py   (exit 0, 8 s)
+Mixed Hessian 1, eikonal jet: nonzero powers among 4..8 = [4]; leading coefficient (Re, Im) = (Fraction(41869774130819, 850659894), Fraction(-119443383268976, 1559543139))
+Mixed Hessian 3, eikonal jet: nonzero powers among 4..8 = [4]; leading coefficient (Re, Im) = (Fraction(248707454806471, 406274952798), Fraction(68705104393064, 67712492133))
+Mixed Hessian 1, point-null linear phase: nonzero powers among 4..8 = [4, 5, 6]; leading coefficient (Re, Im) = (Fraction(-499928, 1323), Fraction(20320, 147))
+
+=== review_s1: python -B -s review/s1_master_eq_vs_geometry.py   (exit 0, 0 s)
+det H * det U - 1 (jet, deg<=6) is zero: True
+R_geo - R_run jet zero: True  R_geo(0) = -354325/28224  R_run(0) = -354325/28224
+mixed Ricci x-phi at point: [0, 0, 0, 0]
+contravariant moment Ricci == B U at point: True
+Ric.Ric == 2 tr(B^2) at point: True
+E_run = -104811095886879125/702596063232
+E_geo = -104811095886879125/702596063232
+MATCH
+
+=== review_s2a: python -B -s review/s2_corner_operator.py a   (exit 0, 1 s)
+(a) E(U_s) for general a0,d,s simplifies to: 0
+
+=== review_s2b: python -B -s review/s2_corner_operator.py b 10   (exit 0, 16 s)
+(b) m=2 l=0: E'/[r^(m-4)P_l] = 0 ; matches (6): True
+(b) m=2 l=1: E'/[r^(m-4)P_l] = -16*k**2*(k - 1)/3 ; matches (6): True
+(b) m=2 l=2: E'/[r^(m-4)P_l] = 48*k**2*(k - 1)*(6*k - 1) ; matches (6): True
+(b) m=3 l=0: E'/[r^(m-4)P_l] = -48*(k - 1) ; matches (6): True
+(b) m=3 l=1: E'/[r^(m-4)P_l] = -16*(k - 1)*(4*k**2 - 30*k + 9)/3 ; matches (6): True
+(b) m=3 l=2: E'/[r^(m-4)P_l] = 48*(k - 1)*(6*k**3 - 22*k**2 + 10*k - 1) ; matches (6): True
+(b) m=3 l=3: E'/[r^(m-4)P_l] = 48*(k - 1)*(150*k**3 - 106*k**2 + 20*k - 1) ; matches (6): True
+(b) m=4 l=0: E'/[r^(m-4)P_l] = -96*(8*k - 23) ; matches (6): True
+(b) m=4 l=1: E'/[r^(m-4)P_l] = -48*(k - 1)*(k**2 - 20*k + 46) ; matches (6): True
+(b) m=4 l=2: E'/[r^(m-4)P_l] = 48*(k - 1)*(6*k**3 - 57*k**2 + 120*k - 46) ; matches (6): True
+(b) m=4 l=3: E'/[r^(m-4)P_l] = 96*(k - 1)*(75*k**3 - 213*k**2 + 135*k - 23) ; matches (6): True
+(b) m=4 l=4: E'/[r^(m-4)P_l] = 96*(k - 1)*(675*k**3 - 725*k**2 + 235*k - 23) ; matches (6): True
+(b) m=5 l=0: E'/[r^(m-4)P_l] = -2400*(2*k - 11) ; matches (6): True
+(b) m=5 l=1: E'/[r^(m-4)P_l] = -32*(8*k**3 - 308*k**2 + 1830*k - 2475)/3 ; matches (6): True
+(b) m=5 l=2: E'/[r^(m-4)P_l] = 96*(k - 1)*(3*k**3 - 53*k**2 + 235*k - 275) ; matches (6): True
+(b) m=5 l=3: E'/[r^(m-4)P_l] = 96*(k - 1)*(75*k**3 - 437*k**2 + 695*k - 275) ; matches (6): True
+(b) m=5 l=4: E'/[r^(m-4)P_l] = 800*(k - 1)*(243*k**3 - 653*k**2 + 471*k - 99)/3 ; matches (6): True
+(b) m=5 l=5: E'/[r^(m-4)P_l] = 2400*(k - 1)*(147*k**3 - 197*k**2 + 83*k - 11) ; matches (6): True
+(b) m=6 l=0: E'/[r^(m-4)P_l] = -2400*(8*k - 71) ; matches (6): True
+(b) m=6 l=1: E'/[r^(m-4)P_l] = -400*(k**3 - 61*k**2 + 582*k - 1278)/3 ; matches (6): True
+(b) m=6 l=2: E'/[r^(m-4)P_l] = 48*(6*k**4 - 175*k**3 + 1425*k**2 - 4050*k + 3550) ; matches (6): True
+(b) m=6 l=3: E'/[r^(m-4)P_l] = 2400*(k - 1)*(3*k**3 - 29*k**2 + 83*k - 71) ; matches (6): True
+(b) m=6 l=4: E'/[r^(m-4)P_l] = 800*(k - 1)*(243*k**3 - 1157*k**2 + 1623*k - 639)/3 ; matches (6): True
+(b) m=6 l=5: E'/[r^(m-4)P_l] = 1200*(k - 1)*(294*k**3 - 781*k**2 + 604*k - 142) ; matches (6): True
+(b) m=6 l=6: E'/[r^(m-4)P_l] = 1200*(k - 1)*(1176*k**3 - 1813*k**2 + 896*k - 142) ; matches (6): True
+(b) m=7 l=0: E'/[r^(m-4)P_l] = -58800*(k - 13) ; matches (6): True
+(b) m=7 l=1: E'/[r^(m-4)P_l] = -48*(4*k**3 - 354*k**2 + 4935*k - 15925) ; matches (6): True
+(b) m=7 l=2: E'/[r^(m-4)P_l] = 48*(6*k**4 - 252*k**3 + 2976*k**2 - 12355*k + 15925) ; matches (6): True
+(b) m=7 l=3: E'/[r^(m-4)P_l] = 48*(150*k**4 - 2304*k**3 + 11694*k**2 - 23485*k + 15925) ; matches (6): True
+(b) m=7 l=4: E'/[r^(m-4)P_l] = 1200*(k - 1)*(54*k**3 - 394*k**2 + 896*k - 637) ; matches (6): True
+(b) m=7 l=5: E'/[r^(m-4)P_l] = 1200*(k - 1)*(294*k**3 - 1254*k**2 + 1638*k - 637) ; matches (6): True
+(b) m=7 l=6: E'/[r^(m-4)P_l] = 2352*(k - 1)*(600*k**3 - 1596*k**2 + 1290*k - 325) ; matches (6): True
+(b) m=7 l=7: E'/[r^(m-4)P_l] = 2352*(k - 1)*(1944*k**3 - 3304*k**2 + 1820*k - 325) ; matches (6): True
+(b) m=8 l=0: E'/[r^(m-4)P_l] = -18816*(8*k - 143) ; matches (6): True
+(b) m=8 l=1: E'/[r^(m-4)P_l] = -784*(k**3 - 121*k**2 + 2316*k - 10296)/3 ; matches (6): True
+(b) m=8 l=2: E'/[r^(m-4)P_l] = 48*(6*k**4 - 343*k**3 + 5537*k**2 - 31556*k + 56056) ; matches (6): True
+(b) m=8 l=3: E'/[r^(m-4)P_l] = 96*(75*k**4 - 1568*k**3 + 10878*k**2 - 29988*k + 28028) ; matches (6): True
+(b) m=8 l=4: E'/[r^(m-4)P_l] = 32*(6075*k**4 - 68600*k**3 + 269990*k**2 - 440412*k + 252252)/3 ; matches (6): True
+(b) m=8 l=5: E'/[r^(m-4)P_l] = 2352*(k - 1)*(150*k**3 - 925*k**2 + 1820*k - 1144) ; matches (6): True
+(b) m=8 l=6: E'/[r^(m-4)P_l] = 2352*(k - 1)*(600*k**3 - 2389*k**2 + 2980*k - 1144) ; matches (6): True
+(b) m=8 l=7: E'/[r^(m-4)P_l] = 6272*(k - 1)*(2187*k**3 - 5849*k**2 + 4875*k - 1287)/3 ; matches (6): True
+(b) m=8 l=8: E'/[r^(m-4)P_l] = 18816*(k - 1)*(675*k**3 - 1233*k**2 + 735*k - 143) ; matches (6): True
+(b) m=9 l=0: E'/[r^(m-4)P_l] = -169344*(2*k - 47) ; matches (6): True
+(b) m=9 l=1: E'/[r^(m-4)P_l] = -128*(8*k**3 - 1268*k**2 + 31878*k - 186543)/3 ; matches (6): True
+(b) m=9 l=2: E'/[r^(m-4)P_l] = 96*(3*k**4 - 224*k**3 + 4736*k**2 - 35448*k + 82908) ; matches (6): True
+(b) m=9 l=3: E'/[r^(m-4)P_l] = 96*(75*k**4 - 2048*k**3 + 18608*k**2 - 67368*k + 82908) ; matches (6): True
+(b) m=9 l=4: E'/[r^(m-4)P_l] = 32*(6075*k**4 - 89600*k**3 + 461840*k**2 - 989352*k + 746172)/3 ; matches (6): True
+(b) m=9 l=5: E'/[r^(m-4)P_l] = 96*(3675*k**4 - 34400*k**3 + 115040*k**2 - 163128*k + 82908) ; matches (6): True
+(b) m=9 l=6: E'/[r^(m-4)P_l] = 18816*(k - 1)*(75*k**3 - 413*k**2 + 735*k - 423) ; matches (6): True
+(b) m=9 l=7: E'/[r^(m-4)P_l] = 6272*(k - 1)*(2187*k**3 - 8309*k**2 + 10035*k - 3807)/3 ; matches (6): True
+(b) m=9 l=8: E'/[r^(m-4)P_l] = 3456*(k - 1)*(3675*k**3 - 9893*k**2 + 8435*k - 2303) ; matches (6): True
+(b) m=9 l=9: E'/[r^(m-4)P_l] = 3456*(k - 1)*(9075*k**3 - 17525*k**2 + 11095*k - 2303) ; matches (6): True
+(b) m=10 l=0: E'/[r^(m-4)P_l] = -86400*(8*k - 239) ; matches (6): True
+(b) m=10 l=1: E'/[r^(m-4)P_l] = -432*(k**3 - 201*k**2 + 6420*k - 47800) ; matches (6): True
+(b) m=10 l=2: E'/[r^(m-4)P_l] = 144*(2*k**4 - 189*k**3 + 5067*k**2 - 48180*k + 143400) ; matches (6): True
+(b) m=10 l=3: E'/[r^(m-4)P_l] = 288*(25*k**4 - 864*k**3 + 9954*k**2 - 45780*k + 71700) ; matches (6): True
+(b) m=10 l=4: E'/[r^(m-4)P_l] = 21600*(3*k**4 - 56*k**3 + 366*k**2 - 996*k + 956) ; matches (6): True
+(b) m=10 l=5: E'/[r^(m-4)P_l] = 3600*(98*k**4 - 1161*k**3 + 4923*k**2 - 8868*k + 5736) ; matches (6): True
+(b) m=10 l=6: E'/[r^(m-4)P_l] = 144*(9800*k**4 - 80703*k**3 + 240723*k**2 - 308460*k + 143400) ; matches (6): True
+(b) m=10 l=7: E'/[r^(m-4)P_l] = 3456*(k - 1)*(1323*k**3 - 6713*k**2 + 11095*k - 5975) ; matches (6): True
+(b) m=10 l=8: E'/[r^(m-4)P_l] = 3456*(k - 1)*(3675*k**3 - 13497*k**2 + 15915*k - 5975) ; matches (6): True
+(b) m=10 l=9: E'/[r^(m-4)P_l] = 10800*(k - 1)*(2904*k**3 - 7869*k**2 + 6828*k - 1912) ; matches (6): True
+(b) m=10 l=10: E'/[r^(m-4)P_l] = 10800*(k - 1)*(6534*k**3 - 13189*k**2 + 8756*k - 1912) ; matches (6): True
+(b) all match: True
+
+=== review_s2c: python -B -s review/s2_corner_operator.py c   (exit 0, 5 s)
+(c) m=3, z^2: degree 6 (expect 6); leading 20160*d**4; (5) predicts 20160*d**4; match True
+(c) m=4, z^2: degree 6 (expect 6); leading 20160*d**4; (5) predicts 20160*d**4; match True
+(c) m=4, z^3: degree 7 (expect 7); leading 181440*d**4; (5) predicts 181440*d**4; match True
+(c) m=5, z^3: degree 7 (expect 7); leading 181440*d**4; (5) predicts 181440*d**4; match True
+(c) m=5, z^4: degree 8 (expect 8); leading 907200*d**4; (5) predicts 907200*d**4; match True
+(c) m=6, z^2: degree 6 (expect 6); leading 20160*d**4; (5) predicts 20160*d**4; match True
+(c) m=6, z^5: degree 9 (expect 9); leading 3326400*d**4; (5) predicts 3326400*d**4; match True
+(c) m=3, z^1: degree 4 (expect 4); top coeff -1440*d**3; predicted -1440*d**3; match True
+(c) m=3, z^0: degree 2 (expect 2); top coeff 144*d**2; predicted 144*d**2; match True
+(c) m=4, z^1: degree 4 (expect 4); top coeff -3240*d**3; predicted -3240*d**3; match True
+(c) m=4, z^0: degree 2 (expect 2); top coeff 864*d**2; predicted 864*d**2; match True
+(c) m=5, z^1: degree 4 (expect 4); top coeff -5760*d**3; predicted -5760*d**3; match True
+(c) m=5, z^0: degree 2 (expect 2); top coeff 2880*d**2; predicted 2880*d**2; match True
+
+=== review_s3: python -B -s review/s3_degree_certificate.py   (exit 0, 5 s)
+e1 free symbols: {m, k}  e2 free symbols: {m, k}
+e1 == E_{m,m}(k) from (6): True
+e1 factored: m**2*(k - 1)*(m - 1)**2*(3*k**3*m**4 + 18*k**3*m**3 + 39*k**3*m**2 + 36*k**3*m + 12*k**3 - 9*k**2*m**4 - 18*k**2*m**3 + 19*k**2*m**2 + 56*k**2*m + 28*k**2 + 9*k*m**4 - 18*k*m**3 - 23*k*m**2 + 32*k*m + 28*k - 3*m**4 + 18*m**3 - 35*m**2 + 20*m + 4)/6
+e2 factored: 2*m**2*(k - 1)*(m - 1)**2*(54*k**4*m**6 + 141*k**4*m**5 + 99*k**4*m**4 - 21*k**4*m**3 - 45*k**4*m**2 - 12*k**4*m - 216*k**3*m**6 - 76*k**3*m**5 + 296*k**3*m**4 + 124*k**3*m**3 - 88*k**3*m**2 - 40*k**3*m + 324*k**2*m**6 - 618*k**2*m**5 - 8*k**2*m**4 + 366*k**2*m**3 - 16*k**2*m**2 - 48*k**2*m - 216*k*m**6 + 900*k*m**5 - 1268*k*m**4 + 644*k*m**3 - 68*k*m**2 + 32*k*m - 24*k + 54*m**6 - 347*m**5 + 881*m**4 - 1113*m**3 + 721*m**2 - 220*m + 24)/3
+m=2: full eps-term deg 2, z^m coeff matches e1: True; full eps^2-term deg 4 (<=2m=4), z^2m coeff matches e2: True
+m=3: full eps-term deg 3, z^m coeff matches e1: True; full eps^2-term deg 6 (<=2m=6), z^2m coeff matches e2: True
+m=4: full eps-term deg 4, z^m coeff matches e1: True; full eps^2-term deg 8 (<=2m=8), z^2m coeff matches e2: True
+m=5: full eps-term deg 5, z^m coeff matches e1: True; full eps^2-term deg 10 (<=2m=10), z^2m coeff matches e2: True
+deg_k e1 = 4  deg_k e2 = 5
+Res_k(e1,e2) factor list:
+  constant 0
+rational roots in m of the resultant: []
+leading coeffs in k: m**2*(m - 1)**2*(m + 1)**2*(m + 2)**2/2 | 2*m**3*(m - 1)**2*(m + 1)**2*(2*m + 1)*(9*m**2 + m - 4)
+integers m in [2,60] with a common root k in (0,1): []
+
+=== review_s3b: python -B -s review/s3b_resultant.py   (exit 0, 2 s)
+deg_k f1, f2: 3 4
+constant: 13824
+factor degree 1 mult 2 : m + 1
+factor degree 20 mult 1 : (irreducible over Q, degree 20)
+   real roots (floats): [-1.0382325805816814, -0.9810604875349072, -0.8432368495413776, -0.612977280705533, 1.8741834922960456, 1.8902494409764996]
+P(0..6) mod 7: [5, 1, 3, 1, 3, 3, 3]
+
+=== review_s4: python -B -s review/s4_charges_energy.py   (exit 0, 17 s)
+smallest odd resonances (k, m, l) with m<=60, odd l<=m-1: [(0.2878542263764533, 4, 3), (0.31306822878312, 3, 1), (0.47185800179786547, 6, 5), (0.5257343234135738, 4, 3), (0.581336451698964, 8, 7), (0.5965169590797749, 5, 3)]
+(4,3) cubic sign change on [lo,hi]: True True  value at 2/7: 23/343
+(3,1) factor 4k^2-30k+9 > 0 on (0, 0.31]: [True, True]
+b_max = 1/k_o - 1 < 2.473980606745663 < 5/2: True
+(14) at alpha=beta=k reproduces L_R: True
+Q' == G/q - 2q: True
+L2' == 2G/(3q) - 4q/9: True
+L1' == -4q^2/9 - D0/q: True
+reference: 16piG E + 2 L_R == 2 sqrt3 Q_R: True
+2Q'-L2' = -4*(-3*b**2 - 18*b + 8*q**2)/(9*q)  => G >= 8q^2/3
+G(5/2) = 85/4 < 8*9/3 = 24: True
+Q'-L2' = -(-3*b**2 - 18*b + 14*q**2)/(9*q)  => G >= 14 q^2/3; at q=2, G(b_max) = 20.96446368302762 vs 56/3 = 18.666666666666668
+F_t = -(4*b**3*t - 4*b**3 + 24*b**2*t - 21*b**2 + 36*b*t - 18*b + 16*t + 24)/18
+90 F_{4/5} = (b - 4)*(4*b**2 + 25*b + 46)
+dF_t/dt = -(L2'-L1') = -2*(b + 1)**2*(b + 4)/9  (negative for b>0)
+L2'-L1' at q=2: 2*(b + 1)**2*(b + 4)/9
+  b= 1/10  Q'= -3.695  L1'= -1.788  L2'= -0.6855555555555556
+  b= 1  Q'= -0.5  L1'= -3.0  L2'= 1.4444444444444444
+  b= 5/2  Q'= 6.625  L1'= -11.5  L2'= 6.194444444444445
+max over b in (0,5/2] of [M' - |Q'| - (sqrt3/2)(|L1'|+|L2'|)] = -2.868451869024968 (must be <0 for exclusion)
+strongest (91) exclusion threshold over c grid: c, smallest allowed b = (np.float64(0.5), np.float64(5.857914250000001))
+J/E (run, eq.14+energy) == J/E (Gutowski-Reall with R0^2=(1-k)/(3k)): True
+Q/E shape ratio constant (normalisation only): sqrt(3)/6
+sphere area (run) == GR area 2 pi^2 R0^3 sqrt(1+3R0^2/4): True
+b = 1/k - 1 == 3 R0^2/ell^2: True
+
+=== review_s5: python -B -s review/s5_cone_units.py   (exit 0, 22 s)
+coefficient of f^(8) in lhs - table: 0
+coefficient of f^(7) in lhs - table: 0
+coefficient of f^(6) in lhs - table: 0
+coefficient of f^(5) in lhs - table: 0
+coefficient of f^(4) in lhs - table: 0
+coefficient of f^(3) in lhs - table: 0
+coefficient of f^(2) in lhs - table: 0
+coefficient of f^(1) in lhs - table: 0
+coefficient of f^(0) in lhs - table: 0
+remaining: 0
+TABLE MATCHES INDEPENDENT LINEARIZATION: True
+
+=== review_s6: python -B -s review/s6_equal_cone_limit.py   (exit 0, 1 s)
+degree in l: 4
+coefficient of l^4: k**2*(4*b**2 - 6*k - 3)*(12*b**2 - 2*k - 1)  expected: k**2*(4*b**2 - 6*k - 3)*(12*b**2 - 2*k - 1)
+match: True
+
+all programs finished after 107 s
+
+PASS  all                 18 programs were run
+PASS  characteristic_jet  exit status 0
+PASS  charged_bound_core  exit status 0
+PASS  corner_check        exit status 0
+PASS  energy_check        exit status 0
+PASS  global_charges      exit status 0
+PASS  indicial            exit status 0
+PASS  lens_horizon_flux   exit status 0
+PASS  mixed_energy_core   exit status 0
+PASS  resonance           exit status 0
+PASS  review_s1           exit status 0
+PASS  review_s2a          exit status 0
+PASS  review_s2b          exit status 0
+PASS  review_s2c          exit status 0
+PASS  review_s3           exit status 0
+PASS  review_s3b          exit status 0
+PASS  review_s4           exit status 0
+PASS  review_s5           exit status 0
+PASS  review_s6           exit status 0
+PASS  review_s1           prints 'R_geo - R_run jet zero: True'
+PASS  review_s1           prints 'contravariant moment Ricci == B U at point: True'
+PASS  review_s1           prints 'Ric.Ric == 2 tr(B^2) at point: True'
+PASS  review_s1           prints 'MATCH'
+PASS  review_s1           E_run and E_geo are the same exact rational
+PASS  review_s2a          prints '(a) E(U_s) for general a0,d,s simplifies to: 0'
+PASS  indicial            prints 'General comparison Hessian and nonlinear reference flux verified.'
+PASS  indicial            prints 'Unequal parameters: leading coefficients and degree-two radial kernel verified.'
+PASS  review_s2c          13 'match True' lines and no False
+PASS  indicial            prints 'Equal parameters: Legendre eigenvalue identity verified.'
+PASS  review_s2b          (6) confirmed in all 63 cases 2 <= m <= 10, 0 <= l <= m, no False
+PASS  resonance           prints 'Top-degree resultant, normalized quotient: degree 20'
+PASS  resonance           prints 'Residues for m=0,...,6 modulo 7: [5, 1, 3, 1, 3, 3, 3]'
+PASS  review_s3           prints 'e1 == E_{m,m}(k) from (6): True'
+PASS  review_s3           m=2: truncated e1, e2 agree with the untruncated operator
+PASS  review_s3           m=3: truncated e1, e2 agree with the untruncated operator
+PASS  review_s3           m=4: truncated e1, e2 agree with the untruncated operator
+PASS  review_s3           m=5: truncated e1, e2 agree with the untruncated operator
+PASS  review_s3           prints 'integers m in [2,60] with a common root k in (0,1): []'
+PASS  review_s3b          prints 'constant: 13824'
+PASS  review_s3b          prints 'factor degree 1 mult 2 : m + 1'
+PASS  review_s3b          prints 'factor degree 20 mult 1 : (irreducible over Q, degree 20)'
+PASS  review_s3b          prints 'P(0..6) mod 7: [5, 1, 3, 1, 3, 3, 3]'
+PASS  review_s3b          P20 has six real roots, near -1.04, -0.98, -0.84, -0.61, 1.874, 1.890 (none an integer)
+PASS  resonance           prints 'Resonance (4,3) in (2/7,3/10); polynomial: -75*k**3 + 213*k**2 - 135*k + 23'
+PASS  resonance           prints 'k in (287854226376/10^12, 287854226377/10^12) by exact rational bisection.'
+PASS  review_s4           least odd resonance (m,l)=(4,3) near 0.28785422638, next (3,1) near 0.31307
+PASS  review_s4           prints '(4,3) cubic sign change on [lo,hi]: True True  value at 2/7: 23/343'
+PASS  review_s4           prints '(3,1) factor 4k^2-30k+9 > 0 on (0, 0.31]: [True, True]'
+PASS  review_s4           prints 'b_max = 1/k_o - 1 < 2.473980606745663 < 5/2: True'
+PASS  global_charges      prints 'CCLP: all divergent star flux coefficients vanish; outer electric and both Komar densities'
+PASS  global_charges      prints 'GR: direct finite-radius electric and Komar fluxes satisfy both signed-area identities for'
+PASS  global_charges      prints 'Direct magnetic polygons agree at lens orders 2,5 and double orders (1,1),(2,3).'
+PASS  review_s4           prints '(14) at alpha=beta=k reproduces L_R: True'
+PASS  review_s4           prints 'Q' == G/q - 2q: True'
+PASS  review_s4           prints 'L2' == 2G/(3q) - 4q/9: True'
+PASS  review_s4           prints 'L1' == -4q^2/9 - D0/q: True'
+PASS  review_s4           prints 'J/E (run, eq.14+energy) == J/E (Gutowski-Reall with R0^2=(1-k)/(3k)): True'
+PASS  review_s4           prints 'sphere area (run) == GR area 2 pi^2 R0^3 sqrt(1+3R0^2/4): True'
+PASS  review_s4           prints 'b = 1/k - 1 == 3 R0^2/ell^2: True'
+PASS  lens_horizon_flux   prints 'The actual horizon-section Hodge duals and all three magnetic boundary integrals give the '
+PASS  energy_check        prints 'GR: independent vacuum-subtracted boundary stress gives 16 pi G M + 2 L_R = 2 sqrt(3) Q_R '
+PASS  review_s4           prints 'reference: 16piG E + 2 L_R == 2 sqrt3 Q_R: True'
+PASS  energy_check        prints 'Round Lorentzian boundary: all Weyl components vanish; flat-frame charged-twistor commutat'
+PASS  energy_check        prints 'Temporal-slice proof: null-frame Hessian identity and Maxwell timelike Ricci signs verifie'
+PASS  energy_check        prints 'Two orthogonal boosts mix the time charge and one axial rotation with weights cosh^2 and +'
+PASS  energy_check        prints 'Spin-independent lens bound g(k) >= 8 q^2/3; spin bound g(k) >= 14 q^2/3.'
+PASS  energy_check        prints 'For smooth affine lens data these exclude q>=3 and leave only the first odd root for q=2.'
+PASS  charged_bound_core  prints 'Arbitrary electric and magnetic data give M=M'=0 and the stated Dirac formal adjoint in di'
+PASS  charged_bound_core  prints 'Four boundary eigenvalues give the charged sum and difference angular inequalities.'
+PASS  review_s4           prints '2Q'-L2' = -4*(-3*b**2 - 18*b + 8*q**2)/(9*q)  => G >= 8q^2/3'
+PASS  review_s4           prints 'G(5/2) = 85/4 < 8*9/3 = 24: True'
+PASS  mixed_energy_core   prints 'Intrinsic Clifford expansion for arbitrary symmetric K, electric E and magnetic B passed.'
+PASS  mixed_energy_core   prints 'Extrinsic and Maxwell cross terms, gauge cancellation, Gauss and spatial Bianchi derivativ'
+PASS  mixed_energy_core   prints 'The uncontracted extrinsic boundary term, scaled formal adjoint, and all four end charge e'
+PASS  mixed_energy_core   prints 'The sharp pointwise stress/Pfaffian bound reduces identically to a square and a nonnegativ'
+PASS  mixed_energy_core   point-jet check: 27 nonzero Pfaffians, largest matrix error below 1e-12 (the script asserts 2e-12)
+PASS  lens_horizon_flux   prints 'Continuous q=2 test gives the factor (b-4)(4b^2+25b+46)/90 at t=4/5.'
+PASS  review_s4           prints '90 F_{4/5} = (b - 4)*(4*b**2 + 25*b + 46)'
+PASS  review_s4           prints 'dF_t/dt = -(L2'-L1') = -2*(b + 1)**2*(b + 4)/9  (negative for b>0)'
+PASS  review_s4           numerical illustration: (91) defect at most -2.86 on b in (0, 5/2]
+PASS  review_s4           numerical illustration: with c = 1/2 the (91) threshold is b near 5.858
+PASS  lens_horizon_flux   equal-parameter q=2 endpoint 0.145850032654... < 0.145850032655 (solution.md L30)
+PASS  corner_check        prints 'Equal cone: shifted high-angular multiplier has exactly fourth order and the two advertise'
+PASS  corner_check        prints 'Entire unequal-cone pencil: all eight ordered coefficients agree identically for arbitrary'
+PASS  corner_check        prints 'Unequal cone u=4/9, d=1/27, z=0: the unabridged operator cancels powers L^8 through L^5'
+PASS  corner_check        prints 'Angular matrix: all 11 bands have the predicted continuous Fourier multiplier'
+PASS  corner_check        prints 'Eight real frequency roots: four disjoint rational brackets and their negatives at k=1/4 f'
+PASS  corner_check        prints 'Zero weight shift at cubic odd: both pairs of limiting real roots stay at least 1/50 of an'
+PASS  corner_check        prints 'Zero weight shift at dipole: both pairs of limiting real roots stay at least 1/50 of an an'
+PASS  corner_check        prints 'Zero weight shift at quadrupole: both pairs of limiting real roots stay at least 1/50 of a'
+PASS  characteristic_jet  prints 'Mixed Hessian 1, eikonal jet: nonzero powers among 4..8 = [4]'
+PASS  characteristic_jet  prints 'Mixed Hessian 3, eikonal jet: nonzero powers among 4..8 = [4]'
+PASS  characteristic_jet  prints 'point-null linear phase: nonzero powers among 4..8 = [4, 5, 6]; leading coefficient (Re, I'
+PASS  review_s5           prints 'TABLE MATCHES INDEPENDENT LINEARIZATION: True'
+PASS  review_s6           prints 'coefficient of l^4: k**2*(4*b**2 - 6*k - 3)*(12*b**2 - 2*k - 1)'
+PASS  review_s6           prints 'match: True'
+PASS  resonance           number quoted in the package: k_o, least odd resonance: 0.287854226376 < k_o < 0.287854226377 (so k >= 0.28785)
+PASS  review_s4           number quoted in the package: next odd resonance 0.31307, mode (m,l)=(3,1)
+PASS  review_s4           number quoted in the package: odd resonance polynomial of (4,3): 23 - 135k + 213k^2 - 75k^3, value 23/343 at k=2/7
+PASS  review_s4           number quoted in the package: b = 1/k - 1 < 2.474 < 5/2
+PASS  review_s4           number quoted in the package: G = b(b+6) < G(5/2) = 85/4 < 24
+PASS  review_s4           number quoted in the package: G >= 8q^2/3, from 2Q' - L'_2 = (4/(9q))(3b^2 + 18b - 8q^2) >= 0
+PASS  review_s4           number quoted in the package: Q' = G/q - 2q
+PASS  review_s4           number quoted in the package: L'_2 = 2G/(3q) - 4q/9
+PASS  review_s4           number quoted in the package: L'_1 = -4q^2/9 - d/q with d = 2b^2 + 4b^3/9
+PASS  energy_check        number quoted in the package: reference relation 16 pi G E + 2 L_R = 2 sqrt3 Q_R
+PASS  review_s4           number quoted in the package: 90 F_{4/5} = (b - 4)(4b^2 + 25b + 46)
+PASS  review_s4           number quoted in the package: dF_t/dt = -2(b+1)^2(b+4)/9 < 0
+PASS  review_s4           number quoted in the package: (91) defect at most -2.86 on b in (0, 5/2] (grid illustration)
+PASS  review_s4           number quoted in the package: c = 1/2 threshold b >= 5.858 (grid illustration)
+PASS  lens_horizon_flux   number quoted in the package: k < 0.145850032655 for an equal-parameter q=2 horizon (solution.md L30)
+PASS  review_s3b          number quoted in the package: Res_k = 13824 (m+1)^2 P20(m)
+PASS  review_s3b          number quoted in the package:   the factor (m+1)^2
+PASS  review_s3b          number quoted in the package:   P20 irreducible over Q, degree 20
+PASS  review_s3b          number quoted in the package: P20(0..6) mod 7 = (5,1,3,1,3,3,3)
+PASS  review_s3b          number quoted in the package: real roots of P20 about -1.04, -0.98, -0.84, -0.61, 1.874, 1.890
+PASS  review_s3           number quoted in the package: no common root k in (0,1) for 2 <= m <= 60
+PASS  review_s2b          number quoted in the package: (6) checked in 63 cases, 2 <= m <= 10
+PASS  review_s4           number quoted in the package: b = 3 R0^2/l^2 with R0^2 = (1-k)/(3k) (Gutowski-Reall comparison)
+PASS  mixed_energy_core   number quoted in the package: 27 nonzero Pfaffians in the point-jet check of (92)
+PASS  corner_check        number quoted in the package: C-infinity: roots at least 1/50 of a spacing from every integer at the cubic, dipole and quadrupole values
+PASS  corner_check        number quoted in the package: C-infinity: k = 1/4 brackets for every j >= 4096
+
+Numbers quoted in README.md, the issue and proof.md Part I, with the output line that contains each:
+  - k_o, least odd resonance: 0.287854226376 < k_o < 0.287854226377 (so k >= 0.28785)
+      [resonance] k in (287854226376/10^12, 287854226377/10^12) by exact rational bisection.
+  - next odd resonance 0.31307, mode (m,l)=(3,1)
+      [review_s4] smallest odd resonances (k, m, l) with m<=60, odd l<=m-1: [(0.2878542263764533, 4, 3), (0.31306822878312, 3, 1), (0.47185800179786547, 6, 5), (0.5257343234135738, 4, 3), (0.581336451698964, 8, 7), (0.
+  - odd resonance polynomial of (4,3): 23 - 135k + 213k^2 - 75k^3, value 23/343 at k=2/7
+      [review_s4] (4,3) cubic sign change on [lo,hi]: True True  value at 2/7: 23/343
+  - b = 1/k - 1 < 2.474 < 5/2
+      [review_s4] b_max = 1/k_o - 1 < 2.473980606745663 < 5/2: True
+  - G = b(b+6) < G(5/2) = 85/4 < 24
+      [review_s4] G(5/2) = 85/4 < 8*9/3 = 24: True
+  - G >= 8q^2/3, from 2Q' - L'_2 = (4/(9q))(3b^2 + 18b - 8q^2) >= 0
+      [review_s4] 2Q'-L2' = -4*(-3*b**2 - 18*b + 8*q**2)/(9*q)  => G >= 8q^2/3
+  - Q' = G/q - 2q
+      [review_s4] Q' == G/q - 2q: True
+  - L'_2 = 2G/(3q) - 4q/9
+      [review_s4] L2' == 2G/(3q) - 4q/9: True
+  - L'_1 = -4q^2/9 - d/q with d = 2b^2 + 4b^3/9
+      [review_s4] L1' == -4q^2/9 - D0/q: True
+  - reference relation 16 pi G E + 2 L_R = 2 sqrt3 Q_R
+      [energy_check] GR: independent vacuum-subtracted boundary stress gives 16 pi G M + 2 L_R = 2 sqrt(3) Q_R at ell=1.
+  - 90 F_{4/5} = (b - 4)(4b^2 + 25b + 46)
+      [review_s4] 90 F_{4/5} = (b - 4)*(4*b**2 + 25*b + 46)
+  - dF_t/dt = -2(b+1)^2(b+4)/9 < 0
+      [review_s4] dF_t/dt = -(L2'-L1') = -2*(b + 1)**2*(b + 4)/9  (negative for b>0)
+  - (91) defect at most -2.86 on b in (0, 5/2] (grid illustration)
+      [review_s4] max over b in (0,5/2] of [M' - |Q'| - (sqrt3/2)(|L1'|+|L2'|)] = -2.868451869024968 (must be <0 for exclusion)
+  - c = 1/2 threshold b >= 5.858 (grid illustration)
+      [review_s4] strongest (91) exclusion threshold over c grid: c, smallest allowed b = (np.float64(0.5), np.float64(5.857914250000001))
+  - k < 0.145850032655 for an equal-parameter q=2 horizon (solution.md L30)
+      [lens_horizon_flux] For any smooth equal-parameter q=2 horizon the stronger upper endpoint for k is 0.14585003265476307098206937
+  - Res_k = 13824 (m+1)^2 P20(m)
+      [review_s3b] constant: 13824
+  -   the factor (m+1)^2
+      [review_s3b] factor degree 1 mult 2 : m + 1
+  -   P20 irreducible over Q, degree 20
+      [review_s3b] factor degree 20 mult 1 : (irreducible over Q, degree 20)
+  - P20(0..6) mod 7 = (5,1,3,1,3,3,3)
+      [review_s3b] P(0..6) mod 7: [5, 1, 3, 1, 3, 3, 3]
+  - real roots of P20 about -1.04, -0.98, -0.84, -0.61, 1.874, 1.890
+      [review_s3b] real roots (floats): [-1.0382325805816814, -0.9810604875349072, -0.8432368495413776, -0.612977280705533, 1.8741834922960456, 1.8902494409764996]
+  - no common root k in (0,1) for 2 <= m <= 60
+      [review_s3] integers m in [2,60] with a common root k in (0,1): []
+  - (6) checked in 63 cases, 2 <= m <= 10
+      [review_s2b] (b) m=10 l=10: E'/[r^(m-4)P_l] = 10800*(k - 1)*(6534*k**3 - 13189*k**2 + 8756*k - 1912) ; matches (6): True
+  - b = 3 R0^2/l^2 with R0^2 = (1-k)/(3k) (Gutowski-Reall comparison)
+      [review_s4] b = 1/k - 1 == 3 R0^2/ell^2: True
+  - 27 nonzero Pfaffians in the point-jet check of (92)
+      [mixed_energy_core] Full electric-only point jets: 27 nonzero Pfaffians, both adjoints and charge signs; largest matrix error 1.42e-14. Two mixed-field equality controls passed.
+  - C-infinity: roots at least 1/50 of a spacing from every integer at the cubic, dipole and quadrupole values
+      [corner_check] Zero weight shift at cubic odd: both pairs of limiting real roots stay at least 1/50 of an angular spacing from every integer.
+  - C-infinity: k = 1/4 brackets for every j >= 4096
+      [corner_check] Eight real frequency roots: four disjoint rational brackets and their negatives at k=1/4 for every j>=4096. [(1, -1), (-1, 1), (1, -1), (-1, 1)]
+
+122 of 122 tests passed
