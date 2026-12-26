@@ -1,0 +1,266 @@
+PC-1680 verification: Python 3.12.16 x86_64
+  numpy 2.2.6
+  scipy 1.15.3
+  sympy 1.14.0
+  mpmath 1.3.0
+  flint 0.9.0
+
+=== sign_witnesses: python -B solution/verify_ring_sign_witnesses.py   (exit 0, 0 s)
+Original PS Gram and separated numerators agree as bidegree-(4,4) polynomials on both seeds.
+Scaled angular and radial Bernstein minima at t=3/5: 6593521/5625, 565/2.
+Whole free exterior at t=3/5: Lambda P > 1/20.
+At t=104/105, x=0, uy=-3/4: Lambda P = -2775073/40303575, P = -7539873341/34570224960 at unit PS scale.
+
+=== sign_witnesses_cross: python -B solution/verify_ring_sign_witnesses.py --cross-check   (exit 0, 1 s)
+Original PS Gram and separated numerators agree as bidegree-(4,4) polynomials on both seeds.
+Scaled angular and radial Bernstein minima at t=3/5: 6593521/5625, 565/2.
+Whole free exterior at t=3/5: Lambda P > 1/20.
+At t=104/105, x=0, uy=-3/4: Lambda P = -2775073/40303575, P = -7539873341/34570224960 at unit PS scale.
+Independent Sturm lower-bound tests: zero roots on each enclosing interval.
+CHT nine-point minimum of Lambda P: 0.726070791953144894
+CHT negative-point maximum absolute discrepancy: 1.042976e-99
+
+=== separated_potential: python -B solution/verify_ring_scalar.py   (exit 0, 2 s)
+PASS  metric angular separation and full wave-amplitude conjugation
+PASS  both polar rods, the ring rod, synchronized horizon and throat scale
+PASS  exact trapped exterior null orbit, meridional turning-point counts and momenta
+PASS  universal throat angular operator; polar 5 upper bound -27/52
+PASS  throat sign changes between polar weights 4 and 5
+
+=== frame: python -B solution/verify_ring_frame.py   (exit 0, 8 s)
+PASS  strictly spacelike extremal test point at every 0 < u < 1
+PASS  stationary thin-limit minimum and positive Hessian; least row margin exceeds 38
+Uniform transverse-spin certificate: ordinary leaves, convex leaves, maximum depth 151 1 18
+Ratio at most one certificate: ordinary leaves, convex leaves, maximum depth 1 0 0
+
+=== level_polynomials: python -B solution/verify_ring_contact.py   (exit 0, 3 s)
+PASS  fixed-ratio thin seed: angular numerator tends to 1, cancelled radial numerator to d^2*(1-s)^2*(1+s)
+Initial timelike span for all weights: 153 positive Bernstein coefficients, 27 zero
+PASS  even large-ratio contact expansion: d^-2 coefficient in (0.03092751019225027, 0.03092751019225029)
+Every synchronized V_y-c has a cubic numerator after horizon cancellation and a genuine ring-axis pole
+Every synchronized angular level has a root outside (-1,1); each global minimum is unique and quadratic
+Equal Gaussian widths give scaled action -2 a h, including one flat direction
+
+=== timelike_region: python -B solution/enclose_ring_charges.py   (exit 0, 4 s)
+PASS  spin-map Jacobian, fixed-polar monotonicity in lambda, single cusp and collapse spin sum
+Timelike-span certificate for 2 sqrt(t) <= 1+u, positive and zero controls 1636 404
+PASS  all 35 controls strictly positive for MP-bound and cusp factors on 2 sqrt(t) >= 1+u
+Contact spins: 0.81993089642838 < j_ring < 0.81993089642839
+               0.20234988420628 < j_polar < 0.20234988420629
+Direct unscaled-charge calculation 0.81993089642838186 0.2023498842062836
+Independent three-parameter charge inverse, maximum relative residual 2.374e-66
+Finite physical seed: 0.94583367088729 < t < 0.94583367088817
+0.521151275072 < lambda < 0.521151275074; 0.0678470472204 < nu < 0.0678470472207
+0.81993204468 < j_ring < 0.81993204471; 0.20234927417 < j_polar < 0.20234927419
+Independent finite PS mass and angular momenta, normalized spins 0.81993204469234133 0.20234927417985669
+
+=== all_ratios: python -B solution/enclose_ring_all_ratios.py   (exit 0, 10 s)
+Timelike orbit plane for 1/10 <= k <= 1. Certificate leaves and depth ([10], 4)
+The point X=0, j=2/3 has strictly negative angular square throughout 0 <= k <= 1/20
+Strictly negative shape derivative at every critical zero (fixed ratio). Leaves and depth ([17, 13, 2, 6], 7)
+Strictly negative shape derivative at every critical zero (fixed u). Leaves and depth ([17, 13, 2, 6], 7)
+Critical shape increases for u >= 1/100. Certificate leaves and depth ([142, 96, 92, 69], 34)
+Thin contact shape increases with u. The three Hessian margins exceed 32.
+
+=== contact_polynomial: python -B solution/verify_ring_contact_curve.py   (exit 0, 6 s)
+Level degrees 4 and 3, critical-value degrees 6 and 4.
+Exact resultant quotient has degrees (51,84); reciprocal reduction gives (51,42) and 867 coefficients.
+Descartes coefficient counts on d=1+h, w=2d+v: 80 1549 (positive on v degrees 0,1; negative on degrees 2 through 42).
+At ratio 2 both sqrt(nu) and t have degree 84 over Q; modular irreducibility at 1811.
+
+=== contact_60_digits: python -B solution/enclose_ring_contact_graph.py   (exit 0, 3 s)
+Compact polynomial degrees (19,42); 555 terms.
+Strict Bernstein signs: 186 186 7644 7955 7955 7912 7912 7912 7912 7912 7912
+Uniform quartic error < 1e-9 in y. First derivative in (.0007,.0009); second in (.00004,.00008).
+d near 1: sqrt(d-1) coefficient in (.09014848354886890649,.09014848354886890650).
+d=2: .945850540797048463206139246797884698619391229235994424790573 < t_* < .945850540797048463206139246797884698619391229235994424790575.
+
+=== contact_ratio_two: python -B solution/enclose_ring_12.py   (exit 0, 8 s)
+Exact positive boxes outside the (1,2) contact chart, including the early curve: 17
+First null orbit for (1,2): 0.94585054079704846320 < t* < 0.94585054079704846321
+Rigorous displacement coefficient: 0.50453093618000 < 2a/b < 0.50453093618005
+First tensor offset: 0.552766742686 < sigma* < 0.552766742688
+First excited tensor offset in (0.31175,0.31176); vector offset in (0.04823,0.04824)
+
+=== contact_full_metric: python -B solution/check_ring_contact_curve.py   (exit 0, 9 s)
+Unseparated PS Gram determinant: degrees (19,4,3), projected degrees (52,16), same simple 84-degree factor.
+Five-dimensional metric d, shape, quartic y error: 1.000000000001 0.99999990985152051457115 4.00670441e-13
+Equal-velocity subleading term from the metric: 0.0040634400567873
+Five-dimensional metric d, shape, quartic y error: 1.000001 0.99990985564533341257789 4.02132959e-13
+Equal-velocity subleading term from the metric: 0.0041288822814844
+Five-dimensional metric d, shape, quartic y error: 1.02 0.98751199721702486219857 2.06282148e-11
+Five-dimensional metric d, shape, quartic y error: 2.0 0.94585054079704846320614 5.7161092e-13
+Five-dimensional metric d, shape, quartic y error: 10.0 0.93787494469915544774187 -6.65817299e-12
+Five-dimensional metric d, shape, quartic y error: 100.0 0.93756798990926695870133 5.46475213e-13
+Five-dimensional metric second shape derivative at d=2, two differences: 0.0148844328832 0.0148844328191
+
+=== harmonics_4096: python -B solution/enclose_ring_4096.py   (exit 0, 21 s)
+Contact quadratic coefficients bounded below by 0.00012860741458345484 2.6710926845056294e-06
+Zeroth-order Frobenius bounds (tensor, covector), subdivisions 8 24.71323240005715 1.00816152578599
+Inner lifted, phase, higher tensor, covector, and the two drift bounds 0.047261471099244605 0.3611857055014691 0.2684471766007137 0.1963781384866776 2.301426508500025 4.7103762672433005
+Rank-one and rank-two J intervals [0.37234564815884796, 0.04027109488050106] [1.8786727547519186, 16.354787344068274] overlap loss, K0, H bounds 0.9752493447437129 0.4300079975114779 1.17634398245568 1.0059225029315624
+Exterior certificate: inner leaves, exterior leaves, subdivisions, max depth 12 171 182 14
+Minimum scaled angular square 4.261702152628227e-05 maximum relative loss 0.9656805605718997
+Cropped Gaussian norm upper, core mass lower, four Bernstein lower bounds 0.018824426384420744 0.0277016643 0.007452418994741572 0.036419520914373234 0.003394088788118998 0.00393536160931135
+Endpoint -1 lambda interval endpoints, Hermite, Taylor tail, cutoff, defect, overlap, sign margin -0.008852802 -0.008931750662668492 0.0004843443859495448 0.00044796031832343365 0.00011178616942452693 0.0012137941363058698 0.9796669451653846 0.0020555548365882165
+Endpoint 1 lambda interval endpoints, Hermite, Taylor tail, cutoff, defect, overlap, sign margin 0.011950014 0.011860481942676415 0.00047218795641573166 0.0004469065591480921 0.00011077483639210696 0.0012569196179742213 0.9797132441713082 0.004821732081918348
+
+=== harmonics_4096_second: python -B solution/check_ring_4096.py   (exit 0, 68 s)
+Four exact Sturm tests above .00339 passed
+Regenerated packet -1 largest integer and eigenvalue discrepancies 0 0
+Regenerated packet 1 largest integer and eigenvalue discrepancies 0 0
+Original metric J eigenvalue ranges on overlap [0.70320168 0.04570103] [1.45854602 8.86591716]
+Original metric endpoint residuals, harmonic, order 4096 5 0.00045410281913 0.00044015573751
+Original metric endpoint residuals, harmonic, order 4096 8 0.0004540792045 0.00044011253505
+Original metric endpoint residuals, harmonic, order 4097 5 0.00045395914654 0.00044000127656
+Original metric endpoint residuals, harmonic, order 4097 8 0.00045393556611 0.00043995813439
+Original metric endpoint residuals, harmonic, order 8191 5 0.00021298900674 0.00020710032529
+Original metric endpoint residuals, harmonic, order 8191 8 0.00021298929764 0.00020710050462
+
+=== review_metric: python -B review/ps_indep.py   (exit 0, 0 s)
+--- horizon angular velocities at t=104/105 (ratio should be d=2)
+x=-0.5 Om_phi=0.2894714903971149118 Om_psi=0.5789429807942298236 ratio=2.0
+x=0.2 Om_phi=0.2894714903971149118 Om_psi=0.5789429807942298236 ratio=2.0
+x=0.7 Om_phi=0.2894714903971149118 Om_psi=0.5789429807942298236 ratio=2.0
+formula d(u,t)= 2.0  y_h= -3.7321001364608946638  -1/u= -3.7321001364608946638
+--- axis regularity test with C=2 (PS text factor 2k^2/(1-nu)^2)
+['0.999999999999491', '1.00000000000027']
+
+=== review_witness: python -B review/witness.py   (exit 0, 6 s)
+u^2 = 0.0717948717948717948717948717949  14/195 = 0.0717948717948717948717948717949  sqrt(nu)= 0.266666666666666666666666666667
+P(x=0,uy=-3/4) at k=1: -0.2181031031682357903869422780869285960238
+claimed -7539873341/34570224960 = -0.2181031031682357903869422780869285960238
+diff 1.2057e-59
+x=-1 axis ratio 0.999999999999976
+t=3/5: u^2= 0.066666666666666666667  (claimed 1/15)
+t=3/5 grid min P (k=1): ['0.0016569282', '-0.99980724', '-1.0002769']
+
+=== review_witness2: python -B review/witness2.py   (exit 0, 0 s)
+Lambda*P = -0.06885426416887335676797901923092430386138
+claimed  = -0.06885426416887335676797901923092430386138
+
+=== review_separation: python -B review/separation.py   (exit 0, 3 s)
+max relative error of Lambda*P = Vx+Vy over 15 random points: 7.2632e-37
+t=3/5: min Vx ~ 1.267080449  min Vy ~ -0.6076413815  sum ~ 0.6594390676  (claim > 1/20)
+
+=== review_contact: python -B review/contact.py   (exit 0, 1 s)
+coarse min at t=0.94585: ['0.0016670158', '-0.25', '-2.7085752']
+t_* = 0.9458505407970484632061392467978847
+x_* = -0.266270940680475234471623757249  y_* = -2.73585043006064668335245356942  u y_* = -0.732741122716251285071754259339
+residuals ['2.7551e-39', '-6.5002e-48', '-6.3291e-48']
+run bracket: 0.94585054079704846320 < t_* < 0.94585054079704846321
+
+=== review_oscillator: python -B review/oscillator.py   (exit 0, 0 s)
+Hessian eigenvalues (orthonormal) 2w_i^2: ['2.7140715731664090195', '21.073192310664373951']
+omega_i: ['1.1649187896944595639', '3.2460123467621294578']
+L components (t,phi,psi): ['-21.0466824975935', '-5.66175187011141', '-11.3235037402228']  psi/phi = 2.0
+g(L,L) = -8.1412e-49  g(L,Z)= -1.0424e-49
+dG(L,L) check: 8.8078e-50 -2.8097e-48
+a = 2.438609433869576365
+identity: w1^2+w2^2 = 11.893631941915391485  2a^2 = 11.893631941915391485
+e = 4.4109311364565890217  2a = 4.87721886773915273  gamma_* = 4a-e = 5.3435065990217164383
+b = -dP/dt = 9.6668380826480866624
+sigma_* = gamma_*/b = 0.55276674268634715764    run: 0.552766742686 < sigma_* < 0.552766742688
+ratios: a/b 0.252265468090012  w1/b 0.120506703405479  w2/b 0.335788426268223
+
+=== review_iv_upper: python -B review/iv_upper.py   (exit 0, 0 s)
+0.94585054079704846320 P in [ [0.000000000000000000059347104744567125625216565347030507839630027237096165985593607375, 0.000000000000000000059347104744567125625216565347030507839630027237096165985593607375] , [0.000000000000000000059347104744567125625216565347030507878259645743582635810459695587, 0.000000000000000000059347104744567125625216565347030507878259645743582635810459695587] ]
+0.94585054079704846321 P in [ [-0.000000000000000000037321276081913740998398380654497935585353318369335928002254179049, -0.000000000000000000037321276081913740998398380654497935585353318369335928002254179049] , [-0.000000000000000000037321276081913740998398380654497935548597327398742598495907835373, -0.000000000000000000037321276081913740998398380654497935548597327398742598495907835373] ]
+
+=== review_joining: python -B review/joining_check.py   (exit 0, 4 s)
+=== (F1), N=32768
+c_T = 0.0315572110400 (text .03155721104)  c_V = 0.0152046657200 (text .01520466572)
+tensor a= 23/4000 min on [1/2,1], #roots: (0.00261140505506, 0)
+tensor a= 13/4 min on [1/2,1], #roots: (0.000997211040000, 0)
+covector a= 23/4000 min on [1/2,1], #roots: (0.00242408053237, 0)
+covector a= 13/4 min on [1/2,1], #roots: (0.00114466572000, 0)
+=== N>=4096 joining
+m = 0.0277016643000 (text .0277016643)
+i=1 a=11/250 min on [1/2,1], #roots: (0.00759552824140, 0)
+i=1 a=363/20 min on [1/2,1], #roots: (0.0371692878730, 0)
+i=2 a=11/250 min on [1/2,1], #roots: (0.00344780782457, 0)
+i=2 a=363/20 min on [1/2,1], #roots: (0.00408357683835, 0)
+
+all programs finished after 161 s
+
+Sign margins from the rounded bounds of existence.md: 0.0020536 and 0.0048208
+N=4096 seed interval from the t_* bracket: 0.9457113806 < t < 0.9457187049
+PASS [all_ratios] exit status 0
+PASS [contact_60_digits] exit status 0
+PASS [contact_full_metric] exit status 0
+PASS [contact_polynomial] exit status 0
+PASS [contact_ratio_two] exit status 0
+PASS [frame] exit status 0
+PASS [harmonics_4096] exit status 0
+PASS [harmonics_4096_second] exit status 0
+PASS [level_polynomials] exit status 0
+PASS [review_contact] exit status 0
+PASS [review_iv_upper] exit status 0
+PASS [review_joining] exit status 0
+PASS [review_metric] exit status 0
+PASS [review_oscillator] exit status 0
+PASS [review_separation] exit status 0
+PASS [review_witness] exit status 0
+PASS [review_witness2] exit status 0
+PASS [separated_potential] exit status 0
+PASS [sign_witnesses] exit status 0
+PASS [sign_witnesses_cross] exit status 0
+PASS [timelike_region] exit status 0
+PASS [sign_witnesses] prints 'Whole free exterior at t=3/5: Lambda P > 1/20.'
+PASS [sign_witnesses] prints 'At t=104/105, x=0, uy=-3/4: Lambda P = -2775073/40303575, P = -7539873'
+PASS [sign_witnesses_cross] prints 'Independent Sturm lower-bound tests: zero roots on each enclosing inte'
+PASS [sign_witnesses_cross] CHT 100-digit metric agrees with the exact negative witness to < 1e-60
+PASS [separated_potential] five PASS lines
+PASS [frame] prints 'PASS  strictly spacelike extremal test point at every 0 < u < 1'
+PASS [level_polynomials] prints 'Every synchronized V_y-c has a cubic numerator after horizon cancellat'
+PASS [level_polynomials] prints 'Every synchronized angular level has a root outside (-1,1); each globa'
+PASS [level_polynomials] prints 'Initial timelike span for all weights: 153 positive Bernstein coeffici'
+PASS [timelike_region] prints 'Timelike-span certificate for 2 sqrt(t) <= 1+u, positive and zero cont'
+PASS [all_ratios] prints 'Timelike orbit plane for 1/10 <= k <= 1.'
+PASS [all_ratios] prints 'The point X=0, j=2/3 has strictly negative angular square throughout 0'
+PASS [all_ratios] prints 'Strictly negative shape derivative at every critical zero (fixed ratio'
+PASS [contact_polynomial] prints 'Descartes coefficient counts on d=1+h, w=2d+v: 80 1549'
+PASS [contact_polynomial] prints 'At ratio 2 both sqrt(nu) and t have degree 84 over Q'
+PASS [contact_60_digits] prints the 60-digit bracket of t_*(2)
+PASS [contact_ratio_two] prints 'First null orbit for (1,2): 0.94585054079704846320 < t* < 0.9458505407'
+PASS [contact_ratio_two] prints 'First tensor offset: 0.552766742686 < sigma* < 0.552766742688'
+PASS [contact_ratio_two] prints 'First excited tensor offset in (0.31175,0.31176); vector offset in (0.'
+PASS [contact_ratio_two] the 20-digit bracket contains the 60-digit bracket
+PASS [contact_full_metric] prints 'same simple 84-degree factor'
+PASS [contact_full_metric] full-metric solve at d=2 lies in the 20-digit bracket
+PASS [harmonics_4096] contact surplus > .00012860 X1^2 + .0000026710 X2^2
+PASS [harmonics_4096] interior bounds > .04726, .36118, .26844, .19637
+PASS [harmonics_4096] J intervals .37234 I < J1 < 1.879 I, .04027 I < J2 < 16.355 I
+PASS [harmonics_4096] overlap loss < .976, K0 < .431, H1 < 1.18, H2 < 1.01
+PASS [harmonics_4096] 171 exterior leaves
+PASS [harmonics_4096] exterior P-hat > 4.26e-5 and relative loss < .966
+PASS [harmonics_4096] cropped Gaussian loss < .019, inner mass m = .0277016643
+PASS [harmonics_4096] joining Bernstein minima > .0074524, .0364195, .0033940, .0039353
+PASS [harmonics_4096] sigma=.54: trial value < -.008852 (negative), defect < .001214, overlap > .9796, margin > .00205
+PASS [harmonics_4096] sigma=.57: trial value > .011860 (positive), defect < .001257, overlap > .9796, margin > .00482
+PASS [harmonics_4096] sigma=.54: Hermite < .000485, Taylor < .000448, cutoff < .000112
+PASS [harmonics_4096] sigma=.57: Hermite < .000473, Taylor < .000447, cutoff < .000111
+PASS [harmonics_4096] numerator signs: |lambda| - .14*defect/.025 > 0 at both endpoints
+PASS [harmonics_4096] parsed all lines of the N >= 4096 certificate
+PASS [harmonics_4096] existence.md margins .0020536 and .0048208 follow from its rounded bounds
+PASS [harmonics_4096_second] prints 'Four exact Sturm tests above .00339 passed'
+PASS [harmonics_4096] N=4096 seed lies in 0.94571138 < t < 0.94571871
+PASS [review_metric] horizon angular-velocity ratio 2 at t=104/105 (three latitudes, to 1e-15)
+PASS [review_metric] axis regularity with the PS factor 2k^2/(1-nu)^2 (to 1e-9)
+PASS [review_witness] raw PS metric reproduces P = -7539873341/34570224960 (difference < 1e-40)
+PASS [review_witness2] raw PS metric reproduces Lambda P = -2775073/40303575 (to 1e-35)
+PASS [review_separation] Lambda P = V_x + V_y at 15 random points (relative error < 1e-25)
+PASS [review_contact] independent Newton solve of P = dP = 0 agrees with the 60-digit t_* to 1e-30
+PASS [review_oscillator] vacuum identity w1^2+w2^2 = 2a^2 at the contact (relative 1e-15)
+PASS [review_oscillator] e = w1+w2 < 2a and gamma_* = 4a-e > 0
+PASS [review_oscillator] sigma_* = gamma_*/b inside the run's enclosure (0.552766742686, 0.552766742688)
+PASS [review_oscillator] L is a combination of T and Z = d_phi + 2 d_psi (psi/phi = 2)
+PASS [review_oscillator] parsed the oscillator output
+PASS [review_iv_upper] mpmath.iv: P < 0 at a point of the seed t = 0.94585054079704846321 (rigorous upper bound on t_*)
+PASS [review_iv_upper] mpmath.iv: P > 0 at the same point for t = 0.94585054079704846320 (consistency only)
+PASS [review_joining] 8 exact joining minima, all positive, no roots on [1/2,1]
+PASS [review_joining] N=32768 tensor minimum 0.000997211040 (as in physical-finite.md)
+PASS [review_joining] c_T, c_V, m as stated
+PASS [review_joining] parsed the joining output
+
+77 of 77 tests passed

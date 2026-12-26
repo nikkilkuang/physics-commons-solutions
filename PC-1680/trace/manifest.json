@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-1680",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 21698,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "The whole run is included: every item of the Codex exec --json stream of the single agent, from its start at 2026-12-24T09:01:32Z to its end at 2026-12-25T08:59:16Z. The stream has no timestamps; times come from log.md and from date -u outputs in the stream. The stream does not contain the task prompt (a command-line argument of codex exec) or the 29 automated prompts with which the harness's Stop hook refused the agent's attempts to stop; see README.md.",
+    "To keep the file small, long command outputs and command strings are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (5,403 outputs, 44,121,870 characters), outputs that are mostly numbers (tables) to 400 characters (462 outputs, 362,750 characters), and command strings to 2000 characters (596 commands, 2,335,298 characters). Agent messages are not cut. File-change records in this stream carry only the paths and kinds of the changed files, no patch bodies. The 1,093 commands with empty output have the result text '(no output)', so that their exit code is kept.",
+    "Dropped before conversion: the 10,988 item.started lines (each repeats the later item.completed record without its output) and the thread.started, turn.started and turn.completed bookkeeping lines (3). Codex exec --json streams contain no reasoning items, so there are no reasoning events.",
+    "Redacted before conversion: e-mail addresses (520, replaced by <email>), file-system names (23, <fs>), private IP addresses (23) and public IP addresses (5), both replaced by <ip>. Keys, tokens, private paths, user and host names were also covered by the redaction. During conversion, 4 home-directory paths (/home/agent inside the container) were shortened to /home/[removed]."
+  ],
+  "removed": {
+    "home directory": 4
+  },
+  "sources": [
+    {
+      "file": "prep_all.jsonl",
+      "sha256": "dd139c8f8d07599186f6188f7552ab4baa5972e6d8d8d1c53022048ffde1ee48",
+      "records": 11315
+    }
+  ]
+}

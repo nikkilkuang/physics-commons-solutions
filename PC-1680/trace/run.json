@@ -1,0 +1,38 @@
+{
+  "problem": "PC-1680",
+  "problem_title": "Reall's conjecture on five-dimensional stationary black holes with a single axial Killing symmetry",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-1680",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T09:01:32Z",
+  "end_utc": "2026-12-25T08:59:16Z",
+  "wall_clock_h": 23.96,
+  "api_cost_usd_estimated": 857,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "records_in_stream": {
+    "lines": 22306,
+    "command_executions": 10383,
+    "file_changes": 605,
+    "agent_messages": 325,
+    "harness_error_items": 2,
+    "stream_reconnect_errors": 0,
+    "item_started_lines": 10988,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "c032ad7ed2f6a2a19e2bfc2242d5d41bed2b9a53ba268b7169a12dd933c02ece",
+    "sha256_uncompressed": "9c30ebe756b282f3ec4867c335220c92a6c0072ded7ee21cd4865cf1bc78627c",
+    "bytes_uncompressed": 12668529,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 21698,
+    "timestamps_in_stream": false,
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}
