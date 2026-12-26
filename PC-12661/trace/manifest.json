@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-12661",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.357",
+  "started": "2026-12-23T12:12:34Z",
+  "ended": "2026-12-23T13:43:42Z",
+  "events": 77,
+  "events_with_time": 77,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Only one window of the main agent is included: 2026-12-23 12:12:34Z to 13:43:42Z, from the first computer-algebra check of the pointwise identity (Lemma 2.1) through the clamped-coupling scheme, the checks of the mass identity, of the gradient-bound identities and of the bulk inequality, to the first numerical solution of the coupled system. The rest of the 24-hour run (2026-12-23 09:08Z to 2026-12-24 09:05Z) and all subagent events are omitted. The full record is available on request.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (11 outputs, 67,689 characters), outputs that are mostly numbers (tables) to 400 characters (6 outputs, 8,551 characters), and string fields of tool inputs (commands, code) to 2000 characters (11 inputs, 25,369 characters). Messages and reasoning are not cut. The final versions of check_identity.py, check_maxprinciple.py, check_mass_identity.py, check_jets.py and check_bulk.py are in verify/; spherical_system.py, written in this window, is not part of this package.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses and e-mail addresses were replaced; encrypted thinking signatures and binary blobs were omitted; Claude Code heartbeat (tool_progress) and thinking-token counter events were dropped."
+  ],
+  "removed": {
+    "home directory": 1
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "2ffdc12babe22a622fd187c2e8c5f619f41921838f688ba7184bf63b50f5ab82",
+      "records": 101
+    }
+  ]
+}

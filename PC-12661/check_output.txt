@@ -1,0 +1,456 @@
+== environment
+python 3.12.16 x86_64 | numpy 2.2.6 scipy 1.15.3 sympy 1.14.0 mpmath 1.3.0 numba 0.61.2
+== summary: PASS/FAIL, command, run time, pass criterion
+PASS indep_lemma63.py                                                   0 s   2 values after "\^\{1/6\}\)=" in [0,0.75]
+PASS indep_convexity.py                                                 1 s   1 values after "violations:" in [0,0]; 1 values after "slack:" in [0,1]
+PASS check_mass_identity.py                                             1 s   6 differences, all < 2e-08
+PASS indep_exact_identity.py                                            4 s   "ALL PASSED"; 31 values after "m-1=" in [-1e-07,1e-07]
+PASS check_jets.py                                                      0 s   10 differences, all < 1e-18
+PASS check_bulk.py                                                      2 s   "expected -c x/(4x+8c/3): True"; last value after "over samples:" in [-1e-12,1]; last value after "8\):" in [-1,1e-12]; last value after "EM: min =" in [-1e-12,1]
+PASS check_fequation.py                                                 4 s   3 differences, all < 1e-35
+PASS check_maxprinciple.py                                              2 s   1 values after "coef L1L2 =" in [0,0]; 1 values after "minus a\(1\+a\)\(1-a g\):" in [0,0]; 1 values after "minus c\*a\(1-a\)\(1-a g\):" in [0,0]; 1 values after "Theta_L ->" in [0,0]
+PASS check_target_geometry.py 1                                         3 s   "eikonal equation: True"; 1 values after "curvatures in \[" in [-4,-3.9]; 1 values after "curvatures in \[-?[\d.]+," in [-1.1,-1]
+PASS check_gradient.py                                                  5 s   12 values after "consistency=" in [0,1e-12]; 12 values after "min_res=" in [-40,1e+09]
+PASS check_target_geometry.py 2                                         2 s   1 values after "min e =" in [-1e-12,1]; 1 values after "2log\+h\+1\)\) =" in [-1,0]; 1 values after "\(h>0.03\) =" in [0,2]; 1 values after "- h\) =" in [-1,0]; 1 values after "and sup e/h\^2 =" in [0,2]
+PASS check_equality_case.py                                             1 s   "verified"
+PASS check_cone_point.py                                                2 s   "ALL PASSED"
+PASS check_target_geometry.py 3                                         7 s   1 values after "\|\^2\) =" in [0,9]
+PASS check_handle.py                                                    9 s   "ALL PASSED"; 4 values after "rel.err=" in [-3e-06,3e-06]
+PASS check_identity.py                                                 25 s   2 differences, all < 1e-35
+PASS check_alpha.py                                                     5 s   2 expressions equal to 0
+PASS check_subadditivity.py                                             2 s   1 values after "= \+cross:" in [0,1e-10]; 1 values after "m0\(2\)\):" in [0.99,1]
+PASS check_cover_identity.py                                           12 s   4 values after "rel.diff=" in [-1e-07,1e-07]; 4 values after "zeros:" in [1,2]
+PASS check_extreme_KN.py                                               41 s   "twist potential found: True"; ": True" x5; 5 pairs agree, relative tolerance 1e-06
+PASS check_section6.py 1                                               40 s   3 pairs agree, relative tolerance 1e-06; 3 pairs agree, relative tolerance 1e-06; ": True" x3
+PASS check_two_slits.py                                                 5 s   1 values after "RHS = \S+\s+rel.diff" in [-1e-09,1e-09]
+PASS check_section6.py 2                                               39 s   3 pairs agree, relative tolerance 1e-06; 3 pairs agree, relative tolerance 1e-06; ": True" x3
+PASS check_boundary_term_RN.py                                          2 s   "ALL PASSED"
+PASS check_interior_critical.py                                         7 s   2 values after "rel.diff" in [0,1e-06]
+PASS check_boundary_term.py 2                                          37 s   6 pairs agree, relative tolerance 3e-06; ": True" x3; "int rho H\+ dl=" decreasing; 3 values after "X_0=" in [0,20]
+PASS check_boundary_term.py 1                                          39 s   6 pairs agree, relative tolerance 3e-06; ": True" x3; "int rho H\+ dl=" decreasing; 3 values after "X_0=" in [0,20]
+PASS indep_gradient_jets.py 1 40                                        6 s   5 values after "cases D\(w\)<=0:" in [0,0]; 5 values after "min D\(w\)/S =" in [0.015,1e+09]; 1 values after "residual of the constraints" in [0,1e-60]
+PASS indep_cover.py reflections                                        15 s   4 values after "folded/P-1=" in [-1e-09,1e-09]; 4 values after "direct/P-1=" in [-0.0001,0.0001]; 4 values after "\(b\)-1=" in [-1e-06,1e-06]; 4 values after "int\+sig-N\*=" in [0,0]
+PASS check_coupled_annulus.py                                          47 s   "boundary term decreases: True"; "(11.12) holds: True"; "converged: True"; "int rb H\+ dl=" decreasing
+PASS check_force_formula.py 2                                          46 s   1 values after "largest relative difference" in [0,0.001]; 1 values after "largest b_j" in [-9,0]; "RESULT: OK"
+PASS indep_cover.py handle                                             23 s   1 values after "folded/P-1=" in [-1e-06,1e-06]; "1-direct/P=" decreasing; 4 values after "1-direct/P=" in [0,0.03]; 1 values after "\(b\)-1=" in [-0.001,0.001]; 1 values after "int\+sig-N\*=" in [0,0]
+PASS check_slit_limit.py                                               40 s   "ALL PASSED"; 28 values after "F/m0=" in [0.4,1]
+PASS indep_cover.py count 1 150                                        44 s   1 values after "violations:" in [0,0]; 1 values after "surfaces tested:" in [150,150]
+PASS check_force_formula.py 3                                          80 s   1 values after "largest relative difference" in [0,0.01]; 1 values after "largest b_j" in [-9,0]; 1 values after "F/m0" in [1,9]; "RESULT: OK"
+PASS check_chain_charged.py                                             2 s   6 values after "rel" in [-1e-06,1e-06]; "I>=|Q|: True" x6
+PASS check_mass_handles.py                                             13 s   10 values after "rel=" in [-0.0003,0.0003]
+PASS check_cover_reflections.py                                        49 s   8 values after "rel=" in [-1e-05,1e-05]
+PASS check_count_lemma.py                                              31 s   1 values after "bad" in [0,0]; 1 values after "configs" in [500,1e+09]
+PASS check_two_punctures.py                                            52 s   35 values after "F=" in [0,10]; "PASS"
+PASS check_two_punctures.py near                                       38 s   18 values after "F=" in [0,10]; "PASS"
+PASS check_cover_rank2.py                                              26 s   4 values after "rel.diff=" in [0,0.0001]; 4 values after "critical points" in [3,3]; "PASS"
+42 of 42 checks passed
+== full output of each script (file names: command with non-alphanumeric characters replaced by _)
+---- check_alpha.txt
+closed: 0
+Lap2 alpha -(3A+B-|dU|^2): 0
+---- check_boundary_term_1.txt
+C=6.0 J=5.0 Q=0.0 T=8.0 a=0.3: flux lhs=5.94577802 rhs=5.94577093 | C=6.0 J=5.0 Q=0.0 T=8.0 a=1.0: flux lhs=3.62326429 rhs=3.62326306
+     max rho on sigma=1.64739; int rho H+ dl=3.134913 <= 3.439293: True; A=9.037e-01 D=9.4937 X_0=6.7241
+C=6.0 J=5.0 Q=0.0 T=32.0 a=0.3: flux lhs=7.02856816 rhs=7.02857147 | C=6.0 J=5.0 Q=0.0 T=32.0 a=1.0: flux lhs=2.20956393 rhs=2.20956416
+     max rho on sigma=0.65843; int rho H+ dl=1.239814 <= 1.326758: True; A=3.779e-02 D=33.3643 X_0=10.3785
+C=6.0 J=5.0 Q=0.0 T=100.0 a=0.3: flux lhs=2.45718745 rhs=2.45718752 | C=6.0 J=5.0 Q=0.0 T=100.0 a=1.0: flux lhs=0.32139493 rhs=0.32139494
+     max rho on sigma=0.20919; int rho H+ dl=0.392925 <= 0.412167: True; A=1.143e-03 D=105.5904 X_0=10.8239
+---- check_boundary_term_2.txt
+C=9.0 J=3.0 Q=3.0 T=8.0 a=0.3: flux lhs=5.69888293 rhs=5.69887980 | C=9.0 J=3.0 Q=3.0 T=8.0 a=1.0: flux lhs=3.58404341 rhs=3.58404256
+     max rho on sigma=1.73401; int rho H+ dl=4.718141 <= 5.178538: True; A=1.057e+00 D=18.5573 X_0=6.3366
+C=9.0 J=3.0 Q=3.0 T=32.0 a=0.3: flux lhs=7.93979300 rhs=7.93979475 | C=9.0 J=3.0 Q=3.0 T=32.0 a=1.0: flux lhs=2.87671835 rhs=2.87671846
+     max rho on sigma=0.76137; int rho H+ dl=2.064960 <= 2.209307: True; A=5.581e-02 D=63.3708 X_0=10.5587
+C=9.0 J=3.0 Q=3.0 T=100.0 a=0.3: flux lhs=3.07741494 rhs=3.07741499 | C=9.0 J=3.0 Q=3.0 T=100.0 a=1.0: flux lhs=0.43738917 rhs=0.43738918
+     max rho on sigma=0.23558; int rho H+ dl=0.638242 <= 0.705438: True; A=1.638e-03 D=222.5796 X_0=11.6568
+---- check_boundary_term_RN.txt
+ lsoda--  warning..internal t (=r1) and h (=r2) are
+       such that in the machine, t + h = t on the next step  
+       (h = step size). solver will continue anyway
+      in above,  r1 =  0.1000000000000D+01   r2 =  0.7905694150421D-16
+ lsoda--  warning..internal t (=r1) and h (=r2) are
+       such that in the machine, t + h = t on the next step  
+       (h = step size). solver will continue anyway
+      in above,  r1 =  0.1000000000000D+01   r2 =  0.7905694150421D-16
+ lsoda--  warning..internal t (=r1) and h (=r2) are
+       such that in the machine, t + h = t on the next step  
+       (h = step size). solver will continue anyway
+      in above,  r1 =  0.1000000000000D+01   r2 =  0.3952847075210D-16
+ lsoda--  warning..internal t (=r1) and h (=r2) are
+       such that in the machine, t + h = t on the next step  
+       (h = step size). solver will continue anyway
+      in above,  r1 =  0.1000000000000D+01   r2 =  0.3952847075210D-16
+ lsoda--  warning..internal t (=r1) and h (=r2) are
+       such that in the machine, t + h = t on the next step  
+       (h = step size). solver will continue anyway
+      in above,  r1 =  0.1000000000000D+01   r2 =  0.1976423537605D-16
+ lsoda--  warning..internal t (=r1) and h (=r2) are
+       such that in the machine, t + h = t on the next step  
+       (h = step size). solver will continue anyway
+      in above,  r1 =  0.1000000000000D+01   r2 =  0.1976423537605D-16
+   T      varrho   int_sig rb H+ dl   X_0 (T-1<f<T)   E       (11.5): 16 pi m   lower bound     defect    defect without 2P
+   1.556   0.63523      2.54093         1.4598      6.03541      50.265482      29.174182   2.109e+01    4.617e+01
+   6.043   0.35215      1.40858         3.0345      7.51359      50.265482      35.786476   1.448e+01    2.838e+01
+  12.610   0.16918      0.67671         3.1606      9.69993      50.265482      42.490449   7.775e+00    1.445e+01
+  21.941   0.09071      0.36286         3.1713     10.92344      50.265482      45.913341   4.352e+00    7.933e+00
+  39.152   0.04729      0.18917         3.1725     11.67692      50.265482      47.944223   2.321e+00    4.188e+00
+  72.070   0.02424      0.09696         3.1723     12.10064      50.265482      49.061417   1.204e+00    2.161e+00
+ 136.390   0.01229      0.04918         3.1729     12.32731      50.265482      49.650929   6.146e-01    1.100e+00
+ 263.522   0.00620      0.02478         3.1730     12.44508      50.265482      49.954629   3.109e-01    5.554e-01
+ALL PASSED
+---- check_bulk.txt
+min over (d,E) / (2 p1^2/C^2) = -3*c*x/(4*(2*c + 3*x))   expected -c x/(4x+8c/3): True
+Hessian(d,E) det = 4*(2*c + 3*x)/c  H11 = (3*c + 4*x)/c
+min of (L-R)/scale over samples: 3.399456212829203e-08   max r-min(c/4,3S^2/8): -2.822420551401308e-13
+EM: min = 2.912498008392793e-11
+---- check_chain_charged.txt
+2 holes, like charges, r=1.0*r_min #y=2 H in[0.0287,0.0649] |Q|=1.683000 m=1.717000  I(Psi') direct=1.7246031 via P=1.7246031  mass formula: I-oint/8pi=1.7170000 (=m? rel -2.3e-11)  I>=|Q|: True t=1.4s
+2 holes, like charges, r=0.7*r_min #y=2 H in[-0.0912,-0.0715] |Q|=1.683000 m=1.717000  I(Psi') direct=1.7068094 via P=1.7068094  mass formula: I-oint/8pi=1.7170000 (=m? rel -1.9e-12)  I>=|Q|: True t=0.1s
+2 holes, like charges, r=0.3*r_min #y=2 H in[-0.434,-0.309] |Q|=1.683000 m=1.717000  I(Psi') direct=1.6953070 via P=1.6953070  mass formula: I-oint/8pi=1.7170000 (=m? rel -7.0e-11)  I>=|Q|: True t=0.0s
+3 holes, like charges              #y=3 H in[0.0253,0.123] |Q|=2.178000 m=2.222000  I(Psi') direct=2.2340871 via P=2.2340871  mass formula: I-oint/8pi=2.2220000 (=m? rel -2.1e-10)  I>=|Q|: True t=0.2s
+2 holes, opposite charges          #y=2 H in[-0.00935,0.0267] |Q|=0.400000 m=1.620000  I(Psi') direct=1.6206656 via P=1.6206656  mass formula: I-oint/8pi=1.6200000 (=m? rel -1.7e-11)  I>=|Q|: True t=0.1s
+2 holes, eps=1e-4                  #y=2 H in[-4.5e-05,0.00246] |Q|=1.699830 m=1.700170  I(Psi') direct=1.7001807 via P=1.7001807  mass formula: I-oint/8pi=1.7001699 (=m? rel -3.1e-08)  I>=|Q|: True t=0.0s
+---- check_cone_point.txt
+p=2: m=2.0000000000 16 pi m=100.5309649149  2*int|grad U|^2=21.5741297062  cone term=78.9568352087  sum=100.5309649149  rel.err=1.6e-14 (quadrature change 1.6e-12)
+p=3: m=4.6188021535 16 pi m=232.1663186220  2*int|grad U|^2=74.2526482046  cone term=157.9136704174  sum=232.1663186220  rel.err=9.5e-14 (quadrature change 1.5e-12)
+p=4: m=7.6568542495 16 pi m=384.8754729570  2*int|grad U|^2=148.0049673309  cone term=236.8705056261  sum=384.8754729571  rel.err=1.1e-13 (quadrature change 3.2e-12)
+p=5: m=11.0110553638 16 pi m=553.4760102254  2*int|grad U|^2=237.6486693906  cone term=315.8273408349  sum=553.4760102255  rel.err=8.3e-14 (quadrature change 1.8e-12)
+p=7: m=18.4381189677 16 pi m=926.8009455190  2*int|grad U|^2=453.0599342674  cone term=473.7410112523  sum=926.8009455197  rel.err=7.2e-13 (quadrature change 2.6e-12)
+ALL PASSED
+---- check_count_lemma.txt
+configs 5212 bad 0 min margin of deep e's inside J 0.05995497813230655 degrees {4: 3224, 3: 2433}
+N_sigma,r0= (1, 1) N*= 3 (N_J,arcs):count {(2, 4): 187, (3, 3): 554}
+N_sigma,r0= (1, 2) N*= 5 (N_J,arcs):count {(2, 9): 2, (3, 7): 15, (3, 8): 49, (3, 9): 10, (4, 6): 151, (4, 7): 140, (5, 5): 350}
+N_sigma,r0= (1, 3) N*= 7 (N_J,arcs):count {(3, 14): 1, (4, 11): 8, (4, 12): 13, (4, 13): 9, (5, 9): 7, (5, 10): 67, (5, 11): 51, (6, 8): 104, (6, 9): 189, (7, 7): 241}
+N_sigma,r0= (2, 1) N*= 4 (N_J,arcs):count {(2, 6): 16, (3, 5): 230, (4, 4): 514}
+N_sigma,r0= (2, 2) N*= 6 (N_J,arcs):count {(3, 9): 4, (3, 10): 5, (3, 11): 1, (4, 8): 50, (4, 9): 45, (4, 10): 8, (5, 7): 216, (5, 8): 110, (6, 6): 361}
+N_sigma,r0= (3, 0) N*= 3 (N_J,arcs):count {(3, 3): 717}
+N_sigma,r0= (3, 1) N*= 5 (N_J,arcs):count {(3, 7): 28, (4, 6): 274, (5, 5): 485}
+---- check_coupled_annulus.txt
+rhohat>0: True  elements 25519
+H on sigma: max 2.728882531271984  theta_+ max -0.3999999999999999   |sigma|_q 11.686970652607563
+T=   8.0 it  34 df 2.2e-05 du 2.8e-06 | rhobar(y)=3.7477 rhobar(x)=0.0841 Lam=3.748 mono True | Smax 11.7 Ymin 0.5762 | E=16.788 A=7.43066 | int rb H+ dl=8.74667 | X0=6.810 D=14.509 bound(11.12)=10.8619  [8s]
+        max f/T on outer axis Gamma_0: 0.7643 ; on Gamma_1: 0.9979
+        eps_c=54.6940 A{u>=1/2}=19.8553  ratio(11.8)=0.0005  ratio(11.9)=0.0221  vol{f>T-1}=258.990 max U=0.149
+T=  16.0 it  33 df 2.0e-05 du 2.5e-06 | rhobar(y)=2.3882 rhobar(x)=0.0874 Lam=2.388 mono True | Smax 35.7 Ymin 0.3722 | E=33.901 A=2.16756 | int rb H+ dl=5.60687 | X0=6.004 D=16.952 bound(11.12)=6.3667  [15s]
+        max f/T on outer axis Gamma_0: 0.7574 ; on Gamma_1: 0.9983
+        eps_c=31.6447 A{u>=1/2}=10.4516  ratio(11.8)=0.0008  ratio(11.9)=0.0135  vol{f>T-1}=178.190 max U=0.180
+T=  32.0 it  55 df 2.1e-05 du 2.2e-06 | rhobar(y)=1.3122 rhobar(x)=0.0644 Lam=1.312 mono True | Smax 79.8 Ymin 0.2067 | E=52.582 A=0.42533 | int rb H+ dl=3.09695 | X0=5.147 D=24.087 bound(11.12)=3.3684  [27s]
+        max f/T on outer axis Gamma_0: 0.7539 ; on Gamma_1: 0.9985
+        eps_c=16.2665 A{u>=1/2}=3.6971  ratio(11.8)=0.0011  ratio(11.9)=0.0056  vol{f>T-1}=111.186 max U=-0.005
+T=  64.0 it  86 df 4.1e-05 du 2.7e-06 | rhobar(y)=0.6616 rhobar(x)=0.0353 Lam=1.000 mono True | Smax 97.3 Ymin 0.1065 | E=65.851 A=0.06696 | int rb H+ dl=1.57496 | X0=4.532 D=39.648 bound(11.12)=1.7571  [47s]
+        max f/T on outer axis Gamma_0: 0.7518 ; on Gamma_1: 0.9985
+        eps_c=7.9792 A{u>=1/2}=1.0429  ratio(11.8)=0.0020  ratio(11.9)=0.0033  vol{f>T-1}=62.111 max U=-0.005
+boundary term decreases: True  (11.12) holds: True  converged: True
+---- check_cover_identity.txt
+tau=4.00 poles=[(0.0, 0)]: int Q=3.52609942  2pi*sum rhobar(x_i)=3.52609944  rel.diff=-7.1e-09 zeros:1
+tau=1.50 poles=[(0.0, 0)]: int Q=17.85744390  2pi*sum rhobar(x_i)=17.85744413  rel.diff=-1.3e-08 zeros:1
+tau=3.00 poles=[(0.0, 0), (1.1, 0)]: int Q=50.60947579  2pi*sum rhobar(x_i)=50.60947549  rel.diff=6.1e-09 zeros:2
+tau=3.00 poles=[(0.0, 0), (1.1, 1)]: int Q=20.63330313  2pi*sum rhobar(x_i)=20.63330323  rel.diff=-4.9e-09 zeros:2
+---- check_cover_rank2.txt
+pair of pants: critical points 3 (expected 2-chi=3), LHS=26.85389627 / 26.85389627, RHS=26.85438243, rel.diff=1.8e-05, tail of group sum 6.7e-04, N_J=3, N_J*=1 (sum <= 6)
+pair of pants, ends on different circles: critical points 3 (expected 2-chi=3), LHS=21.33494518, RHS=21.33541217, rel.diff=2.2e-05, tail of group sum 5.1e-04, N_J=5, N_J*=1 (sum <= 6)
+one-holed torus: critical points 3 (expected 2-chi=3), LHS=26.78979124, RHS=26.78986383, rel.diff=2.7e-06, tail of group sum 2.6e-04, N_J=3, N_J*=1 (sum <= 6)
+one-holed torus, small kappa: critical points 3 (expected 2-chi=3), LHS=27.88864375, RHS=27.88883018, rel.diff=6.7e-06, tail of group sum 4.7e-04, N_J=5, N_J*=1 (sum <= 6)
+PASS
+---- check_cover_reflections.txt
+1 mirror (disc)                            N*=1 |group|=     2 tail=0.0e+00 LHS=5.026548246/5.026548246 P/2pi=5.026548246 rel=-2.4e-15 #x=0 #y=1 2#x+#y=1 | N_J=1 arcs=1 corners=0 N_J+corners/3=1.000 |J|=1.600<= 31.386, 4pi ln2^2 max sqrt(k)=4.83<=P=31.58  t=1.3s
+2 mirrors (double = annulus)               N*=2 |group|=    29 tail=4.3e-11 LHS=11.486634953/11.486634953 P/2pi=11.486634953 rel=-1.5e-11 #x=0 #y=2 2#x+#y=2 | N_J=2 arcs=2 corners=0 N_J+corners/3=2.000 |J|=3.200<= 143.448, 4pi ln2^2 max sqrt(k)=5.43<=P=72.17  t=0.1s
+3 mirrors (double = pants)                 N*=3 |group|=  1387 tail=4.1e-08 LHS=15.363822859/15.363822859 P/2pi=15.363823002 rel=-9.4e-09 #x=0 #y=3 2#x+#y=3 | N_J=3 arcs=3 corners=0 N_J+corners/3=3.000 |J|=4.200<= 287.800, 4pi ln2^2 max sqrt(k)=4.83<=P=96.53  t=3.6s
+3 mirrors, very unequal                    N*=3 |group|=   137 tail=2.1e-09 LHS=7.277017739/7.277017747 P/2pi=7.277017777 rel=-4.1e-09 #x=0 #y=3 2#x+#y=3 | N_J=3 arcs=3 corners=0 N_J+corners/3=3.000 |J|=2.100<= 136.315, 4pi ln2^2 max sqrt(k)=4.83<=P=45.72  t=0.4s
+1 mirror + pairing adjacent (O=annulus)    N*=3 |group|=   908 tail=2.6e-08 LHS=13.539167456/13.539167456 P/2pi=13.539167572 rel=-8.6e-09 #x=1 #y=1 2#x+#y=3 | N_J=3 arcs=3 corners=0 N_J+corners/3=3.000 |J|=3.792<= 253.620, 4pi ln2^2 max sqrt(k)=3.91<=P=85.07  t=2.4s
+1 mirror between paired circles            N*=3 |group|=   880 tail=2.8e-08 LHS=12.377505461/12.377505461 P/2pi=12.377505569 rel=-8.7e-09 #x=1 #y=1 2#x+#y=3 | N_J=3 arcs=3 corners=0 N_J+corners/3=3.000 |J|=3.504<= 231.859, 4pi ln2^2 max sqrt(k)=3.78<=P=77.77  t=2.4s
+1 mirror + handle (O=one-holed torus)      N*=5 |group|=  9976 tail=1.8e-05 LHS=23.382302671/23.382302671 P/2pi=23.382367053 rel=-2.8e-06 #x=2 #y=1 2#x+#y=5 | N_J=5 arcs=5 corners=0 N_J+corners/3=5.000 |J|=6.131<= 730.010, 4pi ln2^2 max sqrt(k)=4.23<=P=146.92  t=30.1s
+2 mirrors + pairing                        N*=4 |group|=  2684 tail=3.6e-06 LHS=17.489516906/17.489516906 P/2pi=17.489531936 rel=-8.6e-07 #x=1 #y=2 2#x+#y=4 | N_J=4 arcs=4 corners=0 N_J+corners/3=4.000 |J|=4.710<= 436.826, 4pi ln2^2 max sqrt(k)=3.79<=P=109.89  t=7.4s
+---- check_equality_case.txt
+tr K = 0   div K = [0, 0, 0]   div E = 0
+R - |K|^2 - 2|E|^2 = 0
+m_ADM (Misner-Sharp mass at infinity) = Q
+H on {r=Q} = 2*P/Q**3   tr_S K = -2*P/Q**3   theta_+ = 0
+theta_+ for r slightly larger/smaller (Q=P=1, r=1.1, 0.9): [0.00906357, 0.0110887]
+equality m^2 = (Q^2+sqrt(Q^4+4J^2))/2 with J=0: verified
+---- check_extreme_KN.txt
+twist potential found: True
+v0 = a*x*(-2*a**2*m + a**2*r*x**2 - a**2*r - 2*m**3 + m**2*r*x**2 - 5*m**2*r + m*r**2*x**2 - 3*m*r**2)/(a**2*x**2 + m**2 + 2*m*r + r**2)
+axis values v(theta=0),v(theta=pi): -2*a*m , 2*a*m   (4J= 4*a*m )
+eq U  : True
+eq v  : True
+eq chi: True
+eq psi: True
+a=0.0 m0=1.0 Q=1.0000 J=0.000: I=0.99999977  sqrt((Q^2+sqrt(Q^4+4J^2))/2)=1.00000000 | sup (|dU0|+|h0|) r(1+r)=2.00 sup|U0-log(r/(1+r))|=0.00 sup|chi-chi+|/sin^2=1.00 sup|psi|/sin^2=0.00 sup|v+|/sin^4=0.00
+a=1.0 m0=1.0 Q=0.0000 J=1.000: I=0.99999986  sqrt((Q^2+sqrt(Q^4+4J^2))/2)=1.00000000 | sup (|dU0|+|h0|) r(1+r)=2.51 sup|U0-log(r/(1+r))|=0.69 sup|chi-chi+|/sin^2=0.00 sup|psi|/sin^2=0.00 sup|v+|/sin^4=2.00
+a=0.6 m0=1.0 Q=0.8000 J=0.600: I=0.99999981  sqrt((Q^2+sqrt(Q^4+4J^2))/2)=1.00000000 | sup (|dU0|+|h0|) r(1+r)=2.21 sup|U0-log(r/(1+r))|=0.31 sup|chi-chi+|/sin^2=0.80 sup|psi|/sin^2=0.48 sup|v+|/sin^4=1.20
+a=0.3 m0=2.0 Q=1.9774 J=0.600: I=1.99999944  sqrt((Q^2+sqrt(Q^4+4J^2))/2)=2.00000000 | sup (|dU0|+|h0|) r(1+r)=3.98 sup|U0-log(r/(1+r))|=0.72 sup|chi-chi+|/sin^2=1.98 sup|psi|/sin^2=0.30 sup|v+|/sin^4=1.20
+a=1.5 m0=1.6 Q=0.5568 J=2.400: I=1.59999975  sqrt((Q^2+sqrt(Q^4+4J^2))/2)=1.60000000 | sup (|dU0|+|h0|) r(1+r)=3.20 sup|U0-log(r/(1+r))|=1.10 sup|chi-chi+|/sin^2=0.56 sup|psi|/sin^2=0.52 sup|v+|/sin^4=4.80
+---- check_fequation.txt
+lhs=-2.05096381591 rhs=-2.05096381591 diff=4.6e-41
+lhs=-1.77063842585 rhs=-1.77063842585 diff=0.0e+00
+lhs=-0.780994652824 rhs=-0.780994652824 diff=1.1e-41
+---- check_force_formula_2.txt
+two punctures at z=+-0.5, general 1: F=1.2495583  m0(total)=0.9365225  b_1=-0.604419  dF/dd=0.302191  formula -b_1/2=0.302209  relative difference 6.0e-05
+largest relative difference 6.0e-05  largest b_j -0.6044  F/m0 1.3343  [46 s]
+RESULT: OK
+---- check_force_formula_3.txt
+three punctures at [-0.6  0.1  0.6] : F=1.9131393  m0(total)=1.7183983  b_1=-0.265971  b_2=-0.702058
+  dF/dz_1=-0.066426  formula (b_1-b_0)/4=-0.066493
+  dF/dz_2=-0.109435  formula (b_2-b_1)/4=-0.109022
+  dF/dz_3=0.175861  formula (b_3-b_2)/4=0.175514
+largest relative difference 3.8e-03  largest b_j -0.2660  F/m0 1.1133  [80 s]
+RESULT: OK
+---- check_gradient.txt
+gamma=4 delta=0.3 M=2.0 S in 10^(1, 2): samples=397915 consistency=9.8e-16 min_res=-9.55
+gamma=4 delta=0.3 M=2.0 S in 10^(2, 3): samples=397940 consistency=9.2e-16 min_res=-10.14
+gamma=4 delta=0.3 M=2.0 S in 10^(3, 4): samples=397991 consistency=8.5e-16 min_res=-9.08
+gamma=4 delta=0.3 M=2.0 S in 10^(4, 5): samples=397915 consistency=8.9e-16 min_res=-9.12
+gamma=8 delta=0.3 M=2.0 S in 10^(1, 2): samples=398985 consistency=8.2e-16 min_res=-12.00
+gamma=8 delta=0.3 M=2.0 S in 10^(2, 3): samples=398962 consistency=8.7e-16 min_res=-14.01
+gamma=8 delta=0.3 M=2.0 S in 10^(3, 4): samples=399007 consistency=8.8e-16 min_res=-12.07
+gamma=8 delta=0.3 M=2.0 S in 10^(4, 5): samples=398974 consistency=8.6e-16 min_res=-13.99
+gamma=6 delta=0.5 M=3.0 S in 10^(1, 2): samples=398616 consistency=9.4e-16 min_res=-9.33
+gamma=6 delta=0.5 M=3.0 S in 10^(2, 3): samples=398659 consistency=9.0e-16 min_res=-10.39
+gamma=6 delta=0.5 M=3.0 S in 10^(3, 4): samples=398540 consistency=9.1e-16 min_res=-9.59
+gamma=6 delta=0.5 M=3.0 S in 10^(4, 5): samples=398557 consistency=9.4e-16 min_res=-11.30
+---- check_handle.txt
+mu0=1.0: m=5.1376921 16 pi m=258.248573 | 2 int|grad U|^2=108.947958  8 pi^2 rhobar(x)=149.300257  sum=258.248215  rel.err=-1.4e-06 (quadrature change 1e-15)
+mu0=1.5: m=2.3922646 16 pi m=120.248336 | 2 int|grad U|^2=42.700855  8 pi^2 rhobar(x)=77.547403  sum=120.248259  rel.err=-6.5e-07 (quadrature change 2e-15)
+mu0=2.0: m=1.2723904 16 pi m=63.957319 | 2 int|grad U|^2=19.647024  8 pi^2 rhobar(x)=44.310272  sum=63.957297  rel.err=-3.4e-07 (quadrature change 2e-15)
+mu0=3.0: m=0.4201554 16 pi m=21.119315 | 2 int|grad U|^2=5.317241  8 pi^2 rhobar(x)=15.802072  sum=21.119313  rel.err=-1.1e-07 (quadrature change 4e-16)
+ALL PASSED
+---- check_identity.txt
+lhs= -1.84760774944742685  rhs= -1.84760774944742685  diff= 2.2959e-41
+lhs= -0.982962935198137447  rhs= -0.982962935198137447  diff= 1.9515e-40
+---- check_interior_critical.txt
+critical point: |Z'|= 1.2587249596571443e-17  rhobar(x)= 0.020288299703261736  Z= (0.8891256059091689+1.4422372800715922e-16j)
+rhobar on circle 6.661338147750939e-16  on axis 2.9020896081546617e-15
+k 8 bulk,2|dU|^2: [34.56370368  4.04678695]  2P: 1.6018999363354556  16 pi m: 40.21238596594935  sum: 40.212390570037535  rel.diff 1.144942800568316e-07
+k 12 bulk,2|dU|^2: [34.56371286  4.04678695]  2P: 1.6018999363354556  16 pi m: 40.21238596594935  sum: 40.21239974965797  rel.diff 3.427727126581459e-07
+---- check_jets.txt
+seed 1: S=0.76428, eq residual -6.2e-61; R1 lhs=-4.11271508523 rhs=-4.11271508523 diff=-4.6e-23; R2 lhs=-0.355857227567 rhs=-0.355857227567 diff=-2.6e-24
+seed 2: S=3.4253, eq residual -6.5e-61; R1 lhs=21.8984856146 rhs=21.8984856146 diff=-5.4e-23; R2 lhs=-0.150373949949 rhs=-0.150373949949 diff=-1.4e-22
+seed 3: S=5.7009, eq residual 0.0; R1 lhs=2.77524764103 rhs=2.77524764103 diff=-5.6e-24; R2 lhs=17.7428677955 rhs=17.7428677955 diff=1.0e-23
+seed 4: S=18.772, eq residual -1.7e-58; R1 lhs=25.4820342332 rhs=25.4820342332 diff=-5.0e-21; R2 lhs=113.297838482 rhs=113.297838482 diff=-4.4e-21
+seed 5: S=0.34019, eq residual -1.9e-62; R1 lhs=13.3264629871 rhs=13.3264629871 diff=-3.9e-22; R2 lhs=-0.450002571906 rhs=-0.450002571906 diff=-1.8e-25
+---- check_mass_handles.txt
+two holes                      m=2.900000 H in [-0.23,0.07] #x=0 #y=2 (N*=2) (A) 16pi m=145.7698991 rhs=145.7698991 rel=-1.8e-11 | (B) E(U')=67.4455832 E(U)+P=67.4455832 rel=-2.4e-11 | I(Psi')=2.683574, m+oint/8pi=2.683574  2.1s
+three holes                    m=3.200000 H in [-0.18,0.25] #x=0 #y=3 (N*=3) (A) 16pi m=160.8495439 rhs=160.8495437 rel=-9.9e-10 | (B) E(U')=78.0620113 E(U)+P=78.0620114 rel=-1.1e-09 | I(Psi')=3.105989, m+oint/8pi=3.105989  0.5s
+hole + adjacent pairing        m=3.792564 H in [-0.06,0.01] #x=1 #y=1 (N*=3) (A) 16pi m=190.6350382 rhs=190.6350491 rel=+5.7e-08 | (B) E(U')=94.4861446 E(U)+P=94.4861447 rel=-1.8e-09 | I(Psi')=3.759484, m+oint/8pi=3.759484  0.8s
+hole between paired spheres    m=3.321102 H in [-0.06,0.15] #x=1 #y=1 (N*=3) (A) 16pi m=166.9368011 rhs=166.9368057 rel=+2.7e-08 | (B) E(U')=84.4457055 E(U)+P=84.4457058 rel=-2.6e-09 | I(Psi')=3.359988, m+oint/8pi=3.359988  0.8s
+hole + genus-1 orbit surface   m=6.458390 H in [-0.01,0.06] #x=2 #y=1 (N*=5) (A) 16pi m=324.6340794 rhs=324.6756484 rel=+1.3e-04 | (B) E(U')=163.1028891 E(U)+P=163.1029870 rel=-6.0e-07 | I(Psi')=6.489658, m+oint/8pi=6.488835  8.5s
+---- check_mass_identity.txt
+no deformation      : 16 pi m=15.079644737  rhs=15.079644732  diff=4.79e-09   (bulk=3.20511, 2E=6.33708, bd=-50.01289, tip=55.55035)
+V=1, f, K           : 16 pi m=15.079644737  rhs=15.079644732  diff=4.82e-09   (bulk=-28.62936, 2E=1.19540, bd=8.67912, tip=33.83448)
+V(r), f, K          : 16 pi m=15.079644737  rhs=15.079644730  diff=7.31e-09   (bulk=6.16943, 2E=1.89236, bd=-28.57969, tip=35.59755)
+V(r), f<0, K        : 16 pi m=20.106192983  rhs=20.106192981  diff=1.62e-09   (bulk=-9.76856, 2E=8.73263, bd=4.84890, tip=16.29323)
+corner at R0=3, K!=0: 16 pi m=15.07964474 rhs=15.07964473 diff=4.8e-09 (corner term=5.06244)
+corner at R0=2, f<0  : 16 pi m=20.10619298 rhs=20.10619297 diff=9.0e-09 (corner term=27.06114)
+---- check_maxprinciple.txt
+coef L1^2 = -2*c*x*(c - 1)*(c*g*x**2 + c*g*x - c*x**2 - 4*c*x - 4*c - g*x**2 - g*x - x**2 - 2*x)/((x + 1)*(c*x + 2*c + x)**3)
+coef L2^2 = -2*c*x*(c - 1)*(c*g*x**2 + c*g*x - c*x**2 - 4*c*x - 4*c - g*x**2 - g*x - x**2 - 2*x)/(c*x + 2*c + x)**3
+coef L1L2 = 0
+limit x->oo of L2^2 coef minus a(1+a)(1-a g): 0
+limit x->oo of x*(L1^2 coef) minus c*a(1-a)(1-a g): 0
+Theta_L -> 0
+---- check_section6_1.txt
+C=6.0 J=5.0 Q=0.0 T=8.0: (6.3) lhs=255.33296520 rhs=255.33296520 | flux lhs=68.66783202 rhs=68.66783202 | 8*slit=13.17922 <= 13.75749: True
+C=6.0 J=5.0 Q=0.0 T=32.0: (6.3) lhs=640.57066449 rhs=640.57066449 | flux lhs=102.93939839 rhs=102.93939839 | 8*slit=5.26748 <= 5.38802: True
+C=6.0 J=5.0 Q=0.0 T=100.0: (6.3) lhs=676.41781747 rhs=676.41781749 | flux lhs=103.80436853 rhs=103.80436852 | 8*slit=1.67351 <= 1.69151: True
+---- check_section6_2.txt
+C=9.0 J=3.0 Q=3.0 T=8.0: (6.3) lhs=244.04758563 rhs=244.04758563 | flux lhs=69.74551607 rhs=69.74551607 | 8*slit=13.87212 <= 14.55186: True
+C=9.0 J=3.0 Q=3.0 T=32.0: (6.3) lhs=790.77983003 rhs=790.77983003 | flux lhs=121.46821821 rhs=121.46821821 | 8*slit=6.09101 <= 6.28845: True
+C=9.0 J=3.0 Q=3.0 T=100.0: (6.3) lhs=865.11385835 rhs=865.11385837 | flux lhs=124.62457966 rhs=124.62457967 | 8*slit=1.88462 <= 1.92322: True
+---- check_slit_limit.txt
+(a) Lemma 7.1, 4000 random arcs: largest quotients left/right side: 0.495 0.438 0.048 0.965
+(b) minimal energy F(R) of maps that are free on a disc of radius R;  pi/4=0.78540, (1/4)*integral of w: 0.78540 R
+J=1.0 Q=0.0
+   R/m0= 1.0000  F/m0=0.43307754  (m0-F)/R=0.56692   Newton steps 6, last step 2e-08
+   R/m0= 0.3000  F/m0=0.78609719  (m0-F)/R=0.71301   Newton steps 8, last step 1e-13
+   R/m0= 0.1000  F/m0=0.92393269  (m0-F)/R=0.76067   Newton steps 8, last step 6e-13
+   R/m0= 0.0300  F/m0=0.97666233  (m0-F)/R=0.77792   Newton steps 9, last step 1e-10
+   R/m0= 0.0100  F/m0=0.99217099  (m0-F)/R=0.78290   Newton steps 9, last step 1e-09
+   R/m0= 0.0010  F/m0=0.99921485  (m0-F)/R=0.78515   Newton steps 9, last step 6e-09
+   R/m0= 0.0001  F/m0=0.99992146  (m0-F)/R=0.78538   Newton steps 9, last step 8e-09
+J=0.6 Q=0.8
+   R/m0= 1.0000  F/m0=0.48538328  (m0-F)/R=0.51462   Newton steps 6, last step 6e-10
+   R/m0= 0.3000  F/m0=0.79429030  (m0-F)/R=0.68570   Newton steps 8, last step 1e-13
+   R/m0= 0.1000  F/m0=0.92501063  (m0-F)/R=0.74989   Newton steps 8, last step 1e-13
+   R/m0= 0.0300  F/m0=0.97676545  (m0-F)/R=0.77449   Newton steps 7, last step 2e-13
+   R/m0= 0.0100  F/m0=0.99218265  (m0-F)/R=0.78173   Newton steps 7, last step 1e-13
+   R/m0= 0.0010  F/m0=0.99921497  (m0-F)/R=0.78503   Newton steps 7, last step 5e-13
+   R/m0= 0.0001  F/m0=0.99992146  (m0-F)/R=0.78537   Newton steps 7, last step 9e-13
+J=0.2 Q=1.0
+   R/m0= 1.0000  F/m0=0.52161068  (m0-F)/R=0.47839   Newton steps 6, last step 3e-10
+   R/m0= 0.3000  F/m0=0.80131245  (m0-F)/R=0.66229   Newton steps 5, last step 3e-09
+   R/m0= 0.1000  F/m0=0.92601184  (m0-F)/R=0.73988   Newton steps 6, last step 4e-14
+   R/m0= 0.0300  F/m0=0.97686433  (m0-F)/R=0.77119   Newton steps 6, last step 2e-12
+   R/m0= 0.0100  F/m0=0.99219394  (m0-F)/R=0.78061   Newton steps 6, last step 7e-12
+   R/m0= 0.0010  F/m0=0.99921508  (m0-F)/R=0.78492   Newton steps 6, last step 2e-11
+   R/m0= 0.0001  F/m0=0.99992146  (m0-F)/R=0.78536   Newton steps 6, last step 2e-11
+J=0.0 Q=1.0
+   R/m0= 1.0000  F/m0=0.52632532  (m0-F)/R=0.47367   Newton steps 6, last step 3e-11
+   R/m0= 0.3000  F/m0=0.80233480  (m0-F)/R=0.65888   Newton steps 6, last step 2e-09
+   R/m0= 0.1000  F/m0=0.92616419  (m0-F)/R=0.73836   Newton steps 4, last step 2e-08
+   R/m0= 0.0300  F/m0=0.97687965  (m0-F)/R=0.77068   Newton steps 4, last step 1e-10
+   R/m0= 0.0100  F/m0=0.99219570  (m0-F)/R=0.78043   Newton steps 4, last step 1e-12
+   R/m0= 0.0010  F/m0=0.99921510  (m0-F)/R=0.78490   Newton steps 3, last step 2e-09
+   R/m0= 0.0001  F/m0=0.99992146  (m0-F)/R=0.78536   Newton steps 3, last step 7e-12
+ALL PASSED
+---- check_subadditivity.txt
+J - J1 - J2 = +cross: 8.165948813764104e-14   = -cross: 2869.3959784042413
+max of m0(total)/(m0(1)+m0(2)): 0.9999999995199114
+---- check_target_geometry_1.txt
+eikonal equation: True
+sectional curvatures in [-3.9998,-1.0000]
+---- check_target_geometry_2.txt
+min e = -3.552713678800501e-15  max(e-min(h,2log+h+1)) = -0.0009987073228758735
+sup e/h^2 (h>0.03) = 1.995584824698328  sup of (|xi| - |x| - h) = -3.2554269593878755e-07
+60-digit check: e>=0 and sup e/h^2 = 1.9992477
+---- check_target_geometry_3.txt
+convexity inequality: samples 300000  min of LHS/(|q'|^2+|q0'|^2) = 0.04421741950768961
+---- check_two_punctures.txt
+MP, equal signs q1=(0, 1.0, 0) q2=(0, 0.6, 0)
+   distance   0.04  F=1.599872  m0(total)=1.600000  sum of the single masses=1.600000
+   distance   0.20  F=1.599974  m0(total)=1.600000  sum of the single masses=1.600000
+   distance   1.00  F=1.599992  m0(total)=1.600000  sum of the single masses=1.600000
+   distance   4.00  F=1.599990  m0(total)=1.600000  sum of the single masses=1.600000
+   distance  20.00  F=1.599972  m0(total)=1.600000  sum of the single masses=1.600000
+opposite charges q1=(0, 1.0, 0) q2=(0, -0.6, 0)
+   distance   0.04  F=0.456191  m0(total)=0.400000  sum of the single masses=1.600000
+   distance   0.20  F=0.637310  m0(total)=0.400000  sum of the single masses=1.600000
+   distance   1.00  F=1.055842  m0(total)=0.400000  sum of the single masses=1.600000
+   distance   4.00  F=1.378125  m0(total)=0.400000  sum of the single masses=1.600000
+   distance  20.00  F=1.544280  m0(total)=0.400000  sum of the single masses=1.600000
+orthogonal charges q1=(0, 1.0, 0) q2=(0, 0, 1.0)
+   distance   0.04  F=1.561670  m0(total)=1.553774  sum of the single masses=2.000000
+   distance   0.20  F=1.584050  m0(total)=1.553774  sum of the single masses=2.000000
+   distance   1.00  F=1.677809  m0(total)=1.553774  sum of the single masses=2.000000
+   distance   4.00  F=1.833919  m0(total)=1.553774  sum of the single masses=2.000000
+   distance  20.00  F=1.954519  m0(total)=1.553774  sum of the single masses=2.000000
+Kerr, parallel spins q1=(1.0, 0, 0) q2=(0.5, 0, 0)
+   distance   0.04  F=1.235743  m0(total)=1.224745  sum of the single masses=1.707107
+   distance   0.20  F=1.272722  m0(total)=1.224745  sum of the single masses=1.707107
+   distance   1.00  F=1.401752  m0(total)=1.224745  sum of the single masses=1.707107
+   distance   4.00  F=1.571102  m0(total)=1.224745  sum of the single masses=1.707107
+   distance  20.00  F=1.676003  m0(total)=1.224745  sum of the single masses=1.707107
+Kerr, opposite spins q1=(1.0, 0, 0) q2=(-0.7, 0, 0)
+   distance   0.04  F=0.597246  m0(total)=0.547723  sum of the single masses=1.836660
+   distance   0.20  F=0.777368  m0(total)=0.547723  sum of the single masses=1.836660
+   distance   1.00  F=1.309364  m0(total)=0.547723  sum of the single masses=1.836660
+   distance   4.00  F=1.663282  m0(total)=0.547723  sum of the single masses=1.836660
+   distance  20.00  F=1.799429  m0(total)=0.547723  sum of the single masses=1.836660
+general 1 q1=(0.4, 0.5, 0.2) q2=(-0.3, 0.3, -0.6)
+   distance   0.04  F=0.960445  m0(total)=0.936523  sum of the single masses=1.529892
+   distance   0.20  F=1.040466  m0(total)=0.936523  sum of the single masses=1.529892
+   distance   1.00  F=1.251403  m0(total)=0.936523  sum of the single masses=1.529892
+   distance   4.00  F=1.422591  m0(total)=0.936523  sum of the single masses=1.529892
+   distance  20.00  F=1.506120  m0(total)=0.936523  sum of the single masses=1.529892
+general 2 q1=(-0.5, 0.3, 0.0) q2=(0.6, -0.2, 0.7)
+   distance   0.04  F=0.840483  m0(total)=0.805137  sum of the single masses=1.699252
+   distance   0.20  F=0.960729  m0(total)=0.805137  sum of the single masses=1.699252
+   distance   1.00  F=1.294861  m0(total)=0.805137  sum of the single masses=1.699252
+   distance   4.00  F=1.549188  m0(total)=0.805137  sum of the single masses=1.699252
+   distance  20.00  F=1.665257  m0(total)=0.805137  sum of the single masses=1.699252
+PASS
+---- check_two_punctures_near.txt
+near MP 1 q1=(0.3, 1.0, 0) q2=(0.2, 0.6, 0)
+   distance   0.04  F=1.632706  m0(total)=1.629169  sum of the single masses=1.710847
+   distance   1.00  F=1.668522  m0(total)=1.629169  sum of the single masses=1.710847
+   distance  20.00  F=1.712977  m0(total)=1.629169  sum of the single masses=1.710847
+near MP 2 q1=(0.3, 1.0, 0) q2=(-0.2, 0.6, 0)
+   distance   0.04  F=1.605958  m0(total)=1.601218  sum of the single masses=1.710847
+   distance   1.00  F=1.662945  m0(total)=1.601218  sum of the single masses=1.710847
+   distance  20.00  F=1.712970  m0(total)=1.601218  sum of the single masses=1.710847
+near MP 3 q1=(0.5, 1.0, 0) q2=(-0.3, 1.0, 0)
+   distance   0.04  F=2.007320  m0(total)=2.002492  sum of the single masses=2.139403
+   distance   1.00  F=2.071738  m0(total)=2.002492  sum of the single masses=2.139403
+   distance  20.00  F=2.138506  m0(total)=2.002492  sum of the single masses=2.139403
+near MP 4 q1=(0.4, 1.0, 0) q2=(0, 1.0, 0.3)
+   distance   0.04  F=2.053356  m0(total)=2.050972  sum of the single masses=2.111885
+   distance   1.00  F=2.075560  m0(total)=2.050972  sum of the single masses=2.111885
+   distance  20.00  F=2.108441  m0(total)=2.050972  sum of the single masses=2.111885
+near MP 5 q1=(0.6, 1.0, 0) q2=(0.3, 0.9, 0.3)
+   distance   0.04  F=2.018594  m0(total)=2.013730  sum of the single masses=2.127230
+   distance   1.00  F=2.057047  m0(total)=2.013730  sum of the single masses=2.127230
+   distance  20.00  F=2.123281  m0(total)=2.013730  sum of the single masses=2.127230
+near MP 6 q1=(0.0, 1.0, 0) q2=(0.4, 0.6, 0)
+   distance   0.04  F=1.625472  m0(total)=1.618964  sum of the single masses=1.786533
+   distance   1.00  F=1.701282  m0(total)=1.618964  sum of the single masses=1.786533
+   distance  20.00  F=1.783673  m0(total)=1.618964  sum of the single masses=1.786533
+PASS
+---- check_two_slits.txt
+Neumann residual 1.1102230246251565e-14
+mid line 0.09999999999999998 gap 1.2
+bulk R term, 2|dU|^2 term, boundary, 2P: [-4.56228456 19.32982255] -75.11681956396144 145.80060174726913   rhobar(y_j) [np.float64(2.1204708166621624), np.float64(1.5727015695374398)]
+16 pi m = 85.45132017764239  RHS = 85.45132017681347  rel.diff -9.70048389907278e-12    without 2P rel.diff -1.7062416524987234
+---- indep_convexity.txt
+points: 240  violations: 0  smallest normalized slack: 0.00206336
+---- indep_cover_count_1_150.txt
+seed 1  surfaces tested: 150  skipped (nearly tangent circles): 9  without length test: 0  violations: 0
+ (p,n): surfaces, max N_J / N*, max number of arcs / 3N*, max length/bound
+   (0, 1) 21 1/1 1/3 0.051
+   (0, 2) 11 2/2 2/6 0.025
+   (0, 3) 16 3/3 3/9 0.015
+   (1, 0) 18 2/2 2/6 0.027
+   (1, 1) 16 3/3 4/9 0.016
+   (1, 2) 14 4/4 5/12 0.011
+   (1, 3) 10 5/5 6/15 0.008
+   (2, 0) 12 4/4 6/12 0.011
+   (2, 1) 9 5/5 7/15 0.009
+   (2, 2) 11 6/6 9/18 0.007
+   (2, 3) 12 7/7 9/21 0.005
+---- indep_cover_handle.txt
+largest conormal derivative on sigma = 1.4e-06
+zeros: interior 2, on sigma 1, 2*int+sig-N*=0  P=169.29920690
+folded/P-1=-4.33e-07
+(b)-1=-4.04e-05
+1-direct/P=2.51e-02 (18 group elements)
+1-direct/P=7.29e-03 (39 group elements)
+1-direct/P=1.75e-03 (102 group elements)
+1-direct/P=7.63e-04 (183 group elements)
+---- indep_cover_reflections.txt
+n=1,p=0 (one slit)   poles 1, zeros: interior 0, on sigma 1, 2*int+sig-N*=0  P=39.47841760  folded/P-1=3.2e-13  direct/P-1=-5.6e-12 (2 elements)  (b)-1=-4.2e-13
+n=2,p=0              poles 24, zeros: interior 0, on sigma 2, 2*int+sig-N*=0  P=80.53928130  folded/P-1=4.5e-13  direct/P-1=-3.5e-07 (13 elements)  (b)-1=-3.5e-09
+n=3,p=0              poles 1338, zeros: interior 0, on sigma 3, 2*int+sig-N*=0  P=108.07947446  folded/P-1=-5.4e-11  direct/P-1=-1.8e-05 (58 elements)  (b)-1=-2.3e-07
+n=1,p=1 annulus      poles 1141, zeros: interior 1, on sigma 1, 2*int+sig-N*=0  P=104.25662742  folded/P-1=-4.5e-11  direct/P-1=-1.6e-05 (55 elements)  (b)-1=-1.5e-07
+---- indep_exact_identity.txt
+Q=0.31 r0=1.94 P=1.00 R=25.3 S(R)=7.3e-05 c=1.011 kappa=0.010: T=0.110 kappa*T=0.001 theta_+=-0.006 H=0.267 gauge residual 4e-17  m-1= -4.9e-13
+Q=0.24 r0=1.57 P=1.32 R=25.9 S(R)=7.4e-04 c=1.065 kappa=0.010: T=7.337 kappa*T=0.073 theta_+=-0.435 H=0.251 gauge residual 1e-16  m-1= -3.1e-14
+Q=0.14 r0=1.68 P=1.39 R=8.4 S(R)=6.8e-05 c=1.045 kappa=0.003: T=0.017 kappa*T=0.000 theta_+=-0.300 H=0.289 gauge residual 1e-16  m-1= -6.8e-14
+Q=0.13 r0=1.66 P=1.30 R=16.0 S(R)=3.8e-04 c=1.096 kappa=0.010: T=0.310 kappa*T=0.003 theta_+=-0.390 H=0.179 gauge residual 8e-17  m-1= 2.3e-13
+Q=0.94 r0=1.05 P=0.48 R=19.0 S(R)=2.2e-04 c=1.045 kappa=0.030: T=1.158 kappa*T=0.035 theta_+=-0.279 H=0.549 gauge residual 8e-17  m-1= 3.6e-13
+Q=0.67 r0=1.41 P=1.20 R=10.0 S(R)=1.1e-04 c=1.006 kappa=0.010: T=0.014 kappa*T=0.000 theta_+=-0.266 H=0.588 gauge residual 1e-16  m-1= 5.6e-13
+Q=0.38 r0=1.68 P=1.12 R=23.7 S(R)=6.7e-05 c=1.066 kappa=0.010: T=0.513 kappa*T=0.005 theta_+=-0.313 H=0.161 gauge residual 8e-17  m-1= -2.7e-13
+Q=0.14 r0=1.58 P=1.44 R=11.7 S(R)=4.7e-04 c=1.031 kappa=0.010: T=0.093 kappa*T=0.001 theta_+=-0.381 H=0.341 gauge residual 1e-16  m-1= -3.8e-14
+Q=0.93 r0=1.25 P=0.50 R=17.9 S(R)=8.4e-04 c=1.044 kappa=0.003: T=1.981 kappa*T=0.006 theta_+=-0.155 H=0.367 gauge residual 1e-16  m-1= 6.9e-15
+Q=0.60 r0=1.55 P=1.37 R=14.5 S(R)=3.3e-05 c=1.019 kappa=0.010: T=0.124 kappa*T=0.001 theta_+=-0.183 H=0.550 gauge residual 2e-16  m-1= 2.2e-15
+Q=0.49 r0=1.74 P=1.97 R=22.0 S(R)=5.2e-04 c=1.082 kappa=0.003: T=3.114 kappa*T=0.009 theta_+=-0.066 H=0.685 gauge residual 2e-16  m-1= 1.6e-14
+Q=0.58 r0=1.68 P=1.46 R=13.6 S(R)=4.2e-05 c=1.002 kappa=0.030: T=0.029 kappa*T=0.001 theta_+=-0.090 H=0.529 gauge residual 1e-16  m-1= 4.3e-14
+Q=0.41 r0=1.44 P=1.47 R=23.9 S(R)=3.5e-05 c=1.076 kappa=0.030: T=0.157 kappa*T=0.005 theta_+=-0.369 H=0.609 gauge residual 1e-16  m-1= -8.5e-14
+Q=0.18 r0=1.96 P=1.19 R=26.0 S(R)=8.3e-04 c=1.052 kappa=0.003: T=1.394 kappa*T=0.004 theta_+=-0.022 H=0.297 gauge residual 7e-17  m-1= -1.6e-13
+Q=0.77 r0=1.63 P=0.72 R=14.1 S(R)=9.1e-05 c=1.025 kappa=0.030: T=0.078 kappa*T=0.002 theta_+=-0.009 H=0.326 gauge residual 7e-17  m-1= -2.9e-13
+Q=0.32 r0=1.71 P=1.17 R=11.3 S(R)=3.4e-04 c=1.027 kappa=0.030: T=0.061 kappa*T=0.002 theta_+=-0.281 H=0.185 gauge residual 7e-17  m-1= -4.9e-13
+Q=0.66 r0=1.35 P=0.93 R=25.0 S(R)=3.9e-04 c=1.089 kappa=0.003: T=4.591 kappa*T=0.014 theta_+=-0.545 H=0.205 gauge residual 2e-16  m-1= 3.6e-14
+Q=0.08 r0=1.76 P=1.34 R=11.7 S(R)=6.6e-04 c=1.051 kappa=0.030: T=0.331 kappa*T=0.010 theta_+=-0.234 H=0.259 gauge residual 6e-17  m-1= 6.1e-14
+Q=0.55 r0=1.76 P=1.24 R=29.4 S(R)=3.4e-05 c=1.006 kappa=0.010: T=0.085 kappa*T=0.001 theta_+=-0.060 H=0.397 gauge residual 7e-17  m-1= 7.4e-13
+Q=0.80 r0=1.49 P=0.60 R=9.3 S(R)=3.0e-04 c=1.096 kappa=0.003: T=0.071 kappa*T=0.000 theta_+=-0.186 H=0.174 gauge residual 6e-17  m-1= -3.9e-13
+Q=0.70 r0=1.60 P=1.54 R=9.8 S(R)=5.0e-04 c=1.045 kappa=0.010: T=0.095 kappa*T=0.001 theta_+=-0.063 H=0.688 gauge residual 1e-16  m-1= 1.8e-15
+Q=0.56 r0=1.42 P=1.46 R=17.0 S(R)=2.2e-04 c=1.096 kappa=0.003: T=2.295 kappa*T=0.007 theta_+=-0.286 H=0.735 gauge residual 1e-16  m-1= 2.2e-13
+Q=0.57 r0=1.80 P=1.26 R=15.5 S(R)=3.5e-05 c=1.018 kappa=0.010: T=0.019 kappa*T=0.000 theta_+=-0.019 H=0.415 gauge residual 7e-17  m-1= -2.0e-15
+Q=0.75 r0=1.52 P=0.82 R=2.3 S(R)=4.0e-01 c=1.037 kappa=0.000: T=1.838 kappa*T=0.000 theta_+=-0.176 H=0.293 gauge residual 1e-16  m-1= 5.2e-14
+Q=0.57 r0=1.50 P=1.16 R=2.7 S(R)=2.4e-01 c=1.016 kappa=0.200: T=0.726 kappa*T=0.145 theta_+=-0.311 H=0.373 gauge residual 1e-16  m-1= 1.0e-13
+Q=0.34 r0=1.70 P=1.16 R=2.4 S(R)=1.1e-01 c=1.046 kappa=0.200: T=0.558 kappa*T=0.112 theta_+=-0.283 H=0.185 gauge residual 8e-17  m-1= -9.8e-14
+Q=0.77 r0=1.38 P=1.19 R=2.0 S(R)=3.5e-01 c=1.021 kappa=0.000: T=0.981 kappa*T=0.000 theta_+=-0.178 H=0.735 gauge residual 2e-16  m-1= 3.8e-15
+Q=0.88 r0=1.33 P=0.62 R=1.8 S(R)=4.0e-01 c=1.026 kappa=0.200: T=1.332 kappa*T=0.266 theta_+=-0.181 H=0.344 gauge residual 1e-16  m-1= 1.7e-14
+Q=0.11 r0=1.61 P=1.70 R=2.5 S(R)=2.2e-01 c=1.068 kappa=0.000: T=0.237 kappa*T=0.000 theta_+=-0.270 H=0.544 gauge residual 1e-16  m-1= 3.0e-14
+Q=0.91 r0=1.35 P=0.99 R=1.8 S(R)=3.0e-01 c=1.068 kappa=0.200: T=0.844 kappa*T=0.169 theta_+=-0.036 H=0.764 gauge residual 3e-16  m-1= 3.1e-14
+Q=0.44 r0=1.69 P=1.43 R=3.1 S(R)=1.5e-01 c=1.028 kappa=0.050: T=0.710 kappa*T=0.035 theta_+=-0.157 H=0.437 gauge residual 1e-16  m-1= -2.2e-14
+31 cases: ALL PASSED
+---- indep_gradient_jets_1_40.txt
+seed 1 gamma 4.0 largest residual of the constraints 7.0e-81
+  S=1e4: 40 jets; normalised deficit >= -15.50 ; min D(w)/S = 0.0211 ; cases D(w)<=0: 0
+  S=1e5: 40 jets; normalised deficit >= -27.84 ; min D(w)/S = 0.0284 ; cases D(w)<=0: 0
+  S=1e6: 40 jets; normalised deficit >= -15.02 ; min D(w)/S = 0.0222 ; cases D(w)<=0: 0
+  S=1e8: 40 jets; normalised deficit >= -20.97 ; min D(w)/S = 0.0209 ; cases D(w)<=0: 0
+  S=1e10: 40 jets; normalised deficit >= -37.03 ; min D(w)/S = 0.0233 ; cases D(w)<=0: 0
+---- indep_lemma63.txt
+delta=0.1 M=10 A0=3.48e+19 theta1=1.70e-03: max yhat/(2A0^{5/6}A^{1/6})= 0.4984 (claim <=1, proof gives <=0.75); A infinite after 7.19e+05, proof bound t_*=1.05e+07
+delta=0.02 M=50 A0=5.44e+23 theta1=3.40e-04: max yhat/(2A0^{5/6}A^{1/6})= 0.4984 (claim <=1, proof gives <=0.75); A infinite after 1.79e+07, proof bound t_*=2.63e+08
+== exit status 0

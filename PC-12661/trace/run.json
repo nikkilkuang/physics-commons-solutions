@@ -1,0 +1,24 @@
+{
+  "problem": "PC-12661",
+  "problem_title": "Kerr–Newman mass–angular momentum–charge bound with a weakly trapped inner boundary",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-12661",
+  "model": "Claude Opus 5.6",
+  "harness": "Claude Code 2.1.357",
+  "effort": "max",
+  "mode": "autonomous, single agent with its own subagents, no human input during the run",
+  "start_utc": "2026-12-23T09:08:56Z",
+  "end_utc": "2026-12-24T09:05:02Z",
+  "wall_clock_h": 23.94,
+  "api_cost_usd": 447,
+  "steps_in_record": {"main_agent": 8880, "main_agent_and_subagents": 12611},
+  "trace": {
+    "file": "session.jsonl",
+    "manifest": "manifest.json",
+    "thread": "main",
+    "events": 77,
+    "t_first_utc": "2026-12-23T12:12:34Z",
+    "t_last_utc": "2026-12-23T13:43:42Z",
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}
