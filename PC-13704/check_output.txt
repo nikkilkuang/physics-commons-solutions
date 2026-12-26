@@ -1,0 +1,375 @@
+PC-13704 checks: 127 jobs, 16 at a time, 3.12.16
+numpy 2.2.6 scipy 1.15.3 sympy 1.14.0 mpmath 1.3.0 python-flint 0.9.0
+ok   quick_1                   5 s   quick_check.py 4 5
+ok   quick_2                   5 s   quick_check.py 2 3.7
+ok   quick_3                   6 s   quick_check.py 3 8
+ok   quick_4                   5 s   quick_check.py 20 4.5
+ok   quick_5                   6 s   quick_check.py 100 6
+ok   quick_6428                5 s   quick_check.py 100 5
+ok   compare_6428              0 s   compare_6428.py
+ok   algebra                   1 s   check_algebra.py
+ok   proof_steps               2 s   check_proof_steps.py
+ok   asymptotic                5 s   check_asymptotic.py
+ok   measure                   0 s   check_measure.py
+ok   combination              16 s   check_combination.py
+ok   finite_boundary           7 s   check_finite_boundary.py
+ok   small_saddles_exact       1 s   check_small_saddles.py exact
+ok   small_saddles_flow        1 s   check_small_saddles.py flow
+ok   small_saddles_thimble     7 s   check_small_saddles.py thimble
+ok   all_sizes_exact           1 s   check_all_sizes.py exact
+ok   all_sizes_bounds         14 s   check_all_sizes.py bounds
+ok   all_sizes_flow            3 s   check_all_sizes.py flow
+ok   all_sizes_short          18 s   check_all_sizes.py short
+ok   all_sizes_finite         32 s   check_all_sizes.py finite
+ok   all_sizes_onepath        30 s   check_all_sizes.py onepath
+ok   all_sizes_smallpath      65 s   check_all_sizes.py smallpath
+ok   canfin_exact              3 s   check_canonical_finite.py exact
+ok   canfin_flow_0            16 s   check_canonical_finite.py flow 0 5
+ok   canfin_flow_1            16 s   check_canonical_finite.py flow 1 5
+ok   canfin_flow_2            17 s   check_canonical_finite.py flow 2 5
+ok   canfin_flow_3            16 s   check_canonical_finite.py flow 3 5
+ok   canfin_flow_4            17 s   check_canonical_finite.py flow 4 5
+ok   canfin_class_1            9 s   check_canonical_finite.py class 3 6 4
+ok   canfin_class_2            6 s   check_canonical_finite.py class 1.4 3.65 6
+ok   canfin_class_3            8 s   check_canonical_finite.py class 10 5 1
+ok   canfin_class_4            7 s   check_canonical_finite.py class 2 4 5
+ok   canfin_fit_1              1 s   check_canonical_finite.py fit 10 5 30
+ok   canfin_fit_2              1 s   check_canonical_finite.py fit 3 6 25
+ok   canfin_fit_3              1 s   check_canonical_finite.py fit 30 4.5 40
+ok   canfin_fit_4              2 s   check_canonical_finite.py fit 100 8 25
+ok   canfin_fit_5              1 s   check_canonical_finite.py fit 1.4 3.65 25
+ok   canfin_fit_6              1 s   check_canonical_finite.py fit 2 3.7 40
+ok   nobd_exact                1 s   check_no_boundary.py exact
+ok   nobd_flow_0              28 s   check_no_boundary.py flow 0 4
+ok   nobd_flow_1              28 s   check_no_boundary.py flow 1 4
+ok   nobd_flow_2              30 s   check_no_boundary.py flow 2 4
+ok   nobd_flow_3              29 s   check_no_boundary.py flow 3 4
+ok   nobd_fit_1                1 s   check_no_boundary.py fit 10 5 30
+ok   nobd_fit_2                2 s   check_no_boundary.py fit 3 6 25
+ok   nobd_fit_3                1 s   check_no_boundary.py fit 30 4.5 40
+ok   nobd_fit_4                2 s   check_no_boundary.py fit 100 8 25
+ok   nobd_fit_5                1 s   check_no_boundary.py fit 1.4 3.65 25
+ok   nobd_fit_6                1 s   check_no_boundary.py fit 2 3.7 40
+ok   nobd_small_1              4 s   check_no_boundary.py small 0.6 5
+ok   nobd_small_2              4 s   check_no_boundary.py small 1.0 8
+ok   nobd_small_3              3 s   check_no_boundary.py small 1.3 3.7
+ok   s3_3                      9 s   check_s3.py 3
+ok   s3_6                      7 s   check_s3.py 6
+ok   s3_12                     7 s   check_s3.py 12
+ok   small_spheres_1          31 s   check_small_spheres.py 0.3333333333333333 5 3
+ok   small_spheres_2          25 s   check_small_spheres.py 0.6 6 1
+ok   small_spheres_3          32 s   check_small_spheres.py 1 4 2
+ok   small_spheres_4          34 s   check_small_spheres.py 1.2 3 2
+ok   small_spheres_5          36 s   check_small_spheres.py 2 3 2
+ok   half_loop                25 s   check_half_loop.py
+ok   ode_1_0                  37 s   referee_ode.py 10 2 0.4 360 80 0
+ok   ode_1_1                  38 s   referee_ode.py 10 2 0.4 360 80 1
+ok   ode_2_0                  32 s   referee_ode.py 10 5 0.04 360 80 0
+ok   ode_2_1                  32 s   referee_ode.py 10 5 0.04 360 80 1
+ok   ode_3_0                  30 s   referee_ode.py 3 9 0.13 360 80 0
+ok   ode_3_1                  31 s   referee_ode.py 3 9 0.13 360 80 1
+ok   ode_4_0                  21 s   referee_ode.py 3 4.5 0.4 360 80 0
+ok   ode_4_1                  22 s   referee_ode.py 3 4.5 0.4 360 80 1
+ok   ode_5_0                  17 s   referee_ode.py 3 2 0.5 360 80 0
+ok   ode_5_1                  17 s   referee_ode.py 3 2 0.5 360 80 1
+ok   ode_turn_1               33 s   referee_ode.py 10 2 0.4 360 80 0 turn
+ok   ode_turn_2               19 s   referee_ode.py 3 4.5 0.4 360 80 0 turn
+ok   ode_turn_3               28 s   referee_ode.py 3 9 0.13 360 80 0 turn
+ok   ode_turn_4               16 s   referee_ode.py 1 5 0.4 360 80 0 turn
+ok   ode_turn_5               13 s   referee_ode.py 0.5 3 1 360 80 0 turn
+ok   ode_turn_6               21 s   referee_ode.py 1.2 9 0.2 360 80 0 turn
+ok   ode_loop_1               27 s   referee_ode.py 1 5 0.4 360 80 0 loop
+ok   ode_loop_2               25 s   referee_ode.py 0.8 4 0.6 360 80 0 loop
+ok   ode_real_half_1           8 s   referee_ode.py 1 5 0.4 360 80 1 half
+ok   ode_real_half_2           7 s   referee_ode.py 0.5 3 1 360 80 1 half
+ok   ode_real_half_3           7 s   referee_ode.py 0.3333333333333333 5 3 360 80 1 half
+ok   ode_real_half_4          10 s   referee_ode.py 1.2 9 0.2 360 80 1 half
+ok   ode_real_turn_1          13 s   referee_ode.py 0.5 3 1 360 80 1 turn
+ok   ode_real_turn_2          18 s   referee_ode.py 3 4.5 0.4 360 80 1 turn
+ok   ode_real_turn_3          21 s   referee_ode.py 1.2 9 0.2 360 80 1 turn
+ok   ode_real_loop_1          27 s   referee_ode.py 1 5 0.4 360 80 1 loop
+ok   ode_real_loop_2          24 s   referee_ode.py 0.8 4 0.6 360 80 1 loop
+ok   continuation_1           43 s   verify_continuation.py 3 4.5 0.4 8 400
+ok   continuation_minus_1     44 s   verify_continuation.py 3 4.5 0.4 8 400 minus
+ok   continuation_2           47 s   verify_continuation.py 3 9 0.13 8 400
+ok   continuation_minus_2     48 s   verify_continuation.py 3 9 0.13 8 400 minus
+ok   continuation_3           46 s   verify_continuation.py 10 5 0.04 8 400
+ok   continuation_minus_3     51 s   verify_continuation.py 10 5 0.04 8 400 minus
+ok   continuation_4           42 s   verify_continuation.py 10 2 0.4 8 400
+ok   continuation_minus_4     43 s   verify_continuation.py 10 2 0.4 8 400 minus
+ok   decomposition_1           2 s   verify_decomposition.py 3 4.5 0.4
+ok   decomposition_2           2 s   verify_decomposition.py 3 9 0.13
+ok   decomposition_3           2 s   verify_decomposition.py 10 5 0.3
+ok   decomposition_4           2 s   verify_decomposition.py 10 2 0.4
+ok   decomposition_5           3 s   verify_decomposition.py 30 4.5 0.2
+ok   decomposition_6           3 s   verify_decomposition.py 30 9 0.2
+ok   decomposition_7           6 s   verify_decomposition.py 100 5 0.5
+ok   scan_0                   10 s   scan_ds.py 0 5
+ok   scan_edge_0               4 s   scan_ds.py 0 5 edge
+ok   scan_1                   10 s   scan_ds.py 1 5
+ok   scan_edge_1               4 s   scan_ds.py 1 5 edge
+ok   scan_2                   10 s   scan_ds.py 2 5
+ok   scan_edge_2               3 s   scan_ds.py 2 5 edge
+ok   scan_3                   10 s   scan_ds.py 3 5
+ok   scan_edge_3               4 s   scan_ds.py 3 5 edge
+ok   scan_4                   11 s   scan_ds.py 4 5
+ok   scan_edge_4               4 s   scan_ds.py 4 5 edge
+ok   fit_1                     2 s   referee_fit.py 10 5 30
+ok   fit_2                     3 s   referee_fit.py 3 6 25
+ok   fit_3                     3 s   referee_fit.py 30 4.5 40
+ok   fit_4                     3 s   referee_fit.py 100 8 25
+ok   ads_side                 23 s   check_ads_side.py
+ok   wall_1                    9 s   chamber_wall.py 3 5 10 30
+ok   wall_2                    3 s   chamber_wall.py 100 1000 10000
+ok   limit_b1.5                1 s   verify_limit.py 1.5 2 2 3 4 5 6 8
+ok   limit_b3.0                1 s   verify_limit.py 3.0 2 2 3 4 5 6 8
+ok   limit_b3.6276             0 s   verify_limit.py 3.6276 2 2 3 4 5 6 8
+ok   limit_b4.0                1 s   verify_limit.py 4.0 2 2 3 4 5 6 8
+ok   limit_b6.0                1 s   verify_limit.py 6.0 2 2 3 4 5 6 8
+ok   limit_b10.0               1 s   verify_limit.py 10.0 2 2 3 4 5 6 8
+jobs: 127 of 127 exited 0; wall clock 126 s
+
+=== check_results.py: tests of the numbers in the result files
+PASS continuation of C_L,C_R, step test, both measures   n=16 (expected 16), max 1.5e-86 < 1e-60
+PASS continuation, class test   n=16 (expected 16), max 7.0e-97 < 1e-60
+PASS Z_C = sum n J at finite boundary   n=14 (expected 14), max 6.7e-40 < 1e-30
+PASS large-boundary limit at |u|=1e8, unit measure   n=12 (expected 12), max 2.0e-04 < 3e-04
+PASS large-boundary limit at |u|=1e8, exact measure   n=12 (expected 12), max 1.7e-10 < 1e-09
+PASS rates of C_L: |u|^{-1/2} (unit), |u|^{-3/2} (exact)   1.5:-0.497,-1.495 3.0:-0.502,-1.503 3.6276:-0.498,-1.495 4.0:-0.502,-1.504 6.0:-0.501,-1.499 10.0:-0.500,-1.503
+PASS Theorem 1(b): path l->-iL, step test, both measures   n=16 (expected 16), max 1.5e-86 < 1e-60
+PASS Theorem 1(b): Z(l->iL)-Z(l->-iL) = closed contour around n=0 (contours moved, both measures, C_L and C_R)   n=16 (expected 16), max 4.2e-97 < 1e-60
+PASS Theorem 1(b) from the ODE, no contour moved, both measures   n=20 (expected 20), max 6.4e-59 < 1e-50
+PASS    the two halves are mirror images in AdS   n=20 (expected 20), max 3.2e-107 < 1e-50
+PASS Theorem 1(c): a full turn of Lambda adds the closed contour, C_L and C_R, no contour moved   n=6 (expected 6), max 1.3e-41 < 1e-40
+PASS Theorem 1(c): once around Lambda=0 alone (|u|<4/3), minus the closed contour around n_p, C_L and C_R, no contour moved   n=6 (expected 6), max 8.6e-61 < 1e-55
+PASS Theorem 1(c): once around Lambda=4/R2^2 alone, both closed contours, C_L and C_R, no contour moved   n=4 (expected 4), max 5.7e-63 < 1e-55
+PASS Theorem 1(b) for every size, (1e): real cycle, contours moved, Gaussian measure and that of arXiv:2112.00919, |u|=0.6, 1, 1.2, 2   n=8 (expected 8), max 4.8e-37 < 1e-35
+PASS the same at R2=1/sqrt(Lambda), |u|=1/3   n=2 (expected 2), max 3.6e-10 < 1e-08
+PASS the same with measure 1: minus the contour around n_p for |u|<4/3, the contour around n=0 for |u|=2   max 5.5e-15
+PASS Theorem 1(b) for every size from the ODE, no contour moved: real cycle, half a turn, |u|=1, 0.5, 1/3, 1.2   n=4 (expected 4), max 1.7e-54 < 1e-50
+PASS the same: a full turn adds the closed contour around n=0, |u|=0.5, 3, 1.2   n=3 (expected 3), max 1.3e-57 < 1e-55
+PASS the same with the fixed half loops of the proof, for spherical, flat and hyperbolic horizons   SUMMARY half loops: 8 of 8 cases (k=1,0,-1, |u|<4/3, two measures); loops in AdS 4.1e-22, difference against the closed contour around n=0 1.5e-21, sign of the root 6.7e-31
+PASS the same: once around Lambda=4/R2^2 alone, no change of the real cycle (but of C_L alone)   2.7e-63 9.5e-63
+PASS Theorem 1(b) with three measures: discontinuity = closed contour with the same measure   n=45 (expected 45), max 9.7e-20 < 1e-18
+PASS Theorem 1(b): the discontinuity is Z+conj(Z) for the measures 1 and FV, Z-conj(Z) for the Gaussian one
+PASS closed contour with the measures of the two papers: different functions   0.340 -1.112 -3.930 -1.601 -1.787
+PASS S^3: the rule gives 3 Ai with the power of -Lambda and (sqrt3 Bi-3 Ai)/2 without
+PASS Theorem 1(c): Psi_NB regular and Psi_p ~ e^{S_dS} for u->0-   ratio to the asymptotic form 2.2989 1.2556 1.0602 1.0149
+PASS Gaussian measure: the constant depends neither on n nor on Lambda   n=2 (expected 2), max 4.2e-14 < 1e-10
+PASS quick_check.py: main result   n=5 (expected 5), max 1.4e-10 < 1e-08
+PASS quick_check.py: continuation and change of contour   n=50 (expected 50), max 2.9e-09 < 1e-06
+PASS quick_check.py: coefficient table   n=5 (expected 5), max 3.3e-09 < 1e-05
+PASS quick_check.py: main result at R2=1/sqrt(Lambda) with the measure of arXiv:2112.00919
+PASS quick_check.py: rows of the table
+PASS quick_check.py: 2 Im Z_AdS after continuation = closed contour; Z_AdS real for Lambda<0
+PASS S^3: difference of the two continuations = 3i Ai(X)   n=9 (expected 9), max 2.3e-49 < 1e-40
+PASS S^3: continuation overlap   n=18 (expected 18), max 5.2e-55 < 1e-50
+PASS S^3: continued value vs (1/2)e^{-+i pi/6}(3Ai +- iBi), relative   n=18 (expected 18), max 1.1e-56 < 1e-50
+PASS S^3: continued value differs from sqrt3 Ai everywhere   min relative difference 0.49
+PASS scan: 45 points; b>=3.7 always N+ (1,1), N- (0,1), Nbar+ (0,0), Nbar- (1,0), 5 (1,1), none on a Stokes line   25 Nariai points; 3 other points flagged STOKES
+PASS scan: N+ enters C_R and C_L with the SAME sign
+PASS scan near the edges (|u|=1.36..5, b=3.63..20): 20 points, same pattern, none on a Stokes line   20 points
+PASS Theorem 3(c): exact algebra, resultant, Sturm counts   SUMMARY exact: 28 of 28 checks passed
+PASS fifth saddle: heavier than N_+ only for |u|<1.64 and b<1.11 b_c, positive weight only for |u|<1.78 and b<1.18 b_c   [1.5363, 1.6367, 1.778, 1.0607, 1.1014, 1.1775] [1.633, 1.1, 1.764, 1.17]
+PASS Theorem 3(c) on a grid; control below the wall   grid of 24000 points, 0.02<=e<sqrt3/2, b_c<=b<=126: statemen
+PASS chamber wall constant -> 2/9   3:0.11714089 5:0.19562254 10:0.22225353 30:0.22566114 100:0.22380199 1000:0.222424 10000:0.22224379
+PASS chamber wall: pattern changes for |u|<=100   5 walls
+PASS ODE continuation (no contour moved) = classes of Theorem 1   n=20 (expected 20), max 1.9e-59 < 1e-50
+PASS ODE continuation: two step sizes   n=20 (expected 20), max 4.2e-49 < 1e-40
+PASS ODE continuation excludes the other class   min 3.6e-04
+PASS fit without flows: C_L = N+ + N-, C_R = N+ +- Nbar-, all others 0
+PASS fit, AdS side: large black hole has coefficient -1 in both contours
+PASS proof steps: residuals 0
+PASS lattice measure factor constant   n=15
+PASS AdS side: large black hole (largest positive r_+) has coefficient +-(1,1) in (C_R,C_L)   6 parameter pairs
+PASS Theorem 4(c): identities of the proof; the energy form solves the Wheeler-DeWitt equation, a sharp cut does not   residuals 2e-26 / 5e-03
+PASS Theorem 4(c): coefficients of all five saddles by gradient flow, 70 points up to the edges of the region
+PASS Theorem 4(c): energy form, original arc = contour over N_+, both measures   n=8 (expected 8), max 5.0e-87 < 1e-80
+PASS Theorem 4(c): lapse form continued in 12 steps, both measures   n=8 (expected 8), max 2.2e-81 < 1e-75
+PASS Theorem 4(c): lapse form in AdS is i times a positive number
+PASS Theorem 4(c) without flows: 24 values of K fitted to the asymptotic series, six points, both forms   largest deviation 1.6e-10
+PASS Theorem 4(d): the integral of arXiv:2112.00919 is (1), its dominant saddles are N_+ and the time reverse; inequalities of the proof; Theorem 2 for the difference
+PASS |u|<4/3: the difference of the two paths is minus the closed contour around n_p, not the one around n=0
+PASS Theorem 3(c), closed contour around n=0, by gradient flow: N_+ and its time reverse 1, all others 0 (70 points; 23 more below |u|=4/3); in AdS small black hole 1, large one 0 (15 points)
+PASS Theorem 3(c), closed contour around n=0, without flows: 24 values of K fitted to the asymptotic series, six points   largest deviation 7.4e-10
+PASS Theorem 3(d): identities of the proof for small spheres (exact)
+PASS Theorem 3(d): N_+ and its conjugate have coefficient 1 and the three real saddles 0, |u|<4/3, b>b_1   t 1 and the three real saddles 0 at 180 of 180 points; smallest |Im kappa F|/K at N_+: 3.8e-06, smallest Re kappa F/K: 0.0037, largest |zeta_+|: 0.577
+PASS Theorem 3(d) without asymptotics: closed contour = N_+ plus its mirror image, although another saddle is larger   max 3.5e-09, 14th 1.5e-16
+PASS Theorem 3(e), (f), (g): identities of the proofs (exact)
+PASS Theorem 3(e): positions of zeta_+, zeta_- and the bounds on the argument at random points, |u|>4/3   SUMMARY all sizes bounds: all six inequalities hold at 60000 of 60000 points
+PASS Theorem 3(e): coefficients for |u|>4/3 and every b, also below the line (3)   SUMMARY all sizes flow: N_+ has coefficient 1, N_- and the fifth saddle 0 at 180 of 180 points (70 of them below
+PASS Theorem 3(f): ends of the ascent curves of N_+ and N_- below and above b_*; one b_* for each |u|; (3)   ['0.0580', '0.2804', '0.5727', '0.6899', '0.8349', '0.9101', '0.9554', '0.9952']
+PASS Theorem 3(f) at finite K, explicit paths: C_L and C_R = the stated sums over descent curves   Theorem 3(f) at 14 of 14 points, 8 of them with b<b_*; relative difference at most 2.1e-27, for the next best of the 243 combinations at least 2.7e-04
+PASS Theorem 3(e), b<b_1: Stokes line; with the phase of kappa turned the closed contour = curves of M and X   +-0.05, +-0.3, 8 cases: closed contour = descent curve of M plus or minus that of X to 1.1e-16; without X off by 9.8e-04
+PASS Theorem 3(g): the black hole in Psi_NB never outweighs Nariai; Y always does   SUMMARY weights: Re kappa F/(pi K)-1/3 is negative for the black hole in Psi_NB at 27021 points with N_+ (largest -4.0e-12) and 12979 points with M (largest -3.0e-03), positive for the saddle Y with r
+PASS Theorem 3(g) at finite K, explicit paths: C_L and C_R for R2<2L/sqrt3   res, one path: as in Theorem 3(g) at 10 of 10 points; relative difference at most 2.8e-28, for the next best of the 3125 combinations at least 5.1e-04
+PASS Theorem 3(f) at the points of the scan with b<b_c: C_L {N-}, C_R {N+, Nbar+, Nbar-} below b_*, pattern of (c) above   20 points
+PASS Theorem 3(e): short circles, R2<L: the smaller static black hole, arcs Im F=0 as in the proof    saddle with nu>0, those of its neighbours at n=0 and at the last saddle, at 140 of 140 points; smallest E(M)-E(end) 4.2e-04, smallest E(neighbour)-E(M) 9.4e-07
+PASS Theorem 3(e) without asymptotics, |u|>4/3, b<b_c: closed contour = N_+ and its mirror image   max 2.8e-15
+PASS Theorem 3(e), short circles: closed contour / leading term of M -> 1 like 1/K   ['9.13e-04', '7.42e-04', '1.55e-03', '3.29e-04', '5.15e-05', '2.37e-05']
+--- algebra/asymptotic outputs (inspect by eye):
+b0 agrees with DHL eq. for b0 : 0
+S_ND equals DHL lapse action   : 0
+dimensionless form             : 0
+SAdS horizon data solve ds/dn=0: 0
+degree of saddle equation in n : 5 (expected 5)
+on-shell iS*G/R2^2 = pi x^2 + beta*sqrt(phi): 0
+  AdS  C_a = pi P (Bi - i Ai): 3.65e-31  C_b = pi P (Bi + i Ai): 3.65e-31
+  dS (arg k: 0->-pi)  C_b = -2 pi i M Ai * (-1): (1.0 + 2.44470296128e-31j)   C_a/(pi M (Bi + i Ai)): (1.0 + 2.65631766497e-31j)
+  dS (arg k: 0->+pi)  C_a/(-2 pi i M Ai): (1.0 - 2.44470296128e-31j)   C_b/(pi M (Bi - i Ai)): (1.0 - 2.65631766497e-31j)
+  symmetric cycle / [ (pi/2) M (Bi + 3 i Ai) ]: (1.0 + 2.482396927e-31j)
+K=7.0 b=3.20000000000000017763568394003 zeta=0.989561
+  AdS  C_a = pi P (Bi - i Ai): 1.21e-31  C_b = pi P (Bi + i Ai): 1.21e-31
+  dS (arg k: 0->-pi)  C_b = -2 pi i M Ai * (-1): (1.0 + 0.0j)   C_a/(pi M (Bi + i Ai)): (1.0 + 1.96048546598e-31j)
+  dS (arg k: 0->+pi)  C_a/(-2 pi i M Ai): (1.0 + 0.0j)   C_b/(pi M (Bi - i Ai)): (1.0 - 1.96048546598e-31j)
+  symmetric cycle / [ (pi/2) M (Bi + 3 i Ai) ]: (1.0 + 1.8897892271e-31j)
+K=5.0 b=9.0 zeta=-4.62827
+  AdS  C_a = pi P (Bi - i Ai): 6.53e-31  C_b = pi P (Bi + i Ai): 6.53e-31
+  dS (arg k: 0->-pi)  C_b = -2 pi i M Ai * (-1): (1.0 + 1.24188832311e-30j)   C_a/(pi M (Bi + i Ai)): (1.0 + 9.9311209602e-31j)
+  dS (arg k: 0->+pi)  C_a/(-2 pi i M Ai): (1.0 - 1.24188832311e-30j)   C_b/(pi M (Bi - i Ai)): (1.0 - 9.9311209602e-31j)
+  symmetric cycle / [ (pi/2) M (Bi + 3 i Ai) ]: (1.0 + 1.29330004938e-30j)
+PASS quick_check.py at |u|=100, b=5: main result   n=1 (expected 1), max 1.8e-11 < 1e-08
+PASS quick_check.py at |u|=100, b=5: coefficient table   n=1 (expected 1), max 6.8e-12 < 1e-05
+PASS quick_check.py at |u|=100, b=5: rows of the table
+PASS compare_6428.py: the five saddles lie in the certified balls of #6428; the difference of its two branches contains only N+ and Nbar+; the two weights of Section 4 at |u|=3, b=5
+RESULT: ALL PASS
+
+=== results/quick_1.txt
+final S1 x S2 with |u|=(R2/L)^2=4, b=R1/R2=5. Saddles: horizon radius, and growth rate of log|Psi| with K=L^2/(G hbar):
+   N+     r_+/L = (0.4297388 + 0.3729997j)   0.746922
+   N-     r_+/L = (-0.4672797 + 0.3500672j)  0.796028
+   Nbar-  r_+/L = (-0.4672797 - 0.3500672j)  0.796028
+   Nbar+  r_+/L = (0.4297388 - 0.3729997j)   0.746922
+   fifth  r_+/L = (11.47372 + 0.0j)          -132.864
+every size: R2=1/sqrt(Lambda) (|u|=1/3), b=5, K=3, measure of arXiv:2112.00919 on both sides: 2 Im Z_AdS = -55.5326490524; closed contour around n=0: -55.5326490609; relative difference 1.5e-10   (Im/Re of Z_AdS in AdS: 2.9e-08)
+step 1: canonical    from AdS to dS in 40 steps, largest relative mismatch of neighbouring contours 9.1e-16
+step 1: DHL, left    from AdS to dS in 40 steps, largest relative mismatch of neighbouring contours 3.7e-13
+step 1: DHL, right   from AdS to dS in 40 steps, largest relative mismatch of neighbouring contours 1.4e-15
+main result at K=0.157: Z(l->iL)-Z(l->-iL) = -0.318975580114 (left half), -0.318975580114 (right half); 2 Im Z_AdS = -0.318975580114; closed contour around n=0: -0.318975580114; relative difference 1.2e-12
+   (in AdS the mirror image of each half gives the other half: 1.0e-15; Im/Re of Z_AdS in AdS: 4.8e-16)
+step 2: canonical    contour over the saddles against the original one: relative difference 1.4e-15
+step 2: DHL, left    contour over the saddles against the original one: relative difference 2.9e-16
+step 2: DHL, right   contour over the saddles against the original one: relative difference 1.2e-15
+step 2: energy form  contour over the saddles against the original one: relative difference 6.0e-14
+step 2: no-boundary  contour over the saddles against the original one: relative difference 1.2e-12
+step 2: bent         contour over the saddles against the original one: relative difference 1.8e-12
+step 2: trace T      contour over the saddles against the definition: relative difference 3.6e-15
+step 3: coefficients |c_s| from 24 values of K between 34.8 and 69.6
+   contour                                   N+        N-     Nbar-     Nbar+
+   no-boundary (arXiv:2112.00919)       1.00000   0.00000   0.00000   1.00000
+   DHL, l->iL minus l->-iL              1.00000   0.00000   0.00000   1.00000
+   canonical, l->iL minus l->-iL        1.00000   0.00000   0.00000   1.00000
+   DHL, l->iL plus l->-iL               1.00000   1.00000   1.00000   1.00000
+   trace T, every path                  1.00000   0.00000   0.00000   1.00000
+   one path, l->iL:
+   canonical, lapse form                1.00000   0.00000   0.00000   0.00000
+   canonical, energy form               1.00000   0.00000   0.00000   1.00000
+   DHL, left half                       1.00000   1.00000   0.00000   0.00000
+   DHL, right half                      1.00000   0.00000   1.00000   0.00000
+   DHL, real cycle                      1.00000   0.50000   0.50000   0.00000
+   control: contour back to n=0, real   0.50000   0.00000   0.00000   0.50000
+SUMMARY quick_check |u|=4 b=5: largest deviation from the table of the text 1.9e-13  [5s]
+
+=== results/quick_6428.txt
+final S1 x S2 with |u|=(R2/L)^2=100, b=R1/R2=5. Saddles: horizon radius, and growth rate of log|Psi| with K=L^2/(G hbar):
+   N+     r_+/L = (0.3993547 + 0.4168302j)   0.683191
+   N-     r_+/L = (-0.3997155 + 0.4167283j)  0.68359
+   Nbar-  r_+/L = (-0.3997155 - 0.4167283j)  0.68359
+   Nbar+  r_+/L = (0.3993547 - 0.4168302j)   0.683191
+   fifth  r_+/L = (1424.83 + 0.0j)           -2.12595e+6
+every size: R2=1/sqrt(Lambda) (|u|=1/3), b=5, K=3, measure of arXiv:2112.00919 on both sides: 2 Im Z_AdS = -55.5326490524; closed contour around n=0: -55.5326490609; relative difference 1.5e-10   (Im/Re of Z_AdS in AdS: 2.9e-08)
+step 1: canonical    from AdS to dS in 40 steps, largest relative mismatch of neighbouring contours 3.4e-16
+step 1: DHL, left    from AdS to dS in 40 steps, largest relative mismatch of neighbouring contours 1.2e-15
+step 1: DHL, right   from AdS to dS in 40 steps, largest relative mismatch of neighbouring contours 6.0e-16
+main result at K=1.15e-05: Z(l->iL)-Z(l->-iL) = -0.0260835011506 (left half), -0.0260835011506 (right half); 2 Im Z_AdS = -0.0260835011506; closed contour around n=0: -0.0260835011502; relative difference 1.8e-11
+   (in AdS the mirror image of each half gives the other half: 3.8e-19; Im/Re of Z_AdS in AdS: 3.8e-19)
+step 2: canonical    contour over the saddles against the original one: relative difference 8.6e-17
+step 2: DHL, left    contour over the saddles against the original one: relative difference 3.1e-15
+step 2: DHL, right   contour over the saddles against the original one: relative difference 3.1e-15
+step 2: energy form  contour over the saddles against the original one: relative difference 1.8e-16
+step 2: no-boundary  contour over the saddles against the original one: relative difference 1.8e-11
+step 2: bent         contour over the saddles against the original one: relative difference 9.0e-12
+step 2: trace T      contour over the saddles against the definition: relative difference 1.1e-16
+step 3: coefficients |c_s| from 24 values of K between 38.1 and 76.1
+   contour                                   N+        N-     Nbar-     Nbar+
+   no-boundary (arXiv:2112.00919)       1.00000   0.00000   0.00000   1.00000
+   DHL, l->iL minus l->-iL              1.00000   0.00000   0.00000   1.00000
+   canonical, l->iL minus l->-iL        1.00000   0.00000   0.00000   1.00000
+   DHL, l->iL plus l->-iL               1.00000   1.00000   1.00000   1.00000
+   trace T, every path                  1.00000   0.00000   0.00000   1.00000
+   one path, l->iL:
+   canonical, lapse form                1.00000   0.00000   0.00000   0.00000
+   canonical, energy form               1.00000   0.00000   0.00000   1.00000
+   DHL, left half                       1.00000   1.00000   0.00000   0.00000
+   DHL, right half                      1.00000   0.00000   1.00000   0.00000
+   DHL, real cycle                      1.00000   0.50000   0.50000   0.00000
+   control: contour back to n=0, real   0.50000   0.00000   0.00000   0.50000
+SUMMARY quick_check |u|=100 b=5: largest deviation from the table of the text 6.8e-12  [5s]
+
+=== results/compare_6428.txt
+saddle  ours   M = 500 n (ours)                          kappa F (ours)                                inside the balls of #6428
+S0      N-     (52.274595663337 - 2.1023578823587j)      (0.68359048676228 - 4974.616558879j)          yes
+S1      N+     (48.231504590006 - 2.1011312454209j)      (0.6831906947428 - 4975.2575431188j)          yes
+S2      fifth  (0.0 - 4.1593923587998j)                  (-2125952.0892842 + 0.0j)                     yes
+S3      Nbar+  = -conj of S1 in M, conj in f: difference 0.0
+S4      Nbar-  = -conj of S0 in M, conj in f: difference 0.0
+at this point Re kappa F: N- 0.6835904868 > N+ 0.6831906947 (N- heavier, as stated in #6428 and in Section 4)
+#6428 Gamma^+(s=-1) - Gamma^+(s=+1) = (0, -1, 0, 1, 0) on (J_S0..J_S4): only S1 = N+ and S3 = Nbar+, as in Theorem 1(b) and Theorem 3(c) (C_0: N+, Nbar+)
+#6428 Gamma^-(s=-1) - Gamma^-(s=+1) = (0, -1, 0, 1, 0) on (J_S0..J_S4): only S1 = N+ and S3 = Nbar+, as in Theorem 1(b) and Theorem 3(c) (C_0: N+, Nbar+)
+Section 4 of the write-up, |u|=3, b=5: Re kappa F/K = 0.838805 at N-, 0.764552 at N+ (quoted there as 0.839 and 0.765)
+SUMMARY compare_6428: PASS
+
+=== results/finite_boundary.txt
+PASS temperature: 4 pi r_+ sqrt f(R2)/(1-3 zeta^2)=R1=2 pi R2/p
+PASS q^2=1-e^2+e^3(zeta-zeta^3) <=> (2a)
+PASS (1) in these variables
+PASS every zero of dF/dn solves (2a) (degree in n: 5)
+PASS critical value = zeta^2+(1-3zeta^2)/(p^2 e^3 zeta), i.e. (4a)
+  five critical values of kappa F/K from (1) and from (2a),(4a), 40 random (|u|,b): relative difference 6.7e-10
+PASS imaginary axis: Im = -4 p^2 e^3 eta^3(1+eta^2)
+PASS (2a) at zeta=0 is 1
+PASS 1-e^2-2e^3/(3 sqrt3)=0 at e=sqrt3/2
+PASS min of x-x^3 for x<0 is -2/(3 sqrt3)
+PASS |zeta|=1: Im(zeta^-2 (2a)) = 8 sin(2 cos-Q cos2phi)
+PASS |zeta|=1: Re = 4[p^2(1-e^2)+2 Q sin sin2phi+cos^2-4 sin^2]
+PASS second quadrant: 4(1-k^2)(1+2k^2/(1-2k^2))-k^2=4(1-k^2)/(1-2k^2)-k^2
+PASS Q<=3(sqrt3/2)^3<2
+PASS Re q, Im q
+PASS zeta-zeta^3
+PASS (4b): real part with w=Re q-p e^3 x y
+PASS imaginary part
+PASS p^2*(4b) at zeta_- = (3m-1)V/(4m^2W^2)
+PASS p^2 w^2=Y
+PASS 3Q^2-(3-Y)^3=G/(64 m^3 W^6)
+PASS resultant of G and V (degree 39 after removing (3m-1)^12) has no root in [1/3,1]
+PASS discriminant of V in X has exactly one root in (1/3,1), positive at 1/3, negative at 1: the curve V=0 is connected
+PASS G>0 at both points of the curve with m=2/5
+PASS (2b): Re kappa F/(pi K)=(1-m)(3x^2+y^2)/(1+3m)
+PASS    with Im q from the imaginary part: 2 Im q/(p e^3)=2m(1-3x^2+y^2)/(3m+1)
+PASS fifth saddle, Re=0: 4p^2w^2=(3-1/z^2)(z^2-3)
+PASS    e^6(3+9(1-e^2)/2)<(8/9)^2 for e^2<=1/2
+SUMMARY exact: 28 of 28 checks passed
+  grid of 24000 points, 0.02<=e<sqrt3/2, b_c<=b<=126: statement violated at 0; margins (threshold units) 6.39e-06, 2.84e-06; formula for Re kappa F: max error 2.1e-10; fifth saddle for |u|>=2: max Re kappa F/K = -1.391
+  weight of N_- minus weight of N_+: min of (Re kappa F(N_-)-Re kappa F(N_+))/(K e^3) over the grid = 4.48e-04 (>0: N_- is larger at finite |u|)
+  leading term (b/2)Re(z-z^3)Im(z-z^3) at |u|=10^4, b=3.7..50: relative deviation 1.2e-03
+  fifth saddle: at b=b_c its weight equals that of N_-, that of N_+, and 0 at |u| = 1.5363, 1.6367, 1.7780; for |u|->4/3 at b/b_c = 1.0607, 1.1014, 1.1775
+  fifth saddle: on a grid of 9720 points it is heavier than N_+ only for |u|<=1.633, b<=1.100 b_c and has positive weight only for |u|<=1.764, b<=1.170 b_c
+  control, b=0.9 b_c sqrt(1-1/|u|) (below the wall (3)): ordering violated at 50 of 50 points
+SUMMARY numeric: ok
+
+=== results/s3_6.txt
+AdS  |Lam|=6 q1=0.1: Psi/(e^{12pi^2/Lam} Bi) = 0e-78+1.01549129756j
+AdS  |Lam|=6 q1=0.4: Psi/(e^{12pi^2/Lam} Bi) = 0e-84+1.01549129756j
+AdS  |Lam|=6 q1=0.9: Psi/(e^{12pi^2/Lam} Bi) = 0e-79+1.01549129756j
+l->+iL |Lam|=6 q1=0.1 X=7.6566 | continued 116050.524811+201005.405217j | (1/2)e^{-+i pi/6}(3Ai+-iBi) 116050.524811+201005.405217j | sqrt3 Ai 2.14687816965e-7+0j | overlap 3.4e-76 | rel. diff to prediction 3.1e-79, to sqrt3 Ai 1.0e+00
+l->+iL |Lam|=6 q1=0.4 X=1.9142 | continued 0.793935987061+1.25589775768j | (1/2)e^{-+i pi/6}(3Ai+-iBi) 0.793935987061+1.25589775768j | sqrt3 Ai 0.0688430785915+0j | overlap 1.6e-76 | rel. diff to prediction 2.0e-78, to sqrt3 Ai 9.8e-01
+l->+iL |Lam|=6 q1=0.9 X=-7.6566 | continued 0.258133005433-0.284982146519j | (1/2)e^{-+i pi/6}(3Ai+-iBi) 0.258133005433-0.284982146519j | sqrt3 Ai 0.422667524440+0j | overlap 3.7e-63 | rel. diff to prediction 8.1e-68, to sqrt3 Ai 8.6e-01
+l->-iL |Lam|=6 q1=0.1 X=7.6566 | continued 116050.524811-201005.405217j | (1/2)e^{-+i pi/6}(3Ai+-iBi) 116050.524811-201005.405217j | sqrt3 Ai 2.14687816965e-7+0j | overlap 3.4e-76 | rel. diff to prediction 3.1e-79, to sqrt3 Ai 1.0e+00
+l->-iL |Lam|=6 q1=0.4 X=1.9142 | continued 0.793935987061-1.25589775768j | (1/2)e^{-+i pi/6}(3Ai+-iBi) 0.793935987061-1.25589775768j | sqrt3 Ai 0.0688430785915+0j | overlap 1.6e-76 | rel. diff to prediction 2.0e-78, to sqrt3 Ai 9.8e-01
+l->-iL |Lam|=6 q1=0.9 X=-7.6566 | continued 0.258133005433+0.284982146519j | (1/2)e^{-+i pi/6}(3Ai+-iBi) 0.258133005433+0.284982146519j | sqrt3 Ai 0.422667524440+0j | overlap 3.7e-63 | rel. diff to prediction 8.1e-68, to sqrt3 Ai 8.6e-01
+Z(l->iL)-Z(l->-iL) |Lam|=6 q1=0.1: 0e-73+3.71850206749e-7j | 3i Ai(X) 0+3.71850206749e-7j | rel. diff 1.7e-67
+Z(l->iL)-Z(l->-iL) |Lam|=6 q1=0.4: 0e-77+0.119239709870j | 3i Ai(X) 0+0.119239709870j | rel. diff 3.4e-77
+Z(l->iL)-Z(l->-iL) |Lam|=6 q1=0.9: 0e-67+0.732081627039j | 3i Ai(X) 0+0.732081627039j | rel. diff 6.2e-68
+time 7.5s
+
+RUN.SH: ALL PASS

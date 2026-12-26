@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-13704",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.357",
+  "started": "2026-12-23T23:28:20Z",
+  "ended": "2026-12-24T00:13:37Z",
+  "events": 109,
+  "events_with_time": 109,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "long tool outputs cut to 1000 characters (28 outputs, 206027 characters), tables to 400 characters (7 outputs, 18517 characters), string fields of tool inputs to 2000 characters (11 inputs, 21484 characters); Claude Code heartbeat events dropped",
+    "window only: main agent, from 2026-12-23T23:28:20Z to 2026-12-24T00:13:37Z; subagent events and the rest of the session are not included"
+  ],
+  "removed": {
+    "home directory": 3
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "29b1f37666cc32f7012bb3a93b8b637bb599e5cdfec595c349c9d0a95f1b3820",
+      "records": 137
+    }
+  ]
+}
