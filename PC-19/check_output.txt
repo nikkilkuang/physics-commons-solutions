@@ -1,0 +1,657 @@
+PC-19 verification. Python 3.12.16 numpy 2.2.6 scipy 1.15.3 sympy 1.14.0 mpmath 1.3.0 python-flint 0.9.0
+C++ compiler: c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+
+Files (sha256). The files in solution/ are byte-identical copies of the run's; review/ holds the review agent's.
+6ecaf92b4e46b7388c1ee39bc5c536e5dab7a3f584869ce095082a6912b16b73  solution/check_critical_distance.py
+c3ba7aea93a60ae85413d0a1707cbaa2d21618b9849a8e229e665805b7fcd181  solution/check_diagonal_caps.py
+70e0cecb0c98da4e66e42a8663f60038ac84fd1c1b787696e6f8ad60f1102318  solution/check_dimension.py
+491fdde38bb6f35cd42b754d6637b64f682015e492657e3f516ec20438efade7  solution/check_high_dimension.py
+0f695a4904ccdcfa6cafc19537f725657df8634c098a4c18aea52d2492a7400d  solution/check_large_dimension.py
+7eb70fb5fe822a73d3189807fa8c419f4b938549e728a01e32d5ab636e2e35a3  solution/check_sphere_construction.py
+ec0a4130206bd7734d95e9a8cba453c2ec771bba8cec841e24f15df142a0c824  solution/check_spiral.py
+211d59d503939bf6bec1daf87c4d5fa4283d40f6a4392b49b2bfae275da2587b  solution/dimension_certificate.py
+63ca6634295b1321050d4f0e77ad61c698b2c4f2d65f9821206a2407bdc5c77c  solution/high_dimension_certificate.py
+7f0efc2c52592fe5650c52fb1db799f969482e0156db8eb0117cac1dbf131990  solution/high_dimension_flow.cpp
+469cf9e3c261e036f9eb4349eab1d6d38b79a5359e9d3824137da06b163d17c4  solution/matching_certificate.py
+eb3cb5544793ea8ffb3b4393d2553c05c0210aefddadc5c256df93880d4a01d1  solution/parameter_flow.hpp
+7ba362f0d413b9a48fcfdc83d5a8f09d7f97b1ae80d6a417e6abfcc666179d3b  solution/shape_flow.cpp
+2e01d15750ea12c8b87a9b4852bc9063f51f9c55e2d8382bde6d57045f0a56db  review/arb_constants.py
+4e96a6cee7ea4976d61a43db032e3ad3e63da7add31143c1de4ba8bc59e555a7  review/indep_join.py
+98ea83d7a8e67ae394c79418b46a1ce02e1d66d3d3ccbb8081a28b00c1476364  run.sh
+3734dc42fb7f11abfe76504795b8163b0ac93b43f467f9f2e321c215bf92a724  summary.py
+f450a6932c36bb71619f7884749feb82fbd397125c30b969ab0b6d2b271082b2  requirements.txt
+Lines of the interval code written by the solving agent (C++ and its Python drivers):
+  298 shape_flow.cpp
+  150 parameter_flow.hpp
+  207 high_dimension_flow.cpp
+  263 matching_certificate.py
+  377 dimension_certificate.py
+   97 high_dimension_certificate.py
+ 1392 total
+
+=== A01_matching_default: python3 solution/matching_certificate.py --workers 8
+Tail input norm [0.000577 +/- 6.73e-7] upper relative derivative defect [0.00623471 +/- 1.25e-9]
+Exact round-sphere value and sensitivity, and homogeneous product match enclosed.
+Nonconstant pole bracket 0.1177939 0.1177941
+Nonconstant pole bracket 0.0235710 0.0235711
+Nonconstant pole bracket 0.00465644 0.00465646
+Nonconstant pole bracket 0.000919396 0.000919400
+Nonconstant pole bracket 0.0001815270 0.0001815283
+Opposite-factor pole bracket 0.25355424 0.25355427
+Opposite-factor pole bracket 0.05304980 0.05304983
+Opposite-factor pole bracket 0.01050310 0.01050315
+Verified leaves for -log2(p) in each successive unit interval 224 794 512 922 545 789 725 601 886 512 974 580 869
+Total 8933 closed intervals. Center energy and angle are strictly increasing in p.
+exit 0
+
+=== A02_matching_refined: python3 solution/matching_certificate.py --refined --workers 8
+Tail input norm [0.000577 +/- 6.37e-7] upper relative derivative defect [0.00586777 +/- 3.05e-9]
+Exact round-sphere value and sensitivity, and homogeneous product match enclosed.
+Nonconstant pole bracket 0.1177939 0.1177941
+Nonconstant pole bracket 0.0235710 0.0235711
+Nonconstant pole bracket 0.00465644 0.00465646
+Nonconstant pole bracket 0.000919396 0.000919400
+Nonconstant pole bracket 0.0001815270 0.0001815283
+Opposite-factor pole bracket 0.25355424 0.25355427
+Opposite-factor pole bracket 0.05304980 0.05304983
+Opposite-factor pole bracket 0.01050310 0.01050315
+Verified leaves for -log2(p) in each successive unit interval 150 478 499 512 512 512 512 512 511 512 512 512 512
+Total 6246 closed intervals. Center energy and angle are strictly increasing in p.
+exit 0
+
+=== A103_dimension_d3_default: python3 solution/dimension_certificate.py --d 3 --workers 8
+d 3 tail norm [7.70e-7 +/- 5.10e-10] relative derivative defect [0.000895694 +/- 2.68e-10] radial and angular margins [0.5923 +/- 1.11e-5] [1.563 +/- 3.78e-4]
+d 3 counts by octave 6 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 142
+exit 0
+
+=== A103_dimension_d3_refined: python3 solution/dimension_certificate.py --d 3 --refined --workers 8
+d 3 tail norm [7.70e-7 +/- 5.02e-10] relative derivative defect [0.000819322 +/- 3.45e-11] radial and angular margins [0.5925 +/- 3.23e-6] [1.563 +/- 1.86e-4]
+d 3 counts by octave 6 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 142
+exit 0
+
+=== A104_dimension_d4_default: python3 solution/dimension_certificate.py --d 4 --workers 8
+d 4 tail norm [3.122e-8 +/- 4.63e-12] relative derivative defect [0.00145112 +/- 3.39e-9] radial and angular margins [0.7624 +/- 3.13e-5] [1.528 +/- 3.74e-5]
+d 4 counts by octave 6 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 142
+exit 0
+
+=== A104_dimension_d4_refined: python3 solution/dimension_certificate.py --d 4 --refined --workers 8
+d 4 tail norm [3.122e-8 +/- 4.25e-12] relative derivative defect [0.00131571 +/- 1.94e-9] radial and angular margins [0.7629 +/- 1.60e-5] [1.528 +/- 4.90e-4]
+d 4 counts by octave 6 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 142
+exit 0
+
+=== A105_dimension_d5_default: python3 solution/dimension_certificate.py --d 5 --workers 8
+d 5 tail norm [1.582e-9 +/- 8.55e-13] relative derivative defect [0.00423002 +/- 3.61e-9] radial and angular margins [0.8852 +/- 2.19e-5] [1.351 +/- 3.04e-4]
+d 5 counts by octave 5 8 13 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 266
+exit 0
+
+=== A105_dimension_d5_refined: python3 solution/dimension_certificate.py --d 5 --refined --workers 8
+d 5 tail norm [1.582e-9 +/- 7.72e-13] relative derivative defect [0.00370451 +/- 1.34e-9] radial and angular margins [0.8879 +/- 4.27e-5] [1.353 +/- 3.30e-4]
+d 5 counts by octave 5 8 8 14 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 259
+exit 0
+
+=== A106_dimension_d6_default: python3 solution/dimension_certificate.py --d 6 --workers 8
+d 6 tail norm [1.01e-10 +/- 2.41e-13] relative derivative defect [0.0123748 +/- 4.76e-8] radial and angular margins [0.8946 +/- 9.15e-6] [0.9238 +/- 4.70e-5]
+d 6 counts by octave 5 8 16 30 32 32 32 32 32 32 32 32 32 32 32 32 32 32 total 507
+exit 0
+
+=== A106_dimension_d6_refined: python3 solution/dimension_certificate.py --d 6 --refined --workers 8
+d 6 tail norm [1.01e-10 +/- 2.25e-13] relative derivative defect [0.0105984 +/- 8.65e-9] radial and angular margins [0.9124 +/- 2.71e-5] [0.9416 +/- 4.72e-5]
+d 6 counts by octave 5 8 16 22 32 32 32 32 32 32 32 32 32 32 32 32 32 32 total 499
+exit 0
+
+=== A107_dimension_d7_default: python3 solution/dimension_certificate.py --d 7 --workers 8
+d 7 critical input mW [-9e-12 +/- 3.40e-13] outer error [1.96405e-12 +/- 2.09e-18]
+d 7 counts by octave 6 31 30 32 32 32 32 32 34 43 60 64 64 64 64 64 65 82 total 831
+exit 0
+
+=== A107_dimension_d7_refined: python3 solution/dimension_certificate.py --d 7 --refined --workers 8
+d 7 critical input mW [-9e-12 +/- 3.25e-13] outer error [1.96392e-12 +/- 1.78e-19]
+d 7 counts by octave 6 31 28 32 32 32 32 32 32 37 48 64 64 64 64 64 64 73 total 799
+exit 0
+
+=== A108_dimension_d8_default: python3 solution/dimension_certificate.py --d 8 --workers 8
+d 8 tail upper linear input per amplitude [-0.006603981 +/- 4.60e-10] quadratic error per amplitude [2.910372e-6 +/- 4.32e-13]
+d 8 counts by octave 6 31 20 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 297
+exit 0
+
+=== A108_dimension_d8_refined: python3 solution/dimension_certificate.py --d 8 --refined --workers 8
+d 8 tail upper linear input per amplitude [-0.006603981 +/- 4.60e-10] quadratic error per amplitude [2.910372e-6 +/- 4.32e-13]
+d 8 counts by octave 6 31 20 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 297
+exit 0
+
+=== A109_dimension_d9_default: python3 solution/dimension_certificate.py --d 9 --workers 8
+d 9 tail upper linear input per amplitude [-0.007535053 +/- 4.42e-11] quadratic error per amplitude [3.906991e-6 +/- 1.56e-13]
+d 9 counts by octave 6 35 22 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 183
+exit 0
+
+=== A109_dimension_d9_refined: python3 solution/dimension_certificate.py --d 9 --refined --workers 8
+d 9 tail upper linear input per amplitude [-0.007535053 +/- 4.42e-11] quadratic error per amplitude [3.906991e-6 +/- 1.56e-13]
+d 9 counts by octave 6 35 20 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 181
+exit 0
+
+=== A110_dimension_d10_default: python3 solution/dimension_certificate.py --d 10 --workers 8
+d 10 tail upper linear input per amplitude [-0.007740019 +/- 3.09e-10] quadratic error per amplitude [5.098082e-6 +/- 2.76e-13]
+d 10 counts by octave 6 34 25 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 185
+exit 0
+
+=== A110_dimension_d10_refined: python3 solution/dimension_certificate.py --d 10 --refined --workers 8
+d 10 tail upper linear input per amplitude [-0.007740019 +/- 3.09e-10] quadratic error per amplitude [5.098082e-6 +/- 2.76e-13]
+d 10 counts by octave 6 34 24 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 184
+exit 0
+
+=== A111_dimension_d11_default: python3 solution/dimension_certificate.py --d 11 --workers 8
+d 11 tail upper linear input per amplitude [-0.007594589 +/- 2.78e-10] quadratic error per amplitude [6.499783e-6 +/- 3.96e-13]
+d 11 counts by octave 6 33 30 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 189
+exit 0
+
+=== A111_dimension_d11_refined: python3 solution/dimension_certificate.py --d 11 --refined --workers 8
+d 11 tail upper linear input per amplitude [-0.007594589 +/- 2.78e-10] quadratic error per amplitude [6.499783e-6 +/- 3.96e-13]
+d 11 counts by octave 6 33 30 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 189
+exit 0
+
+=== A112_dimension_d12_default: python3 solution/dimension_certificate.py --d 12 --workers 8
+d 12 tail upper linear input per amplitude [-0.007291851 +/- 6.58e-11] quadratic error per amplitude [8.128150e-6 +/- 3.92e-13]
+d 12 counts by octave 6 30 40 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 196
+exit 0
+
+=== A112_dimension_d12_refined: python3 solution/dimension_certificate.py --d 12 --refined --workers 8
+d 12 tail upper linear input per amplitude [-0.007291851 +/- 6.58e-11] quadratic error per amplitude [8.128150e-6 +/- 3.92e-13]
+d 12 counts by octave 6 30 40 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 196
+exit 0
+
+=== A113_dimension_d13_default: python3 solution/dimension_certificate.py --d 13 --workers 8
+d 13 tail upper linear input per amplitude [-0.006927653 +/- 1.28e-10] quadratic error per amplitude [9.999171e-6 +/- 4.04e-13]
+d 13 counts by octave 6 35 40 9 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 202
+exit 0
+
+=== A113_dimension_d13_refined: python3 solution/dimension_certificate.py --d 13 --refined --workers 8
+d 13 tail upper linear input per amplitude [-0.006927653 +/- 1.28e-10] quadratic error per amplitude [9.999171e-6 +/- 4.04e-13]
+d 13 counts by octave 6 35 40 9 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 202
+exit 0
+
+=== A114_dimension_d14_default: python3 solution/dimension_certificate.py --d 14 --workers 8
+d 14 tail upper linear input per amplitude [-0.006548868 +/- 3.93e-10] quadratic error per amplitude [1.212876e-5 +/- 4.98e-12]
+d 14 counts by octave 6 43 40 10 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 211
+exit 0
+
+=== A114_dimension_d14_refined: python3 solution/dimension_certificate.py --d 14 --refined --workers 8
+d 14 tail upper linear input per amplitude [-0.006548868 +/- 3.93e-10] quadratic error per amplitude [1.212876e-5 +/- 4.98e-12]
+d 14 counts by octave 6 43 40 9 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 210
+exit 0
+
+=== A115_dimension_d15_default: python3 solution/dimension_certificate.py --d 15 --workers 8
+d 15 tail upper linear input per amplitude [-0.006178023 +/- 1.65e-10] quadratic error per amplitude [1.453280e-5 +/- 2.12e-12]
+d 15 counts by octave 6 35 51 11 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 215
+exit 0
+
+=== A115_dimension_d15_refined: python3 solution/dimension_certificate.py --d 15 --refined --workers 8
+d 15 tail upper linear input per amplitude [-0.006178023 +/- 1.65e-10] quadratic error per amplitude [1.453280e-5 +/- 2.12e-12]
+d 15 counts by octave 6 35 51 10 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 214
+exit 0
+
+=== A116_dimension_d16_default: python3 solution/dimension_certificate.py --d 16 --workers 8
+d 16 tail upper linear input per amplitude [-0.005825468 +/- 4.20e-10] quadratic error per amplitude [1.722708e-5 +/- 1.74e-12]
+d 16 counts by octave 6 43 49 12 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 222
+exit 0
+
+=== A116_dimension_d16_refined: python3 solution/dimension_certificate.py --d 16 --refined --workers 8
+d 16 tail upper linear input per amplitude [-0.005825468 +/- 4.20e-10] quadratic error per amplitude [1.722708e-5 +/- 1.74e-12]
+d 16 counts by octave 6 43 49 11 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 221
+exit 0
+
+=== A117_dimension_d17_default: python3 solution/dimension_certificate.py --d 17 --workers 8
+d 17 tail upper linear input per amplitude [-0.005495404 +/- 3.81e-10] quadratic error per amplitude [2.022738e-5 +/- 1.57e-12]
+d 17 counts by octave 6 37 62 13 8 10 11 12 12 12 12 12 12 12 12 12 12 12 total 279
+exit 0
+
+=== A117_dimension_d17_refined: python3 solution/dimension_certificate.py --d 17 --refined --workers 8
+d 17 tail upper linear input per amplitude [-0.005495404 +/- 3.81e-10] quadratic error per amplitude [2.022738e-5 +/- 1.57e-12]
+d 17 counts by octave 6 37 62 12 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 229
+exit 0
+
+=== A118_dimension_d18_default: python3 solution/dimension_certificate.py --d 18 --workers 8
+d 18 tail upper linear input per amplitude [-0.005188910 +/- 1.95e-10] quadratic error per amplitude [2.354942e-5 +/- 9.71e-13]
+d 18 counts by octave 6 34 70 15 14 16 16 16 16 16 16 16 16 16 16 16 16 16 total 347
+exit 0
+
+=== A118_dimension_d18_refined: python3 solution/dimension_certificate.py --d 18 --refined --workers 8
+d 18 tail upper linear input per amplitude [-0.005188910 +/- 1.95e-10] quadratic error per amplitude [2.354942e-5 +/- 9.71e-13]
+d 18 counts by octave 6 34 69 13 8 8 8 8 8 8 8 8 8 8 8 8 8 8 total 234
+exit 0
+
+=== A119_dimension_d19_default: python3 solution/dimension_certificate.py --d 19 --workers 8
+d 19 tail upper linear input per amplitude [-0.004905498 +/- 6.03e-11] quadratic error per amplitude [2.720888e-5 +/- 4.16e-12]
+d 19 counts by octave 6 32 78 17 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 357
+exit 0
+
+=== A119_dimension_d19_refined: python3 solution/dimension_certificate.py --d 19 --refined --workers 8
+d 19 tail upper linear input per amplitude [-0.004905498 +/- 6.03e-11] quadratic error per amplitude [2.720888e-5 +/- 4.16e-12]
+d 19 counts by octave 6 32 78 15 8 8 10 10 11 11 11 11 11 11 11 11 11 11 total 277
+exit 0
+
+=== A120_dimension_d20_default: python3 solution/dimension_certificate.py --d 20 --workers 8
+d 20 tail upper linear input per amplitude [-0.004643927 +/- 2.43e-10] quadratic error per amplitude [3.122140e-5 +/- 3.16e-12]
+d 20 counts by octave 6 31 84 19 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 364
+exit 0
+
+=== A120_dimension_d20_refined: python3 solution/dimension_certificate.py --d 20 --refined --workers 8
+d 20 tail upper linear input per amplitude [-0.004643927 +/- 2.43e-10] quadratic error per amplitude [3.122140e-5 +/- 3.16e-12]
+d 20 counts by octave 6 31 84 18 9 16 16 16 16 16 16 16 16 16 16 16 16 16 total 356
+exit 0
+
+=== A121_dimension_d21_default: python3 solution/dimension_certificate.py --d 21 --workers 8
+d 21 tail upper linear input per amplitude [-0.004402637 +/- 4.88e-10] quadratic error per amplitude [3.560259e-5 +/- 2.61e-12]
+d 21 counts by octave 6 29 92 20 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 371
+exit 0
+
+=== A121_dimension_d21_refined: python3 solution/dimension_certificate.py --d 21 --refined --workers 8
+d 21 tail upper linear input per amplitude [-0.004402637 +/- 4.88e-10] quadratic error per amplitude [3.560259e-5 +/- 2.61e-12]
+d 21 counts by octave 6 29 92 19 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 370
+exit 0
+
+=== A122_dimension_d22_default: python3 solution/dimension_certificate.py --d 22 --workers 8
+d 22 tail upper linear input per amplitude [-0.004179974 +/- 1.89e-10] quadratic error per amplitude [4.036804e-5 +/- 1.82e-12]
+d 22 counts by octave 6 28 99 22 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 379
+exit 0
+
+=== A122_dimension_d22_refined: python3 solution/dimension_certificate.py --d 22 --refined --workers 8
+d 22 tail upper linear input per amplitude [-0.004179974 +/- 1.89e-10] quadratic error per amplitude [4.036804e-5 +/- 1.82e-12]
+d 22 counts by octave 6 28 98 20 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 376
+exit 0
+
+=== A123_dimension_d23_default: python3 solution/dimension_certificate.py --d 23 --workers 8
+d 23 tail upper linear input per amplitude [-0.003974317 +/- 4.13e-10] quadratic error per amplitude [4.553329e-5 +/- 3.40e-12]
+d 23 counts by octave 6 27 110 24 16 25 32 32 32 32 32 32 32 32 32 32 32 32 total 592
+exit 0
+
+=== A123_dimension_d23_refined: python3 solution/dimension_certificate.py --d 23 --refined --workers 8
+d 23 tail upper linear input per amplitude [-0.003974317 +/- 4.13e-10] quadratic error per amplitude [4.553329e-5 +/- 3.40e-12]
+d 23 counts by octave 6 27 108 22 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 387
+exit 0
+
+=== A124_dimension_d24_default: python3 solution/dimension_certificate.py --d 24 --workers 8
+d 24 tail upper linear input per amplitude [-0.003784132 +/- 3.98e-10] quadratic error per amplitude [5.111387e-5 +/- 1.65e-12]
+d 24 counts by octave 6 26 114 33 32 53 58 60 60 60 60 60 60 60 60 60 60 60 total 982
+exit 0
+
+=== A124_dimension_d24_refined: python3 solution/dimension_certificate.py --d 24 --refined --workers 8
+d 24 tail upper linear input per amplitude [-0.003784132 +/- 3.98e-10] quadratic error per amplitude [5.111387e-5 +/- 1.65e-12]
+d 24 counts by octave 6 26 110 23 16 16 16 16 16 16 16 16 16 16 16 16 16 16 total 389
+exit 0
+
+=== A90_high_dimension_default: python3 solution/high_dimension_certificate.py --workers 8
+Uniform high-dimensional cap, Taylor order 6, 128 steps: 3588 closed parameter boxes, maximum depth 6.
+Early z < -1/16, then max(z,w) > 1/1024 on every complete step. Covered 0 <= 1/n <= 5/128, 0 <= a <= 1, 0 <= w_in <= 1/2.
+Computed extrema of certified bounds: -0.41258861488, 0.000987883221619.
+exit 0
+
+=== A91_high_dimension_refined: python3 solution/high_dimension_certificate.py --refined --workers 8
+Uniform high-dimensional cap, Taylor order 7, 256 steps: 3001 closed parameter boxes, maximum depth 6.
+Early z < -1/16, then max(z,w) > 1/1024 on every complete step. Covered 0 <= 1/n <= 5/128, 0 <= a <= 1, 0 <= w_in <= 1/2.
+Computed extrema of certified bounds: -0.419240813597, 0.0010463714904.
+exit 0
+
+=== B01_check_dimension: python3 solution/check_dimension.py
+Physical reconstruction, all three Einstein equations, cap Jacobian and Hessians: exact.
+Incoming wedge, repeated-root flux, Legendre pair with Wronskian one, factorization and volume sign: exact.
+n 4 first three inhomogeneous pole radii (numerical) 0.1022822044 0.0213567833 0.00444045683 limiting ratio 0.2078795764
+n 4 first two normalized volumes and limit (numerical) 232.639251038 232.628826398 232.628806655
+n 5 first three inhomogeneous pole radii (numerical) 0.08136361515 0.01598994281 0.00315656105 limiting ratio 0.1974417904
+n 5 first two normalized volumes and limit (numerical) 984.309328759 984.306255625 984.306254706
+n 6 first three inhomogeneous pole radii (numerical) 0.05856261071 0.009435201575 0.001537752579 limiting ratio 0.1630335348
+n 6 first two normalized volumes and limit (numerical) 4116.6540325 4116.6535024 4116.65350238
+n 7 first three inhomogeneous pole radii (numerical) 0.03274519759 0.003005350056 0.0002795554368 limiting ratio 0.09303115672
+n 7 first two normalized volumes and limit (numerical) 17135.9854149 17135.9854011 17135.9854011
+n 8 physical y at p=.015 (numerical) -1.0097586e-05
+n 9 physical y at p=.015 (numerical) -3.2026424e-05
+n 10 physical y at p=.015 (numerical) -5.1066576e-05
+n 16 physical y at p=.015 (numerical) -0.00011217944
+d=8,...,24: inward wedge, entrance amplitude, hypergeometric equation, numerical linear adjoint and independent physical cap signs checked.
+exit 0
+
+=== B02_check_large_dimension: python3 solution/check_large_dimension.py
+Outer Riccati, amplitude and barrier identities, Hermite flux and Gaussian moment: exact.
+Both limiting soliton equations and the explicit Euclidean cap: exact.
+d= 100 z=0.50  v*x=0.474909087  v^1.5*y/[z(z-1)]=5.01891498  independent scaled discrepancy=1.5e-09
+d= 100 z=1.25  v*x=1.27561524  v^1.5*y/[z(z-1)]=5.36608466  independent scaled discrepancy=1.5e-08
+d= 100 z=2.00  v*x=2.14252313  v^1.5*y/[z(z-1)]=5.57672013  independent scaled discrepancy=4.2e-09
+ log-z central difference at the product 1.08668712 5.27188399
+d= 500 z=0.50  v*x=0.493333663  v^1.5*y/[z(z-1)]=5.01522716  independent scaled discrepancy=1.8e-09
+d= 500 z=1.25  v*x=1.25722549  v^1.5*y/[z(z-1)]=5.13291374  independent scaled discrepancy=3.3e-09
+d= 500 z=2.00  v*x=2.04255048  v^1.5*y/[z(z-1)]=5.22333173  independent scaled discrepancy=7.5e-10
+ log-z central difference at the product 1.02398897 5.09799721
+d=2000 z=0.50  v*x=0.497984718  v^1.5*y/[z(z-1)]=5.01383062  independent scaled discrepancy=1.2e-08
+d=2000 z=1.25  v*x=1.2522382  v^1.5*y/[z(z-1)]=5.0535501  independent scaled discrepancy=5.6e-09
+d=2000 z=2.00  v*x=2.0134045  v^1.5*y/[z(z-1)]=5.08637704  independent scaled discrepancy=9.7e-09
+ log-z central difference at the product 1.007381 5.04140894
+fixed p=0.20, d=600, x=0.0481322922, y/sqrt(v)=0.00919942486
+fixed p=0.65, d=600, x=-0.0698383901, y/sqrt(v)=0.469875106
+fixed p=1.00, d=600, x=-0.498333417, y/sqrt(v)=0.706518298
+p=exp(-80), d=100, log(xi)=-158.610575, vx/xi=0.941907098, v^1.5*y/(xi*(1+xi))=-4.92684036
+p=exp(-80), d=500, log(xi)=-154.406397, vx/xi=0.98221772, v^1.5*y/(xi*(1+xi))=-4.96430897
+exit 0
+
+=== B03_check_high_dimension: python3 solution/check_high_dimension.py
+Curvature flux, radial Sturm intertwiner and scaled cap equations verified exactly.
+First three-sphere: normalized pole 0.117793969, center x=-0.0411015, sampled min K=0.8766955.
+Both round radial comparison eigenfunctions verified.
+n=26, p=0.014: 33 proper-distance states, largest coordinate difference 2.11e-15.
+n=26, p=0.23: 33 proper-distance states, largest coordinate difference 2.17e-13.
+n=43, p=0.1: 33 proper-distance states, largest coordinate difference 3.47e-14.
+n=43, p=0.66: 33 proper-distance states, largest coordinate difference 2.44e-11.
+n=96, p=0.028: 33 proper-distance states, largest coordinate difference 8.14e-15.
+n=96, p=0.84: 33 proper-distance states, largest coordinate difference 2.02e-11.
+exit 0
+
+=== B04_check_critical_distance: python3 solution/check_critical_distance.py
+cut/2 y = -2.7525858151869067e-21 J-Jproduct = -0.0021119375425952266
+cut y = -4.4041372928579165e-20 J-Jproduct = -0.0021119375425952266
+2*cut y = -7.0466195953497063e-19 J-Jproduct = -0.0021119375425952266
+p0-2^-40 y = -1.2132822526752488e-12 J-Jproduct = -2.8035521460917900e-14
+p0 y = -9.0773372157545805e-70 J-Jproduct = 1.3040531610974482e-70
+p0+2^-40 y = 1.2132822526907794e-12 J-Jproduct = 2.8035521461214769e-14
+d=6 cut normalized energy and angle slopes = 1.9123850882390 1.3038062977317
+d=16 cut y and J-Jproduct = -5.5445803735237039e-13 -0.00020916050455909620
+d=6 cut/2 normalized energy and angle slopes = 2.6242211904257 2.1303720205266
+d=16 cut/2 y and J-Jproduct = -1.1139903350904719e-13 -0.00020916050455909620
+exit 0
+
+=== B05_check_spiral: python3 solution/check_spiral.py
+D11, incoming rotation coordinates, the transfer energy and radial margin verified.
+Independent physical-distance matches (numerical) 0.1177939692 0.02357103795 0.004656450551 0.0009193975621 0.0001815276518
+Successive ratios 0.200103945 0.197549661 0.197446006 0.197441955 limit 0.1974417903695
+exit 0
+
+=== B06_check_sphere_construction_default: python3 solution/check_sphere_construction.py
+Exact Hamiltonian, both ratio equations, reference Einstein tensor, Weyl test, cap energy and indicial polynomials passed.
+Independent mean-curvature-section shooting k=1, d=2 (floating point)
+  p=0.019406188609, A=0.9994393679, other-end r=1.000001701, w=0.0057524543, residual=-1.05e-15
+  p=0.0038332380351, A=0.999978313, other-end r=1.000000013, w=-0.00050511406, residual=1.39e-15
+  p=0.00075685432566, A=0.9999991561, other-end r=1, w=4.4316244e-05, residual=-1.5e-15
+  p=0.00014943477324, A=0.9999999671, other-end r=1, w=-3.8879632e-06, residual=-3.89e-16
+  consecutive ratios [0.19752658 0.19744517 0.19744192] asymptotic 0.19744179036948958
+Independent mean-curvature-section shooting k=2, d=3 (floating point)
+  p=0.015918989338, A=0.9997435601, other-end r=0.999999978, w=0.00097228897, residual=-8.88e-16
+  p=0.0033093736993, A=0.9999889502, other-end r=1, w=-4.2030492e-05, residual=-1.11e-16
+  p=0.00068795478195, A=0.9999995226, other-end r=1, w=1.8163427e-06, residual=4.44e-16
+  consecutive ratios [0.20788843 0.20788066] asymptotic 0.20787957635076193
+exit 0
+
+=== B07_check_sphere_construction_refined: python3 solution/check_sphere_construction.py --refined
+Exact Hamiltonian, both ratio equations, reference Einstein tensor, Weyl test, cap energy and indicial polynomials passed.
+Independent mean-curvature-section shooting k=1, d=2 (floating point)
+  p=0.019406188609, A=0.9994393679, other-end r=1.000001701, w=0.0057524543, residual=-1.55e-15
+  p=0.003833238035, A=0.999978313, other-end r=1.000000013, w=-0.00050511406, residual=2.94e-15
+  p=0.00075685432555, A=0.9999991561, other-end r=1, w=4.4316244e-05, residual=-1.89e-15
+  p=0.00014943477314, A=0.9999999671, other-end r=1, w=-3.8879632e-06, residual=4.44e-16
+  consecutive ratios [0.19752658 0.19744517 0.19744192] asymptotic 0.19744179036948958
+Independent mean-curvature-section shooting k=2, d=3 (floating point)
+  p=0.015918989338, A=0.9997435601, other-end r=0.999999978, w=0.00097228897, residual=-2.89e-15
+  p=0.0033093736992, A=0.9999889502, other-end r=1, w=-4.2030492e-05, residual=9.99e-16
+  p=0.00068795478178, A=0.9999995226, other-end r=1, w=1.8163427e-06, residual=1.11e-15
+  consecutive ratios [0.20788843 0.20788066] asymptotic 0.20787957635076193
+exit 0
+
+=== B08_check_diagonal_caps: python3 solution/check_diagonal_caps.py
+Exact collapsing-circle determinant and both Einstein rates verified.
+k=1, ell=4, r=0.45, difference columns [[0.9999999999959114, 0.0], [-9.760422444763753, 34.29321580911692]], determinants 34.2932158, 34.2932158
+k=1, ell=4, r=0.58, difference columns [[1.000000000089818, 1.4802973661668752e-11], [-3.723419813705016, 15.339763885387676]], determinants 15.3397639, 15.3397639
+k=2, ell=5, r=0.45, difference columns [[0.9595157935559279, -0.097030895714519], [-6.732300855974889, 29.326125964536832]], determinants 27.4856398, 27.4856398
+k=2, ell=5, r=0.58, difference columns [[0.9226676263129895, -0.2124171555317744], [-2.052434546360541, 10.276065706471549]], determinants 9.04542085, 9.04542084
+k=4, ell=8, r=0.45, difference columns [[0.9183474788907833, -0.19714136370585497], [-13.341666438345298, 86.5839136052926]], determinants 76.8839246, 76.8839245
+k=4, ell=8, r=0.58, difference columns [[0.8431449299970786, -0.4349144490582249], [-2.38073958415963, 17.290842665795836]], determinants 13.5432683, 13.5432683
+Singular-section control k=1, ell=4, r=sqrt(3/5): det=4.55e-10
+exit 0
+
+=== C01_review_arb_constants: python3 review/arb_constants.py
+(H14): for 8<=d<=24 need P(-L)>0 and 4P+E'/m0 + err < 0 (claimed 4P+E'/m0 < -0.00378, err < 0.000052)
+d= 8 n= 9: P=[0.0044058567 +/- 5.63e-12]  4P+E'/m0=[-0.0066039805 +/- 4.02e-11]  err=[2.9104e-6 +/- 2.76e-11]  ok=True  ODE cross-check: P=0.0044058567 4P+E'/m0=-0.0066039805
+d= 9 n=10: P=[0.0029761699 +/- 3.06e-11]  4P+E'/m0=[-0.0075350530 +/- 4.42e-11]  err=[3.9070e-6 +/- 9.16e-12]  ok=True  ODE cross-check: P=0.0029761699 4P+E'/m0=-0.007535053
+d=10 n=11: P=[0.0021364347 +/- 8.76e-12]  4P+E'/m0=[-0.0077400193 +/- 8.13e-12]  err=[5.0981e-6 +/- 1.83e-11]  ok=True  ODE cross-check: P=0.0021364347 4P+E'/m0=-0.0077400193
+d=11 n=12: P=[0.0016097209 +/- 4.61e-11]  4P+E'/m0=[-0.0075945887 +/- 2.24e-11]  err=[6.4998e-6 +/- 1.74e-11]  ok=True  ODE cross-check: P=0.0016097209 4P+E'/m0=-0.0075945887
+d=12 n=13: P=[0.0012582421 +/- 4.39e-11]  4P+E'/m0=[-0.0072918509 +/- 3.43e-11]  err=[8.1282e-6 +/- 4.97e-11]  ok=True  ODE cross-check: P=0.0012582421 4P+E'/m0=-0.0072918509
+d=13 n=14: P=[0.0010111733 +/- 3.68e-11]  4P+E'/m0=[-0.0069276529 +/- 2.73e-11]  err=[9.9992e-6 +/- 2.95e-11]  ok=True  ODE cross-check: P=0.0010111733 4P+E'/m0=-0.0069276529
+d=14 n=15: P=[0.00083017784 +/- 1.87e-12]  4P+E'/m0=[-0.0065488684 +/- 7.76e-12]  err=[1.2129e-5 +/- 2.36e-10]  ok=True  ODE cross-check: P=0.00083017784 4P+E'/m0=-0.0065488684
+d=15 n=16: P=[0.00069324126 +/- 4.95e-12]  4P+E'/m0=[-0.0061780228 +/- 3.60e-11]  err=[1.4533e-5 +/- 2.03e-10]  ok=True  ODE cross-check: P=0.00069324126 4P+E'/m0=-0.0061780228
+d=16 n=17: P=[0.00058697172 +/- 4.12e-12]  4P+E'/m0=[-0.0058254676 +/- 1.92e-11]  err=[1.7227e-5 +/- 8.18e-11]  ok=True  ODE cross-check: P=0.00058697172 4P+E'/m0=-0.0058254676
+d=17 n=18: P=[0.00050279592 +/- 2.91e-12]  4P+E'/m0=[-0.0054954036 +/- 1.99e-11]  err=[2.0227e-5 +/- 3.82e-10]  ok=True  ODE cross-check: P=0.00050279592 4P+E'/m0=-0.0054954036
+d=18 n=19: P=[0.00043498487 +/- 3.19e-12]  4P+E'/m0=[-0.0051889098 +/- 5.38e-12]  err=[2.3549e-5 +/- 4.20e-10]  ok=True  ODE cross-check: P=0.00043498487 4P+E'/m0=-0.0051889098
+d=19 n=20: P=[0.00037957312 +/- 2.19e-12]  4P+E'/m0=[-0.0049054979 +/- 3.98e-11]  err=[2.7209e-5 +/- 1.25e-10]  ok=True  ODE cross-check: P=0.00037957312 4P+E'/m0=-0.0049054979
+d=20 n=21: P=[0.00033373554 +/- 2.12e-12]  4P+E'/m0=[-0.0046439272 +/- 4.28e-11]  err=[3.1221e-5 +/- 3.97e-10]  ok=True  ODE cross-check: P=0.00033373554 4P+E'/m0=-0.0046439272
+d=21 n=22: P=[0.00029541058 +/- 5.01e-13]  4P+E'/m0=[-0.0044026365 +/- 1.23e-11]  err=[3.5603e-5 +/- 4.08e-10]  ok=True  ODE cross-check: P=0.00029541058 4P+E'/m0=-0.0044026365
+d=22 n=23: P=[0.00026306323 +/- 1.06e-12]  4P+E'/m0=[-0.0041799738 +/- 1.12e-11]  err=[4.0368e-5 +/- 4.19e-11]  ok=True  ODE cross-check: P=0.00026306323 4P+E'/m0=-0.0041799738
+d=23 n=24: P=[0.00023553054 +/- 4.83e-12]  4P+E'/m0=[-0.0039743166 +/- 1.27e-11]  err=[4.5533e-5 +/- 2.94e-10]  ok=True  ODE cross-check: P=0.00023553054 4P+E'/m0=-0.0039743166
+d=24 n=25: P=[0.00021191806 +/- 1.10e-12]  4P+E'/m0=[-0.0037841316 +/- 2.88e-12]  err=[5.1114e-5 +/- 1.32e-10]  ok=True  ODE cross-check: P=0.00021191806 4P+E'/m0=-0.0037841316
+max over d of 4P+E'/m0: [-0.0037841316 +/- 2.88e-12]
+d=8 closed form vs 2F1: [1327.916399 +/- 3.68e-7] [1327.916399 +/- 3.68e-7]
+(H11) sup|P4|,|P4'|,|B|,|B'| on z in [-1,0]: ['1.0', '1.64691', '2.08333', '2.29167'] claimed <= 1,3,3,4
+  s=-2.3: Wronskian=1.0  residual of Q4 equation=-2.57e-21
+  s=-0.4: Wronskian=1.0  residual of Q4 equation=1.36e-20
+exit 0
+
+=== C02_review_indep_join_k1_d2: python3 review/indep_join.py 1 2 4 13 64
+(k,d)=(1,2) horizon S^4: 7 closed matches for 2^-13.0<=p<=2^-4.0
+  p=0.05069738275 A*=0.9962581431 b_o=0.57050340 c_o=0.58436664 full 6-component mismatch=3.99e-02 W4(centre)=2.5769
+  p=0.01940618866 A*=0.9994393679 b_o=0.57901424 c_o=0.57569304 full 6-component mismatch=5.22e-11 W4(centre)=2.4626
+  p=0.01003691068 A*=0.9998518028 b_o=0.57796247 c_o=0.57673939 full 6-component mismatch=3.52e-03 W4(centre)=2.4932
+  p=0.003833241596 A*=0.9999783129 b_o=0.57720448 c_o=0.57749611 full 6-component mismatch=1.56e-09 W4(centre)=2.5033
+  p=0.001981923502 A*=0.9999942170 b_o=0.57729661 c_o=0.57740394 full 6-component mismatch=3.09e-04 W4(centre)=2.5006
+  p=0.000756889332 A*=0.9999991561 b_o=0.57736306 c_o=0.57733748 full 6-component mismatch=6.82e-09 W4(centre)=2.4997
+  p=0.0003912915067 A*=0.9999997746 b_o=0.57735498 c_o=0.57734556 full 6-component mismatch=2.71e-05 W4(centre)=2.4999
+  successive ratios [np.float64(0.38278482255096175), np.float64(0.5172015409857998), np.float64(0.38191448726050636), np.float64(0.5170358957176061), np.float64(0.3818963401765526), np.float64(0.5169732088830575)] predicted (J2) 0.19744179036948958
+exit 0
+
+=== C03_review_indep_join_k5_d2: python3 review/indep_join.py 5 2 4 13 64
+(k,d)=(5,2) horizon S^8: 7 closed matches for 2^-13.0<=p<=2^-4.0
+  p=0.03024650699 A*=0.9986653265 b_o=0.56861766 c_o=0.58623401 full 6-component mismatch=5.82e-02 W4(centre)=4.6619
+  p=0.01255304149 A*=0.9997648525 b_o=0.57987111 c_o=0.57483510 full 6-component mismatch=3.91e-11 W4(centre)=4.4389
+  p=0.005980746673 A*=0.9999473549 b_o=0.57812761 c_o=0.57657410 full 6-component mismatch=5.13e-03 W4(centre)=4.4857
+  p=0.0024791893 A*=0.9999909235 b_o=0.57712918 c_o=0.57757141 full 6-component mismatch=4.60e-09 W4(centre)=4.5054
+  p=0.001180897698 A*=0.9999979467 b_o=0.57728212 c_o=0.57741843 full 6-component mismatch=4.50e-04 W4(centre)=4.5013
+  p=0.0004895138995 A*=0.9999996470 b_o=0.57736967 c_o=0.57733087 full 6-component mismatch=6.48e-09 W4(centre)=4.4995
+  p=0.0002320151945 A*=0.9999999207 b_o=0.57735615 c_o=0.57734439 full 6-component mismatch=3.92e-05 W4(centre)=4.4999
+  successive ratios [np.float64(0.4150245015849205), np.float64(0.4764380552163332), np.float64(0.4145283917548699), np.float64(0.4763241348188221), np.float64(0.4145269316107465), np.float64(0.4739705956350719)] predicted (J2) 0.19744179036948958
+exit 0
+
+=== C04_review_indep_join_k7_d2: python3 review/indep_join.py 7 2 4 13 64
+(k,d)=(7,2) horizon S^10: 7 closed matches for 2^-13.0<=p<=2^-4.0
+  p=0.05557310241 A*=0.9952877135 b_o=0.54782118 c_o=0.60753893 full 6-component mismatch=5.81e-12 W4(centre)=6.3449
+  p=0.02665006571 A*=0.9989638695 b_o=0.56811154 c_o=0.58674099 full 6-component mismatch=6.49e-02 W4(centre)=5.7081
+  p=0.0110177323 A*=0.9998188148 b_o=0.58002574 c_o=0.57468002 full 6-component mismatch=1.08e-09 W4(centre)=5.4262
+  p=0.00526892143 A*=0.9999591390 b_o=0.57817234 c_o=0.57652938 full 6-component mismatch=5.73e-03 W4(centre)=5.4816
+  p=0.00217590965 A*=0.9999930080 b_o=0.57711557 c_o=0.57758500 full 6-component mismatch=1.65e-09 W4(centre)=5.5065
+  p=0.001040410113 A*=0.9999984062 b_o=0.57727818 c_o=0.57742237 full 6-component mismatch=5.02e-04 W4(centre)=5.5016
+  p=0.0002054794428 A*=0.9999999378 b_o=0.57735660 c_o=0.57734394 full 6-component mismatch=4.41e-05 W4(centre)=5.4999
+  successive ratios [np.float64(0.47954972013651814), np.float64(0.41342233142093027), np.float64(0.4782219506144859), np.float64(0.4129706010541074), np.float64(0.47814950085294927), np.float64(0.19749850582457548)] predicted (J2) 0.19744179036948958
+exit 0
+
+=== C05_review_indep_join_k6_d3: python3 review/indep_join.py 6 3 4 13 64
+(k,d)=(6,3) horizon S^10: 8 closed matches for 2^-13.0<=p<=2^-4.0
+  p=0.05500658798 A*=0.9968235110 b_o=0.69861766 c_o=0.50904334 full 6-component mismatch=5.89e-11 W4(centre)=2.3508
+  p=0.02500460635 A*=0.9993634530 b_o=0.70544219 c_o=0.50177001 full 6-component mismatch=1.52e-02 W4(centre)=2.2200
+  p=0.01145229965 A*=0.9998672700 b_o=0.70747874 c_o=0.49960555 full 6-component mismatch=3.96e-09 W4(centre)=2.1935
+  p=0.005197710832 A*=0.9999727288 b_o=0.70717894 c_o=0.49992347 full 6-component mismatch=6.56e-04 W4(centre)=2.1991
+  p=0.001086244546 A*=0.9999988097 b_o=0.70710359 c_o=0.50000338 full 6-component mismatch=2.87e-05 W4(centre)=2.2000
+  p=0.0003576260488 A*=0.9999998710 b_o=0.70710728 c_o=0.49999947 full 6-component mismatch=1.88e-06 W4(centre)=2.2000
+  p=0.0001351263082 A*=0.9999999816 b_o=0.70710676 c_o=0.50000002 full 6-component mismatch=2.30e-07 W4(centre)=2.2000
+  p=0.0001347510931 A*=0.9999999817 b_o=0.70710676 c_o=0.50000002 full 6-component mismatch=2.27e-07 W4(centre)=2.2000
+  successive ratios [np.float64(0.45457475672442454), np.float64(0.45800759608857006), np.float64(0.45385739044302964), np.float64(0.2089851823834376), np.float64(0.3292316174148126), np.float64(0.37784246613685096), np.float64(0.9972232265330827)] predicted (J2) 0.20787957635076193
+exit 0
+
+=== D: summary.py (added for this submission)
+Decisive inequalities of the interval certificates (computed bound vs required threshold), and cell counts.
+"ratio" = threshold / bound, or |bound| / error, as labelled; "margin" = bound / threshold - 1.
+
+n = 3 (d = 2): matching_certificate.py, (D14) on 2^-13 <= p <= 1 and the tail input (D15)
+ default: tail norm R <= 0.000577673 (needs < 1e-3, ratio 1.73); relative derivative defect <= 0.00623471 (needs < 1/50 = 0.02, ratio 3.21); 8933 closed cells; 5 nonconstant pole brackets
+  ok    n=3 default: 0 < R < 1e-3 and defect < 1/50
+  ok    n=3 default: 8933 cells as stated in proof.md (8933)
+  ok    n=3 default: defect below 0.00624 as stated in proof.md
+  ok    n=3 default: five nonconstant pole brackets
+ refined: tail norm R <= 0.000577637 (needs < 1e-3, ratio 1.73); relative derivative defect <= 0.00586777 (needs < 1/50 = 0.02, ratio 3.41); 6246 closed cells; 5 nonconstant pole brackets
+  ok    n=3 refined: 0 < R < 1e-3 and defect < 1/50
+  ok    n=3 refined: 6246 cells as stated in proof.md (6246)
+  ok    n=3 refined: defect below 0.00588 as stated in proof.md
+  ok    n=3 refined: five nonconstant pole brackets
+
+n = 4..7 (d = 3..6): dimension_certificate.py, (H10) on 2^-18 <= p <= 1 and the uniform tail
+ n=4 default: tail norm <= 7.7051e-07 (needs < 1e-6); defect <= 0.000895694 (needs < 1/40); radial, angular margins >= 0.5923, 1.563 (need > 0); 142 cells
+  ok    n=4 default: tail conditions
+  ok    n=4 default: 142 cells as in the table of proof.md (142)
+ n=4 refined: tail norm <= 7.70502e-07 (needs < 1e-6); defect <= 0.000819322 (needs < 1/40); radial, angular margins >= 0.5925, 1.563 (need > 0); 142 cells
+  ok    n=4 refined: tail conditions
+  ok    n=4 refined: 142 cells as in the table of proof.md (142)
+ n=5 default: tail norm <= 3.12246e-08 (needs < 1e-6); defect <= 0.00145112 (needs < 1/40); radial, angular margins >= 0.7624, 1.528 (need > 0); 142 cells
+  ok    n=5 default: tail conditions
+  ok    n=5 default: 142 cells as in the table of proof.md (142)
+ n=5 refined: tail norm <= 3.12243e-08 (needs < 1e-6); defect <= 0.00131571 (needs < 1/40); radial, angular margins >= 0.7629, 1.528 (need > 0); 142 cells
+  ok    n=5 refined: tail conditions
+  ok    n=5 refined: 142 cells as in the table of proof.md (142)
+ n=6 default: tail norm <= 1.58285e-09 (needs < 1e-6); defect <= 0.00423002 (needs < 1/40); radial, angular margins >= 0.8852, 1.351 (need > 0); 266 cells
+  ok    n=6 default: tail conditions
+  ok    n=6 default: 266 cells as in the table of proof.md (266)
+ n=6 refined: tail norm <= 1.58277e-09 (needs < 1e-6); defect <= 0.00370451 (needs < 1/40); radial, angular margins >= 0.8879, 1.353 (need > 0); 259 cells
+  ok    n=6 refined: tail conditions
+  ok    n=6 refined: 259 cells as in the table of proof.md (259)
+ n=7 default: tail norm <= 1.01241e-10 (needs < 1e-6); defect <= 0.0123748 (needs < 1/40); radial, angular margins >= 0.8946, 0.9238 (need > 0); 507 cells
+  ok    n=7 default: tail conditions
+  ok    n=7 default: 507 cells as in the table of proof.md (507)
+ n=7 refined: tail norm <= 1.01225e-10 (needs < 1e-6); defect <= 0.0105984 (needs < 1/40); radial, angular margins >= 0.9124, 0.9416 (need > 0); 499 cells
+  ok    n=7 refined: tail conditions
+  ok    n=7 refined: 499 cells as in the table of proof.md (499)
+n = 8 (d = 7): dimension_certificate.py --d 7, sign split on 2^-18 <= p <= 1 and the tail (H11)
+ n=8 default: input Wronskian mW in [-9.34e-12, -8.66e-12], outer error <= 1.96405e-12; mW + error <= -6.696e-12 (needs < 0; |mW| / error >= 4.41); 831 cells
+  ok    n=8 default: (H11) mW + error < 0
+  ok    n=8 default: mW in (-9.4,-8.6)e-12 and error < 1.965e-12 as stated in proof.md
+  ok    n=8 default: 831 cells as in the table of proof.md (831)
+ n=8 refined: input Wronskian mW in [-9.325e-12, -8.675e-12], outer error <= 1.96392e-12; mW + error <= -6.711e-12 (needs < 0; |mW| / error >= 4.42); 799 cells
+  ok    n=8 refined: (H11) mW + error < 0
+  ok    n=8 refined: mW in (-9.4,-8.6)e-12 and error < 1.965e-12 as stated in proof.md
+  ok    n=8 refined: 799 cells as in the table of proof.md (799)
+n = 9..25 (d = 8..24): dimension_certificate.py, sign split on 2^-18 <= p <= 1 and the tail (H14)
+ n=9 default: tail linear input <= -0.00660398, quadratic error <= 2.91037e-06 (sum needs < 0; ratio 2.27e+03); 297 cells
+  ok    n=9 default: (H14) linear input + error < 0
+  ok    n=9 default: 297 cells as listed in proof.md (297)
+ n=9 refined: tail linear input <= -0.00660398, quadratic error <= 2.91037e-06 (sum needs < 0; ratio 2.27e+03); 297 cells
+  ok    n=9 refined: (H14) linear input + error < 0
+ n=10 default: tail linear input <= -0.00753505, quadratic error <= 3.90699e-06 (sum needs < 0; ratio 1.93e+03); 183 cells
+  ok    n=10 default: (H14) linear input + error < 0
+  ok    n=10 default: 183 cells as listed in proof.md (183)
+ n=10 refined: tail linear input <= -0.00753505, quadratic error <= 3.90699e-06 (sum needs < 0; ratio 1.93e+03); 181 cells
+  ok    n=10 refined: (H14) linear input + error < 0
+ n=11 default: tail linear input <= -0.00774002, quadratic error <= 5.09808e-06 (sum needs < 0; ratio 1.52e+03); 185 cells
+  ok    n=11 default: (H14) linear input + error < 0
+  ok    n=11 default: 185 cells as listed in proof.md (185)
+ n=11 refined: tail linear input <= -0.00774002, quadratic error <= 5.09808e-06 (sum needs < 0; ratio 1.52e+03); 184 cells
+  ok    n=11 refined: (H14) linear input + error < 0
+ n=12 default: tail linear input <= -0.00759459, quadratic error <= 6.49978e-06 (sum needs < 0; ratio 1.17e+03); 189 cells
+  ok    n=12 default: (H14) linear input + error < 0
+  ok    n=12 default: 189 cells as listed in proof.md (189)
+ n=12 refined: tail linear input <= -0.00759459, quadratic error <= 6.49978e-06 (sum needs < 0; ratio 1.17e+03); 189 cells
+  ok    n=12 refined: (H14) linear input + error < 0
+ n=13 default: tail linear input <= -0.00729185, quadratic error <= 8.12815e-06 (sum needs < 0; ratio 897); 196 cells
+  ok    n=13 default: (H14) linear input + error < 0
+  ok    n=13 default: 196 cells as listed in proof.md (196)
+ n=13 refined: tail linear input <= -0.00729185, quadratic error <= 8.12815e-06 (sum needs < 0; ratio 897); 196 cells
+  ok    n=13 refined: (H14) linear input + error < 0
+ n=14 default: tail linear input <= -0.00692765, quadratic error <= 9.99917e-06 (sum needs < 0; ratio 693); 202 cells
+  ok    n=14 default: (H14) linear input + error < 0
+  ok    n=14 default: 202 cells as listed in proof.md (202)
+ n=14 refined: tail linear input <= -0.00692765, quadratic error <= 9.99917e-06 (sum needs < 0; ratio 693); 202 cells
+  ok    n=14 refined: (H14) linear input + error < 0
+ n=15 default: tail linear input <= -0.00654887, quadratic error <= 1.21288e-05 (sum needs < 0; ratio 540); 211 cells
+  ok    n=15 default: (H14) linear input + error < 0
+  ok    n=15 default: 211 cells as listed in proof.md (211)
+ n=15 refined: tail linear input <= -0.00654887, quadratic error <= 1.21288e-05 (sum needs < 0; ratio 540); 210 cells
+  ok    n=15 refined: (H14) linear input + error < 0
+ n=16 default: tail linear input <= -0.00617802, quadratic error <= 1.45328e-05 (sum needs < 0; ratio 425); 215 cells
+  ok    n=16 default: (H14) linear input + error < 0
+  ok    n=16 default: 215 cells as listed in proof.md (215)
+ n=16 refined: tail linear input <= -0.00617802, quadratic error <= 1.45328e-05 (sum needs < 0; ratio 425); 214 cells
+  ok    n=16 refined: (H14) linear input + error < 0
+ n=17 default: tail linear input <= -0.00582547, quadratic error <= 1.72271e-05 (sum needs < 0; ratio 338); 222 cells
+  ok    n=17 default: (H14) linear input + error < 0
+  ok    n=17 default: 222 cells as listed in proof.md (222)
+ n=17 refined: tail linear input <= -0.00582547, quadratic error <= 1.72271e-05 (sum needs < 0; ratio 338); 221 cells
+  ok    n=17 refined: (H14) linear input + error < 0
+ n=18 default: tail linear input <= -0.0054954, quadratic error <= 2.02274e-05 (sum needs < 0; ratio 272); 279 cells
+  ok    n=18 default: (H14) linear input + error < 0
+  ok    n=18 default: 279 cells as listed in proof.md (279)
+ n=18 refined: tail linear input <= -0.0054954, quadratic error <= 2.02274e-05 (sum needs < 0; ratio 272); 229 cells
+  ok    n=18 refined: (H14) linear input + error < 0
+ n=19 default: tail linear input <= -0.00518891, quadratic error <= 2.35494e-05 (sum needs < 0; ratio 220); 347 cells
+  ok    n=19 default: (H14) linear input + error < 0
+  ok    n=19 default: 347 cells as listed in proof.md (347)
+ n=19 refined: tail linear input <= -0.00518891, quadratic error <= 2.35494e-05 (sum needs < 0; ratio 220); 234 cells
+  ok    n=19 refined: (H14) linear input + error < 0
+ n=20 default: tail linear input <= -0.0049055, quadratic error <= 2.72089e-05 (sum needs < 0; ratio 180); 357 cells
+  ok    n=20 default: (H14) linear input + error < 0
+  ok    n=20 default: 357 cells as listed in proof.md (357)
+ n=20 refined: tail linear input <= -0.0049055, quadratic error <= 2.72089e-05 (sum needs < 0; ratio 180); 277 cells
+  ok    n=20 refined: (H14) linear input + error < 0
+ n=21 default: tail linear input <= -0.00464393, quadratic error <= 3.12214e-05 (sum needs < 0; ratio 149); 364 cells
+  ok    n=21 default: (H14) linear input + error < 0
+  ok    n=21 default: 364 cells as listed in proof.md (364)
+ n=21 refined: tail linear input <= -0.00464393, quadratic error <= 3.12214e-05 (sum needs < 0; ratio 149); 356 cells
+  ok    n=21 refined: (H14) linear input + error < 0
+ n=22 default: tail linear input <= -0.00440264, quadratic error <= 3.56026e-05 (sum needs < 0; ratio 124); 371 cells
+  ok    n=22 default: (H14) linear input + error < 0
+  ok    n=22 default: 371 cells as listed in proof.md (371)
+ n=22 refined: tail linear input <= -0.00440264, quadratic error <= 3.56026e-05 (sum needs < 0; ratio 124); 370 cells
+  ok    n=22 refined: (H14) linear input + error < 0
+ n=23 default: tail linear input <= -0.00417997, quadratic error <= 4.0368e-05 (sum needs < 0; ratio 104); 379 cells
+  ok    n=23 default: (H14) linear input + error < 0
+  ok    n=23 default: 379 cells as listed in proof.md (379)
+ n=23 refined: tail linear input <= -0.00417997, quadratic error <= 4.0368e-05 (sum needs < 0; ratio 104); 376 cells
+  ok    n=23 refined: (H14) linear input + error < 0
+ n=24 default: tail linear input <= -0.00397432, quadratic error <= 4.55333e-05 (sum needs < 0; ratio 87.3); 592 cells
+  ok    n=24 default: (H14) linear input + error < 0
+  ok    n=24 default: 592 cells as listed in proof.md (592)
+ n=24 refined: tail linear input <= -0.00397432, quadratic error <= 4.55333e-05 (sum needs < 0; ratio 87.3); 387 cells
+  ok    n=24 refined: (H14) linear input + error < 0
+ n=25 default: tail linear input <= -0.00378413, quadratic error <= 5.11139e-05 (sum needs < 0; ratio 74); 982 cells
+  ok    n=25 default: (H14) linear input + error < 0
+  ok    n=25 default: 982 cells as listed in proof.md (982)
+ n=25 refined: tail linear input <= -0.00378413, quadratic error <= 5.11139e-05 (sum needs < 0; ratio 74); 389 cells
+  ok    n=25 refined: (H14) linear input + error < 0
+ n=9..25 default: largest linear input -0.00378413 (proof.md: < -0.00378), largest error 5.11139e-05 (proof.md: < 0.000052); smallest ratio 74 at n=25
+  ok    n=9..25 default: bounds stated in proof.md
+ n=9..25 refined: largest linear input -0.00378413 (proof.md: < -0.00378), largest error 5.11139e-05 (proof.md: < 0.000052); smallest ratio 74 at n=25
+  ok    n=9..25 refined: bounds stated in proof.md
+
+n >= 26: high_dimension_certificate.py, one box 0 <= 1/n <= 5/128, 0 <= a0 <= 1, 0 <= w(-4) <= 1/2, (H27)
+ default (Taylor order 6, 128 steps, 3588 boxes, depth 6):
+   early part: largest certified upper bound of z = -0.41258861488 (needs < -1/16 = -0.0625)
+   late part: smallest certified lower bound of max(z,w) = 0.000987883221619 (needs > 1/1024 = 0.0009765625); margin 1.16% (about 1.2%) above the threshold
+  ok    n>=26 default: (H27) both parts
+  ok    n>=26 default: 3588 boxes, depth 6 as stated in proof.md
+ refined (Taylor order 7, 256 steps, 3001 boxes, depth 6):
+   early part: largest certified upper bound of z = -0.419240813597 (needs < -1/16 = -0.0625)
+   late part: smallest certified lower bound of max(z,w) = 0.0010463714904 (needs > 1/1024 = 0.0009765625); margin 7.15% (about 7.1%) above the threshold
+  ok    n>=26 refined: (H27) both parts
+  ok    n>=26 refined: 3001 boxes, depth 6 as stated in proof.md
+
+Review agent's re-check of the constants of (H14) and (H11) (review/arb_constants.py)
+ (H14), d = 8..24, Arb balls: 17 of 17 dimensions have P > 0 and 4P+E'/m0 + err < 0; largest 4P+E'/m0 = [-0.0037841316 +/- 2.88e-12]
+ (H11) bounds |P4|, |P4'|, |B|, |B'| on [-1,0], sampled on a 20,001-point grid (not an interval bound): '1.0', '1.64691', '2.08333', '2.29167'; proof.md uses 1, 3, 3, 4
+  ok    review (H14): all 17 dimensions pass
+  ok    review (H11): sampled sups below 1, 3, 3, 4
+
+Review agent's independent shooting for (J1) (review/indep_join.py, floating point, not a proof).
+ A bisection sign change counts as a match only if all six matching components agree to < 1e-6 (the review's
+ rule). For (k,d)=(6,3) the review also excludes p < 2e-3, where its double-precision shooting loses resolution.
+ (k,d)=(1,2), horizon S^4: 7 sign changes, 3 matches: p=0.01940618866 (mismatch 5.2e-11, W4 2.46), p=0.003833241596 (mismatch 1.6e-09, W4 2.5), p=0.000756889332 (mismatch 6.8e-09, W4 2.5); successive ratios 0.1975, 0.1975; (J2) predicts 0.1974
+  ok    (J1) shooting (1,2): at least two matches, all W4 > 0
+   first match vs the run's check_sphere_construction.py (p=0.019406188609): relative difference 2.6e-09
+ (k,d)=(5,2), horizon S^8: 7 sign changes, 3 matches: p=0.01255304149 (mismatch 3.9e-11, W4 4.44), p=0.0024791893 (mismatch 4.6e-09, W4 4.51), p=0.0004895138995 (mismatch 6.5e-09, W4 4.5); successive ratios 0.1975, 0.1974; (J2) predicts 0.1974
+  ok    (J1) shooting (5,2): at least two matches, all W4 > 0
+ (k,d)=(7,2), horizon S^10: 7 sign changes, 3 matches: p=0.05557310241 (mismatch 5.8e-12, W4 6.34), p=0.0110177323 (mismatch 1.1e-09, W4 5.43), p=0.00217590965 (mismatch 1.7e-09, W4 5.51); successive ratios 0.1983, 0.1975; (J2) predicts 0.1974
+  ok    (J1) shooting (7,2): at least two matches, all W4 > 0
+ (k,d)=(6,3), horizon S^10: 8 sign changes, 2 matches: p=0.05500658798 (mismatch 5.9e-11, W4 2.35), p=0.01145229965 (mismatch 4.0e-09, W4 2.19); successive ratios 0.2082; (J2) predicts 0.2079
+   not counted (p < 2e-3): p=0.0001351263082 (mismatch 2.3e-07), p=0.0001347510931 (mismatch 2.3e-07)
+  ok    (J1) shooting (6,3): at least two matches, all W4 > 0
+
+summary: all comparisons passed
+exit 0
+
+ALL CHECKS PASSED

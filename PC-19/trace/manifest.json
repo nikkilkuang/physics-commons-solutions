@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-19",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 20551,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "The whole run is included: every item of the Codex exec --json stream of the single agent, from its start at 2026-12-24T09:09:49Z to its end at 2026-12-25T09:07:37Z. The stream has no timestamps; times come from log.md and from date -u outputs in the stream. The stream does not contain the agent's inputs, among them the task prompt (a command-line argument of codex exec), the 10 automated prompts with which the harness's Stop hook refused the agent's attempts to stop, the summaries of the session's 59 automatic context compactions, from which the agent continued each time, and other inputs that Codex adds by itself. Nor does it contain the code of the agent's tool calls: Codex ran the agent in its code mode, and the 4,930 JavaScript cells, their outputs as returned to the agent, the write_stdin polls (841 calls in the cells' code), 2 image views, 1 clock read and 20 wait and 30 sleep calls are only in Codex's session file, which is not published. See README.md.",
+    "To keep the file small, long command outputs and command strings are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (4,525 outputs, 32,807,318 characters), outputs that are mostly numbers (tables) to 400 characters (354 outputs, 318,639 characters), and command strings to 2000 characters (657 commands, 2,921,020 characters). Agent messages are not cut. File-change records in this stream carry only the paths and kinds of the changed files, no patch bodies. The 1,214 commands with empty output have the result text '(no output)', so that their exit code is kept.",
+    "Dropped before conversion: the 10,243 item.started lines (each repeats the later item.completed record without its output) and the thread.started, turn.started and turn.completed bookkeeping lines (3). Codex exec --json streams contain no reasoning items, so there are no reasoning events.",
+    "Redacted before conversion: e-mail addresses (189, replaced by <email>), file-system names (26, <fs>), private IP addresses (26) and one public IP address, both replaced by <ip>. Keys, tokens, private paths, user and host names were also covered by the redaction. No request-trace strings or block-page ids were found. During conversion, 28 home-directory paths (/home/agent inside the container) were shortened to /home/[removed]."
+  ],
+  "removed": {
+    "home directory": 28
+  },
+  "sources": [
+    {
+      "file": "prep_all.jsonl",
+      "sha256": "30b292dc12ebb8cc408ed8842765c2376a688cbd58f86b970ea7a6964141be3b",
+      "records": 10510
+    }
+  ]
+}

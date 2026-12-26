@@ -1,0 +1,42 @@
+{
+  "problem": "PC-19",
+  "problem_title": "Classification of static vacuum near-horizon geometries for positive Λ",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-19",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T09:09:49Z",
+  "end_utc": "2026-12-25T09:07:37Z",
+  "wall_clock_h": 23.96,
+  "api_cost_usd_estimated": 765,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "records_in_stream": {
+    "lines": 20756,
+    "command_executions": 10041,
+    "file_changes": 202,
+    "agent_messages": 264,
+    "harness_error_items": 2,
+    "stream_reconnect_errors": 1,
+    "item_started_lines": 10243,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "b7309ab4faa34ef38547241126a1a76d26e9e11715183cd91556d7ae0273021f",
+    "sha256_uncompressed": "27663b57d9c8d729d693df04a5b2b5ebe9c5d2e2461c21b2375bf26cd61420ba",
+    "bytes_uncompressed": 11872226,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 20551,
+    "timestamps_in_stream": false,
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}
