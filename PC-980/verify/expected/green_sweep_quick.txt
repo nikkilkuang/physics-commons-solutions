@@ -1,0 +1,12 @@
+cases 104 errors 0
+mid-super     m=   2 n= 8  max K*B=  4.330  max K/B=0.714  worst s=1 lev=0 alpha=0.04  Wspread<=6e-11
+mid-super     m=   8 n=12  max K*B=  4.955  max K/B=0.0711  worst s=1 lev=0 alpha=0.16  Wspread<=4e-11
+thr-nonsuper  m=   2 n=16  max K*B=  3.077  max K/B=0.189  worst s=-1 lev=2 alpha=1.02  Wspread<=3e-11
+thr-nonsuper  m=   8 n=24  max K*B=  4.930  max K/B=0.0482  worst s=-1 lev=4 alpha=4.08  Wspread<=4e-11
+thr-super     m=   2 n=16  max K*B=  6.987  max K/B=1.75  worst s=-1 lev=0 alpha=0.99998  Wspread<=1e-10
+thr-super     m=   8 n=24  max K*B= 13.204  max K/B=0.206  worst s=-1 lev=0 alpha=4  Wspread<=1e-10
+trapping      m=   2 n= 2  max K*B=  2.754  max K/B=0.172  worst s=-1 lev=2 alpha=1.23645466654  Wspread<=4e-11
+trapping      m=   8 n= 2  max K*B=  4.379  max K/B=0.0429  worst s=-1 lev=4 alpha=4.10785678619  Wspread<=2e-11
+m=2 overall max K*B=6.987 max K/B=1.75
+m=8 overall max K*B=13.204 max K/B=0.206
+largest Wronskian spread over all cases 1e-10

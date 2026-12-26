@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-980",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 16325,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "All records of the Codex exec --json stream of the single agent are included, from its first to its last completed item (2026-12-24T09:23:23Z to 2026-12-25T09:11:32Z). The stream has no timestamps, so every t is null; log.md gives the times. Not in the exec --json stream, and so not here: the task prompt, which Codex receives as an argument, and the 19 automated prompts with which the harness's Stop hook refused the agent's attempts to stop (2026-12-24T10:01Z to 2026-12-25T04:29Z; text in proof.md §I.7).",
+    "Long command outputs and command strings are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (4374 outputs, 41,817,016 characters), outputs that are mostly numbers (tables) to 400 characters (175 outputs, 105,279 characters), and command strings to 2000 characters (535 commands, 2,190,705 characters). Agent messages are not cut. File-change records in this stream carry only the paths and kinds of the changed files, no patch bodies. The 748 commands with empty output have the result text '(no output)', so that their exit code is kept.",
+    "Dropped before conversion: the 8220 item.started lines and the thread.started / turn.started bookkeeping lines (2). 8218 of the item.started lines repeat a later item.completed record without its output. The other two (item_8490 and item_8491) are runs of verify_forced_core_constants.py for unclaimed supplements, started between events 16259 and 16260 (about 09:08Z, before the log entry headed 09:09:41Z); they were still running when the run ended and have no event here. Codex exec --json streams contain no reasoning items, so there are no reasoning events.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced by placeholders (<email>, <ip>, <fs>, ...)."
+  ],
+  "removed": {
+    "home directory": 9
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "76e825fe751f07a1c5f9ca3869b71922ee62831150e942336f0f3da7e4b61166",
+      "records": 8523
+    }
+  ]
+}

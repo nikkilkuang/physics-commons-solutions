@@ -1,0 +1,7 @@
+Four residuals in (R5), both conjugations in (R10) and the two-row determinant: exact.
+Six radial source scales and thirty observer caps; maximum normalized inner-integral discrepancy 0.000e+00. Axial summation and derivative count exact.
+s=-1, m=1, 2w-m=-0.26000000, scaled errors K,K',K''/2 8.387e-11 6.845e-09 7.928e-07, frozen-boundary discrepancy 4.419e+00.
+s=+1, m=1, 2w-m=+0.16000000, scaled errors K,K',K''/2 1.069e-11 1.495e-08 3.371e-07, frozen-boundary discrepancy 4.432e-01.
+s=+1, m=1, 2w-m=-0.00048828, scaled errors K,K',K''/2 3.250e-11 3.441e-09 1.137e-07, frozen-boundary discrepancy 1.288e-01.
+s=-1, m=2, 2w-m=+0.00195312, scaled errors K,K',K''/2 1.604e-11 1.149e-08 7.178e-07, frozen-boundary discrepancy 1.389e-02.
+Maximum collocation refinement 4.484e-12; independent real-frequency step comparison 7.500e-07.

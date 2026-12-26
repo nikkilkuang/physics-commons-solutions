@@ -1,0 +1,7 @@
+The quadratic gap in ell-1, the signed Wronskian and the 29-derivative and axial-tail counts are exact.
+Uniform sum of rescaled cell suprema 5.159472534786.
+2688 real spatial factors through R=2^64; largest ratio of the two sides of (R21) with unit constant 21.36570175.
+m=+0, ell=1, s=-1, R=2048, relative scaled errors K,K',K''/2 1.386e-11 5.757e-10 1.909e-07; radial-grid change 1.448e-13.
+m=+1, ell=1, s=+1, R=16384, relative scaled errors K,K',K''/2 1.619e-11 2.915e-10 2.900e-08; radial-grid change 8.144e-14.
+m=-2, ell=3, s=-1, R=65536, relative scaled errors K,K',K''/2 1.145e-11 9.462e-11 9.869e-08; radial-grid change 2.021e-14.
+m=+2, ell=2, s=+1, R=262144, relative scaled errors K,K',K''/2 1.402e-11 3.340e-11 8.855e-10; radial-grid change 2.254e-14.

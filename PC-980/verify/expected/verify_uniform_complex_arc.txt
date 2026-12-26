@@ -1,0 +1,6 @@
+R53: exact block diagonalization, differentiated inverse, Optical integral 1/4, coupling 1/5, frequency cutoff 1024N and Green prefactor 3 passed.
+75 physical modal matrices on both sides of the imaginary axis: least observed Im(q)/(p Im(z)) 0.979346115; largest differentiated-gauge error 7.663e-13.
+m=+3, s=+1, dimension 4, arg(z)=0.31: coupled/raw normalized Green discrepancy 1.133e-13, wall refinement 3.141e-14, largest ratio to R53 0.004625.
+m=+0, s=-1, dimension 5, arg(z)=1.17: coupled/raw normalized Green discrepancy 2.902e-14, wall refinement 3.155e-14, largest ratio to R53 0.007291.
+m=-2, s=+1, dimension 4, arg(z)=2.64: coupled/raw normalized Green discrepancy 1.098e-13, wall refinement 1.451e-13, largest ratio to R53 0.006566.
+Defective test at z=8192i: coupled Green versus scalar value plus its nilpotent derivative, relative to the nilpotent term 3.369e-07.

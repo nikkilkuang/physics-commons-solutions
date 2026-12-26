@@ -1,0 +1,9 @@
+cases 420 errors 0  m range 1 .. 8
+mid              n=  32  max R=4.62  at m=1 s=-1 l=1 d=-0.1
+sync+            n=  90  max R=1.48  at m=1 s=-1 l=2 d=0.01
+sync-            n= 210  max R=5.01  at m=1 s=-1 l=1 d=-0.0001
+trap             n=  16  max R=0.927  at m=1 s=-1 l=2 d=0.319
+zero+            n=  72  max R=2.37  at m=1 s=-1 l=1 d=-0.8
+overall max R=5.01 at m=1 s=-1 l=1 d=-0.0001
+largest Wronskian spread 5e-11
+(R3) test: PASS

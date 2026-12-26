@@ -1,0 +1,2 @@
+Angular square, separated radial equation, spin reversal, current and determinant: exact.
+Both end expansions satisfy the three-term recurrence exactly.

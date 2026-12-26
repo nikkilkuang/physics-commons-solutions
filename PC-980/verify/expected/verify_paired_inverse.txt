@@ -1,0 +1,14 @@
+Forced system, opposite-spin square, flux matrix and both symmetrizers: exact
+trapping top, s=-1, m=2, ell=6, w=1.6231384706, C=1.3602434e+03, |K|=0.251975274, scaled error=4.709e-12, flux defect=3.743e-11, kmin^2 max|psi_small,1|/sqrt(C)=1.32494
+trapping top, s=+1, m=2, ell=6, w=1.6231384706, C=1.3602434e+03, |K|=0.24128813, scaled error=8.578e-12, flux defect=3.743e-11, kmin^2 max|psi_small,1|/sqrt(C)=1.26019
+trapping top, s=-1, m=-2, ell=10, w=2.0098890059, C=1.4424007e+04, |K|=0.14880604, scaled error=1.166e-10, flux defect=3.979e-11, kmin^2 max|psi_small,1|/sqrt(C)=1.67513
+trapping top, s=+1, m=-2, ell=10, w=2.0098890059, C=1.4424007e+04, |K|=0.140707352, scaled error=5.387e-11, flux defect=3.979e-11, kmin^2 max|psi_small,1|/sqrt(C)=1.58002
+Auxiliary moving double turning point, m=8, s=+1, x_min=0.09, x_min^(1/4)|K|=0.029024923, scaled difference=5.959e-11
+Auxiliary moving double turning point, m=8, s=+1, x_min=0.003, x_min^(1/4)|K|=0.015498255, scaled difference=5.837e-11
+Auxiliary moving double turning point, m=8, s=+1, x_min=0.00012, x_min^(1/4)|K|=0.008829986, scaled difference=2.183e-11
+Angular dimension 31/38 at w=6: relative C difference 2.376e-32
+small constant, s=-1, m=1, ell=1, w=6, C=2.1835517e-08, |K|=0.017476046, scaled error=1.391e-11, flux defect=3.119e-11, kmin^2 max|psi_small,1|/sqrt(C)=0.248384
+small constant, s=+1, m=1, ell=1, w=6, C=2.1835517e-08, |K|=0.0172733357, scaled error=1.375e-11, flux defect=3.119e-11, kmin^2 max|psi_small,1|/sqrt(C)=0.248384
+Angular dimension 31/38 at w=10: relative C difference 2.985e-14
+small constant, s=-1, m=1, ell=1, w=10, C=6.8068117e-15, |K|=0.010402459, scaled error=8.637e-12, flux defect=5.613e-11, kmin^2 max|psi_small,1|/sqrt(C)=0.248988
+small constant, s=+1, m=1, ell=1, w=10, C=6.8068117e-15, |K|=0.0102806802, scaled error=1.176e-11, flux defect=5.614e-11, kmin^2 max|psi_small,1|/sqrt(C)=0.248988

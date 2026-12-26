@@ -1,0 +1,10 @@
+grid 20/16: horizon normal trace moment 0.59690441, max |d b0-q| 1.144e-16, max |d S_c| 7.051e-06, min |d s| 9.507e-01, physical evolution residual 1.102e-05
+evolved normal component, rectangle R=24: vertical absolute integral 1.1305e-04, contour residual 5.89e-17
+evolved normal component, rectangle R=48: vertical absolute integral 4.4933e-06, contour residual 2.48e-18
+evolved normal component, rectangle R=96: vertical absolute integral 1.0299e-07, contour residual 5.07e-17
+evolved normal component, rectangle R=192: vertical absolute integral 1.5293e-09, contour residual 4.09e-17
+grid 44/24: horizon normal trace moment 0.59690391, max |d b0-q| 2.220e-16, max |d S_c| 2.242e-06, min |d s| 9.507e-01, physical evolution residual 3.799e-06
+v=0.03, v^3 integral R^2 exp(-2v(R+2log R)) dR = 0.160124314
+v=0.003, v^3 integral R^2 exp(-2v(R+2log R)) dR = 0.232531104
+v=0.0003, v^3 integral R^2 exp(-2v(R+2log R)) dR = 0.247510143
+v=3e-05, v^3 integral R^2 exp(-2v(R+2log R)) dR = 0.249680886

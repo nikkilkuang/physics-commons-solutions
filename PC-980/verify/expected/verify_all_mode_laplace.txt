@@ -1,0 +1,6 @@
+Exact rotating-time conjugation, angular lower bound, derivative of the rotation, four energy costs, both flux traces and prefactor 2 passed.
+100 stationary complex Maxwell-spin jets from the unshifted equation: max energy-identity residual/e 3.610e-14, least margin J'/(2e)-(Im z-3) 2.761788.
+m=+0, spin=+1, z=+7.000+4.500j, n=4: coupled/original radial Green discrepancy 6.830e-15, wall/order change 1.331e-15, largest ratio to R55 0.008460.
+m=+24, spin=-1, z=+12.000+3.050j, n=4: coupled/original radial Green discrepancy 4.301e-15, wall/order change 9.005e-16, largest ratio to R55 0.000323.
+m=-64, spin=+1, z=-18.000+4.125j, n=3: coupled/original radial Green discrepancy 5.278e-16, wall/order change 4.965e-16, largest ratio to R55 0.005457.
+m=+96, spin=+1, z=+18.000+6.500j, n=4: coupled/original radial Green discrepancy 2.079e-16, wall/order change 1.974e-16, largest ratio to R55 0.010288.

@@ -1,0 +1,279 @@
+PC-980: full output of 'bash verify/run.sh' (quick mode), run from an empty copy of verify/.
+Date: 2026-12-26 (UTC), start time printed below. Interpreter: Python 3.12.16 with numpy 2.2.6, scipy 1.15.3, sympy 1.14.0, mpmath 1.3.0 (the pinned
+environment of the solver's container) plus numba 0.61.2 (needed by one helper module). Runtime 149 s, one core per program (part C uses 4 processes). Exit code 0.
+The same quick run in a fresh virtual environment built only from verify/requirements.txt (Python 3.12.16) also exited 0 (156 s);
+its output is identical to this one apart from the lines with run times.
+The full mode ('bash verify/run.sh full', 892 s on 16 cores with NPROC=12 in the fresh venv, exit 0) adds test B at m = 32 and 64 and test C on all
+1290 cases; their summaries matched verify/expected/green_sweep_full.txt and verify/expected/audit_r3_full.txt exactly (MATCH).
+Part A programs are the solver's, unchanged apart from spaces around '@' on four lines (syntax trees unchanged). Part B was written by a separate
+review agent and part C by a separate audit agent (both Claude, same model family), not by the solver. B and C are numerical tests, not part of the proof.
+----------------------------------------------------------------------------------------------------------------------------
+PC-980 checks, mode quick, started 2026-12-26T05:07:11Z
+Python 3.12.16 | numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0 | numba 0.61.2
+
+##### A. Programs of the solver run (unchanged), outputs compared with the run's transcript
+
+=== check_superradiance: exit 0, 1 s
+Angular square, separated radial equation, spin reversal, current and determinant: exact.
+Both end expansions satisfy the three-term recurrence exactly.
+
+=== verify_paired_inverse: exit 0, 21 s
+Forced system, opposite-spin square, flux matrix and both symmetrizers: exact
+trapping top, s=-1, m=2, ell=6, w=1.6231384706, C=1.3602434e+03, |K|=0.251975274, scaled error=4.709e-12, flux defect=3.743e-11, kmin^2 max|psi_small,1|/sqrt(C)=1.32494
+trapping top, s=+1, m=2, ell=6, w=1.6231384706, C=1.3602434e+03, |K|=0.24128813, scaled error=8.578e-12, flux defect=3.743e-11, kmin^2 max|psi_small,1|/sqrt(C)=1.26019
+trapping top, s=-1, m=-2, ell=10, w=2.0098890059, C=1.4424007e+04, |K|=0.14880604, scaled error=1.166e-10, flux defect=3.979e-11, kmin^2 max|psi_small,1|/sqrt(C)=1.67513
+trapping top, s=+1, m=-2, ell=10, w=2.0098890059, C=1.4424007e+04, |K|=0.140707352, scaled error=5.387e-11, flux defect=3.979e-11, kmin^2 max|psi_small,1|/sqrt(C)=1.58002
+Auxiliary moving double turning point, m=8, s=+1, x_min=0.09, x_min^(1/4)|K|=0.029024923, scaled difference=5.959e-11
+Auxiliary moving double turning point, m=8, s=+1, x_min=0.003, x_min^(1/4)|K|=0.015498255, scaled difference=5.837e-11
+Auxiliary moving double turning point, m=8, s=+1, x_min=0.00012, x_min^(1/4)|K|=0.008829986, scaled difference=2.183e-11
+Angular dimension 31/38 at w=6: relative C difference 2.376e-32
+small constant, s=-1, m=1, ell=1, w=6, C=2.1835517e-08, |K|=0.017476046, scaled error=1.391e-11, flux defect=3.119e-11, kmin^2 max|psi_small,1|/sqrt(C)=0.248384
+small constant, s=+1, m=1, ell=1, w=6, C=2.1835517e-08, |K|=0.0172733357, scaled error=1.375e-11, flux defect=3.119e-11, kmin^2 max|psi_small,1|/sqrt(C)=0.248384
+Angular dimension 31/38 at w=10: relative C difference 2.985e-14
+small constant, s=-1, m=1, ell=1, w=10, C=6.8068117e-15, |K|=0.010402459, scaled error=8.637e-12, flux defect=5.613e-11, kmin^2 max|psi_small,1|/sqrt(C)=0.248988
+small constant, s=+1, m=1, ell=1, w=10, C=6.8068117e-15, |K|=0.0102806802, scaled error=1.176e-11, flux defect=5.614e-11, kmin^2 max|psi_small,1|/sqrt(C)=0.248988
+
+=== verify_real_axis_proof: exit 0, 24 s
+Four residuals in (R5), both conjugations in (R10) and the two-row determinant: exact.
+Six radial source scales and thirty observer caps; maximum normalized inner-integral discrepancy 0.000e+00. Axial summation and derivative count exact.
+s=-1, m=1, 2w-m=-0.26000000, scaled errors K,K',K''/2 8.387e-11 6.845e-09 7.928e-07, frozen-boundary discrepancy 4.419e+00.
+s=+1, m=1, 2w-m=+0.16000000, scaled errors K,K',K''/2 1.069e-11 1.495e-08 3.371e-07, frozen-boundary discrepancy 4.432e-01.
+s=+1, m=1, 2w-m=-0.00048828, scaled errors K,K',K''/2 3.250e-11 3.441e-09 1.137e-07, frozen-boundary discrepancy 1.288e-01.
+s=-1, m=2, 2w-m=+0.00195312, scaled errors K,K',K''/2 1.604e-11 1.149e-08 7.178e-07, frozen-boundary discrepancy 1.389e-02.
+Maximum collocation refinement 4.484e-12; independent real-frequency step comparison 7.500e-07.
+
+=== verify_uniform_complex_arc: exit 0, 9 s
+R53: exact block diagonalization, differentiated inverse, Optical integral 1/4, coupling 1/5, frequency cutoff 1024N and Green prefactor 3 passed.
+75 physical modal matrices on both sides of the imaginary axis: least observed Im(q)/(p Im(z)) 0.979346115; largest differentiated-gauge error 7.663e-13.
+m=+3, s=+1, dimension 4, arg(z)=0.31: coupled/raw normalized Green discrepancy 1.133e-13, wall refinement 3.141e-14, largest ratio to R53 0.004625.
+m=+0, s=-1, dimension 5, arg(z)=1.17: coupled/raw normalized Green discrepancy 2.902e-14, wall refinement 3.155e-14, largest ratio to R53 0.007291.
+m=-2, s=+1, dimension 4, arg(z)=2.64: coupled/raw normalized Green discrepancy 1.098e-13, wall refinement 1.451e-13, largest ratio to R53 0.006566.
+Defective test at z=8192i: coupled Green versus scalar value plus its nilpotent derivative, relative to the nilpotent term 3.369e-07.
+
+=== verify_all_mode_laplace: exit 0, 4 s
+Exact rotating-time conjugation, angular lower bound, derivative of the rotation, four energy costs, both flux traces and prefactor 2 passed.
+100 stationary complex Maxwell-spin jets from the unshifted equation: max energy-identity residual/e 3.610e-14, least margin J'/(2e)-(Im z-3) 2.761788.
+m=+0, spin=+1, z=+7.000+4.500j, n=4: coupled/original radial Green discrepancy 6.830e-15, wall/order change 1.331e-15, largest ratio to R55 0.008460.
+m=+24, spin=-1, z=+12.000+3.050j, n=4: coupled/original radial Green discrepancy 4.301e-15, wall/order change 9.005e-16, largest ratio to R55 0.000323.
+m=-64, spin=+1, z=-18.000+4.125j, n=3: coupled/original radial Green discrepancy 5.278e-16, wall/order change 4.965e-16, largest ratio to R55 0.005457.
+m=+96, spin=+1, z=+18.000+6.500j, n=4: coupled/original radial Green discrepancy 2.079e-16, wall/order change 1.974e-16, largest ratio to R55 0.010288.
+
+=== verify_real_outer_weights: exit 0, 9 s
+The quadratic gap in ell-1, the signed Wronskian and the 29-derivative and axial-tail counts are exact.
+Uniform sum of rescaled cell suprema 5.159472534786.
+2688 real spatial factors through R=2^64; largest ratio of the two sides of (R21) with unit constant 21.36570175.
+m=+0, ell=1, s=-1, R=2048, relative scaled errors K,K',K''/2 1.386e-11 5.757e-10 1.909e-07; radial-grid change 1.448e-13.
+m=+1, ell=1, s=+1, R=16384, relative scaled errors K,K',K''/2 1.619e-11 2.915e-10 2.900e-08; radial-grid change 8.144e-14.
+m=-2, ell=3, s=-1, R=65536, relative scaled errors K,K',K''/2 1.145e-11 9.462e-11 9.869e-08; radial-grid change 2.021e-14.
+m=+2, ell=2, s=+1, R=262144, relative scaled errors K,K',K''/2 1.402e-11 3.340e-11 8.855e-10; radial-grid change 2.254e-14.
+
+=== verify_threshold_subspaces: exit 0, 23 s
+Exact diagonalization at all three signs, off-diagonal bound 1/30, contraction 2/29, value constant 992/27 and derivative constant below 60.
+Five exact pairs of Hodge-inverse sums and 24 independent evaluations of the angular addition formula passed.
+24 real two-ended comparisons against the original radial Teukolsky ODE, both spins and both zero-constant branches. Max normalized value/derivative discrepancy 3.828e-04.
+At section k=12 k_min, maximum normalized discrepancy 2.943e-05; maximum analytic boundary-truncation allowance 1.447e-02. Largest measured coupling integral 0.032519.
+Jacobi-quadrature and recurrence pencils at both thresholds in four physical sectors. Maximum endpoint Ritz discrepancy 6.395e-14; largest |delta lambda|/h^2 over 48 detunings 0.003938.
+Independent 75-digit dipole compression at h=2^-40 gives (lambda_trial-lambda_ref)/h^2 = 0.00310552782616.
+At throat log-length 1455.14802562, two rank-two angular spaces give reflection differences 0.585417610 (round) and 4.158e-12 (both exact finite-model endpoint modes). Maximum direct/gamma reflection discrepancy 5.276e-11.
+Time-window logarithm: exact integral and three independent quadratures. Nine displaced leading reflection comparisons have minimum gap 0.58008969; pi times the finite-reference dipole index is 1.2061079255.
+
+=== verify_gauss_correction: exit 0, 6 s
+grid 20/16: horizon normal trace moment 0.59690441, max |d b0-q| 1.144e-16, max |d S_c| 7.051e-06, min |d s| 9.507e-01, physical evolution residual 1.102e-05
+evolved normal component, rectangle R=24: vertical absolute integral 1.1305e-04, contour residual 5.89e-17
+evolved normal component, rectangle R=48: vertical absolute integral 4.4933e-06, contour residual 2.48e-18
+evolved normal component, rectangle R=96: vertical absolute integral 1.0299e-07, contour residual 5.07e-17
+evolved normal component, rectangle R=192: vertical absolute integral 1.5293e-09, contour residual 4.12e-17
+grid 44/24: horizon normal trace moment 0.59690391, max |d b0-q| 2.220e-16, max |d S_c| 2.242e-06, min |d s| 9.507e-01, physical evolution residual 3.799e-06
+v=0.03, v^3 integral R^2 exp(-2v(R+2log R)) dR = 0.160124314
+v=0.003, v^3 integral R^2 exp(-2v(R+2log R)) dR = 0.232531104
+v=0.0003, v^3 integral R^2 exp(-2v(R+2log R)) dR = 0.247510143
+v=3e-05, v^3 integral R^2 exp(-2v(R+2log R)) dR = 0.249680886
+
+=== verify_real_axis_proof_radiation: exit 0, 18 s
+32 pure-end flux traces covering both spins and both signs of the horizon frequency: largest deviation of 4J/(C a^2) from its limiting sign 5.898e-08, at end-variable radius 350 at most 9.444e-10, original/log cross-check 3.708e-14.
+m=1, ell=1: normalized physical Wronskian vs both Whittaker coefficients on three upper rays, relative errors 5.761e-10 and 4.479e-10.
+m=2, ell=2: normalized physical Wronskian vs both Whittaker coefficients on three upper rays, relative errors 8.718e-11 and 5.699e-11.
+m=6, ell=7: normalized physical Wronskian vs both Whittaker coefficients on three upper rays, relative errors 1.948e-11 and 2.518e-11.
+18 absolute-Wronskian comparisons: original/log relative difference 1.050e-09, minimum ratio to the gamma gap floor 1.000000.
+Positive root at zeta=0, m=0, ell=1: largest signed-power Wronskian errors 1.542e-10, 3.538e-10.
+Positive root at zeta=0, m=1, ell=1: largest signed-power Wronskian errors 9.568e-11, 4.159e-11.
+Positive root at zeta=0.5, m=1, ell=2: largest signed-power Wronskian errors 3.371e-10, 1.415e-10.
+18 positive-root and six auxiliary double-root Wronskians: largest original/log relative difference 1.488e-09, logarithmic slope error 1.355e-09.
+
+=== comparison with the stored transcript (expected/)
+MATCH    check_superradiance
+MATCH    verify_paired_inverse
+MATCH    verify_real_axis_proof
+MATCH    verify_uniform_complex_arc
+MATCH    verify_all_mode_laplace
+MATCH    verify_real_outer_weights
+MATCH    verify_threshold_subspaces
+ROUNDOFF verify_gauss_correction   (4.12e-17 vs 4.09e-17)
+MATCH    verify_real_axis_proof_radiation
+
+##### B. Independent checks by a separate review agent (Claude, not the solver)
+
+=== check_identities: exit 0, 2 s
+k''' = k' : ok
+R2 conversion s=1: True
+R2 conversion s=-1: True
+J' = variation, s=1: True
+4kJ = |v|^2 - C|u|^2, s=1: True
+J' = variation, s=-1: True
+4kJ = |v|^2 - C|u|^2, s=-1: True
+collar formula: 0.e-165
+gamma ratio m=1 nu=0.30 s=1: 0.153659675331218 vs 0.153659675331218
+gamma ratio m=1 nu=0.30 s=-1: 0.153659675331218 vs 0.153659675331218
+gamma ratio m=2 nu=1.70 s=1: 2.64551951972123e-5 vs 2.64551951972123e-5
+gamma ratio m=2 nu=1.70 s=-1: 2.64551951972123e-5 vs 2.64551951972123e-5
+gamma ratio m=3 nu=0.05 s=1: 0.730402694086766 vs 0.730402694086764
+gamma ratio m=3 nu=0.05 s=-1: 0.730402694086766 vs 0.730402694086764
+gamma ratio m=5 nu=4.20 s=1: 3.48400611200347e-12 vs 3.48400611200345e-12
+gamma ratio m=5 nu=4.20 s=-1: 3.48400611200347e-12 vs 3.48400611200345e-12
+gamma modulus: 2.12557478151456 2.12557478151456 2.12557478151456
+gamma modulus: 0.00243915229952823 0.00243915229952823 0.00243915229952823
+R56: min kappa 4.7237 (>4), max 4|p'|/kappa^2 0.3436 (<=1), max p/kappa 1.02216 (<1.05), max|Omega'| 0.16093 (<=1/4)
+int p^-2 dy = 0.10730091830065083 (claimed <= 1/4)
+independent identity checks: all printed identities hold
+
+=== green_sweep_m2_m8: exit 0, 21 s
+{"tag": "thr-super", "s": 1, "m": 2, "alpha": 0.98, "d": -0.040000000000000036, "lev": 0, "lam": 2.2842, "B": 2.0, "KB": 0.64803, "K_over_B": 0.162, "Wspread": 9e-12}
+{"tag": "thr-nonsuper", "s": 1, "m": 2, "alpha": 1.02, "d": 0.040000000000000036, "lev": 0, "lam": 2.1459, "B": 2.0, "KB": 0.49173, "K_over_B": 0.1229, "Wspread": 8e-12}
+{"tag": "thr-super", "s": 1, "m": 2, "alpha": 0.99998, "d": -4.0000000000040004e-05, "lev": 0, "lam": 2.2149, "B": 2.0, "KB": 0.59916, "K_over_B": 0.1498, "Wspread": 8e-12}
+{"tag": "thr-nonsuper", "s": 1, "m": 2, "alpha": 1.00002, "d": 3.999999999981796e-05, "lev": 0, "lam": 2.2148, "B": 2.0, "KB": 0.54154, "K_over_B": 0.1354, "Wspread": 9e-12}
+{"tag": "thr-super", "s": 1, "m": 2, "alpha": 0.999999998, "d": -4.000000108916879e-09, "lev": 0, "lam": 2.2149, "B": 2.0, "KB": 0.62196, "K_over_B": 0.1555, "Wspread": 1e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 2, "alpha": 1.000000002, "d": 3.999999886872274e-09, "lev": 0, "lam": 2.2149, "B": 2.0, "KB": 0.5416, "K_over_B": 0.1354, "Wspread": 9e-12}
+{"tag": "thr-super", "s": 1, "m": 2, "alpha": 0.9999999999998, "d": -3.999023334699814e-13, "lev": 0, "lam": 2.2149, "B": 2.0, "KB": 0.62606, "K_over_B": 0.1565, "Wspread": 1e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 2, "alpha": 1.0000000000002, "d": 4.001243780749064e-13, "lev": 0, "lam": 2.2149, "B": 2.0, "KB": 0.5416, "K_over_B": 0.1354, "Wspread": 8e-12}
+{"tag": "mid-super", "s": 1, "m": 2, "alpha": 0.04, "d": -1.92, "lev": 0, "lam": 6.0644, "B": 2.463, "KB": 4.3298, "K_over_B": 0.714, "Wspread": 6e-11}
+{"tag": "mid-super", "s": 1, "m": 2, "alpha": 0.5, "d": -1.0, "lev": 0, "lam": 4.0808, "B": 2.02, "KB": 1.0845, "K_over_B": 0.2657, "Wspread": 4e-11}
+{"tag": "thr-super", "s": 1, "m": 2, "alpha": 0.98, "d": -0.040000000000000036, "lev": 2, "lam": 16.735, "B": 4.091, "KB": 0.88073, "K_over_B": 0.05263, "Wspread": 3e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 2, "alpha": 1.02, "d": 0.040000000000000036, "lev": 2, "lam": 16.6175, "B": 4.076, "KB": 0.91057, "K_over_B": 0.0548, "Wspread": 2e-11}
+{"tag": "thr-super", "s": 1, "m": 2, "alpha": 0.99998, "d": -4.0000000000040004e-05, "lev": 2, "lam": 16.676, "B": 4.084, "KB": 0.8948, "K_over_B": 0.05366, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 2, "alpha": 1.00002, "d": 3.999999999981796e-05, "lev": 2, "lam": 16.6759, "B": 4.084, "KB": 0.89483, "K_over_B": 0.05366, "Wspread": 3e-11}
+{"tag": "thr-super", "s": 1, "m": 2, "alpha": 0.999999998, "d": -4.000000108916879e-09, "lev": 2, "lam": 16.676, "B": 4.084, "KB": 0.89481, "K_over_B": 0.05366, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 2, "alpha": 1.000000002, "d": 3.999999886872274e-09, "lev": 2, "lam": 16.676, "B": 4.084, "KB": 0.89481, "K_over_B": 0.05366, "Wspread": 2e-11}
+{"tag": "thr-super", "s": 1, "m": 2, "alpha": 0.9999999999998, "d": -3.999023334699814e-13, "lev": 2, "lam": 16.676, "B": 4.084, "KB": 0.89481, "K_over_B": 0.05366, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 2, "alpha": 1.0000000000002, "d": 4.001243780749064e-13, "lev": 2, "lam": 16.676, "B": 4.084, "KB": 0.89481, "K_over_B": 0.05366, "Wspread": 2e-11}
+{"tag": "mid-super", "s": 1, "m": 2, "alpha": 0.04, "d": -1.92, "lev": 2, "lam": 20.083, "B": 4.481, "KB": 2.5231, "K_over_B": 0.1256, "Wspread": 3e-11}
+{"tag": "mid-super", "s": 1, "m": 2, "alpha": 0.5, "d": -1.0, "lev": 2, "lam": 18.3051, "B": 4.278, "KB": 0.55911, "K_over_B": 0.03054, "Wspread": 3e-11}
+{"tag": "trapping", "s": 1, "m": 2, "alpha": 1.2364546665445695, "d": 0.47290933308913896, "lev": 2, "lam": 16.0181, "B": 4.002, "KB": 2.4327, "K_over_B": 0.1519, "Wspread": 4e-11}
+{"tag": "thr-super", "s": -1, "m": 2, "alpha": 0.98, "d": -0.040000000000000036, "lev": 0, "lam": 2.2842, "B": 2.0, "KB": 6.7006, "K_over_B": 1.675, "Wspread": 1e-10}
+{"tag": "thr-nonsuper", "s": -1, "m": 2, "alpha": 1.02, "d": 0.040000000000000036, "lev": 0, "lam": 2.1459, "B": 2.0, "KB": 0.67546, "K_over_B": 0.1689, "Wspread": 1e-11}
+{"tag": "thr-super", "s": -1, "m": 2, "alpha": 0.99998, "d": -4.0000000000040004e-05, "lev": 0, "lam": 2.2149, "B": 2.0, "KB": 6.9871, "K_over_B": 1.747, "Wspread": 1e-10}
+{"tag": "thr-nonsuper", "s": -1, "m": 2, "alpha": 1.00002, "d": 3.999999999981796e-05, "lev": 0, "lam": 2.2148, "B": 2.0, "KB": 0.75684, "K_over_B": 0.1892, "Wspread": 7e-12}
+{"tag": "thr-super", "s": -1, "m": 2, "alpha": 0.999999998, "d": -4.000000108916879e-09, "lev": 0, "lam": 2.2149, "B": 2.0, "KB": 6.9145, "K_over_B": 1.729, "Wspread": 1e-10}
+{"tag": "thr-nonsuper", "s": -1, "m": 2, "alpha": 1.000000002, "d": 3.999999886872274e-09, "lev": 0, "lam": 2.2149, "B": 2.0, "KB": 0.75726, "K_over_B": 0.1893, "Wspread": 8e-12}
+{"tag": "thr-super", "s": -1, "m": 2, "alpha": 0.9999999999998, "d": -3.999023334699814e-13, "lev": 0, "lam": 2.2149, "B": 2.0, "KB": 6.8088, "K_over_B": 1.702, "Wspread": 8e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 2, "alpha": 1.0000000000002, "d": 4.001243780749064e-13, "lev": 0, "lam": 2.2149, "B": 2.0, "KB": 0.75732, "K_over_B": 0.1893, "Wspread": 9e-12}
+{"tag": "mid-super", "s": -1, "m": 2, "alpha": 0.04, "d": -1.92, "lev": 0, "lam": 6.0644, "B": 2.463, "KB": 0.52936, "K_over_B": 0.08729, "Wspread": 3e-11}
+{"tag": "mid-super", "s": -1, "m": 2, "alpha": 0.5, "d": -1.0, "lev": 0, "lam": 4.0808, "B": 2.02, "KB": 1.6079, "K_over_B": 0.394, "Wspread": 5e-11}
+{"tag": "thr-super", "s": -1, "m": 2, "alpha": 0.98, "d": -0.040000000000000036, "lev": 2, "lam": 16.735, "B": 4.091, "KB": 2.7773, "K_over_B": 0.166, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 2, "alpha": 1.02, "d": 0.040000000000000036, "lev": 2, "lam": 16.6175, "B": 4.076, "KB": 3.0769, "K_over_B": 0.1852, "Wspread": 2e-11}
+{"tag": "thr-super", "s": -1, "m": 2, "alpha": 0.99998, "d": -4.0000000000040004e-05, "lev": 2, "lam": 16.676, "B": 4.084, "KB": 2.9385, "K_over_B": 0.1762, "Wspread": 3e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 2, "alpha": 1.00002, "d": 3.999999999981796e-05, "lev": 2, "lam": 16.6759, "B": 4.084, "KB": 2.9388, "K_over_B": 0.1762, "Wspread": 2e-11}
+{"tag": "thr-super", "s": -1, "m": 2, "alpha": 0.999999998, "d": -4.000000108916879e-09, "lev": 2, "lam": 16.676, "B": 4.084, "KB": 2.9386, "K_over_B": 0.1762, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 2, "alpha": 1.000000002, "d": 3.999999886872274e-09, "lev": 2, "lam": 16.676, "B": 4.084, "KB": 2.9386, "K_over_B": 0.1762, "Wspread": 2e-11}
+{"tag": "thr-super", "s": -1, "m": 2, "alpha": 0.9999999999998, "d": -3.999023334699814e-13, "lev": 2, "lam": 16.676, "B": 4.084, "KB": 2.9386, "K_over_B": 0.1762, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 2, "alpha": 1.0000000000002, "d": 4.001243780749064e-13, "lev": 2, "lam": 16.676, "B": 4.084, "KB": 2.9386, "K_over_B": 0.1762, "Wspread": 3e-11}
+{"tag": "mid-super", "s": -1, "m": 2, "alpha": 0.04, "d": -1.92, "lev": 2, "lam": 20.083, "B": 4.481, "KB": 0.6842, "K_over_B": 0.03407, "Wspread": 3e-11}
+{"tag": "mid-super", "s": -1, "m": 2, "alpha": 0.5, "d": -1.0, "lev": 2, "lam": 18.3051, "B": 4.278, "KB": 0.56185, "K_over_B": 0.03069, "Wspread": 2e-11}
+{"tag": "trapping", "s": -1, "m": 2, "alpha": 1.2364546665445697, "d": 0.4729093330891394, "lev": 2, "lam": 16.0181, "B": 4.002, "KB": 2.7541, "K_over_B": 0.1719, "Wspread": 3e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.92, "d": -0.16000000000000014, "lev": 0, "lam": 22.6142, "B": 8.0, "KB": 0.58157, "K_over_B": 0.009087, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.08, "d": 0.16000000000000014, "lev": 0, "lam": 21.1634, "B": 8.0, "KB": 0.44531, "K_over_B": 0.006958, "Wspread": 3e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.99992, "d": -0.00016000000000016001, "lev": 0, "lam": 21.8842, "B": 8.0, "KB": 0.48872, "K_over_B": 0.007636, "Wspread": 3e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.00008, "d": 0.00015999999999927184, "lev": 0, "lam": 21.8827, "B": 8.0, "KB": 0.48566, "K_over_B": 0.007588, "Wspread": 3e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.999999992, "d": -1.6000000435667516e-08, "lev": 0, "lam": 21.8834, "B": 8.0, "KB": 0.48948, "K_over_B": 0.007648, "Wspread": 3e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.000000008, "d": 1.5999999547489097e-08, "lev": 0, "lam": 21.8834, "B": 8.0, "KB": 0.4857, "K_over_B": 0.007589, "Wspread": 2e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.9999999999992, "d": -1.5996093338799255e-12, "lev": 0, "lam": 21.8834, "B": 8.0, "KB": 0.49115, "K_over_B": 0.007674, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.0000000000008, "d": 1.6004975122996257e-12, "lev": 0, "lam": 21.8834, "B": 8.0, "KB": 0.4857, "K_over_B": 0.007589, "Wspread": 2e-11}
+{"tag": "mid-super", "s": 1, "m": 8, "alpha": 0.16, "d": -7.68, "lev": 0, "lam": 69.6781, "B": 8.347, "KB": 4.9548, "K_over_B": 0.07111, "Wspread": 4e-11}
+{"tag": "mid-super", "s": 1, "m": 8, "alpha": 2.0, "d": -4.0, "lev": 0, "lam": 43.4776, "B": 8.0, "KB": 1.7822, "K_over_B": 0.02785, "Wspread": 3e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.92, "d": -0.16000000000000014, "lev": 2, "lam": 58.9878, "B": 8.0, "KB": 0.85294, "K_over_B": 0.01333, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.08, "d": 0.16000000000000014, "lev": 2, "lam": 57.4038, "B": 8.0, "KB": 0.60019, "K_over_B": 0.009378, "Wspread": 2e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.99992, "d": -0.00016000000000016001, "lev": 2, "lam": 58.1916, "B": 8.0, "KB": 0.80795, "K_over_B": 0.01262, "Wspread": 1e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.00008, "d": 0.00015999999999927184, "lev": 2, "lam": 58.19, "B": 8.0, "KB": 0.7109, "K_over_B": 0.01111, "Wspread": 2e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.999999992, "d": -1.6000000435667516e-08, "lev": 2, "lam": 58.1908, "B": 8.0, "KB": 0.82361, "K_over_B": 0.01287, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.000000008, "d": 1.5999999547489097e-08, "lev": 2, "lam": 58.1908, "B": 8.0, "KB": 0.71104, "K_over_B": 0.01111, "Wspread": 3e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.9999999999992, "d": -1.5996093338799255e-12, "lev": 2, "lam": 58.1908, "B": 8.0, "KB": 0.8404, "K_over_B": 0.01313, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.0000000000008, "d": 1.6004975122996257e-12, "lev": 2, "lam": 58.1908, "B": 8.0, "KB": 0.71104, "K_over_B": 0.01111, "Wspread": 2e-11}
+{"tag": "mid-super", "s": 1, "m": 8, "alpha": 0.16, "d": -7.68, "lev": 2, "lam": 107.6868, "B": 10.377, "KB": 4.1764, "K_over_B": 0.03878, "Wspread": 3e-11}
+{"tag": "mid-super", "s": 1, "m": 8, "alpha": 2.0, "d": -4.0, "lev": 2, "lam": 81.0964, "B": 9.005, "KB": 0.89007, "K_over_B": 0.01098, "Wspread": 3e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.92, "d": -0.16000000000000014, "lev": 4, "lam": 103.9421, "B": 10.195, "KB": 1.7385, "K_over_B": 0.01673, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.08, "d": 0.16000000000000014, "lev": 4, "lam": 102.2657, "B": 10.113, "KB": 2.4862, "K_over_B": 0.02431, "Wspread": 2e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.99992, "d": -0.00016000000000016001, "lev": 4, "lam": 103.1003, "B": 10.154, "KB": 1.9311, "K_over_B": 0.01873, "Wspread": 1e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.00008, "d": 0.00015999999999927184, "lev": 4, "lam": 103.0986, "B": 10.154, "KB": 1.9317, "K_over_B": 0.01874, "Wspread": 2e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.999999992, "d": -1.6000000435667516e-08, "lev": 4, "lam": 103.0994, "B": 10.154, "KB": 1.9314, "K_over_B": 0.01873, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.000000008, "d": 1.5999999547489097e-08, "lev": 4, "lam": 103.0994, "B": 10.154, "KB": 1.9314, "K_over_B": 0.01873, "Wspread": 1e-11}
+{"tag": "thr-super", "s": 1, "m": 8, "alpha": 3.9999999999992, "d": -1.5996093338799255e-12, "lev": 4, "lam": 103.0994, "B": 10.154, "KB": 1.9314, "K_over_B": 0.01873, "Wspread": 3e-11}
+{"tag": "thr-nonsuper", "s": 1, "m": 8, "alpha": 4.0000000000008, "d": 1.6004975122996257e-12, "lev": 4, "lam": 103.0994, "B": 10.154, "KB": 1.9314, "K_over_B": 0.01873, "Wspread": 2e-11}
+{"tag": "mid-super", "s": 1, "m": 8, "alpha": 0.16, "d": -7.68, "lev": 4, "lam": 153.6916, "B": 12.397, "KB": 3.7613, "K_over_B": 0.02447, "Wspread": 4e-11}
+{"tag": "mid-super", "s": 1, "m": 8, "alpha": 2.0, "d": -4.0, "lev": 4, "lam": 126.8611, "B": 11.263, "KB": 0.70427, "K_over_B": 0.005552, "Wspread": 2e-11}
+{"tag": "trapping", "s": 1, "m": 8, "alpha": 4.107856786189153, "d": 0.21571357237830568, "lev": 4, "lam": 101.9775, "B": 10.098, "KB": 2.7832, "K_over_B": 0.02729, "Wspread": 2e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.92, "d": -0.16000000000000014, "lev": 0, "lam": 22.6142, "B": 8.0, "KB": 12.591, "K_over_B": 0.1967, "Wspread": 9e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.08, "d": 0.16000000000000014, "lev": 0, "lam": 21.1634, "B": 8.0, "KB": 0.61476, "K_over_B": 0.009606, "Wspread": 3e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.99992, "d": -0.00016000000000016001, "lev": 0, "lam": 21.8842, "B": 8.0, "KB": 13.135, "K_over_B": 0.2052, "Wspread": 1e-10}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.00008, "d": 0.00015999999999927184, "lev": 0, "lam": 21.8827, "B": 8.0, "KB": 0.68378, "K_over_B": 0.01068, "Wspread": 2e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.999999992, "d": -1.6000000435667516e-08, "lev": 0, "lam": 21.8834, "B": 8.0, "KB": 13.171, "K_over_B": 0.2058, "Wspread": 7e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.000000008, "d": 1.5999999547489097e-08, "lev": 0, "lam": 21.8834, "B": 8.0, "KB": 0.68386, "K_over_B": 0.01069, "Wspread": 3e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.9999999999992, "d": -1.5996093338799255e-12, "lev": 0, "lam": 21.8834, "B": 8.0, "KB": 13.204, "K_over_B": 0.2063, "Wspread": 1e-10}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.0000000000008, "d": 1.6004975122996257e-12, "lev": 0, "lam": 21.8834, "B": 8.0, "KB": 0.68386, "K_over_B": 0.01069, "Wspread": 3e-11}
+{"tag": "mid-super", "s": -1, "m": 8, "alpha": 0.16, "d": -7.68, "lev": 0, "lam": 69.6781, "B": 8.347, "KB": 0.88844, "K_over_B": 0.01275, "Wspread": 2e-11}
+{"tag": "mid-super", "s": -1, "m": 8, "alpha": 2.0, "d": -4.0, "lev": 0, "lam": 43.4776, "B": 8.0, "KB": 3.7518, "K_over_B": 0.05862, "Wspread": 3e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.92, "d": -0.16000000000000014, "lev": 2, "lam": 58.9878, "B": 8.0, "KB": 5.1611, "K_over_B": 0.08064, "Wspread": 4e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.08, "d": 0.16000000000000014, "lev": 2, "lam": 57.4038, "B": 8.0, "KB": 0.81307, "K_over_B": 0.0127, "Wspread": 2e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.99992, "d": -0.00016000000000016001, "lev": 2, "lam": 58.1916, "B": 8.0, "KB": 5.4042, "K_over_B": 0.08444, "Wspread": 4e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.00008, "d": 0.00015999999999927184, "lev": 2, "lam": 58.19, "B": 8.0, "KB": 0.97093, "K_over_B": 0.01517, "Wspread": 2e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.999999992, "d": -1.6000000435667516e-08, "lev": 2, "lam": 58.1908, "B": 8.0, "KB": 5.389, "K_over_B": 0.0842, "Wspread": 4e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.000000008, "d": 1.5999999547489097e-08, "lev": 2, "lam": 58.1908, "B": 8.0, "KB": 0.97113, "K_over_B": 0.01517, "Wspread": 2e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.9999999999992, "d": -1.5996093338799255e-12, "lev": 2, "lam": 58.1908, "B": 8.0, "KB": 5.3731, "K_over_B": 0.08395, "Wspread": 3e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.0000000000008, "d": 1.6004975122996257e-12, "lev": 2, "lam": 58.1908, "B": 8.0, "KB": 0.97113, "K_over_B": 0.01517, "Wspread": 2e-11}
+{"tag": "mid-super", "s": -1, "m": 8, "alpha": 0.16, "d": -7.68, "lev": 2, "lam": 107.6868, "B": 10.377, "KB": 0.98914, "K_over_B": 0.009185, "Wspread": 3e-11}
+{"tag": "mid-super", "s": -1, "m": 8, "alpha": 2.0, "d": -4.0, "lev": 2, "lam": 81.0964, "B": 9.005, "KB": 1.256, "K_over_B": 0.01549, "Wspread": 2e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.92, "d": -0.16000000000000014, "lev": 4, "lam": 103.9421, "B": 10.195, "KB": 4.3632, "K_over_B": 0.04198, "Wspread": 3e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.08, "d": 0.16000000000000014, "lev": 4, "lam": 102.2657, "B": 10.113, "KB": 4.9303, "K_over_B": 0.04821, "Wspread": 3e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.99992, "d": -0.00016000000000016001, "lev": 4, "lam": 103.1003, "B": 10.154, "KB": 4.5479, "K_over_B": 0.04411, "Wspread": 3e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.00008, "d": 0.00015999999999927184, "lev": 4, "lam": 103.0986, "B": 10.154, "KB": 4.5481, "K_over_B": 0.04411, "Wspread": 3e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.999999992, "d": -1.6000000435667516e-08, "lev": 4, "lam": 103.0994, "B": 10.154, "KB": 4.548, "K_over_B": 0.04411, "Wspread": 2e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.000000008, "d": 1.5999999547489097e-08, "lev": 4, "lam": 103.0994, "B": 10.154, "KB": 4.548, "K_over_B": 0.04411, "Wspread": 2e-11}
+{"tag": "thr-super", "s": -1, "m": 8, "alpha": 3.9999999999992, "d": -1.5996093338799255e-12, "lev": 4, "lam": 103.0994, "B": 10.154, "KB": 4.548, "K_over_B": 0.04411, "Wspread": 3e-11}
+{"tag": "thr-nonsuper", "s": -1, "m": 8, "alpha": 4.0000000000008, "d": 1.6004975122996257e-12, "lev": 4, "lam": 103.0994, "B": 10.154, "KB": 4.548, "K_over_B": 0.04411, "Wspread": 4e-11}
+{"tag": "mid-super", "s": -1, "m": 8, "alpha": 0.16, "d": -7.68, "lev": 4, "lam": 153.6916, "B": 12.397, "KB": 1.0766, "K_over_B": 0.007005, "Wspread": 3e-11}
+{"tag": "mid-super", "s": -1, "m": 8, "alpha": 2.0, "d": -4.0, "lev": 4, "lam": 126.8611, "B": 11.263, "KB": 0.71108, "K_over_B": 0.005605, "Wspread": 4e-11}
+{"tag": "trapping", "s": -1, "m": 8, "alpha": 4.107856786189152, "d": 0.2157135723783039, "lev": 4, "lam": 101.9775, "B": 10.098, "KB": 4.3787, "K_over_B": 0.04294, "Wspread": 2e-11}
+
+=== summary of the real Green kernel test (|K| = largest kernel modulus for y, y' in [-1, 1]; B = max(|m|, |alpha|, sqrt|lambda|, 1))
+cases 104 errors 0
+mid-super     m=   2 n= 8  max K*B=  4.330  max K/B=0.714  worst s=1 lev=0 alpha=0.04  Wspread<=6e-11
+mid-super     m=   8 n=12  max K*B=  4.955  max K/B=0.0711  worst s=1 lev=0 alpha=0.16  Wspread<=4e-11
+thr-nonsuper  m=   2 n=16  max K*B=  3.077  max K/B=0.189  worst s=-1 lev=2 alpha=1.02  Wspread<=3e-11
+thr-nonsuper  m=   8 n=24  max K*B=  4.930  max K/B=0.0482  worst s=-1 lev=4 alpha=4.08  Wspread<=4e-11
+thr-super     m=   2 n=16  max K*B=  6.987  max K/B=1.75  worst s=-1 lev=0 alpha=0.99998  Wspread<=1e-10
+thr-super     m=   8 n=24  max K*B= 13.204  max K/B=0.206  worst s=-1 lev=0 alpha=4  Wspread<=1e-10
+trapping      m=   2 n= 2  max K*B=  2.754  max K/B=0.172  worst s=-1 lev=2 alpha=1.23645466654  Wspread<=4e-11
+trapping      m=   8 n= 2  max K*B=  4.379  max K/B=0.0429  worst s=-1 lev=4 alpha=4.10785678619  Wspread<=2e-11
+m=2 overall max K*B=6.987 max K/B=1.75
+m=8 overall max K*B=13.204 max K/B=0.206
+largest Wronskian spread over all cases 1e-10
+MATCH    green_sweep_quick
+
+##### C. Targeted test of (R3) by a separate audit agent (Claude, same model family; not the solver). A test, not part of the proof
+
+=== audit_r3_sweep: exit 0, 9 s
+cases 420
+done
+
+=== summary of the (R3) test (R = sup |K|/(B w w') on the computed core inside [a0,b0]^2, B = 1 + l + alpha)
+cases 420 errors 0  m range 1 .. 8
+mid              n=  32  max R=4.62  at m=1 s=-1 l=1 d=-0.1
+sync+            n=  90  max R=1.48  at m=1 s=-1 l=2 d=0.01
+sync-            n= 210  max R=5.01  at m=1 s=-1 l=1 d=-0.0001
+trap             n=  16  max R=0.927  at m=1 s=-1 l=2 d=0.319
+zero+            n=  72  max R=2.37  at m=1 s=-1 l=1 d=-0.8
+overall max R=5.01 at m=1 s=-1 l=1 d=-0.0001
+largest Wronskian spread 5e-11
+(R3) test: PASS
+MATCH    audit_r3_quick
+
+total time 149 s
+ALL CHECKS PASSED

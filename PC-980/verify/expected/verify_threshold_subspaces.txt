@@ -1,0 +1,8 @@
+Exact diagonalization at all three signs, off-diagonal bound 1/30, contraction 2/29, value constant 992/27 and derivative constant below 60.
+Five exact pairs of Hodge-inverse sums and 24 independent evaluations of the angular addition formula passed.
+24 real two-ended comparisons against the original radial Teukolsky ODE, both spins and both zero-constant branches. Max normalized value/derivative discrepancy 3.828e-04.
+At section k=12 k_min, maximum normalized discrepancy 2.943e-05; maximum analytic boundary-truncation allowance 1.447e-02. Largest measured coupling integral 0.032519.
+Jacobi-quadrature and recurrence pencils at both thresholds in four physical sectors. Maximum endpoint Ritz discrepancy 6.395e-14; largest |delta lambda|/h^2 over 48 detunings 0.003938.
+Independent 75-digit dipole compression at h=2^-40 gives (lambda_trial-lambda_ref)/h^2 = 0.00310552782616.
+At throat log-length 1455.14802562, two rank-two angular spaces give reflection differences 0.585417610 (round) and 4.158e-12 (both exact finite-model endpoint modes). Maximum direct/gamma reflection discrepancy 5.276e-11.
+Time-window logarithm: exact integral and three independent quadratures. Nine displaced leading reflection comparisons have minimum gap 0.58008969; pi times the finite-reference dipole index is 1.2061079255.

@@ -1,0 +1,9 @@
+32 pure-end flux traces covering both spins and both signs of the horizon frequency: largest deviation of 4J/(C a^2) from its limiting sign 5.898e-08, at end-variable radius 350 at most 9.444e-10, original/log cross-check 3.708e-14.
+m=1, ell=1: normalized physical Wronskian vs both Whittaker coefficients on three upper rays, relative errors 5.761e-10 and 4.479e-10.
+m=2, ell=2: normalized physical Wronskian vs both Whittaker coefficients on three upper rays, relative errors 8.718e-11 and 5.699e-11.
+m=6, ell=7: normalized physical Wronskian vs both Whittaker coefficients on three upper rays, relative errors 1.948e-11 and 2.518e-11.
+18 absolute-Wronskian comparisons: original/log relative difference 1.050e-09, minimum ratio to the gamma gap floor 1.000000.
+Positive root at zeta=0, m=0, ell=1: largest signed-power Wronskian errors 1.542e-10, 3.538e-10.
+Positive root at zeta=0, m=1, ell=1: largest signed-power Wronskian errors 9.568e-11, 4.159e-11.
+Positive root at zeta=0.5, m=1, ell=2: largest signed-power Wronskian errors 3.371e-10, 1.415e-10.
+18 positive-root and six auxiliary double-root Wronskians: largest original/log relative difference 1.488e-09, logarithmic slope error 1.355e-09.

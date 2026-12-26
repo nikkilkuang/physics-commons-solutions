@@ -1,0 +1,42 @@
+{
+  "problem": "PC-980",
+  "problem_title": "Time-domain stability of Maxwell fields on extremal Kerr for general data",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-980",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T09:23:23Z",
+  "end_utc": "2026-12-25T09:11:32Z",
+  "wall_clock_h": 23.8,
+  "api_cost_usd_estimated": 846,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "records_in_stream": {
+    "lines": 16745,
+    "command_executions": 7802,
+    "file_changes": 416,
+    "agent_messages": 301,
+    "harness_error_items": 2,
+    "stream_reconnect_errors": 2,
+    "item_started_lines": 8220,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "manifest": "manifest.json",
+    "thread": "main (the only agent)",
+    "complete": true,
+    "events": 16325,
+    "bytes_gz": 2798497,
+    "sha256_gz": "e911d65942f47ffe25ded25a3856b10f7e5627033b47c92dd7d1d4ea9aa5f17f",
+    "bytes_uncompressed": 9980876,
+    "sha256_uncompressed": "e579b61cb90bc5f160350365c1ad9cfb800963a5dc220617cbb4086fc63629d6",
+    "timestamps_in_stream": false,
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

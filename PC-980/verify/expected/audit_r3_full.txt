@@ -1,0 +1,13 @@
+cases 1290 errors 0  m range -128 .. 256
+mid              n=  72  max R=4.62  at m=1 s=-1 l=1 d=-0.1
+near-trap-retro  n=  48  max R=0.875  at m=-1 s=+1 l=1 d=1.51
+retro            n=  48  max R=1.93  at m=-1 s=+1 l=1 d=1.1
+sync+            n= 270  max R=1.48  at m=1 s=-1 l=2 d=0.01
+sync-            n= 630  max R=5.01  at m=1 s=-1 l=1 d=-0.0001
+trap             n=  36  max R=0.927  at m=1 s=-1 l=2 d=0.319
+trap-retro       n=  24  max R=0.871  at m=-1 s=+1 l=1 d=1.51
+zero+            n= 162  max R=2.37  at m=1 s=-1 l=1 d=-0.8
+overall max R=5.01 at m=1 s=-1 l=1 d=-0.0001
+max R over |m| >= 32: 0.276
+largest Wronskian spread 9e-08
+(R3) test: PASS
