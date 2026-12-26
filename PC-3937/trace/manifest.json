@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-3937",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 14945,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "To keep the file small, long command outputs and command strings are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (3666 outputs, 28,263,269 characters), outputs that are mostly numbers (tables) to 400 characters (94 outputs, 326,581 characters), and command strings to 2000 characters (593 commands, 2,189,372 characters). File-change items carry only paths in this stream, so there was nothing to cut. Agent messages are not cut. The stream has no reasoning items. The final code is in verify/; the uncut redacted record is available on request.",
+    "Redacted before conversion (publish_tools.py redact): 114 e-mail addresses, 9 block-page identifiers, 6 Lustre file-system names, 6 private and 3 public IP addresses were replaced; the same pass also looks for keys, tokens, private paths, user and host names. In preparation, the 4 Incapsula block-page request-trace values (xinfo=...) were replaced by <redacted>. item.started lines (7927) are dropped; they duplicate item.completed. The stream-level thread.started, turn.started and turn.completed lines (a thread identifier and token counters) are dropped; the one stream-level error line (a reconnect) is kept. Agent messages were given role assistant so that convert writes them as messages; nothing else was changed."
+  ],
+  "removed": {
+    "home directory": 2
+  },
+  "sources": [
+    {
+      "file": "PC-3937.codex.redacted.prepared.jsonl",
+      "sha256": "d0c7f22f920be5519f93d08a480cedd8a22fc9dd6552abb3fa71081162b3f0e5",
+      "records": 8316
+    }
+  ]
+}

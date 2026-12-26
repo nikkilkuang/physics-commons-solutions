@@ -1,0 +1,28 @@
+{
+  "problem": "PC-3937",
+  "problem_title": "Riemannian Penrose inequality for asymptotically locally hyperbolic 3-manifolds",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-3937",
+  "model": "GPT-6.2 Astra",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "effort": "max",
+  "mode": "autonomous, single agent, no human input during the run; after each context compaction the harness sent a fixed continuation prompt",
+  "start_utc": "2026-12-24T08:56:28Z",
+  "end_utc": "2026-12-25T08:52:52Z",
+  "wall_clock_h": 23.94,
+  "api_cost_usd_estimated": 727,
+  "api_cost_note": "estimated from the token counts at list prices; Codex reports no dollar total",
+  "tokens": {"input": 656918887, "cached_input": 627628237, "cache_write_input": 29281606, "output": 6037466, "reasoning_output": 3797414},
+  "steps_in_record": {"completed_items": 8315, "command_executions": 7500, "file_changes": 427, "agent_messages": 386, "errors": 2},
+  "trace": {
+    "file": "session.jsonl.gz",
+    "uncompressed": {"file": "session.jsonl", "bytes": 8660500, "sha256": "413fd18d953586611959ee385aaf62def52414744b421780cc251d9776775ce4"},
+    "manifest": "manifest.json",
+    "complete": "all 8315 completed items of the stream, plus its one stream-level error line",
+    "thread": "main (the only thread)",
+    "events": 14945,
+    "key_window": {"first_seq": 52, "last_seq": 179, "items": "item_28 to item_98", "utc_first_approx": "2026-12-24T08:58Z", "utc_last_approx": "2026-12-24T09:21Z"},
+    "time_note": "the Codex stream has no timestamps; times are from date -u outputs inside the record",
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

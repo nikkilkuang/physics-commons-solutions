@@ -1,0 +1,5 @@
+# Python 3.12 (tested with 3.12.16; also gives identical output with Python 3.10.12). Same versions as the solver's container.
+numpy==2.2.6
+scipy==1.15.3
+sympy==1.14.0
+mpmath==1.3.0
