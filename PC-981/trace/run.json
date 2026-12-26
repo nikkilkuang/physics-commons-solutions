@@ -1,0 +1,26 @@
+{
+  "problem": "PC-981",
+  "problem_title": "Universality at the spherical Einstein–scalar black-hole threshold",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-981",
+  "model": "Claude Opus 5.6 (us.anthropic.claude-opus-5-6); subagents used the same model",
+  "harness": "Claude Code 2.1.357",
+  "effort": "max",
+  "mode": "autonomous, single agent with its own subagents, no human input during the run",
+  "utc_start": "2026-12-23T08:59:56Z",
+  "utc_end": "2026-12-24T08:55:54Z",
+  "wall_clock_h": 23.93,
+  "api_cost_usd": 271.18,
+  "api_cost_source": "total_cost_usd of the final result event of the Claude Code export of the session (Claude Code's own total); the cost fields are not carried into session.jsonl.gz",
+  "events": 4242,
+  "events_subagent": 433,
+  "key_window": {
+    "file": "session.jsonl.gz",
+    "agent": "main",
+    "first_seq": 302,
+    "last_seq": 348,
+    "utc_first": "2026-12-23T10:42:51Z",
+    "utc_last": "2026-12-23T11:00:06Z"
+  },
+  "record": "session.jsonl.gz (gzip of session.jsonl, sha256 a3df36edb376ec0fb3132318cff923ddf27edff556008322a939e85987ccef2d uncompressed; whole session, main agent and subagents, redacted; tool outputs cut to 1000 characters, mostly numeric outputs to 400, tool inputs to 2000, each keeping its first and last halves; messages and reasoning not cut)",
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

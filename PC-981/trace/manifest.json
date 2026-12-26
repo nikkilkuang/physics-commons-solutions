@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-981",
+  "models": [
+    "Claude Opus 5.6 (effort max)"
+  ],
+  "harness": "Claude Code 2.1.357",
+  "started": "2026-12-23T09:00:00Z",
+  "ended": "2026-12-24T08:55:53Z",
+  "events": 4242,
+  "events_with_time": 4217,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (910 outputs, 6,468,982 characters), outputs that are mostly numbers (tables) to 400 characters (466 outputs, 803,415 characters), and string fields of tool inputs (commands, code) to 2000 characters (297 inputs, 748,094 characters). Messages and reasoning are not cut. The final code is in verify/; the full record is available on request.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses (also false positives in code such as A@B.T) and block-page identifiers were replaced; encrypted thinking signatures and base64 images or PDF pages were omitted; Claude Code heartbeat (tool_progress) and thinking-token counter events were dropped. Subagent events are kept and marked 'subagent'."
+  ],
+  "removed": {
+    "home directory": 66,
+    "email": 3
+  },
+  "sources": [
+    {
+      "file": "PC-981.claude-code.redacted.jsonl",
+      "sha256": "74285af234b16167be4bd1e5e8ef18c847a02a41b7a5818aaad90122d6bbd820",
+      "records": 7065
+    }
+  ]
+}
