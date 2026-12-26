@@ -1,0 +1,5 @@
+Axial solid-harmonic coefficients: -(2*k - 37)/16, -(2*k - 15)/12, -(2*k - 9)/30
+All degree-six spherical moments, latitude root intervals and the 36-point longitude cancellations are exact.
+Actual 36-pole matrices, k=40, maximum sampled Frobenius error 0.07063238.
+Actual 36-pole matrices, k=160, maximum sampled Frobenius error 0.01814258.
+Actual 36-pole matrices, k=640, maximum sampled Frobenius error 0.004567721.

@@ -1,0 +1,6 @@
+Squared first-derivative form, its leading coefficient, the positive reaction, and both endpoint signs agree exactly.
+The comparison width follows from a convex elementary logarithm and the exact endpoint ratio 261/256.
+The degree-seven width certificate has minimum Bernstein coefficient 1770994205 in the stated normalization.
+Direct integration at 50 starting values confirms the width formula. The limiting norm ratio is 1.15470053837925152901829756.
+Twelve high-precision eigenvalue Laplacians and 60 independent full Bianchi-kernel tests confirm the contact sign.
+Axisymmetric solid-harmonic jet, all four scaled Hessian limits, determinant and norm verified exactly. The full nonlinear matrices pass independent scale tests.

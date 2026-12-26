@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-13017",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 13578,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "The whole run is included: every completed item of the Codex exec --json stream of the single agent, from the start of the run at 2026-12-24T09:26:23Z until the session was cut off at about 09:11Z on 2026-12-25 (the harness recorded the end of the run at 09:16:51Z). The stream has no timestamps; times come from log.md and from date -u outputs in the stream. The stream does not contain the agent's inputs, among them the task prompt (a command-line argument of codex exec), the 21 automated prompts with which the harness's Stop hook refused the agent's attempts to stop, the summaries of the session's 49 automatic context compactions, from which the agent continued each time, and other inputs that Codex adds by itself. Nor does it contain the code of the agent's tool calls: Codex ran the agent in its code mode, and the 4,048 JavaScript cells, their outputs as returned to the agent, the write_stdin polls (840 calls in the cells' code), 4 clock reads and 9 wait calls are only in Codex's session file, which is not published. See README.md. The harness did not restart or resume the session (exit.json: resumes 0; 572 s were left, below the 900 s resume threshold).",
+    "To keep the file small, long command outputs and command strings are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (3,208 outputs, 25,526,494 characters), outputs that are mostly numbers (tables) to 400 characters (88 outputs, 115,082 characters), and command strings to 2000 characters (580 commands, 2,614,725 characters). Agent messages are not cut. File-change records in this stream carry only the paths and kinds of the changed files, no patch bodies. The 1,000 commands with empty output have the result text '(no output)', so that their exit code is kept.",
+    "Dropped before conversion: 6,805 item.started lines, each of which repeats a later item.completed record without its output, and the thread.started and turn.started bookkeeping lines (2). One item.started line has no completion record: item_7062, the last full regression replay, which was still running when the session was cut off. It is kept as a tool call without a result (seq 13566). The stream ends without a turn.completed line. Codex exec --json streams contain no reasoning items, so there are no reasoning events.",
+    "Redacted before conversion (publish_tools.py redact): e-mail addresses (257, replaced by <email>), file-system names (7, <fs>), private IP addresses (7) and public IP addresses (1), both replaced by <ip>, and 3 identifiers of a web block page (<omitted>). Keys, tokens, private paths, user and host names were also covered by the redaction. In the preparation step, 1 request-trace value (the Incapsula xinfo= value of that block page) was replaced by <redacted>. During conversion, 2 home-directory paths (/home/agent inside the container) were shortened to /home/[removed]."
+  ],
+  "removed": {
+    "home directory": 2
+  },
+  "sources": [
+    {
+      "file": "prep_all.jsonl",
+      "sha256": "226e1cbf4af550f9fb262fb79ac3761ebe353da9fa1d9a7fad33de161496c6cb",
+      "records": 7070
+    }
+  ]
+}

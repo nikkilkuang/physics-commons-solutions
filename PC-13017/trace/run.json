@@ -1,0 +1,41 @@
+{
+  "problem": "PC-13017",
+  "problem_title": "Euclidean Schwarzschild uniqueness with untwisted asymptotics",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-13017",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T09:26:23Z",
+  "end_utc": "2026-12-25T09:16:51Z",
+  "end_note": "the agent session was cut off at about 09:11Z (last date -u output 09:11:28Z), when the compute allocation that hosted it ended; the harness recorded the end at 09:16:51Z, with too little time left to resume (resumes: 0)",
+  "wall_clock_h": 23.84,
+  "api_cost_usd_estimated": 674,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "records_in_stream": {
+    "lines": 13877,
+    "command_executions": 6509,
+    "command_executions_without_completion": 1,
+    "file_changes": 297,
+    "agent_messages": 261,
+    "harness_error_items": 2,
+    "stream_reconnect_errors": 1,
+    "item_started_lines": 6806,
+    "turn_completed_lines": 0,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "83acb05cf6c855c0b19469e8e2c9db9eea3d9e72265014e00ffd3b7d222b660a",
+    "sha256_uncompressed": "e5f08a875bd7aa7dcb4c74e98215619ad2488c333eb12666fa04a970fb0cce38",
+    "bytes_uncompressed": 8278964,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 13578,
+    "timestamps_in_stream": false,
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

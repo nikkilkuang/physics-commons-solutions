@@ -1,0 +1,6 @@
+# Python 3.12 (the solver's container and the checks of this package used Python 3.12.16).
+# Pinned to the environment in which the run's programs were written and the package was checked.
+numpy==2.2.6
+scipy==1.15.3
+sympy==1.14.0
+mpmath==1.3.0
