@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-46",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 15294,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "The whole run is included: every item of the Codex exec --json stream of the single agent, from its start at 2026-12-24T09:11:49Z to its end at 2026-12-25T09:11:30Z. The stream has no timestamps; times come from log.md and from date -u outputs in the stream. The stream does not contain the task prompt (a command-line argument of codex exec) or the 5 automated prompts with which the harness's Stop hook refused the agent's attempts to stop; see README.md.",
+    "To keep the file small, long command outputs and command strings are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (3,299 outputs, 28,712,701 characters), outputs that are mostly numbers (tables) to 400 characters (285 outputs, 268,181 characters), and command strings to 2000 characters (695 commands, 3,359,541 characters). Agent messages are not cut. File-change records in this stream carry only the paths and kinds of the changed files, no patch bodies. The 1,350 commands with empty output have the result text '(no output)', so that their exit code is kept.",
+    "Dropped before conversion: the 7,599 item.started lines (each repeats the later item.completed record without its output) and the thread.started, turn.started and turn.completed bookkeeping lines (3). Codex exec --json streams contain no reasoning items, so there are no reasoning events. The 2 stream-reconnect notices of the stream are kept as notes.",
+    "Redacted before conversion: e-mail addresses (226, replaced by <email>), file-system names (21, <fs>), private IP addresses (21) and public IP addresses (1), both replaced by <ip>. Keys, tokens, private paths, user and host names were also covered by the redaction. No request-trace values of web block pages were found. During conversion, home-directory paths (/home/agent inside the container) were shortened to /home/[removed]."
+  ],
+  "removed": {
+    "home directory": 7
+  },
+  "sources": [
+    {
+      "file": "prep_all.jsonl",
+      "sha256": "af2062c7ce0ef69b7e90b57f148743a7cad7bfe884f0bf4f13e6bd5b2d16bbe7",
+      "records": 7848
+    }
+  ]
+}

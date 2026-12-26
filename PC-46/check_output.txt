@@ -1,0 +1,217 @@
+PC-46 verification: Python 3.12.16 x86_64
+  numpy 2.2.6
+  scipy 1.15.3
+  sympy 1.14.0
+  mpmath 1.3.0
+  flint 0.9.0
+
+=== rigid: python -B solution/check_rigid.py   (exit 0, 3 s)
+rigid comparison and Buchdahl identities passed; two sets of 16 positive Bernstein coefficients, minima [536/729, 1058/243]
+decaying vacuum normalization passed
+
+=== kerr_gauge: python -B solution/check_kerr_gauge.py   (exit 0, 1 s)
+exact Kerr pullback: radial-polar cross term, angular anisotropy and k0 vanish
+h2/a^2 = M(r+M)/r^4,  -(h2+k2)/a^2 = M^2/r^4
+exact finite-spin projection M=1.0, r=2.6: extrapolated relative errors 4.262e-11, 6.736e-11
+exact finite-spin projection M=1.3, r=7.0: extrapolated relative errors 3.068e-13, 7.013e-13
+
+=== ricci2: python -B solution/check_ricci2.py   (exit 0, 2 s)
+direct 4D co-rotating Ricci test: all axial and degree-two isotropy residuals zero
+
+=== uniform_gap: python -B solution/check_uniform_gap.py   (exit 0, 7 s)
+vacuum continuation, Gauss series and both trial residuals verified symbolically
+independent logarithmic Schwarzschild mode agrees at three radii
+alpha=2/25: 2306 positive rational boxes, 315 Buchdahl exclusions, maximum depth 26, lower endpoints [4935613988, 1217380177935509] in units of 2^-48
+pressure envelope, compactness <= 7081/17298, and widened comparison cone derived symbolically
+alpha=9(1+c)/50: 6057 positive rational boxes, 1670 pressure exclusions, maximum depth 20, lower endpoints [2846959160, 365392321609, 49417836212174, 711551021741460] in units of 2^-48
+
+=== pressure_gap: python -B solution/check_pressure_gap.py   (exit 0, 2 s)
+layered causal TOV: R=263.383089591, M/R=0.2631891530, max m/r=0.3637344398
+c=1/4 crossing radii 0.502404617, 1.152492787, 255.271725877
+rigid -M Q2/J1^2=2.788393101, analytic lower bound 1.050124505, largest relative discrepancy in independent checks 7.49e-12
+
+=== review_derive: python -B review/derive_hartle.py   (exit 0, 14 s)
+inverse ok 0.5474207401275635
+christoffel ok 1.032069444656372
+ricci ok 4.440241575241089
+einstein ok 10.884912729263306
+done 13.011850833892822
+
+=== review_reduce: python -B review/reduce_hartle.py   (exit 0, 41 s)
+order0 0 0 0
+order0 1 1 0
+order0 2 2 0
+order1 t-phi: (-16*pi*Omega*r**2*p(r) - 16*pi*Omega*r**2*rho(r) + 4*pi*r**3*p(r)*Derivative(w(r), r) + 4*pi*r**3*rho(r)*Derivative(w(r), r) + 16*pi*r**2*p(r)*w(r) + 16*pi*r**2*rho(r)*w(r) - r**2*Derivative(w(r), (r, 2)) + 2*r*m(r)*Derivative(w(r), (r, 2)) - 4*r*Derivative(w(r), r) + 8*m(r)*Derivative(w(r), r))*exp(-nu(r))*sin(theta)**2/2
+number of solutions 1
+order1 phi-t: -(-16*pi*Omega*r**2*p(r) - 16*pi*Omega*r**2*rho(r) + 4*pi*r**3*p(r)*Derivative(w(r), r) + 4*pi*r**3*rho(r)*Derivative(w(r), r) + 16*pi*r**2*p(r)*w(r) + 16*pi*r**2*rho(r)*w(r) - r**2*Derivative(w(r), (r, 2)) + 2*r*m(r)*Derivative(w(r), (r, 2)) - 4*r*Derivative(w(r), r) + 8*m(r)*Derivative(w(r), r))/(2*r**2)
+order2 (0, 0) computed
+order2 (1, 1) computed
+order2 (2, 2) computed
+order2 (3, 3) computed
+order2 (1, 2) computed
+order2 (2, 1) computed
+G^th_th - G^ph_ph = -(x - 1)*(x + 1)*(16*pi*Omega**2*r**5*p(r) + 16*pi*Omega**2*r**5*rho(r) - 32*pi*Omega**2*r**4*m(r)*p(r) - 32*pi*Omega**2*r**4*m(r)*rho(r) - 32*pi*Omega*r**5*p(r)*w(r) - 32*pi*Omega*r**5*rho(r)*w(r) + 64*pi*Omega*r**4*m(r)*p(r)*w(r) + 64*pi*Omega*r**4*m(r)*rho(r)*w(r) + 16*pi*r**5*p(r)*w(r)**2 + 16*pi*r**5*rho(r)*w(r)**2 + r**5*Derivative(w(r), r)**2 - 32*pi*r**4*m(r)*p(r)*w(r)**2 - 32*pi*r**4*m(r)*rho(r)*w(r)**2 - 4*r**4*m(r)*Derivative(w(r), r)**2 + 4*r**3*m(r)**2*Derivative(w(r), r)**2 - 6*r*h2(r)*exp(nu(r)) + 12*h2(r)*m(r)*exp(nu(r)) - 6*m2(r)*exp(nu(r)))*exp(-nu(r))/(2*r**2*(r - 2*m(r)))
+x-dependence check: 0
+G^r_th = 3*x*sqrt(-(x - 1)*(x + 1))*(4*pi*r**4*h2(r)*p(r) - 8*pi*r**3*h2(r)*m(r)*p(r) - 4*pi*r**3*m2(r)*p(r) + r**3*Derivative(h2(r), r) + r**3*Derivative(k2(r), r) - r**2*h2(r) - 4*r**2*m(r)*Derivative(h2(r), r) - 4*r**2*m(r)*Derivative(k2(r), r) + 5*r*h2(r)*m(r) + 4*r*m(r)**2*Derivative(h2(r), r) + 4*r*m(r)**2*Derivative(k2(r), r) - r*m2(r) - 6*h2(r)*m(r)**2 + m(r)*m2(r))/(r**2*(r - 2*m(r)))
+x-dependence check rth: 0
+saved
+
+=== review_compare25: python -B review/compare25.py   (exit 0, 4 s)
+m2 = (16*pi*Omega**2*r**5*p(r) + 16*pi*Omega**2*r**5*rho(r) - 32*pi*Omega**2*r**4*m(r)*p(r) - 32*pi*Omega**2*r**4*m(r)*rho(r) - 32*pi*Omega*r**5*p(r)*w(r) - 32*pi*Omega*r**5*rho(r)*w(r) + 64*pi*Omega*r**4*m(r)*p(r)*w(r) + 64*pi*Omega*r**4*m(r)*rho(r)*w(r) + 16*pi*r**5*p(r)*w(r)**2 + 16*pi*r**5*rho(r)*w(r)**2 + r**5*Derivative(w(r), r)**2 - 32*pi*r**4*m(r)*p(r)*w(r)**2 - 32*pi*r**4*m(r)*rho(r)*w(r)**2 - 4*r**4*m(r)*Derivative(w(r), r)**2 + 4*r**3*m(r)**2*Derivative(w(r), r)**2 - 6*(r - 2*m(r))*h2(r)*exp(nu(r)))*exp(-nu(r))/6
+rr contains second derivs? False False
+residual h-equation (25): 0
+residual v-equation (25): 0
+dv2/dr (v2=h2+k2) = 64*pi**2*Omega**2*r**7*p(r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + 64*pi**2*Omega**2*r**7*p(r)*rho(r)/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + 16*pi*Omega**2*r**5*p(r)/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + 16*pi*Omega**2*r**5*rho(r)/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) - 16*pi*Omega**2*r**4*m(r)*p(r)/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) - 16*pi*Omega**2*r**4*m(r)*rho(r)/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) - 128*pi**2*Omega*r**7*p(r)**2*w(r)/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) - 128*pi**2*Omega*r**7*p(r)*rho(r)*w(r)/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) - 32*pi*Omega*r**5*p(r)*w(r)/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) - 32*pi*Omega*r**5*rho(r)*w(r)/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + 32*pi*Omega*r**4*m(r)*p(r)*w(r)/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + 32*pi*Omega*r**4*m(r)*rho(r)*w(r)/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + 64*pi**2*r**7*p(r)**2*w(r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + 64*pi**2*r**7*p(r)*rho(r)*w(r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + 4*pi*r**7*p(r)*Derivative(w(r), r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) - 8*pi*r**6*m(r)*p(r)*Derivative(w(r), r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + 16*pi*r**5*p(r)*w(r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + 16*pi*r**5*rho(r)*w(r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + r**5*Derivative(w(r), r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) - 16*pi*r**4*m(r)*p(r)*w(r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) - 16*pi*r**4*m(r)*rho(r)*w(r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) - 3*r**4*m(r)*Derivative(w(r), r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + 2*r**3*m(r)**2*Derivative(w(r), r)**2/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) + (-48*pi*r**3*p(r)*exp(nu(r))/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))) - 12*m(r)*exp(nu(r))/(6*r**2*exp(nu(r)) - 12*r*m(r)*exp(nu(r))))*h2(r)
+v2p minus (-2 nu_prime h2 + ...): 2*(4*pi*r**3*p(r) + m(r))*h2(r)/(r*(r - 2*m(r)))
+v2p minus (-nu_prime h2 + ...): 0
+
+=== review_sources: python -B review/check_sources.py   (exit 0, 6 s)
+(24) verified from the first-order equation
+(26) verified
+vacuum homogeneous pair consistent with A,T ODEs
+(28) and the L numerator verified
+(30e) verified
+(30b) residuals (kappa): 0 0
+kappa-hat source residual: 0
+Gh affine in eta? True  Fv affine in eta? True
+
+=== review_riccati_buchdahl: python -B review/check_riccati_buchdahl.py   (exit 0, 1 s)
+Riccati supersolution identity: True
+lower bound of numerator at Y=3c+z: 8*z
+Buchdahl gap identity: True
+
+=== review_lhat_endpoints: python -B review/check_lhat_endpoints.py   (exit 0, 1 s)
+-12*c**2*(12*c - 5) | 24*c*(6*c - 5)*(16*c - 5) | 5*(24*c**2 - 33*c + 10) | -10*(12*c - 5) | d2Pz/dz2 = 40*(4*c - 3)
+[5/12]
+[5/16, 5/6]
+[11/16 - sqrt(129)/48, sqrt(129)/48 + 11/16]
+[5/12]
+
+=== review_barrier: python -B review/check_barrier.py   (exit 0, 1 s)
+coef of t at z=Z: -(2*c - 1)*(448*c**3 + 208*c**2 + 140*c - 75)/25
+b*(flow) at t=z=Z: 2048*c**5*(2*c - 1)*(24*c**2 + 26*c + 31)/625
+poly decreasing; value at 1/4: 20
+H at c=1/4,z=Z: 93*sqrt(2)/56  claimed 93 sqrt2/56 = True
+C_* = 7081/17298 0.40935368250664816
+eta(C_*) = 29969397248/1471376745225 0.02036826893265677  > 1/50: True
+(30a) constant 2(1-2C)^2/(25C) at 4/9: 1/450  1/450 = 1/450
+discriminant: 4*(2*c - 1)*(4*c - 1)
+C=0.05: ODE residuals 8.6096e-42, 7.1746e-41;  r^3*hD(Q22) = 1.17005390879109, A = 1.17005390879109
+C=0.2: ODE residuals 6.8877e-41, -9.1835e-41;  r^3*hD(Q22) = 2.10233344282216, A = 2.10233344282216
+C=0.4: ODE residuals -7.3468e-40, 7.3468e-40;  r^3*hD(Q22) = 8.96187583802674, A = 8.96187583802674
+
+=== review_cert_flint: python -B review/cert_flint.py   (exit 0, 15 s)
+CERTIFIED: accepted 6463 excluded 1742 max depth 20 min lower bounds F1,F2 = 5.537231161956223e-06 0.010753518764943277 time 15.1
+
+=== review_hartle_numeric: python -B review/hartle_numeric.py   (exit 0, 5 s)
+polytrope n=0.5 pc=0.001                 M/R=0.01978 C=0.01995 Qbar=128.500909 bound30c=9.483881 ratio-1=15.029 p/rho max=0.010 barrier1=-1.24e-09 barrier2=-1.00e+00 OK
+polytrope n=0.5 pc=0.05                  M/R=0.17355 C=0.17511 Qbar=6.025863 bound30c=1.510028 ratio-1=9.854 p/rho max=0.136 barrier1=-1.09e-09 barrier2=-1.00e+00 OK
+polytrope n=0.5 pc=0.3                   M/R=0.29717 C=0.30011 Qbar=1.766883 bound30c=1.124621 ratio-1=6.154 p/rho max=0.448 barrier1=-6.93e-10 barrier2=-6.74e-01 OK
+polytrope n=1.0 pc=0.001                 M/R=0.05501 C=0.05854 Qbar=33.332000 bound30c=3.537116 ratio-1=12.744 p/rho max=0.032 barrier1=-1.22e-09 barrier2=-1.00e+00 OK
+polytrope n=1.0 pc=0.05                  M/R=0.21137 C=0.22662 Qbar=3.146833 bound30c=1.291245 ratio-1=7.371 p/rho max=0.224 barrier1=-9.76e-10 barrier2=-1.00e+00 OK
+polytrope n=1.0 pc=0.3                   M/R=0.28205 C=0.30654 Qbar=1.581763 bound30c=1.114848 ratio-1=5.065 p/rho max=0.548 barrier1=-5.68e-10 barrier2=-5.39e-01 OK
+polytrope n=1.5 pc=0.001                 M/R=0.08848 C=0.10399 Qbar=14.198060 bound30c=2.198758 ratio-1=11.010 p/rho max=0.063 barrier1=-1.18e-09 barrier2=-1.00e+00 OK
+polytrope n=1.5 pc=0.05                  M/R=0.20744 C=0.25342 Qbar=2.485190 bound30c=1.216525 ratio-1=6.859 p/rho max=0.302 barrier1=-8.77e-10 barrier2=-8.26e-01 OK
+polytrope n=1.5 pc=0.3                   M/R=0.23749 C=0.30689 Qbar=1.696484 bound30c=1.114347 ratio-1=6.091 p/rho max=0.618 barrier1=-4.80e-10 barrier2=-4.50e-01 OK
+polytrope n=2.5 pc=0.001                 M/R=0.10042 C=0.17658 Qbar=7.071584 bound30c=1.501843 ratio-1=12.099 p/rho max=0.139 barrier1=-1.08e-09 barrier2=-1.00e+00 OK
+polytrope n=2.5 pc=0.05                  M/R=0.10871 C=0.27596 Qbar=5.030551 bound30c=1.167094 ratio-1=24.121 p/rho max=0.425 barrier1=-7.23e-10 barrier2=-6.11e-01 OK
+polytrope n=2.5 pc=0.3                   M/R=0.07448 C=0.30352 Qbar=13.164231 bound30c=1.119366 ratio-1=101.907 p/rho max=0.709 barrier1=-3.66e-10 barrier2=-3.42e-01 OK
+rho=max(p,1) pc=1.2                      M/R=0.38438 C=0.38438 Qbar=1.221044 bound30c=1.034667 ratio-1=6.376 p/rho max=1.000 barrier1=8.42e-19 barrier2=-2.68e-01 OK
+rho=max(p,1) pc=2                        M/R=0.39669 C=0.39669 Qbar=1.151303 bound30c=1.027058 ratio-1=5.592 p/rho max=1.000 barrier1=8.42e-19 barrier2=-1.30e-01 OK
+rho=max(p,1) pc=5                        M/R=0.39671 C=0.39671 Qbar=1.127704 bound30c=1.027045 ratio-1=4.722 p/rho max=1.000 barrier1=8.42e-19 barrier2=-5.11e-02 OK
+rho=max(p,1) pc=20                       M/R=0.38079 C=0.38079 Qbar=1.167859 bound30c=1.037104 ratio-1=4.524 p/rho max=1.000 barrier1=8.42e-19 barrier2=-4.80e-02 OK
+two-layer pc=1.0 rho2=0.2 pt=0.05        M/R=0.33387 C=0.35004 Qbar=1.318202 bound30c=1.062444 ratio-1=5.096 p/rho max=1.000 barrier1=8.42e-19 barrier2=-3.49e-01 OK
+two-layer pc=1.0 rho2=0.05 pt=0.02       M/R=0.27934 C=0.36476 Qbar=1.454167 bound30c=1.049273 ratio-1=9.217 p/rho max=1.000 barrier1=8.42e-19 barrier2=-3.49e-01 OK
+two-layer pc=0.8 rho2=0.3 pt=0.2         M/R=0.34066 C=0.34066 Qbar=1.407257 bound30c=1.071947 ratio-1=5.661 p/rho max=0.800 barrier1=-2.51e-10 barrier2=-4.60e-01 OK
+two-layer pc=1.0 rho2=0.5 pt=0.3         M/R=0.36532 C=0.36532 Qbar=1.272506 bound30c=1.048809 ratio-1=5.583 p/rho max=1.000 barrier1=8.42e-19 barrier2=-3.44e-01 OK
+
+=== review_crosscheck_layered: python -B review/crosscheck_layered.py   (exit 0, 2 s)
+1e-10 {'M_R': np.float64(0.2631891529897764), 'C': np.float64(0.3636276692707272), 'Qbar': np.float64(2.7883931006320077), 'bound': np.float64(1.0502138944268715), 'bound30a': np.float64(1.016366114383612), 'pmax_over_rho': np.float64(0.8333333333333334), 'bar1': np.float64(-2.094395098159903e-10), 'bar2': np.float64(-0.2407482432401249)}
+1e-11 {'M_R': np.float64(0.26318915299026263), 'C': np.float64(0.3636276692705761), 'Qbar': np.float64(2.788393100619249), 'bound': np.float64(1.050213894426998), 'bound30a': np.float64(1.016366114383655), 'pmax_over_rho': np.float64(0.8333333333333334), 'bar1': np.float64(-2.0943950981599072e-10), 'bar2': np.float64(-0.24074824324012667)}
+
+all programs finished after 105 s
+
+=== check.py: tests of the printed values
+PASS  kerr_gauge: exit status 0
+PASS  pressure_gap: exit status 0
+PASS  review_barrier: exit status 0
+PASS  review_cert_flint: exit status 0
+PASS  review_compare25: exit status 0
+PASS  review_crosscheck_layered: exit status 0
+PASS  review_derive: exit status 0
+PASS  review_hartle_numeric: exit status 0
+PASS  review_lhat_endpoints: exit status 0
+PASS  review_reduce: exit status 0
+PASS  review_riccati_buchdahl: exit status 0
+PASS  review_sources: exit status 0
+PASS  ricci2: exit status 0
+PASS  rigid: exit status 0
+PASS  uniform_gap: exit status 0
+PASS  run.sh: 15 programs ran
+PASS  rigid: prints 'rigid comparison and Buchdahl identities passed; two sets of 16 positive Bernstein coeffic'
+PASS  rigid: prints 'decaying vacuum normalization passed'
+PASS  kerr_gauge: prints 'exact Kerr pullback: radial-polar cross term, angular anisotropy and k0 vanish'
+PASS  kerr_gauge: prints 'h2/a^2 = M(r+M)/r^4,  -(h2+k2)/a^2 = M^2/r^4'
+PASS  kerr_gauge: finite-spin projections: both extrapolated relative errors < 1e-9 at both test points
+PASS  ricci2: prints 'direct 4D co-rotating Ricci test: all axial and degree-two isotropy residuals zero'
+PASS  uniform_gap: prints 'vacuum continuation, Gauss series and both trial residuals verified symbolically'
+PASS  uniform_gap: prints 'independent logarithmic Schwarzschild mode agrees at three radii'
+PASS  uniform_gap: prints 'alpha=2/25: 2306 positive rational boxes, 315 Buchdahl exclusions, maximum depth 26, lower'
+PASS  uniform_gap: prints 'pressure envelope, compactness <= 7081/17298, and widened comparison cone derived symbolic'
+PASS  uniform_gap: prints 'alpha=9(1+c)/50: 6057 positive rational boxes, 1670 pressure exclusions, maximum depth 20,'
+PASS  pressure_gap: M/R = 0.2631891530 and max m/r = 0.3637344398 (relative 1e-8)
+PASS  pressure_gap: three crossings of c = 1/4 at radii 0.502404617, 1.152492787, 255.271725877 (relative 1e-7)
+PASS  pressure_gap: -M Q2/J1^2 = 2.788393101 and (30c) bound 1.050124505 on this star (relative 1e-8)
+PASS  pressure_gap: largest relative discrepancy of the independent integrations below 1e-10
+PASS  review_derive: prints 'done'
+PASS  review_reduce: G^th_th - G^ph_ph is (1-x^2) times a function of r
+PASS  review_reduce: G^r_th is x sqrt(1-x^2) times a function of r
+PASS  review_compare25: residual 0 against the first equation of (25)
+PASS  review_compare25: residual 0 against the second equation of (25)
+PASS  review_compare25: Hartle's dv2/dr = -nu' h2 + ... with e^nu = -g_tt
+PASS  review_sources: prints '(24) verified from the first-order equation'
+PASS  review_sources: prints '(26) verified'
+PASS  review_sources: prints 'vacuum homogeneous pair consistent with A,T ODEs'
+PASS  review_sources: prints '(28) and the L numerator verified'
+PASS  review_sources: prints '(30e) verified'
+PASS  review_sources: prints '(30b) residuals (kappa): 0 0'
+PASS  review_sources: prints 'kappa-hat source residual: 0'
+PASS  review_sources: prints 'Gh affine in eta? True  Fv affine in eta? True'
+PASS  review_riccati_buchdahl: prints 'Riccati supersolution identity: True'
+PASS  review_riccati_buchdahl: prints 'lower bound of numerator at Y=3c+z: 8*z'
+PASS  review_riccati_buchdahl: prints 'Buchdahl gap identity: True'
+PASS  review_lhat_endpoints: prints '-12*c**2*(12*c - 5) | 24*c*(6*c - 5)*(16*c - 5) | 5*(24*c**2 - 33*c + 10) | -10*(12*c - 5)'
+PASS  review_lhat_endpoints: prints '[5/12]'
+PASS  review_lhat_endpoints: prints '[5/16, 5/6]'
+PASS  review_lhat_endpoints: prints '[11/16 - sqrt(129)/48, sqrt(129)/48 + 11/16]'
+PASS  review_lhat_endpoints: all real roots of the four endpoint polynomials exceed 1/4 (5/12, 5/16, 5/6, 11/16 -+ sqrt(129)/48)
+PASS  review_barrier: prints 'coef of t at z=Z: -(2*c - 1)*(448*c**3 + 208*c**2 + 140*c - 75)/25'
+PASS  review_barrier: prints 'b*(flow) at t=z=Z: 2048*c**5*(2*c - 1)*(24*c**2 + 26*c + 31)/625'
+PASS  review_barrier: prints 'poly decreasing; value at 1/4: 20'
+PASS  review_barrier: prints 'H at c=1/4,z=Z: 93*sqrt(2)/56  claimed 93 sqrt2/56 = True'
+PASS  review_barrier: prints 'C_* = 7081/17298'
+PASS  review_barrier: prints 'eta(C_*) = 29969397248/1471376745225'
+PASS  review_barrier: prints '> 1/50: True'
+PASS  review_barrier: prints '(30a) constant 2(1-2C)^2/(25C) at 4/9: 1/450'
+PASS  review_barrier: prints 'discriminant: 4*(2*c - 1)*(4*c - 1)'
+PASS  review_barrier: A, T solve the vacuum ODEs (residuals < 1e-30) and A = r^3 h_D (Hartle-Thorne Q_2^2 mode) at C = 0.05, 0.2, 0.4 to 15 digits
+PASS  review_cert_flint: CERTIFIED: 6463 accepted, 1742 excluded boxes, max depth 20; minimum lower bounds F1 >= 5.5e-6, F2 >= 0.0107
+PASS  review_hartle_numeric: 20 stars, every one OK (Qbar > (30c) bound), no VIOLATION
+PASS  review_hartle_numeric: smallest Qbar 1.1277 at C = 0.3967 (rho = max(p,1), p_c = 5)
+PASS  review_hartle_numeric: smallest (Qbar-1)/(bound-1) is 4.52
+PASS  review_crosscheck_layered: M/R = 0.2631891530 and Qbar = 2.788393101 (relative 1e-8) at rtol 1e-10 and 1e-11
+68 of 68 tests passed
+
+=== constants quoted in proof.md Part I, README.md and the issue (exact rational arithmetic)
+C_* = (1 - 1/H_*^2)/2 = 7081/17298 = 0.40935 < 4/9 = 0.44444: True
+(30c) excess at C_*: 9(1+C)(1-2C)^2/(50C) = 29969397248/1471376745225 = 0.02037 > 1/50: True
+(30c) bound at C_*: 1 + 29969397248/1471376745225 = 1.0204 > 51/50 = 1.02
+(30c) bound at C = 1/4: 49/40
+(30a) excess at C = 4/9: 1/450, bound 1 + 1/450 = 451/450
+(30a) bound at C_*: 1 + 2(1-2C)^2/(25C) = 1.0064
+both excesses are positive multiples of (1-2C)^2 and tend to 0 as C -> 1/2; (30c) excess at C = 0.45: 5.80e-03, 0.49: 2.19e-04, 0.499: 2.16e-06
+(30c) minimum lower endpoints, decimal: 1.011e-05, 0.001298, 0.1756, 2.528
+(30a) minimum lower endpoints, decimal: 1.753e-05, 4.325
+Kerr: -M Q2/J1^2 = 1
+
+RESULT: PASS

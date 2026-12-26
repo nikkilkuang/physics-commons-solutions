@@ -1,0 +1,38 @@
+{
+  "problem": "PC-46",
+  "problem_title": "Rotating perfect-fluid interior source matching the Kerr exterior",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-46",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T09:11:49Z",
+  "end_utc": "2026-12-25T09:11:30Z",
+  "wall_clock_h": 23.99,
+  "api_cost_usd_estimated": 698,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "records_in_stream": {
+    "lines": 15450,
+    "command_executions": 7446,
+    "file_changes": 153,
+    "agent_messages": 245,
+    "harness_error_items": 2,
+    "stream_reconnect_errors": 2,
+    "item_started_lines": 7599,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "9b3721731c5259cbc1b5510504db0b0bddce6b64796750702b47eea7fa1116e0",
+    "sha256_uncompressed": "5194e84390374d3291d9e8a69ef6adceefe174578cf4dd6f5bbc0532c48ca7af",
+    "bytes_uncompressed": 9173886,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 15294,
+    "timestamps_in_stream": false,
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

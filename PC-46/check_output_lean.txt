@@ -1,0 +1,20 @@
+== inputs (sha256)
+ff0ceccf95e620cda1fc345b744d46eaa914ff4b99fb6563f74ba4548c5564ac  HartleQuadrupole.lean
+4ea0a56fd61909ba87456a81577c30ae5959d2f8cd66ddf3471557880ea12171  lakefile.toml
+1ea5a71f83d7180a8909ef4469ad779435b678f129ccf453ef62b395af88471e  lake-manifest.json
+ead308ab4fc749eb2389819903fd7baa11bf06e490827f6896a8cbfe622fa703  lean-toolchain
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+start 2026-12-26T08:15:25Z
+
+== lake env lean HartleQuadrupole.lean
+'HartleQuadrupole.RadialBranch.canonicalMomentum_rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HartleQuadrupole.RadialBranch.localBuchdahl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HartleQuadrupole.RadialBranch.dragging_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HartleQuadrupole.RadialBranch.matched_quadrupole' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean exit code: 0
+end 2026-12-26T08:15:40Z
+
+error messages: 0; declarations using sorry: 0
+theorems reported with exactly propext, Classical.choice, Quot.sound: 4 of 4
+RESULT: PASS (HartleQuadrupole.lean builds; matched_quadrupole and the three other reported theorems use only propext, Classical.choice, Quot.sound)
