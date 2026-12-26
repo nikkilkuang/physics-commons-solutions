@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-7554",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 18890,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "The whole run is included: every item of the Codex exec --json stream of the single agent, from its start at 2026-12-24T09:30:23Z to its end at 2026-12-25T09:29:06Z, in stream order. The run is one Codex session, resumed once (codex exec resume) at 09:16:12Z on 2026-12-25, after an infrastructure interruption at 09:11:30Z. After the resume the stream has a second thread.started line with the same thread id, and its item ids start again at item_0, so call_id values repeat; seq is unique. One command started before the interruption (item_8437, a replay of the run's reproduce.sh) never completed and has no event. The stream has no timestamps; times come from log.md, from date -u outputs in the stream and, for the interruption and the resume, from Codex's session file.",
+    "The stream does not contain the task prompt (a command-line argument of codex exec), the 6 automated prompts with which the harness's Stop hook refused the agent's attempts to stop (2026-12-24T09:52Z to 20:33Z), the automated continuation prompt with which the harness resumed the session, or the 61 context-compaction summaries that Codex fed back to the agent. See README.md.",
+    "To keep the file small, long command outputs and command strings are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (4,214 outputs, 31,686,613 characters), outputs that are mostly numbers (tables) to 400 characters (1,016 outputs, 2,517,916 characters), and command strings to 2000 characters (760 commands, 3,536,402 characters). Agent messages are not cut. File-change records in this stream carry only the paths and kinds of the changed files, no patch bodies. The 1,083 commands with empty output have the result text '(no output)', so that their exit code is kept.",
+    "Dropped before conversion: the 9,365 item.started lines (each repeats the later item.completed record without its output) and the 5 bookkeeping lines (2 thread.started, 2 turn.started, 1 turn.completed). Codex exec --json streams contain no reasoning items, so there are no reasoning events.",
+    "Redacted before conversion: e-mail addresses (201, replaced by <email>), file-system names (27, <fs>) and IP addresses (27, <ip>). Keys, tokens, private paths, user and host names were also covered by the redaction. The prep step found no Incapsula request-trace values or block-page identifiers to replace. During conversion, 12 home-directory paths were shortened to /home/[removed]."
+  ],
+  "removed": {
+    "home directory": 12
+  },
+  "sources": [
+    {
+      "file": "prep_all.jsonl",
+      "sha256": "72bf688d0cfb2d542cc899a36587dd91e3856b257accba904aef31132068d931",
+      "records": 9624
+    }
+  ]
+}

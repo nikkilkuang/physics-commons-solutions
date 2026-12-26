@@ -1,0 +1,6 @@
+# Python 3.12 (tested with 3.12.16) on x86-64 Linux. Pinned to the environment of the run.
+numpy==2.2.6
+scipy==1.15.3
+sympy==1.14.0
+mpmath==1.3.0
+python-flint==0.9.0

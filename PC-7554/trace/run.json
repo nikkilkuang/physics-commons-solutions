@@ -1,0 +1,43 @@
+{
+  "problem": "PC-7554",
+  "problem_title": "Dynamical stability and spin bounds for higher-dimensional vacuum black holes",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-7554",
+  "model": "GPT-6.2 Astra (Bedrock inference profile us.openai.gpt-6.2-astra)",
+  "reasoning_effort": "max",
+  "harness": "Codex CLI 0.177.3 (codex exec --json; resumed once with codex exec resume)",
+  "mode": "autonomous, single agent, no human input during the run, in a container",
+  "start_utc": "2026-12-24T09:30:23Z",
+  "end_utc": "2026-12-25T09:29:06Z",
+  "wall_clock_h": 23.98,
+  "resumes": 1,
+  "resume_note": "an infrastructure interruption at 2026-12-25T09:11:30Z; the harness resumed the same Codex session at 09:16:12Z with an automated continuation prompt, which is not in the stream",
+  "stop_hook_refusals": 6,
+  "api_cost_usd_estimated": 783,
+  "api_cost_note": "estimated from token counts at list prices; Codex reports no dollar total",
+  "records_in_stream": {
+    "lines": 18994,
+    "command_executions": 9266,
+    "file_changes": 98,
+    "agent_messages": 255,
+    "harness_warning_items": 4,
+    "stream_reconnect_errors": 1,
+    "item_started_lines": 9365,
+    "started_items_never_completed": 1,
+    "bookkeeping_lines": 5,
+    "reasoning_items": 0
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "de8dc13767f0737d3f6cca85df5fe1b34c4774cb7dde3843fcae205f96511a89",
+    "sha256_uncompressed": "11ba2e3a35befffb73d8f2416737c72769d8e41941a5b7321e5fd088b0ebf057",
+    "bytes_uncompressed": 11614033,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": true,
+    "events": 18890,
+    "timestamps_in_stream": false,
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}
