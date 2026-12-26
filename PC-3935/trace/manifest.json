@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-3935",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.357",
+  "started": "2026-12-23T19:10:53Z",
+  "ended": "2026-12-23T19:50:13Z",
+  "events": 75,
+  "events_with_time": 75,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Only one window of the main agent is included: 2026-12-23 19:10:53Z to 19:50:13Z, from the agent's reading of Tian's proof of the axisymmetric case on S2 x I (arXiv:2612.29932) to the first passing run of check_axisymmetric.py, which tests the identities behind Theorem 9 (infinite isometry group). The rest of the 24-hour run (2026-12-23 09:02Z to 2026-12-24 08:55Z) and all subagent events are omitted. The full record is available on request.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (25 outputs, 228,915 characters), outputs that are mostly numbers (tables) to 400 characters (3 outputs, 2,954 characters), and string fields of tool inputs (commands, code) to 2000 characters (9 inputs, 33,290 characters). Messages and reasoning are not cut. The final code is in verify/.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and block-page identifiers were replaced; encrypted thinking signatures and base64 images or PDF pages were omitted; Claude Code heartbeat (tool_progress) and thinking-token counter events were dropped."
+  ],
+  "removed": {
+    "home directory": 1
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "0cd00f0805537c08cb5df557137a02ba39123445ffe5522283307fa699109256",
+      "records": 97
+    }
+  ]
+}
