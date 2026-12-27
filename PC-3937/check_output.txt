@@ -1,7 +1,8 @@
-# check_output.txt (PC-3937): full output of 'bash verify/run.sh', run on 2026-12-26 from an empty copy of verify/
+# check_output.txt (PC-3937): full output of 'bash verify/run.sh', rerun in revision 1 on 2026-12-27 from an empty copy of verify/
 # in the pinned environment (Python 3.12.16, numpy 2.2.6, scipy 1.15.3, sympy 1.14.0, mpmath 1.3.0). Exit status 0.
-# Runs from empty copies with a fresh virtual environment built from verify/requirements.txt (Python 3.12.16) and with
-# Python 3.10.12 (same package versions) gave the same output apart from the version line and the run time (33 s each).
+# Runs from empty copies with a fresh virtual environment built from verify/requirements.txt (Python 3.12.16, 76 s) and with
+# Python 3.10.12 (same package versions, 87 s) gave the same output apart from the version line and the run time.
+# Revision 1 added the sixth script, appendix_a/check_appendix_a.py; the output of the first five is unchanged.
 
 Python 3.12.16 numpy 2.2.6 scipy 1.15.3 sympy 1.14.0 mpmath 1.3.0
 
@@ -52,4 +53,66 @@ k= 1 x=0.3  T^3(H-2-k/T^2) - predicted, T=1e3,1e4,1e5: ['0.0187771', '0.00188077
 k= 1 x=1.1  T^3(H-2-k/T^2) - predicted, T=1e3,1e4,1e5: ['0.00681651', '0.000682577', '6.82669e-5']
 pass: in all 6 cases the residual is O(1/T), so (13) holds with the stated coefficient
 
-summary: 5 scripts, all exited 0, 17 s
+$ python3 appendix_a/check_appendix_a.py
+A0. Background b = dr^2/(r^2+k) + r^2 hat g, radial formulas and charts
+ok    k= 1: b has constant sectional curvature -1 (R_abcd = -(b_ac b_bd - b_ad b_bc)), so Ric_b = -2b, R_b = -6  [max residual 1.2e-181 at 3 points]
+ok    k= 1: Lap_b f(r) = (r^2+k) f'' + (3r + 2k/r) f'  (A0.1)
+ok    k= 1: (-8 Lap_b + 24) r^-beta = 8 r^-beta (3 + 2beta - beta^2 - k beta(beta-1)/r^2)  (A0.1, A2)
+ok    k= 1: Hess_b V_b = V_b b and Lap_b V_b = 3 V_b, V_b = sqrt(r^2+k)  (A0.2, A5(b))
+ok    k= 1: Hess_b r = diag(r, V^2/r, V^2/r) in a b-orthonormal frame, |dr|_b = V_b  (A1(a))
+ok    k= 1: V_b dvol_b = r^2 dr dA_hatg, i.e. V_b^2 det(b) = r^4 sigma(x)^2  (A4(e), A5(c))
+ok    k= 0: b has constant sectional curvature -1 (R_abcd = -(b_ac b_bd - b_ad b_bc)), so Ric_b = -2b, R_b = -6  [max residual 0.0e+00 at 3 points]
+ok    k= 0: Lap_b f(r) = (r^2+k) f'' + (3r + 2k/r) f'  (A0.1)
+ok    k= 0: (-8 Lap_b + 24) r^-beta = 8 r^-beta (3 + 2beta - beta^2 - k beta(beta-1)/r^2)  (A0.1, A2)
+ok    k= 0: Hess_b V_b = V_b b and Lap_b V_b = 3 V_b, V_b = sqrt(r^2+k)  (A0.2, A5(b))
+ok    k= 0: Hess_b r = diag(r, V^2/r, V^2/r) in a b-orthonormal frame, |dr|_b = V_b  (A1(a))
+ok    k= 0: V_b dvol_b = r^2 dr dA_hatg, i.e. V_b^2 det(b) = r^4 sigma(x)^2  (A4(e), A5(c))
+ok    k=-1: b has constant sectional curvature -1 (R_abcd = -(b_ac b_bd - b_ad b_bc)), so Ric_b = -2b, R_b = -6  [max residual 2.4e-181 at 3 points]
+ok    k=-1: Lap_b f(r) = (r^2+k) f'' + (3r + 2k/r) f'  (A0.1)
+ok    k=-1: (-8 Lap_b + 24) r^-beta = 8 r^-beta (3 + 2beta - beta^2 - k beta(beta-1)/r^2)  (A0.1, A2)
+ok    k=-1: Hess_b V_b = V_b b and Lap_b V_b = 3 V_b, V_b = sqrt(r^2+k)  (A0.2, A5(b))
+ok    k=-1: Hess_b r = diag(r, V^2/r, V^2/r) in a b-orthonormal frame, |dr|_b = V_b  (A1(a))
+ok    k=-1: V_b dvol_b = r^2 dr dA_hatg, i.e. V_b^2 det(b) = r^4 sigma(x)^2  (A4(e), A5(c))
+ok    3 + 2beta - beta^2 = (3 - beta)(1 + beta) > 0 for -1 < beta < 3
+ok    on [3/2, 2] the barrier constant decreases from 15/4 to 3, so c_beta = 4(3+2beta-beta^2) >= 12  (A2)
+ok    for r(p) in [20, 2e7] and |s - s(p)| < 2, all k: r/r(p) lies in (1/8, 8)  (A0.3)  [min 0.1308, max 7.3936]
+A1. The cutoff chi = chi_0(r/L): |grad chi|_b and |Hess chi|_b are O(1), not small
+ok    k= 1: |grad chi|^2 = chi0'^2 (rho^2 + k/L^2), Hess chi = diag(chi0''(rho^2+k/L^2) + chi0' rho, chi0'(rho^2+k/L^2)/rho [x2]), rho = r/L
+ok    k= 0: |grad chi|^2 = chi0'^2 (rho^2 + k/L^2), Hess chi = diag(chi0''(rho^2+k/L^2) + chi0' rho, chi0'(rho^2+k/L^2)/rho [x2]), rho = r/L
+ok    k=-1: |grad chi|^2 = chi0'^2 (rho^2 + k/L^2), Hess chi = diag(chi0''(rho^2+k/L^2) + chi0' rho, chi0'(rho^2+k/L^2)/rho [x2]), rho = r/L
+ok    sup over L<r<2L of |grad chi|_b and |Hess chi|_b for a fixed smooth profile, L = 10, 100, 1e4: L-independent to within 1% and of order one  [L=10: 3.080, 30.289; L=100: 3.073, 30.193; L=10000: 3.073, 30.192]
+A1(b), A5. Linearization (DR)_b, commutator with chi, divergence identity (test perturbations, 3 points each)
+ok    k= 1: d/dt R(b + t e)|_0 = div div e - Lap tr e + 2 tr e  [max residual 2.6e-172]
+ok    k= 1: (DR)(chi e) - chi (DR)e = 2 (div e)(grad chi) - 2<dchi, dtr e> + <Hess chi, e> - (Lap chi) tr e  (A1(b))  [max residual 8.1e-174]
+ok    k= 1: div_b U_b(V,e) = V (DR)_b e with V = V_b, U_b = V(div e - dtr e) + (tr e)dV - e(grad V, .)  (A5(b))  [max residual 1.6e-173]
+ok    k= 1: Hess_b (r cos x) = (r cos x) b (a static potential of hyperbolic space)
+ok    k= 1: div_b U_b(V,e) = V (DR)_b e with V = r cos x, U_b = V(div e - dtr e) + (tr e)dV - e(grad V, .)  (A5(b))  [max residual 3.2e-173]
+ok    k= 0: d/dt R(b + t e)|_0 = div div e - Lap tr e + 2 tr e  [max residual 0.0e+00]
+ok    k= 0: (DR)(chi e) - chi (DR)e = 2 (div e)(grad chi) - 2<dchi, dtr e> + <Hess chi, e> - (Lap chi) tr e  (A1(b))  [max residual 1.6e-173]
+ok    k= 0: div_b U_b(V,e) = V (DR)_b e with V = V_b, U_b = V(div e - dtr e) + (tr e)dV - e(grad V, .)  (A5(b))  [max residual 0.0e+00]
+ok    k=-1: d/dt R(b + t e)|_0 = div div e - Lap tr e + 2 tr e  [max residual 2.0e-174]
+ok    k=-1: (DR)(chi e) - chi (DR)e = 2 (div e)(grad chi) - 2<dchi, dtr e> + <Hess chi, e> - (Lap chi) tr e  (A1(b))  [max residual 4.0e-174]
+ok    k=-1: div_b U_b(V,e) = V (DR)_b e with V = V_b, U_b = V(div e - dtr e) + (tr e)dV - e(grad V, .)  (A5(b))  [max residual 3.2e-173]
+A5(a). Quadratic remainder |R_{b+e} + 6 - (DR)_b e| <= C (|e||D^2e| + |De|^2 + |e|^2): random 2-jets
+ok    jet formula reproduces R_b = -6 at (0,0,1) of the upper half space
+ok    240 random 2-jets (|e| in [1e-6, 0.3], |De| in [1e-6, 1e3], |D^2e| in [1e-6, 1e6]): |Q| / (|e||D^2e| + |De|^2 + |e|^2) stays bounded  [max 3.09]
+ok    the bound is sharp in form: dropping |e||D^2e| or |De|^2 from it fails by many orders of magnitude  [max ratios without them: 7.5e+11, 1.0e+18]
+A2, A4. Constants of the maximum principle, the barrier and the conformal identity
+ok    K_L = delta/(24 - delta) solves (24 - delta)K - delta = 0, and delta/12 - K_L = delta(12 - delta)/(12(24 - delta)) >= 0 for delta <= 12
+ok    barrier amplitude A = 2^beta C_1 L^(beta-alpha)/12: 12 A (2L)^-beta = C_1 L^-alpha, and A r_1^-beta >= C_1 L^-alpha/12 iff 2L >= r_1
+ok    (1+u)^5 - 1 - 5u = u^2 (10 + 10u + 5u^2 + u^3), the cubic is increasing (discriminant of its derivative < 0) with value 4 at u = -1 and 16.375 at u = 1/2
+ok    k= 0: R(U^4 b) = U^-5 (-8 Lap_b U + R_b U) for a nonradial test U (the law behind (12))  [max residual 1.3e-172]
+ok    k=-1: R(U^4 b) = U^-5 (-8 Lap_b U + R_b U) for a nonradial test U (the law behind (12))  [max residual 5.2e-172]
+A5(c), A6. Exponent bookkeeping of the dyadic sum
+ok    k= 1: vol_b{T < r < 2T} / (w T^2) -> 3/2 as T -> oo (a shell needs O(T^2) unit balls)
+ok    k= 0: vol_b{T < r < 2T} / (w T^2) -> 3/2 as T -> oo (a shell needs O(T^2) unit balls)
+ok    k=-1: vol_b{T < r < 2T} / (w T^2) -> 3/2 as T -> oo (a shell needs O(T^2) unit balls)
+ok    for beta = 8/5, 7/4, 19/10, 2: per ball T^(1-2beta), per shell T^(3-2beta), dyadic sum D^(3-2beta)/(1-2^(3-2beta)), and int_D^oo r^(2-2beta) dr = D^(3-2beta)/(2beta-3)
+ok    the tail exponent 3 - 2beta is negative exactly when beta > 3/2, and 3 - 2alpha < 3 - 2beta when beta < alpha
+A2. Toy example: radial (11) on the k = 0 background with g_L = b and a bump defect d on L < r < 2L
+ok    toy (11), L = 10, 100, 1000, beta = 7/4: sup|u| <= K_L and sup r^beta |u| <= 2^beta delta L^beta/12 (the constants of A2 with C_1 L^-alpha = delta = sup|d|)  [largest ratios 0.172 and 0.051]
+ok    toy (11): beyond 2L the solution is r^-3 times a constant (to 1e-3 on 8L < r < 20L), as (-Lap_b + 3)u = 0 there
+
+51 checks passed, 0 failed
+
+summary: 6 scripts, all exited 0, 57 s

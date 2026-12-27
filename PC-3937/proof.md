@@ -2,7 +2,7 @@
 
 **Status.** Partial result. A proposed proof (status: argued; unrefereed; some analytic estimates only sketched), written by an AI system. The sketched estimates lie on its critical path (Section I.3). The spherical case $k=1$ is **not** proved here.
 
-**How this document is built.** Part I was written while this submission was prepared, by Claude Code agents (Claude Opus 5.5) supervised by the human. It states the claimed results and the status of each step, and it lists what is not claimed, prior work and how the work was checked. Part II copies, verbatim, the sections of the solver's write-up on which the claimed results depend. The solver was GPT-6.2 Astra in the Codex CLI, in an autonomous 24-hour run. In Part I, "§2", "(8)" and "the Appendix" refer to Part II. `verify/` is the check script folder of this package.
+**How this document is built.** Part I was written while this submission was prepared, by Claude Code agents (Claude Opus 5.5) supervised by the human. It states the claimed results and the status of each step, and it lists what is not claimed, prior work and how the work was checked. Appendix A, at the end of Part I, was added in revision 1, after the AI verification report on the issue, by a further review agent (Claude Opus 5.5), not by the solver (§I.8). It writes out the estimates of step S4 that §3 only sketches. Revision 1 does not change Part II. Part II copies, verbatim, the sections of the solver's write-up on which the claimed results depend. The solver was GPT-6.2 Astra in the Codex CLI, in an autonomous 24-hour run. In Part I, "§2", "(8)" and "the Appendix" refer to Part II. `verify/` is the check script folder of this package.
 
 ---
 
@@ -38,8 +38,8 @@ Equality holds if and only if $(M,g)$ is isometric to the Kottler exterior (1) o
 
 | Result | Proof (Part II) | Status |
 |---|---|---|
-| Theorem A, inequality | §1 (with the degree-one remark in its second paragraph), §§2–3 | **Argued, with sketched steps on its critical path.** The argument is complete in outline and was re-derived by the review agent, which found no error. One input is only sketched: the uniform-in-$L$ estimates behind the end approximation of §3. The extension of Räde's regularity and contact results to several faces with mixed prescribed phases is argued, not written out (I.3). Not refereed. |
-| Theorem A, equality | §§4–6 | **Argued.** Most steps are written out. §4 uses the inequality for the perturbed metrics $g_t$ (S3–S4) and estimates for (16) of the kind sketched in S4. The mass identity (19) at decay $\alpha>3/2$ and the global extension in §6 are terse. Not refereed. |
+| Theorem A, inequality | §1 (with the degree-one remark in its second paragraph), §§2–3 | **Argued, with sketched steps on its critical path.** The argument is complete in outline and was re-derived by the review agent, which found no error. One input is only sketched: the uniform-in-$L$ estimates behind the end approximation of §3. Revision 1 writes them out in Appendix A; only AI agents have checked it. The extension of Räde's regularity and contact results to several faces with mixed prescribed phases is argued, not written out (I.3). Not refereed. |
+| Theorem A, equality | §§4–6 | **Argued.** Most steps are written out. §4 uses the inequality for the perturbed metrics $g_t$ (S3–S4) and estimates for (16) of the kind sketched in S4, which Appendix A does not treat. The mass identity (19) at decay $\alpha>3/2$ and the global extension in §6 are terse. Not refereed. |
 | Theorem B | as Theorem A, plus the Appendix | As Theorem A, and in addition it depends on the **topological reduction of the Appendix, which is dense and argued**. That reduction is on the critical path of Theorem B. |
 | Corollary C, $a>1/\sqrt3$ | §1, last paragraph | Proved in the run (analytic). It uses only stability, Gauss–Bonnet, outer area minimization, outermostness and a one-sided CMC foliation, not the comparison. Not refereed. |
 | Corollary C, $m>-1/(3\sqrt3)$ | Theorem B and $a>1/\sqrt3$ | Same status as Theorem B. |
@@ -51,16 +51,16 @@ The finite-band inequality (2) in Part II's Statement is the compact step (8) of
 
 ## I.3 Critical path
 
-The step names follow the review. A referee should start with **S2, S3 and S6** and with the sketched estimates of **S4**.
+The step names follow the review. A referee should start with **S2, S3 and S6** and with the estimates of **S4**, which §3 sketches and Appendix A (revision 1) writes out.
 
 | Step | Part II | Content | Status |
 |---|---|---|---|
 | S1 | §1 | Outermostness (H3) implies strict outer area minimization. Stability gives $3+k/a^2\ge0$. For $k=-1$, $a>1/\sqrt3$ by a one-sided CMC foliation. | Proved in the run (analytic). |
 | S2 | Appendix | A finite $\mathbb F_2$-homology cover and least-volume perimeter minimizers attached to the outer lifts give the exterior $X$. In $X$ every closed connected two-sided surface in the interior separates, every separator $S$ has $\chi(S)\le\chi(\Sigma)$, which is (3), and the joint inner boundary is strictly outward minimizing. | **Argued; dense.** Needed for Theorem B only. |
 | S3 | §2 | Minimizers $E_h$ of $P-h\,\mathrm{Vol}$ for $0<h<\min(H_+,2)$: nesting, a connected free boundary $S_h$ of the horizon component, (5), the stability bound (6), the barrier estimate (7), and monotonicity of $D(h,r)=\frac12(kr+(1-h^2/4)r^3)$ through jumps ((7a) and the paragraph before it). These give (8). | Proved in the run (analytic), except the regularity and contact input (external input 1), whose extension is argued. |
-| S4 | §3 | End approximation (10)–(12), mass convergence, the graph cut (13), and the limits $T\to\infty$ and then $L\to\infty$. | (12), (13) and $D(H_+,b_T)\to8\bar f=m_0$ are checked by computer algebra and high-precision numerics (`verify/`). **Sketched:** the $W^{2,q}$ and $C^1$ bounds for $u$ in (11), uniform in $L$, and the dyadic estimate of the quadratic error behind mass convergence. These are on the critical path of the inequality. |
+| S4 | §3 | End approximation (10)–(12), mass convergence, the graph cut (13), and the limits $T\to\infty$ and then $L\to\infty$. | (12), (13) and $D(H_+,b_T)\to8\bar f=m_0$ are checked by computer algebra and high-precision numerics (`verify/`). **Sketched in §3; written out in Appendix A (revision 1):** the $W^{2,q}$ and $C^1$ bounds for $u$ in (11), uniform in $L$, and the dyadic estimate of the quadratic error behind mass convergence. These are on the critical path of the inequality. Appendix A found no step that fails; only AI agents have checked it (§I.8). |
 | S5 | §3, $k=1$ | The spherical inequality. | **External** (Theorem 1.3 of [OpenAI], unrefereed). Used only in Statement D. |
-| S6 | §4 | At equality: the area derivative (14), the first variation (17), a static potential $V$ with $V\,\mathrm{II}=0$ and $V=0$ on the horizon, $j=1$ and $\kappa>0$. | Argued in the run for $k\le0$. It uses the inequality for the perturbed metrics $g_t$ (S3–S4) and estimates for (16) of the kind sketched in S4. Conditional for $k=1$. |
+| S6 | §4 | At equality: the area derivative (14), the first variation (17), a static potential $V$ with $V\,\mathrm{II}=0$ and $V=0$ on the horizon, $j=1$ and $\kappa>0$. | Argued in the run for $k\le0$. It uses the inequality for the perturbed metrics $g_t$ (S3–S4) and estimates for (16) of the kind sketched in S4, which Appendix A does not treat. Conditional for $k=1$. |
 | S7 | §5 | The integral identity (20) with the mass identity (19) gives $C=0$ and $K_\Sigma=k/a^2$. | Argued in the run; it starts from the potential $V$ of S6. Its computations are written out, except (19) at decay $\alpha>3/2$ for the static $V$ of (15), which is **terse**. Conditional for $k=1$, through S6. |
 | S8 | §6 | The conformal Killing field $Z$ gives a warped product, then the Kottler radial equation, then Kottler with cross-section $\hat g$. | Argued in the run; it starts from S6–S7. The global extension and the identification of the cross-section are **terse**. Conditional for $k=1$, through S6. |
 
@@ -72,7 +72,7 @@ The step names follow the review. A referee should start with **S2, S3 and S6** 
 2. Compactness and lower semicontinuity for sets of finite perimeter, and interior regularity of minimizers of $P-h\,\mathrm{Vol}$ in dimension 3 (§§1, 2 and 4, and the Appendix).
 3. Local $W^{2,q}$ ($q>3$) and Schauder estimates and the maximum principle, for (11), (15) and (16).
 4. Poincaré–Lefschetz duality and cup products with $\mathbb F_2$ coefficients, and covering-space theory (Appendix).
-5. [OpenAI] **Proposition 6.1** (end approximation by $\phi_j^4b$ with $\phi_j=1+\alpha_j(\omega)r^{-3}+O(r^{-3-\xi})$). §3, equations (10)–(12), adapts it to two-derivative pointwise decay. Part II calls this "related to Proposition 6.1"; it is an adaptation of it. [OpenAI] **Lemma 2.2** (cuts and perimeter enclosures) is used in §4 for $k=1$ only.
+5. [OpenAI] **Proposition 6.1** (end approximation by $\phi_j^4b$ with $\phi_j=1+\alpha_j(\omega)r^{-3}+O(r^{-3-\xi})$). It is credited here, but no statement of it is used. §3, equations (10)–(12), proves its own linear version of it for the problem's pointwise two-derivative decay; Part II calls this "related to Proposition 6.1". The estimates for (11) and (12) and the mass convergence are written out in Appendix A (revision 1). The expansion (10) beyond $2L$ is argued in §3 itself. So the results for $k\le0$ (Theorems A and B and Corollary C) use no statement of [OpenAI]. [OpenAI] **Lemma 2.2** (cuts and perimeter enclosures) is used in §4 for $k=1$ only.
 6. [OpenAI] **Theorem 1.3**, for $k=1$ only (I.5).
 7. The Chruściel–Herzlich mass [CH], with the normalization of [GWWX, (1.6)].
 
@@ -138,9 +138,246 @@ The review's eight arXiv queries and one INSPIRE query (all dates, 2026-12-26) f
   - `check_graph_H_num.py`, 60-digit mpmath: (13) for $k=0,-1,1$, with residual $O(1/T)$.
 
   These two scripts were written by a separate review agent of the same model family (Claude) as the agents that prepared this package, not by the solver. They are therefore not independent of us.
-- **The other scripts.** `verify/` also contains the solver's `check_comparison.py`, `check_end.py` and `check_rigidity.py`, unchanged. They check the identities of §2, the end calculation of §3 and the static identities of §§5–6. `bash verify/run.sh` runs all five scripts in 17–33 s. They gave identical output under Python 3.12.16 (pinned environment and a fresh virtual environment) and Python 3.10.12, with the same package versions.
+- **The other scripts.** `verify/` also contains the solver's `check_comparison.py`, `check_end.py` and `check_rigidity.py`, unchanged. They check the identities of §2, the end calculation of §3 and the static identities of §§5–6. Before revision 1, `bash verify/run.sh` ran these five scripts in 17–33 s. They gave identical output under Python 3.12.16 (pinned environment and a fresh virtual environment) and Python 3.10.12, with the same package versions. Revision 1 adds a sixth script (next item).
 - **This document.** It was assembled by a further Claude Code agent (Claude Opus 5.5). Part II is copied by a script and checked to be verbatim. The drafting agent did not re-derive the proof. A separate audit agent checks the package before it is posted.
+- **Revision 1: Appendix A.** After the AI verification report on the issue (#8612), a further review agent (Claude Opus 5.5; not the solver, and not the agents above; same model family) wrote Appendix A. It answers the report's Section 3 item, the estimates of S4, one lemma per item.
+  - It worked from Part II §3 and from the run's notes `cutoff_hessian.md` and `first_derivative_end.md` (not included), three passages of which it quotes verbatim. It opened no other source and cites none; the standard results it uses are listed in Appendix A, §A.R.
+  - It found no step that fails, and no change of hypothesis or exponent (Appendix A, "Outcome"). It uses no pointwise Hessian bound for $u$, and it claims no rate for the mass convergence.
+  - Its script `verify/appendix_a/check_appendix_a.py` (51 checks) is the sixth script of `verify/run.sh`. It checks identities, constants and examples, not the proof. It shares no code with the run.
+  - `bash verify/run.sh`, now with six scripts, was run again from empty copies of `verify/` in the pinned environment (57 s), a fresh virtual environment (76 s) and Python 3.10.12 (87 s). All three exited 0, with identical output apart from the version line and the run time. The output of the five earlier scripts is unchanged. The output is `check_output.txt`.
+  - It did not change Part II.
+- **Audit of Appendix A.** A separate audit agent (Claude Opus 5.5; same model family, not the author of Appendix A) re-derived each estimate of A1–A6 by hand against Part II §3 and the hypotheses (H4)–(H5). It checked the structure and bound of $d_L$, the barrier constant, the weak maximum principle with the Neumann boundary, the hyperbolic unit-ball charts and the independence of the $W^{2,q}$ constants from $L$, the quadratic remainder, the divergence identity, the dyadic sum and the order of limits in A6. It read every citation of [OpenAI] in Parts I and II and confirmed that the results for $k\le0$ use none of its statements. It reran `bash verify/run.sh` from an empty copy of `verify/` in the pinned environment (exit 0; output identical to `check_output.txt` apart from the run time) and reran the verbatim checks of Part II and of the three quotations. It also confirmed that Part II and the References are byte-identical to the version posted before revision 1. It found no step that fails and no gap; its corrections, of wording and precision only, were applied.
 - **No human has read the proof, and it has not been refereed.**
+
+## Appendix A (revision 1). The end-approximation estimates of §3, written out
+
+*[Added in revision 1, after the AI verification report on the issue: written by a review agent (Claude Opus 5.5), not by the solver. Part II is unchanged. The report asks for two things in Section 3: the $W^{2,q}$ and $C^1$ bounds for the solution $u$ of (11), uniform in the cutoff $L$, and the dyadic estimate of the quadratic error behind the mass convergence $m_0(\tilde g_L)\to m_0(g)$. Part II §3 states both in a few sentences, and §I.3 marks them as sketched (step S4). This appendix writes them out in the run's notation, one lemma per item. Three passages of the run's notes `cutoff_hessian.md` and `first_derivative_end.md`, which are not in this package, are quoted verbatim as block quotes; the run's Markdown writes mathematics between `\(` `\)`. Everything else is the review agent's text. Only AI agents have checked this appendix (§I.8).]*
+
+**Where each item is answered.**
+
+| Item | Part II §3 | Here |
+|---|---|---|
+| the defect $d_L$, and $\lvert d_L\rvert\le CL^{-\alpha}$ uniformly in $L$ | paragraph "Choose $3/2<\beta<\min(2,\alpha)$ …" | A1 |
+| existence for (11), the maximum principle, the barrier $r^{-\beta}$ | same paragraph, up to "give uniqueness" | A2 |
+| (a) $W^{2,q}$ and $C^1$ bounds for $u$, uniform in $L$ | same paragraph, last five sentences | A3 |
+| the properties of $\tilde g_L$ used later | "End approximation"; the paragraph after (12); the sentence on the weighted scalar integrals in "For mass convergence" | A4 |
+| (b) the quadratic error and its dyadic estimate | paragraph "For mass convergence …", first seven sentences | A5 |
+| $m_0(\tilde g_L)\to m_0(g)$, and the order of limits | the rest of that paragraph | A6 |
+
+**Outcome.** No step fails. No extra hypothesis is needed, and the exponents are those of Part II: for $3/2<\beta<\min(2,\alpha)$ one has $\lvert u\rvert\le CL^{\beta-\alpha}r^{-\beta}$, the same weighted bound for the $W^{2,q}$ and $C^1$ norms of $u$ on background unit balls, and a quadratic-error tail $O(D^{3-2\beta})$, all with constants independent of $L$. Points of detail:
+- Second derivatives. Pointwise bounds are used only for $e$ and $\chi e$, where (H4) gives them. For $u$, and hence for $\tilde g_L-b$, the second derivatives are controlled only in $L^q$ on unit balls, uniformly in $L$. No pointwise Hessian bound for $u$ is used anywhere. The run's note says that such bounds fail in an example (remark after A3).
+- No rate. A6 proves $m_0(\tilde g_L)\to m_0(g)$ and claims no rate of convergence. The run's note says that the convergence can be slower than any prescribed rate (remark after A6).
+- Where $r<L$, the approximant is $g_L=g$ and $d_L=0$. In the core, (11) is therefore one fixed equation, $(-8\Delta_g+24)u=0$ with Neumann data, for every $L$ (A3).
+- The maximum principle is used in its weak (truncation) form. The Neumann boundary then needs no Hopf lemma (A2).
+- In the weighted scalar tail of $\tilde g_L$ on $r>D$, the term beyond a constant times the original scalar tail is $O(L^{2(\beta-\alpha)}D^{3-2\beta})$, slightly better than the $O(D^{3-2\beta})$ that Part II states (A4(e)).
+
+Not treated here: the expansion (10) and the regularity beyond $2L$ (Part II's paragraph "Beyond \(2L\)"), the graph cut (13), and the estimates for (15) and (16) in §4.
+
+### A0. Setting and conventions
+
+*[added in revision 1, after the AI verification report on the issue: written by a review agent]*
+
+- On the end chart $r>r_0$: $b=dr^2/(r^2+k)+r^2\hat g$, $V_b=\sqrt{r^2+k}$ and $ds=dr/V_b$, so that $b=ds^2+r^2\hat g$. The metric $b$ has constant sectional curvature $-1$; hence $\mathrm{Ric}_b=-2b$ and $R_b=-6$. Norms, $\nabla$, $\Delta$, $\operatorname{div}$, $\operatorname{tr}$ and $d\mathrm{vol}$ are those of $b$ unless a subscript says otherwise. $B(p,\rho)$ is the $b$-ball and $S_\rho=\{r=\rho\}$.
+- $e=g-b$. By (H4), $\lvert e\rvert+\lvert\nabla e\rvert+\lvert\nabla^2e\rvert\le C_0r^{-\alpha}$ on the end.
+- $\chi=\chi_0(r/L)$ for a fixed smooth $\chi_0$ with $0\le\chi_0\le1$, $\chi_0=1$ on $(0,1]$ and $\chi_0=0$ on $[2,\infty)$. Put $h_L=\chi e$. Then $g_L=b+h_L$ on the end and $g_L=g$ on the core. Thus $g_L=g$ wherever $r<L$, and $g_L=b$ where $r>2L$.
+- $\beta$ is fixed as in Part II, $3/2<\beta<\min(2,\alpha)$. $q>3$ is fixed, and $\mu=1-3/q$.
+- "The inner boundary" is the whole compact boundary: the faces $N_1,\dots,N_j$ of $X$, or $\Sigma$. Each face is minimal for $g$, and $\nu$ is its unit normal.
+- $C$ denotes a constant that depends only on $g$ (through $C_0$, $r_0$, $(N,\hat g)$ and the core), on $\chi_0$, $\beta$ and $q$. It never depends on $L$, $D$, $T$, or on a point or a ball, and it may change from line to line. The thresholds $r_1\le r_2$ and $L_1$ are fixed in A2 and A3, and $L\ge L_1$ throughout.
+
+Radial formulas, for functions of $r$ (checked by the script of §A.R):
+$$\Delta f=(r^2+k)f''+\Big(3r+\frac{2k}{r}\Big)f',\qquad (-8\Delta+24)\,r^{-\beta}=8r^{-\beta}\Big(3+2\beta-\beta^2-\frac{k\beta(\beta-1)}{r^2}\Big);\tag{A0.1}$$
+$$\lvert\nabla f\rvert=V_b\lvert f'\rvert,\qquad \nabla^2f=f_{ss}\,ds^2+\frac{V_bf_s}{r}\,r^2\hat g\quad(f_s=V_bf'),\qquad\text{so}\quad \nabla^2V_b=V_b\,b,\quad \nabla^2r=r\,ds^2+\frac{V_b^2}{r}\,r^2\hat g .\tag{A0.2}$$
+(A0.3) If $r(p)\ge\max(20,8r_0)$ and $q$ is at $b$-distance less than 2 from $p$, then $r(q)/r(p)\in(1/8,8)$. Indeed $\lvert s(q)-s(p)\rvert<2$, and $s=\operatorname{arsinh}r$, $\log r$, $\operatorname{arcosh}r$ for $k=1,0,-1$.
+
+### A1. The defect $d_L$
+
+*[added in revision 1, after the AI verification report on the issue: written by a review agent]*
+
+**Lemma A1.** (a) On the end, $\lvert\nabla\chi\rvert=\lvert\chi_0'(r/L)\rvert\,V_b/L$, and $\lvert\nabla\chi\rvert+\lvert\nabla^2\chi\rvert\le C$, uniformly in $L$. On $L<r<2L$ these derivatives are of order one, not small. In a $b$-orthonormal frame, with $\rho=r/L$,
+$$\lvert\nabla\chi\rvert^2=\chi_0'(\rho)^2\Big(\rho^2+\frac k{L^2}\Big),\qquad \nabla^2\chi=\operatorname{diag}\Big(\chi_0''(\rho)\big(\rho^2+\tfrac k{L^2}\big)+\chi_0'(\rho)\rho,\ \ \chi_0'(\rho)\frac{\rho^2+k/L^2}{\rho},\ \ \chi_0'(\rho)\frac{\rho^2+k/L^2}{\rho}\Big),$$
+which tend to functions of $\rho$ alone as $L\to\infty$. Consequently $\lvert h_L\rvert+\lvert\nabla h_L\rvert+\lvert\nabla^2h_L\rvert\le Cr^{-\alpha}$ pointwise.
+
+(b) $d_L=0$ outside $\{L\le r\le2L\}$. On that annulus, with $Q$ as in A5(a),
+$$d_L=[DR,\chi]\,e+Q(\chi e)-\chi\,Q(e),\qquad [DR,\chi]\,e=2(\operatorname{div}e)(\nabla\chi)-2\langle d\chi,d\operatorname{tr}e\rangle+\langle\nabla^2\chi,e\rangle-(\Delta\chi)\operatorname{tr}e .$$
+So the second derivatives of $e$ enter $d_L$ only quadratically, through $Q$.
+
+(c) $\lvert d_L\rvert\le C_1L^{-\alpha}$, with $C_1$ independent of $L$.
+
+*Proof.* (a) $d\chi=L^{-1}\chi_0'(r/L)\,dr$ with $\lvert dr\rvert=V_b$, and $\nabla^2\chi=L^{-2}\chi_0''\,dr\otimes dr+L^{-1}\chi_0'\,\nabla^2r$. With (A0.2) this gives the frame components. On the support of $\chi_0'$ one has $1\le\rho\le2$. The bound on $h_L$ follows from the pointwise bounds of (H4) by the Leibniz rule.
+(b) Off the annulus $\chi$ is locally constant. Where $r<L$ and on the core, $g_L=g$ and $\chi=1$, so $d_L=0$. Where $r>2L$, $g_L=b$ and $\chi=0$, so $d_L=R_b+6=0$. On the annulus write $R_{b+h}+6=(DR)_bh+Q(h)$ for $h=\chi e$ and for $h=e$ (A5(a), with $R_b=-6$). This needs $\lvert e\rvert\le\frac12$, which holds for $r\ge L_1$. The commutator is the Leibniz rule applied to $\operatorname{div}\operatorname{div}(\chi e)$ and to $\Delta(\chi\operatorname{tr}e)$.
+(c) By (a), $\lvert[DR,\chi]e\rvert\le C(\lvert\nabla\chi\rvert\lvert\nabla e\rvert+\lvert\nabla^2\chi\rvert\lvert e\rvert)\le Cr^{-\alpha}$. By A5(a) and (a), $\lvert Q(\chi e)\rvert+\lvert Q(e)\rvert\le Cr^{-2\alpha}$. On the annulus $r^{-\alpha}\le L^{-\alpha}$. $\square$
+
+*Remark.* In an asymptotically flat end $\lvert\nabla\chi\rvert$ would be $O(L^{-1})$, and the commutator would be smaller than $e$. Here, measured by $b$, the annulus $L<r<2L$ has width $\log2$. The cutoff derivatives are of order one, and the commutator has the same size $L^{-\alpha}$ as $e$. So $d_L$ is $O(L^{-\alpha})$, as Part II states, and no smaller.
+
+### A2. Existence, the maximum principle and the barrier
+
+*[added in revision 1, after the AI verification report on the issue: written by a review agent]*
+
+Let $\delta_L=\sup\lvert d_L\rvert\le C_1L^{-\alpha}$. Fix $L_1$ with $C_1L_1^{-\alpha}\le1$. Then $24+d_L\ge23$, and $K_L:=\delta_L/(24-\delta_L)\le\delta_L/12\le\frac1{12}$. Further conditions on $r_1$ and $L_1$ are added below and in A3.
+
+**Lemma A2.** For $L\ge L_1$, (11) with $\partial_\nu u=0$ on the inner boundary has exactly one solution with $u\to0$ at infinity. It is smooth, and
+$$\lvert u\rvert\le K_L\le\frac{C_1}{12}\,L^{-\alpha}\quad\text{on }M,\tag{A2.1}$$
+$$\lvert u\rvert\le C_3\,L^{\beta-\alpha}\,r^{-\beta}\quad\text{for }r\ge r_1,\qquad C_3=\frac{2^\beta C_1}{12}.\tag{A2.2}$$
+Here $r_1$ depends only on $g$, $\chi_0$ and $\beta$.
+
+*Proof.* Write $P_L=-8\Delta_{g_L}+24+d_L$. In this proof, inner products, gradients and integrals are those of $g_L$.
+
+*Step 1 (exhaustion).* For $\rho>2L$ let $\Omega_\rho$ be the core together with $\{r<\rho\}$. Let $H_\rho$ be the space of $\varphi\in H^1(\Omega_\rho)$ with $\varphi=0$ on $S_\rho$. The form $B(v,\varphi)=\int_{\Omega_\rho}8\langle dv,d\varphi\rangle+(24+d_L)v\varphi$ is bounded on $H_\rho$, and coercive because $24+d_L\ge23$. By Lax–Milgram there is a unique $u_\rho\in H_\rho$ with $B(u_\rho,\varphi)=-\int d_L\varphi$ for all $\varphi\in H_\rho$. For fixed $L$ all data are smooth, and the Dirichlet part $S_\rho$ of the boundary is disjoint from the Neumann part. So $u_\rho$ is smooth up to $\partial\Omega_\rho$ (R1). It solves (11), with $u_\rho=0$ on $S_\rho$ and with $\partial_\nu u_\rho=0$ on the inner boundary, which is the natural boundary condition of this weak formulation.
+
+*Step 2 (maximum principle with the Neumann boundary).* The function $\varphi=(u_\rho-K_L)_+$ lies in $H_\rho$, since $u_\rho=0<K_L$ on $S_\rho$, and $d\varphi=\mathbf 1_{\{u_\rho>K_L\}}\,du_\rho$ (R2). Then
+$$0=B(u_\rho,\varphi)+\int d_L\varphi=\int8\lvert d\varphi\rvert^2+\int\big[(24+d_L)u_\rho+d_L\big]\varphi .$$
+Where $\varphi>0$, $(24+d_L)u_\rho+d_L\ge(24-\delta_L)u_\rho-\delta_L>(24-\delta_L)K_L-\delta_L=0$. Both integrands are nonnegative, and the second is positive where $\varphi>0$. Hence $\varphi=0$. The function $-u_\rho$ solves $P_L(-u_\rho)=d_L$, and the same argument with $(-u_\rho-K_L)_+$ gives $-u_\rho\le K_L$. Thus $\lvert u_\rho\rvert\le K_L$. The test functions are free on the inner boundary; this is how the Neumann condition enters. No boundary term appears, and no Hopf lemma is used. Classically, the same bound follows from the interior maximum principle and the Hopf lemma at the Neumann boundary.
+
+*Step 3 (the barrier).* Let $\psi=Ar^{-\beta}$ with $A>0$. By (A0.2), $\lvert\nabla\psi\rvert+\lvert\nabla^2\psi\rvert\le C\psi$. Write $\Delta_{g_L}\psi-\Delta\psi=(g_L^{ij}-b^{ij})\nabla_{ij}\psi-g_L^{ij}(\Gamma(g_L)-\Gamma(b))^l_{ij}\nabla_l\psi$; the difference of Christoffel symbols is $\frac12g_L^{-1}*\nabla h_L$. Hence A1(a) gives $\lvert\Delta_{g_L}\psi-\Delta\psi\rvert\le C_2r^{-\alpha}\psi$. With (A0.1) and $\lvert d_L\rvert\le C_1L^{-\alpha}$,
+$$P_L\psi\ \ge\ 8\psi\Big(3+2\beta-\beta^2-\frac{\lvert k\rvert\beta(\beta-1)}{r^2}-C_2r^{-\alpha}-\frac{C_1L^{-\alpha}}8\Big)\ \ge\ c_\beta\,\psi,\qquad c_\beta=4\,(3+2\beta-\beta^2),$$
+on $r\ge r_1$, provided $r_1$ and $L_1$ are so large that the three error terms add up to at most $\frac12(3+2\beta-\beta^2)$ (and $\lvert h_L\rvert\le\frac12$ there). Here $3+2\beta-\beta^2=(3-\beta)(1+\beta)$ decreases from $15/4$ to $3$ on $[3/2,2]$, so $c_\beta\ge12$. Take $A=C_3L^{\beta-\alpha}$, and require $L_1\ge r_1$.
+- On the cutoff annulus, $P_L\psi\ge12A(2L)^{-\beta}=C_1L^{-\alpha}\ge\lvert d_L\rvert$. Elsewhere $d_L=0\le P_L\psi$.
+- On $S_{r_1}$, $\psi=(2L/r_1)^\beta\,C_1L^{-\alpha}/12\ge K_L\ge\lvert u_\rho\rvert$. On $S_\rho$, $\psi>0=u_\rho$.
+
+So $w=u_\rho-\psi$ satisfies $P_Lw=-d_L-P_L\psi\le0$ on $\{r_1<r<\rho\}$, and $w\le0$ on the boundary of this annulus. Testing with $w_+$, which vanishes on that boundary, gives $\int8\lvert dw_+\rvert^2+(24+d_L)w_+^2\le0$, so $w\le0$. The same holds for $-u_\rho-\psi$. Hence $\lvert u_\rho\rvert\le\psi$ on $r_1\le r\le\rho$.
+
+*Step 4 (the limit, and uniqueness).* The bound $\lvert u_\rho\rvert\le K_L$ and the local $W^{2,q}$ estimates of A3 (interior estimates on unit balls, and the Neumann estimate near the inner boundary, where the operator is fixed) bound $u_\rho$ in $W^{2,q}$ on each compact subset of $M$, uniformly in $\rho$. These estimates need no smoothness of $d_L$ beyond boundedness. By the compact embedding of $W^{2,q}$ in $C^1$ (R4) and a diagonal argument, a subsequence converges in $C^1$ on compact sets, up to the inner boundary, and weakly in $W^{2,q}$, to a strong solution $u$ of (11) with $\partial_\nu u=0$. The bounds (A2.1) and (A2.2) pass to the limit. For fixed $L$ the data are smooth, so $u$ is smooth by elliptic regularity (R1); this is qualitative, and no bound on the Hessian of $u$ is taken from it. Let $u'$ be another solution with $u'\to0$ at infinity. Then $v=u-u'$ solves $P_Lv=0$ with Neumann data. Step 2 on $\Omega_\rho$, with $K_L$ replaced by $m_\rho=\max_{S_\rho}\lvert v\rvert$ and the test functions $(\pm v-m_\rho)_+$, gives $\lvert v\rvert\le m_\rho$, and $m_\rho\to0$. So $v=0$, and the whole family $u_\rho$ converges to $u$. $\square$
+
+Beyond $2L$, $g_L=b$ and $d_L=0$, so (11) reads $(-\Delta_b+3)u=0$ there, as Part II says.
+
+### A3. Uniform $W^{2,q}$ and $C^1$ bounds
+
+*[added in revision 1, after the AI verification report on the issue: written by a review agent]*
+
+**Charts.** There is $r_2\ge\max(8r_1,20)$ with this property. For every $p$ with $r(p)\ge r_2$, the ball $B(p,2)$ lies in $\{r(p)/8<r<8r(p)\}$, and it is isometric to the ball of radius 2 in hyperbolic space $\mathbb H^3$.
+
+*Proof.* The radial bounds are (A0.3). A geodesic of $b$ from $p$ of length less than 2 stays in the compact region $\{r(p)/8\le r\le8r(p)\}$ of the end, where $b$ is smooth with curvature $-1$. So $\exp_p$ is defined on the ball of radius 2 in $T_pM$, and in geodesic polar coordinates it pulls $b$ back to the hyperbolic metric $dt^2+\sinh^2t\,g_{S^2}$. It is injective there. Indeed, suppose two distinct geodesic segments from $p$, of length less than 2, end at the same point. Together they form a loop through $p$, of length less than 4, in $\{r>r(p)/8\}$. Since $b\ge r^2\hat g$ in the tangential directions, the projection of the loop to $N$ has $\hat g$-length less than $32/r(p)$. Take $r_2$ so large that $32/r_2$ is below the systole of $(N,\hat g)$; for $k=1$ no condition is needed, since $N=S^2$. Then the projection is null-homotopic in $N$. So is the loop in the end, which retracts onto $N$. The loop therefore lifts to the universal cover of the end. The developing map, a local isometry to $\mathbb H^3$, would then give two distinct geodesic segments of $\mathbb H^3$ with common endpoints, or a geodesic segment from a point to itself. Neither exists. Finally, $\exp_p$ maps the ball isometrically onto an open set $W$. A curve from $p$ that leaves $W$ has length at least 2, so $W=B(p,2)$. $\square$
+
+Identify $B(p,2)$ with the Poincaré ball. This gives a chart $\phi_p:\{\lvert x\rvert<\tanh1\}\to B(p,2)$ with $\phi_p(0)=p$, in which $b_{ij}=4\delta_{ij}/(1-\lvert x\rvert^2)^2$ for every $p$; and $B(p,1)=\phi_p(\{\lvert x\rvert<\tanh\frac12\})$. In these charts the coordinate norms of a tensor and of its partial derivatives are equivalent to the $b$-norms of the tensor and of its covariant derivatives, with constants independent of $p$.
+
+**Lemma A3.** For $L\ge L_1$ and every $p$ with $r(p)\ge r_2$, in $b$-norms,
+$$\lVert u\rVert_{W^{2,q}(B(p,1))}+\lVert u\rVert_{C^{1,\mu}(B(p,1))}\ \le\ C_4\,L^{\beta-\alpha}\,r(p)^{-\beta}.\tag{A3.1}$$
+Let $K$ be the compact set formed by the core and $\{r\le2r_2\}$. If also $L_1\ge8r_2$, then in $g$-norms
+$$\lVert u\rVert_{W^{2,q}(K)}+\lVert u\rVert_{C^{1,\mu}(K)}\ \le\ C_5\,L^{-\alpha}.\tag{A3.2}$$
+$C_4$ and $C_5$ do not depend on $L$ or $p$. In particular, $\lvert u\rvert+\lvert\nabla u\rvert\le CL^{\beta-\alpha}r^{-\beta}$ for $r\ge r_2$, and $\lvert u\rvert+\lvert\nabla u\rvert\le CL^{-\alpha}$ on $K$.
+
+*Proof in the end.* In the chart $\phi_p$, (11) multiplied by $-1$ reads $a^{ij}\partial_{ij}u+b^i\partial_iu+cu=f$, with $a^{ij}=8g_L^{ij}$, $b^i=-8g_L^{jl}\Gamma(g_L)^i_{jl}$, $c=-(24+d_L)$ and $f=d_L$. The interior $L^q$ estimate (R3) needs the following bounds.
+- (i) Uniform ellipticity of $g_L^{ij}$. It follows from $\lvert h_L\rvert\le Cr^{-\alpha}\le\frac12$ (A1(a)) and the fixed form of $b_{ij}$.
+- (ii) A uniform modulus of continuity of $g_L^{ij}$. A Lipschitz bound suffices. It follows from $\lvert\nabla h_L\rvert\le Cr^{-\alpha}$, that is, from the first-derivative decay in (H4) together with $\lvert\nabla\chi\rvert\le C$ (A1(a)).
+- (iii) $\lvert b^i\rvert\le C$. This follows from the same first-derivative bound.
+- (iv) $\lvert c\rvert\le24+C_1$. This is A1(c), the only place where the second derivatives of $e$ and of $\chi$ enter.
+- (v) $\lvert f\rvert\le C_1L^{-\alpha}\mathbf 1_{\{L\le r\le2L\}}\le2^\beta C_1L^{\beta-\alpha}r^{-\beta}$.
+
+No derivative of $d_L$, no modulus of continuity of $\nabla^2e$ and no third derivative of $g$ is used. All five bounds hold with the same constants for every $p$ with $r(p)\ge r_2$ and every $L\ge L_1$. On $B(p,2)$ one has $r\ge r(p)/8\ge r_1$ and $r^{-\beta}\le8^\beta r(p)^{-\beta}$. The interior estimate on $\{\lvert x\rvert<\tanh\frac12\}\subset\subset\{\lvert x\rvert<\tanh1\}$, with (A2.2) and (v), gives
+$$\lVert u\rVert_{W^{2,q}(B(p,1))}\le C\big(\lVert u\rVert_{L^q(B(p,2))}+\lVert d_L\rVert_{L^q(B(p,2))}\big)\le CL^{\beta-\alpha}r(p)^{-\beta}.$$
+Morrey's embedding (R4) on the Euclidean ball $\{\lvert x\rvert<\tanh\frac12\}$ bounds $\lVert u\rVert_{C^{1,\mu}}$ by $C\lVert u\rVert_{W^{2,q}}$. The chart constants translate both bounds into $b$-norms.
+
+*Proof in the core.* For $L\ge L_1\ge8r_2$ the set $K'$ formed by the core and $\{r<4r_2\}$ lies where $g_L=g$ and $d_L=0$. There $u$ solves the fixed equation $(-8\Delta_g+24)u=0$ with $\partial_\nu u=0$ on the inner boundary. The operator, the domain and the boundary condition do not depend on $L$. The interior $L^q$ estimate and the $L^q$ estimate up to the boundary for this Neumann problem (R3) give $\lVert u\rVert_{W^{2,q}(K)}\le C\lVert u\rVert_{L^q(K')}\le CK_L$, and Morrey's embedding (R4) gives the $C^{1,\mu}$ bound. With (A2.1) this is (A3.2). $\square$
+
+**Remark (what is not claimed).** Uniformly in $L$, the second derivatives of $u$ are controlled only in $L^q$ on unit balls. The Schauder estimates, the standard route to a pointwise bound, would need a Hölder modulus of continuity of $d_L$, hence of $\nabla^2e$, uniformly in $L$, and (H4) gives none. The run's note `cutoff_hessian.md` (not included) states that this is a real obstruction. Its opening paragraph (line 3), without the closing link, reads:
+
+> There is a single smooth toroidal exterior satisfying all the assumptions of PC-003937, with two-derivative decay of order three, on which the conformal repairs \(u_{L_j}\) in (11) have unbounded Hessians. In fact at points of end radius \(\rho_j=3L_j/2\) one Hessian component divided by \(\rho_j^3\) tends to a nonzero constant. The metric before cutting has uniformly decaying curvature perturbation. The \(W^{2,q}\) estimate used for mass convergence still holds on all the cutoff balls.
+
+We have not checked that construction, and nothing in this appendix depends on it. It is consistent with A3, which bounds $u$ in $W^{2,q}$ and claims no pointwise bound for its Hessian.
+
+### A4. The approximants
+
+*[added in revision 1, after the AI verification report on the issue: written by a review agent]*
+
+**Lemma A4.** For $L\ge L_1$ let $U=1+u$ and $\tilde g_L=U^4g_L$. Then:
+- (a) $\tilde g_L$ is smooth, and $\lvert U-1\rvert\le C_1L^{-\alpha}/12\to0$ uniformly.
+- (b) $(1-\epsilon_L)\,g\le\tilde g_L\le(1+\epsilon_L)\,g$ as quadratic forms, with $\epsilon_L\le CL^{-\alpha}\to0$.
+- (c) (12) holds, and $R_{\tilde g_L}\ge-6$.
+- (d) Every face of the inner boundary is minimal for $\tilde g_L$.
+- (e) Let $S(D)=\int_{r>D}V_b\lvert R_g+6\rvert\,d\mathrm{vol}_g$, which is finite by (H5). For $D\ge2r_2$,
+$$\int_{r>D}V_b\,\lvert R_{\tilde g_L}+6\rvert\,d\mathrm{vol}_b\ \le\ C\,S(D)+C\,L^{2(\beta-\alpha)}D^{3-2\beta}.$$
+In particular $\int_{\rm end}V_b\lvert R_{\tilde g_L}+6\rvert\,d\mathrm{vol}_{\tilde g_L}<\infty$.
+
+*Proof.* (a) This is A2. (b) Where $r<L$ and on the core, $g_L=g$. Where $r\ge L$, $g_L-g=(\chi-1)e$, and $\lvert e\rvert_g\le2\lvert e\rvert\le2C_0L^{-\alpha}$ because $g\ge b/2$ there. So $(1-CL^{-\alpha})g\le g_L\le(1+CL^{-\alpha})g$. Multiply by $U^4\in[(1-K_L)^4,(1+K_L)^4]$.
+(c) The conformal law $R_{U^4g_L}=U^{-5}(-8\Delta_{g_L}U+R_{g_L}U)$, equation (11) for $-8\Delta_{g_L}u$, and $R_{g_L}=\chi(R_g+6)-6+d_L$ (the definition of $d_L$) give (12) exactly. This algebra is checked in `verify/check_identities.py`. The right side of (12) is nonnegative: $\chi\ge0$, $R_g+6\ge0$ by (H5), $U>0$, and $(1+u)^5-1-5u=u^2(10+10u+5u^2+u^3)\ge0$ for $u>-1$.
+(d) Near the inner boundary $g_L=g$, and each face has $H_g=0$. The conformal law $H_{U^4g}=U^{-2}(H_g+4U^{-1}\partial_\nu U)$, with $\partial_\nu U=\partial_\nu u=0$, gives $H_{\tilde g_L}=0$.
+(e) By (12), $R_{\tilde g_L}+6=U^{-4}\chi(R_g+6)+6U^{-5}[(1+u)^5-1-5u]$, a sum of two nonnegative terms. The first is at most $2\lvert R_g+6\rvert$, since $\lvert u\rvert\le\frac1{12}$. The cubic above is at most $131/8$ on $[-\frac12,\frac12]$, so by (A2.2) the second term is at most $Cu^2\le CL^{2(\beta-\alpha)}r^{-2\beta}$. On $r\ge r_2$, $d\mathrm{vol}_b\le C\,d\mathrm{vol}_g$, and $V_b\,d\mathrm{vol}_b=r^2\,dr\,dA_{\hat g}$. Hence the integral is at most $C\,S(D)+CL^{2(\beta-\alpha)}w\int_D^\infty r^{2-2\beta}dr$. Here $\int_D^\infty r^{2-2\beta}dr=D^{3-2\beta}/(2\beta-3)$ is finite because $\beta>3/2$. On the rest of the end the integrand is smooth and the region has compact closure in $M$. $\square$
+
+### A5. The quadratic error and the dyadic estimate
+
+*[added in revision 1, after the AI verification report on the issue: written by a review agent]*
+
+**Lemma A5.** (a) *Pointwise remainder.* There is a universal constant $C_Q$ with this property. Let $h$ be a $C^2$ symmetric 2-tensor on the end. At every point where $\lvert h\rvert\le\frac12$, the remainder
+$$Q(h):=R_{b+h}+6-(DR)_bh,\qquad (DR)_bh=\operatorname{div}\operatorname{div}h-\Delta\operatorname{tr}h+2\operatorname{tr}h,$$
+satisfies $\lvert Q(h)\rvert\le C_Q\big(\lvert h\rvert\lvert\nabla^2h\rvert+\lvert\nabla h\rvert^2+\lvert h\rvert^2\big)$. This is an algebraic inequality between the values of $h$, $\nabla h$ and $\nabla^2h$ at the point; no smallness of $\nabla h$ is needed.
+
+(b) *Divergence identity.* For every $C^2$ symmetric $h$ and every function $V$ with $\nabla^2V=V\,b$,
+$$\operatorname{div}\mathbb U_b(V,h)=V\,(DR)_bh,\qquad \mathbb U_b(V,h)=V(\operatorname{div}h-d\operatorname{tr}h)+(\operatorname{tr}h)\,dV-h(\nabla V,\cdot).$$
+By (A0.2), $V=V_b$ qualifies, and $\mathbb U_b(V_b,e)$ is the one-form of (9).
+
+(c) *Dyadic estimate.* Let $D_0=2r_2$ and $\tilde e_L=\tilde g_L-b$. For all $L\ge L_1$ and $D\ge D_0$,
+$$\int_{r>D}V_b\big(\lvert Q(e)\rvert+\lvert Q(\tilde e_L)\rvert\big)\,d\mathrm{vol}_b\ \le\ C\,D^{3-2\beta}.$$
+
+*Proof.* (a) Write $g=b+h$ and let $A=\Gamma_g-\Gamma_b$, a tensor: $A^k_{ij}=\frac12(g^{-1})^{kl}(\nabla_ih_{jl}+\nabla_jh_{il}-\nabla_lh_{ij})$. Then $(\mathrm{Ric}_g)_{ij}=(\mathrm{Ric}_b)_{ij}+\nabla_kA^k_{ij}-\nabla_jA^k_{ik}+A^k_{kl}A^l_{ij}-A^k_{jl}A^l_{ik}$, and $R_g=(g^{-1})^{ij}(\mathrm{Ric}_g)_{ij}$. Since $\nabla(g^{-1})=-g^{-1}(\nabla h)g^{-1}$, $\nabla A$ is $g^{-1}*\nabla^2h$ plus $g^{-1}*g^{-1}*\nabla h*\nabla h$; no term is linear in $\nabla h$ alone. Hence
+$$R_g=F_0(h)+F_1(h)*\nabla^2h+F_2(h)*\nabla h*\nabla h,\qquad F_0(h)=(g^{-1})^{ij}(\mathrm{Ric}_b)_{ij}=-2\operatorname{tr}_gb,$$
+where, in $b$-orthonormal frames, $F_0,F_1,F_2$ are smooth functions of $h$ on $\lvert h\rvert\le\frac12$ that depend only on the dimension. The part of $R_g$ of order zero in $h$ is $R_b=-6$. The part of order one is $(DR)_bh$: the linear part of $F_0$ is $2\operatorname{tr}h$, and $F_1(0)*\nabla^2h=\operatorname{div}\operatorname{div}h-\Delta\operatorname{tr}h$. What remains is $F_0(h)-F_0(0)-F_0'(0)h=O(\lvert h\rvert^2)$, $(F_1(h)-F_1(0))*\nabla^2h=O(\lvert h\rvert\lvert\nabla^2h\rvert)$ and $F_2(h)*\nabla h*\nabla h=O(\lvert\nabla h\rvert^2)$.
+
+(b) Expanding, $\operatorname{div}\mathbb U_b(V,h)=V(\operatorname{div}\operatorname{div}h-\Delta\operatorname{tr}h)+(\Delta V)\operatorname{tr}h-\langle\nabla^2V,h\rangle$; the terms with one derivative on $V$ and one on $h$ cancel in pairs. With $\nabla^2V=Vb$ and $\Delta V=3V$, the last two terms are $2V\operatorname{tr}h$.
+
+(c) Let $r(p)=T\ge r_2$ and $B=B(p,1)$. Since $\tilde e_L=(U^4-1)\,b+U^4h_L$, the bounds A1(a) and (A3.1) give
+$$\sup_B\big(\lvert\tilde e_L\rvert+\lvert\nabla\tilde e_L\rvert\big)+\lVert\nabla^2\tilde e_L\rVert_{L^q(B)}\ \le\ CT^{-\beta}.$$
+Here $L^{\beta-\alpha}\le1$ and $T^{-\alpha}\le T^{-\beta}$. For $\nabla^2\tilde e_L$ one uses $\nabla^2U^4=4U^3\nabla^2u+12U^2\,du\otimes du$ and the Leibniz rule; the only second derivatives of $u$ that occur are bounded in $L^q(B)$, and $\nabla^2h_L$ is bounded pointwise by A1(a). For $e$ the same bound holds pointwise by (H4). Enlarging $r_2$ if necessary (and $L_1$ with it, so that $L_1\ge8r_2$), $\lvert e\rvert,\lvert\tilde e_L\rvert\le\frac12$ on $B$, so (a) applies. By Hölder's inequality, $\int_B\lvert\nabla^2h\rvert\le\lvert B\rvert^{1-1/q}\lVert\nabla^2h\rVert_{L^q(B)}$, where $\lvert B\rvert=\mathrm{vol}_{\mathbb H^3}(B_1)$. Also $V_b\le CT$ on $B$. Hence, for $h=e$ and $h=\tilde e_L$,
+$$\int_BV_b\,\lvert Q(h)\rvert\ \le\ C_Q\,CT\Big(\sup_B\lvert h\rvert\int_B\lvert\nabla^2h\rvert+\lvert B\rvert\sup_B\big(\lvert\nabla h\rvert^2+\lvert h\rvert^2\big)\Big)\ \le\ CT^{1-2\beta}.$$
+Now let $T\ge D_0$ and cover the shell $A_T=\{T\le r<2T\}$ by the balls $B(p_i,1)$ about a maximal set of points $p_i\in A_T$ with pairwise distances at least 1. The balls $B(p_i,\frac12)$ are disjoint, and each has volume $\mathrm{vol}_{\mathbb H^3}(B_{1/2})$ by the chart lemma. By (A0.3) they lie in $\{T/8<r<16T\}$, whose volume is $w\int_{T/8}^{16T}r^2V_b^{-1}\,dr\le CT^2$. So there are at most $CT^2$ balls, and $\int_{A_T}V_b\lvert Q(h)\rvert\le CT^{3-2\beta}$. Summing over $T=2^jD$, $j\ge0$, gives $C\sum_j(2^jD)^{3-2\beta}=CD^{3-2\beta}/(1-2^{3-2\beta})$, which is finite because $\beta>3/2$. $\square$
+
+This is the run's own argument. Its note states it as follows (`cutoff_hessian.md`, line 84):
+
+> For the mass passage fix \(3/2<\beta<\min(2,\alpha)\). If on each bounded-geometry unit ball at radius \(T\) the \(C^1\) and normalized \(W^{2,q}\) bounds on the metric error are \(CT^{-\beta}\), then Hölder bounds \(\int |e||\nabla^2e|\) there by \(C T^{-2\beta}\). A shell of volume \(O(T^2)\) needs \(O(T^2)\) such balls of bounded overlap. Multiplying by \(V_b=O(T)\) costs at most \(C T^{3-2\beta}\) for the shell. The dyadic sum converges. The logarithmic singularities in (CH5) are compatible with precisely this argument.
+
+The proof of A5(c) uses the "bounded overlap" of this passage in the form it needs: a count of $O(T^2)$ unit balls per shell.
+
+### A6. Mass convergence
+
+*[added in revision 1, after the AI verification report on the issue: written by a review agent]*
+
+**Proposition A6.** The limit (9) exists for $g$ and for every $\tilde g_L$ with $L\ge L_1$, and $m_0(\tilde g_L)\to m_0(g)$ as $L\to\infty$.
+
+*Proof.* For $h\in\{e,\tilde e_L\}$ and $\rho>D\ge D_0$ put $\Phi_\rho(h)=\int_{S_\rho}\mathbb U_b(V_b,h)(\nu_b)\,dA_b$. Integrate A5(b) over $\{D<r<\rho\}$; $e$ is $C^2$, and $\tilde e_L$ is smooth for fixed $L$. This gives
+$$\Phi_\rho(h)-\Phi_D(h)=\int_{D<r<\rho}V_b\,(R_{b+h}+6)\,d\mathrm{vol}_b-\int_{D<r<\rho}V_b\,Q(h)\,d\mathrm{vol}_b .$$
+Both integrands are absolutely integrable on $\{r>D\}$: for $h=e$ by (H5), with $d\mathrm{vol}_b\le C\,d\mathrm{vol}_g$, and by A5(c); for $h=\tilde e_L$ by A4(e) and A5(c). So $\Phi_\rho(h)$ converges as $\rho\to\infty$, and
+$$4w\,m_0=\Phi_D(h)+\int_{r>D}V_b\,(R_{b+h}+6)\,d\mathrm{vol}_b-\int_{r>D}V_b\,Q(h)\,d\mathrm{vol}_b .$$
+Subtract the two identities. By A4(e) and A5(c),
+$$4w\,\lvert m_0(\tilde g_L)-m_0(g)\rvert\ \le\ \lvert\Phi_D(\tilde e_L)-\Phi_D(e)\rvert+C\,S(D)+C\,D^{3-2\beta},$$
+with $C$ independent of $L$ and $D$. Fix $D$ and let $L\to\infty$. For $L>8D$, $g_L=g$ near $S_D$, so there $\tilde e_L-e=(U^4-1)\,g$. The form $\mathbb U_b(V_b,\cdot)$ is linear and involves only its argument and the argument's first derivatives. So (A3.1) gives $\lvert\Phi_D(\tilde e_L)-\Phi_D(e)\rvert\le C(D)\sup_{S_D}(\lvert u\rvert+\lvert\nabla u\rvert)\le C(D)\,L^{\beta-\alpha}\to0$. Hence
+$$\limsup_{L\to\infty}\,4w\,\lvert m_0(\tilde g_L)-m_0(g)\rvert\ \le\ C\,S(D)+C\,D^{3-2\beta}.$$
+Now let $D\to\infty$. Then $S(D)\to0$ by (H5), and $D^{3-2\beta}\to0$ because $\beta>3/2$. $\square$
+
+**The order of limits.** The limit $L\to\infty$ is taken first, at fixed $D$, because the flux on $S_D$ converges only once the cutoff annulus has moved beyond $S_D$. The tails are bounded uniformly in $L$ (A4(e), A5(c)), and $D\to\infty$ then makes them small. This is Part II's order: "first let \(L\to\infty\) and then \(D\to\infty\)". The threshold $2\beta>3$ enters only through the tails, and a $\beta$ with $3/2<\beta<\alpha$ exists because $\alpha>3/2$.
+
+**No rate.** A6 gives no rate for $m_0(\tilde g_L)\to m_0(g)$, and none is claimed. The bound contains the scalar tail $S(D)$, which (H5) makes finite but not small at any prescribed rate. Indeed, by (12), beyond $2L$ the approximant keeps only the quadratic part $6U^{-5}[(1+u)^5-1-5u]$ of the scalar excess, so the scalar tail of $g$ beyond the cutoff is in effect dropped from its mass. The run's note `first_derivative_end.md` (not included), in its §7 on the repair (11)–(12) itself, states in the first sentence of one paragraph (line 265):
+
+> More strongly, for every specified positive rate \(\omega(L)\to0\) there is a single smooth exterior with \(\limsup_{L\to\infty}(m-\widetilde m_L)/\omega(L)=\infty\).
+
+We have not checked that construction. A6 is consistent with it, and the proof of the inequality (Part II §3) takes the limit $L\to\infty$ for each metric separately and uses no rate.
+
+**Other static potentials.** A5(b) holds for every $V$ with $\nabla^2V=V\,b$. A5(c) and A6 hold, with the same proofs, when $V_b$ is replaced by such a $V$ with $\lvert V\rvert+\lvert\nabla V\rvert\le Cr$ on the end; for $k=1$ these are $\sqrt{1+r^2}$ and the functions $r\,x^i$, where $x^i$ are the Cartesian coordinates restricted to the round $S^2$. This covers the "absolutely integrable scalar and quadratic tails" to which the second paragraph of §3, on boosted charts, appeals. The rest of that paragraph is not re-checked here.
+
+### A.R. Results used, and checks
+
+*[added in revision 1, after the AI verification report on the issue: written by a review agent]*
+
+**Standard results, used without proof.** These are known results. This appendix did not re-check them and cites no source for them.
+- (R1) Lax–Milgram. Elliptic regularity at fixed $L$, where all data are smooth: a weak or strong solution of (11) on $\Omega_\rho$ or on $M$ is smooth up to the boundary, near the Dirichlet part and near the Neumann part; the two parts are disjoint. This is used only qualitatively.
+- (R2) Truncation: for $\varphi\in H^1$, $\varphi_+\in H^1$ and $d\varphi_+=\mathbf 1_{\{\varphi>0\}}\,d\varphi$. It gives the weak maximum principle of A2. The Hopf lemma is not used.
+- (R3) The interior $L^q$ estimate. Let $B_\sigma\subset\subset B_{\sigma'}$ be Euclidean balls in $\mathbb R^3$, let $\lambda\lvert\xi\rvert^2\le a^{ij}\xi_i\xi_j\le\lambda^{-1}\lvert\xi\rvert^2$, let $a^{ij}$ have modulus of continuity $\omega$, and let $\lvert b^i\rvert,\lvert c\rvert\le\Lambda$. Then for $1<q<\infty$ and $u\in W^{2,q}(B_{\sigma'})$,
+$$\lVert u\rVert_{W^{2,q}(B_\sigma)}\le C\big(\lVert u\rVert_{L^q(B_{\sigma'})}+\lVert a^{ij}\partial_{ij}u+b^i\partial_iu+cu\rVert_{L^q(B_{\sigma'})}\big),$$
+with $C$ depending only on $q,\sigma,\sigma',\lambda,\Lambda,\omega$. Also the $L^q$ estimate up to the boundary for the Neumann problem of a fixed smooth operator near a fixed smooth compact boundary, used in the core (A2, Step 4, and A3).
+- (R4) Morrey's embedding: for $q>3$, $\lVert v\rVert_{C^{0,1-3/q}(\bar B_\sigma)}\le C\lVert v\rVert_{W^{1,q}(B_\sigma)}$ on a Euclidean ball in $\mathbb R^3$, applied to $u$ and to $\partial u$; and the compactness of $W^{2,q}\subset C^1$ on compact domains.
+- (R5) The divergence theorem; the conformal laws for scalar and mean curvature in dimension 3, as used in Part II.
+- (R6) Facts on curvature $-1$: geodesic polar coordinates, the developing map to $\mathbb H^3$, uniqueness of geodesics in $\mathbb H^3$, and that a loop shorter than the systole of $(N,\hat g)$ is null-homotopic.
+
+**Taken from Part II and the Statement.** The hypotheses (H4) and (H5); the definitions of $\chi$, $g_L$ and $d_L$; (9), (11) and (12).
+
+**Checks.** `verify/appendix_a/check_appendix_a.py` was written by the same review agent and shares no code with the run. It is the last script of `verify/run.sh`, and its 51 checks all pass. They cover:
+- constant curvature $-1$ of $b$, and (A0.1)–(A0.3), for $k=1,0,-1$; the barrier constant; $\nabla^2V_b=V_b\,b$;
+- the frame components of $\nabla\chi$ and $\nabla^2\chi$ in A1(a), and their $L$-independent size for a fixed profile;
+- $(DR)_b$ as the derivative of $R_{b+te}$, the commutator of A1(b), and the divergence identity A5(b), also with the potential $r\cos x$ for $k=1$, on nonradial test perturbations;
+- the form of the bound A5(a), on 240 random 2-jets. The ratio stays below 3.1. Dropping either of its first two terms fails by more than eight orders of magnitude;
+- the constants of A2 and A4, and the conformal law behind (12) on a nonradial test function;
+- the exponent bookkeeping of A5(c) and A6;
+- a toy radial solution of (11) for $k=0$, which satisfies both bounds of A2 with their explicit constants.
+
+These are checks of identities, constants and examples. They are not part of the proof.
 
 ---
 
