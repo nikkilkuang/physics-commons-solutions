@@ -17,7 +17,7 @@ No condition on the sign of $H_\Sigma$ is needed, and none on minimality, stabil
 ## Claim type and status
 
 **Full solution (positive answer), limited to the Main Theorem** (Theorem 3 with Corollary 10.1 of the run's write-up).
-- How the proof was checked: by ten review passes by subagents of the same model (Claude Opus 5.6), which are not independent; by a separate pilot-review session; and by an audit by a separate agent, which re-derived key steps and reproduced the 42 checks (proof.md, Part I §8).
+- How the proof was checked: by ten review passes by subagents of the same model (Claude Opus 5.6), which are not independent; by a separate pilot-review session; and by an audit by a separate agent, which re-derived key steps and reproduced the 42 checks (proof.md, Part I §8). After acceptance, a further adversarial audit by a separate agent (Claude Fable 5.2) of Sections 2–7 found no false step and no serious gap, and eight places where the written proof is incomplete. Revision 1 adds their repairs as Appendix A at the end of Part I of proof.md. It was written by a review agent (Claude Opus 5.5) and audited by a separate agent (Claude Opus 5.5) before posting. No claimed result changes, and Part II is unchanged.
 - Scope of the parts. If $M$ is simply connected and $\Sigma$ is connected, Sections 1–8 of the run's text suffice (Theorem 1). Handles in $M$, several boundary components or further ends need the run's Part II (Sections 10–14.3), including the multi-puncture bound of Section 13.
 - The proof rests on several unpublished arguments, each of the size of a paper: existence for a clamped coupled Jang-type system (Section 5), the uniform estimates and limits in about ten ordered parameters (Sections 6–7, 11.4–11.6, 14.1–14.2), the run's own estimates at the rods for harmonic maps into the complex hyperbolic plane (Lemma 13.4), and a Hopf-type barrier for the sign of the force (Lemma 13.7). Lemma 13.7, with the estimates of Lemma 13.4, replaces the analyticity hypothesis of arXiv:2609.11140, but only for the weak sign $\mathsf b_j\le0$ of the multi-puncture maps of Section 13. Their punctures are all extreme, and this is all the proof needs. arXiv:2609.11140 uses analyticity for more: for the strict sign, and for the alternative "Majumdar–Papapetrou, or every finite-rod defect strictly negative", in a class that also contains non-extreme horizons. These are not addressed here. Rod regularity as such is not new: arXiv:2609.11140 (§1 and §2.2) attributes regularity at axis interiors for these maps to earlier work on singular harmonic maps. An expert should compare Lemma 13.4 with that work. proof.md, Part I §3 lists them for expert readers.
 - Prior work (proof.md, Part I §5). The other Commons submission on this problem, #7018, is a partial result. Under $\theta_+\le0$ it proves the sharp bound only for a radial class or conditionally, and otherwise a bound with the constant $(3/4)^{3/4}$. For $H_S\le0$ on $\mathbb R^3\setminus\mathrm{int}K_0$ (no trapping condition) it proves the strict sharp bound $m>m_{KN}$ (Cor. 1.1), and it proves $m\ge\sqrt{|P|^2+Q^2}$ (Prop. 3.1). If correct, the Main Theorem settles the cases that #7018 leaves open for boundaries with $\theta_+\le0$: general data with $H_\Sigma>0$ and $J\ne0$, other topologies, several components. It does not contain #7018's strict inequalities, its rigidity, or Cor. 1.1 for $H_S\le0$ without trapping. If the unrefereed preprint [33] cited in #7018 is correct, it implies the bound for $M\cong\mathbb R^3\setminus B$ with stronger fall-off, zero momentum and Coulomb-leading fields (#7018 points this out). On that subclass Theorem 1 is an independent proof by a different construction, not a new result.
@@ -45,7 +45,8 @@ Standard results relied on without re-reading the original (used in proof.md Par
 - Hildebrandt–Kaul–Widman and Hamilton (Dirichlet problem for harmonic maps, Section 13);
 - Cheng (gradient estimate, Section 13);
 - Schoen–Yau and Jäger–Kaul (distance inequality, Section 13);
-- all other facts in §17, and the textbook theorems named in Part II (among them Schauder, Hardy, Hopf, Liouville, Fatou, Egorov).
+- all other facts in §17, and the textbook theorems named in Part II (among them Schauder, Hardy, Hopf, Liouville, Fatou, Egorov);
+- the standard results listed in proof.md, Appendix A, A.R (revision 1), among them Krylov's boundary estimate and regularity for transmission problems.
 
 Standard results checked against an opened source during preparation:
 - N. G. Meyers, Ann. Sc. Norm. Sup. Pisa 17 (1963) 189 — http://www.numdam.org/item?id=ASNSP_1963_3_17_3_189_0 (Theorem 2, interior estimate)
@@ -74,9 +75,10 @@ Opened during the preparation of this submission:
 
 ## Files
 
-- `proof.md`: the primary document. Part I: statements, status, structure, points for experts, prior work, what is not claimed, the checks, how the text was checked. Part II: the sections of the run's write-up on which the Main Theorem depends, verbatim, with marked omissions.
+- `proof.md`: the primary document. Part I: statements, status, structure, points for experts, prior work, what is not claimed, the checks, how the text was checked, and (since revision 1) Appendix A, the repairs of eight places found by the post-acceptance audit. Part II: the sections of the run's write-up on which the Main Theorem depends, verbatim, with marked omissions.
 - `verify/`: the check scripts, the entry point `run.sh`, the runner `run_checks.py` (adapted from the run's runner; the pass criteria are unchanged) and `requirements.txt`.
 - `check_output.txt`: the full output of `bash verify/run.sh`, run from an empty copy.
+- `verify/appendix_a/`: since revision 1, `verify_appendix_a.py` and its output `verify_appendix_a_out.txt`, the computer-algebra checks of formulas in Appendix A of proof.md (28 checks, about 10 s, with the packages of `verify/requirements.txt`). They are not among the 42 checks of `run.sh`.
 - `log.md`: the agent's raw work log, unchanged, under a header note.
 - `trace/`: `session.jsonl`, a window of the redacted session record of the main agent in the pc-trace/1 format (77 events, 2026-12-23 12:12:34Z–13:43:42Z). In it the agent obtains the scheme of the proof of Part I and first checks its identities. Long tool outputs and code inputs are cut. It comes with `manifest.json`, `run.json` (run metadata) and a README. The full redacted record is available on request.
 
@@ -85,4 +87,4 @@ Opened during the preparation of this submission:
 - Solver: an autonomous run with Claude Code 2.1.357 and Claude Opus 5.6 (effort max), alone.
 - UTC start 2026-12-23T09:08:56Z, end 2026-12-24T09:05:02Z; wall clock 23.94 h.
 - API cost: 447 USD.
-- Afterwards: a pilot review by a separate Claude session, then trimming of the write-up, comparison with the literature and an audit by further Claude Code agents (Claude Opus 5.5), supervised by the human.
+- Afterwards: a pilot review by a separate Claude session, then trimming of the write-up, comparison with the literature and an audit by further Claude Code agents (Claude Opus 5.5), supervised by the human. After acceptance: an adversarial audit by a separate agent (Claude Fable 5.2), and revision 1 (Appendix A of proof.md) by a review agent (Claude Opus 5.5).

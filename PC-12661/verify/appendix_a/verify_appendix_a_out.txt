@@ -1,0 +1,29 @@
+PASS A1 w_2 = (2m/pi) arg((1+w)/(1-w)), w = iR/Z, is harmonic 
+PASS A1 closed form arctan(2t sin/(1-t^2)) agrees (max diff 2.64e-40)
+PASS A1 w_2 -> m on r = R, -> 0 on the axis 
+PASS A1 d/dr w_2 = -2m/(pi R sin theta) at r = R (max rel. err 3.18e-13)
+PASS A1 d/dr [rho(1-R^2/r^2)] = 2 sin(theta) at r = R 
+PASS A1 rho(1-R^2/r^2) = Re(Z - R^2/Z) (harmonic) 
+PASS A1 dPhi/dr = 0 at m = pi R sin^2(theta) 
+PASS A1 z(1-R^2/r^2) = Im(Z + R^2/Z) 
+PASS A1 exterior Poisson kernel P_t >= (1-t)/(1+t) (difference = 2*t*(1 - t)*(cos(psi) + 1)/((t + 1)*(t**2 - 2*t*cos(psi) + 1)))
+PASS A1 the kernel has mean 1 
+PASS A1 Psi = m_+ on r = R and dPsi/dr = 2 cos(theta) - (m_+ - a_0)/(2R) 
+PASS A1 the inequalities give |a_0| < 4R and |z| < 8R 
+PASS A2 sqrt(g) R - d_k(sqrt(g) V^k) contains no second derivatives of g 
+PASS A2 ... and is quadratic in the first derivatives 
+PASS A2 V^k = d_i g_ik - d_k g_ii at g = delta 
+PASS A4 Q(K') + 2 kappa f tr h = |K'|^2 + (kappa f)^2 at grad f = 0 
+PASS A4 |dU|_q <= C_S |dU|_qbar (random) 
+PASS A5 A = sqrt(det qbar) qbar^{-1} = C_S(I - N^2 e^{-2mu} Df x Df / C_S^2) 
+PASS A5 det A = 1 
+PASS A5 eigenvalues C_S and 1/C_S 
+PASS A5 A^{s theta} = -N^2 e^{-2mu} f_s f_theta / C_S 
+PASS A5 coefficient of iota^* qbar is P A P 
+PASS A5 (P A P)(P a).(P b) = (A a).b 
+PASS A7 eps^alpha d^-alpha = d^alpha_1 for eps = d^beta 
+PASS A7 eps^-1 d^(1+alpha) = d^alpha_1 
+PASS A7 eps <= d/8 iff d <= 8^{-(1+alpha)/alpha} 
+PASS A7 alpha_1/beta = alpha(1-1/beta) = gamma 
+PASS A7 0 < gamma < alpha_1 < alpha 
+summary: 28 of 28 checks passed
