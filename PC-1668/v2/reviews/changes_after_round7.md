@@ -1,0 +1,11 @@
+# Changes against `solution_as_reviewed_round7.md`
+
+Deleted text: `[-...-]`; inserted text: `{+...+}`. Line numbers refer to the new text.
+
+## Change 1: 9. The Corollary and exterior conditions (from line 644)
+
+*Scope.* The Corollary excludes every $J$ that  ... Kerr–Newman value on cross-sections of Kerr–Newman horizons. [-So the answer to the-]{+The+} first question of the problem is {+whether one can define a $J$ that has the Kerr–Newman value in the stationary case and makes (1.1) a sharp bound. So, if no further condition is put on the exterior, the answer is +}negative in [-its-]{+the+} stricter [-version,-]{+version of the question,+} in which $J$ has to be computed ...  for it too, with the same numbers.
+
+## Change 2: 11. Verification (from line 883)
+
+* *Solver.* For $\varepsilon=10^{-4}$ the successive corrections  ... alone, with their own formulas for the [-constraints.-]{+constraints; both maxima lie in $5<r<10$.+} For $1.95<r<5$ and $10<r<21.8$ [-they-]{+the+} [-find-]{+reviewer's program finds at most $1.0\cdot10^{-9}$ and mine+} at most $2\cdot10^{-8}$, the size of their rounding errors.{+ Closer to the ends of $\Omega$ the third value is not confirmed: mine does not compute $\Psi$ there, and the rounding errors of the other one reach $7\cdot10^{-7}$.+} The value on the finer mesh was confirmed by my program [-only.-]{+only (rounding errors up to $3\cdot10^{-8}$).+} The mass is $1+5.48\,s^2$. It goes up, ... 2 and 4 of Proposition 4.2. In [-this-]{+the+} [-code-]{+runs above+} $x(r)$ is analytic and equals the distance ...  has only five continuous derivatives. With an{+ analytic+} $x(r)$ close to the one of Section ... $1.4\cdot10^{-3}$ for $1.95<r<21.4$ (median at most $5.7\cdot10^{-5}$). {+With a $C^\infty$ function that has the properties of Section 3 exactly, the first contraction factor and the error of the first charge get smaller with every refinement of the mesh (on the finest mesh, twelve times finer than the first one, the factor is $1.8\cdot10^{-5}$ and the charge $-0.9999957\,\varepsilon$), but (4.1) is resolved only away from the zones in which $x(r)$ bends (relative error at most $1.2\cdot10^{-4}$ for $5<r<10$), not inside them. +}Code and outputs: `verify/evidence_kerr_solver/`.

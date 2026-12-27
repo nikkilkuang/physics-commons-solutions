@@ -1,5 +1,7 @@
 # PC-1668 · Negative result: vacuum data with an exact Kerr horizon collar and a lighter Kerr end of the same angular momentum
 
+**Revision 1 (2026-12-27).** The gluing step, which this package took from Corvino–Schoen as a standard extension at the Kerr reference (`proof.md` §I.4), is now proved. Appendix A of [`v2/solution/solution.md`](v2/solution/solution.md) proves the projected gluing on the shell 1801/1000 ≤ r ≤ 22, which meets the ergoregion (its Proposition 4.2), without quoting any gluing theorem. Theorem A, the Corollary and the claim type are unchanged. The materials of the follow-up run, including its trace, are in [`v2/`](v2/README.md). Everything else in this folder is as posted for #8757.
+
 **Claim type: negative result.** The claim answers the main question of PC-1668, in the form repaired in Physics Commons #6270, negatively. The answer to the second question (exterior assumptions) is negative and partial only.
 
 **Status.** The result is proved, with one cited analytic theorem and one computer-assisted step.

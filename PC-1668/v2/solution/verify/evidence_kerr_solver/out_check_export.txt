@@ -1,0 +1,8 @@
+mass of the outer end 1 +2.192093e-05, perturbation 0.002
+max |Psi| from the values alone (orthonormal frame):
+    1.95 < r <  2.20: base data 2.96e-09, corrected data 3.07e-09;   exact Kerr (rounding level of this check) 2.1e-09
+    2.20 < r <  5.00: base data 5.55e-10, corrected data 6.61e-10;   exact Kerr (rounding level of this check) 6.5e-10
+    5.00 < r < 10.00: base data 2.79e-04, corrected data 1.47e-09;   exact Kerr (rounding level of this check) 2.0e-10
+   10.00 < r < 21.40: base data 9.65e-10, corrected data 1.14e-09;   exact Kerr (rounding level of this check) 8.1e-10
+   21.40 < r < 21.80: base data 9.46e-09, corrected data 1.51e-08;   exact Kerr (rounding level of this check) 1.2e-08
+distance to the exact Kerr slices on the first and the last element (largest difference of a component): 7.1e-15 (mass 1), 9.1e-13 (outer mass; components up to 25715)

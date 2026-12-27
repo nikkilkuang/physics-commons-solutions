@@ -1,0 +1,84 @@
+== check_kerr.py
+1. Kerr slice vacuum: max |H|, |M_j| = 4.34e-60 True
+2. N DH + 2 Y^j DM_j = div B for all variations, (N,Y) = (N, beta d_phi): 7.08e-60 True
+   the same for (0, d_phi): 1.11e-61 True
+2'. (2.7)-(2.9) with the explicit E^{ij}, random background and random (N, Y): 3.54e-61 True
+3. H(S_r) = sqrt(Delta/Sigma) d_r D/(2 D): 5.83e-62 True
+== check_wave_symbolic.py
+R1 Gauss identity, difference: 0 True
+R2 H: kinetic part of the e^2 term minus its O(1) target, times n^2: (-A1(r, z)*p1(r, z)**2 - A2(r, z)*p2(r, z)**2)*X(r, z)*b(r, z)**2*cos(n*phi)**2/(sqrt(A1(r, z))*sqrt(A2(r, z)))
+   it is cos^2(n phi) times an n-free function: True
+   is the remaining e^2 part (no phi derivative of u) exactly (1/n^2)*(n-free)*cos^2? True
+R2 M_phi: e^1 term: 0 True ; e^2 term minus target -s sqrt(g) b^2 sin^2/(2X): 0 True
+first order: H row is (1/n) cos(n phi) times an n-free function: True
+first order: M_r amplitude / n -> 0 (so the row is O(1)): True
+first order: M_z amplitude / n -> 0 (so the row is O(1)): True
+== check_wave_numeric.py A
+case A
+tube r0=3.0, dr=0.8, z0=0.1, dz=0.35, s=+1; limit of (1): E=3.20133262e-03, spin=2.13883576e-02, E/|spin|=+0.149676
+    n   min sing.  max|S|   |L corr-S|/|S|  |L V_n|   raw E/lim  raw J/lim  corr E/lim  corr J/lim  n*(E/lim-1)  n*(J/lim-1)
+   16  8.828e-02  3.131e+01  1.53e-10      4.80e-09  0.995132   1.000000   1.224223    0.963069    +3.588       -0.591
+   32  8.825e-02  3.131e+01  1.92e-11      6.00e-10  0.998783   1.000000   1.056250    0.997510    +1.800       -0.080
+   64  8.825e-02  3.131e+01  2.40e-12      7.50e-11  0.999696   1.000000   1.014358    0.999797    +0.919       -0.013
+  128  8.824e-02  3.131e+01  2.99e-13      9.38e-12  0.999924   1.000000   1.003612    0.999975    +0.462       -0.003
+at the largest n: |E/lim - 1| < 0.004: True ; |J/lim - 1| < 0.0001: True ; for every n: right inverse exact to 1e-9: True ; |L V_n| < 1e-8: True ; n |E/lim - 1| does not grow: True
+== check_wave_numeric.py B
+case B
+tube r0=3.0, dr=0.8, z0=0.1, dz=0.35, s=-1; limit of (1): E=5.00604988e-03, spin=-2.13883576e-02, E/|spin|=+0.234055
+    n   min sing.  max|S|   |L corr-S|/|S|  |L V_n|   raw E/lim  raw J/lim  corr E/lim  corr J/lim  n*(E/lim-1)  n*(J/lim-1)
+   16  8.828e-02  3.130e+01  1.54e-10      4.81e-09  0.996887   1.000000   1.128369    0.961706    +2.054       -0.613
+   32  8.825e-02  3.130e+01  1.92e-11      6.02e-10  0.999222   1.000000   1.034724    0.997259    +1.111       -0.088
+   64  8.825e-02  3.130e+01  2.40e-12      7.52e-11  0.999805   1.000000   1.009029    0.999741    +0.578       -0.017
+  128  8.824e-02  3.130e+01  3.00e-13      9.40e-12  0.999951   1.000000   1.002282    0.999962    +0.292       -0.005
+at the largest n: |E/lim - 1| < 0.004: True ; |J/lim - 1| < 0.0001: True ; for every n: right inverse exact to 1e-9: True ; |L V_n| < 1e-8: True ; n |E/lim - 1| does not grow: True
+== check_wave_numeric.py C
+case C
+tube r0=1.9, dr=0.05, z0=0.0, dz=0.2, s=+1; limit of (1): E=-6.86694915e-05, spin=1.35359885e-03, E/|spin|=-0.050731
+    n   min sing.  max|S|   |L corr-S|/|S|  |L V_n|   raw E/lim  raw J/lim  corr E/lim  corr J/lim  n*(E/lim-1)  n*(J/lim-1)
+   64  2.767e-02  4.085e+02  5.77e-14      2.45e-11  1.000347   1.000000   0.808930    0.988455    -12.228       -0.739
+  128  2.766e-02  4.085e+02  7.16e-15      2.81e-12  1.000087   1.000000   0.956044    0.999271    -5.626       -0.093
+  256  2.766e-02  4.085e+02  8.70e-16      4.25e-13  1.000022   1.000000   0.989167    0.999953    -2.773       -0.012
+  512  2.766e-02  4.085e+02  2.78e-16      6.00e-13  1.000005   1.000000   0.997300    0.999997    -1.382       -0.002
+at the largest n: |E/lim - 1| < 0.004: True ; |J/lim - 1| < 0.0001: True ; for every n: right inverse exact to 1e-9: True ; |L V_n| < 1e-8: True ; n |E/lim - 1| does not grow: True
+== check_numbers.py
+r_+ = 9/5 ; Omega_H = a/(r_+^2+a^2) = 1/6
+ring 1: r = 496/275 = 1.803636 > r_+: True; Delta = 441/75625; N/X = 1432200/75250643; beta = -12478125/75250643; e_1 = N/X + beta = -2475/16861 = -0.146788
+ring 2: r = 485/24 = 20.208333; Delta = 5303809/14400; N/X = 134034600/2854866197; beta = -414720/2854866197; e_2 = N/X - beta = 2280/48413 = 0.047095
+e_1 + e_2 = -81379095/816291593 = -0.09969365812150413 < -1/11: True ; c = -1/(e_1+e_2) = 10.030728321567105
+A = 4 pi * 18/5 = 72 pi/5: True ; |J| = 3/5 ; slack A/(4 pi) - 2|J| = 12/5
+right side: A/(16 pi) + 4 pi J^2/A = 9/10 + 1/10 = 1
+values as in the document: True
+== check_flux.py
+spin p = (1/8 pi) int P^r_phi dz dphi, from r -> infinity: -a*m ; equals -a m: True
+   the same at r = 1.81, 3, 20 (m = 1, a = 3/5): ['-0.6', '-0.6', '-0.6'] True
+r =   1.81: flux/(16 pi) of (N, beta d_phi) = -1.0 ; flux/(8 pi) of (0, d_phi) = 9.3452e-37 ; equal to -1 and 0 within 1e-18: True
+r =    3.0: flux/(16 pi) of (N, beta d_phi) = -1.0 ; flux/(8 pi) of (0, d_phi) = 3.7763e-37 ; equal to -1 and 0 within 1e-18: True
+r =   20.0: flux/(16 pi) of (N, beta d_phi) = -1.0 ; flux/(8 pi) of (0, d_phi) = 9.0458e-39 ; equal to -1 and 0 within 1e-18: True
+r = 1000.0: flux/(16 pi) of (N, beta d_phi) = -1.0 ; flux/(8 pi) of (0, d_phi) = 3.621e-42 ; equal to -1 and 0 within 1e-18: True
+== check_kid.py
+point r = 2, z = 1/3: max |Ric| = 0; I_1 - Re W_1 = 0; |I_2| - |Im W_1| = 0; all zero: True
+   kernel dimensions of (L g), (L g, L R), (L g, L R, L nabla R) at p: 10, 4, 2; equal to 10, 4, 2: True
+== check_future_cut.py
+theta = 0.2: A v = 0.42210103297995, formula = 0.42210103297995, -Ric(nu,nu) = 0.16990594
+theta = 0.7: A v = 0.426696565643762, formula = 0.426696565643762, -Ric(nu,nu) = 0.20458226
+theta = 1.2: A v = 0.432719627172188, formula = 0.432719627172188, -Ric(nu,nu) = 0.25760824
+theta = 1.571: A v = 0.434567901234568, formula = 0.434567901234568, -Ric(nu,nu) = 0.27572016
+(a) agreement: True ; positive: True
+(b) theta = 0.3: theta_- of the cut v = const = -1.0068523; -kappa sqrt(Sigma_+) theta_- = 0.422668419148337, h = 0.422668419148337
+(b) theta = 0.8: theta_- of the cut v = const = -1.0421958; -kappa sqrt(Sigma_+) theta_- = 0.427972530616545, h = 0.427972530616545
+(b) theta = 1.3: theta_- of the cut v = const = -1.079603; -kappa sqrt(Sigma_+) theta_- = 0.433554520977523, h = 0.433554520977523
+(b) theta_- < 0 and h recovered from the 4-metric: True
+== check_appendix.py
+10a. identity (A.2): 9.33e-61 True
+10b. identity (A.3): 1.87e-60 True
+10c. scaling identity c^2 Psi(b) = Psi(b^): 3.89e-61 True ; (A.11): 1.21e-60 True
+10d. (2.4) of Chrusciel-Delay annihilates e_1, e_2: 2.49e-60 True ; adjoint identity with the flux (2.9), random (Y,N,Q,h): 1.31e-61 True
+== check_weyl.py
+-N^2 dt^2 + A_1 dr^2 + A_2 dz^2 + X^2 (dphi + beta dt)^2 is the Boyer-Lindquist form identically: True
+Riemann tensor computed (0.4 s)
+Ric = 0 identically: True
+I_1 = Re 48 m^2/(r+iaz)^6 identically: True
+I_2 = +-Im 48 m^2/(r+iaz)^6 identically: True (sign +)
+I_2 is not identically zero: True
+time 4.7 s
+ALL CHECKS PASSED: 54 statements tested

@@ -1,0 +1,1 @@
+m=1 lmax=4 xmin=0.090 h=0.12 elements=905 unknowns=14384: smallest eigenvalues [4.348e-09 6.183e-08 5.519e-07 2.551e-06 7.418e-06 9.721e-06 2.449e-05]  53s

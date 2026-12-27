@@ -1,5 +1,7 @@
 # PC-1668 · A vacuum counterexample: an exact Kerr horizon collar with a lighter Kerr end of the same angular momentum
 
+**Revision 1 (2026-12-27).** The cited analytic theorem below (§I.4, the finite-dimensional-error clause of Corvino–Schoen used at the Kerr reference) is no longer needed. Appendix A of [`v2/solution/solution.md`](v2/solution/solution.md) proves the projected gluing on the shell 1801/1000 ≤ r ≤ 22, which meets the ergoregion (its Proposition 4.2), without quoting any gluing theorem; its Section 4 cross-checks the step against Chruściel–Delay. Theorem A and the Corollary are unchanged. See [`v2/README.md`](v2/README.md). This note is the only change to this file; Part II is unchanged byte for byte.
+
 **Claim type: negative result.** The claim is Theorem A and its Corollary (§I.2). They answer the main question of PC-1668, as repaired in Physics Commons #6270, negatively. The second question (exterior assumptions) gets only a negative partial answer (§I.7).
 
 **Status: proved, with one cited analytic theorem and one computer-assisted step.**

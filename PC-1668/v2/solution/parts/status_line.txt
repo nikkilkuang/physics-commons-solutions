@@ -1,0 +1,1 @@
+Status: Theorem A is proved here unconditionally. The gluing step, which the earlier package took as a "standard extension" of a published theorem, is now proved. The proof rests on the textbook facts and the two exact computer calculations listed in Section 11. Reviewed in several rounds by AI reviewers with fresh context (`reviews/`). No human has checked it.

@@ -1,0 +1,21 @@
+case V, eps=0.002, x_min=0.05, h=0.7, lmax=6, degree 9: 238 elements, 5954 unknowns (10s)
+base data: max psi^-2 |Psi(b)|/eps = 12.92
+norms of the successive corrections |T_0 (y_k - y_(k-1))|: 3.10e+00 8.30e-03 3.71e-05 1.20e-06 3.93e-08 1.34e-09   (25s)
+  outer mass 1 +0.0000000000e+00: charges P(Phi(U)) = (-2.192e-05, -1.108e-13), max |Psi| for 1.95 < r < 21.8: 3.69e-08   (28s)
+(4.1) pointwise: psi^-2 Psi(b+w) = c_1 e_1 + c_2 e_2 with c/amp^2 = (-0.826464, -0.000306664)
+  relative deviation, maximum and median over z:
+   r in [1.801, 1.950], x in [0.050, 0.114]: max 1.5e+06  median 5.1e+02   (without division by the right side, per amp^2: max 4.3e+05)
+   r in [1.950, 2.000], x in [0.114, 0.140]: max 4.2e+02  median 1.5e+02   (without division by the right side, per amp^2: max 8.9e+01)
+   r in [2.000, 2.200], x in [0.141, 0.218]: max 3.4e+02  median 1.0e+02   (without division by the right side, per amp^2: max 8.3e+01)
+   r in [2.200, 5.000], x in [0.219, 0.417]: max 9.2e+01  median 1.7e+00   (without division by the right side, per amp^2: max 3.0e+01)
+   r in [5.000, 10.000], x in [0.418, 0.449]: max 7.6e-02  median 1.3e-02   (without division by the right side, per amp^2: max 5.0e-02)
+   r in [10.000, 21.400], x in [0.268, 0.450]: max 5.8e-02  median 8.3e-04   (without division by the right side, per amp^2: max 4.6e-02)
+   r in [21.400, 21.800], x in [0.142, 0.266]: max 1.2e+01  median 7.1e-02   (without division by the right side, per amp^2: max 9.7e+00)
+   r in [21.800, 22.000], x in [0.051, 0.141]: max 1.5e+09  median 9.4e+04   (without division by the right side, per amp^2: max 1.2e+09)
+norms of the successive corrections |T_0 (y_k - y_(k-1))|: 9.25e-02 6.32e-06 1.72e-08   (36s)
+  outer mass 1 +2.1920798819e-05: charges P(Phi(U)) = (-1.289e-10, -1.089e-13), max |Psi| for 1.95 < r < 21.8: 3.63e-08   (38s)
+norms of the successive corrections |T_0 (y_k - y_(k-1))|: 5.44e-07 3.32e-10 1.59e-10   (46s)
+  outer mass 1 +2.1920927761e-05: charges P(Phi(U)) = (1.057e-15, -1.089e-13), max |Psi| for 1.95 < r < 21.8: 3.63e-08   (49s)
+result: data that agree with Kerr of mass 1 inside and with Kerr of mass 1 +2.192093e-05 and the same m*a outside
+  vacuum constraints: max |Psi|: base data 2.75e-04, corrected data 3.63e-08 for 1.95 < r < 21.8 and 3.63e-08 on the whole shell
+  (mass change)/amp^2 = 5.4802

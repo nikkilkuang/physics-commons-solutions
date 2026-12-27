@@ -1,0 +1,5 @@
+case J, eps=0.0001, x_min=0.04, h=0.6, lmax=9, degree 9: 298 elements, 10982 unknowns (18s)
+base data: max psi^-2 |Psi(b)|/eps = 4.116
+norms of the successive corrections |T_0 (y_k - y_(k-1))|:    (21s)
+KIDs: max |P_0^* e_a| at the quadrature points: 4.2e-12
+charges P(Phi(U))/eps = (-0.9999911, -0.0000000)    expected (Lemma 6.1): (-1, 0) + O(eps)

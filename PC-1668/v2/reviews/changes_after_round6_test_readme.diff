@@ -1,0 +1,57 @@
+27a28
+>     XBEND=0.1 NPROC=4 python3 kerr_solver.py J 1e-4 0.04 0.12 9 11 3 > out_J_eps1e-4_xbend0.1_h0.12.txt     # 5 minutes
+51,52c52,54
+< * The correction and its first two derivatives in r decay towards the boundary faster than the bound (A.12) requires. This is resolved for x ≥ 0.06;
+<   at x = 0.05 some of the printed values rise again.
+---
+> * The correction and its first two derivatives in r decay towards the boundary faster than the bound (A.12) requires. This is resolved for x ≥ 0.08
+>   on the meshes with x_min = 0.04 (the values for h = 0.7, 0.6 and 0.5 agree up to 10 %) and for x ≥ 0.15 on the mesh (0.06, 0.7). Closer to the boundary the
+>   printed values depend on the mesh, and some of them rise again.
+76,87c78,94
+<   boundary near the boundary and constant in the interior. The option XBEND=0.1 uses a smooth function close to it (the bend has width 0.1). The iteration contracts in the same
+<   way, 7.6e-1, 1.4e-5, 8.6e-10, and the charges / ε are (−0.9999967, 0.0000000). But the bend is hard to resolve. Relative error of (4.1), largest value and median over
+<   the quadrature points:
+< 
+<   | r | default x(r), h = 0.6 | XBEND=0.1, h = 0.3 | XBEND=0.1, h = 0.2 |
+<   |---|---|---|---|
+<   | 2 to 2.2 | 1.9e-4, 6.8e-5 | 1.3e1, 9.5e-1 | 3.4e-2, 2.4e-4 |
+<   | 2.2 to 5 | 1.3e-4, 8.2e-6 | 4.3e1, 7.1e-3 | 1.1e-1, 1.1e-6 |
+<   | 5 to 10 | 1.2e-4, 7.5e-7 | 7.2e-4, 9.7e-6 | 2.9e-6, 6.5e-7 |
+<   | 10 to 21.4 | 1.9e-4, 9.3e-9 | 3.4e1, 1.5e-7 | 8.4e-2, 1.9e-7 |
+< 
+<   So for this x(r) the pointwise test of (4.1) is weaker. A sharper bend needs a still finer mesh. Reviewer H of round 5 used a C^∞ function that is equal to the distance near the boundary:
+---
+>   boundary near the boundary and lies between 1/4 and 1/2 in the interior. The option XBEND=0.1 uses an analytic function close to such an x(r): it bends from the distance to the constant 0.4, and the bend has
+>   width 0.1. The iteration contracts as well: the first two corrections have norms 7.6e-1 and 1.4e-5, so the first factor is 1.9e-5 (default x(r): 2.2e-5). The third correction is 5.4e-10, 8.6e-10 and 4.6e-9 on the three meshes
+>   below; at this size it is dominated by the numerical error. The first charge / ε is −0.9999963, −0.9999967 and −0.9999970, the second is 0. But the bend is hard to resolve. Relative error of (4.1), largest value and
+>   median over the quadrature points, on the meshes (x_min, h, degree in z, degree of the splines):
+> 
+>   | r | default x(r); 0.04, 0.6, 9, 9 | XBEND=0.1; 0.06, 0.3, 6, 9 | XBEND=0.1; 0.04, 0.2, 9, 11 | XBEND=0.1; 0.04, 0.12, 9, 11 |
+>   |---|---|---|---|---|
+>   | 1.95 to 2 | 2.1e-4, 1.2e-4 | 1.1, 7.1e-1 | 1.8e-4, 3.7e-5 | 1.3e-4, 3.3e-5 |
+>   | 2 to 2.2 | 1.9e-4, 6.8e-5 | 1.3e1, 9.5e-1 | 3.4e-2, 2.4e-4 | 6.7e-4, 5.7e-5 |
+>   | 2.2 to 5 | 1.3e-4, 8.2e-6 | 4.3e1, 7.1e-3 | 1.1e-1, 1.1e-6 | 1.4e-3, 5.2e-6 |
+>   | 5 to 10 | 1.2e-4, 7.5e-7 | 7.2e-4, 9.7e-6 | 2.9e-6, 6.5e-7 | 2.0e-5, 4.5e-6 |
+>   | 10 to 21.4 | 1.9e-4, 9.3e-9 | 3.4e1, 1.5e-7 | 8.4e-2, 1.9e-7 | 7.9e-4, 1.4e-6 |
+>   | 21.4 to 21.8 | 1.7e-3, 4.2e-4 | 2.6e2, 1.8e1 | 6.6e-1, 1.9e-2 | 4.9e-3, 2.4e-4 |
+> 
+>   On the three meshes the largest error for 1.95 < r < 21.4 goes down from 43 to 1.1e-1 and to 1.4e-3. So (4.1) holds for this x(r) as well, but a much finer mesh is needed (h = 0.12 instead of 0.6), and the error
+>   is still larger than with the default x(r).
+>   On the finest mesh the third correction and some of the medians are larger than for h = 0.2, probably because of rounding errors. A sharper bend needs a still finer mesh. Reviewer H of round 5 used a C^∞ function that is equal to the distance near the boundary:
+92c99
+< * The charges do not depend on the correction to leading order (Lemma 2.1). With no correction at all the code gives (−0.9999911, 0.0000000) in case J. So the charges test
+---
+> * The charges do not depend on the correction to leading order (Lemma 2.1). With no correction at all the code gives (−0.9999911, 0.0000000) in case J with ε = 10⁻⁴. So the charges test
+97c104,105
+< * An error in the lower-order terms of P_0^* does not spoil the final data: the correction then has a slightly different form, and the corrected data are vacuum all the same.
+---
+> * As long as the iteration converges, an error in the lower-order terms of P_0^* does not spoil the final data: the correction then has a slightly different form, and the corrected data are vacuum all the same.
+>   (With some errors the iteration does not converge, for example with the wrong sign of 2NK.)
+103c111
+< *Planted errors.* Reviewer H repeated the runs, wrote separate checks, and planted 23 errors, one at a time, in private copies of the codes (report `reviews/round5_H_evidence.md` in the
+---
+> *Planted errors.* Reviewer H repeated all eight runs of the first version of this folder and three of the present one, but not the runs with XBEND and not the finest run of case V. The reviewer wrote separate checks and planted 23 errors, one at a time, in private copies of the codes (report `reviews/round5_H_evidence.md` in the
+110c118
+< * Sources near the inner edge: the trial functions vanish for r < 1.845, and tube 1 of the text is at r = 1.8036.
+---
+> * Sources outside 5 < r < 10, in particular near tube 1 of the text (r = 1.8036; the trial functions vanish for r < 1.845) and near tube 2 (r = 20.208).

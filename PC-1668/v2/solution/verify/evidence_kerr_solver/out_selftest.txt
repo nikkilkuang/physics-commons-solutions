@@ -1,0 +1,4 @@
+dPsi against the difference: rho 1.42e-14, J 1.11e-15   (sizes 2.02e+01, 2.10e+00)
+Psi against the implementation of reviewer A (same formulas for the geometry): largest difference 3.55e-15
+Pstar against the linearization of Psi, integrated: relative difference 4.9e-15, 2.4e-14, 3.9e-15 for three random choices of the background and of all fields
+matrix of L_0 (galerkin.py) against the integral of |T_0 y|^2 with Pstar of this code, random y: relative difference 0.0e+00, 3.4e-16, 6.7e-16, 6.1e-16, 4.2e-16 (N, Y^r, Y^z, Y^phi alone; all)
