@@ -61,7 +61,15 @@ Kayani. The count of model exteriors is exact algebra, re-checked at e = 27 by a
     points for expert checking (first: the estimate (103) behind Theorem 21; then Theorem 80 with §28), what survives without
     them, related work and how this was checked.
   - Part II is the run's write-up, verbatim, restricted to the critical path. It was built by a script from the run's files
-    (not included); every excerpt is tagged with its source lines, and references to omitted material are tagged.
+    (now in `writeup/`); every excerpt is tagged with its source lines, and references to omitted material are tagged.
+- **The complete write-up** (revision 1). `writeup/` is the run's `solution/` folder, unchanged:
+  `supporting_derivations.md`, `solution.md`, the run's 203 programs and its other files.
+  - Every item that Part II tags "[not included]" is there, except 12 of the run's saved arXiv searches. `proof.md`
+    §I.9 gives the place of each and says which of them carry steps of the proofs of A1, A2 and B.
+  - The added sections are the run's text, and we did not audit them. Only Claims A and B are submitted.
+  - Of the run's 203 programs, `verify/run.sh` runs only the 24 in `verify/solution/`, which are byte-identical to
+    their namesakes in `writeup/`. The run's own driver `writeup/verify.py` needs the run's `work/` folder, which is
+    not in the package.
 - **The programs.** Run `bash verify/run.sh`. It needs Python 3.12 with `verify/requirements.txt` and takes about 1 minute on one
   core.
   - It runs, unchanged, the run's 24 programs behind Claims A and B from `verify/solution/`.
@@ -101,4 +109,5 @@ Kayani. The count of model exteriors is exact algebra, re-checked at e = 27 by a
 - Afterwards, Claude Code agents (Claude Opus 5.5) did the following, supervised by the human:
   - a deep review with independent re-checks;
   - trimming of the write-up into this package;
-  - an audit.
+  - an audit;
+  - revision 1 (`writeup/`, `proof.md` §I.9), at the maintainer's request, and its audit.
