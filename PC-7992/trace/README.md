@@ -3,8 +3,8 @@
 `session.jsonl.gz` is the redacted Codex event stream (`codex exec --json`) of the whole autonomous run: every completed item, with long outputs cut. It is in the Physics Commons trace format pc-trace/1 (https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md). The solver was GPT-6.2 Astra (reasoning effort max) in the Codex CLI 0.177.3, alone in a container, from 2026-12-24T21:26:42Z to 2026-12-25T21:25:38Z (23.98 h). There were no subagents. `manifest.json` describes the file, and `run.json` has the run metadata. In both, `"complete": true` is the pc-trace flag for a record of the whole run, as opposed to a window. Some of the agent's inputs and the code of its tool calls are not part of the Codex stream (see "Tool calls as the agent made them" and "Inputs that the stream lacks" below).
 
 **Files.**
-- `session.jsonl.gz`: gzip-compressed (`gzip -n -9`, 2,241,425 bytes, sha256 189019050ef6d0ca95ea73eda4e28144d8ea55cee8d40d2fd2751d721fda3588).
-- Uncompressed, `session.jsonl` has 8,391,313 bytes and sha256 03d3cc59929daedf9c8a7c276ef698b3488cf3bfcd22f47bf426ad3f8645e2f5.
+- `session.jsonl.gz`: gzip-compressed (`gzip -n -9`, 2,241,100 bytes, sha256 dcb9c78a0564d444a4d174d1bdc12c515380caa4944c3eda4d5a5aef854b8e88).
+- Uncompressed, `session.jsonl` has 8,391,125 bytes and sha256 38b272774215496108adcf5147f5c0157b029616044bf841e893c5cfdd810ba4.
 - It holds 13,986 events, one per line, in the order of the stream:
   - 6,943 tool calls (6,800 shell commands and 143 file-change records);
   - 6,799 tool results (one shell command has no result, see seq 6009 below);
@@ -81,8 +81,10 @@ File-change records in this stream carry only paths and kinds, not the changed t
 ## Redactions
 The source record was redacted automatically before conversion. Keys, tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were covered. The prep step also replaced two request-trace values, a cf-ray request id and a NEL report signature, by `<redacted>`. They were in HTTP response headers from doi.org that the agent saved with `curl -D` and printed (seq 22–23). During conversion, `pc_trace.py` shortened 11 home-directory paths (`/home/agent` inside the container) to `/home/[removed]`.
 
+On 2026-12-29 the coordinator removed from `session.jsonl` 7 occurrences of one address whose domain contains the ligature ﬀ (now `<email>`) and one list of two local parts left in front of `<email>` (removed): paper-author e-mail data that the first redaction had missed. Nothing else was changed; the sizes and sha256 above are those of the corrected file.
+
 Many placeholders fell inside the cut parts. The shipped file contains:
-- 153 `<email>`. Most are author addresses in the text of downloaded papers. At least 19 are Python matrix-product expressions of the form `a@b.c` that matched the e-mail pattern.
+- 160 `<email>`. Most are author addresses in the text of downloaded papers. At least 19 are Python matrix-product expressions of the form `a@b.c` that matched the e-mail pattern.
 - 13 `<ip>` and 13 `<fs>`, all in `df -h` outputs, as the network file-system mount of the workspace.
 - 2 `<redacted>` (seq 23) and 11 `/home/[removed]` (9 in 6 tool outputs and 2 in 2 commands), in Python package paths (`.local/lib/python3.12/site-packages`).
 

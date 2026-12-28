@@ -5,8 +5,8 @@
 It is not a record of everything the agent received: the inputs listed under "No prompts" are missing from the stream. `"complete": true` in `manifest.json` and `run.json` is the pc-trace flag for a whole-run file, not a complete record of the session.
 
 **Files.**
-- `session.jsonl.gz`: gzip-compressed (`gzip -n -9`, 3,333,132 bytes, sha256 de8dc13767f0737d3f6cca85df5fe1b34c4774cb7dde3843fcae205f96511a89).
-- Uncompressed, `session.jsonl` has 11,614,033 bytes and sha256 11ba2e3a35befffb73d8f2416737c72769d8e41941a5b7321e5fd088b0ebf057.
+- `session.jsonl.gz`: gzip-compressed (`gzip -n -9`, 3,333,120 bytes, sha256 cec2429f2d4691e0d757bc69cd8f376fd9b1b295f966cd7f276562bd8abdf369).
+- Uncompressed, `session.jsonl` has 11,614,014 bytes and sha256 cb4146ea791fb16d0d222172fa0753e8e1d5e19e1f75aaa49aa504fa0e97437f.
 - It holds 18,890 events, one per line, in the order of the stream:
   - 9,364 tool calls (9,266 shell commands and 98 file-change records);
   - 9,266 tool results;
@@ -79,6 +79,8 @@ File-change records in this stream carry only paths and kinds, not the changed t
 
 ## Redactions
 The source record was redacted automatically before conversion. Keys, tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were covered.
+
+On 2026-12-29 the coordinator removed from `session.jsonl` one list of two local parts left in front of `<email>` (removed): paper-author e-mail data that the first redaction had missed. Nothing else was changed; the sizes and sha256 above are those of the corrected file.
 
 In the whole record:
 - 201 e-mail addresses were replaced by `<email>`;

@@ -3,8 +3,8 @@
 `session.jsonl.gz` is the redacted Codex event stream (`codex exec --json`) of the whole autonomous run (every completed item; long outputs cut), in the Physics Commons trace format pc-trace/1 (https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md). The solver was GPT-6.2 Astra (reasoning effort max) in the Codex CLI 0.177.3 (`codex exec --json`), alone in a container, from 2026-12-24T09:09:49Z to 2026-12-25T09:07:37Z (23.96 h). There were no subagents. `manifest.json` describes the file, and `run.json` has the run metadata. The flag `"complete": true` in both is the pc-trace marker for a whole-run file (as opposed to a window); it does not mean that the file is a complete record of the session, which it is not (no prompts or other model inputs, no reasoning, cut outputs; see below).
 
 **Files.**
-- `session.jsonl.gz`: gzip-compressed (`gzip -n -9`, 3,288,973 bytes, sha256 b7309ab4faa34ef38547241126a1a76d26e9e11715183cd91556d7ae0273021f).
-- Uncompressed, `session.jsonl` has 11,872,226 bytes and sha256 27663b57d9c8d729d693df04a5b2b5ebe9c5d2e2461c21b2375bf26cd61420ba.
+- `session.jsonl.gz`: gzip-compressed (`gzip -n -9`, 3,288,964 bytes, sha256 8a5180a5467323780bffce49dd0eb369dce00dfb4b0a89ed9b2904d343088351).
+- Uncompressed, `session.jsonl` has 11,872,219 bytes and sha256 db9ba33b357c550637d3f3f797f8af4be72ca9fe8fc1fc501dd587f8af0c1330.
 - It holds 20,551 events, one per line, in the order of the stream:
   - 10,243 tool calls (10,041 shell commands and 202 file-change records);
   - 10,041 tool results;
@@ -77,6 +77,8 @@ File-change records in this stream carry only paths and kinds, not the changed t
 
 ## Redactions
 The source record was redacted automatically before conversion. Keys, tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were covered.
+
+On 2026-12-29 the coordinator removed from `session.jsonl` one local-part fragment left in front of `<email>` (removed): paper-author e-mail data that the first redaction had missed. Nothing else was changed; the sizes and sha256 above are those of the corrected file.
 
 In the whole record:
 - 189 e-mail addresses were replaced by `<email>`;

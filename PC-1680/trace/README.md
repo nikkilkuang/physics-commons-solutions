@@ -3,8 +3,8 @@
 `session.jsonl.gz` is the complete redacted Codex event stream (`codex exec --json`) of the autonomous run, in the Physics Commons trace format pc-trace/1 (https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md). The solver was GPT-6.2 Astra (reasoning effort max) in the Codex CLI 0.177.3 (`codex exec --json`), alone in a container, from 2026-12-24T09:01:32Z to 2026-12-25T08:59:16Z (23.96 h). There were no subagents. `manifest.json` describes the file, and `run.json` has the run metadata.
 
 **Files.**
-- `session.jsonl.gz`: gzip-compressed (`gzip -n -9`, 3,559,521 bytes, sha256 c032ad7ed2f6a2a19e2bfc2242d5d41bed2b9a53ba268b7169a12dd933c02ece).
-- Uncompressed, `session.jsonl` has 12,668,529 bytes and sha256 9c30ebe756b282f3ec4867c335220c92a6c0072ded7ee21cd4865cf1bc78627c.
+- `session.jsonl.gz`: gzip-compressed (`gzip -n -9`, 3,559,548 bytes, sha256 a2bf4ce1aa5edb6402c04e299d22ab578025833a38bcf091cff981175e91971f).
+- Uncompressed, `session.jsonl` has 12,668,427 bytes and sha256 f5e66ab0e97366986d1a05e523cd4484d99f0f5eef1e7b1c259f6fab419cc0f2.
 - It holds 21,698 events, one per line, in the order of the stream:
   - 10,988 tool calls (10,383 shell commands and 605 file-change records);
   - 10,383 tool results;
@@ -88,6 +88,8 @@ File-change records in this stream carry only paths and kinds, not the changed t
 
 ## Redactions
 The source record was redacted automatically before conversion. Keys, tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were covered.
+
+On 2026-12-29 the coordinator removed from `session.jsonl` 3 occurrences of a list of two local parts left in front of `<email>` (removed): paper-author e-mail data that the first redaction had missed. Nothing else was changed; the sizes and sha256 above are those of the corrected file.
 
 In the whole record:
 - 520 e-mail addresses were replaced by `<email>`;

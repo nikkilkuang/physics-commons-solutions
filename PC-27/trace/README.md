@@ -6,8 +6,8 @@
 - `manifest.json` describes the file and `run.json` has the run metadata.
 
 **Files.**
-- `session.jsonl.gz` is gzip-compressed (`gzip -n -9`): 3,282,854 bytes, sha256 be961c1b5165a34136941928fe9b6d4193b25a78f2b129846acb7f39c676977e.
-- Uncompressed, `session.jsonl` has 11,973,369 bytes and sha256 21e61479f6678e44c1da6e342d0d4234f0b83e8e50b2b223672ade559eb98f21.
+- `session.jsonl.gz` is gzip-compressed (`gzip -n -9`): 3,282,903 bytes, sha256 e168aff51c30b22873bdd72d37fb0b4e7768d168413d463d9d6147662efb9d42.
+- Uncompressed, `session.jsonl` has 11,973,351 bytes and sha256 3544de5fef7fedc4ded162df148092b4f3089808d7266662b052f28684a036fe.
 - It holds 19,802 events, one per line, in stream order:
   - 9,882 tool calls: 9,484 shell commands and 398 file-change records;
   - 9,484 tool results;
@@ -78,6 +78,8 @@ File-change records in this stream carry only paths and kinds, not the changed t
 ## Redactions
 
 The source record was redacted automatically before conversion. Keys, tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were covered. The redacted record (completed items and the stream error) contains:
+
+On 2026-12-29 the coordinator removed from `session.jsonl` one address whose domain contains the ligature ﬁ (now `<email>`): paper-author e-mail data that the first redaction had missed. Nothing else was changed; the sizes and sha256 above are those of the corrected file.
 - 315 `<email>`;
 - 20 `<fs>`;
 - 20 `<ip>`.
@@ -85,7 +87,7 @@ The source record was redacted automatically before conversion. Keys, tokens, pr
 During conversion, `pc_trace.py` shortened 27 home-directory paths (`/home/agent` inside the container) to `/home/[removed]`.
 
 Many placeholders fell inside the cut parts. The shipped file still contains:
-- 202 `<email>`: nearly all are author addresses in the text of downloaded papers; at least 2 are Python matrix-product expressions of the form `a@b.c` that matched the e-mail pattern;
+- 203 `<email>`: nearly all are author addresses in the text of downloaded papers; at least 2 are Python matrix-product expressions of the form `a@b.c` that matched the e-mail pattern;
 - 20 `<ip>` and 20 `<fs>`: all in `df -h` outputs, as the network file-system mount of the workspace;
 - 27 `/home/[removed]`, all in the install paths of the Python packages `pymupdf` and `fitz` under the container user's home.
 

@@ -3,8 +3,8 @@
 `session.jsonl.gz` is the redacted Codex event stream (`codex exec --json`) of the whole run (every completed item; long outputs cut), in the Physics Commons trace format pc-trace/1 (https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md). The solver was GPT-6.2 Astra (reasoning effort max) in the Codex CLI 0.177.3, alone in a container, from 2026-12-24T09:11:49Z to 2026-12-25T09:11:30Z (23.99 h). There were no subagents. `manifest.json` describes the file, and `run.json` has the run metadata. `"complete": true` in `manifest.json` and `run.json` is the pc-trace flag for a whole-run file, not a complete record of the session.
 
 **Files.**
-- `session.jsonl.gz`: gzip-compressed (`gzip -n -9`, 2,500,464 bytes, sha256 9b3721731c5259cbc1b5510504db0b0bddce6b64796750702b47eea7fa1116e0).
-- Uncompressed, `session.jsonl` has 9,173,886 bytes and sha256 5194e84390374d3291d9e8a69ef6adceefe174578cf4dd6f5bbc0532c48ca7af.
+- `session.jsonl.gz`: gzip-compressed (`gzip -n -9`, 2,500,480 bytes, sha256 35098094e5e39859825815bd9d03925981118403ed14bde3ec27d7da4c5e6a24).
+- Uncompressed, `session.jsonl` has 9,173,805 bytes and sha256 321a32e36a330ce69dd4058d38ce94d685cdf5d05377e9aa0cdc54855bfeae94.
 - It holds 15,294 events, one per line, in the order of the stream:
   - 7,599 tool calls (7,446 shell commands and 153 file-change records);
   - 7,446 tool results;
@@ -68,6 +68,8 @@ File-change records in this stream carry only paths and kinds, not the changed t
 ## Redactions
 The source record was redacted automatically before conversion. Keys, tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were covered.
 
+On 2026-12-29 the coordinator removed from `session.jsonl` 7 occurrences of 4 addresses whose domains contain the ligatures ﬁ, ﬂ or ﬀ or are cut at a line end (now `<email>`): paper-author e-mail data that the first redaction had missed. Nothing else was changed; the sizes and sha256 above are those of the corrected file.
+
 In the whole record:
 - 226 e-mail addresses were replaced by `<email>`;
 - 21 file-system names by `<fs>`;
@@ -76,7 +78,7 @@ In the whole record:
 The prep step also looked for request-trace values of web block pages (`xinfo=…`, Incapsula incident ids, Cloudflare Ray ids), to replace them by `<redacted>`. There were none. During conversion, `pc_trace.py` shortened 7 home-directory paths (`/home/agent` inside the container) to `/home/[removed]`.
 
 Many placeholders fell inside the cut parts. The shipped file still contains:
-- 84 `<email>`: 66 author addresses in the text of downloaded papers, and 18 Python matrix-product expressions of the form `a@b.c` that matched the e-mail pattern;
+- 91 `<email>`: 73 author addresses in the text of downloaded papers, and 18 Python matrix-product expressions of the form `a@b.c` that matched the e-mail pattern;
 - 22 `<ip>`: 21 in `df -h` outputs, as the network file-system mount of the workspace, and 1 in a publisher's web page (seq 57), where it stood for the visitor's address;
 - 21 `<fs>`, all in the same `df -h` outputs;
 - 7 `/home/[removed]`.

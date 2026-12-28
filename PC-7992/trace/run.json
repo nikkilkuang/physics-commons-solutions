@@ -28,9 +28,9 @@
   "trace": {
     "file": "session.jsonl.gz",
     "compression": "gzip -n -9",
-    "sha256_gz": "189019050ef6d0ca95ea73eda4e28144d8ea55cee8d40d2fd2751d721fda3588",
-    "sha256_uncompressed": "03d3cc59929daedf9c8a7c276ef698b3488cf3bfcd22f47bf426ad3f8645e2f5",
-    "bytes_uncompressed": 8391313,
+    "sha256_gz": "dcb9c78a0564d444a4d174d1bdc12c515380caa4944c3eda4d5a5aef854b8e88",
+    "sha256_uncompressed": "38b272774215496108adcf5147f5c0157b029616044bf841e893c5cfdd810ba4",
+    "bytes_uncompressed": 8391125,
     "manifest": "manifest.json",
     "thread": "main",
     "complete": true,
