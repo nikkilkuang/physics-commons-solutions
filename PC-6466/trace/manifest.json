@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-6466",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-26T20:51:11Z",
+  "ended": "2026-12-27T20:45:58Z",
+  "events": 3256,
+  "events_with_time": 3256,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the run is included, from the task prompt (2026-12-26T20:51:11Z) to its final message (2026-12-27T20:45:58Z). The events of the 8 subagents that it launched (fresh-context reviewers of the same model, whose reports are review/report*.md of the run) are not included.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (634 outputs, 4,016,574 characters), outputs that are mostly numbers (tables) to 400 characters (388 outputs, 822,641 characters), and string fields of tool inputs (commands, code) to 2000 characters (282 inputs, 681,161 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion (5,668 records): the internal records of the Claude Code session file (copies of the API requests, with the system prompt and the tool listings; copies of tool calls; routing, queue and cost records) and the harness's attachments (environment, listings, reminders, status lines). Kept: all user, assistant and system records, and the 31 notifications of finished background commands and finished subagents that the harness delivered to the agent, as system notes.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures were omitted."
+  ],
+  "removed": {
+    "home directory": 62
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "bc15f0bead17b1d989f9a1a267887af028d049339fdf1a20a3ee9d34abd36758",
+      "records": 4280
+    }
+  ]
+}

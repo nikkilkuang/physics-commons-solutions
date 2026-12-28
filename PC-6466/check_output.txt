@@ -1,0 +1,157 @@
+Python 3.12.16 | numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0 | jax 0.12.2
+
+=== check_theory.py
+--- Section 1: Kerr-AdS4
+PASS  (K1) eps^2 = s(1+s)^2/4 + (1+s)j^2/s
+PASS  (K2) q^2 - s(1+s)/4 = (j-sq)^2/(s(1+s))
+PASS  first law pi ds = beta (d eps - w dj)
+PASS  w = 1 at r+^2 = a; there s = a/(1-a), q = sqrt(s(1+s))/2, j = s^(3/2) sqrt(1+s)/2
+PASS  band: j > j_*(q) = q f(q) is the w = 1 curve
+--- Section 2: Theorem A
+PASS  action = beta (1-r^2)(r^2+a^2)/(4 Xi r): zero at r+ = 1
+PASS  Hawking-Page line: beta = pi(1+a^2) = 2pi/(1+sqrt(1-Omega^2)), Omega = 2a/(1+a^2)
+PASS  min over a of (1+a^2) eps - 2 a j = (eps^2-j^2)/eps at a = j/eps
+PASS  0 <= U - f < 1/2 in the band   [largest on the grid 0.4999]
+PASS  U increases with q and with j
+      j = c eps^2 (below the extremal Kerr curve for c > 1): s_SR(eps)/f(q) = c=1 eps=0.01: 1.0195, c=1 eps=0.001: 1.0020, c=2 eps=0.01: 1.0404, c=2 eps=0.001: 1.0040, c=5 eps=0.01: 1.1071, c=5 eps=0.001: 1.0101
+PASS  Kerr-AdS4 obeys s <= (eps^2-j^2)/eps: (eps^2-j^2)^2 - s^2 eps^2 = (s(1-s^2)/4 + j^2/s)^2
+PASS  hole with r+ = 1: s1 = (e1^2-j1^2)/e1 and zero action
+PASS  tau (e1,j1) = (eps, a eps)
+PASS  tau < 1 on the w = 1 curve (there j/eps = s/(1+s)), and tau falls with a
+PASS  extremal holes: eps = (1+s) sqrt(s(2+3s))/2
+PASS  q_ext(s) = eps - g increases: dq_ext/ds = (6s^2+6s+1)(1/r1 - 1/r2)/2 with r2^2 - r1^2 = 1+2s > 0
+PASS  q_ext(0) = 0 and q_ext(s)/s -> 1/sqrt(3)
+--- Section 3: Theorem B
+PASS  alpha^2 = 1+t x^2 gives alpha^3 alpha'' = t
+PASS  integration by parts
+PASS  K = 2(P+tR); (P+tR)^2/t has its minimum 4PR at t = P/R
+PASS  g'' > 0 and g(0) = 0
+PASS  extremal horizon: T = 0 at this a; a^2/r^2 = P/R
+PASS  extremal horizon: alpha^2 = r^2+a^2x^2 is an exact zero mode with Omega = kappa B/alpha^2; spin equals (c/4) int Omega
+PASS  extremal horizon: j = g(s) exactly
+--- Section 4: Theorem C
+PASS  U* against a brute-force supremum
+      U*/f: 0.001: 1.0040, 0.01: 1.0412, 0.05: 1.2325, 0.1: 1.5536, 0.16488: 2.5526, 0.2: 2.2131, 0.5: 1.3605, 1: 1.1467, 2: 1.0635, 5: 1.0229, 10: 1.0110, 100: 1.0011
+PASS  U*/f <= 2.553, U*-f <= 0.2292   [max ratio 2.5527 at q=0.16488; max difference 0.2292 at q=0.877; q->inf limit 0.2113]
+PASS  j_SR(s) < g(s)
+PASS  core plus distant matter (d,d): eps^2 - eps_K(s,j)^2 = -d^2/s
+PASS  core = disc of radius r_+ in the Poincare disc: circumference 8 pi G(E-J), area A, X^2 = A^2 + 4 pi A, geodesic curvature = kappa = 2 pi/beta, kappa X = A + 2 pi
+PASS  light shell at r_s: d(4 M kappa)/d mu = (1-3M/r_s)/(M N); equilibrium pressure p/sigma = (M/r_s)/(2 N^2) is 1 at r_s = 5M/2
+      D needed to violate (*), D = (j+sqrt(s(1+s))/2)/eps_K(s,j) - 1:
+        s=0.01  j_SR/g=0.099  j/g=0.6: -0.0984  j/g=0.8: -0.1648  j/g=0.9: -0.1982  j/g=1: -0.2307
+        s=0.1   j_SR/g=0.277  j/g=0.6: -0.0428  j/g=0.8: -0.0924  j/g=0.9: -0.1186  j/g=1: -0.1446
+        s=1     j_SR/g=0.500  j/g=0.6: -0.0041  j/g=0.8: -0.0256  j/g=0.9: -0.0385  j/g=1: -0.0513
+        s=10    j_SR/g=0.568  j/g=0.6: -0.0001  j/g=0.8: -0.0036  j/g=0.9: -0.0060  j/g=1: -0.0083
+        s=30    j_SR/g=0.574  j/g=0.6: -0.0000  j/g=0.8: -0.0013  j/g=0.9: -0.0021  j/g=1: -0.0029
+--- Section 5: around the core
+PASS  Boyer-Lindquist angular velocity + a = w
+PASS  -g(K,K) on the core equals the formula of Proposition D (all terms positive)
+PASS  along the cores d(eps-j) = (pi/beta) ds
+PASS  eps_K(s, x_e g(s)) = g(s) + sqrt(s(1+s))/2, x_e < 1, and eps_K grows with j
+      x_e(s): 0.01: 0.4420, 0.1: 0.7247, 0.3: 0.8489, 1: 0.9354, 3: 0.9741, 10: 0.9915, 30: 0.9971
+--- Section 7: null shells, 8 pi G (E-J) >= (4/3) A
+PASS  terms without chi_P add up to exactly 4/3, for all V
+PASS  matrix M(z,p) of the text
+PASS  M(z,p) = (1,z) Gram (1,z)^T
+PASS  Gram matrix positive definite for 0 <= p <= 1 (exact: no root of the 4 leading minors in [0,1], positive at 0)   [degrees [3, 6, 9, 12], values at p=0: 1, 17/1575, 22/6125, 38854/13505625]
+PASS  (4x/3)^2 >= x(1+x) iff x >= 9/7
+PASS  max over q of 3q/2 - f(q) = 1/2 - sqrt(7)/8   [0.1693]
+PASS  q >= 2s/3 and eps >= s imply s <= (9/8)(eps^2-j^2)/eps
+--- Section 8: AdS4 x S7 (S7 radius 2)
+PASS  r_h^8 = (24576/27) q and s_11 = r_h^9/2048
+       q=1e-07: r_h=0.313, s_11/f=3.48e+05, q=1e-06: r_h=0.417, s_11/f=4.63e+04, q=1e-05: r_h=0.556, s_11/f=6.18e+03, q=0.0001: r_h=0.741, s_11/f=823
+--- Section 9: l = 1 moment of the energy density
+PASS  D_i D_j Y_1 = - g_ij Y_1
+ALL PASS
+--- ok: exit 0, pass line found (1 of 1); 12 s
+
+=== test_monotone.py
+scalar, Delta = 2  350 charges (E,J); violations of N(E+1,J+1)>=N(E,J), N(E+1,J)>=N(E,J), N(E,J+1)<=N(E,J): [0, 0, 0];  N(20,0) = 15672
+graviton           350 charges (E,J); violations of N(E+1,J+1)>=N(E,J), N(E+1,J)>=N(E,J), N(E,J+1)<=N(E,J): [0, 0, 0];  N(20,0) = 102942
+PASS
+--- ok: exit 0, pass line found (1 of 1); 0 s
+
+=== test_AJ_numeric.py 1
+lambda = -Lambda A/4pi =  -0.5   largest J/bound: random 0.967718, after maximisation 0.99999978
+lambda = -Lambda A/4pi =   0.0   largest J/bound: random 0.964883, after maximisation 0.99999730
+lambda = -Lambda A/4pi =   0.3   largest J/bound: random 0.975815, after maximisation 0.99999425
+lambda = -Lambda A/4pi =   1.0   largest J/bound: random 0.961995, after maximisation 0.99998426
+lambda = -Lambda A/4pi =   3.0   largest J/bound: random 0.879541, after maximisation 0.99995591
+lambda = -Lambda A/4pi =  10.0   largest J/bound: random 0.836262, after maximisation 0.99995586
+lambda = -Lambda A/4pi =  60.0   largest J/bound: random 0.432906, after maximisation 0.99290652
+PASS
+--- ok: exit 0, pass line found (1 of 1); 7 s
+
+=== shells.py check
+     s = 0.0400: E = 0.247464 J = -0.031973 (particle: 0.247464 -0.031973)
+     s = 1.0000: E = 3.466268 J = 0.750488 (particle: 3.466268 0.750488)
+     s = 16.0000: E = 47.305927 J = -8.186581 (particle: 47.305927 -8.186581)
+ok   moved round spheres: E, J, area                                                                          8.9e-16
+ok   identity (1)                                                                                             3.4e-15
+ok   identity (2)                                                                                             7.1e-15
+ok   identity (3)                                                                                             7.5e-15
+ok   |c|^2 = 1 - P_z^2                                                                                        7.9e-14
+ok   8 pi G (E-J) = int theta_k dA                                                                            2.2e-16
+ok   Theorem E(i)(a): 16 random shells with chi_P >= 0, smallest 8 pi G (E-J)/(A + int P_z^2) = 1.4902        0.0e+00
+ok   Theorem E(i)(b): the same shells, smallest G E / (A/4 pi) = 1.0040; int div(kappa c) = 0; integrand >= 0 4.2e-15
+ok   Theorem E(i)(a): div *c, div *V, Dz, and integrand - 4/3 = <M, chi_P> against automatic differentiation  8.5e-15
+ok   Theorem E(i)(a): <M, chi_P> >= 0 on 7 random shells with chi_P >= 0; smallest 8 pi G (E-J)/A = 2.0122 (bound 1.3333) 0.0e+00
+ok   Theorem E(ii): integrand >= bound >= 0; 23 random shells with 0 <= chi_P <= k(s), smallest N = 2.0293    0.0e+00
+ok   Theorem E(iii): charges of light-cone sections; smallest ratio of the two inequalities = 1.2557          3.3e-14
+ok   Theorem E(iv): 14 convex surfaces in a slice; smallest N / sqrt(1+s) = 1.0048                            1.3e-15
+     small shells: (N-1)/s = 0.57798 0.55494 0.53874 0.46191 0.47401 0.48195;  <F> = 0.57952 0.55531 0.53883 0.46284 0.47427 0.48202
+ok   Theorem E(v): (N-1)/s - <F> at R = .025; ratios of errors when R is halved: 4.18 4.17 3.57 3.76          8.9e-05
+ok   Theorem E(v): two forms of F on 40 doubly periodic functions; smallest <F>/|w|^2 = 0.7500 (bound 1/4)    2.2e-15
+ALL CHECKS PASS
+--- ok: exit 0, pass line found (1 of 1); 30 s
+
+=== numbers.py
+--- Theorem A (ii) at large spin and the size of the gap
+PASS  (eps^2 - j^2)/eps = q(q+2j)/(q+j), increasing in j, with limit 2q for j -> oo at fixed q
+PASS  gap 2q - f(q) increases (d/dq = 2 - 8q/sqrt(1+16q^2) > 0) from 0 to 1/2; times pi/G this is the additive gap pi/(2G)
+PASS  the gap exceeds the core value f(q) exactly for q < 1/3 (2q - f = f only at q = 1/3)
+PASS  the additive gap pi/(2G) equals the core value pi f/G at q = sqrt(3)/4 = 0.433
+PASS  upper bound / core value at large spin, 2q/f(q), rounds to 5.2, 2.9, 1.3 at q = 0.1, 0.2, 1   [q = 1/10: 5.1926, q = 1/5: 2.8508, q = 1: 1.2808]
+--- Theorem B
+PASS  Lambda = -3 (AdS radius 1): lambda = 3s and the bound reads j <= g(s) = (s/2) sqrt((1+s)(1+3s))
+PASS  lambda = 0 (Lambda = 0): the bound is 8 pi G |J| <= A
+PASS  form of the trial-function bound: min over t > 0 of (P + tR)^2/t is 4PR at t = P/R (P = 1+lambda, R = 1+lambda/3)
+--- Theorem E (i)
+PASS  s >= 9/7 is A >= 36 pi/7 (A = 4 pi s)
+ALL PASS
+--- ok: exit 0, pass line found (1 of 1); 2 s
+
+=== review_checks/thmB_extremal.py
+r+ = 0.05  a = 0.050250002  8piJ / [A sqrt((1+lam)(1+lam/3))] = 1.0
+r+ = 0.3  a = 0.3544071  8piJ / [A sqrt((1+lam)(1+lam/3))] = 1.0
+r+ = 0.5  a = 0.76376262  8piJ / [A sqrt((1+lam)(1+lam/3))] = 1.0
+r+ = 0.56  a = 0.94165059  8piJ / [A sqrt((1+lam)(1+lam/3))] = 1.0
+--- ok: exit 0, pass line found (4 of 4); 0 s
+
+=== review_checks/thmE_matrix.py
+2(1+p)^3 min_V M(n,n) - M_text = Matrix([[0, 0], [0, 0]])
+U^T G U - M = Matrix([[0, 0], [0, 0]])
+minor 1 degree 3 value at 0: 1 roots in [0,1]: 0 denominator 49 min on grid 1.0
+minor 2 degree 6 value at 0: 17/1575 roots in [0,1]: 0 denominator 77175 min on grid 0.010793650793650795
+minor 3 degree 9 value at 0: 22/6125 roots in [0,1]: 0 denominator 1 min on grid 0.0035918367346938775
+minor 4 degree 12 value at 0: 38854/13505625 roots in [0,1]: 0 denominator 1 min on grid 0.0028768753760007406
+--- ok: exit 0, pass line found (6 of 6); 3 s
+
+=== review_checks/thmE_Mpos.py
+smallest eigenvalue of M over 200000 random (z, P_z in [-1,1], V): 0.0014003732455712269
+--- ok: exit 0, pass line found (1 of 1); 19 s
+
+=== review_checks/thmE_pointwise.py
+pointwise residuals (max over random points of random spacelike patches, both null normals):
+  main  2.02e-09
+  r3    1.73e-09
+  r4a   4.74e-15
+  r4b   1.86e-10
+  r5a   2.36e-11
+  r5b   1.18e-14
+  rc    7.60e-15
+orientation sigma constant along each patch: True
+{}
+--- ok: exit 0, pass line found (8 of 8); 240 s
+
+ALL STEPS OK
