@@ -1,0 +1,2 @@
+near-horizon linearisation identity exact at 12 random rational (sqrt z,x,s): True
+negative control (V_z shifted by 1/1000) detected: True

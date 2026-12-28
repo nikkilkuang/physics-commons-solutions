@@ -1,0 +1,4 @@
+  tracefree equation (R4') exact: True
+seed 1 all components agree exactly: True
+  tracefree equation (R4') exact: True
+seed 2 all components agree exactly: True

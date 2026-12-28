@@ -1,0 +1,1 @@
+(iii) holds identically in Q(w,x,n,c): True  0s

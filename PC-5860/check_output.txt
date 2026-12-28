@@ -1,0 +1,959 @@
+== environment
+Python 3.12.16 | numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0 | python-flint 0.9.0
+
+== running 67 jobs, 6 in parallel
+== exit status and time of each job (in the order of the list)
+lame_exact                 exit=0 11s
+check_lame                 exit=0 4s
+check_typeD                exit=0 3s
+check_kerr_form            exit=0 1s
+check_kerr_form_points     exit=0 2s
+prove_conformal            exit=0 1s
+check_conformal_system     exit=0 2s
+prove_master_i             exit=0 7s
+prove_master_ii            exit=0 7s
+prove_master_iii           exit=0 1s
+check_master               exit=0 12s
+axis_equator               exit=0 2s
+sources_z23                exit=0 9s
+sources_z32                exit=0 14s
+sources_z05                exit=0 10s
+sources_z29                exit=0 24s
+matching_z23               exit=0 28s
+matching_z32               exit=0 115s
+check_master_numeric       exit=0 3s
+master_bounds_z23          exit=0 3s
+master_bounds_z32          exit=0 5s
+check_counting             exit=0 0s
+series_z23                 exit=0 94s
+series_z32                 exit=0 285s
+metric_z23                 exit=0 4s
+metric_z32                 exit=0 5s
+horizon_z23                exit=0 2s
+horizon_z32                exit=0 2s
+kerr_deformation_z23       exit=0 6s
+kerr_deformation_z32       exit=0 7s
+nonsymmetric_z23_N         exit=0 8s
+nonsymmetric_z32_N         exit=0 17s
+nonsymmetric_z23_K         exit=0 8s
+nonsymmetric_z32_K         exit=0 17s
+invariants_z23_N           exit=0 3s
+invariants_z32_N           exit=0 4s
+invariants_z23_K           exit=0 9s
+invariants_z32_K           exit=0 9s
+digits_z23                 exit=0 2s
+digits_z32                 exit=0 10s
+certify_z23                exit=0 7s
+certify_z32_root           exit=0 23s
+certify_z32_enum           exit=0 4s
+certify_z23_gegenbauer     exit=0 2s
+certify_z32_gegenbauer     exit=0 2s
+certify_control            exit=0 4s
+arithmetic_z23_step3       exit=0 0s
+arithmetic_z23_step1       exit=0 2s
+arithmetic_z32_step2       exit=0 1s
+arithmetic_z32_step1       exit=0 1s
+small_k_z23_step3          exit=0 1s
+small_k_z23_step1          exit=0 0s
+small_k_z32_step2          exit=0 1s
+small_k_z32_step1          exit=0 1s
+prove_gnc_ricci            exit=0 1s
+check_gnc_ricci            exit=0 9s
+prove_gnc_linear           exit=0 41s
+check_gnc_linear           exit=0 1s
+prove_gnc_modes            exit=0 3s
+check_structure            exit=0 2s
+difference_1               exit=0 22s
+difference_2               exit=0 22s
+difference_3               exit=0 20s
+check_trace_mode           exit=0 1s
+compact                    exit=0 18s
+prove_algspecial_closed    exit=0 28s
+prove_algspecial_data      exit=0 44s
+total wall time 307s
+
+== compare_outputs.py: new outputs against the run's stored outputs in data/
+69 outputs: 69 same, 0 rounding, 0 DIFFERENT, 0 no stored output
+lines with an unexpected False: 0
+
+== outputs
+
+---- arithmetic_z23_step1.txt
+alpha = 1.5102964328850629294378986440340009698354725058733  kappa = -2.43191034034443365880692165805
+partial quotients certified from the digits: 1953  first: [1, 1, 1, 23, 1, 3, 1, 1, 4, 2, 3, 7, 3, 4, 9, 1, 46, 6, 4, 1, 13, 1, 2, 2, 2]  largest: 1836 at index 1688
+largest convergent denominator: 10^989
+step 1: (H2) min over all k,m in range of k*|k step-alpha m| = 8.2199e-04 at k~10^853 
+(H1) near-coincidences tested: 9800 ; min of k*|k step-gamma_l| (large-l formula) = 2.1841e-04 at p~10^464 
+
+---- arithmetic_z23_step3.txt
+alpha = 1.5102964328850629294378986440340009698354725058733  kappa = -2.43191034034443365880692165805
+partial quotients certified from the digits: 1953  first: [1, 1, 1, 23, 1, 3, 1, 1, 4, 2, 3, 7, 3, 4, 9, 1, 46, 6, 4, 1, 13, 1, 2, 2, 2]  largest: 1836 at index 1688
+largest convergent denominator: 10^989
+step 3: (H2) min over all k,m in range of k*|k step-alpha m| = 2.4365e-03 at k~10^468 
+(H1) near-coincidences tested: 3319 ; min of k*|k step-gamma_l| (large-l formula) = 7.2805e-05 at p~10^464 
+
+---- arithmetic_z32_step1.txt
+alpha = 0.65441209861148142059670473864576274950764091719710  kappa = 2.84747162728712592733108265693
+partial quotients certified from the digits: 1895  first: [0, 1, 1, 1, 8, 2, 2, 161, 1, 1, 16, 2, 1, 6, 2, 1, 2, 1, 31, 1, 2, 1, 1, 1, 3]  largest: 32111 at index 684
+largest convergent denominator: 10^988
+step 1: (H2) min over all k,m in range of k*|k step-alpha m| = 2.0379e-05 at k~10^356 
+(H1) near-coincidences tested: 10310 ; min of k*|k step-gamma_l| (large-l formula) = 1.4680e-04 at p~10^529 
+
+---- arithmetic_z32_step2.txt
+alpha = 0.65441209861148142059670473864576274950764091719710  kappa = 2.84747162728712592733108265693
+partial quotients certified from the digits: 1895  first: [0, 1, 1, 1, 8, 2, 2, 161, 1, 1, 16, 2, 1, 6, 2, 1, 2, 1, 31, 1, 2, 1, 1, 1, 3]  largest: 32111 at index 684
+largest convergent denominator: 10^988
+step 2: (H2) min over all k,m in range of k*|k step-alpha m| = 4.0759e-05 at k~10^356 
+(H1) near-coincidences tested: 5332 ; min of k*|k step-gamma_l| (large-l formula) = 7.3399e-05 at p~10^529 
+
+---- axis_equator.txt
+(A) Re y2 = a0*( -(n + 2)/4 ) + b0*( -(n + 1)*(n + 2)/8 ) + h2*( 0 )
+    Im y2 = a0*( tau1 ) + b0*( tau1/2 ) + h2*( 1 )
+    det d(Re y2,Im y2)/d(b0,h2) = -(n + 1)*(n + 2)/8
+    gauge data -> y2 = 0 0
+(E) Im y(0) = Theta0*bp/(n**2 - n) + Theta0*cp/(2*n**2 - 2*n) + h
+    Re y'(0) coefficients: bp: (4*Ppp*n + 3*Theta0**2*n + Theta0**2 - 3*betapp*n - 2*betapp - mu*n + 2*n**3 + 2*n**2 - 6*n)/(2*n**2*(n - 1))  cp: (2*Ppp*n + 2*Theta0**2*n + Theta0**2 - 2*betapp*n - 2*betapp - 2*mu*n + 4*n**2 - 6*n)/(4*n**2*(n - 1))  h: -Theta0*(Theta0**2 - 2*betapp)/(4*n*(n - 1))
+    kernel (cross product): [-(-mu + 2*n - 2)/(2*n*(n - 1)), (-mu + n**2 + n - 2)/(n*(n - 1)), -Theta0/(2*n*(n - 1))]
+    gauge odd data       : [-mu + 2*n - 2, -2*(-mu + n**2 + n - 2), Theta0]
+    (Im y(0),Re y'(0)) on gauge data = [0, 0]
+    minor (b',h) of the 2x3 matrix = (-mu + n**2 + n - 2)/(n*(n - 1))
+(E-) a-[(n-Theta0^2)psi1+(n-eta)kappa1+Theta0 h']/(2n(n+2)) = 0
+     Re y(0)-psi1 = 0 ;  Im y'(0)-(h'-Theta0(kappa1+3psi1)/2) = 0
+     gauge even data (2n,0,n Theta0): a = 1  Re y(0) = 0  Im y'(0) = 0
+
+---- certify_control.txt
+power series  stored digits     accepted: True
+power series  shifted by 1e-60  rejected: True
+Gegenbauer    stored digits     accepted: True
+Gegenbauer    shifted by 1e-60  rejected: True
+
+---- certify_z23.txt
+resonance (l0,n0)=(2,3), 2000 digits
+   z=zt-10^-1985: residual 4.56e-2026, gamma_2-n0 = 6.5185e-1985
+   z=zt+10^-1985: residual 3.36e-2026, gamma_2-n0 = -6.5185e-1985
+(1) proved: gamma_2(z)=3 for some z with |z-zt|<=10^-1985
+   gamma_2..gamma_400 enclosed, largest radius 1.3e-12; w=0.1046; N1=603; C=7.646 for kh>=399.6
+   n<=N1: n*dist(n,{gamma_l})>=0.4297 (n=38); k*dist(k n0,{gamma_l})>=0.2432 (k=61)
+   23226 lattice points enumerated
+(2) proved for this z: for all integers 1<=n<=10^980
+    n*dist(n,{gamma_l:l>=2}) >= 2.184e-04  (n!=3; attained near n~10^464)
+    n*dist(n,alpha*{1,2,..}) >= 8.219e-04  (attained near n~10^853)
+    and for all k with k*n0<=10^980:
+    k*dist(k*n0,{gamma_l})   >= 7.280e-05  (k>=2; attained near k~10^463)
+    k*dist(k*n0,alpha*{1,2,..}) >= 2.436e-03  (attained near k~10^468)
+time 7s
+
+---- certify_z23_gegenbauer.txt
+resonance (l0,n0)=(2,3), 120 digits
+   (Galerkin) z=zt-10^-105: residual 3.39e-125, gamma_2-n0 = 6.5185e-105
+   (Galerkin) z=zt+10^-105: residual 7.27e-126, gamma_2-n0 = -6.5185e-105
+(1) proved: gamma_2(z)=3 for some z with |z-zt|<=10^-105
+time 1s
+
+---- certify_z32_enum.txt
+resonance (l0,n0)=(3,2), 2000 digits
+   gamma_2..gamma_400 enclosed, largest radius 2.0e-12; w=0.5068; N1=260; C=38.74 for kh>=398.1
+   n<=N1: n*dist(n,{gamma_l})>=0.07767 (n=11); k*dist(k n0,{gamma_l})>=0.1181 (k=31)
+   31909 lattice points enumerated
+(2) proved for this z: for all integers 1<=n<=10^980
+    n*dist(n,{gamma_l:l>=2}) >= 1.467e-04  (n!=2; attained near n~10^529)
+    n*dist(n,alpha*{1,2,..}) >= 2.037e-05  (attained near n~10^356)
+    and for all k with k*n0<=10^980:
+    k*dist(k*n0,{gamma_l})   >= 7.339e-05  (k>=2; attained near k~10^529)
+    k*dist(k*n0,alpha*{1,2,..}) >= 4.075e-05  (attained near k~10^356)
+time 4s
+
+---- certify_z32_gegenbauer.txt
+resonance (l0,n0)=(3,2), 120 digits
+   (Galerkin) z=zt-10^-105: residual 7.83e-125, gamma_3-n0 = 8.9961e-106
+   (Galerkin) z=zt+10^-105: residual 4.13e-125, gamma_3-n0 = -8.9961e-106
+(1) proved: gamma_3(z)=2 for some z with |z-zt|<=10^-105
+time 2s
+
+---- certify_z32_root.txt
+resonance (l0,n0)=(3,2), 2000 digits
+   z=zt-10^-1985: residual 5.73e-2020, gamma_3-n0 = 8.9961e-1986
+   z=zt+10^-1985: residual 5.72e-2020, gamma_3-n0 = -8.9961e-1986
+(1) proved: gamma_3(z)=2 for some z with |z-zt|<=10^-1985
+time 22s
+
+---- check_conformal_system.txt
+dbar C modulo (S1)-(S4): 0
+seed 1 residuals (tr_K, phiphi, twist, trace_conf, Re C, Im C): [0, 0, 0, 0, 0, 0]
+seed 2 residuals (tr_K, phiphi, twist, trace_conf, Re C, Im C): [0, 0, 0, 0, 0, 0]
+
+---- check_counting.txt
+counting lemma: 348 bad sets, all trees of weight <= 110: bound holds: True; near-equality (gap<1/2) cases: 861
+negative control (no separation, Q=8): bound violated: True
+
+---- check_gnc_linear.txt
+near-horizon linearisation identity exact at 12 random rational (sqrt z,x,s): True
+negative control (V_z shifted by 1/1000) detected: True
+
+---- check_gnc_ricci.txt
+  tracefree equation (R4') exact: True
+seed 1 all components agree exactly: True
+  tracefree equation (R4') exact: True
+seed 2 all components agree exactly: True
+
+---- check_kerr_form.txt
+(b) on R=1: same g(K,.) True ; same dK_flat True ; same induced metric True
+(c) det(v,phi block)=-j^2 Delta p0: True
+(d) scaling limit is g_NH: True
+(e) a1=-2eta/3: True ; b1: True ; c1: True ; A1=k0: True ; h1: True
+0s
+
+---- check_kerr_form_points.txt
+(a) sqrt(z)=4/5 R=3/2: Ric=lam g: True
+(a) sqrt(z)=13/10 R=1: Ric=lam g: True
+(a) sqrt(z)=3/2 R=2/3: Ric=lam g: True
+1s
+
+---- check_lame.txt
+(i) identity (1.5): True
+(ii) z=0.5 alpha=3.8070372259006950663 kappa_*=-9.833190738657855342 |mean-closed form|=1.3e-40   (iv) |Q-(7.1)|<=4.0e-36   (iii) l=5,15,30,45: -1.7669 -1.7023 -1.6957 -1.6944
+(ii) z=0.69682757 alpha=1.5102964328850629295 kappa_*=-2.4319103403444336591 |mean-closed form|=3.7e-40   (iv) |Q-(7.1)|<=1.5e-36   (iii) l=5,15,30,45: -0.4282 -0.4134 -0.4119 -0.4116
+(ii) z=1.3 alpha=0.79496918327385887213 kappa_*=1.4458718007371973427 |mean-closed form|=6.2e-41   (iv) |Q-(7.1)|<=2.4e-38   (iii) l=5,15,30,45: 0.1976 0.1937 0.1933 0.1932
+(ii) z=1.6421036 alpha=0.65441209861148142059 kappa_*=2.8474716272871259274 |mean-closed form|=2.4e-41   (iv) |Q-(7.1)|<=3.0e-37   (iii) l=5,15,30,45: 0.2644 0.2645 0.2645 0.2645
+(ii) z=2.6 alpha=0.39405328575242498002 kappa_*=7.913916420028495944 |mean-closed form|=2.4e-41   (iv) |Q-(7.1)|<=3.7e-38   (iii) l=5,15,30,45: -1.8888 -1.9603 -1.9676 -1.9690
+
+---- check_master.txt
+(i) dR(l,m,l,m) closed form exact at 3 random points: True
+(ii) (H_z - E n(n+1)) y = 0 modulo constraints, 4 random points: True
+(iii) constraints propagate, 4 random points: True
+
+---- check_master_numeric.txt
+z=0.696828 n=  6.0  rel. error of y vs multiple of Y_n: 3.3e-06 ; equator map: 2.8e-06
+z=0.696828 n= 31.7  rel. error of y vs multiple of Y_n: 2.3e-06 ; equator map: 2.2e-06
+z=1.642104 n=  4.0  rel. error of y vs multiple of Y_n: 2.6e-06 ; equator map: 2.2e-06
+z=1.642104 n= 57.3  rel. error of y vs multiple of Y_n: 2.5e-06 ; equator map: 2.5e-06
+z=2.600000 n=  9.1  rel. error of y vs multiple of Y_n: 2.3e-06 ; equator map: 2.0e-06
+
+---- check_structure.txt
+(1) tf nabla_(a nabla^e N_b)e = Delta N/2 - K N True
+    Gauss curvature at the origin = K True
+(2) conformal divergence (exact at a rational point) True
+(3) matrix identity (20 random rational cases) True
+(4) (R1) <=> delta(delta-1)S=-1/2|B^|^2 S True
+    S^2 d_a H = delta d_a S^2 - H d_a S^2 True
+(5) Delta f - h.grad f = (1/B)(p0 f_x)_x True
+
+---- check_trace_mode.txt
+tr mu_1 (Kerr, v=const) = 4/((w**2 + 1)*(w**2*x**2 + 1))
+(a) c* = 12/((w**2 + 1)*(w**2 + 3))  equals 12/((1+z)(3+z)): True
+(b) trace shift under change of cut exact: True
+(c) NH: tr mu_1 = 0 ; shift: True
+
+---- check_typeD.txt
+sqrt(z)=4/5: Kerr-(A)dS Ric=lam g True, type D & Psi2 True ; near-horizon Ric=lam g True, type D & Psi2 True
+sqrt(z)=13/10: Kerr-(A)dS Ric=lam g True, type D & Psi2 True ; near-horizon Ric=lam g True, type D & Psi2 True
+sqrt(z)=3/2: Kerr-(A)dS Ric=lam g True, type D & Psi2 True ; near-horizon Ric=lam g True, type D & Psi2 True
+
+---- compact.txt
+1. identity for an arbitrary metric, 1-form and function: True
+   control, factor 1 instead of 1/2 (must be False): False
+2. data (0.1): Ric = h h/2 - sym D h + Lambda gamma: True
+   Z = B h + dB is Killing: True ; Z = -k0 d/dphi: True ; Z = 0 at the poles, where B is maximal: True
+   not static, d h != 0: True
+3. (x,phi) -> (-x,phi+pi) preserves the near-horizon metric and Kerr-(A)dS: True
+4. any metric in GNC, any xi, X tangent to H: g([K,xi],X) + X(eta) + h(X) eta = (L_xi g)(K,X) on H: True
+   H is totally geodesic: True ; second derivative of f K minus f times that of K is the K-multiple in (12.26): True
+   example: C = v^2/2 d_v - (v r + 1/E) d_r - (k0 v/E) d_phi is a Killing field of (1.1): True ; eta = -B/E: True ; d eta + eta h = -b (d_phi)^flat with b = -k0/E: True
+5. (11.1), any metric in GNC, any new cut v = f(x,phi): N' is the null normal of the cut with g(N',K) = 1: True ; dot mu' = dot mu - 2 D df + h df + df h: True
+6. any metric in GNC, any xi: (L_xi g)_ab = eta dot mu_ab + (L_beta gamma)_ab on H: True
+   (1.1): GNC radius B r, so F = g(K,K)/(B r)^2; on the axis x = 1 F = -E/(1+z): True
+   third Killing field for arbitrary B(x), gamma(x) and constants k0, E: E /= 0: True ; E = 0, d_r + k0 v d_phi: True
+
+---- difference_1.txt
+component 00, relative order r^0: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 0), (1, 1): (0, 0, 0), (2, 0): (1, 1, 0), (2, 1): (0, 0, 0)}  as claimed: True
+component 00, relative order r^1: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 1), (1, 1): (0, 0, 1), (2, 0): (1, 2, 1), (2, 1): (0, 1, 1), (2, 2): (-1, 0, 1)}  as claimed: True
+component 01, relative order r^0: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 0), (1, 1): (0, 0, 0), (2, 0): (1, 1, 0), (2, 1): (0, 0, 0)}  as claimed: True
+component 01, relative order r^1: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 2, 1), (1, 1): (0, 1, 1), (1, 2): (-1, 0, 1), (2, 0): (1, 2, 1), (2, 1): (0, 1, 1), (2, 2): (-1, 0, 1)}  as claimed: True
+structure lemma (8.9), linearised, for all modes e^{i m phi}: True
+
+---- difference_2.txt
+component 00, relative order r^0: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 0), (1, 1): (0, 0, 0), (2, 0): (1, 1, 0), (2, 1): (0, 0, 0)}  as claimed: True
+component 00, relative order r^1: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 1), (1, 1): (0, 0, 1), (2, 0): (1, 2, 1), (2, 1): (0, 1, 1), (2, 2): (-1, 0, 1)}  as claimed: True
+component 01, relative order r^0: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 0), (1, 1): (0, 0, 0), (2, 0): (1, 1, 0), (2, 1): (0, 0, 0)}  as claimed: True
+component 01, relative order r^1: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 2, 1), (1, 1): (0, 1, 1), (1, 2): (-1, 0, 1), (2, 0): (1, 2, 1), (2, 1): (0, 1, 1), (2, 2): (-1, 0, 1)}  as claimed: True
+structure lemma (8.9), linearised, for all modes e^{i m phi}: True
+
+---- difference_3.txt
+component 00, relative order r^0: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 0), (1, 1): (0, 0, 0), (2, 0): (1, 1, 0), (2, 1): (0, 0, 0)}  as claimed: True
+component 00, relative order r^1: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 1), (1, 1): (0, 0, 1), (2, 0): (1, 2, 1), (2, 1): (0, 1, 1), (2, 2): (-1, 0, 1)}  as claimed: True
+component 01, relative order r^0: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 0), (1, 1): (0, 0, 0), (2, 0): (1, 1, 0), (2, 1): (0, 0, 0)}  as claimed: True
+component 01, relative order r^1: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 2, 1), (1, 1): (0, 1, 1), (1, 2): (-1, 0, 1), (2, 0): (1, 2, 1), (2, 1): (0, 1, 1), (2, 2): (-1, 0, 1)}  as claimed: True
+structure lemma (8.9), linearised, for all modes e^{i m phi}: True
+
+---- digits_z23.txt
+2 3 0.69682756988831176282173226835798163666518929240062204790913158651681 ... digits 2000 1.2s
+
+---- digits_z32.txt
+3 2 1.64210356614916428717628837517181507077504299934450792170251775262176 ... digits 2000 10.6s
+
+---- horizon_z23.txt
+z_{2,3} x=0.0 r= -0.4 K=0: 2.3e-51 K=1: 2.4e+00 K=2: 6.9e-01 K=4: 2.5e-02 K=8: 6.5e-06  g_rr=-1.3120
+z_{2,3} x=0.0 r= -0.2 K=0: 2.2e-51 K=1: 8.6e-02 K=2: 3.8e-03 K=4: 2.2e-06 K=8: 1.5e-13  g_rr=-0.8077
+z_{2,3} x=0.0 r=    0 K=0: 2.2e-51 K=1: 2.2e-51 K=2: 2.2e-51 K=4: 2.3e-51 K=8: 3.5e-51  g_rr=0.0000
+z_{2,3} x=0.0 r=  0.2 K=0: 2.2e-51 K=1: 7.4e-02 K=2: 3.4e-03 K=4: 2.0e-06 K=8: 1.3e-13  g_rr=0.8573
+z_{2,3} x=0.0 r=  0.4 K=0: 2.3e-51 K=1: 7.6e-01 K=2: 2.9e-01 K=4: 1.1e-02 K=8: 3.2e-06  g_rr=2.1171
+z_{2,3} x=0.37 r= -0.4 K=0: 9.7e-52 K=1: 1.5e+00 K=2: 3.4e-01 K=4: 3.3e-03 K=8: 1.8e-07  g_rr=-1.1258
+z_{2,3} x=0.37 r= -0.2 K=0: 9.6e-52 K=1: 6.0e-02 K=2: 2.0e-03 K=4: 3.3e-07 K=8: 4.2e-15  g_rr=-0.6498
+z_{2,3} x=0.37 r=    0 K=0: 9.6e-52 K=1: 1.3e-51 K=2: 1.8e-51 K=4: 2.4e-51 K=8: 3.9e-51  g_rr=0.0000
+z_{2,3} x=0.37 r=  0.2 K=0: 9.6e-52 K=1: 5.3e-02 K=2: 1.8e-03 K=4: 3.1e-07 K=8: 3.9e-15  g_rr=0.6762
+z_{2,3} x=0.37 r=  0.4 K=0: 9.7e-52 K=1: 5.9e-01 K=2: 1.8e-01 K=4: 2.0e-03 K=8: 1.0e-07  g_rr=1.5483
+
+---- horizon_z32.txt
+z_{3,2} x=0.0 r= -0.4 K=0: 1.9e-51 K=1: 2.1e+00 K=2: 2.7e+00 K=4: 1.6e-01 K=8: 9.3e-05  g_rr=-0.7254
+z_{3,2} x=0.0 r= -0.2 K=0: 1.8e-51 K=1: 1.8e-01 K=2: 5.6e-02 K=4: 2.7e-04 K=8: 2.0e-10  g_rr=-0.7697
+z_{3,2} x=0.0 r=    0 K=0: 1.8e-51 K=1: 9.3e-16 K=2: 9.3e-16 K=4: 9.3e-16 K=8: 9.3e-16  g_rr=-0.7750
+z_{3,2} x=0.0 r=  0.2 K=0: 1.8e-51 K=1: 1.8e-01 K=2: 5.6e-02 K=4: 2.7e-04 K=8: 2.0e-10  g_rr=-0.7697
+z_{3,2} x=0.0 r=  0.4 K=0: 1.9e-51 K=1: 2.1e+00 K=2: 2.7e+00 K=4: 1.6e-01 K=8: 9.3e-05  g_rr=-0.7254
+z_{3,2} x=0.37 r= -0.4 K=0: 8.9e-52 K=1: 1.3e+00 K=2: 4.5e-01 K=4: 1.5e-02 K=8: 1.4e-05  g_rr=-0.5095
+z_{3,2} x=0.37 r= -0.2 K=0: 7.3e-52 K=1: 2.4e-01 K=2: 2.0e-02 K=4: 6.4e-05 K=8: 2.0e-10  g_rr=-0.5917
+z_{3,2} x=0.37 r=    0 K=0: 7.3e-52 K=1: 1.3e-16 K=2: 1.3e-16 K=4: 1.3e-16 K=8: 1.3e-16  g_rr=-0.6206
+z_{3,2} x=0.37 r=  0.2 K=0: 7.3e-52 K=1: 2.4e-01 K=2: 2.0e-02 K=4: 6.4e-05 K=8: 2.0e-10  g_rr=-0.5917
+z_{3,2} x=0.37 r=  0.4 K=0: 1.0e-51 K=1: 1.3e+00 K=2: 4.5e-01 K=4: 1.5e-02 K=8: 1.4e-05  g_rr=-0.5095
+
+---- invariants_z23_K.txt
+Kerr coefficient of order n0 recovered: max|a-a_Kerr| = 2.4e-18
+z_{2,3} case K b(1)=0.4 b(-1)=-0.2
+  x= -0.6 r=0.0400  ratio1 0.912721+0.053513i  ratio2 1.001386-0.000656i  wedge 1.004915-0.030258i
+  x= -0.6 r=0.0200  ratio1 0.953563+0.029211i  ratio2 1.000348-0.000169i  wedge 1.002451-0.015359i
+  x= -0.6 r=0.0100  ratio1 0.976050+0.015286i  ratio2 1.000087-0.000043i  wedge 1.001220-0.007736i
+  x= 0.15 r=0.0400  ratio1 0.890006-0.015747i  ratio2 1.001630+0.000235i  wedge 1.004985+0.005084i
+  x= 0.15 r=0.0200  ratio1 0.940659-0.008813i  ratio2 1.000418+0.000056i  wedge 1.002458+0.002572i
+  x= 0.15 r=0.0100  ratio1 0.969147-0.004661i  ratio2 1.000106+0.000014i  wedge 1.001221+0.001294i
+  x=  0.7 r=0.0400  ratio1 0.919336-0.058820i  ratio2 1.001230+0.000703i  wedge 1.004974+0.044043i
+  x=  0.7 r=0.0200  ratio1 0.957374-0.031951i  ratio2 1.000316+0.000183i  wedge 1.002460+0.022312i
+  x=  0.7 r=0.0100  ratio1 0.978082-0.016674i  ratio2 1.000080+0.000047i  wedge 1.001221+0.011235i
+(8s)
+
+---- invariants_z23_N.txt
+z_{2,3} case N b(1)=1 b(-1)=0.3
+  x= -0.6 r=0.0400  ratio1 0.999986-0.000125i  ratio2 1.000013-0.000016i  wedge 0.999966-0.000004i
+  x= -0.6 r=0.0200  ratio1 0.999998-0.000015i  ratio2 1.000002-0.000002i  wedge 0.999996-0.000001i
+  x= -0.6 r=0.0100  ratio1 0.999999-0.000001i  ratio2 1.000000-0.000000i  wedge 1.000000-0.000001i
+  x= 0.15 r=0.0400  ratio1 0.999799+0.000321i  ratio2 0.999947+0.000052i  wedge 1.000048+0.000029i
+  x= 0.15 r=0.0200  ratio1 0.999975+0.000040i  ratio2 0.999993+0.000006i  wedge 1.000006+0.000004i
+  x= 0.15 r=0.0100  ratio1 0.999997+0.000004i  ratio2 0.999999+0.000001i  wedge 1.000001+0.000001i
+  x=  0.7 r=0.0400  ratio1 0.999691-0.000023i  ratio2 0.999940-0.000007i  wedge 1.000038+0.000080i
+  x=  0.7 r=0.0200  ratio1 0.999961-0.000003i  ratio2 0.999992-0.000001i  wedge 1.000005+0.000010i
+  x=  0.7 r=0.0100  ratio1 0.999996+0.000003i  ratio2 0.999999-0.000000i  wedge 1.000000-0.000000i
+(2s)
+
+---- invariants_z32_K.txt
+Kerr coefficient of order n0 recovered: max|a-a_Kerr| = 6.9e-14
+z_{3,2} case K b(1)=0.4 b(-1)=-0.2
+  x= -0.6 r=0.0400  ratio1 0.893293+0.066601i  ratio2 1.000199-0.000116i  wedge 0.997118+0.002795i
+  x= -0.6 r=0.0200  ratio1 0.945462+0.035886i  ratio2 1.000047-0.000027i  wedge 0.998609+0.001443i
+  x= -0.6 r=0.0100  ratio1 0.972447+0.018624i  ratio2 1.000011-0.000007i  wedge 0.999316+0.000734i
+  x= 0.15 r=0.0400  ratio1 0.847403-0.024513i  ratio2 0.999646+0.000045i  wedge 0.996600-0.101637i
+  x= 0.15 r=0.0200  ratio1 0.920673-0.013485i  ratio2 0.999912+0.000010i  wedge 0.998481-0.050581i
+  x= 0.15 r=0.0100  ratio1 0.959547-0.007071i  ratio2 0.999978+0.000002i  wedge 0.999283-0.025233i
+  x=  0.7 r=0.0400  ratio1 0.897792-0.070828i  ratio2 0.998906-0.000321i  wedge 0.997650+0.013759i
+  x=  0.7 r=0.0200  ratio1 0.949505-0.037591i  ratio2 0.999727-0.000082i  wedge 0.998736+0.006704i
+  x=  0.7 r=0.0100  ratio1 0.974937-0.019340i  ratio2 0.999932-0.000021i  wedge 0.999348+0.003309i
+(9s)
+
+---- invariants_z32_N.txt
+z_{3,2} case N b(1)=1 b(-1)=0.3
+  x= -0.6 r=0.0400  ratio1 1.002200-0.015482i  ratio2 1.000445-0.002356i  wedge 0.999862-0.001569i
+  x= -0.6 r=0.0200  ratio1 1.000574-0.003864i  ratio2 1.000112-0.000589i  wedge 0.999966-0.000388i
+  x= -0.6 r=0.0100  ratio1 1.000145-0.000966i  ratio2 1.000028-0.000147i  wedge 0.999992-0.000097i
+  x= 0.15 r=0.0400  ratio1 1.014492+0.005159i  ratio2 1.003046+0.001508i  wedge 0.997538+0.004115i
+  x= 0.15 r=0.0200  ratio1 1.003603+0.001275i  ratio2 1.000760+0.000376i  wedge 0.999385+0.001030i
+  x= 0.15 r=0.0100  ratio1 1.000902+0.000316i  ratio2 1.000190+0.000094i  wedge 0.999845+0.000259i
+  x=  0.7 r=0.0400  ratio1 0.990714+0.008029i  ratio2 0.997893+0.000935i  wedge 1.001580+0.001831i
+  x=  0.7 r=0.0200  ratio1 0.997677+0.002022i  ratio2 0.999473+0.000235i  wedge 1.000399+0.000456i
+  x=  0.7 r=0.0100  ratio1 0.999419+0.000507i  ratio2 0.999868+0.000059i  wedge 1.000100+0.000114i
+(4s)
+
+---- kerr_deformation_z23.txt
+z_{2,3} eps=0: seed residual at n=1 1.2e-19 ; Fredholm border at k=n0: 1.0e-20  (3s)
+   max_x|a_k-a_k^Kerr| k=1..16: 8e-78 3e-22 1e-21 6e-20 7e-19 3e-17 2e-17 2e-16 4e-15 2e-15 3e-14 3e-13 2e-13 2e-12 1e-11 7e-12
+   m^(1/k): 2.634 1.575 1.383 1.274 1.196 1.148 1.129 1.133 1.144 1.154 1.160 1.168 1.179 1.187 1.194 1.199
+   T=r=0.05 x=0.0 4D residual K=1: 2.5e-02 K=2: 8.3e-04 K=4: 1.9e-05 K=8: 1.6e-10 K=16: 2.1e-20
+   T=r=0.05 x=0.6 4D residual K=1: 1.3e-02 K=2: 9.9e-05 K=4: 1.3e-05 K=8: 1.2e-10 K=16: 1.1e-20
+   T=r=0.15 x=0.0 4D residual K=1: 1.7e-01 K=2: 1.7e-02 K=4: 4.0e-03 K=8: 2.9e-06 K=16: 2.9e-12
+   T=r=0.15 x=0.6 4D residual K=1: 1.0e-01 K=2: 1.9e-03 K=4: 2.8e-03 K=8: 1.6e-06 K=16: 1.6e-12
+   T=r=-0.05 x=0.0 4D residual K=1: 3.2e-02 K=2: 1.1e-03 K=4: 2.3e-05 K=8: 1.7e-10 K=16: 7.8e-20
+   T=r=-0.05 x=0.6 4D residual K=1: 1.5e-02 K=2: 1.5e-04 K=4: 1.6e-05 K=8: 1.9e-10 K=16: 1.1e-19
+z_{2,3} eps=0.300: seed residual at n=1 1.2e-19 ; Fredholm border at k=n0: 1.0e-20  (6s)
+   max_x|a_k-a_k^Kerr| k=1..16: 8e-78 3e-22 6e-01 1e-01 3e-02 9e-02 3e-02 8e-03 2e-02 1e-02 2e-03 4e-03 4e-03 7e-04 9e-04 1e-03
+   m^(1/k): 2.634 1.575 1.583 1.295 1.152 1.036 1.097 1.119 1.115 1.129 1.131 1.138 1.147 1.155 1.161 1.165
+   T=r=0.05 x=0.0 4D residual K=1: 2.5e-02 K=2: 8.3e-04 K=4: 2.2e-05 K=8: 2.8e-10 K=16: 9.3e-20
+   T=r=0.05 x=0.6 4D residual K=1: 1.3e-02 K=2: 9.9e-05 K=4: 1.4e-05 K=8: 4.7e-11 K=16: 2.7e-20
+   T=r=0.15 x=0.0 4D residual K=1: 1.7e-01 K=2: 1.7e-02 K=4: 4.7e-03 K=8: 5.3e-06 K=16: 8.8e-12
+   T=r=0.15 x=0.6 4D residual K=1: 1.0e-01 K=2: 1.9e-03 K=4: 3.0e-03 K=8: 1.2e-06 K=16: 3.0e-12
+   T=r=-0.05 x=0.0 4D residual K=1: 3.2e-02 K=2: 1.1e-03 K=4: 2.6e-05 K=8: 2.8e-10 K=16: 1.9e-19
+   T=r=-0.05 x=0.6 4D residual K=1: 1.5e-02 K=2: 1.5e-04 K=4: 1.6e-05 K=8: 3.5e-11 K=16: 1.5e-19
+
+---- kerr_deformation_z32.txt
+z_{3,2} eps=0: seed residual at n=1 6.2e-14 ; Fredholm border at k=n0: 8.7e-15  (4s)
+   max_x|a_k-a_k^Kerr| k=1..16: 4e-78 7e-16 2e-14 1e-13 9e-13 3e-12 3e-11 4e-11 7e-10 2e-10 3e-08 1e-08 3e-08 2e-08 6e-08 7e-08
+   m^(1/k): 3.018 1.117 0.859 0.799 0.815 0.830 0.835 0.838 0.847 0.852 0.855 0.856 0.856 0.855 0.853 0.850
+   T=r=0.05 x=0.0 4D residual K=1: 8.2e-03 K=2: 8.5e-04 K=4: 1.6e-06 K=8: 6.6e-12 K=16: 4.0e-14
+   T=r=0.05 x=0.6 4D residual K=1: 5.0e-03 K=2: 5.7e-04 K=4: 2.3e-06 K=8: 3.6e-12 K=16: 1.1e-14
+   T=r=0.15 x=0.0 4D residual K=1: 5.6e-02 K=2: 1.7e-02 K=4: 2.9e-04 K=8: 1.0e-07 K=16: 1.0e-13
+   T=r=0.15 x=0.6 4D residual K=1: 4.1e-02 K=2: 1.3e-02 K=4: 4.8e-04 K=8: 6.0e-08 K=16: 6.6e-15
+   T=r=-0.05 x=0.0 4D residual K=1: 1.1e-02 K=2: 1.2e-03 K=4: 2.1e-06 K=8: 8.8e-12 K=16: 6.1e-14
+   T=r=-0.05 x=0.6 4D residual K=1: 5.4e-03 K=2: 6.5e-04 K=4: 2.5e-06 K=8: 4.0e-12 K=16: 1.5e-13
+z_{3,2} eps=0.300: seed residual at n=1 6.2e-14 ; Fredholm border at k=n0: 9.1e-15  (6s)
+   max_x|a_k-a_k^Kerr| k=1..16: 4e-78 2e-01 5e-02 1e-01 5e-03 2e-03 2e-03 1e-03 4e-04 2e-04 2e-04 8e-05 2e-04 2e-05 7e-05 1e-05
+   m^(1/k): 3.018 1.383 1.111 1.073 0.986 0.989 1.004 1.017 1.033 1.044 1.051 1.056 1.058 1.059 1.058 1.057
+   T=r=0.05 x=0.0 4D residual K=1: 8.2e-03 K=2: 7.3e-04 K=4: 2.0e-06 K=8: 4.0e-11 K=16: 4.0e-14
+   T=r=0.05 x=0.6 4D residual K=1: 5.0e-03 K=2: 6.1e-04 K=4: 1.2e-06 K=8: 6.5e-12 K=16: 1.1e-14
+   T=r=0.15 x=0.0 4D residual K=1: 5.6e-02 K=2: 1.4e-02 K=4: 3.7e-04 K=8: 5.9e-07 K=16: 8.8e-13
+   T=r=0.15 x=0.6 4D residual K=1: 4.1e-02 K=2: 1.4e-02 K=4: 2.7e-04 K=8: 1.1e-07 K=16: 7.0e-15
+   T=r=-0.05 x=0.0 4D residual K=1: 1.1e-02 K=2: 1.1e-03 K=4: 2.9e-06 K=8: 5.5e-11 K=16: 7.0e-14
+   T=r=-0.05 x=0.6 4D residual K=1: 5.4e-03 K=2: 7.0e-04 K=4: 1.4e-06 K=8: 7.3e-12 K=16: 1.6e-13
+
+---- lame_exact.txt
+V(c=0) is the potential of section 0.1: True
+(a) W'^2=4W^3-(4/3)W-g3: True
+(b) g3(z,c=0)=(8/27)(3+z^2)(z^4-36z^3-66z^2+108z+9)/(z^2+6z-3)^3: True ; (27/8) dg3/dz=-54(3-z)^3(1+z)^3/(z^2+6z-3)^4: True
+(c) Ric=lam g for the near-horizon metric with p0+c x, all c, j: True ; (2.5): True
+(d) z=0.5: |period - pi/alpha| = 9.9e-32
+(d) z=0.7: |period - pi/alpha| = 0.0e+00
+(d) z=0.95: |period - pi/alpha| = 3.9e-31
+(d) z=1.3: |period - pi/alpha| = 3.9e-31
+(d) z=2.0: |period - pi/alpha| = 1.3e-29
+(d) z=2.9: |period - pi/alpha| = 8.3e-26
+
+---- master_bounds_z23.txt
+z=0.696828: min over 2<n<200 of |Y_n(0)| n^{5/2}/delta1 = 5.503, |Y_n'(0)| n^{3/2}/delta1 = 4.251  (normalised Y_n=d^2+...)
+
+---- master_bounds_z32.txt
+z=1.642104: min over 2<n<120 of |Y_n(0)| n^{5/2}/delta1 = 9.186, |Y_n'(0)| n^{3/2}/delta1 = 9.077  (normalised Y_n=d^2+...)
+
+---- matching_z23.txt
+z=0.6968275699 alpha=1.51029643 theta0=1.040058
+k=   2 n=   6.00 d1=0.1564 | odd: d2=0.0412 sup||U||=1.438e+02 *d1*d2=0.926 | even: d2=1.0000 sup||U||=2.448e+01 *d1*d2=3.829
+k=   3 n=   9.00 d1=0.2219 | odd: d2=0.0618 sup||U||=7.756e+01 *d1*d2=1.063 | even: d2=1.0000 sup||U||=1.647e+01 *d1*d2=3.654
+k=   4 n=  12.00 d1=0.2653 | odd: d2=0.0824 sup||U||=5.497e+01 *d1*d2=1.201 | even: d2=1.0000 sup||U||=1.353e+01 *d1*d2=3.590
+k=   5 n=  15.00 d1=0.2999 | odd: d2=0.1030 sup||U||=4.323e+01 *d1*d2=1.335 | even: d2=1.0000 sup||U||=1.189e+01 *d1*d2=3.564
+k=   6 n=  18.00 d1=0.3299 | odd: d2=0.1236 sup||U||=3.596e+01 *d1*d2=1.466 | even: d2=1.0000 sup||U||=1.078e+01 *d1*d2=3.554
+k=   7 n=  21.00 d1=0.3572 | odd: d2=0.1442 sup||U||=3.100e+01 *d1*d2=1.596 | even: d2=1.0000 sup||U||=9.961e+00 *d1*d2=3.558
+k=   8 n=  24.00 d1=0.3830 | odd: d2=0.1647 sup||U||=2.740e+01 *d1*d2=1.728 | even: d2=1.0000 sup||U||=9.379e+00 *d1*d2=3.592
+k=   9 n=  27.00 d1=0.4076 | odd: d2=0.1853 sup||U||=2.471e+01 *d1*d2=1.866 | even: d2=1.0000 sup||U||=8.897e+00 *d1*d2=3.626
+k=  10 n=  30.00 d1=0.4314 | odd: d2=0.2059 sup||U||=2.260e+01 *d1*d2=2.008 | even: d2=1.0000 sup||U||=8.490e+00 *d1*d2=3.662
+k=  11 n=  33.00 d1=0.4546 | odd: d2=0.2265 sup||U||=2.090e+01 *d1*d2=2.152 | even: d2=1.0000 sup||U||=8.140e+00 *d1*d2=3.700
+k=  12 n=  36.00 d1=0.4774 | odd: d2=0.2471 sup||U||=1.951e+01 *d1*d2=2.302 | even: d2=1.0000 sup||U||=7.835e+00 *d1*d2=3.740
+k=  13 n=  39.00 d1=0.4999 | odd: d2=0.2677 sup||U||=1.835e+01 *d1*d2=2.456 | even: d2=1.0000 sup||U||=7.568e+00 *d1*d2=3.783
+k=  14 n=  42.00 d1=0.5221 | odd: d2=0.2883 sup||U||=1.737e+01 *d1*d2=2.615 | even: d2=1.0000 sup||U||=7.331e+00 *d1*d2=3.828
+k=  15 n=  45.00 d1=0.5441 | odd: d2=0.3089 sup||U||=1.654e+01 *d1*d2=2.779 | even: d2=1.0000 sup||U||=7.122e+00 *d1*d2=3.875
+k=  16 n=  48.00 d1=0.5659 | odd: d2=0.3295 sup||U||=1.582e+01 *d1*d2=2.950 | even: d2=1.0000 sup||U||=6.935e+00 *d1*d2=3.925
+k=  17 n=  51.00 d1=0.5876 | odd: d2=0.3501 sup||U||=1.520e+01 *d1*d2=3.127 | even: d2=1.0000 sup||U||=6.784e+00 *d1*d2=3.987
+k=  18 n=  54.00 d1=0.6092 | odd: d2=0.3707 sup||U||=1.467e+01 *d1*d2=3.312 | even: d2=1.0000 sup||U||=6.699e+00 *d1*d2=4.081
+k=  19 n=  57.00 d1=0.6306 | odd: d2=0.3913 sup||U||=1.420e+01 *d1*d2=3.504 | even: d2=1.0000 sup||U||=6.629e+00 *d1*d2=4.180
+k=  20 n=  60.00 d1=0.6520 | odd: d2=0.4119 sup||U||=1.379e+01 *d1*d2=3.704 | even: d2=1.0000 sup||U||=6.573e+00 *d1*d2=4.285
+k=  21 n=  63.00 d1=0.6733 | odd: d2=0.4325 sup||U||=1.344e+01 *d1*d2=3.912 | even: d2=1.0000 sup||U||=6.529e+00 *d1*d2=4.396
+k=  22 n=  66.00 d1=0.6945 | odd: d2=0.4530 sup||U||=1.313e+01 *d1*d2=4.131 | even: d2=1.0000 sup||U||=6.497e+00 *d1*d2=4.512
+k=  23 n=  69.00 d1=0.7157 | odd: d2=0.4736 sup||U||=1.286e+01 *d1*d2=4.359 | even: d2=1.0000 sup||U||=6.476e+00 *d1*d2=4.635
+k=  24 n=  72.00 d1=0.7368 | odd: d2=0.4942 sup||U||=1.263e+01 *d1*d2=4.599 | even: d2=1.0000 sup||U||=6.498e+00 *d1*d2=4.788
+k=  25 n=  75.00 d1=0.7526 | odd: d2=0.5148 sup||U||=1.243e+01 *d1*d2=4.817 | even: d2=0.9955 sup||U||=6.530e+00 *d1*d2=4.892
+k=  26 n=  78.00 d1=0.7315 | odd: d2=0.5354 sup||U||=1.227e+01 *d1*d2=4.804 | even: d2=0.9749 sup||U||=6.571e+00 *d1*d2=4.686
+k=  27 n=  81.00 d1=0.7105 | odd: d2=0.5560 sup||U||=1.213e+01 *d1*d2=4.791 | even: d2=0.9543 sup||U||=6.621e+00 *d1*d2=4.489
+k=  28 n=  84.00 d1=0.6895 | odd: d2=0.5766 sup||U||=1.202e+01 *d1*d2=4.778 | even: d2=0.9337 sup||U||=6.681e+00 *d1*d2=4.301
+k=  29 n=  87.00 d1=0.6685 | odd: d2=0.5972 sup||U||=1.193e+01 *d1*d2=4.764 | even: d2=0.9131 sup||U||=6.751e+00 *d1*d2=4.121
+k=  30 n=  90.00 d1=0.6476 | odd: d2=0.6178 sup||U||=1.187e+01 *d1*d2=4.751 | even: d2=0.8925 sup||U||=6.831e+00 *d1*d2=3.948
+k=  31 n=  93.00 d1=0.6267 | odd: d2=0.6384 sup||U||=1.184e+01 *d1*d2=4.737 | even: d2=0.8719 sup||U||=6.921e+00 *d1*d2=3.782
+k=  32 n=  96.00 d1=0.6058 | odd: d2=0.6590 sup||U||=1.183e+01 *d1*d2=4.722 | even: d2=0.8513 sup||U||=7.026e+00 *d1*d2=3.623
+k=  33 n=  99.00 d1=0.5849 | odd: d2=0.6796 sup||U||=1.184e+01 *d1*d2=4.708 | even: d2=0.8307 sup||U||=7.144e+00 *d1*d2=3.471
+k=  34 n= 102.00 d1=0.5640 | odd: d2=0.7002 sup||U||=1.188e+01 *d1*d2=4.693 | even: d2=0.8101 sup||U||=7.275e+00 *d1*d2=3.324
+k=  35 n= 105.00 d1=0.5431 | odd: d2=0.7208 sup||U||=1.195e+01 *d1*d2=4.678 | even: d2=0.7895 sup||U||=7.420e+00 *d1*d2=3.182
+k=  36 n= 108.00 d1=0.5223 | odd: d2=0.7413 sup||U||=1.204e+01 *d1*d2=4.662 | even: d2=0.7690 sup||U||=7.581e+00 *d1*d2=3.045
+k=  37 n= 111.00 d1=0.5015 | odd: d2=0.7619 sup||U||=1.216e+01 *d1*d2=4.647 | even: d2=0.7484 sup||U||=7.757e+00 *d1*d2=2.911
+k=  38 n= 114.00 d1=0.4807 | odd: d2=0.7825 sup||U||=1.231e+01 *d1*d2=4.631 | even: d2=0.7278 sup||U||=7.952e+00 *d1*d2=2.782
+k=  39 n= 117.00 d1=0.4599 | odd: d2=0.8031 sup||U||=1.249e+01 *d1*d2=4.615 | even: d2=0.7072 sup||U||=8.167e+00 *d1*d2=2.656
+k=  40 n= 120.00 d1=0.4391 | odd: d2=0.8237 sup||U||=1.271e+01 *d1*d2=4.598 | even: d2=0.6866 sup||U||=8.406e+00 *d1*d2=2.534
+k=  41 n= 123.00 d1=0.4183 | odd: d2=0.8443 sup||U||=1.297e+01 *d1*d2=4.581 | even: d2=0.6660 sup||U||=8.677e+00 *d1*d2=2.417
+k=  42 n= 126.00 d1=0.3975 | odd: d2=0.8649 sup||U||=1.327e+01 *d1*d2=4.564 | even: d2=0.6454 sup||U||=8.978e+00 *d1*d2=2.303
+k=  43 n= 129.00 d1=0.3768 | odd: d2=0.8855 sup||U||=1.363e+01 *d1*d2=4.547 | even: d2=0.6248 sup||U||=9.312e+00 *d1*d2=2.192
+k=  44 n= 132.00 d1=0.3560 | odd: d2=0.9061 sup||U||=1.404e+01 *d1*d2=4.529 | even: d2=0.6042 sup||U||=9.686e+00 *d1*d2=2.083
+k=  45 n= 135.00 d1=0.3353 | odd: d2=0.9267 sup||U||=1.452e+01 *d1*d2=4.512 | even: d2=0.5836 sup||U||=1.011e+01 *d1*d2=1.978
+k=  46 n= 138.00 d1=0.3145 | odd: d2=0.9473 sup||U||=1.508e+01 *d1*d2=4.494 | even: d2=0.5630 sup||U||=1.060e+01 *d1*d2=1.877
+k=  47 n= 141.00 d1=0.2938 | odd: d2=0.9679 sup||U||=1.576e+01 *d1*d2=4.482 | even: d2=0.5424 sup||U||=1.117e+01 *d1*d2=1.780
+k=  48 n= 144.00 d1=0.2731 | odd: d2=0.9885 sup||U||=1.674e+01 *d1*d2=4.518 | even: d2=0.5218 sup||U||=1.183e+01 *d1*d2=1.686
+k=  49 n= 147.00 d1=0.2523 | odd: d2=1.0000 sup||U||=1.789e+01 *d1*d2=4.514 | even: d2=0.5012 sup||U||=1.259e+01 *d1*d2=1.593
+k=  50 n= 150.00 d1=0.2316 | odd: d2=1.0000 sup||U||=1.927e+01 *d1*d2=4.462 | even: d2=0.4807 sup||U||=1.351e+01 *d1*d2=1.504
+k=  51 n= 153.00 d1=0.2109 | odd: d2=1.0000 sup||U||=2.091e+01 *d1*d2=4.411 | even: d2=0.4601 sup||U||=1.460e+01 *d1*d2=1.417
+k=  52 n= 156.00 d1=0.1902 | odd: d2=1.0000 sup||U||=2.293e+01 *d1*d2=4.361 | even: d2=0.4395 sup||U||=1.592e+01 *d1*d2=1.331
+k=  53 n= 159.00 d1=0.1695 | odd: d2=1.0000 sup||U||=2.547e+01 *d1*d2=4.317 | even: d2=0.4189 sup||U||=1.758e+01 *d1*d2=1.248
+k=  54 n= 162.00 d1=0.1488 | odd: d2=1.0000 sup||U||=2.872e+01 *d1*d2=4.274 | even: d2=0.3983 sup||U||=1.970e+01 *d1*d2=1.167
+k=  55 n= 165.00 d1=0.1281 | odd: d2=1.0000 sup||U||=3.303e+01 *d1*d2=4.231 | even: d2=0.3777 sup||U||=2.269e+01 *d1*d2=1.097
+k=  56 n= 168.00 d1=0.1074 | odd: d2=1.0000 sup||U||=3.904e+01 *d1*d2=4.192 | even: d2=0.3571 sup||U||=2.691e+01 *d1*d2=1.032
+k=  57 n= 171.00 d1=0.0867 | odd: d2=1.0000 sup||U||=4.792e+01 *d1*d2=4.155 | even: d2=0.3365 sup||U||=3.317e+01 *d1*d2=0.968
+k=  58 n= 174.00 d1=0.0660 | odd: d2=1.0000 sup||U||=6.239e+01 *d1*d2=4.119 | even: d2=0.3159 sup||U||=4.341e+01 *d1*d2=0.906
+k=  59 n= 177.00 d1=0.0453 | odd: d2=1.0000 sup||U||=9.009e+01 *d1*d2=4.085 | even: d2=0.2953 sup||U||=6.312e+01 *d1*d2=0.845
+k=  60 n= 180.00 d1=0.0247 | odd: d2=1.0000 sup||U||=1.644e+02 *d1*d2=4.054 | even: d2=0.2747 sup||U||=1.162e+02 *d1*d2=0.787
+k=  61 n= 183.00 d1=0.0040 | odd: d2=1.0000 sup||U||=1.009e+03 *d1*d2=4.025 | even: d2=0.2541 sup||U||=7.230e+02 *d1*d2=0.733
+k=  62 n= 186.00 d1=0.0167 | odd: d2=1.0000 sup||U||=2.394e+02 *d1*d2=3.995 | even: d2=0.2335 sup||U||=1.749e+02 *d1*d2=0.682
+k=  63 n= 189.00 d1=0.0374 | odd: d2=1.0000 sup||U||=1.062e+02 *d1*d2=3.969 | even: d2=0.2129 sup||U||=7.988e+01 *d1*d2=0.635
+k=  64 n= 192.00 d1=0.0580 | odd: d2=1.0000 sup||U||=6.795e+01 *d1*d2=3.943 | even: d2=0.1924 sup||U||=5.332e+01 *d1*d2=0.595
+k=  65 n= 195.00 d1=0.0787 | odd: d2=1.0000 sup||U||=4.982e+01 *d1*d2=3.920 | even: d2=0.1718 sup||U||=4.304e+01 *d1*d2=0.582
+k=  66 n= 198.00 d1=0.0994 | odd: d2=1.0000 sup||U||=3.923e+01 *d1*d2=3.898 | even: d2=0.1512 sup||U||=3.922e+01 *d1*d2=0.589
+k=  67 n= 201.00 d1=0.1200 | odd: d2=1.0000 sup||U||=3.230e+01 *d1*d2=3.876 | even: d2=0.1306 sup||U||=3.892e+01 *d1*d2=0.610
+k=  68 n= 204.00 d1=0.1407 | odd: d2=1.0000 sup||U||=2.742e+01 *d1*d2=3.857 | even: d2=0.1100 sup||U||=4.156e+01 *d1*d2=0.643
+k=  69 n= 207.00 d1=0.1613 | odd: d2=1.0000 sup||U||=2.379e+01 *d1*d2=3.838 | even: d2=0.0894 sup||U||=4.762e+01 *d1*d2=0.687
+k=  70 n= 210.00 d1=0.1820 | odd: d2=1.0000 sup||U||=2.100e+01 *d1*d2=3.822 | even: d2=0.0688 sup||U||=5.905e+01 *d1*d2=0.739
+k=  71 n= 213.00 d1=0.2026 | odd: d2=1.0000 sup||U||=1.878e+01 *d1*d2=3.806 | even: d2=0.0482 sup||U||=8.180e+01 *d1*d2=0.799
+k=  72 n= 216.00 d1=0.2233 | odd: d2=1.0000 sup||U||=1.698e+01 *d1*d2=3.793 | even: d2=0.0276 sup||U||=1.402e+02 *d1*d2=0.865
+k=  73 n= 219.00 d1=0.2440 | odd: d2=1.0000 sup||U||=1.550e+01 *d1*d2=3.780 | even: d2=0.0070 sup||U||=5.461e+02 *d1*d2=0.935
+k=  74 n= 222.00 d1=0.2646 | odd: d2=1.0000 sup||U||=1.424e+01 *d1*d2=3.768 | even: d2=0.0136 sup||U||=2.840e+02 *d1*d2=1.020
+k=  75 n= 225.00 d1=0.2852 | odd: d2=1.0000 sup||U||=1.318e+01 *d1*d2=3.759 | even: d2=0.0342 sup||U||=1.143e+02 *d1*d2=1.114
+k=  76 n= 228.00 d1=0.3059 | odd: d2=1.0000 sup||U||=1.226e+01 *d1*d2=3.750 | even: d2=0.0548 sup||U||=7.236e+01 *d1*d2=1.212
+k=  77 n= 231.00 d1=0.3265 | odd: d2=1.0000 sup||U||=1.146e+01 *d1*d2=3.742 | even: d2=0.0754 sup||U||=5.344e+01 *d1*d2=1.315
+k=  78 n= 234.00 d1=0.3472 | odd: d2=1.0000 sup||U||=1.076e+01 *d1*d2=3.737 | even: d2=0.0959 sup||U||=4.270e+01 *d1*d2=1.422
+k=  79 n= 237.00 d1=0.3678 | odd: d2=1.0000 sup||U||=1.015e+01 *d1*d2=3.733 | even: d2=0.1165 sup||U||=3.579e+01 *d1*d2=1.534
+k=  80 n= 240.00 d1=0.3885 | odd: d2=1.0000 sup||U||=9.601e+00 *d1*d2=3.730 | even: d2=0.1371 sup||U||=3.098e+01 *d1*d2=1.650
+odd data: range of sup||U||*d1*d2 over the listed k: min 0.926 (k=2), max 4.817 (k=25)
+even data: range of sup||U||*d1*d2 over the listed k: min 0.582 (k=65), max 4.892 (k=25)
+
+---- matching_z32.txt
+z=1.6421035661 alpha=0.65441210 theta0=2.400317
+k=   2 n=   4.00 d1=0.1358 | odd: d2=0.0735 sup||U||=5.845e+01 *d1*d2=0.584 | even: d2=0.5809 sup||U||=2.090e+01 *d1*d2=1.649
+k=   3 n=   6.00 d1=0.2078 | odd: d2=0.5441 sup||U||=1.418e+01 *d1*d2=1.604 | even: d2=0.1103 sup||U||=2.984e+01 *d1*d2=0.684
+k=   4 n=   8.00 d1=0.2628 | odd: d2=0.1471 sup||U||=2.494e+01 *d1*d2=0.964 | even: d2=0.5074 sup||U||=1.183e+01 *d1*d2=1.577
+k=   5 n=  10.00 d1=0.3106 | odd: d2=0.4706 sup||U||=1.147e+01 *d1*d2=1.677 | even: d2=0.1838 sup||U||=2.110e+01 *d1*d2=1.205
+k=   6 n=  12.00 d1=0.2976 | odd: d2=0.2206 sup||U||=2.071e+01 *d1*d2=1.359 | even: d2=0.4338 sup||U||=1.063e+01 *d1*d2=1.372
+k=   7 n=  14.00 d1=0.2559 | odd: d2=0.3971 sup||U||=1.086e+01 *d1*d2=1.104 | even: d2=0.2573 sup||U||=1.978e+01 *d1*d2=1.303
+k=   8 n=  16.00 d1=0.2154 | odd: d2=0.2941 sup||U||=2.102e+01 *d1*d2=1.332 | even: d2=0.3603 sup||U||=1.096e+01 *d1*d2=0.851
+k=   9 n=  18.00 d1=0.1757 | odd: d2=0.3235 sup||U||=1.281e+01 *d1*d2=0.729 | even: d2=0.3309 sup||U||=2.212e+01 *d1*d2=1.286
+k=  10 n=  20.00 d1=0.1366 | odd: d2=0.3676 sup||U||=2.599e+01 *d1*d2=1.305 | even: d2=0.2868 sup||U||=1.590e+01 *d1*d2=0.623
+k=  11 n=  22.00 d1=0.0979 | odd: d2=0.2500 sup||U||=2.175e+01 *d1*d2=0.532 | even: d2=0.4044 sup||U||=3.197e+01 *d1*d2=1.265
+k=  12 n=  24.00 d1=0.0594 | odd: d2=0.4412 sup||U||=4.857e+01 *d1*d2=1.274 | even: d2=0.2132 sup||U||=3.625e+01 *d1*d2=0.459
+k=  13 n=  26.00 d1=0.0213 | odd: d2=0.1765 sup||U||=1.019e+02 *d1*d2=0.383 | even: d2=0.4779 sup||U||=1.313e+02 *d1*d2=1.335
+k=  14 n=  28.00 d1=0.0167 | odd: d2=0.5147 sup||U||=1.692e+02 *d1*d2=1.455 | even: d2=0.1397 sup||U||=1.409e+02 *d1*d2=0.329
+k=  15 n=  30.00 d1=0.0545 | odd: d2=0.1030 sup||U||=5.439e+01 *d1*d2=0.305 | even: d2=0.5515 sup||U||=5.125e+01 *d1*d2=1.541
+k=  16 n=  32.00 d1=0.0922 | odd: d2=0.5882 sup||U||=3.091e+01 *d1*d2=1.677 | even: d2=0.0662 sup||U||=5.493e+01 *d1*d2=0.335
+k=  17 n=  34.00 d1=0.1298 | odd: d2=0.0294 sup||U||=1.050e+02 *d1*d2=0.401 | even: d2=0.6250 sup||U||=2.191e+01 *d1*d2=1.777
+k=  18 n=  36.00 d1=0.1673 | odd: d2=0.6471 sup||U||=1.756e+01 *d1*d2=1.901 | even: d2=0.0073 sup||U||=3.942e+02 *d1*d2=0.484
+k=  19 n=  38.00 d1=0.2047 | odd: d2=0.0441 sup||U||=7.065e+01 *d1*d2=0.638 | even: d2=0.6103 sup||U||=1.456e+01 *d1*d2=1.819
+k=  20 n=  40.00 d1=0.2421 | odd: d2=0.5736 sup||U||=1.284e+01 *d1*d2=1.783 | even: d2=0.0809 sup||U||=4.094e+01 *d1*d2=0.801
+k=  21 n=  42.00 d1=0.2794 | odd: d2=0.1176 sup||U||=3.130e+01 *d1*d2=1.029 | even: d2=0.5368 sup||U||=1.142e+01 *d1*d2=1.713
+k=  22 n=  44.00 d1=0.3166 | odd: d2=0.5000 sup||U||=1.085e+01 *d1*d2=1.718 | even: d2=0.1544 sup||U||=2.604e+01 *d1*d2=1.273
+k=  23 n=  46.00 d1=0.3004 | odd: d2=0.1912 sup||U||=2.390e+01 *d1*d2=1.372 | even: d2=0.4633 sup||U||=1.032e+01 *d1*d2=1.436
+k=  24 n=  48.00 d1=0.2633 | odd: d2=0.4265 sup||U||=1.021e+01 *d1*d2=1.146 | even: d2=0.2279 sup||U||=2.252e+01 *d1*d2=1.351
+k=  25 n=  50.00 d1=0.2261 | odd: d2=0.2647 sup||U||=2.274e+01 *d1*d2=1.361 | even: d2=0.3897 sup||U||=1.023e+01 *d1*d2=0.902
+k=  26 n=  52.00 d1=0.1890 | odd: d2=0.3530 sup||U||=1.163e+01 *d1*d2=0.776 | even: d2=0.3014 sup||U||=2.350e+01 *d1*d2=1.339
+k=  27 n=  54.00 d1=0.1519 | odd: d2=0.3382 sup||U||=2.614e+01 *d1*d2=1.343 | even: d2=0.3162 sup||U||=1.400e+01 *d1*d2=0.672
+k=  28 n=  56.00 d1=0.1149 | odd: d2=0.2794 sup||U||=1.819e+01 *d1*d2=0.584 | even: d2=0.3750 sup||U||=3.062e+01 *d1*d2=1.319
+k=  29 n=  58.00 d1=0.0778 | odd: d2=0.4117 sup||U||=4.111e+01 *d1*d2=1.317 | even: d2=0.2427 sup||U||=2.677e+01 *d1*d2=0.506
+k=  30 n=  60.00 d1=0.0408 | odd: d2=0.2059 sup||U||=5.091e+01 *d1*d2=0.428 | even: d2=0.4485 sup||U||=7.165e+01 *d1*d2=1.312
+k=  31 n=  62.00 d1=0.0038 | odd: d2=0.4853 sup||U||=7.633e+02 *d1*d2=1.411 | even: d2=0.1691 sup||U||=5.646e+02 *d1*d2=0.364
+k=  32 n=  64.00 d1=0.0332 | odd: d2=0.1324 sup||U||=7.007e+01 *d1*d2=0.308 | even: d2=0.5220 sup||U||=8.651e+01 *d1*d2=1.498
+k=  33 n=  66.00 d1=0.0702 | odd: d2=0.5588 sup||U||=4.124e+01 *d1*d2=1.617 | even: d2=0.0956 sup||U||=4.581e+01 *d1*d2=0.307
+k=  34 n=  68.00 d1=0.1071 | odd: d2=0.0589 sup||U||=5.568e+01 *d1*d2=0.351 | even: d2=0.5956 sup||U||=2.702e+01 *d1*d2=1.724
+k=  35 n=  70.00 d1=0.1441 | odd: d2=0.6323 sup||U||=2.048e+01 *d1*d2=1.866 | even: d2=0.0221 sup||U||=1.322e+02 *d1*d2=0.421
+k=  36 n=  72.00 d1=0.1810 | odd: d2=0.0147 sup||U||=1.999e+02 *d1*d2=0.531 | even: d2=0.6397 sup||U||=1.649e+01 *d1*d2=1.909
+k=  37 n=  74.00 d1=0.2180 | odd: d2=0.6030 sup||U||=1.412e+01 *d1*d2=1.856 | even: d2=0.0514 sup||U||=6.067e+01 *d1*d2=0.680
+k=  38 n=  76.00 d1=0.2549 | odd: d2=0.0882 sup||U||=3.890e+01 *d1*d2=0.874 | even: d2=0.5662 sup||U||=1.236e+01 *d1*d2=1.784
+k=  39 n=  78.00 d1=0.2918 | odd: d2=0.5295 sup||U||=1.128e+01 *d1*d2=1.743 | even: d2=0.1250 sup||U||=3.001e+01 *d1*d2=1.094
+k=  40 n=  80.00 d1=0.3257 | odd: d2=0.1617 sup||U||=2.604e+01 *d1*d2=1.371 | even: d2=0.4927 sup||U||=1.057e+01 *d1*d2=1.695
+k=  41 n=  82.00 d1=0.2888 | odd: d2=0.4559 sup||U||=1.030e+01 *d1*d2=1.356 | even: d2=0.1985 sup||U||=2.373e+01 *d1*d2=1.360
+k=  42 n=  84.00 d1=0.2519 | odd: d2=0.2353 sup||U||=2.308e+01 *d1*d2=1.368 | even: d2=0.4192 sup||U||=1.007e+01 *d1*d2=1.063
+k=  43 n=  86.00 d1=0.2150 | odd: d2=0.3824 sup||U||=1.047e+01 *d1*d2=0.861 | even: d2=0.2720 sup||U||=2.316e+01 *d1*d2=1.354
+k=  44 n=  88.00 d1=0.1781 | odd: d2=0.3088 sup||U||=2.467e+01 *d1*d2=1.357 | even: d2=0.3456 sup||U||=1.202e+01 *d1*d2=0.740
+k=  45 n=  90.00 d1=0.1412 | odd: d2=0.3089 sup||U||=1.479e+01 *d1*d2=0.645 | even: d2=0.3455 sup||U||=2.746e+01 *d1*d2=1.340
+k=  46 n=  92.00 d1=0.1043 | odd: d2=0.3823 sup||U||=3.353e+01 *d1*d2=1.337 | even: d2=0.2721 sup||U||=1.984e+01 *d1*d2=0.563
+k=  47 n=  94.00 d1=0.0675 | odd: d2=0.2353 sup||U||=3.039e+01 *d1*d2=0.483 | even: d2=0.4191 sup||U||=4.657e+01 *d1*d2=1.317
+k=  48 n=  96.00 d1=0.0306 | odd: d2=0.4558 sup||U||=9.665e+01 *d1*d2=1.349 | even: d2=0.1986 sup||U||=6.772e+01 *d1*d2=0.412
+k=  49 n=  98.00 d1=0.0062 | odd: d2=0.1618 sup||U||=3.423e+02 *d1*d2=0.346 | even: d2=0.4926 sup||U||=4.654e+02 *d1*d2=1.433
+k=  50 n= 100.00 d1=0.0431 | odd: d2=0.5294 sup||U||=6.744e+01 *d1*d2=1.539 | even: d2=0.1251 sup||U||=5.531e+01 *d1*d2=0.298
+k=  51 n= 102.00 d1=0.0800 | odd: d2=0.0883 sup||U||=4.425e+01 *d1*d2=0.312 | even: d2=0.5661 sup||U||=3.625e+01 *d1*d2=1.641
+k=  52 n= 104.00 d1=0.1168 | odd: d2=0.6029 sup||U||=2.512e+01 *d1*d2=1.769 | even: d2=0.0515 sup||U||=6.037e+01 *d1*d2=0.363
+k=  53 n= 106.00 d1=0.1537 | odd: d2=0.0148 sup||U||=1.953e+02 *d1*d2=0.443 | even: d2=0.6397 sup||U||=1.926e+01 *d1*d2=1.893
+k=  54 n= 108.00 d1=0.1905 | odd: d2=0.6324 sup||U||=1.591e+01 *d1*d2=1.917 | even: d2=0.0220 sup||U||=1.336e+02 *d1*d2=0.560
+k=  55 n= 110.00 d1=0.2273 | odd: d2=0.0588 sup||U||=5.434e+01 *d1*d2=0.726 | even: d2=0.5956 sup||U||=1.360e+01 *d1*d2=1.842
+k=  56 n= 112.00 d1=0.2642 | odd: d2=0.5589 sup||U||=1.214e+01 *d1*d2=1.792 | even: d2=0.0955 sup||U||=3.640e+01 *d1*d2=0.919
+k=  57 n= 114.00 d1=0.3010 | odd: d2=0.1323 sup||U||=2.925e+01 *d1*d2=1.165 | even: d2=0.5221 sup||U||=1.103e+01 *d1*d2=1.734
+k=  58 n= 116.00 d1=0.3165 | odd: d2=0.4854 sup||U||=1.054e+01 *d1*d2=1.619 | even: d2=0.1691 sup||U||=2.545e+01 *d1*d2=1.362
+k=  59 n= 118.00 d1=0.2797 | odd: d2=0.2058 sup||U||=2.379e+01 *d1*d2=1.369 | even: d2=0.4486 sup||U||=1.018e+01 *d1*d2=1.277
+k=  60 n= 120.00 d1=0.2429 | odd: d2=0.4118 sup||U||=1.011e+01 *d1*d2=1.012 | even: d2=0.2426 sup||U||=2.310e+01 *d1*d2=1.361
+k=  61 n= 122.00 d1=0.2061 | odd: d2=0.2793 sup||U||=2.369e+01 *d1*d2=1.364 | even: d2=0.3751 sup||U||=1.073e+01 *d1*d2=0.829
+k=  62 n= 124.00 d1=0.1692 | odd: d2=0.3383 sup||U||=1.245e+01 *d1*d2=0.713 | even: d2=0.3161 sup||U||=2.527e+01 *d1*d2=1.352
+k=  63 n= 126.00 d1=0.1324 | odd: d2=0.3529 sup||U||=2.889e+01 *d1*d2=1.350 | even: d2=0.3015 sup||U||=1.567e+01 *d1*d2=0.626
+k=  64 n= 128.00 d1=0.0956 | odd: d2=0.2648 sup||U||=2.143e+01 *d1*d2=0.542 | even: d2=0.3896 sup||U||=3.581e+01 *d1*d2=1.334
+k=  65 n= 130.00 d1=0.0588 | odd: d2=0.4264 sup||U||=5.292e+01 *d1*d2=1.326 | even: d2=0.2280 sup||U||=3.480e+01 *d1*d2=0.466
+k=  66 n= 132.00 d1=0.0220 | odd: d2=0.1912 sup||U||=9.383e+01 *d1*d2=0.394 | even: d2=0.4632 sup||U||=1.342e+02 *d1*d2=1.366
+k=  67 n= 134.00 d1=0.0148 | odd: d2=0.4999 sup||U||=1.970e+02 *d1*d2=1.463 | even: d2=0.1545 sup||U||=1.458e+02 *d1*d2=0.334
+k=  68 n= 136.00 d1=0.0517 | odd: d2=0.1177 sup||U||=4.852e+01 *d1*d2=0.295 | even: d2=0.5367 sup||U||=5.620e+01 *d1*d2=1.558
+k=  69 n= 138.00 d1=0.0885 | odd: d2=0.5735 sup||U||=3.304e+01 *d1*d2=1.676 | even: d2=0.0810 sup||U||=4.461e+01 *d1*d2=0.320
+k=  70 n= 140.00 d1=0.1253 | odd: d2=0.0442 sup||U||=6.840e+01 *d1*d2=0.379 | even: d2=0.6102 sup||U||=2.346e+01 *d1*d2=1.794
+k=  71 n= 142.00 d1=0.1621 | odd: d2=0.6470 sup||U||=1.847e+01 *d1*d2=1.937 | even: d2=0.0074 sup||U||=3.820e+02 *d1*d2=0.460
+k=  72 n= 144.00 d1=0.1989 | odd: d2=0.0293 sup||U||=1.019e+02 *d1*d2=0.595 | even: d2=0.6251 sup||U||=1.531e+01 *d1*d2=1.903
+k=  73 n= 146.00 d1=0.2357 | odd: d2=0.5883 sup||U||=1.331e+01 *d1*d2=1.845 | even: d2=0.0661 sup||U||=4.888e+01 *d1*d2=0.762
+k=  74 n= 148.00 d1=0.2725 | odd: d2=0.1029 sup||U||=3.468e+01 *d1*d2=0.972 | even: d2=0.5515 sup||U||=1.185e+01 *d1*d2=1.781
+k=  75 n= 150.00 d1=0.3093 | odd: d2=0.5148 sup||U||=1.091e+01 *d1*d2=1.737 | even: d2=0.1396 sup||U||=2.822e+01 *d1*d2=1.219
+k=  76 n= 152.00 d1=0.3083 | odd: d2=0.1764 sup||U||=2.516e+01 *d1*d2=1.368 | even: d2=0.4780 sup||U||=1.040e+01 *d1*d2=1.533
+k=  77 n= 154.00 d1=0.2715 | odd: d2=0.4413 sup||U||=1.018e+01 *d1*d2=1.219 | even: d2=0.2132 sup||U||=2.356e+01 *d1*d2=1.363
+k=  78 n= 156.00 d1=0.2347 | odd: d2=0.2499 sup||U||=2.332e+01 *d1*d2=1.368 | even: d2=0.4045 sup||U||=1.013e+01 *d1*d2=0.962
+k=  79 n= 158.00 d1=0.1979 | odd: d2=0.3677 sup||U||=1.101e+01 *d1*d2=0.801 | even: d2=0.2867 sup||U||=2.396e+01 *d1*d2=1.359
+k=  80 n= 160.00 d1=0.1611 | odd: d2=0.3234 sup||U||=2.607e+01 *d1*d2=1.358 | even: d2=0.3310 sup||U||=1.297e+01 *d1*d2=0.691
+k=  81 n= 162.00 d1=0.1243 | odd: d2=0.2942 sup||U||=1.656e+01 *d1*d2=0.605 | even: d2=0.3602 sup||U||=3.006e+01 *d1*d2=1.346
+k=  82 n= 164.00 d1=0.0875 | odd: d2=0.3970 sup||U||=3.859e+01 *d1*d2=1.340 | even: d2=0.2574 sup||U||=2.334e+01 *d1*d2=0.526
+k=  83 n= 166.00 d1=0.0507 | odd: d2=0.2207 sup||U||=4.012e+01 *d1*d2=0.449 | even: d2=0.4337 sup||U||=6.018e+01 *d1*d2=1.323
+k=  84 n= 168.00 d1=0.0139 | odd: d2=0.4705 sup||U||=2.130e+02 *d1*d2=1.391 | even: d2=0.1839 sup||U||=1.492e+02 *d1*d2=0.381
+k=  85 n= 170.00 d1=0.0229 | odd: d2=0.1471 sup||U||=9.537e+01 *d1*d2=0.322 | even: d2=0.5073 sup||U||=1.274e+02 *d1*d2=1.481
+k=  86 n= 172.00 d1=0.0597 | odd: d2=0.5440 sup||U||=4.894e+01 *d1*d2=1.590 | even: d2=0.1104 sup||U||=4.497e+01 *d1*d2=0.296
+k=  87 n= 174.00 d1=0.0965 | odd: d2=0.0736 sup||U||=4.629e+01 *d1*d2=0.329 | even: d2=0.5808 sup||U||=3.032e+01 *d1*d2=1.699
+k=  88 n= 176.00 d1=0.1333 | odd: d2=0.6176 sup||U||=2.223e+01 *d1*d2=1.830 | even: d2=0.0369 sup||U||=7.993e+01 *d1*d2=0.393
+k=  89 n= 178.00 d1=0.1701 | odd: d2=0.0001 sup||U||=3.112e+04 *d1*d2=0.481 | even: d2=0.6543 sup||U||=1.764e+01 *d1*d2=1.964
+k=  90 n= 180.00 d1=0.2069 | odd: d2=0.6177 sup||U||=1.486e+01 *d1*d2=1.899 | even: d2=0.0367 sup||U||=8.236e+01 *d1*d2=0.625
+k=  91 n= 182.00 d1=0.2437 | odd: d2=0.0734 sup||U||=4.497e+01 *d1*d2=0.805 | even: d2=0.5810 sup||U||=1.293e+01 *d1*d2=1.831
+k=  92 n= 184.00 d1=0.2805 | odd: d2=0.5442 sup||U||=1.166e+01 *d1*d2=1.780 | even: d2=0.1102 sup||U||=3.290e+01 *d1*d2=1.017
+k=  93 n= 186.00 d1=0.3173 | odd: d2=0.1470 sup||U||=2.755e+01 *d1*d2=1.284 | even: d2=0.5074 sup||U||=1.075e+01 *d1*d2=1.731
+k=  94 n= 188.00 d1=0.3004 | odd: d2=0.4707 sup||U||=1.036e+01 *d1*d2=1.465 | even: d2=0.1837 sup||U||=2.470e+01 *d1*d2=1.363
+k=  95 n= 190.00 d1=0.2636 | odd: d2=0.2205 sup||U||=2.355e+01 *d1*d2=1.369 | even: d2=0.4339 sup||U||=1.010e+01 *d1*d2=1.156
+k=  96 n= 192.00 d1=0.2268 | odd: d2=0.3972 sup||U||=1.029e+01 *d1*d2=0.927 | even: d2=0.2573 sup||U||=2.336e+01 *d1*d2=1.363
+k=  97 n= 194.00 d1=0.1900 | odd: d2=0.2940 sup||U||=2.442e+01 *d1*d2=1.364 | even: d2=0.3604 sup||U||=1.130e+01 *d1*d2=0.774
+k=  98 n= 196.00 d1=0.1532 | odd: d2=0.3236 sup||U||=1.353e+01 *d1*d2=0.671 | even: d2=0.3308 sup||U||=2.672e+01 *d1*d2=1.354
+k=  99 n= 198.00 d1=0.1164 | odd: d2=0.3675 sup||U||=3.155e+01 *d1*d2=1.350 | even: d2=0.2869 sup||U||=1.761e+01 *d1*d2=0.588
+k= 100 n= 200.00 d1=0.0796 | odd: d2=0.2501 sup||U||=2.549e+01 *d1*d2=0.508 | even: d2=0.4043 sup||U||=4.150e+01 *d1*d2=1.336
+k= 101 n= 202.00 d1=0.0428 | odd: d2=0.4411 sup||U||=7.019e+01 *d1*d2=1.327 | even: d2=0.2133 sup||U||=4.749e+01 *d1*d2=0.434
+k= 102 n= 204.00 d1=0.0061 | odd: d2=0.1766 sup||U||=3.423e+02 *d1*d2=0.366 | even: d2=0.4778 sup||U||=4.861e+02 *d1*d2=1.407
+k= 103 n= 206.00 d1=0.0307 | odd: d2=0.5146 sup||U||=9.536e+01 *d1*d2=1.508 | even: d2=0.1398 sup||U||=7.257e+01 *d1*d2=0.312
+k= 104 n= 208.00 d1=0.0675 | odd: d2=0.1030 sup||U||=4.299e+01 *d1*d2=0.299 | even: d2=0.5514 sup||U||=4.326e+01 *d1*d2=1.610
+k= 105 n= 210.00 d1=0.1043 | odd: d2=0.5881 sup||U||=2.820e+01 *d1*d2=1.730 | even: d2=0.0663 sup||U||=4.903e+01 *d1*d2=0.339
+k= 106 n= 212.00 d1=0.1411 | odd: d2=0.0295 sup||U||=9.834e+01 *d1*d2=0.410 | even: d2=0.6249 sup||U||=2.103e+01 *d1*d2=1.854
+k= 107 n= 214.00 d1=0.1779 | odd: d2=0.6472 sup||U||=1.700e+01 *d1*d2=1.957 | even: d2=0.0072 sup||U||=3.930e+02 *d1*d2=0.506
+k= 108 n= 216.00 d1=0.2146 | odd: d2=0.0440 sup||U||=6.989e+01 *d1*d2=0.660 | even: d2=0.6104 sup||U||=1.438e+01 *d1*d2=1.884
+k= 109 n= 218.00 d1=0.2514 | odd: d2=0.5736 sup||U||=1.266e+01 *d1*d2=1.826 | even: d2=0.0808 sup||U||=4.151e+01 *d1*d2=0.843
+k= 110 n= 220.00 d1=0.2882 | odd: d2=0.1175 sup||U||=3.160e+01 *d1*d2=1.071 | even: d2=0.5369 sup||U||=1.142e+01 *d1*d2=1.767
+k= 111 n= 222.00 d1=0.3250 | odd: d2=0.5001 sup||U||=1.068e+01 *d1*d2=1.735 | even: d2=0.1543 sup||U||=2.677e+01 *d1*d2=1.343
+k= 112 n= 224.00 d1=0.2926 | odd: d2=0.1911 sup||U||=2.446e+01 *d1*d2=1.368 | even: d2=0.4633 sup||U||=1.027e+01 *d1*d2=1.393
+k= 113 n= 226.00 d1=0.2558 | odd: d2=0.4266 sup||U||=1.011e+01 *d1*d2=1.103 | even: d2=0.2278 sup||U||=2.341e+01 *d1*d2=1.365
+k= 114 n= 228.00 d1=0.2191 | odd: d2=0.2646 sup||U||=2.359e+01 *d1*d2=1.367 | even: d2=0.3898 sup||U||=1.045e+01 *d1*d2=0.892
+k= 115 n= 230.00 d1=0.1823 | odd: d2=0.3531 sup||U||=1.162e+01 *d1*d2=0.748 | even: d2=0.3014 sup||U||=2.476e+01 *d1*d2=1.360
+k= 116 n= 232.00 d1=0.1455 | odd: d2=0.3381 sup||U||=2.760e+01 *d1*d2=1.358 | even: d2=0.3163 sup||U||=1.419e+01 *d1*d2=0.653
+k= 117 n= 234.00 d1=0.1087 | odd: d2=0.2795 sup||U||=1.875e+01 *d1*d2=0.570 | even: d2=0.3749 sup||U||=3.303e+01 *d1*d2=1.346
+k= 118 n= 236.00 d1=0.0719 | odd: d2=0.4116 sup||U||=4.521e+01 *d1*d2=1.339 | even: d2=0.2428 sup||U||=2.817e+01 *d1*d2=0.492
+k= 119 n= 238.00 d1=0.0352 | odd: d2=0.2060 sup||U||=5.775e+01 *d1*d2=0.418 | even: d2=0.4484 sup||U||=8.489e+01 *d1*d2=1.339
+k= 120 n= 240.00 d1=0.0016 | odd: d2=0.4852 sup||U||=1.824e+03 *d1*d2=1.431 | even: d2=0.1692 sup||U||=1.294e+03 *d1*d2=0.354
+odd data: range of sup||U||*d1*d2 over the listed k: min 0.295 (k=68), max 1.957 (k=107)
+even data: range of sup||U||*d1*d2 over the listed k: min 0.296 (k=86), max 1.964 (k=89)
+
+---- metric_z23.txt
+series built 3.2s
+t=0.05 x=0.0 K=0: 1.3e-47 K=1: 3.8e-02 K=2: 6.9e-03 K=4: 9.6e-05 K=5: 9.5e-06 K=10: 5.0e-11
+t=0.05 x=0.31 K=0: 9.2e-48 K=1: 2.7e-02 K=2: 4.0e-03 K=4: 2.7e-05 K=5: 1.5e-06 K=10: 1.1e-12
+t=0.05 x=0.77 K=0: 1.8e-47 K=1: 2.0e-02 K=2: 1.3e-03 K=4: 1.0e-05 K=5: 7.9e-07 K=10: 7.0e-13
+t=0.1 x=0.0 K=0: 1.3e-47 K=1: 1.3e-01 K=2: 4.8e-02 K=4: 2.7e-03 K=5: 5.4e-04 K=10: 9.1e-08
+t=0.1 x=0.31 K=0: 9.2e-48 K=1: 9.4e-02 K=2: 2.8e-02 K=4: 7.8e-04 K=5: 8.8e-05 K=10: 2.1e-09
+t=0.1 x=0.77 K=0: 1.8e-47 K=1: 7.9e-02 K=2: 1.1e-02 K=4: 3.4e-04 K=5: 5.2e-05 K=10: 1.4e-09
+t=0.2 x=0.0 K=0: 1.3e-47 K=1: 3.9e-01 K=2: 2.9e-01 K=4: 6.7e-02 K=5: 2.7e-02 K=10: 1.4e-04
+t=0.2 x=0.31 K=0: 9.2e-48 K=1: 2.8e-01 K=2: 1.7e-01 K=4: 2.0e-02 K=5: 4.5e-03 K=10: 3.8e-06
+t=0.2 x=0.77 K=0: 1.8e-47 K=1: 3.2e-01 K=2: 8.7e-02 K=4: 1.2e-02 K=5: 3.5e-03 K=10: 2.7e-06
+
+---- metric_z32.txt
+series built 4.5s
+t=0.05 x=0.0 K=0: 1.0e-47 K=1: 1.0e-02 K=2: 1.4e-03 K=4: 8.0e-06 K=5: 2.6e-06 K=10: 2.1e-12
+t=0.05 x=0.31 K=0: 2.7e-47 K=1: 5.1e-03 K=2: 7.2e-04 K=4: 4.1e-06 K=5: 3.2e-07 K=10: 1.1e-13
+t=0.05 x=0.77 K=0: 2.0e-48 K=1: 1.1e-02 K=2: 2.1e-03 K=4: 1.6e-06 K=5: 6.2e-07 K=10: 7.6e-13
+t=0.1 x=0.0 K=0: 1.0e-47 K=1: 4.5e-02 K=2: 8.3e-03 K=4: 2.0e-04 K=5: 2.0e-04 K=10: 5.1e-09
+t=0.1 x=0.31 K=0: 2.7e-47 K=1: 2.2e-02 K=2: 6.4e-03 K=4: 1.6e-04 K=5: 2.2e-05 K=10: 2.7e-10
+t=0.1 x=0.77 K=0: 2.0e-48 K=1: 4.3e-02 K=2: 1.6e-02 K=4: 5.3e-05 K=5: 3.8e-05 K=10: 1.4e-09
+t=0.2 x=0.0 K=0: 1.0e-47 K=1: 2.2e-01 K=2: 1.2e-01 K=4: 1.1e-02 K=5: 2.0e-02 K=10: 1.5e-05
+t=0.2 x=0.31 K=0: 2.7e-47 K=1: 9.7e-02 K=2: 6.1e-02 K=4: 6.6e-03 K=5: 1.6e-03 K=10: 8.2e-07
+t=0.2 x=0.77 K=0: 2.0e-48 K=1: 1.5e-01 K=2: 1.2e-01 K=4: 1.9e-03 K=5: 2.2e-03 K=10: 2.6e-06
+
+---- nonsymmetric_z23_K.txt
+z_{2,3} case K, b(1)=0.4, b(-1)=-0.2 at order n0: border/seed residuals 6e-18 2e-18  (7s)
+   max over k of |c-2a|/size at the poles: 1.5e-12
+   |a_k(0.6)-a_k(-0.6)|, k=1..6: 0.0e+00 0.0e+00 6.7e-02 4.2e-02 6.7e-03 1.8e-02
+   size^(1/k): 2.633 1.575 1.499 1.290 1.181 1.086 1.110 1.146 1.152 1.146 1.150 1.159
+   r=0.05 x=-0.77 4D residual K=1: 7.8e-03 K=2: 4.9e-05 K=4: 9.0e-06 K=8: 4.5e-11 K=12: 5.1e-16
+   r=0.05 x=0.0 4D residual K=1: 2.5e-02 K=2: 8.3e-04 K=4: 2.1e-05 K=8: 2.2e-10 K=12: 4.9e-15
+   r=0.05 x=0.4 4D residual K=1: 2.0e-02 K=2: 2.7e-04 K=4: 1.8e-05 K=8: 5.0e-11 K=12: 1.6e-14
+   r=0.1 x=-0.77 4D residual K=1: 3.0e-02 K=2: 3.3e-04 K=4: 2.7e-04 K=8: 2.3e-08 K=12: 4.3e-12
+   r=0.1 x=0.0 4D residual K=1: 8.7e-02 K=2: 5.8e-03 K=4: 6.2e-04 K=8: 1.1e-07 K=12: 3.8e-11
+   r=0.1 x=0.4 4D residual K=1: 7.0e-02 K=2: 1.9e-03 K=4: 5.2e-04 K=8: 3.3e-08 K=12: 1.2e-10
+   r=-0.05 x=-0.77 4D residual K=1: 8.7e-03 K=2: 8.5e-05 K=4: 1.0e-05 K=8: 4.4e-11 K=12: 4.4e-16
+   r=-0.05 x=0.0 4D residual K=1: 3.2e-02 K=2: 1.1e-03 K=4: 2.5e-05 K=8: 2.3e-10 K=12: 5.4e-15
+   r=-0.05 x=0.4 4D residual K=1: 2.4e-02 K=2: 3.6e-04 K=4: 2.1e-05 K=8: 2.6e-11 K=12: 2.1e-14
+   r=-0.1 x=-0.77 4D residual K=1: 3.6e-02 K=2: 8.5e-04 K=4: 3.5e-04 K=8: 2.2e-08 K=12: 3.1e-12
+   r=-0.1 x=0.0 4D residual K=1: 1.4e-01 K=2: 1.1e-02 K=4: 8.6e-04 K=8: 1.2e-07 K=12: 4.6e-11
+   r=-0.1 x=0.4 4D residual K=1: 1.0e-01 K=2: 3.4e-03 K=4: 7.2e-04 K=8: 3.6e-08 K=12: 2.0e-10
+
+---- nonsymmetric_z23_N.txt
+z_{2,3} case N, b(1)=1, b(-1)=0.3 at order n0: border/seed residuals 3e-20  (7s)
+   max over k of |c-2a|/size at the poles: 1.7e-09
+   |a_k(0.6)-a_k(-0.6)|, k=1..6: 7.9e-02 6.9e-02 7.5e-03 3.1e-02 1.9e-02 7.0e-03
+   size^(1/k): 2.909 1.284 1.024 0.927 0.879 0.854 0.839 0.865 0.874 0.881 0.885 0.882
+   t=0.05 x=-0.77 4D residual K=1: 8.1e-03 K=2: 3.9e-04 K=4: 1.9e-06 K=8: 1.2e-11 K=12: 4.2e-17
+   t=0.05 x=0.0 4D residual K=1: 1.6e-02 K=2: 2.2e-03 K=4: 1.8e-05 K=8: 4.2e-10 K=12: 6.0e-15
+   t=0.05 x=0.4 4D residual K=1: 6.6e-03 K=2: 7.6e-04 K=4: 3.5e-06 K=8: 2.4e-11 K=12: 1.0e-16
+   t=0.1 x=-0.77 4D residual K=1: 3.3e-02 K=2: 3.2e-03 K=4: 6.2e-05 K=8: 6.2e-09 K=12: 3.5e-13
+   t=0.1 x=0.0 4D residual K=1: 5.8e-02 K=2: 1.7e-02 K=4: 5.4e-04 K=8: 2.0e-07 K=12: 4.6e-11
+   t=0.1 x=0.4 4D residual K=1: 2.4e-02 K=2: 5.7e-03 K=4: 1.1e-04 K=8: 1.1e-08 K=12: 7.6e-13
+   t=-0.05 x=-0.77 4D residual K=1: 7.9e-03 K=2: 4.0e-04 K=4: 1.8e-06 K=8: 1.2e-11 K=12: 3.9e-17
+   t=-0.05 x=0.0 4D residual K=1: 1.9e-02 K=2: 2.5e-03 K=4: 2.0e-05 K=8: 4.7e-10 K=12: 6.8e-15
+   t=-0.05 x=0.4 4D residual K=1: 8.2e-03 K=2: 8.6e-04 K=4: 4.0e-06 K=8: 2.7e-11 K=12: 1.1e-16
+   t=-0.1 x=-0.77 4D residual K=1: 3.1e-02 K=2: 3.2e-03 K=4: 5.6e-05 K=8: 6.1e-09 K=12: 3.0e-13
+   t=-0.1 x=0.0 4D residual K=1: 8.4e-02 K=2: 2.1e-02 K=4: 6.8e-04 K=8: 2.5e-07 K=12: 5.9e-11
+   t=-0.1 x=0.4 4D residual K=1: 3.7e-02 K=2: 7.3e-03 K=4: 1.3e-04 K=8: 1.5e-08 K=12: 9.9e-13
+
+---- nonsymmetric_z32_K.txt
+z_{3,2} case K, b(1)=0.4, b(-1)=-0.2 at order n0: border/seed residuals 2e-17 5e-18  (17s)
+   max over k of |c-2a|/size at the poles: 2.5e-10
+   |a_k(0.6)-a_k(-0.6)|, k=1..6: 0.0e+00 2.9e-01 8.8e-02 3.3e-02 4.4e-03 3.3e-03
+   size^(1/k): 3.020 1.251 0.903 0.915 0.846 0.849 0.862 0.867 0.867 0.872 0.877 0.880
+   r=0.05 x=-0.77 4D residual K=1: 4.7e-03 K=2: 4.1e-04 K=4: 5.4e-07 K=8: 8.5e-13 K=12: 2.8e-17
+   r=0.05 x=0.0 4D residual K=1: 8.2e-03 K=2: 8.4e-04 K=4: 1.4e-06 K=8: 8.4e-12 K=12: 5.4e-17
+   r=0.05 x=0.4 4D residual K=1: 2.2e-03 K=2: 3.2e-04 K=4: 2.6e-06 K=8: 2.4e-11 K=12: 7.2e-17
+   r=0.1 x=-0.77 4D residual K=1: 1.9e-02 K=2: 3.3e-03 K=4: 1.5e-05 K=8: 5.4e-10 K=12: 2.3e-13
+   r=0.1 x=0.0 4D residual K=1: 2.9e-02 K=2: 5.8e-03 K=4: 3.9e-05 K=8: 3.7e-09 K=12: 4.3e-13
+   r=0.1 x=0.4 4D residual K=1: 8.0e-03 K=2: 2.3e-03 K=4: 7.5e-05 K=8: 1.1e-08 K=12: 5.8e-13
+   r=-0.05 x=-0.77 4D residual K=1: 4.8e-03 K=2: 4.1e-04 K=4: 7.0e-07 K=8: 1.2e-12 K=12: 1.2e-17
+   r=-0.05 x=0.0 4D residual K=1: 1.1e-02 K=2: 1.2e-03 K=4: 1.9e-06 K=8: 1.1e-11 K=12: 1.1e-16
+   r=-0.05 x=0.4 4D residual K=1: 2.6e-03 K=2: 3.9e-04 K=4: 3.3e-06 K=8: 3.0e-11 K=12: 4.8e-17
+   r=-0.1 x=-0.77 4D residual K=1: 1.9e-02 K=2: 3.3e-03 K=4: 2.5e-05 K=8: 8.6e-10 K=12: 1.8e-13
+   r=-0.1 x=0.0 4D residual K=1: 5.0e-02 K=2: 1.2e-02 K=4: 7.1e-05 K=8: 6.8e-09 K=12: 7.8e-13
+   r=-0.1 x=0.4 4D residual K=1: 1.1e-02 K=2: 3.5e-03 K=4: 1.2e-04 K=8: 1.7e-08 K=12: 9.2e-13
+
+---- nonsymmetric_z32_N.txt
+z_{3,2} case N, b(1)=1, b(-1)=0.3 at order n0: border/seed residuals 5e-19  (16s)
+   max over k of |c-2a|/size at the poles: 1.0e-08
+   |a_k(0.6)-a_k(-0.6)|, k=1..6: 3.3e-01 3.9e-02 2.5e-02 2.2e-02 1.0e-02 7.6e-03
+   size^(1/k): 2.054 1.421 0.962 1.014 0.941 0.976 1.065 1.063 0.972 1.059 1.107 1.059
+   t=0.05 x=-0.77 4D residual K=1: 4.1e-03 K=2: 6.1e-04 K=4: 1.5e-06 K=8: 3.7e-12 K=12: 2.6e-17
+   t=0.05 x=0.0 4D residual K=1: 4.7e-03 K=2: 5.1e-04 K=4: 1.0e-06 K=8: 3.7e-12 K=12: 1.5e-16
+   t=0.05 x=0.4 4D residual K=1: 9.0e-03 K=2: 1.1e-03 K=4: 3.5e-06 K=8: 5.3e-12 K=12: 1.8e-16
+   t=0.1 x=-0.77 4D residual K=1: 1.6e-02 K=2: 4.6e-03 K=4: 4.9e-05 K=8: 1.9e-09 K=12: 1.4e-13
+   t=0.1 x=0.0 4D residual K=1: 2.0e-02 K=2: 3.8e-03 K=4: 2.7e-05 K=8: 1.6e-09 K=12: 9.5e-14
+   t=0.1 x=0.4 4D residual K=1: 3.5e-02 K=2: 8.6e-03 K=4: 1.1e-04 K=8: 2.7e-09 K=12: 2.3e-13
+
+---- prove_algspecial_closed.txt
+TRUE   (12.19) reproduces g_c for all z, c from the data at rho=0 (orientation +1)
+TRUE   (12.19) reproduces g_c for all z, c from the data at rho=0 (orientation -1)
+TRUE   for g_c the complex expansion of l is c/(1 -+ i w x), and l is free of shear
+TRUE   control: a wrong Psi_2 is detected
+TRUE   control: a wrong Lambda is detected
+       22.7s
+TRUE   (12.19) for the Kerr-NUT-(A)dS metrics (all m, n, epsilon, b, Lambda), with exactly one relative sign of the two imaginary parts
+TRUE   (12.19) for the Robinson-Trautman metrics with arbitrary P(u,X,Y) (type II in general)
+ALL TRUE  26.3s
+
+---- prove_algspecial_data.txt
+TRUE   on r=0 the components R_{rabc} (they give Psi_3) contain only the orders 0 and 1 in r
+TRUE   on r=0 the components R_{abcd} and R_{vrab} (they give Psi_2) contain only the order 0
+TRUE   control: R_{rarb} (Psi_4) contains the order 2
+TRUE   on r=0 R_{abcd} is the curvature tensor of gamma, and R_{vrab} is (dh)_{ab}/2 up to sign; so Psi_2=0 iff K_gamma=Lambda/3 and dh=0
+TRUE   K is a repeated principal null direction on r=0: R_{vavb}=R_{vabc}=R_{vrva}=0
+       1.2s
+TRUE   l=N+b^a d_a-|b|^2 K/2 with N null, g(N,K)=1, g(N,d_a)=0, b_a=g(l,d_a)
+TRUE   h_a=-2g(nabla_a K,N) is the one-form of (0.1)
+TRUE   (12.20): beta_vv=0, beta_va=beta_av=h_a/2, beta_ab=mu1_ab/2+D_a b_b
+TRUE   the weighted mean (12.2) of g_c is 12c/((1+z)(3+z))
+TRUE   R(N,d_a,d_b,d_c) of g_c on H is obtained from (gamma,h,mu1)
+TRUE   for g_c: Re(-M/(1-iwx)^3) = -(K_gamma-Lambda/3)/2
+TRUE   for g_c Psi_2=C(l,m,n,mbar) and e=g(nabla_{mbar} l,m) are -M/(1-s i w x)^3 and c/(B(1-s i w x)) with the same sign s, for both orientations
+       38.5s
+TRUE   (12.21) is an isometry of g_c and an involution
+TRUE   it maps d_rho to (2 rho_c^2/D) l^c, where l^c is null and tends to K/B
+ALL TRUE  43.0s
+
+---- prove_conformal.txt
+reduction (tr_K, phiphi, tphi, ss+uu, Re C, Im C) proved symbolically: [True, True, True, True, True, True] 0s
+dbar C modulo (S1)-(S4) = 0
+
+---- prove_gnc_linear.txt
+near-horizon linearisation (8.10): all 12 coefficients vanish identically in Q(w,x,s): True 40s
+
+---- prove_gnc_modes.txt
+near-horizon equation TF(nabla_(a h_b)-h_a h_b/2)=0 for the background: True
+mode formula for S11+i S12 vanishes identically in Q(w,x)[s,m,i]: True 
+mode formula for S11-i S12 vanishes identically in Q(w,x)[s,m,i]: True 
+exponents at x=+1 are +-|m-2|/2: True
+exponents at x=-1 are +-|m+2|/2: True
+S is trace-free: True  time 2s
+
+---- prove_gnc_ricci.txt
+{'rr': True, 'ra': [True, True], 'vr': True, 'ab': [True, True, True], "(R4') tracefree": [True, True]} 0s
+
+---- prove_master_i.txt
+(i) holds identically in Q(w,x,n,c): True  6s
+
+---- prove_master_ii.txt
+(ii) holds identically in Q(w,x,n,c): True  6s
+
+---- prove_master_iii.txt
+(iii) holds identically in Q(w,x,n,c): True  0s
+
+---- series_z23.txt
+z 0.6968275698883117628217322683579816366652 border residual at k=1: 4.2e-56
+1 a 1.8843e+00 b 1.2643e+00 c 4.4037e+00 h 5.4687e-01 conicity 6.0e-56 tail 4.3e-55 m^(1/k) 4.40367 1.9s
+2 a 1.1225e+00 b 1.0017e+00 c 2.9906e+00 h 4.8444e-01 conicity 6.0e-54 tail 5.0e-53 m^(1/k) 1.72933 3.5s
+3 a 8.5369e-01 b 9.7273e-01 c 2.5586e+00 h 4.4497e-01 conicity 4.5e-52 tail 3.8e-51 m^(1/k) 1.36772 5.1s
+4 a 7.1060e-01 b 1.0154e+00 c 2.3838e+00 h 3.7171e-01 conicity 2.5e-50 tail 2.2e-49 m^(1/k) 1.24257 6.8s
+5 a 6.1872e-01 b 1.1031e+00 c 2.3269e+00 h 2.4402e-01 conicity 1.2e-48 tail 1.0e-47 m^(1/k) 1.18401 8.5s
+6 a 5.5284e-01 b 1.2329e+00 c 2.3477e+00 h 1.9334e-01 conicity 4.4e-47 tail 3.8e-46 m^(1/k) 1.15285 10.2s
+7 a 5.1804e-01 b 1.4108e+00 c 2.4365e+00 h 3.6790e-01 conicity 1.4e-45 tail 1.2e-44 m^(1/k) 1.13567 11.9s
+8 a 5.0781e-01 b 1.6482e+00 c 2.5971e+00 h 7.7399e-01 conicity 4.0e-44 tail 3.5e-43 m^(1/k) 1.12671 13.6s
+9 a 5.1965e-01 b 1.9615e+00 c 2.8420e+00 h 1.3426e+00 conicity 1.0e-42 tail 8.6e-42 m^(1/k) 1.12306 15.3s
+10 a 5.3248e-01 b 2.3728e+00 c 3.1910e+00 h 2.0693e+00 conicity 2.3e-41 tail 1.9e-40 m^(1/k) 1.12303 17.1s
+11 a 5.4313e-01 b 2.9118e+00 c 3.6724e+00 h 2.9432e+00 conicity 4.6e-40 tail 4.0e-39 m^(1/k) 1.12554 18.9s
+12 a 5.6872e-01 b 3.6174e+00 c 4.3243e+00 h 4.0700e+00 conicity 8.5e-39 tail 8.1e-38 m^(1/k) 1.12978 20.6s
+13 a 5.9059e-01 b 4.5411e+00 c 5.1975e+00 h 5.3193e+00 conicity 1.4e-37 tail 1.5e-36 m^(1/k) 1.13719 22.3s
+14 a 6.0040e-01 b 5.7507e+00 c 6.3594e+00 h 6.8952e+00 conicity 2.2e-36 tail 2.5e-35 m^(1/k) 1.14788 24.1s
+15 a 6.4608e-01 b 7.3356e+00 c 7.8991e+00 h 8.5072e+00 conicity 3.2e-35 tail 3.8e-34 m^(1/k) 1.15342 25.8s
+16 a 6.8063e-01 b 9.4141e+00 c 9.9346e+00 h 1.0559e+01 conicity 4.3e-34 tail 5.5e-33 m^(1/k) 1.15872 27.6s
+17 a 7.0263e-01 b 1.2142e+01 c 1.2622e+01 h 1.2889e+01 conicity 5.3e-33 tail 7.3e-32 m^(1/k) 1.16227 29.4s
+18 a 7.2086e-01 b 1.5727e+01 c 1.6167e+01 h 1.5239e+01 conicity 6.2e-32 tail 8.9e-31 m^(1/k) 1.16720 31.2s
+19 a 7.8412e-01 b 2.0442e+01 c 2.0844e+01 h 1.7468e+01 conicity 6.8e-31 tail 1.0e-29 m^(1/k) 1.17333 33.0s
+20 a 8.4381e-01 b 2.6651e+01 c 2.7017e+01 h 2.0840e+01 conicity 6.9e-30 tail 1.1e-28 m^(1/k) 1.17918 34.7s
+21 a 8.9915e-01 b 3.4836e+01 c 3.5166e+01 h 2.4396e+01 conicity 6.6e-29 tail 1.1e-27 m^(1/k) 1.18474 36.5s
+22 a 9.4949e-01 b 4.5637e+01 c 4.5932e+01 h 2.7986e+01 conicity 5.9e-28 tail 1.1e-26 m^(1/k) 1.19001 38.4s
+23 a 9.9425e-01 b 5.9906e+01 c 6.0167e+01 h 3.1472e+01 conicity 5.0e-27 tail 9.4e-26 m^(1/k) 1.19499 40.2s
+24 a 1.0330e+00 b 7.8775e+01 c 7.9002e+01 h 3.4695e+01 conicity 4.0e-26 tail 7.9e-25 m^(1/k) 1.19969 42.0s
+25 a 1.1041e+00 b 1.0375e+02 c 1.0395e+02 h 3.7479e+01 conicity 3.0e-25 tail 6.2e-24 m^(1/k) 1.20413 43.8s
+26 a 1.2087e+00 b 1.3685e+02 c 1.3701e+02 h 4.2596e+01 conicity 2.1e-24 tail 4.6e-23 m^(1/k) 1.20832 45.6s
+27 a 1.3179e+00 b 1.8074e+02 c 1.8087e+02 h 4.8104e+01 conicity 1.4e-23 tail 3.2e-22 m^(1/k) 1.21229 47.4s
+28 a 1.4318e+00 b 2.3900e+02 c 2.3910e+02 h 5.3675e+01 conicity 8.5e-23 tail 2.1e-21 m^(1/k) 1.21604 49.2s
+29 a 1.5505e+00 b 3.1640e+02 c 3.1647e+02 h 5.9184e+01 conicity 4.9e-22 tail 1.3e-20 m^(1/k) 1.21960 51.1s
+30 a 1.6744e+00 b 4.1932e+02 c 4.1936e+02 h 6.4488e+01 conicity 2.6e-21 tail 7.2e-20 m^(1/k) 1.22298 52.9s
+31 a 1.8037e+00 b 5.5627e+02 c 5.5629e+02 h 6.9431e+01 conicity 1.3e-20 tail 3.8e-19 m^(1/k) 1.22619 54.7s
+32 a 1.9388e+00 b 7.3866e+02 c 7.3864e+02 h 7.3840e+01 conicity 5.5e-20 tail 1.9e-18 m^(1/k) 1.22925 56.5s
+33 a 2.0801e+00 b 9.8172e+02 c 9.8168e+02 h 7.7533e+01 conicity 2.0e-19 tail 8.3e-18 m^(1/k) 1.23216 58.4s
+34 a 2.2284e+00 b 1.3059e+03 c 1.3058e+03 h 8.0322e+01 conicity 5.5e-19 tail 3.2e-17 m^(1/k) 1.23494 60.2s
+35 a 2.4177e+00 b 1.7384e+03 c 1.7384e+03 h 8.2013e+01 conicity 3.4e-19 tail 1.1e-16 m^(1/k) 1.23759 62.1s
+36 a 2.6625e+00 b 2.3161e+03 c 2.3160e+03 h 8.3897e+01 conicity 9.1e-18 tail 2.3e-16 m^(1/k) 1.24012 64.1s
+37 a 2.9280e+00 b 3.0879e+03 c 3.0878e+03 h 9.1820e+01 conicity 8.5e-17 tail 6.0e-16 m^(1/k) 1.24255 66.0s
+38 a 3.2162e+00 b 4.1198e+03 c 4.1196e+03 h 9.9907e+01 conicity 5.2e-16 tail 5.7e-15 m^(1/k) 1.24488 68.0s
+39 a 3.5288e+00 b 5.5001e+03 c 5.4999e+03 h 1.0809e+02 conicity 2.6e-15 tail 4.2e-14 m^(1/k) 1.24712 70.0s
+40 a 3.8681e+00 b 7.3475e+03 c 7.3473e+03 h 1.1628e+02 conicity 1.1e-14 tail 2.2e-13 m^(1/k) 1.24926 72.3s
+41 a 4.2363e+00 b 9.8213e+03 c 9.8212e+03 h 1.2441e+02 conicity 4.1e-14 tail 9.6e-13 m^(1/k) 1.25132 74.6s
+42 a 4.6363e+00 b 1.3136e+04 c 1.3136e+04 h 1.3238e+02 conicity 1.2e-13 tail 3.5e-12 m^(1/k) 1.25331 76.9s
+43 a 5.0707e+00 b 1.7578e+04 c 1.7578e+04 h 1.4009e+02 conicity 2.6e-13 tail 1.1e-11 m^(1/k) 1.25522 79.4s
+44 a 5.5428e+00 b 2.3536e+04 c 2.3536e+04 h 1.4745e+02 conicity 1.5e-14 tail 2.5e-11 m^(1/k) 1.25706 82.2s
+45 a 6.0561e+00 b 3.1528e+04 c 3.1528e+04 h 1.5434e+02 conicity 3.6e-12 tail 2.7e-11 m^(1/k) 1.25884 84.8s
+46 a 6.6144e+00 b 4.2256e+04 c 4.2256e+04 h 1.6066e+02 conicity 2.4e-11 tail 1.7e-10 m^(1/k) 1.26056 87.5s
+47 a 7.2222e+00 b 5.6659e+04 c 5.6659e+04 h 1.6630e+02 conicity 1.2e-10 tail 1.3e-09 m^(1/k) 1.26222 90.2s
+48 a 7.8840e+00 b 7.6006e+04 c 7.6006e+04 h 1.7113e+02 conicity 4.5e-10 tail 6.3e-09 m^(1/k) 1.26382 92.8s
+
+---- series_z32.txt
+z 1.642103566149164287176288375171815070775 border residual at k=1: 5.0e-49
+1 a 6.1046e-01 b 9.9962e-01 c 2.2262e+00 h 4.1386e-01 conicity 1.9e-49 tail 8.1e-49 m^(1/k) 2.22620 4.3s
+2 a 1.2231e+00 b 1.2656e+00 c 4.2450e+00 h 1.3993e+00 conicity 2.2e-47 tail 1.1e-46 m^(1/k) 2.06035 9.0s
+3 a 1.6312e-01 b 2.3697e+00 c 1.2123e+00 h 4.7071e-01 conicity 1.9e-45 tail 1.0e-44 m^(1/k) 1.33320 13.8s
+4 a 2.1786e-01 b 3.0179e+00 c 3.5207e+00 h 9.5251e-01 conicity 1.3e-43 tail 7.1e-43 m^(1/k) 1.36980 18.7s
+5 a 5.9096e-02 b 3.3343e+00 c 3.9897e+00 h 1.8948e+00 conicity 6.8e-42 tail 3.9e-41 m^(1/k) 1.31883 23.6s
+6 a 5.1862e-02 b 3.6181e+00 c 2.4594e+00 h 2.2499e+00 conicity 3.0e-40 tail 2.0e-39 m^(1/k) 1.23902 28.6s
+7 a 2.3555e-02 b 9.3076e+00 c 1.1927e+01 h 1.1703e+00 conicity 1.2e-38 tail 9.1e-38 m^(1/k) 1.42491 33.7s
+8 a 1.1886e-02 b 1.2078e+01 c 1.5939e+01 h 3.5001e+00 conicity 3.9e-37 tail 3.4e-36 m^(1/k) 1.41354 39.5s
+9 a 1.1878e-02 b 9.7998e+00 c 9.9936e+00 h 6.7097e+00 conicity 1.1e-35 tail 1.1e-34 m^(1/k) 1.29146 44.4s
+10 a 3.6480e-03 b 2.7559e+01 c 3.5080e+01 h 6.5519e+00 conicity 3.0e-34 tail 3.3e-33 m^(1/k) 1.42727 49.9s
+11 a 5.3342e-03 b 5.0153e+01 c 6.4725e+01 h 5.2406e+00 conicity 7.0e-33 tail 8.4e-32 m^(1/k) 1.46098 54.9s
+12 a 1.5667e-03 b 2.7714e+01 c 3.9329e+01 h 1.8206e+01 conicity 1.5e-31 tail 2.0e-30 m^(1/k) 1.35798 59.9s
+13 a 2.1972e-03 b 6.6290e+01 c 8.1654e+01 h 2.6316e+01 conicity 3.0e-30 tail 4.1e-29 m^(1/k) 1.40306 66.2s
+14 a 7.1624e-04 b 1.8297e+02 c 2.3984e+02 h 1.9986e+01 conicity 5.4e-29 tail 8.0e-28 m^(1/k) 1.47909 72.1s
+15 a 1.7143e-03 b 1.9063e+02 c 2.5899e+02 h 4.4376e+01 conicity 9.2e-28 tail 1.4e-26 m^(1/k) 1.44839 77.8s
+16 a 2.1701e-03 b 1.3672e+02 c 1.3683e+02 h 9.4241e+01 conicity 1.4e-26 tail 2.4e-25 m^(1/k) 1.35992 83.9s
+17 a 2.2962e-02 b 5.8491e+02 c 7.5718e+02 h 1.0071e+02 conicity 2.1e-25 tail 3.6e-24 m^(1/k) 1.47695 90.1s
+18 a 4.4978e-03 b 9.2499e+02 c 1.2389e+03 h 8.1159e+01 conicity 2.9e-24 tail 5.1e-23 m^(1/k) 1.48537 96.3s
+19 a 2.6450e-02 b 4.7831e+02 c 5.4640e+02 h 2.9456e+02 conicity 3.7e-23 tail 6.8e-22 m^(1/k) 1.39341 102.2s
+20 a 3.5432e-03 b 1.5422e+03 c 1.8844e+03 h 4.4262e+02 conicity 4.4e-22 tail 8.6e-21 m^(1/k) 1.45800 107.8s
+21 a 4.6989e-03 b 3.7533e+03 c 4.7989e+03 h 3.5312e+02 conicity 5.0e-21 tail 1.0e-19 m^(1/k) 1.49724 113.4s
+22 a 3.1101e-03 b 3.4471e+03 c 4.6523e+03 h 7.8985e+02 conicity 5.4e-20 tail 1.1e-18 m^(1/k) 1.46795 119.0s
+23 a 2.5782e-03 b 2.7114e+03 c 2.7668e+03 h 1.6856e+03 conicity 5.5e-19 tail 1.2e-17 m^(1/k) 1.41140 125.0s
+24 a 1.4037e-03 b 1.2793e+04 c 1.6634e+04 h 1.8675e+03 conicity 5.3e-18 tail 1.1e-16 m^(1/k) 1.49925 131.2s
+25 a 4.7220e-04 b 1.9041e+04 c 2.5285e+04 h 1.6267e+03 conicity 4.8e-17 tail 1.1e-15 m^(1/k) 1.50008 137.5s
+26 a 8.4641e-04 b 1.0158e+04 c 1.0158e+04 h 5.6650e+03 conicity 4.1e-16 tail 9.4e-15 m^(1/k) 1.42596 143.1s
+27 a 1.4946e-04 b 3.5198e+04 c 4.3740e+04 h 8.5071e+03 conicity 3.4e-15 tail 7.8e-14 m^(1/k) 1.48554 148.6s
+28 a 2.8734e-04 b 7.9623e+04 c 1.0285e+05 h 6.7860e+03 conicity 2.6e-14 tail 6.2e-13 m^(1/k) 1.51011 154.1s
+29 a 8.0455e-05 b 6.8000e+04 c 9.2484e+04 h 1.6151e+04 conicity 2.0e-13 tail 4.7e-12 m^(1/k) 1.48335 160.0s
+30 a 1.4940e-04 b 6.0074e+04 c 7.4063e+04 h 3.4065e+04 conicity 1.4e-12 tail 3.3e-11 m^(1/k) 1.45318 165.6s
+31 a 3.3769e-05 b 2.6692e+05 c 3.6051e+05 h 3.7358e+04 conicity 9.2e-12 tail 2.3e-10 m^(1/k) 1.51097 172.6s
+32 a 1.6865e-04 b 3.8103e+05 c 5.1990e+05 h 3.5063e+04 conicity 5.9e-11 tail 1.5e-09 m^(1/k) 1.50877 179.2s
+33 a 2.0874e-04 b 2.3057e+05 c 2.3057e+05 h 1.1789e+05 conicity 3.6e-10 tail 8.9e-09 m^(1/k) 1.45382 184.9s
+34 a 1.6216e-03 b 8.1718e+05 c 1.0594e+06 h 1.7590e+05 conicity 2.0e-09 tail 5.1e-08 m^(1/k) 1.50386 190.8s
+35 a 5.9419e-04 b 1.7749e+06 c 2.3457e+06 h 1.4286e+05 conicity 1.1e-08 tail 2.8e-07 m^(1/k) 1.52058 197.0s
+36 a 1.1038e-02 b 1.4281e+06 c 1.9486e+06 h 3.4265e+05 conicity 5.8e-08 tail 1.5e-06 m^(1/k) 1.49525 202.8s
+37 a 5.9055e-04 b 1.5939e+06 c 1.9506e+06 h 7.1161e+05 conicity 2.9e-07 tail 7.2e-06 m^(1/k) 1.47912 208.7s
+38 a 1.2673e-03 b 6.5588e+06 c 8.4829e+06 h 7.7197e+05 conicity 1.3e-06 tail 3.3e-05 m^(1/k) 1.52170 214.5s
+39 a 4.8630e-04 b 8.7591e+06 c 1.1609e+07 h 8.1054e+05 conicity 5.9e-06 tail 1.5e-04 m^(1/k) 1.51757 220.7s
+40 a 4.7301e-04 b 5.4813e+06 c 5.4813e+06 h 2.5872e+06 conicity 2.5e-05 tail 6.0e-04 m^(1/k) 1.47391 227.1s
+41 a 2.2426e-04 b 1.8888e+07 c 2.3979e+07 h 3.7603e+06 conicity 9.9e-05 tail 2.3e-03 m^(1/k) 1.51355 234.0s
+42 a 1.6470e-04 b 3.8386e+07 c 5.0330e+07 h 3.0943e+06 conicity 3.7e-04 tail 8.5e-03 m^(1/k) 1.52538 241.3s
+43 a 3.3805e-04 b 2.8453e+07 c 3.9283e+07 h 7.8195e+06 conicity 1.4e-03 tail 2.9e-02 m^(1/k) 1.50179 248.0s
+44 a 1.2239e-03 b 3.5554e+07 c 4.4284e+07 h 1.6027e+07 conicity 4.4e-03 tail 9.1e-02 m^(1/k) 1.49203 254.7s
+45 a 1.0435e-02 b 1.3242e+08 c 1.7337e+08 h 1.7171e+07 conicity 3.4e-02 tail 2.7e-01 m^(1/k) 1.52436 261.7s
+46 a 2.3281e-02 b 1.6663e+08 c 2.2706e+08 h 1.8706e+07 conicity 2.0e-02 tail 7.2e-01 m^(1/k) 1.51934 268.9s
+47 a 5.5613e-01 b 1.3444e+08 c 1.3444e+08 h 5.6540e+07 conicity 9.8e-01 tail 1.8e+00 m^(1/k) 1.48918 275.5s
+48 a 1.1382e-01 b 3.9510e+08 c 5.5255e+08 h 8.3094e+07 conicity 1.5e+00 tail 4.6e+00 m^(1/k) 1.52101 283.6s
+
+---- small_k_z23_step1.txt
+z=0.6968275699 alpha=1.5102964329; (gamma_l-asymptotic)*(l+1/2)^3 for l=5,20,60,125:  ['-0.4282', '-0.4125', '-0.4115', '-0.4114']
+(H1) min_{2<=k<=180} k dist(k*1,{gamma_l}) = 0.42971 at k=38
+(H2) min_{1<=k<=180} k |k*1-alpha m|      = 0.06178 at k=3
+
+---- small_k_z23_step3.txt
+z=0.6968275699 alpha=1.5102964329; (gamma_l-asymptotic)*(l+1/2)^3 for l=5,20,60,125:  ['-0.4282', '-0.4125', '-0.4115', '-0.4114']
+(H1) min_{2<=k<=60} k dist(k*3,{gamma_l}) = 0.31286 at k=2
+(H2) min_{1<=k<=60} k |k*3-alpha m|      = 0.02059 at k=1
+
+---- small_k_z32_step1.txt
+z=1.6421035661 alpha=0.6544120986; (gamma_l-asymptotic)*(l+1/2)^3 for l=5,20,60,189:  ['0.2644', '0.2645', '0.2645', '0.2648']
+(H1) min_{2<=k<=120} k dist(k*1,{gamma_l}) = 0.07767 at k=11
+(H2) min_{1<=k<=120} k |k*1-alpha m|      = 0.00404 at k=89
+
+---- small_k_z32_step2.txt
+z=1.6421035661 alpha=0.6544120986; (gamma_l-asymptotic)*(l+1/2)^3 for l=5,20,60,189:  ['0.2644', '0.2645', '0.2645', '0.2648']
+(H1) min_{2<=k<=60} k dist(k*2,{gamma_l}) = 0.11810 at k=31
+(H2) min_{1<=k<=60} k |k*2-alpha m|      = 0.03676 at k=1
+
+---- sources_z05.txt
+z=0.5000000000 alpha=3.80703723 theta0=0.412603 ; columns: source in the equation for a,b,c,h
+n=    6.00  K_out  5.637  4.943  1.583 15.582  K_in  2.455  2.806  1.900  6.987  K_dat 19.714 11.223  2.672 48.964  worst at (n d', d): (1.5,0.41) (1.1,0.41) (1.0,0.41) (1.0,0.41)
+n=   12.00  K_out  7.893  5.367  1.606 13.034  K_in  3.057  3.173  1.486  5.687  K_dat  8.298  4.756  2.155 39.274  worst at (n d', d): (1.5,0.41) (1.1,0.41) (2.6,0.41) (1.0,0.37)
+n=   24.00  K_out  7.475  4.873  1.559 14.803  K_in  2.191  2.698  1.476  6.502  K_dat  5.996  4.398  2.036 45.207  worst at (n d', d): (3.3,0.41) (2.7,0.41) (1.3,0.41) (1.0,0.38)
+n=   96.00  K_out  6.972  4.780  1.450 15.141  K_in  1.170  2.853  1.388  6.672  K_dat  2.396  3.801  2.002 46.524  worst at (n d', d): (13.6,0.41) (4.3,0.41) (2.7,0.41) (1.0,0.41)
+n=  384.00  K_out  6.926  4.719  1.423 15.243  K_in  0.840  2.799  1.364  6.726  K_dat  1.689  3.770  2.000 46.976  worst at (n d', d): (54.2,0.41) (3.6,0.41) (9.9,0.41) (1.0,0.41)
+n= 1536.00  K_out  6.851  4.696  1.416 15.262  K_in  0.840  2.792  1.358  6.693  K_dat  1.683  3.770  2.000 46.966  worst at (n d', d): (220.5,0.41) (4.3,0.41) (22.0,0.41) (1.0,0.41)
+maximum over n: K_out 15.582, K_in 6.987, K_dat 48.964 ; at the largest n: 15.262 6.693 46.966
+
+---- sources_z23.txt
+z=0.6968275699 alpha=1.51029643 theta0=1.040058 ; columns: source in the equation for a,b,c,h
+n=    1.50  K_out  6.222  4.346  1.537  7.145  K_in  3.330  3.586  1.829  3.914  K_dat 27.284 12.168  3.395 30.263  worst at (n d', d): (1.0,1.04) (1.0,1.04) (1.0,1.04) (1.0,1.04)
+n=    3.00  K_out  4.990  4.202  1.748 12.267  K_in  3.259  2.529  1.619  5.316  K_dat 11.944  7.341  2.306 36.289  worst at (n d', d): (1.0,1.04) (1.7,1.04) (1.0,1.04) (1.0,0.93)
+n=    6.00  K_out  6.946  4.371  1.586 10.832  K_in  2.408  2.693  1.511  4.719  K_dat  6.679  4.609  2.069 32.420  worst at (n d', d): (2.7,1.04) (1.1,0.97) (1.0,1.04) (1.0,1.00)
+n=   12.00  K_out  6.535  4.439  1.497 10.838  K_in  1.717  2.745  1.439  4.752  K_dat  3.907  4.096  2.016 32.935  worst at (n d', d): (6.0,1.04) (1.0,1.00) (3.9,1.04) (1.0,1.00)
+n=   24.00  K_out  6.496  4.436  1.457 11.152  K_in  1.204  2.736  1.398  4.894  K_dat  2.517  4.017  2.004 34.005  worst at (n d', d): (9.1,1.04) (1.1,1.02) (3.6,1.03) (1.0,0.96)
+n=   96.00  K_out  6.337  4.510  1.425 11.341  K_in  0.840  2.739  1.363  5.002  K_dat  1.711  3.896  2.000 34.918  worst at (n d', d): (42.7,1.04) (1.4,0.98) (3.3,1.04) (1.0,0.99)
+n=  384.00  K_out  6.360  4.621  1.417 11.408  K_in  0.840  2.767  1.358  5.022  K_dat  1.688  3.865  2.000 35.078  worst at (n d', d): (160.4,1.04) (1.9,0.96) (80.7,1.03) (1.0,1.00)
+n= 1536.00  K_out  6.357  4.706  1.415 11.421  K_in  0.840  2.788  1.357  5.027  K_dat  1.683  3.861  2.000 35.145  worst at (n d', d): (610.3,1.04) (3.0,0.96) (348.4,1.03) (1.0,0.99)
+maximum over n: K_out 12.267, K_in 5.316, K_dat 36.289 ; at the largest n: 11.421 5.027 35.145
+
+---- sources_z29.txt
+z=2.9000000000 alpha=0.28794609 theta0=5.455175 ; columns: source in the equation for a,b,c,h
+n=    1.00  K_out 12.473 23.500 19.288 32.086  K_in  9.628 19.849 20.615 14.192  K_dat 46.499 56.881  6.711 97.981  worst at (n d', d): (1.0,5.46) (1.0,5.46) (1.0,5.46) (1.0,5.23)
+n=    2.00  K_out  4.814  8.861  6.074  4.038  K_in  2.852  6.359  5.893  1.482  K_dat 10.122 14.563  5.896  9.864  worst at (n d', d): (8.4,5.46) (1.0,5.40) (1.0,5.07) (9.2,5.27)
+n=    6.00  K_out  5.022  6.138  3.090  3.178  K_in  1.611  4.051  2.985  1.383  K_dat  4.219  7.013  3.050  9.508  worst at (n d', d): (26.6,5.46) (1.0,4.89) (1.0,5.29) (1.0,0.65)
+n=   12.00  K_out  4.882  5.432  2.249  3.346  K_in  1.145  3.431  2.161  1.466  K_dat  2.745  5.430  2.237 10.163  worst at (n d', d): (52.5,5.43) (1.0,4.54) (1.2,5.28) (1.0,0.34)
+n=   24.00  K_out  4.977  5.055  1.829  3.440  K_in  0.840  3.137  1.753  1.514  K_dat  1.853  4.707  1.997 10.532  worst at (n d', d): (108.6,5.44) (1.0,4.37) (1.1,5.25) (1.0,0.17)
+n=   96.00  K_out  5.010  4.838  1.517  3.517  K_in  0.840  2.939  1.454  1.541  K_dat  1.710  4.197  2.000 10.855  worst at (n d', d): (431.7,5.45) (1.4,4.17) (1.7,5.21) (1.0,0.04)
+n=  384.00  K_out  5.041  4.872  1.440  3.538  K_in  0.840  2.912  1.380  1.435  K_dat  1.688  4.079  2.000 10.939  worst at (n d', d): (1698.0,5.45) (2.1,4.11) (1.3,5.22) (1.0,0.01)
+maximum over n: K_out 32.086, K_in 20.615, K_dat 97.981 ; at the largest n: 5.041 2.912 10.939
+
+---- sources_z32.txt
+z=1.6421035661 alpha=0.65441210 theta0=2.400317 ; columns: source in the equation for a,b,c,h
+n=    1.00  K_out  5.504  5.275  2.963 16.630  K_in  2.607  3.284  3.792  7.817  K_dat 21.623 17.689  4.497 56.950  worst at (n d', d): (1.8,2.40) (1.4,2.40) (1.0,2.40) (1.0,2.40)
+n=    2.00  K_out  6.156  6.076  2.861  8.386  K_in  1.995  4.143  2.942  3.575  K_dat  4.642  7.462  2.582 24.041  worst at (n d', d): (2.3,2.40) (1.0,2.40) (1.0,2.40) (1.0,2.11)
+n=    6.00  K_out  6.212  4.680  1.906  7.940  K_in  1.255  3.008  1.842  3.458  K_dat  3.051  4.872  1.980 23.763  worst at (n d', d): (8.1,2.40) (1.0,1.98) (1.0,2.40) (1.0,2.21)
+n=   12.00  K_out  6.110  4.679  1.665  8.165  K_in  1.057  2.948  1.598  3.578  K_dat  2.455  4.507  1.994 24.751  worst at (n d', d): (16.4,2.40) (1.0,1.79) (1.2,2.40) (1.0,2.40)
+n=   24.00  K_out  6.022  4.750  1.538  8.247  K_in  0.840  2.960  1.478  3.614  K_dat  1.853  4.355  1.998 25.131  worst at (n d', d): (29.4,2.40) (1.0,1.81) (1.2,2.38) (1.0,2.38)
+n=   96.00  K_out  6.047  4.897  1.446  8.469  K_in  0.840  3.000  1.387  3.729  K_dat  1.711  4.231  2.000 25.992  worst at (n d', d): (125.3,2.40) (1.6,1.77) (3.3,2.40) (1.0,2.39)
+n=  384.00  K_out  6.087  5.029  1.422  8.520  K_in  0.840  3.040  1.364  3.712  K_dat  1.688  4.199  2.000 26.236  worst at (n d', d): (515.9,2.40) (2.1,1.79) (5.2,2.40) (1.0,2.39)
+n= 1152.00  K_out  6.095  5.103  1.417  8.543  K_in  0.840  3.062  1.358  3.730  K_dat  1.684  4.195  2.000 26.302  worst at (n d', d): (1542.7,2.40) (3.0,1.78) (1.2,2.39) (1.0,2.40)
+maximum over n: K_out 16.630, K_in 7.817, K_dat 56.950 ; at the largest n: 8.543 3.730 26.302
+
+---- z23_digits.txt
+0.69682756988831176282173226835798163666518929240062204790913158651681856856299919808221544384662572697318501497023290883061476028404306420401615800056001045367397095253337445346143786785101014833396944958705523057113369024091772619946875464123465970332540945379880292378746880312949770317992348245298558912728872281463947179972824081461433397320351926966640387214411585437468203687477675228554593476811457706511644457247964173794626527329802270143071731986146457181353492255776366367422467074157609078026687748776333353111110944369422839088729195178251993997812775440790567620790481498996284320368183889629578564586338137731190100529963210937732520665290170189850691036652126271368987465564168949710058336682460900533632459342420382686728635538067533533002853191514842743528961037256264856916478701639567257062954269875148877217854575118808163666654723599002391880944048546814870023865023739072742890103703716666405163285749676917548823924457059508583470620846348094047502814991621130086830701994075768568192033443915808111493142994771006411933543249236794797736691125483733130605302760859776380377658174546294672384067129219399639157731111661441860201906573535640506981835248939248731431951046435260614438953049767603671403186378062444890695221768290794385483894097083256021000329176636747501270339839227542782630081371256328943461746717501859332095692735786731275082869947089391771283996413119535841187812738931245451390067639593461390475641069333715962756433603685836988802176438417719224210031397728362971208163888873126424377054415410852588700564956729002334684573104023162629730781113006717350959170280864345641264667430817805261149592234544250084611579457401656482176788671752121482106768579680133973890350684045101660985183418303347649576018937605784399418567380287638534821191001624882485140717065582989597197976142121541891204587177060729868704470800449435236627944730410317533459260777235000493118448824487465126689098751128614607553217696036245098940785306610132055820188039365983492957270
+
+---- z32_digits.txt
+1.6421035661491642871762883751718150707750429993445079217025177526217666970121590125758264734657018163454504937903127971720458730816348360554152051133129894196982138268923646149749401754098848778404626937553014329628120679774523317697795307460580811410629020198475344979070680928205590986963994644304937112729020979304446433037137081037370878694571120460101043993027066800140257579739673612747113504214774660810215299816299538809033245597417891090276761778644305073781502728962695652276839230973447163530260488292266371149563985710532940354244520524692754912416453488026912253679497017113937628424800115209102005238906578064280787447610180059047821114018853685684597187706587846813008913664747725619361188084698708591720320275068359239046201457299468076546569502701422094803972132478925065269657155848877016325497982013439657267160368768256833550943176130342110663256258555951805089000153810036826428938121340744412443997705262927376581180002129353186368455839558261594542217833206609404233507636443731607358946705906619149672748249935531898626613962853152293196202641464354141517800665221173977716920433475362143546839993575794655682224582901769887943708500342834662061533221068878650165761526337437842732393221674925956472783841981263066201150349523569549324335300467530114510608489706671324557856857433887211540429435050760110153461780132743052532796547081090504615862403362730847012825916489848184274405724465067296979176034220724275683574814130692236227493734520685149997659482027763466804831463870962060596630100113755295355625332581955401672996983659241671840780482242624298148039642080403114355282141809909126311233529334426310126679105885815935697678805539689921439862252796663800674113192590994745568051800826061542848564194537978897705241166534821875622420306536492543431820195225849954994759105048921122814560163440976117723588002821396056827533805332102569421507502270417047143828924959841788335940133650985356847035580792619783072508387919892943082897571917063659567773358825774655366501
+
+== result: jobs all exit 0, compare_outputs.py exit status 0
+ALL CHECKS ENDED AS EXPECTED

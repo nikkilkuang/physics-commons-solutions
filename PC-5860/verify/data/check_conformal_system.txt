@@ -1,0 +1,3 @@
+dbar C modulo (S1)-(S4): 0
+seed 1 residuals (tr_K, phiphi, twist, trace_conf, Re C, Im C): [0, 0, 0, 0, 0, 0]
+seed 2 residuals (tr_K, phiphi, twist, trace_conf, Re C, Im C): [0, 0, 0, 0, 0, 0]

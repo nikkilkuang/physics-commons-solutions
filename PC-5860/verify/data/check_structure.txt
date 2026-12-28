@@ -1,0 +1,7 @@
+(1) tf nabla_(a nabla^e N_b)e = Delta N/2 - K N True
+    Gauss curvature at the origin = K True
+(2) conformal divergence (exact at a rational point) True
+(3) matrix identity (20 random rational cases) True
+(4) (R1) <=> delta(delta-1)S=-1/2|B^|^2 S True
+    S^2 d_a H = delta d_a S^2 - H d_a S^2 True
+(5) Delta f - h.grad f = (1/B)(p0 f_x)_x True

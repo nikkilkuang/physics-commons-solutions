@@ -1,0 +1,14 @@
+resonance (l0,n0)=(2,3), 2000 digits
+   z=zt-10^-1985: residual 4.56e-2026, gamma_2-n0 = 6.5185e-1985
+   z=zt+10^-1985: residual 3.36e-2026, gamma_2-n0 = -6.5185e-1985
+(1) proved: gamma_2(z)=3 for some z with |z-zt|<=10^-1985
+   gamma_2..gamma_400 enclosed, largest radius 1.3e-12; w=0.1046; N1=603; C=7.646 for kh>=399.6
+   n<=N1: n*dist(n,{gamma_l})>=0.4297 (n=38); k*dist(k n0,{gamma_l})>=0.2432 (k=61)
+   23226 lattice points enumerated
+(2) proved for this z: for all integers 1<=n<=10^980
+    n*dist(n,{gamma_l:l>=2}) >= 2.184e-04  (n!=3; attained near n~10^464)
+    n*dist(n,alpha*{1,2,..}) >= 8.219e-04  (attained near n~10^853)
+    and for all k with k*n0<=10^980:
+    k*dist(k*n0,{gamma_l})   >= 7.280e-05  (k>=2; attained near k~10^463)
+    k*dist(k*n0,alpha*{1,2,..}) >= 2.436e-03  (attained near k~10^468)
+time 7s

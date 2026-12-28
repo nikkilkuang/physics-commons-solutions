@@ -1,0 +1,4 @@
+power series  stored digits     accepted: True
+power series  shifted by 1e-60  rejected: True
+Gegenbauer    stored digits     accepted: True
+Gegenbauer    shifted by 1e-60  rejected: True

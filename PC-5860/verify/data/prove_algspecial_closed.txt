@@ -1,0 +1,9 @@
+TRUE   (12.19) reproduces g_c for all z, c from the data at rho=0 (orientation +1)
+TRUE   (12.19) reproduces g_c for all z, c from the data at rho=0 (orientation -1)
+TRUE   for g_c the complex expansion of l is c/(1 -+ i w x), and l is free of shear
+TRUE   control: a wrong Psi_2 is detected
+TRUE   control: a wrong Lambda is detected
+       29.5s
+TRUE   (12.19) for the Kerr-NUT-(A)dS metrics (all m, n, epsilon, b, Lambda), with exactly one relative sign of the two imaginary parts
+TRUE   (12.19) for the Robinson-Trautman metrics with arbitrary P(u,X,Y) (type II in general)
+ALL TRUE  33.1s

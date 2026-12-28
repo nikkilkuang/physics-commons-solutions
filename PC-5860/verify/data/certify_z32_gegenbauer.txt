@@ -1,0 +1,5 @@
+resonance (l0,n0)=(3,2), 120 digits
+   (Galerkin) z=zt-10^-105: residual 7.83e-125, gamma_3-n0 = 8.9961e-106
+   (Galerkin) z=zt+10^-105: residual 4.13e-125, gamma_3-n0 = -8.9961e-106
+(1) proved: gamma_3(z)=2 for some z with |z-zt|<=10^-105
+time 2s

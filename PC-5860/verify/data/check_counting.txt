@@ -1,0 +1,2 @@
+counting lemma: 348 bad sets, all trees of weight <= 110: bound holds: True; near-equality (gap<1/2) cases: 861
+negative control (no separation, Q=8): bound violated: True

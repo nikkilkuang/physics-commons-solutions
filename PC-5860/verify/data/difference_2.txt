@@ -1,0 +1,5 @@
+component 00, relative order r^0: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 0), (1, 1): (0, 0, 0), (2, 0): (1, 1, 0), (2, 1): (0, 0, 0)}  as claimed: True
+component 00, relative order r^1: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 1), (1, 1): (0, 0, 1), (2, 0): (1, 2, 1), (2, 1): (0, 1, 1), (2, 2): (-1, 0, 1)}  as claimed: True
+component 01, relative order r^0: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 1, 0), (1, 1): (0, 0, 0), (2, 0): (1, 1, 0), (2, 1): (0, 0, 0)}  as claimed: True
+component 01, relative order r^1: (total degree in (n,M), degree in M, degree of denominator) of coefficients of d^k Y_i (i,k): {(1, 0): (1, 2, 1), (1, 1): (0, 1, 1), (1, 2): (-1, 0, 1), (2, 0): (1, 2, 1), (2, 1): (0, 1, 1), (2, 2): (-1, 0, 1)}  as claimed: True
+structure lemma (8.9), linearised, for all modes e^{i m phi}: True

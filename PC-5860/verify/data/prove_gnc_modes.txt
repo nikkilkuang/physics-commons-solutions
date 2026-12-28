@@ -1,0 +1,6 @@
+near-horizon equation TF(nabla_(a h_b)-h_a h_b/2)=0 for the background: True
+mode formula for S11+i S12 vanishes identically in Q(w,x)[s,m,i]: True 
+mode formula for S11-i S12 vanishes identically in Q(w,x)[s,m,i]: True 
+exponents at x=+1 are +-|m-2|/2: True
+exponents at x=-1 are +-|m+2|/2: True
+S is trace-free: True  time 3s

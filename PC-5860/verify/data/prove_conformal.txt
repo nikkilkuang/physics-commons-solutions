@@ -1,0 +1,2 @@
+reduction (tr_K, phiphi, tphi, ss+uu, Re C, Im C) proved symbolically: [True, True, True, True, True, True] 0s
+dbar C modulo (S1)-(S4) = 0

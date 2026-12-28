@@ -1,0 +1,1 @@
+{'rr': True, 'ra': [True, True], 'vr': True, 'ab': [True, True, True], "(R4') tracefree": [True, True]} 0s

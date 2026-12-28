@@ -1,0 +1,5 @@
+(b) on R=1: same g(K,.) True ; same dK_flat True ; same induced metric True
+(c) det(v,phi block)=-j^2 Delta p0: True
+(d) scaling limit is g_NH: True
+(e) a1=-2eta/3: True ; b1: True ; c1: True ; A1=k0: True ; h1: True
+0s

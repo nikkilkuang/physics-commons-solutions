@@ -1,0 +1,1 @@
+near-horizon linearisation (8.10): all 12 coefficients vanish identically in Q(w,x,s): True 51s

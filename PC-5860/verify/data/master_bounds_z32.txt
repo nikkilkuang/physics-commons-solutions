@@ -1,0 +1,1 @@
+z=1.642104: min over 2<n<120 of |Y_n(0)| n^{5/2}/delta1 = 9.186, |Y_n'(0)| n^{3/2}/delta1 = 9.077  (normalised Y_n=d^2+...)

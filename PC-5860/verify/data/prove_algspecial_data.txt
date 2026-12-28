@@ -1,0 +1,17 @@
+TRUE   on r=0 the components R_{rabc} (they give Psi_3) contain only the orders 0 and 1 in r
+TRUE   on r=0 the components R_{abcd} and R_{vrab} (they give Psi_2) contain only the order 0
+TRUE   control: R_{rarb} (Psi_4) contains the order 2
+TRUE   on r=0 R_{abcd} is the curvature tensor of gamma, and R_{vrab} is (dh)_{ab}/2 up to sign; so Psi_2=0 iff K_gamma=Lambda/3 and dh=0
+TRUE   K is a repeated principal null direction on r=0: R_{vavb}=R_{vabc}=R_{vrva}=0
+       1.3s
+TRUE   l=N+b^a d_a-|b|^2 K/2 with N null, g(N,K)=1, g(N,d_a)=0, b_a=g(l,d_a)
+TRUE   h_a=-2g(nabla_a K,N) is the one-form of (0.1)
+TRUE   (12.20): beta_vv=0, beta_va=beta_av=h_a/2, beta_ab=mu1_ab/2+D_a b_b
+TRUE   the weighted mean (12.2) of g_c is 12c/((1+z)(3+z))
+TRUE   R(N,d_a,d_b,d_c) of g_c on H is obtained from (gamma,h,mu1)
+TRUE   for g_c: Re(-M/(1-iwx)^3) = -(K_gamma-Lambda/3)/2
+TRUE   for g_c Psi_2=C(l,m,n,mbar) and e=g(nabla_{mbar} l,m) are -M/(1-s i w x)^3 and c/(B(1-s i w x)) with the same sign s, for both orientations
+       44.6s
+TRUE   (12.21) is an isometry of g_c and an involution
+TRUE   it maps d_rho to (2 rho_c^2/D) l^c, where l^c is null and tends to K/B
+ALL TRUE  50.1s

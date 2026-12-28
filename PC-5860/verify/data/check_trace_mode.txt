@@ -1,0 +1,4 @@
+tr mu_1 (Kerr, v=const) = 4/((w**2 + 1)*(w**2*x**2 + 1))
+(a) c* = 12/((w**2 + 1)*(w**2 + 3))  equals 12/((1+z)(3+z)): True
+(b) trace shift under change of cut exact: True
+(c) NH: tr mu_1 = 0 ; shift: True

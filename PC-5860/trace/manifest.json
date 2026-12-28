@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-5860",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-26T20:50:51Z",
+  "ended": "2026-12-27T20:46:05Z",
+  "events": 5006,
+  "events_with_time": 5006,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the run is included, from the task prompt (2026-12-26T20:50:51Z) to its last event (2026-12-27T20:46:05Z), shortly before the end of its 24-hour budget. The events of the subagents that it started (29 Agent calls: the readers (a)-(bb) of its write-up and helpers) are not included; their reports reached the main agent as tool results and notifications, which are included.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (1,144 outputs, 8,557,730 characters), outputs that are mostly numbers (tables) to 400 characters (297 outputs, 650,842 characters), and string fields of tool inputs (commands, code) to 2000 characters (446 inputs, 1,523,772 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion (10,415 records): the internal records of the Claude Code session file (copies of the API requests, with the system prompt and the tool listings; copies of tool calls; routing, queue, mode and cost records) and the harness's attachments (environment, listings, reminders, file snapshots). Kept: all user, assistant and system records, and the 64 notifications of finished background commands and subagents that the harness delivered to the agent, as system notes.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures were omitted."
+  ],
+  "removed": {
+    "home directory": 86
+  },
+  "sources": [
+    {
+      "file": "filtered.jsonl",
+      "sha256": "67945274fe52491b101095b798134ca56d168e2df394e21c2d3b9cfe7e9987b6",
+      "records": 6438
+    }
+  ]
+}

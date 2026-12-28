@@ -1,0 +1,13 @@
+1. identity for an arbitrary metric, 1-form and function: True
+   control, factor 1 instead of 1/2 (must be False): False
+2. data (0.1): Ric = h h/2 - sym D h + Lambda gamma: True
+   Z = B h + dB is Killing: True ; Z = -k0 d/dphi: True ; Z = 0 at the poles, where B is maximal: True
+   not static, d h != 0: True
+3. (x,phi) -> (-x,phi+pi) preserves the near-horizon metric and Kerr-(A)dS: True
+4. any metric in GNC, any xi, X tangent to H: g([K,xi],X) + X(eta) + h(X) eta = (L_xi g)(K,X) on H: True
+   H is totally geodesic: True ; second derivative of f K minus f times that of K is the K-multiple in (12.26): True
+   example: C = v^2/2 d_v - (v r + 1/E) d_r - (k0 v/E) d_phi is a Killing field of (1.1): True ; eta = -B/E: True ; d eta + eta h = -b (d_phi)^flat with b = -k0/E: True
+5. (11.1), any metric in GNC, any new cut v = f(x,phi): N' is the null normal of the cut with g(N',K) = 1: True ; dot mu' = dot mu - 2 D df + h df + df h: True
+6. any metric in GNC, any xi: (L_xi g)_ab = eta dot mu_ab + (L_beta gamma)_ab on H: True
+   (1.1): GNC radius B r, so F = g(K,K)/(B r)^2; on the axis x = 1 F = -E/(1+z): True
+   third Killing field for arbitrary B(x), gamma(x) and constants k0, E: E /= 0: True ; E = 0, d_r + k0 v d_phi: True

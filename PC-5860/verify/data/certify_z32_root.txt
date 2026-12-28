@@ -1,0 +1,5 @@
+resonance (l0,n0)=(3,2), 2000 digits
+   z=zt-10^-1985: residual 5.73e-2020, gamma_3-n0 = 8.9961e-1986
+   z=zt+10^-1985: residual 5.72e-2020, gamma_3-n0 = -8.9961e-1986
+(1) proved: gamma_3(z)=2 for some z with |z-zt|<=10^-1985
+time 21s

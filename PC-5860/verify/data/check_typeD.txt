@@ -1,0 +1,3 @@
+sqrt(z)=4/5: Kerr-(A)dS Ric=lam g True, type D & Psi2 True ; near-horizon Ric=lam g True, type D & Psi2 True
+sqrt(z)=13/10: Kerr-(A)dS Ric=lam g True, type D & Psi2 True ; near-horizon Ric=lam g True, type D & Psi2 True
+sqrt(z)=3/2: Kerr-(A)dS Ric=lam g True, type D & Psi2 True ; near-horizon Ric=lam g True, type D & Psi2 True

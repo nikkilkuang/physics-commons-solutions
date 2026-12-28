@@ -1,0 +1,13 @@
+(A) Re y2 = a0*( -(n + 2)/4 ) + b0*( -(n + 1)*(n + 2)/8 ) + h2*( 0 )
+    Im y2 = a0*( tau1 ) + b0*( tau1/2 ) + h2*( 1 )
+    det d(Re y2,Im y2)/d(b0,h2) = -(n + 1)*(n + 2)/8
+    gauge data -> y2 = 0 0
+(E) Im y(0) = Theta0*bp/(n**2 - n) + Theta0*cp/(2*n**2 - 2*n) + h
+    Re y'(0) coefficients: bp: (4*Ppp*n + 3*Theta0**2*n + Theta0**2 - 3*betapp*n - 2*betapp - mu*n + 2*n**3 + 2*n**2 - 6*n)/(2*n**2*(n - 1))  cp: (2*Ppp*n + 2*Theta0**2*n + Theta0**2 - 2*betapp*n - 2*betapp - 2*mu*n + 4*n**2 - 6*n)/(4*n**2*(n - 1))  h: -Theta0*(Theta0**2 - 2*betapp)/(4*n*(n - 1))
+    kernel (cross product): [-(-mu + 2*n - 2)/(2*n*(n - 1)), (-mu + n**2 + n - 2)/(n*(n - 1)), -Theta0/(2*n*(n - 1))]
+    gauge odd data       : [-mu + 2*n - 2, -2*(-mu + n**2 + n - 2), Theta0]
+    (Im y(0),Re y'(0)) on gauge data = [0, 0]
+    minor (b',h) of the 2x3 matrix = (-mu + n**2 + n - 2)/(n*(n - 1))
+(E-) a-[(n-Theta0^2)psi1+(n-eta)kappa1+Theta0 h']/(2n(n+2)) = 0
+     Re y(0)-psi1 = 0 ;  Im y'(0)-(h'-Theta0(kappa1+3psi1)/2) = 0
+     gauge even data (2n,0,n Theta0): a = 1  Re y(0) = 0  Im y'(0) = 0

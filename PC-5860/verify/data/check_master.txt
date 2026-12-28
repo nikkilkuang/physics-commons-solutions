@@ -1,0 +1,3 @@
+(i) dR(l,m,l,m) closed form exact at 3 random points: True
+(ii) (H_z - E n(n+1)) y = 0 modulo constraints, 4 random points: True
+(iii) constraints propagate, 4 random points: True

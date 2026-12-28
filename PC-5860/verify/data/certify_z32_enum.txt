@@ -1,0 +1,11 @@
+resonance (l0,n0)=(3,2), 2000 digits
+   gamma_2..gamma_400 enclosed, largest radius 2.0e-12; w=0.5068; N1=260; C=38.74 for kh>=398.1
+   n<=N1: n*dist(n,{gamma_l})>=0.07767 (n=11); k*dist(k n0,{gamma_l})>=0.1181 (k=31)
+   31909 lattice points enumerated
+(2) proved for this z: for all integers 1<=n<=10^980
+    n*dist(n,{gamma_l:l>=2}) >= 1.467e-04  (n!=2; attained near n~10^529)
+    n*dist(n,alpha*{1,2,..}) >= 2.037e-05  (attained near n~10^356)
+    and for all k with k*n0<=10^980:
+    k*dist(k*n0,{gamma_l})   >= 7.339e-05  (k>=2; attained near k~10^529)
+    k*dist(k*n0,alpha*{1,2,..}) >= 4.075e-05  (attained near k~10^356)
+time 4s

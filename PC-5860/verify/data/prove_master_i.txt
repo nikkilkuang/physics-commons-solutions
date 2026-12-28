@@ -1,0 +1,1 @@
+(i) holds identically in Q(w,x,n,c): True  11s

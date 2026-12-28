@@ -1,0 +1,5 @@
+z=0.696828 n=  6.0  rel. error of y vs multiple of Y_n: 3.3e-06 ; equator map: 2.8e-06
+z=0.696828 n= 31.7  rel. error of y vs multiple of Y_n: 2.3e-06 ; equator map: 2.2e-06
+z=1.642104 n=  4.0  rel. error of y vs multiple of Y_n: 2.6e-06 ; equator map: 2.2e-06
+z=1.642104 n= 57.3  rel. error of y vs multiple of Y_n: 2.5e-06 ; equator map: 2.5e-06
+z=2.600000 n=  9.1  rel. error of y vs multiple of Y_n: 2.3e-06 ; equator map: 2.0e-06
