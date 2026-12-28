@@ -1,0 +1,12 @@
+1. 200 random reflection matrices: [c, c^*] = 1 and [c, f^*] = 0 to 4e-15
+   |t|^2 + |r|^2 = 1 to 3e-07
+2. long periods: kappa = 0.04255
+   300 earlier packets in B, cut = 1e-06; period (r_h): kappa (commutator with still earlier radiation)   60: 0.0488 (1e-01); 91: 0.0447 (1e-01); 123: 0.0436 (1e-01); 163: 0.0432 (2e-01); 322: 0.0427 (2e-01)
+   100 earlier packets in B, cut = 1e-06; period (r_h): kappa (commutator with still earlier radiation)   60: 0.0489 (2e-01); 91: 0.0447 (3e-01); 123: 0.0436 (3e-01); 163: 0.0432 (3e-01); 322: 0.0427 (4e-01)
+   300 earlier packets in B, cut = 1e-04; period (r_h): kappa (commutator with still earlier radiation)   60: 0.0503 (8e-02); 91: 0.0459 (1e-01); 123: 0.0447 (1e-01); 163: 0.0446 (1e-01); 322: 0.0479 (2e-01)
+   0 earlier packets in B, cut = 1e-06; period (r_h): kappa (commutator with still earlier radiation)   60: 0.0500 (1e+00); 91: 0.0450 (1e+00); 123: 0.0438 (1e+00); 163: 0.0432 (1e+00); 322: 0.0428 (1e+00)
+   long periods without c where Gamma < q: q = 1e-06: 0.0427; q = 1e-05: 0.0438; q = 1e-04: 0.0495; q = 1e-03: 0.0739
+3. kappa with Hawking's spectrum 0.04255; only the luminosity known: 0.06002 (multiplier 0.9133/T_H, 0.872 times Hawking's number of quanta), 300 other spectra at most 0.06002; largest deviation 0.0338 S0 = 5.66 % of the maximum
+   no condition on the emission: per unit of time at most 0.08264 times Hawking's loss of S_BH (reached with 0.531 times his luminosity); second grid agrees to 1e-10
+4. absorption probabilities Gamma + eps for l <= L: kappa with Hawking's mean numbers / if only the luminosity is Hawking's:  eps = 0e+00, L = 3: 0.0425 / 0.0600; eps = 0e+00, L = 8: 0.0425 / 0.0600; eps = 0e+00, L = 30: 0.0425 / 0.0600; eps = 1e-04, L = 3: 0.0445 / 0.0799; eps = 1e-04, L = 8: 0.0445 / 0.1745; eps = 1e-04, L = 30: 0.0445 / 1.2985; eps = 1e-03, L = 3: 0.0524 / 0.2559; eps = 1e-03, L = 8: 0.0524 / 1.1013; eps = 1e-03, L = 30: 0.0524 / 6.1810
+ALL CHECKS PASSED

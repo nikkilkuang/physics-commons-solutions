@@ -1,0 +1,10 @@
+   s = 1, l = 1: |t|^2 + |r|^2 = 1 to 3e-07; Gamma against greybody.py 4e-06; fall of S_BH per packet 1.10e-03
+   s = 1, l = 2: |t|^2 + |r|^2 = 1 to 3e-07; Gamma against greybody.py 3e-06; fall of S_BH per packet 1.33e-05
+   s = 1, l = 3: |t|^2 + |r|^2 = 1 to 3e-07; Gamma against greybody.py 3e-06; fall of S_BH per packet 1.42e-07
+   s = 1, l = 4: |t|^2 + |r|^2 = 1 to 4e-08; Gamma against greybody.py 2e-07; fall of S_BH per packet 6.79e-10
+   s = 2, l = 2: |t|^2 + |r|^2 = 1 to 3e-07; Gamma against greybody.py 3e-06; fall of S_BH per packet 7.60e-05
+   s = 2, l = 3: |t|^2 + |r|^2 = 1 to 3e-07; Gamma against greybody.py 3e-06; fall of S_BH per packet 5.07e-07
+   s = 2, l = 4: |t|^2 + |r|^2 = 1 to 1e-07; Gamma against greybody.py 8e-07; fall of S_BH per packet 2.59e-09
+one packet lasts 3.98 r_h; kappa for a long time 0.04255; with a single reflected packet 0.606
+period (r_h): kappa   12: 0.20192; 20: 0.08826; 28: 0.05555; 36: 0.04652; 44: 0.04384; 52: 0.04299; 60: 0.04270; 68: 0.04261; 84: 0.04256; 91: 0.04255; 123: 0.04255; 179: 0.04255; 322: 0.04255
+ALL CHECKS PASSED

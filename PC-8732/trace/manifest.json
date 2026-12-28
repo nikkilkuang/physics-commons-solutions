@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-8732",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-26T20:50:32Z",
+  "ended": "2026-12-27T20:43:40Z",
+  "events": 5960,
+  "events_with_time": 5960,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the 24-hour run is included, from the task prompt (2026-12-26T20:50:32Z) to the agent's final message (2026-12-27T20:43:40Z). The events of the 25 subagents that it launched (fresh-context reviewers of the same model) are not included; their launches and the notifications of their completion are.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (1,649 outputs, 13,117,069 characters), outputs that are mostly numbers (tables) to 400 characters (217 outputs, 507,691 characters), and string fields of tool inputs (commands, code) to 2000 characters (629 inputs, 2,457,721 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion (11,630 records): the internal records of the Claude Code session file (copies of the API requests, with the system prompt and the tool listings; copies of tool calls; routing, queue and cost records) and the harness's attachments (environment, listings, reminders, status lines). Kept: all user, assistant and system records (7,627), and the 76 notifications of finished background commands and finished subagents that the harness delivered to the agent, as system notes.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures were omitted."
+  ],
+  "removed": {
+    "home directory": 204
+  },
+  "sources": [
+    {
+      "file": "filtered.jsonl",
+      "sha256": "6099b7b250917ce73be4d4f165c6204a12f2af8548fa476befa02eed6c64abf2",
+      "records": 7703
+    }
+  ]
+}

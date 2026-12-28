@@ -1,0 +1,1 @@
+s=2 l=2.0..9.0 nw=120 max flux-normalised error 3.7e-11

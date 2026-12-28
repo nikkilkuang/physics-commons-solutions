@@ -1,0 +1,28 @@
+1. how much faster the entropy of the hole can fall (or how much slower it can grow) than S_BH
+   T/T_H    kappa      second quadrature   entropy production of the evaporation   largest deviation if the surroundings are there after the Page time
+   0.00    0.04255      0.04255             0.4847                                 0.02438 S0
+   0.25    0.04255      0.04255             0.4694                                 0.02439 S0
+   0.50    0.04268      0.04268             0.3798                                 0.02446 S0
+   0.70    0.04111      0.04111             0.2404                                 0.02360 S0
+   0.80    0.03527      0.03527             0.1587                                 0.02036 S0
+   0.90    0.02196      0.02196             0.0771                                 0.01284 S0
+   0.95    0.01204      0.01204             0.0378                                 0.00711 S0
+   0.99    0.00257      0.00257             0.0074                                 0.00153 S0
+   1.01   -0.00264     -0.00264            -0.0074                                 -
+   1.05   -0.01395     -0.01395            -0.0361                                 -
+   1.10   -0.02954     -0.02954            -0.0704                                 -
+   beta = 1.48469, S_BH(u_P)/S0 = 0.59754;  photons alone 0.0441 (beta 1.5003), gravitons alone 0.0288 (beta 1.3482)
+   correlation of what comes out with what is reflected = 0.9122 of the entropy production beta - 1
+   per quantum that comes out: S_BH falls by 5.922, the deviation grows at most by 0.2519 (simple bound 0.2522, for every barrier 1), so kappa <= 0.1689 without the greybody factors
+   reversible history, grown at (1+e)T_H and evaporated at (1-e)T_H: largest deviation 0.0052 S0 (e = 0.01), 0.0260 S0 (e = 0.05), 0.0515 S0 (e = 0.1);  grown at 1.05 T_H, evaporated in empty space: 0.0565 S0
+   entropy of the thermal radiation that falls in and is absorbed, in units of the entropy that the hole loses: 0.40 (T = 0.8 T_H), 1.25 (T = 0.9 T_H), 3.01 (T = 0.95 T_H), 17.17 (T = 0.99 T_H)
+   a hole that is maximally mixed at its formation (S = S0): largest deviation from S_BH 0.0408 S0
+   kappa if <c*f> is smaller by the fraction eta: 0.0425 (eta = 0), 0.0428 (eta = 0.0001), 0.0447 (eta = 0.001), 0.0594 (eta = 0.01)
+   thermal waves from the direction of the horizon in the lowest partial waves (photons l = 1, gravitons l = 2): 354 times the entropy that S_BH loses
+2. S(B) - S(A) - [g(n) - g((1-Gamma)n)]: largest value -9.8e-06 for 3000 states of one mode, -4.9e-04 for 1000 states of two modes; thermal state -2.7e-13
+3. hole of 7 qubits with a barrier, 300 steps: largest value of S(R) - S(R') - [h(p) - h((1-Gamma)p)] = -9.7e-03
+   reflected waves that are never used again: the same difference is 2.2e-16 in every step (equality)
+4. reflected packets turned into new ones: mutual information of the new packets and the rest 2.97 (n = 0.05, Gamma = 0.5, 10000 -> 4458 packets); 3.66 (n = 0.05, Gamma = 0.5, 100000 -> 54079 packets); 4.63 (n = 0.05, Gamma = 0.5, 1000000 -> 570807 packets); 3.15 (n = 0.5, Gamma = 0.5, 10000 -> 6152 packets); 4.19 (n = 0.5, Gamma = 0.5, 100000 -> 64252 packets); 5.30 (n = 0.5, Gamma = 0.5, 1000000 -> 651147 packets); 2.53 (n = 2.0, Gamma = 0.3, 10000 -> 8328 packets); 3.57 (n = 2.0, Gamma = 0.3, 100000 -> 84706 packets); 4.69 (n = 2.0, Gamma = 0.3, 1000000 -> 851560 packets)
+5. other massless fields, kappa (deviation and fall of S_BH per quantum): scalar 0.0893 (0.2512, 2.812); neutrino 0.0612 (0.2591, 4.235); photons 0.0441 (0.2521, 5.714); gravitons 0.0288 (0.2503, 8.694);  every mixture: kappa <= 0.0893, deviation <= 0.0533 S0 = 8.2 % of the maximum;  second grid of greybody factors: kappa equal to 3e-12
+6. amplified waves: c is thermal with n + a(1+n) quanta to 1e-16; S(b) - S(c) + growth of S_BH = relative entropy of c to b to 7e-15 (200 cases)
+ALL CHECKS PASSED
