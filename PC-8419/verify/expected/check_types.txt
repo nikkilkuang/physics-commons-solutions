@@ -1,0 +1,14 @@
+A      phi:0     phi_x:0     phi_z:0     phi_xx:1        phi_xz:1       
+E      phi:0     phi_x:0     phi_z:0     phi_xx:1        phi_xz:0       
+calR   phi:0     phi_x:1     phi_z:1     phi_xx:2        phi_xz:2       
+calN   phi:0     phi_x:log   phi_z:0     phi_xx:1        phi_xz:1       
+V      phi:0     phi_x:0     phi_z:0     phi_xx:1        phi_xz:log     
+V_z    phi:0     phi_x:log   phi_z:0     phi_xx:1        phi_xz:1       
+V^(1)  phi:0     phi_x:log   phi_z:0     phi_xx:1        phi_xz:1       
+calG   phi:log   phi_x:1     phi_z:1     phi_xx:2        phi_xz:2       
+G      phi:log   phi_x:1     phi_z:1     phi_xx:2        phi_xz:2       
+F      phi:0     phi_x:log   phi_z:log   phi_xx:1        phi_xz:1       
+Y_v: RHS type log, d_x RHS 1, d_z RHS 1  -> OK
+N_v: RHS type 0, d_x RHS 1, d_z RHS 0  -> OK
+m_v: RHS type 0, d_x RHS 1, d_z RHS 0  -> OK
+type count: PASS

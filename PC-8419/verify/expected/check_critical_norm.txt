@@ -1,0 +1,21 @@
+Part 1: expansion of the sections of outgoing cones (40 digits)
+  ok   theta[U_0] = 2/(r|grad U_0|)   largest relative deviation 2.41e-40
+  minimum of theta[U_0] on the samples: 1.20464
+  ok   negative control: spheres r=const of a wavy spacelike slice   min theta[r] = -1.967, min theta[U_0] = 1.662
+Part 2: contact points of closed surfaces
+  ok   identity (10.11)   largest relative error 3.7e-14 at 324 contact points
+  ok   normals agree
+  ok   -Hess(U_xi|_S) >= 0
+  ok   theta[U_xi] > 0 for |xi| <= 0.15   minimum 1.7543
+  ok   contact set is a graph over the sphere, slope <= 1
+  ok   det Q <= C z^-2 theta_0^2   largest ratio 0.293 (surfaces of size 1e-5 ... 1)
+Part 3: area formula (10.10) and lower bound (10.8) on the whole contact set
+  ok   int int det Q dtau domega = vol(ball)   ratio 1.027 on average, 0.979 ... 1.087 for 18 surfaces
+  ok   int theta_0^2 dA over S_+ >= c   smallest value 0.953 (|xi| <= 0.3), smallest theta_0 1.643
+Part 4: trace estimates
+  ok   trace/(2^(k/2) L2) <= sqrt(2/pi) for all graphs, also for the graph of the maximum of |f|   maximum 0.664, bound 0.798
+  ok   phi(zeta)^2 <= 3 int_{zeta/2}^{zeta} (phi^2+z^2 phi_z^2) dz/z   largest quotient 1.443
+Part 5: pointwise estimate of Step 3 and the weights (10.15), 10^5 random perturbations
+  ok   |theta-theta_0| <= C(|h|(1+|Hess U|/|dU|)+|grad h|+|k|)   largest quotient 1.18, 1.19, 1.16, 1.14, 1.22 for z in [1e-6,1e-5], [1e-4,1e-3], [1e-2,1e-1], [0.1,0.5], [0.5,0.9]
+  ok   |h| = |b|, |k| = z|kbar|, |grad h| <= z|grad_bar b| + C|b|   C = 2.43
+PASS

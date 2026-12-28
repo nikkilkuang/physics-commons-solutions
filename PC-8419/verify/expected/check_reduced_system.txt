@@ -1,0 +1,5 @@
+A: wave eq forms proportional: 0 0
+B: remainder equation residual: 0
+C: C_z/C = z*Derivative(B(v, z), z)**2
+D: z^3 coefficient of e^chi: 0
+D: z^-1 term: 0  z^0 term =>  mu_v = -3*Q0(v)*Derivative(b(v), v) + 3*Derivative(b(v), v)**4/2 + Derivative(b(v), (v, 2))**2

@@ -1,0 +1,31 @@
+ellipsoid: T = 0.12; focal points before T on 36% of the wave front; 60 of 60 maxima converged; volume ratio at contact points 3.03 to 4.23
+  ok   (1) no focal point up to q
+  ok   (2) direction of the generator = gradient of U_xi   largest difference 5.5e-09
+  ok   (3) expansion of the wave front >= expansion of the level set   smallest difference 6.31
+  ok   (4) expansion decreases along the generator
+  ok       no point of K has a larger U_xi   largest excess -2.9e-03
+peanut: T = 0.10; focal points before T on 24% of the wave front; 60 of 60 maxima converged; volume ratio at contact points 1.73 to 2.22
+  ok   (1) no focal point up to q
+  ok   (2) direction of the generator = gradient of U_xi   largest difference 3.0e-08
+  ok   (3) expansion of the wave front >= expansion of the level set   smallest difference 4.33
+  ok   (4) expansion decreases along the generator
+  ok       no point of K has a larger U_xi   largest excess -7.8e-03
+corrugated sphere: T = 0.10; focal points before T on 20% of the wave front; 60 of 60 maxima converged; volume ratio at contact points 1.32 to 2.82
+  ok   (1) no focal point up to q
+  ok   (2) direction of the generator = gradient of U_xi   largest difference 1.5e-07
+  ok   (3) expansion of the wave front >= expansion of the level set   smallest difference 2.38
+  ok   (4) expansion decreases along the generator
+  ok       no point of K has a larger U_xi   largest excess -1.1e-03
+torus: T = 0.08; focal points before T on 38% of the wave front; 60 of 60 maxima converged; volume ratio at contact points 1.62 to 2.25
+  ok   (1) no focal point up to q
+  ok   (2) direction of the generator = gradient of U_xi   largest difference 8.3e-09
+  ok   (3) expansion of the wave front >= expansion of the level set   smallest difference 4.55
+  ok   (4) expansion decreases along the generator
+  ok       no point of K has a larger U_xi   largest excess -1.0e-03
+tube around a limacon (immersed): T = 0.06; focal points before T on 52% of the wave front; 60 of 60 maxima converged; volume ratio at contact points 1.98 to 2.95
+  ok   (1) no focal point up to q
+  ok   (2) direction of the generator = gradient of U_xi   largest difference 1.2e-08
+  ok   (3) expansion of the wave front >= expansion of the level set   smallest difference 8.31
+  ok   (4) expansion decreases along the generator
+  ok       no point of K has a larger U_xi   largest excess -3.2e-03
+PASS (42s)

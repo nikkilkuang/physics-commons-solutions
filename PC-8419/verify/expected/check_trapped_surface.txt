@@ -1,0 +1,7 @@
+Part 1: r1=2/5: f=-2.340000, k=3.824265, a=2.304365; tr_S K ranges in [-7.6485,-1.5199]
+  need 2/rho < k-a = 1.519900, i.e. rho > 1.3159; chosen rho=2: max theta_pm = -0.519900
+  extents: |x|<=rho/r1=5.0, v-width 2 rho/sqrt|f|=2.6149
+  condition k>a holds iff r^3<1/4: solve -> 0.629960524947437  (1/4)^(1/3)= 0.6299605249474366
+Part 2 (exact black brane): max theta_+ = -0.519900, max theta_- = -2.519900  (both must be <0)
+   v-range of S: [0.143,2.757], kick over at v=0.050
+Part 2 (numerical kicked solution, delta=0.05): max theta_+ = -0.519877, max theta_- = -2.519897  (both must be <0)

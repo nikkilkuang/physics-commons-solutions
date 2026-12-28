@@ -1,0 +1,4 @@
+g^{vv}, g^{vx} = 0 0
+nu=z : 2*z*P(v, z, x)*exp(-chi(v, z, x))
+nu=x with P=0: z*(-z*Derivative(Q(v, z, x), z) + 2*Q(v, z, x))*exp(-chi(v, z, x))    [= -e^{-chi} z^4 d_z(Q/z^2) ? diff: 0 ]
+nu=v with P=Q=0: z*(-z*Derivative(S(v, z, x), z) + 2*S(v, z, x))*exp(-chi(v, z, x))    [diff from -e^{-chi} z^4 d_z(S/z^2): 0 ]

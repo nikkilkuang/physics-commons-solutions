@@ -1,0 +1,26 @@
+1. parity at scri
+  [ok] E_3A, H_AB, H_33 are exactly the odd components
+  [ok] curl H has the parities of E, curl E those of H
+  [ok] div E = (even, even, odd), div H = (odd, odd, even)
+  [ok] control: H_12 even instead of odd: some components have no parity
+2. weights of the Schouten tensor of the Weyl connection on the initial surface
+     a   lowest power of z in Theta L(f_i,f_j): 0, in Theta L(f_i,f_0): 1   needed >= 0
+  [ok] weight of a as claimed, and attained
+     da  lowest power of z in Theta L(f_i,f_j): 1, in Theta L(f_i,f_0): -   needed >= 1
+  [ok] weight of da as claimed, and attained
+     b   lowest power of z in Theta L(f_i,f_j): -, in Theta L(f_i,f_0): 1   needed >= 1
+  [ok] weight of b as claimed, and attained
+3. formula (C.1) on the static gauge of Schwarzschild-AdS with a generic origin
+     D_r X, component E_11: -0.791688789715   formula (C.1): -0.791688789715   initial term: 0.01846
+     D_r X, component E_33: 1.58337757943   formula (C.1): 1.58337757943   initial term: -0.03692
+     D_t X, component E_11: 0.0581914764941   formula (C.1): 0.0581914764941   initial term: 0.037985
+     D_t X, component E_33: -0.116382952988   formula (C.1): -0.116382952988   initial term: -0.075969
+  [ok] (C.1) holds (largest relative difference 9.7e-21)
+4. illustration: linearised Bianchi equations in a slab with reflecting walls, focusing waves of increasing frequency
+     |k|<= 3: sup|W|/|W|_H1 = 1.164   sup|X|/|W|_H1 = 0.797   |dX|_L6/(|W(t)|_L6+|W(0)|_L6) = 0.298   E_3A,H_AB,H_33 at the wall (relative): 0e+00
+     |k|<= 6: sup|W|/|W|_H1 = 1.629   sup|X|/|W|_H1 = 0.799   |dX|_L6/(|W(t)|_L6+|W(0)|_L6) = 0.369   E_3A,H_AB,H_33 at the wall (relative): 0e+00
+     |k|<=12: sup|W|/|W|_H1 = 2.315   sup|X|/|W|_H1 = 0.721   |dX|_L6/(|W(t)|_L6+|W(0)|_L6) = 0.355   E_3A,H_AB,H_33 at the wall (relative): 0e+00
+     |k|<=22: sup|W|/|W|_H1 = 3.111   sup|X|/|W|_H1 = 0.660   |dX|_L6/(|W(t)|_L6+|W(0)|_L6) = 0.366   E_3A,H_AB,H_33 at the wall (relative): 0e+00
+  [ok] sup|W| is not controlled by the H^1 norm, sup|X| and |dX|_L6 are
+  [ok] the conditions E_3A = H_AB = H_33 = 0 persist at the wall
+PASS

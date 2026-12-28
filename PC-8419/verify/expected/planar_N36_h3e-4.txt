@@ -1,0 +1,11 @@
+N = 36  normalisation A = 1.871208591447381
+delta                       mu_after                 maxq_at_delta                  max|B|_after                max|B_z|_after          max|F-(1-z^3)|_after   rel.constraint_residual_z=1
+0.2                     5.000030e-01                  3.968571e-04                  5.327969e-03                  5.120432e-03                  1.053364e-04                  7.812679e-06
+0.1                     5.000004e-01                  1.403011e-04                  2.148133e-03                  2.255747e-03                  1.316665e-05                  7.802242e-06
+0.05                    5.000000e-01                  4.960352e-05                  8.133699e-04                  8.952680e-04                  1.645796e-06                  7.796813e-06
+0.025                   5.000000e-01                  1.753747e-05                  2.977219e-04                  3.355718e-04                  2.055980e-07                  7.794057e-06
+observed order in delta for maxq_at_delta: [1.5, 1.5, 1.5]
+observed order in delta for max|B|_after: [1.311, 1.401, 1.45]
+observed order in delta for max|B_z|_after: [1.183, 1.333, 1.416]
+observed order in delta for max|F-(1-z^3)|_after: [3.0, 3.0, 3.001]
+observed order for |mu_after-1/2|: [3.0, 3.0, 3.001]

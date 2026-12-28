@@ -1,0 +1,22 @@
+Part 1: scalar curvature of u^2 dr^2 + r^2 sigma(dth + b dr, dth + b dr), random u and b
+   R = 2.6269560497   formula - R = 1.3e-15
+   R = 0.7373579760   formula - R = -1.1e-15
+   R = -2.1561752536   formula - R = 1.3e-15
+   R = 2.6681310843   formula - R = -1.8e-15
+Part 2: R + 6 for gamma_0 + a h with the ODE for upsilon (must be O(a^2)); M = 1, r1 = 1.6
+   a = 1e-02: (R+6)/a = -1.144e-01 -9.834e-01
+   a = 1e-03: (R+6)/a = -1.151e-02 -9.503e-02
+   a = 1e-04: (R+6)/a = -1.152e-03 -9.472e-03
+Part 3: transport of the KIDs of gamma_0 (sqrt f, three rotations) round loops through the collar
+   a = 0: |difference| = 4.0e-09 (they are KIDs of gamma_0)
+   a = 0.10: four singular values of (holonomy - 1)/a: [88.8334 80.643  34.7749  7.4781]
+   a = 0.03: four singular values of (holonomy - 1)/a: [98.2225 54.8531 27.9187  7.6029]
+   a = 0.01: four singular values of (holonomy - 1)/a: [86.2955 53.6061 27.7156  7.7364]
+   control: pure gauge perturbation L_Z gamma_0, Z = q Y d_r (must tend to 0 with a)
+   a = 0.030: four singular values: [0.06315 0.01054 0.00247 0.00201]
+   a = 0.010: four singular values: [0.02115 0.00353 0.00081 0.00067]
+   a = 0.003: four singular values: [0.00635 0.00106 0.00024 0.0002 ]
+Part 4: Gaussian gauge (9.4): h + L_Z gamma_0 with Z = zeta Y d_r + xi grad Y, zeta = -sqrt(f) int upsilon, xi' = -q - zeta/(r^2 f)
+   rr, r theta, r phi components: 0 0 0 ;  angular part minus (9.4): [0, 0, 0, 0]
+   infinitesimal rotations that preserve x1 x2: [{w1: 0, w2: 0, w3: 0}]
+   Hess N - N (Ric + 3 gamma) for N = sqrt f: [0, 0, 0, 0, 0, 0, 0, 0, 0]

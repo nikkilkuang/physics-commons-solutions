@@ -1,0 +1,26 @@
+A. elliptic estimate
+(1) smallest singular value of p(xi)/|xi| over real xi: min 0.816497 max 0.816497  (rotation invariant, so injective)
+(2) complex null covector: singular values [3.726036 3.726036 3.40139  3.40139  2.912776 2.912776 2.151228 2.151228
+ 0.       0.      ]
+    p(xi)(xi@xi,0), p(xi)(0,xi@xi): 7.1e-15 7.1e-15 -> boundary layers xi@xi exp(xi.y) solve P X=0 in the half space
+    boundary conditions (h): E3A,H33,HAB             rank on the two decaying modes: 2 (need 2)
+    boundary conditions only M: tracefree H_AB       rank on the two decaying modes: 1 (need 2)
+    boundary conditions without H (only E3A)         rank on the two decaying modes: 1 (need 2)
+  [ok] the conditions (h) exclude both boundary layers
+  [ok] control: fewer conditions do not
+(3) all components of P of the extension have a parity (sheared frame): True
+    frame after the shear:
+ [[ 1.1  0.3  0. ]
+ [-0.2  0.9  0. ]
+ [-0.   0.  -1.3]]
+(4) eta=0.0: largest ||dX||_p/||P'X||_p on the half space: p=2: 1.102, p=6: 1.068
+(4) eta=0.1: largest ||dX||_p/||P'X||_p on the half space: p=2: 1.096, p=6: 1.045
+(4) eta=0.2: largest ||dX||_p/||P'X||_p on the half space: p=2: 1.036, p=6: 0.985
+B. initial values on general slices
+power of z in the first variation (general slice, nu_*!=0, Lambda!=1)
+            Theta*Lhat    connection   (kappa0, zeta0/z, (s'-s)/z)
+  a          1.437e-5      2.026e-5       2.05e-5     values at z=1e-5: ['1.146', '0.39', '0.03692']
+  da              1.0           1.0             0     values at z=1e-5: ['9.6e-6', '9.6e-6', '0.0']
+  b               1.0           1.0             0     values at z=1e-5: ['8.2e-6', '8.2e-6', '0.0']
+needed: a: >=0,>=0,>=0;  da: >=1,>=1, absent (0 = identically zero);  b: >=1,>=1, absent
+PASS

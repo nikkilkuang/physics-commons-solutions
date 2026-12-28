@@ -1,0 +1,5 @@
+1. zz: 0  zx: 0  trace: 0  tracefree: 0 (4s)
+   chi_xz consistency: 0
+2. (A2)<=>N_z=R, residual: 0 (7s)
+   (A3)<=>(zG)_z=calG, residual: 0 (21s)
+   (A4)<=>2Y_v=RHS, residual: 0 (27s)

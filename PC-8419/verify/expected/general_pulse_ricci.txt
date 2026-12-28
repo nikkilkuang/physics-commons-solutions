@@ -1,0 +1,5 @@
+max|Ric+3g| (all components, frame z d_a), delta=0.3, finite-difference steps h_v=s*delta/200, h_z=h_x=0.005 s; s = (8, 4, 2, 1)
+  v/delta=0.30 z=0.25 x= 0.15 : 3.04e-02 3.20e-04 4.58e-06 7.01e-08   (max|Ric|=3.36, max|Riem|=2.34, F=0.937, U=0.242)
+  v/delta=0.50 z=0.30 x=-0.15 : 8.57e-03 1.03e-04 1.52e-06 2.34e-08   (max|Ric|=3.34, max|Riem|=1.12, F=0.901, U=0.148)
+  v/delta=0.70 z=0.20 x= 0.20 : 1.65e-01 1.30e-03 1.77e-05 2.67e-07   (max|Ric|=3.07, max|Riem|=1.50, F=0.948, U=0.252)
+  v/delta=1.12 z=0.25 x= 0.10 : 3.02e-02 3.19e-04 4.56e-06 6.98e-08   (max|Ric|=3.21, max|Riem|=1.08, F=0.925, U=0.225)

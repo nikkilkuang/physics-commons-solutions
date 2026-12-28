@@ -1,0 +1,17 @@
+1. weights of the initial values near scri
+     a    lowest power of z in E: 1   in H: 2    needed >= 1
+     da   lowest power of z in E: 2   in H: 3    needed >= 2
+     dda  lowest power of z in E: 3   in H: -    needed >= 3
+     b    lowest power of z in E: 3   in H: 2    needed >= 2
+     db   lowest power of z in E: -   in H: 3    needed >= 3
+  [ok] all weights are at least as large as needed
+  [ok] a, da, dda in E and b, db in H attain the bound (the test is not empty)
+2. quantities without derivatives
+  [ok] f_i' is orthonormal
+  [ok] identities for 2z(s'-s) and zeta_0' (also with 0 < chi < 1)
+     ratios of the values at z = 0.01 and 0.005: {'ds': 1.983, 'zeta0': 1.988, 'ups': 0.989, 'df': 1.979}
+  [ok] s'-s, zeta_0', f_i'-f_i are O(z), and upsilon' is O(1)
+  [ok] control: without upsilon' the change of s is O(1) (0.732, 0.740)
+  [ok] e_0' does not depend on the frame f_i of the patch
+  [ok] control: with the Gram-Schmidt process it does
+PASS

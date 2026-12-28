@@ -1,0 +1,6 @@
+M=1.0, r_p=2.0: ring at vth0=0.7, width l=0.045 (x0=0.3523); sphere rho_*=4.629e-04, z on S in the band [522.0,2588.9], grid z<=2796; U0(x0)=-0.6442, sigma0(x0)=-0.0595
+  background: expansion coefficients at scri vs. prediction: 3.1e-08; stationarity residuals of (6.5)-(6.7) for u_b: 4.1e-05 1.5e-04 1.3e-02
+  background alone, all directions: max r*theta_+ outside the ring -0.9987, inside the ring 93.56; max r*theta_- = -2.0000
+  delta=4.0e-11: |chi-chi_b|<=1.2e-14, |U-U_b|/(1+z)<=4.4e-03, |B-B_b|<=2.1e-08, |F-F_b+psi^2z^3|/(1+z)^2<=1.6e-01;  PULSE: max r*theta_+ over ALL directions = -0.9990, inside the ring -38.866; change of r*theta_+ = -r psi^2 zeta^2 + 4.9e-03
+  delta=1.0e-11: |chi-chi_b|<=2.6e-15, |U-U_b|/(1+z)<=1.1e-03, |B-B_b|<=2.8e-09, |F-F_b+psi^2z^3|/(1+z)^2<=4.0e-02;  PULSE: max r*theta_+ over ALL directions = -0.9990, inside the ring -38.869; change of r*theta_+ = -r psi^2 zeta^2 + 1.2e-03
+      time-step check (60 vs 120 steps): max change of r*theta_+ = 7.6e-06 (values up to 136)

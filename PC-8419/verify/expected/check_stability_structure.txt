@@ -1,0 +1,20 @@
+A_j symmetric: [True, True, True]
+(a) characteristic polynomial of x_j A_j : lam**4*(-2*lam**2 + x1**2 + x2**2)**2*(-lam**2 + x1**2 + x2**2 + x3**2)**2/4
+    = lam^4 (lam^2-(x1^2+x2^2)/2)^2 (lam^2-|x|^2)^2 : True  => n0 I + n_j A_j > 0 iff n0 > |n|
+(b) eigenvalues of A_3: {-1: 2, 1: 2, 0: 8}  rank 4
+    flux <A_3 v,v> = -v0*v2 - v0*v3 + v1*v2 + v1*v3 + v4*v6 + v4*v7 - v5*v6 - v5*v7
+    vanishes if the trace-free symmetric part of H_AB vanishes: True ; the same for E_AB: True
+    dimension of the subspace {H_AB trace-free = 0}: 10 = number of non-negative eigenvalues (maximal): True
+(d) evolution rows as +-curl plus multiples of div E (m0..m2), div H (m3..m5):
+      ('E11', (1, {}))
+      ('H11', (1, {}))
+      ('E22', (1, {}))
+      ('H22', (1, {}))
+      ('E12', (1, {}))
+      ('H12', (1, {}))
+      ('E31', (1, {m4: 1/2}))
+      ('H31', (1, {m1: -1/2}))
+      ('E32', (1, {m3: -1/2}))
+      ('H32', (1, {m0: 1/2}))
+(c) det(G^-1 M^T M) for the symbol M(x) of the complete Bianchi system = 9/64 * |x|^20  => injective for every real x != 0: True
+check_stability_structure: PASS

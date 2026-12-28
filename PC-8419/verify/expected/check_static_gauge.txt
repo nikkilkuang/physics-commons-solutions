@@ -1,0 +1,76 @@
+trace formula for the Schouten tensor of a Weyl connection: True
+Part 1: M=1, x=(t,r,theta)=(0.83,2.7,1.1), h=0
+  Gamma_0^c_b = 0 (frame parallel, curves are conformal geodesics)       1.81e-33  ok
+  L_{0a} = 0                                                             1.13e-32  ok
+  kappa_0 = 0                                                            8.42e-35  ok
+  (4.42e)                                                                2.88e-32  ok
+  (4.42f)                                                                8.14e-33  ok
+  (4.42g)                                                                8.14e-33  ok
+  (4.42h)                                                                1.05e-32  ok
+  (4.42i)                                                                6.42e-33  ok
+  (4.42j)                                                                1.45e-32  ok
+  (4.42k)                                                                 3.0e-32  ok
+  (4.42l)  zeta_i constant along the curves                              1.15e-65  ok
+  (4.42m)                                                                5.97e-33  ok
+  e_0(Theta)=zeta_0, e_0(zeta_0)=-s, e_0(s)=0                            1.08e-34  ok
+  s = f^{-1/2} phi                                                        2.5e-81  ok
+  (CVE.1) complete Bianchi equation                                      5.04e-31  ok
+     (sizes: E_33=2.7194, max|e_i^0|=0.21101, max|kappa_i|=0.79345)
+Part 1: M=1, x=(t,r,theta)=(0.41,1.3,0.7), h(r,theta) generic
+  Gamma_0^c_b = 0 (frame parallel, curves are conformal geodesics)       7.09e-32  ok
+  L_{0a} = 0                                                             6.26e-31  ok
+  kappa_0 = 0                                                            3.43e-34  ok
+  (4.42e)                                                                1.44e-31  ok
+  (4.42f)                                                                5.46e-31  ok
+  (4.42g)                                                                5.46e-31  ok
+  (4.42h)                                                                2.25e-32  ok
+  (4.42i)                                                                2.28e-32  ok
+  (4.42j)                                                                 3.2e-32  ok
+  (4.42k)                                                                1.49e-31  ok
+  (4.42l)  zeta_i constant along the curves                                   0.0  ok
+  (4.42m)                                                                7.44e-32  ok
+  e_0(Theta)=zeta_0, e_0(zeta_0)=-s, e_0(s)=0                            2.21e-33  ok
+  s = f^{-1/2} phi                                                       2.11e-81  ok
+  (CVE.1) complete Bianchi equation                                      9.41e-30  ok
+     (sizes: E_33=1.1659, max|e_i^0|=0.084409, max|kappa_i|=0.018541)
+Negative control: phi replaced by phi+0.01 gives max|L_0a| = 0.01024 (detected)
+Part 2: change of the origin, M=1, h_old=0, h_new generic
+  y0_new = (y0-q)/(1-phi q y0/2)                                         1.05e-81  ok
+  Gamma_new = algebraic function of Gamma_old, e_old                     1.44e-32  ok
+  L_new = algebraic function of L_old, Gamma_old, e_old                  7.69e-33  ok
+  kappa_new                                                              7.04e-35  ok
+  zeta_new = zeta_old + Theta omega                                      2.55e-35  ok
+  Theta_new = m' Theta_old                                                    0.0  ok
+  s_new = (s - (m''/m') zeta_0 - Theta (m''/m')^2/2)/m'                  9.79e-37  ok
+  E_new = E_old/m'^3                                                     2.84e-33  ok
+  e_new = e_old/m' (components in the new coordinates)                   2.11e-81  ok
+Part 2: change of the origin, M=1, both generic
+  y0_new = (y0-q)/(1-phi q y0/2)                                         5.27e-82  ok
+  Gamma_new = algebraic function of Gamma_old, e_old                     3.44e-32  ok
+  L_new = algebraic function of L_old, Gamma_old, e_old                  1.95e-31  ok
+  kappa_new                                                              6.99e-34  ok
+  zeta_new = zeta_old + Theta omega                                      6.22e-34  ok
+  Theta_new = m' Theta_old                                               1.05e-81  ok
+  s_new = (s - (m''/m') zeta_0 - Theta (m''/m')^2/2)/m'                  2.17e-34  ok
+  E_new = E_old/m'^3                                                     2.44e-32  ok
+  e_new = e_old/m' (components in the new coordinates)                   2.11e-81  ok
+Part 3: Moebius change of the parameter (computer algebra)
+  phi'+phi^2/2 = -Schwarzian(m): True;  vanishes for Moebius m: True
+Part 4: derivatives of log f with respect to r_* for r_+ < r < infinity (sup over a grid reaching f=1e-12)
+  M=0.05: r_+=0.099028852, 2*kappa_H=10.395154, limits of the first 3 derivatives at the horizon: ['10.395154', '-2.1200076e-17', '-2.2037805e-16']; sup on r-r_+<=1: ['10.4', '22.07', '86.41', '1050.0', '1.061e+4', '2.081e+5']
+  M=1.0: r_+=1.0, 2*kappa_H=4.0, limits of the first 3 derivatives at the horizon: ['4.0', '-8.0e-20', '-3.2e-19']; sup on r-r_+<=1: ['4.5', '6.0', '39.0', '223.5', '1624.0', '1.72e+4']
+  M=20.0: r_+=3.3225118, 2*kappa_H=10.268512, limits of the first 3 derivatives at the horizon: ['10.268512', '-1.860392e-20', '-1.9103459e-19']; sup on r-r_+<=1: ['10.79', '10.53', '188.4', '3034.0', '4.483e+4', '6.691e+5']
+Part 5: slices crossing the future horizon, h = V(r,theta) - r_*
+  1-|dh|^2 = f*b: True    det of the induced (r,theta) metric = r^2*b (so b>0 iff spacelike, also at r=r_+): True
+  M=1: dh/dr_*                  and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['1.0', '0.03595', '0.1395', '0.525']  bounded: True
+  M=1: angular derivative of h  and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['0.006339', '0.01224', '0.02191', '0.02898']  bounded: True
+  M=1: sqrt(f)*boost            and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['1.484', '0.04276', '0.1698', '0.6692']  bounded: True
+  M=1: boost (control)          and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['7.366e+9', '1.473e+10', '2.947e+10', '5.893e+10']  bounded: False
+  M=1: b(r_+)=0.46072; f*exp(2*kappa*h) at r-r_+=1e-4,1e-6,1e-8: ['269.9648', '269.9535', '269.9534']  converges: True
+  M=5: dh/dr_*                  and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['1.0', '0.1014', '0.6493', '4.095']  bounded: True
+  M=5: angular derivative of h  and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['0.006786', '0.02167', '0.06674', '0.1816']  bounded: True
+  M=5: sqrt(f)*boost            and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['1.445', '0.06808', '0.4432', '2.89']  bounded: True
+  M=5: boost (control)          and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['5.625e+9', '1.828e+10', '5.941e+10', '1.931e+11']  bounded: False
+  M=5: b(r_+)=0.48622; f*exp(2*kappa*h) at r-r_+=1e-4,1e-6,1e-8: ['251653.7', '251616.2', '251615.8']  converges: True
+  negative control: V=1/20*r/(1+r)+cos(theta), b at the horizon = -0.39002 < 0: not spacelike, detected: True
+PASS

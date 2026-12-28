@@ -1,0 +1,572 @@
+== environment
+Python 3.12.16 | numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0
+
+== jobs (status, seconds, claim, command)
+ok        5.2 s  Thm 2(a): Lemma 3.1  |  check_planar_equations.py
+ok        2.8 s  Thm 2(a): Lemmas 3.1, 3.2, (3.8)  |  check_reduced_system.py
+ok        1.8 s  Thm 2(a): Prop. 3.4 (numerical illustration)  |  planar_collapse.py 24
+ok        1.9 s  Thm 2(a): Prop. 3.4 (numerical illustration)  |  planar_collapse.py 30
+ok        2.1 s  Thm 2(a): Prop. 3.4 (numerical illustration)  |  planar_collapse.py 36 3e-4
+ok        2.3 s  Thm 2(a): Lemma 4.1  |  check_trapped_surface.py
+ok       19.6 s  Thm 1: Lemmas 6.1(i), 6.2  |  check_general_system.py
+ok        5.2 s  Thm 1: Lemma 6.1(ii)  |  check_axisym_bianchi.py
+ok        9.4 s  Thm 1: Lemma 6.2  |  check_general_aspects.py
+ok        0.0 s  Thm 1: Lemma 6.3 (type count)  |  check_types.py
+ok       22.7 s  Thm 1: §6 (numerical check)  |  general_pulse.py
+ok       13.2 s  Thm 1: §7.5, (7.14), (7.16)  |  check_expansion.py
+ok        2.3 s  Thm 1: Lemma 7.1, §7.5 (numerical check)  |  cone_SAdS.py
+ok        8.6 s  Thm 1: end-to-end test, M=0 (numerical)  |  ring_pulse.py 0 0 0.25 4e-8 1e-8
+ok       15.6 s  Thm 1: end-to-end test, M=0.05 (numerical)  |  ring_pulse.py 0.05 0.5 0.12 0.75 1e-8 2.5e-9
+ok       14.6 s  Thm 1: end-to-end test, M=1 (numerical)  |  ring_pulse.py 1 2 0.045 0.7 4e-11 1e-11
+ok       17.6 s  Thm 1: Lemma 7.1, §§6.2, 6.5 (30 digits)  |  check_cone_highprec.py 1 2 0.7
+ok        1.7 s  Thm 4: Lemma 9.1  |  check_gluing_lambda.py
+ok       19.9 s  Thm 4: case (ii), §9  |  check_static_tube.py
+ok       11.6 s  Thm 4: Lemma 9.2  |  check_collar.py
+ok        3.0 s  Thm 5: B.1  |  check_stability_structure.py
+ok        9.0 s  Thm 5: Lemmas B.1, B.2, B.4  |  check_static_gauge.py
+ok        4.6 s  Thm 5: Lemma B.3  |  check_boundary_weights.py
+ok       11.4 s  Thm 5: Lemmas C.2, C.3, (C.1)  |  check_order_three.py
+ok        9.6 s  Thm 5: Lemmas C.2, C.3 (second code)  |  indep_order_three.py
+ok       63.0 s  Thm 6  |  check_critical_norm.py
+ok       21.4 s  Thm 6: (1.6)  |  check_growth_exponent.py
+ok        5.6 s  Thm 6: §10.5, remark (iii)  |  check_past_horizon.py
+ok       25.8 s  Thm 6 (b)  |  check_later_slices.py
+29 of 29 jobs passed, 333 s
+
+== comparison with the run's stored outputs (run times masked; informational)
+check_axisym_bianchi.txt: identical
+check_boundary_weights.txt: identical
+check_collar.txt: identical
+check_cone_highprec.txt: identical
+check_critical_norm.txt: identical
+check_expansion.txt: identical
+check_general_aspects.txt: identical up to run times
+check_general_system.txt: identical up to run times
+check_gluing_lambda.txt: identical
+check_growth_exponent.txt: identical
+check_later_slices.txt: identical up to run times
+check_order_three.txt: identical
+check_past_horizon.txt: identical
+check_planar_equations.txt: identical
+check_reduced_system.txt: identical
+check_stability_structure.txt: identical
+check_static_gauge.txt: identical
+check_static_tube.txt: identical
+check_trapped_surface.txt: identical
+check_types.txt: identical
+cone_SAdS.txt: identical
+general_pulse_ricci.txt: identical
+indep_order_three.txt: identical
+planar_N24.txt: identical
+planar_N30.txt: identical
+planar_N36_h3e-4.txt: identical
+ring_pulse_M0.txt: identical
+ring_pulse_M005.txt: identical
+ring_pulse_M1.txt: identical
+29 of 29 outputs agree with the stored ones (up to run times)
+
+== outputs
+
+---- out/check_planar_equations.txt   (check_planar_equations.py)
+Ric+3g components modulo system (1)-(4):
+(0, 0) 0
+(0, 1) 0
+(0, 2) 0
+(0, 3) 0
+(1, 1) 0
+(1, 2) 0
+(1, 3) 0
+(2, 2) 0
+(2, 3) 0
+(3, 3) 0
+ALL ZERO: True
+d_r(r e^chi f)-3 r^2 e^chi = 0
+linear AdS solution residual: 0
+
+---- out/check_reduced_system.txt   (check_reduced_system.py)
+A: wave eq forms proportional: 0 0
+B: remainder equation residual: 0
+C: C_z/C = z*Derivative(B(v, z), z)**2
+D: z^3 coefficient of e^chi: 0
+D: z^-1 term: 0  z^0 term =>  mu_v = -3*Q0(v)*Derivative(b(v), v) + 3*Derivative(b(v), v)**4/2 + Derivative(b(v), (v, 2))**2
+
+---- out/planar_N24.txt   (planar_collapse.py 24)
+N = 24  normalisation A = 1.871208591447381
+delta                       mu_after                 maxq_at_delta                  max|B|_after                max|B_z|_after          max|F-(1-z^3)|_after   rel.constraint_residual_z=1
+0.2                     5.000030e-01                  3.968571e-04                  5.327969e-03                  5.120432e-03                  1.053364e-04                  8.680624e-05
+0.1                     5.000004e-01                  1.403011e-04                  2.148133e-03                  2.255747e-03                  1.316663e-05                  8.669068e-05
+0.05                    5.000000e-01                  4.960352e-05                  8.133699e-04                  8.952680e-04                  1.645648e-06                  8.663018e-05
+0.025                   5.000000e-01                  1.753747e-05                  2.977219e-04                  3.355718e-04                  2.056181e-07                  8.659925e-05
+observed order in delta for maxq_at_delta: [1.5, 1.5, 1.5]
+observed order in delta for max|B|_after: [1.311, 1.401, 1.45]
+observed order in delta for max|B_z|_after: [1.183, 1.333, 1.416]
+observed order in delta for max|F-(1-z^3)|_after: [3.0, 3.0, 3.001]
+observed order for |mu_after-1/2|: [3.0, 3.0, 3.001]
+
+---- out/planar_N30.txt   (planar_collapse.py 30)
+N = 30  normalisation A = 1.871208591447381
+delta                       mu_after                 maxq_at_delta                  max|B|_after                max|B_z|_after          max|F-(1-z^3)|_after   rel.constraint_residual_z=1
+0.2                     5.000030e-01                  3.968571e-04                  5.327969e-03                  5.120432e-03                  1.053365e-04                  8.680623e-05
+0.1                     5.000004e-01                  1.403011e-04                  2.148133e-03                  2.255747e-03                  1.316661e-05                  8.669069e-05
+0.05                    5.000000e-01                  4.960352e-05                  8.133699e-04                  8.952680e-04                  1.645796e-06                  8.663017e-05
+0.025                   5.000000e-01                  1.753747e-05                  2.977219e-04                  3.355718e-04                  2.056674e-07                  8.659925e-05
+observed order in delta for maxq_at_delta: [1.5, 1.5, 1.5]
+observed order in delta for max|B|_after: [1.311, 1.401, 1.45]
+observed order in delta for max|B_z|_after: [1.183, 1.333, 1.416]
+observed order in delta for max|F-(1-z^3)|_after: [3.0, 3.0, 3.0]
+observed order for |mu_after-1/2|: [3.0, 3.0, 3.0]
+
+---- out/planar_N36_h3e-4.txt   (planar_collapse.py 36 3e-4)
+N = 36  normalisation A = 1.871208591447381
+delta                       mu_after                 maxq_at_delta                  max|B|_after                max|B_z|_after          max|F-(1-z^3)|_after   rel.constraint_residual_z=1
+0.2                     5.000030e-01                  3.968571e-04                  5.327969e-03                  5.120432e-03                  1.053364e-04                  7.812679e-06
+0.1                     5.000004e-01                  1.403011e-04                  2.148133e-03                  2.255747e-03                  1.316665e-05                  7.802242e-06
+0.05                    5.000000e-01                  4.960352e-05                  8.133699e-04                  8.952680e-04                  1.645796e-06                  7.796813e-06
+0.025                   5.000000e-01                  1.753747e-05                  2.977219e-04                  3.355718e-04                  2.055980e-07                  7.794057e-06
+observed order in delta for maxq_at_delta: [1.5, 1.5, 1.5]
+observed order in delta for max|B|_after: [1.311, 1.401, 1.45]
+observed order in delta for max|B_z|_after: [1.183, 1.333, 1.416]
+observed order in delta for max|F-(1-z^3)|_after: [3.0, 3.0, 3.001]
+observed order for |mu_after-1/2|: [3.0, 3.0, 3.001]
+
+---- out/check_trapped_surface.txt   (check_trapped_surface.py)
+Part 1: r1=2/5: f=-2.340000, k=3.824265, a=2.304365; tr_S K ranges in [-7.6485,-1.5199]
+  need 2/rho < k-a = 1.519900, i.e. rho > 1.3159; chosen rho=2: max theta_pm = -0.519900
+  extents: |x|<=rho/r1=5.0, v-width 2 rho/sqrt|f|=2.6149
+  condition k>a holds iff r^3<1/4: solve -> 0.629960524947437  (1/4)^(1/3)= 0.6299605249474366
+Part 2 (exact black brane): max theta_+ = -0.519900, max theta_- = -2.519900  (both must be <0)
+   v-range of S: [0.143,2.757], kick over at v=0.050
+Part 2 (numerical kicked solution, delta=0.05): max theta_+ = -0.519877, max theta_- = -2.519897  (both must be <0)
+
+---- out/check_general_system.txt   (check_general_system.py)
+1. zz: 0  zx: 0  trace: 0  tracefree: 0 (4s)
+   chi_xz consistency: 0
+2. (A2)<=>N_z=R, residual: 0 (6s)
+   (A3)<=>(zG)_z=calG, residual: 0 (13s)
+   (A4)<=>2Y_v=RHS, residual: 0 (19s)
+
+---- out/check_axisym_bianchi.txt   (check_axisym_bianchi.py)
+g^{vv}, g^{vx} = 0 0
+nu=z : 2*z*P(v, z, x)*exp(-chi(v, z, x))
+nu=x with P=0: z*(-z*Derivative(Q(v, z, x), z) + 2*Q(v, z, x))*exp(-chi(v, z, x))    [= -e^{-chi} z^4 d_z(Q/z^2) ? diff: 0 ]
+nu=v with P=Q=0: z*(-z*Derivative(S(v, z, x), z) + 2*S(v, z, x))*exp(-chi(v, z, x))    [diff from -e^{-chi} z^4 d_z(S/z^2): 0 ]
+
+---- out/check_general_aspects.txt   (check_general_aspects.py)
+no logarithms: ok;  F = 1 + ( -T*U0 - U1 ) z + ( 3*ei*T*a1 + ei*K0 - 2*ei*a1**2 + ei*a2 - 3/2*p00**2 ) z^2 + ( -2*m_00 ) z^3 + ...
+E_vx, E_vv = O(z^2) exactly at order z^2: ok (8s)
+N_v = 6*ei*T**2*a1*p00 + 12*ei*T*a1**2*p00 - 6*ei*T*a2*p00 + 10*ei*K0*a1*p00 - 2*ei*K1*p00 - 8*ei*a1**3*p00 + 12*ei*a1*a2*p00 - 2*ei*a3*p00 - T**2*U0*p00**2 - T*U0*p00*p01 - T*U0*N_00 + T*U1*p00**2 + 6*T*p00**3 - 12*T*q0_00 - U0*K0*p00**2 + U0*p00*p02 - 3*U0*p01**2 - U0*N_01 - 2*U1*N_00 + U2*p00**2 - 6*a1*p00**3 + 12*a1*q0_00 + 9*p00**2*p01 + p00*p11 - 3*p01*p10 - 2*m_01 - 6*q0_01
+m_v = -3/4*ei**2*T**3*a1 - 3*ei**2*T**2*a1**2 + 3/4*ei**2*T**2*a2 - 1/4*ei**2*T*K0*a1 - 1/4*ei**2*T*K1 - 7*ei**2*T*a1**3 + 15/2*ei**2*T*a1*a2 - ei**2*T*a3 - 13/2*ei**2*K0*a1**2 + 2*ei**2*K0*a2 + 9/4*ei**2*K1*a1 - 1/4*ei**2*K2 + 4*ei**2*a1**4 - 9*ei**2*a1**2*a2 + 5/2*ei**2*a1*a3 + 3/2*ei**2*a2**2 - 1/4*ei**2*a4 - ei*T**3*U0*p00 - 1/2*ei*T**2*U0*a1*p00 + 1/4*ei*T**2*U0*p01 + ei*T**2*U1*p00 - 2*ei*T**2*p00**2 - 3/2*ei*T*U0*K0*p00 + ei*T*U0*a1**2*p00 - 4*ei*T*U0*a1*p01 - 1/2*ei*T*U0*a2*p00 + 7/4*ei*T*U0*p02 - 5/2*ei*T*U1*a1*p00 + 11/4*ei*T*U1*p01 + ei*T*U2*p00 - 2*ei*T*a1*p00**2 - 3*ei*T*a1*p10 + 1/4*ei*T*p00*p01 + 3/2*ei*T*p11 - 1/4*ei*T*N_00 + ei*U0*K0*a1*p00 - 3/2*ei*U0*K0*p01 + 2*ei*U0*a1**2*p01 - 2*ei*U0*a1*p02 - ei*U0*a2*p01 + 1/2*ei*U0*p03 - 1/2*ei*U1*K0*p00 + ei*U1*a1**2*p00 - 3*ei*U1*a1*p01 - 1/2*ei*U1*a2*p00 + 5/4*ei*U1*p02 - ei*U2*a1*p00 + ei*U2*p01 - 2*ei*K0*p00**2 - ei*K0*p10 + 2*ei*a1**2*p00**2 + 2*ei*a1**2*p10 - 1/2*ei*a1*p00*p01 - 2*ei*a1*p11 + 1/2*ei*a1*N_00 - 2*ei*a2*p00**2 - ei*a2*p10 + 1/4*ei*p00*p02 - 1/4*ei*p01**2 + 1/2*ei*p12 - 1/4*ei*N_01 + 1/4*T**2*U0**2*p00**2 + T*U0**2*p00*p01 + 1/2*T*U0*U1*p00**2 + T*U0*p00*p10 - 3/2*T*U0*m_00 + U0**2*p01**2 + U0*U1*p00*p01 + 2*U0*p01*p10 - U0*m_01 + 1/4*U1**2*p00**2 + U1*p00*p10 - 3/2*U1*m_00 + 3/2*p00**4 - 3*p00*q0_00 + p10**2
+N_v depends on ['ei', 'T', 'U0', 'U1', 'U2', 'K0', 'K1', 'a1', 'a2', 'a3', 'p00', 'p01', 'p02', 'p10', 'p11', 'N_00', 'N_01', 'm_01', 'q0_00', 'q0_01']
+m_v depends on ['ei', 'T', 'U0', 'U1', 'U2', 'K0', 'K1', 'K2', 'a1', 'a2', 'a3', 'a4', 'p00', 'p01', 'p02', 'p03', 'p10', 'p11', 'p12', 'N_00', 'N_01', 'm_00', 'm_01', 'q0_00']
+unknowns in N_v (linear, coefficients): {'N_00': -T*U0 - 2*U1, 'N_01': -U0, 'm_01': -2, 'q0_00': -12*T + 12*a1, 'q0_01': -6}
+unknowns in m_v (linear, coefficients): {'N_00': -1/4*ei*T + 1/2*ei*a1, 'N_01': -1/4*ei, 'm_00': -3/2*T*U0 - 3/2*U1, 'm_01': -U0, 'q0_00': -3*p00}
+local part of N_v: 6*ei*T**2*a1*p00 + 12*ei*T*a1**2*p00 - 6*ei*T*a2*p00 + 10*ei*K0*a1*p00 - 2*ei*K1*p00 - 8*ei*a1**3*p00 + 12*ei*a1*a2*p00 - 2*ei*a3*p00 - T**2*U0*p00**2 - T*U0*p00*p01 + T*U1*p00**2 + 6*T*p00**3 - U0*K0*p00**2 + U0*p00*p02 - 3*U0*p01**2 + U2*p00**2 - 6*a1*p00**3 + 9*p00**2*p01 + p00*p11 - 3*p01*p10
+local part of m_v: -3/4*ei**2*T**3*a1 - 3*ei**2*T**2*a1**2 + 3/4*ei**2*T**2*a2 - 1/4*ei**2*T*K0*a1 - 1/4*ei**2*T*K1 - 7*ei**2*T*a1**3 + 15/2*ei**2*T*a1*a2 - ei**2*T*a3 - 13/2*ei**2*K0*a1**2 + 2*ei**2*K0*a2 + 9/4*ei**2*K1*a1 - 1/4*ei**2*K2 + 4*ei**2*a1**4 - 9*ei**2*a1**2*a2 + 5/2*ei**2*a1*a3 + 3/2*ei**2*a2**2 - 1/4*ei**2*a4 - ei*T**3*U0*p00 - 1/2*ei*T**2*U0*a1*p00 + 1/4*ei*T**2*U0*p01 + ei*T**2*U1*p00 - 2*ei*T**2*p00**2 - 3/2*ei*T*U0*K0*p00 + ei*T*U0*a1**2*p00 - 4*ei*T*U0*a1*p01 - 1/2*ei*T*U0*a2*p00 + 7/4*ei*T*U0*p02 - 5/2*ei*T*U1*a1*p00 + 11/4*ei*T*U1*p01 + ei*T*U2*p00 - 2*ei*T*a1*p00**2 - 3*ei*T*a1*p10 + 1/4*ei*T*p00*p01 + 3/2*ei*T*p11 + ei*U0*K0*a1*p00 - 3/2*ei*U0*K0*p01 + 2*ei*U0*a1**2*p01 - 2*ei*U0*a1*p02 - ei*U0*a2*p01 + 1/2*ei*U0*p03 - 1/2*ei*U1*K0*p00 + ei*U1*a1**2*p00 - 3*ei*U1*a1*p01 - 1/2*ei*U1*a2*p00 + 5/4*ei*U1*p02 - ei*U2*a1*p00 + ei*U2*p01 - 2*ei*K0*p00**2 - ei*K0*p10 + 2*ei*a1**2*p00**2 + 2*ei*a1**2*p10 - 1/2*ei*a1*p00*p01 - 2*ei*a1*p11 - 2*ei*a2*p00**2 - ei*a2*p10 + 1/4*ei*p00*p02 - 1/4*ei*p01**2 + 1/2*ei*p12 + 1/4*T**2*U0**2*p00**2 + T*U0**2*p00*p01 + 1/2*T*U0*U1*p00**2 + T*U0*p00*p10 + U0**2*p01**2 + U0*U1*p00*p01 + 2*U0*p01*p10 + 1/4*U1**2*p00**2 + U1*p00*p10 + 3/2*p00**4 + p10**2 (8s)
+formulas (6.6), (6.7) and Section 6.5 as printed in the text: residuals 0 0
+
+---- out/check_types.txt   (check_types.py)
+A      phi:0     phi_x:0     phi_z:0     phi_xx:1        phi_xz:1       
+E      phi:0     phi_x:0     phi_z:0     phi_xx:1        phi_xz:0       
+calR   phi:0     phi_x:1     phi_z:1     phi_xx:2        phi_xz:2       
+calN   phi:0     phi_x:log   phi_z:0     phi_xx:1        phi_xz:1       
+V      phi:0     phi_x:0     phi_z:0     phi_xx:1        phi_xz:log     
+V_z    phi:0     phi_x:log   phi_z:0     phi_xx:1        phi_xz:1       
+V^(1)  phi:0     phi_x:log   phi_z:0     phi_xx:1        phi_xz:1       
+calG   phi:log   phi_x:1     phi_z:1     phi_xx:2        phi_xz:2       
+G      phi:log   phi_x:1     phi_z:1     phi_xx:2        phi_xz:2       
+F      phi:0     phi_x:log   phi_z:log   phi_xx:1        phi_xz:1       
+Y_v: RHS type log, d_x RHS 1, d_z RHS 1  -> OK
+N_v: RHS type 0, d_x RHS 1, d_z RHS 0  -> OK
+m_v: RHS type 0, d_x RHS 1, d_z RHS 0  -> OK
+type count: PASS
+
+---- out/general_pulse_ricci.txt   (general_pulse.py)
+max|Ric+3g| (all components, frame z d_a), delta=0.3, finite-difference steps h_v=s*delta/200, h_z=h_x=0.005 s; s = (8, 4, 2, 1)
+  v/delta=0.30 z=0.25 x= 0.15 : 3.04e-02 3.20e-04 4.58e-06 7.01e-08   (max|Ric|=3.36, max|Riem|=2.34, F=0.937, U=0.242)
+  v/delta=0.50 z=0.30 x=-0.15 : 8.57e-03 1.03e-04 1.52e-06 2.34e-08   (max|Ric|=3.34, max|Riem|=1.12, F=0.901, U=0.148)
+  v/delta=0.70 z=0.20 x= 0.20 : 1.65e-01 1.30e-03 1.77e-05 2.67e-07   (max|Ric|=3.07, max|Riem|=1.50, F=0.948, U=0.252)
+  v/delta=1.12 z=0.25 x= 0.10 : 3.02e-02 3.19e-04 4.56e-06 6.98e-08   (max|Ric|=3.21, max|Riem|=1.08, F=0.925, U=0.225)
+
+---- out/check_expansion.txt   (check_expansion.py)
+(a) l null and normal: [0, 0, 0]   theta_+ - formula = 0
+(b) l null and normal: [0, 0, 0]   theta_+ - formula = 0
+    theta_- (k=-d_s) + d_s log(mu f) = 0
+
+---- out/cone_SAdS.txt   (cone_SAdS.py)
+M=1.0, r_p=10.0, direction vth=0.5:  U0=-0.477519, tau=18.373068, KK=101.101765, sigma0=-0.000842, F1=17.548671, f2=101.101764
+(1)  z_Bondi      chi/z^2     (chi+sig^2 z^2/2)/z^4   (U-U0)/z^2   (B-sig z)/z^3   (F-1-F1 z-f2 z^2)/z^3
+     0.007639    -0.000000         0.000218          -0.063382       0.176973        -3.851286
+     0.003661    -0.000000         0.000246          -0.069345       0.196684        -4.051691
+     0.001793    -0.000000         0.000233          -0.072438       0.207043        -4.152947
+     0.000887    -0.000000         0.000890          -0.074013       0.212350        -4.203779
+(2)  z_Bondi      chi_b        B_b          U_b/z        F_b/z^2
+     7.8991e-01    -0.000000    -0.000073    -0.605059   124.642833
+     8.6882e+00    -0.000000    -0.000074    -0.055020   102.835432
+     8.7671e+01    -0.000000    -0.000074    -0.005452   101.000530
+     8.7749e+02    -0.000000    -0.000074    -0.000545   100.820023
+(3) deformed sphere, mass aspect exp(-2(x-x0)^2/w^2)/g2
+     vth0=0.5, w=0.002, rho_*=4.00e-05: max r*theta_+ (all directions) = -0.9996, outside ring (no mass used) -0.9995, max r*theta_- = -2.0000; without mass: 567.1; r in [1.5e-07,4.1e-05]
+     vth0=0.5, w=0.001, rho_*=2.00e-05: max r*theta_+ (all directions) = -0.9998, outside ring (no mass used) -0.9995, max r*theta_- = -2.0000; without mass: 1134.6; r in [7.6e-08,2.0e-05]
+     vth0=0.3, w=0.001, rho_*=2.00e-05: max r*theta_+ (all directions) = -0.9998, outside ring (no mass used) -0.9992, max r*theta_- = -2.0000; without mass: 1841.1; r in [1.0e-08,2.0e-05]
+
+---- out/ring_pulse_M0.txt   (ring_pulse.py 0 0 0.25 4e-8 1e-8)
+M=0.0, r_p=0.0: ring at vth0=1.4, width l=0.25 (x0=1.4000); sphere rho_*=3.219e-02, z on S in the band [31.0,133.1], grid z<=170; U0(x0)=0.0000, sigma0(x0)=0.0000
+  background alone, all directions: max r*theta_+ outside the ring -1.0000, inside the ring 20.75; max r*theta_- = -2.0001
+  delta=4.0e-08: |chi-chi_b|<=3.4e-14, |U-U_b|/(1+z)<=2.8e-03, |B-B_b|<=1.5e-07, |F-F_b+psi^2z^3|/(1+z)^2<=1.8e-02;  PULSE: max r*theta_+ over ALL directions = -1.0000, inside the ring -10.143; change of r*theta_+ = -r psi^2 zeta^2 + 1.9e-03
+  delta=1.0e-08: |chi-chi_b|<=6.2e-16, |U-U_b|/(1+z)<=7.0e-04, |B-B_b|<=2.0e-08, |F-F_b+psi^2z^3|/(1+z)^2<=4.6e-03;  PULSE: max r*theta_+ over ALL directions = -1.0000, inside the ring -10.145; change of r*theta_+ = -r psi^2 zeta^2 + 4.7e-04
+      time-step check (60 vs 120 steps): max change of r*theta_+ = 5.0e-08 (values up to 31)
+
+---- out/ring_pulse_M005.txt   (ring_pulse.py 0.05 0.5 0.12 0.75 1e-8 2.5e-9)
+M=0.05, r_p=0.5: ring at vth0=0.75, width l=0.12 (x0=0.7356); sphere rho_*=9.776e-03, z on S in the band [93.1,643.1], grid z<=695; U0(x0)=-0.3326, sigma0(x0)=-0.0085
+  background: expansion coefficients at scri vs. prediction: 6.8e-11; stationarity residuals of (6.5)-(6.7) for u_b: 7.0e-10 5.4e-09 4.9e-06
+  background alone, all directions: max r*theta_+ outside the ring -0.9912, inside the ring 63.97; max r*theta_- = -1.9997
+  delta=1.0e-08: |chi-chi_b|<=1.3e-11, |U-U_b|/(1+z)<=2.5e-02, |B-B_b|<=8.2e-07, |F-F_b+psi^2z^3|/(1+z)^2<=3.4e-01;  PULSE: max r*theta_+ over ALL directions = -0.9934, inside the ring -25.660; change of r*theta_+ = -r psi^2 zeta^2 + 2.1e-02
+  delta=2.5e-09: |chi-chi_b|<=3.2e-12, |U-U_b|/(1+z)<=6.3e-03, |B-B_b|<=1.0e-07, |F-F_b+psi^2z^3|/(1+z)^2<=8.6e-02;  PULSE: max r*theta_+ over ALL directions = -0.9934, inside the ring -25.672; change of r*theta_+ = -r psi^2 zeta^2 + 5.3e-03
+      time-step check (60 vs 120 steps): max change of r*theta_+ = 5.9e-07 (values up to 93)
+
+---- out/ring_pulse_M1.txt   (ring_pulse.py 1 2 0.045 0.7 4e-11 1e-11)
+M=1.0, r_p=2.0: ring at vth0=0.7, width l=0.045 (x0=0.3523); sphere rho_*=4.629e-04, z on S in the band [522.0,2588.9], grid z<=2796; U0(x0)=-0.6442, sigma0(x0)=-0.0595
+  background: expansion coefficients at scri vs. prediction: 3.1e-08; stationarity residuals of (6.5)-(6.7) for u_b: 4.1e-05 1.5e-04 1.3e-02
+  background alone, all directions: max r*theta_+ outside the ring -0.9987, inside the ring 93.56; max r*theta_- = -2.0000
+  delta=4.0e-11: |chi-chi_b|<=1.2e-14, |U-U_b|/(1+z)<=4.4e-03, |B-B_b|<=2.1e-08, |F-F_b+psi^2z^3|/(1+z)^2<=1.6e-01;  PULSE: max r*theta_+ over ALL directions = -0.9990, inside the ring -38.866; change of r*theta_+ = -r psi^2 zeta^2 + 4.9e-03
+  delta=1.0e-11: |chi-chi_b|<=2.6e-15, |U-U_b|/(1+z)<=1.1e-03, |B-B_b|<=2.8e-09, |F-F_b+psi^2z^3|/(1+z)^2<=4.0e-02;  PULSE: max r*theta_+ over ALL directions = -0.9990, inside the ring -38.869; change of r*theta_+ = -r psi^2 zeta^2 + 1.2e-03
+      time-step check (60 vs 120 steps): max change of r*theta_+ = 7.6e-06 (values up to 136)
+
+---- out/check_cone_highprec.txt   (check_cone_highprec.py 1 2 0.7)
+M=1, r_p=2, direction vartheta_0=0.7
+expansion check: B0,B1-sig,B2,U0err,U1,U2-P/2,F1+U0p+tauU0: ['-4.79e-24', '-6.76e-17', '-3.45e-27', '-1.52e-22', '3.6e-25', '-4.28e-15', '-1.35e-16']
+N_b,m_b,q_b: 14.564566 4.5860948 0.79285787
+(6.6) stationary: terms ['-82.193797', '97.961072', '63.618174', '-81.602202', '2.2167536']  sum 2.0576e-13
+(6.7) stationary: terms ['26.475349', '19.759288', '0.14149836', '-45.79659', '0.21228995', '-0.79183546']  sum 2.4718e-12
+relative residuals 2.1e-15 5.4e-14  ->  PASS
+
+---- out/check_gluing_lambda.txt   (check_gluing_lambda.py)
+1. scaling identity
+  [ok] residuals 0, [0, 0, 0]
+  [ok]   the example is not a solution (both parts of P are non-zero there)
+  [ok] residuals 0, [0, 0, 0]
+  [ok]   the example is not a solution (both parts of P are non-zero there)
+  [ok]   operator test: half-space metric has P(h,0;-3)=0 and P_1(h,h;0) = -6-3+9 = 0
+2. rescaled solutions of the constraints with Lambda=0 violate those with Lambda=-3 by the constant -2 Lambda = 6
+  [ok] sanity: unit S^3 has R=6, flat space R=0
+  [ok] flat ball:           P_1(eps^2 e, 0; -3)   = 6
+  [ok] Schwarzschild (m=1): P_1(eps^2 g_S, 0; -3) = 6
+3. first approximation (9.2) in the inner ball
+  [ok] background: static slice of g_M (any M) has P(gamma_0, 0; -3) = 0
+  [ok] inserted data flat (qhat = y^2): error identically zero
+  [ok] inserted data not flat (qhat = y^2 + y^4): error of order eps^-2, coefficient -2*(8*y**2 + 9)/(y**2 + 1)**2
+  [ok] (9.2) minus rescaled data in the inner ball: 1/3 eps^2 y^4 + O(eps^4) (sigma-component), not zero:
+     the first approximation is not equal to the rescaled data if the background is curved
+4. controls
+  [ok] curvature -2 instead of -1 is detected
+  [ok] flat inner ball is detected: P_1 = 6
+ALL OK
+
+---- out/check_static_tube.txt   (check_static_tube.py)
+  ok   (1) scalar curvature: -6
+  ok   (1) curvature of planes containing d_rho: -M/s**3 - 1
+  ok   (1) N = dr/d rho is a KID for all rho: all components vanish
+(2) dimension of the space of KIDs near a point, functions N + Killing fields X; in brackets the smallest singular value above and the largest below 1e-06
+  ok   M=1, rho=0: 1 + 3, expected 1 + 3  (2e-01 / 8e-12; 4e-01 / 1e-10)
+  ok   M=1, rho=0.7: 1 + 3, expected 1 + 3  (2e-01 / 1e-10; 4e-01 / 1e-09)
+  ok   M=1, rho=-0.4: 1 + 3, expected 1 + 3  (2e-01 / 5e-11; 7e-01 / 2e-10)
+  ok   M=0.05, rho=0: 1 + 3, expected 1 + 3  (8e-02 / 6e-13; 3e-02 / 5e-11)
+  ok   M=0.05, rho=-0.05: 1 + 3, expected 1 + 3  (8e-02 / 8e-13; 8e-02 / 2e-11)
+  ok   M=10, rho=0: 1 + 3, expected 1 + 3  (9e-01 / 1e-10; 3e+00 / 5e-10)
+  ok   M=0, rho=0.9: 4 + 6, expected 4 + 6  (- / 5e-11; - / 2e-10)
+(3) minimum of D*H on geodesics from p which start at an angle psi to the radial direction, sin(psi) = c r_+/r(p), and enter the second exterior
+  ok   M=1, r(p)=2: c = 1e-4, 0.05, 0.2, 0.4:  2.0001, 2.0001, 2.0001, 2.0001   (needed: >= 1)
+  ok   M=1, r(p)=1.02: c = 1e-4, 0.05, 0.2, 0.4:  2.0002, 2.0002, 2.0002, 2.0002   (needed: >= 1)
+  ok   M=1, r(p)=40: c = 1e-4, 0.05, 0.2, 0.4:  2.0001, 2.0001, 2.0001, 2.0001   (needed: >= 1)
+  ok   M=0.05, r(p)=1: c = 1e-4, 0.05, 0.2, 0.4:  2.0001, 2.0001, 2.0001, 2.0001   (needed: >= 1)
+  ok   M=10, r(p)=3.5: c = 1e-4, 0.05, 0.2, 0.4:  2.0001, 2.0001, 2.0001, 2.0001   (needed: >= 1)
+  ok   control: M=0.05, r(p)=1, angle 0.1: minimum -291 (negative: conjugate points); theta reaches 8.86 > pi
+(4) exponents of eps between eps = 1e-10 and 1e-12
+  ok   test of the formula: 2.21186197, direct quadrature 2.21186197
+  ok   kappa=0.95: s=1: 0.500 (0.50), s=1.1: 0.400 (0.40), s=1.25: 0.250 (0.25), s=1.4: 0.100 (0.10), s=1.49: 0.010 (0.01)
+  ok   kappa=0.6: s=1: 0.499 (0.50), s=1.1: 0.401 (0.40), s=1.25: 0.250 (0.25), s=1.4: 0.100 (0.10), s=1.49: 0.010 (0.01)
+  ok   kappa=0.3 (control): s=1: 0.300 (0.30), s=1.1: 0.300 (0.30), s=1.25: 0.248 (0.25), s=1.4: 0.100 (0.10), s=1.49: 0.010 (0.01)
+PASS
+
+---- out/check_collar.txt   (check_collar.py)
+Part 1: scalar curvature of u^2 dr^2 + r^2 sigma(dth + b dr, dth + b dr), random u and b
+   R = 2.6269560497   formula - R = 1.3e-15
+   R = 0.7373579760   formula - R = -1.1e-15
+   R = -2.1561752536   formula - R = 1.3e-15
+   R = 2.6681310843   formula - R = -1.8e-15
+Part 2: R + 6 for gamma_0 + a h with the ODE for upsilon (must be O(a^2)); M = 1, r1 = 1.6
+   a = 1e-02: (R+6)/a = -1.144e-01 -9.834e-01
+   a = 1e-03: (R+6)/a = -1.151e-02 -9.503e-02
+   a = 1e-04: (R+6)/a = -1.152e-03 -9.472e-03
+Part 3: transport of the KIDs of gamma_0 (sqrt f, three rotations) round loops through the collar
+   a = 0: |difference| = 4.0e-09 (they are KIDs of gamma_0)
+   a = 0.10: four singular values of (holonomy - 1)/a: [88.8334 80.643  34.7749  7.4781]
+   a = 0.03: four singular values of (holonomy - 1)/a: [98.2225 54.8531 27.9187  7.6029]
+   a = 0.01: four singular values of (holonomy - 1)/a: [86.2955 53.6061 27.7156  7.7364]
+   control: pure gauge perturbation L_Z gamma_0, Z = q Y d_r (must tend to 0 with a)
+   a = 0.030: four singular values: [0.06315 0.01054 0.00247 0.00201]
+   a = 0.010: four singular values: [0.02115 0.00353 0.00081 0.00067]
+   a = 0.003: four singular values: [0.00635 0.00106 0.00024 0.0002 ]
+Part 4: Gaussian gauge (9.4): h + L_Z gamma_0 with Z = zeta Y d_r + xi grad Y, zeta = -sqrt(f) int upsilon, xi' = -q - zeta/(r^2 f)
+   rr, r theta, r phi components: 0 0 0 ;  angular part minus (9.4): [0, 0, 0, 0]
+   infinitesimal rotations that preserve x1 x2: [{w1: 0, w2: 0, w3: 0}]
+   Hess N - N (Ric + 3 gamma) for N = sqrt f: [0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+---- out/check_stability_structure.txt   (check_stability_structure.py)
+A_j symmetric: [True, True, True]
+(a) characteristic polynomial of x_j A_j : lam**4*(-2*lam**2 + x1**2 + x2**2)**2*(-lam**2 + x1**2 + x2**2 + x3**2)**2/4
+    = lam^4 (lam^2-(x1^2+x2^2)/2)^2 (lam^2-|x|^2)^2 : True  => n0 I + n_j A_j > 0 iff n0 > |n|
+(b) eigenvalues of A_3: {-1: 2, 1: 2, 0: 8}  rank 4
+    flux <A_3 v,v> = -v0*v2 - v0*v3 + v1*v2 + v1*v3 + v4*v6 + v4*v7 - v5*v6 - v5*v7
+    vanishes if the trace-free symmetric part of H_AB vanishes: True ; the same for E_AB: True
+    dimension of the subspace {H_AB trace-free = 0}: 10 = number of non-negative eigenvalues (maximal): True
+(d) evolution rows as +-curl plus multiples of div E (m0..m2), div H (m3..m5):
+      ('E11', (1, {}))
+      ('H11', (1, {}))
+      ('E22', (1, {}))
+      ('H22', (1, {}))
+      ('E12', (1, {}))
+      ('H12', (1, {}))
+      ('E31', (1, {m4: 1/2}))
+      ('H31', (1, {m1: -1/2}))
+      ('E32', (1, {m3: -1/2}))
+      ('H32', (1, {m0: 1/2}))
+(c) det(G^-1 M^T M) for the symbol M(x) of the complete Bianchi system = 9/64 * |x|^20  => injective for every real x != 0: True
+check_stability_structure: PASS
+
+---- out/check_static_gauge.txt   (check_static_gauge.py)
+trace formula for the Schouten tensor of a Weyl connection: True
+Part 1: M=1, x=(t,r,theta)=(0.83,2.7,1.1), h=0
+  Gamma_0^c_b = 0 (frame parallel, curves are conformal geodesics)       1.81e-33  ok
+  L_{0a} = 0                                                             1.13e-32  ok
+  kappa_0 = 0                                                            8.42e-35  ok
+  (4.42e)                                                                2.88e-32  ok
+  (4.42f)                                                                8.14e-33  ok
+  (4.42g)                                                                8.14e-33  ok
+  (4.42h)                                                                1.05e-32  ok
+  (4.42i)                                                                6.42e-33  ok
+  (4.42j)                                                                1.45e-32  ok
+  (4.42k)                                                                 3.0e-32  ok
+  (4.42l)  zeta_i constant along the curves                              1.15e-65  ok
+  (4.42m)                                                                5.97e-33  ok
+  e_0(Theta)=zeta_0, e_0(zeta_0)=-s, e_0(s)=0                            1.08e-34  ok
+  s = f^{-1/2} phi                                                        2.5e-81  ok
+  (CVE.1) complete Bianchi equation                                      5.04e-31  ok
+     (sizes: E_33=2.7194, max|e_i^0|=0.21101, max|kappa_i|=0.79345)
+Part 1: M=1, x=(t,r,theta)=(0.41,1.3,0.7), h(r,theta) generic
+  Gamma_0^c_b = 0 (frame parallel, curves are conformal geodesics)       7.09e-32  ok
+  L_{0a} = 0                                                             6.26e-31  ok
+  kappa_0 = 0                                                            3.43e-34  ok
+  (4.42e)                                                                1.44e-31  ok
+  (4.42f)                                                                5.46e-31  ok
+  (4.42g)                                                                5.46e-31  ok
+  (4.42h)                                                                2.25e-32  ok
+  (4.42i)                                                                2.28e-32  ok
+  (4.42j)                                                                 3.2e-32  ok
+  (4.42k)                                                                1.49e-31  ok
+  (4.42l)  zeta_i constant along the curves                                   0.0  ok
+  (4.42m)                                                                7.44e-32  ok
+  e_0(Theta)=zeta_0, e_0(zeta_0)=-s, e_0(s)=0                            2.21e-33  ok
+  s = f^{-1/2} phi                                                       2.11e-81  ok
+  (CVE.1) complete Bianchi equation                                      9.41e-30  ok
+     (sizes: E_33=1.1659, max|e_i^0|=0.084409, max|kappa_i|=0.018541)
+Negative control: phi replaced by phi+0.01 gives max|L_0a| = 0.01024 (detected)
+Part 2: change of the origin, M=1, h_old=0, h_new generic
+  y0_new = (y0-q)/(1-phi q y0/2)                                         1.05e-81  ok
+  Gamma_new = algebraic function of Gamma_old, e_old                     1.44e-32  ok
+  L_new = algebraic function of L_old, Gamma_old, e_old                  7.69e-33  ok
+  kappa_new                                                              7.04e-35  ok
+  zeta_new = zeta_old + Theta omega                                      2.55e-35  ok
+  Theta_new = m' Theta_old                                                    0.0  ok
+  s_new = (s - (m''/m') zeta_0 - Theta (m''/m')^2/2)/m'                  9.79e-37  ok
+  E_new = E_old/m'^3                                                     2.84e-33  ok
+  e_new = e_old/m' (components in the new coordinates)                   2.11e-81  ok
+Part 2: change of the origin, M=1, both generic
+  y0_new = (y0-q)/(1-phi q y0/2)                                         5.27e-82  ok
+  Gamma_new = algebraic function of Gamma_old, e_old                     3.44e-32  ok
+  L_new = algebraic function of L_old, Gamma_old, e_old                  1.95e-31  ok
+  kappa_new                                                              6.99e-34  ok
+  zeta_new = zeta_old + Theta omega                                      6.22e-34  ok
+  Theta_new = m' Theta_old                                               1.05e-81  ok
+  s_new = (s - (m''/m') zeta_0 - Theta (m''/m')^2/2)/m'                  2.17e-34  ok
+  E_new = E_old/m'^3                                                     2.44e-32  ok
+  e_new = e_old/m' (components in the new coordinates)                   2.11e-81  ok
+Part 3: Moebius change of the parameter (computer algebra)
+  phi'+phi^2/2 = -Schwarzian(m): True;  vanishes for Moebius m: True
+Part 4: derivatives of log f with respect to r_* for r_+ < r < infinity (sup over a grid reaching f=1e-12)
+  M=0.05: r_+=0.099028852, 2*kappa_H=10.395154, limits of the first 3 derivatives at the horizon: ['10.395154', '-2.1200076e-17', '-2.2037805e-16']; sup on r-r_+<=1: ['10.4', '22.07', '86.41', '1050.0', '1.061e+4', '2.081e+5']
+  M=1.0: r_+=1.0, 2*kappa_H=4.0, limits of the first 3 derivatives at the horizon: ['4.0', '-8.0e-20', '-3.2e-19']; sup on r-r_+<=1: ['4.5', '6.0', '39.0', '223.5', '1624.0', '1.72e+4']
+  M=20.0: r_+=3.3225118, 2*kappa_H=10.268512, limits of the first 3 derivatives at the horizon: ['10.268512', '-1.860392e-20', '-1.9103459e-19']; sup on r-r_+<=1: ['10.79', '10.53', '188.4', '3034.0', '4.483e+4', '6.691e+5']
+Part 5: slices crossing the future horizon, h = V(r,theta) - r_*
+  1-|dh|^2 = f*b: True    det of the induced (r,theta) metric = r^2*b (so b>0 iff spacelike, also at r=r_+): True
+  M=1: dh/dr_*                  and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['1.0', '0.03595', '0.1395', '0.525']  bounded: True
+  M=1: angular derivative of h  and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['0.006339', '0.01224', '0.02191', '0.02898']  bounded: True
+  M=1: sqrt(f)*boost            and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['1.484', '0.04276', '0.1698', '0.6692']  bounded: True
+  M=1: boost (control)          and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['7.366e+9', '1.473e+10', '2.947e+10', '5.893e+10']  bounded: False
+  M=1: b(r_+)=0.46072; f*exp(2*kappa*h) at r-r_+=1e-4,1e-6,1e-8: ['269.9648', '269.9535', '269.9534']  converges: True
+  M=5: dh/dr_*                  and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['1.0', '0.1014', '0.6493', '4.095']  bounded: True
+  M=5: angular derivative of h  and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['0.006786', '0.02167', '0.06674', '0.1816']  bounded: True
+  M=5: sqrt(f)*boost            and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['1.445', '0.06808', '0.4432', '2.89']  bounded: True
+  M=5: boost (control)          and its first 3 r_*-derivatives, sup for r-r_+=1e-2..1e-20: ['5.625e+9', '1.828e+10', '5.941e+10', '1.931e+11']  bounded: False
+  M=5: b(r_+)=0.48622; f*exp(2*kappa*h) at r-r_+=1e-4,1e-6,1e-8: ['251653.7', '251616.2', '251615.8']  converges: True
+  negative control: V=1/20*r/(1+r)+cos(theta), b at the horizon = -0.39002 < 0: not spacelike, detected: True
+PASS
+
+---- out/check_boundary_weights.txt   (check_boundary_weights.py)
+1. weights of the initial values near scri
+     a    lowest power of z in E: 1   in H: 2    needed >= 1
+     da   lowest power of z in E: 2   in H: 3    needed >= 2
+     dda  lowest power of z in E: 3   in H: -    needed >= 3
+     b    lowest power of z in E: 3   in H: 2    needed >= 2
+     db   lowest power of z in E: -   in H: 3    needed >= 3
+  [ok] all weights are at least as large as needed
+  [ok] a, da, dda in E and b, db in H attain the bound (the test is not empty)
+2. quantities without derivatives
+  [ok] f_i' is orthonormal
+  [ok] identities for 2z(s'-s) and zeta_0' (also with 0 < chi < 1)
+     ratios of the values at z = 0.01 and 0.005: {'ds': 1.983, 'zeta0': 1.988, 'ups': 0.989, 'df': 1.979}
+  [ok] s'-s, zeta_0', f_i'-f_i are O(z), and upsilon' is O(1)
+  [ok] control: without upsilon' the change of s is O(1) (0.732, 0.740)
+  [ok] e_0' does not depend on the frame f_i of the patch
+  [ok] control: with the Gram-Schmidt process it does
+PASS
+
+---- out/check_order_three.txt   (check_order_three.py)
+1. parity at scri
+  [ok] E_3A, H_AB, H_33 are exactly the odd components
+  [ok] curl H has the parities of E, curl E those of H
+  [ok] div E = (even, even, odd), div H = (odd, odd, even)
+  [ok] control: H_12 even instead of odd: some components have no parity
+2. weights of the Schouten tensor of the Weyl connection on the initial surface
+     a   lowest power of z in Theta L(f_i,f_j): 0, in Theta L(f_i,f_0): 1   needed >= 0
+  [ok] weight of a as claimed, and attained
+     da  lowest power of z in Theta L(f_i,f_j): 1, in Theta L(f_i,f_0): -   needed >= 1
+  [ok] weight of da as claimed, and attained
+     b   lowest power of z in Theta L(f_i,f_j): -, in Theta L(f_i,f_0): 1   needed >= 1
+  [ok] weight of b as claimed, and attained
+3. formula (C.1) on the static gauge of Schwarzschild-AdS with a generic origin
+     D_r X, component E_11: -0.791688789715   formula (C.1): -0.791688789715   initial term: 0.01846
+     D_r X, component E_33: 1.58337757943   formula (C.1): 1.58337757943   initial term: -0.03692
+     D_t X, component E_11: 0.0581914764941   formula (C.1): 0.0581914764941   initial term: 0.037985
+     D_t X, component E_33: -0.116382952988   formula (C.1): -0.116382952988   initial term: -0.075969
+  [ok] (C.1) holds (largest relative difference 9.7e-21)
+4. illustration: linearised Bianchi equations in a slab with reflecting walls, focusing waves of increasing frequency
+     |k|<= 3: sup|W|/|W|_H1 = 1.164   sup|X|/|W|_H1 = 0.797   |dX|_L6/(|W(t)|_L6+|W(0)|_L6) = 0.298   E_3A,H_AB,H_33 at the wall (relative): 0e+00
+     |k|<= 6: sup|W|/|W|_H1 = 1.629   sup|X|/|W|_H1 = 0.799   |dX|_L6/(|W(t)|_L6+|W(0)|_L6) = 0.369   E_3A,H_AB,H_33 at the wall (relative): 0e+00
+     |k|<=12: sup|W|/|W|_H1 = 2.315   sup|X|/|W|_H1 = 0.721   |dX|_L6/(|W(t)|_L6+|W(0)|_L6) = 0.355   E_3A,H_AB,H_33 at the wall (relative): 0e+00
+     |k|<=22: sup|W|/|W|_H1 = 3.111   sup|X|/|W|_H1 = 0.660   |dX|_L6/(|W(t)|_L6+|W(0)|_L6) = 0.366   E_3A,H_AB,H_33 at the wall (relative): 0e+00
+  [ok] sup|W| is not controlled by the H^1 norm, sup|X| and |dX|_L6 are
+  [ok] the conditions E_3A = H_AB = H_33 = 0 persist at the wall
+PASS
+
+---- out/indep_order_three.txt   (indep_order_three.py)
+A. elliptic estimate
+(1) smallest singular value of p(xi)/|xi| over real xi: min 0.816497 max 0.816497  (rotation invariant, so injective)
+(2) complex null covector: singular values [3.726036 3.726036 3.40139  3.40139  2.912776 2.912776 2.151228 2.151228
+ 0.       0.      ]
+    p(xi)(xi@xi,0), p(xi)(0,xi@xi): 7.1e-15 7.1e-15 -> boundary layers xi@xi exp(xi.y) solve P X=0 in the half space
+    boundary conditions (h): E3A,H33,HAB             rank on the two decaying modes: 2 (need 2)
+    boundary conditions only M: tracefree H_AB       rank on the two decaying modes: 1 (need 2)
+    boundary conditions without H (only E3A)         rank on the two decaying modes: 1 (need 2)
+  [ok] the conditions (h) exclude both boundary layers
+  [ok] control: fewer conditions do not
+(3) all components of P of the extension have a parity (sheared frame): True
+    frame after the shear:
+ [[ 1.1  0.3  0. ]
+ [-0.2  0.9  0. ]
+ [-0.   0.  -1.3]]
+(4) eta=0.0: largest ||dX||_p/||P'X||_p on the half space: p=2: 1.102, p=6: 1.068
+(4) eta=0.1: largest ||dX||_p/||P'X||_p on the half space: p=2: 1.096, p=6: 1.045
+(4) eta=0.2: largest ||dX||_p/||P'X||_p on the half space: p=2: 1.036, p=6: 0.985
+B. initial values on general slices
+power of z in the first variation (general slice, nu_*!=0, Lambda!=1)
+            Theta*Lhat    connection   (kappa0, zeta0/z, (s'-s)/z)
+  a          1.437e-5      2.026e-5       2.05e-5     values at z=1e-5: ['1.146', '0.39', '0.03692']
+  da              1.0           1.0             0     values at z=1e-5: ['9.6e-6', '9.6e-6', '0.0']
+  b               1.0           1.0             0     values at z=1e-5: ['8.2e-6', '8.2e-6', '0.0']
+needed: a: >=0,>=0,>=0;  da: >=1,>=1, absent (0 = identically zero);  b: >=1,>=1, absent
+PASS
+
+---- out/check_critical_norm.txt   (check_critical_norm.py)
+Part 1: expansion of the sections of outgoing cones (40 digits)
+  ok   theta[U_0] = 2/(r|grad U_0|)   largest relative deviation 2.41e-40
+  minimum of theta[U_0] on the samples: 1.20464
+  ok   negative control: spheres r=const of a wavy spacelike slice   min theta[r] = -1.967, min theta[U_0] = 1.662
+Part 2: contact points of closed surfaces
+  ok   identity (10.11)   largest relative error 3.7e-14 at 324 contact points
+  ok   normals agree
+  ok   -Hess(U_xi|_S) >= 0
+  ok   theta[U_xi] > 0 for |xi| <= 0.15   minimum 1.7543
+  ok   contact set is a graph over the sphere, slope <= 1
+  ok   det Q <= C z^-2 theta_0^2   largest ratio 0.293 (surfaces of size 1e-5 ... 1)
+Part 3: area formula (10.10) and lower bound (10.8) on the whole contact set
+  ok   int int det Q dtau domega = vol(ball)   ratio 1.027 on average, 0.979 ... 1.087 for 18 surfaces
+  ok   int theta_0^2 dA over S_+ >= c   smallest value 0.953 (|xi| <= 0.3), smallest theta_0 1.643
+Part 4: trace estimates
+  ok   trace/(2^(k/2) L2) <= sqrt(2/pi) for all graphs, also for the graph of the maximum of |f|   maximum 0.664, bound 0.798
+  ok   phi(zeta)^2 <= 3 int_{zeta/2}^{zeta} (phi^2+z^2 phi_z^2) dz/z   largest quotient 1.443
+Part 5: pointwise estimate of Step 3 and the weights (10.15), 10^5 random perturbations
+  ok   |theta-theta_0| <= C(|h|(1+|Hess U|/|dU|)+|grad h|+|k|)   largest quotient 1.18, 1.19, 1.16, 1.14, 1.22 for z in [1e-6,1e-5], [1e-4,1e-3], [1e-2,1e-1], [0.1,0.5], [0.5,0.9]
+  ok   |h| = |b|, |k| = z|kbar|, |grad h| <= z|grad_bar b| + C|b|   C = 2.43
+PASS
+
+---- out/check_growth_exponent.txt   (check_growth_exponent.py)
+(1) interpolation inequalities (10.16)
+  ok   s=1.75: largest quotient 2.214 (constant from the proof 11.53)
+  ok   s=2: largest quotient 2.009 (constant from the proof 8.89)
+  ok   s=2.5: largest quotient 1.779 (constant from the proof 8.06)
+  ok   s=3: largest quotient 1.681 (constant from the proof 8.44)
+  ok   s=4: largest quotient 1.590 (constant from the proof 10.93)
+  ok   s=6: largest quotient 1.507 (constant from the proof 27.73)
+(2) the exponent 2s-3 in (1.6): trapped sphere of radius rho
+  ok   s=2: order of ||.||_C1 in rho 0.500, of ||.||_Cs -0.500; product 102.2 ... 102.1
+  ok   s=3: order of ||.||_C1 in rho 0.500, of ||.||_Cs -1.500; product 2.275e+04 ... 2.274e+04
+  ok   s=4: order of ||.||_C1 in rho 0.500, of ||.||_Cs -2.500; product 1.087e+07 ... 1.087e+07
+PASS
+
+---- out/check_past_horizon.txt   (check_past_horizon.py)
+theta/theta_H=0.05  r=1.0855647  V=0.2478  expansions -14.9115  -15.9841
+theta/theta_H=0.3  r=1.0781339  V=0.1979  expansions -6.00247  -7.33315
+theta/theta_H=0.6  r=1.0551228  V=0.1152  expansions -2.77677  -4.50534
+theta/theta_H=0.9  r=1.016459  V=0.02894  expansions -3.57039  -6.14198
+theta/theta_H=0.99  r=1.0017279  V=0.002895  expansions -6.11847  -9.46189
+theta/theta_H=1.01  r=0.99825368  V=-0.002895  expansions -7.41287  -11.0637
+theta/theta_H=1.05  r=0.99108396  V=-0.01448  expansions -12.8909  -17.5896
+theta/theta_H=1.1  r=0.98170361  V=-0.02896  expansions -103.391  -115.949
+largest expansion -2.77677; the cap goes from r > r_+ to r < r_+
+PASS
+
+---- out/check_later_slices.txt   (check_later_slices.py)
+ellipsoid: T = 0.12; focal points before T on 36% of the wave front; 60 of 60 maxima converged; volume ratio at contact points 3.03 to 4.23
+  ok   (1) no focal point up to q
+  ok   (2) direction of the generator = gradient of U_xi   largest difference 5.5e-09
+  ok   (3) expansion of the wave front >= expansion of the level set   smallest difference 6.31
+  ok   (4) expansion decreases along the generator
+  ok       no point of K has a larger U_xi   largest excess -2.9e-03
+peanut: T = 0.10; focal points before T on 24% of the wave front; 60 of 60 maxima converged; volume ratio at contact points 1.73 to 2.22
+  ok   (1) no focal point up to q
+  ok   (2) direction of the generator = gradient of U_xi   largest difference 3.0e-08
+  ok   (3) expansion of the wave front >= expansion of the level set   smallest difference 4.33
+  ok   (4) expansion decreases along the generator
+  ok       no point of K has a larger U_xi   largest excess -7.8e-03
+corrugated sphere: T = 0.10; focal points before T on 20% of the wave front; 60 of 60 maxima converged; volume ratio at contact points 1.32 to 2.82
+  ok   (1) no focal point up to q
+  ok   (2) direction of the generator = gradient of U_xi   largest difference 1.5e-07
+  ok   (3) expansion of the wave front >= expansion of the level set   smallest difference 2.38
+  ok   (4) expansion decreases along the generator
+  ok       no point of K has a larger U_xi   largest excess -1.1e-03
+torus: T = 0.08; focal points before T on 38% of the wave front; 60 of 60 maxima converged; volume ratio at contact points 1.62 to 2.25
+  ok   (1) no focal point up to q
+  ok   (2) direction of the generator = gradient of U_xi   largest difference 8.3e-09
+  ok   (3) expansion of the wave front >= expansion of the level set   smallest difference 4.55
+  ok   (4) expansion decreases along the generator
+  ok       no point of K has a larger U_xi   largest excess -1.0e-03
+tube around a limacon (immersed): T = 0.06; focal points before T on 52% of the wave front; 60 of 60 maxima converged; volume ratio at contact points 1.98 to 2.95
+  ok   (1) no focal point up to q
+  ok   (2) direction of the generator = gradient of U_xi   largest difference 1.2e-08
+  ok   (3) expansion of the wave front >= expansion of the level set   smallest difference 8.31
+  ok   (4) expansion decreases along the generator
+  ok       no point of K has a larger U_xi   largest excess -3.2e-03
+PASS (26s)
+
+ALL 29 JOBS PASSED

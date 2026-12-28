@@ -1,0 +1,5 @@
+M=0.0, r_p=0.0: ring at vth0=1.4, width l=0.25 (x0=1.4000); sphere rho_*=3.219e-02, z on S in the band [31.0,133.1], grid z<=170; U0(x0)=0.0000, sigma0(x0)=0.0000
+  background alone, all directions: max r*theta_+ outside the ring -1.0000, inside the ring 20.75; max r*theta_- = -2.0001
+  delta=4.0e-08: |chi-chi_b|<=3.4e-14, |U-U_b|/(1+z)<=2.8e-03, |B-B_b|<=1.5e-07, |F-F_b+psi^2z^3|/(1+z)^2<=1.8e-02;  PULSE: max r*theta_+ over ALL directions = -1.0000, inside the ring -10.143; change of r*theta_+ = -r psi^2 zeta^2 + 1.9e-03
+  delta=1.0e-08: |chi-chi_b|<=6.2e-16, |U-U_b|/(1+z)<=7.0e-04, |B-B_b|<=2.0e-08, |F-F_b+psi^2z^3|/(1+z)^2<=4.6e-03;  PULSE: max r*theta_+ over ALL directions = -1.0000, inside the ring -10.145; change of r*theta_+ = -r psi^2 zeta^2 + 4.7e-04
+      time-step check (60 vs 120 steps): max change of r*theta_+ = 5.0e-08 (values up to 31)

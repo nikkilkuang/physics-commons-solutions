@@ -1,0 +1,10 @@
+theta/theta_H=0.05  r=1.0855647  V=0.2478  expansions -14.9115  -15.9841
+theta/theta_H=0.3  r=1.0781339  V=0.1979  expansions -6.00247  -7.33315
+theta/theta_H=0.6  r=1.0551228  V=0.1152  expansions -2.77677  -4.50534
+theta/theta_H=0.9  r=1.016459  V=0.02894  expansions -3.57039  -6.14198
+theta/theta_H=0.99  r=1.0017279  V=0.002895  expansions -6.11847  -9.46189
+theta/theta_H=1.01  r=0.99825368  V=-0.002895  expansions -7.41287  -11.0637
+theta/theta_H=1.05  r=0.99108396  V=-0.01448  expansions -12.8909  -17.5896
+theta/theta_H=1.1  r=0.98170361  V=-0.02896  expansions -103.391  -115.949
+largest expansion -2.77677; the cap goes from r > r_+ to r < r_+
+PASS

@@ -1,0 +1,12 @@
+(1) interpolation inequalities (10.16)
+  ok   s=1.75: largest quotient 2.214 (constant from the proof 11.53)
+  ok   s=2: largest quotient 2.009 (constant from the proof 8.89)
+  ok   s=2.5: largest quotient 1.779 (constant from the proof 8.06)
+  ok   s=3: largest quotient 1.681 (constant from the proof 8.44)
+  ok   s=4: largest quotient 1.590 (constant from the proof 10.93)
+  ok   s=6: largest quotient 1.507 (constant from the proof 27.73)
+(2) the exponent 2s-3 in (1.6): trapped sphere of radius rho
+  ok   s=2: order of ||.||_C1 in rho 0.500, of ||.||_Cs -0.500; product 102.2 ... 102.1
+  ok   s=3: order of ||.||_C1 in rho 0.500, of ||.||_Cs -1.500; product 2.275e+04 ... 2.274e+04
+  ok   s=4: order of ||.||_C1 in rho 0.500, of ||.||_Cs -2.500; product 1.087e+07 ... 1.087e+07
+PASS
