@@ -1,0 +1,577 @@
+== environment
+Python 3.12.16 | numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0
+
+== step 1: bash code/run_checks.sh (13 exact checks)
+check_orbit: ok (4 s)  ALL ZERO
+check_bounds: ok (2 s)  ALL ZERO
+check_uniform: ok (3 s)  ALL ZERO
+check_static: ok (9 s)  ALL ZERO
+check_cone: ok (1 s)  ALL ZERO
+check_family: ok (1 s)  ALL ZERO
+check_ring: ok (3 s)  ALL ZERO
+check_piece: ok (1 s)  ALL ZERO
+check_R1: ok (13 s)  ALL ZERO
+check_link: ok (2 s)  ALL ZERO
+check_cluster: ok (15 s)  ALL ZERO
+check_torus: ok (5 s)  ALL ZERO
+check_minprinciple: ok (9 s)  ALL ZERO  (9 s)
+ALL CHECKS OK
+(step 1: exit status 0, 22 s)
+
+== step 2: separate re-check of (3.10)
+indep_3_10: exit status 0 (14 s)
+
+== step 3: floating-point tests quoted in Part II
+num_minprinciple: exit status 0 (16 s)
+num_volume: exit status 0 (33 s)
+check_uniform_num: exit status 0 (15 s)
+check_ring_num: exit status 0 (8 s)
+
+== step 4: commands behind the kept tables of Part III
+T42_ode_family: exit status 0 (4 s)
+T42_wedge_fast_test: exit status 0 (7 s)
+R1_modes_M_scan: exit status 0 (84 s)
+R3_wedge_unequal_table: exit status 0 (0 s)
+R3_second_branch_again: exit status 0 (34 s)
+R3_third_branch_table: exit status 0 (1 s)
+R3_lcf_unequal_M4: exit status 0 (29 s)
+R4_verify_full_q3: exit status 0 (1 s)
+R16_table: exit status 0 (4 s)
+R16_table_gap: exit status 0 (1 s)
+R16_table_deep: exit status 0 (2 s)
+R16_table_fine: exit status 0 (1 s)
+R16_one_curve_again: exit status 0 (18 s)
+R16_ode: exit status 0 (73 s)
+
+== logs of step 1 (data/logs/)
+
+---- data/logs/check_R1.txt
+l = 1
+   (2.2), sum of squares of the nine components of the difference: 0
+   l=1: Hess Y + Y gamma, sum of squares: 0
+   (t,theta) equation / b - [Psi'-m(m+1) chi b'/b]: 0
+   (t,t) equation: coefficient of chi'' - m b: 0
+   (t,t) equation: remainder without chi'', chi', chi: 0
+   coefficient of chi' - p: 0
+   coefficient of chi - explicit r: 0
+   L_l y/y - Q_l, y=a^2/b^(m+1): 0
+   chi=0, Psi const: angular equation / Y + (l-1)(l+2) b Psi: 0
+   axial, w2=0: (t,S) equation - (l-1)(l+2) b w1/(2a^2): 0
+   l=1: angular trace: coefficient of chi' - m(m+1) a^2 b': 0
+   l=1: angular trace: coefficient of Psi: 0
+   l=1: angular trace: remainder without chi, chi', Psi: 0
+   l=1: b'/b^(m+1) solves the angular trace equation: 0
+   l=1: chi=b'/b^(m+1) solves the mode equation: 0
+l = 2
+   (2.2), sum of squares of the nine components of the difference: 0
+   trace-free angular equation + b/2 (H0+2 m chi): 0
+   (t,theta) equation / b - [Psi'-m(m+1) chi b'/b]: 0
+   (t,t) equation: coefficient of chi'' - m b: 0
+   (t,t) equation: remainder without chi'', chi', chi: 0
+   coefficient of chi' - p: 0
+   coefficient of chi - explicit r: 0
+   L_l y/y - Q_l, y=a^2/b^(m+1): 0
+   chi=0, Psi const: angular equation / Y + (l-1)(l+2) b Psi: 0
+   axial, w2=0: (t,S) equation - (l-1)(l+2) b w1/(2a^2): 0
+l = 3
+   (2.2), sum of squares of the nine components of the difference: 0
+   trace-free angular equation + b/2 (H0+2 m chi): 0
+   (t,theta) equation / b - [Psi'-m(m+1) chi b'/b]: 0
+   (t,t) equation: coefficient of chi'' - m b: 0
+   (t,t) equation: remainder without chi'', chi', chi: 0
+   coefficient of chi' - p: 0
+   coefficient of chi - explicit r: 0
+   L_l y/y - Q_l, y=a^2/b^(m+1): 0
+   chi=0, Psi const: angular equation / Y + (l-1)(l+2) b Psi: 0
+   axial, w2=0: (t,S) equation - (l-1)(l+2) b w1/(2a^2): 0
+l = 4
+   (2.2), sum of squares of the nine components of the difference: 0
+   trace-free angular equation + b/2 (H0+2 m chi): 0
+   (t,theta) equation / b - [Psi'-m(m+1) chi b'/b]: 0
+   (t,t) equation: coefficient of chi'' - m b: 0
+   (t,t) equation: remainder without chi'', chi', chi: 0
+   coefficient of chi' - p: 0
+   coefficient of chi - explicit r: 0
+   L_l y/y - Q_l, y=a^2/b^(m+1): 0
+   chi=0, Psi const: angular equation / Y + (l-1)(l+2) b Psi: 0
+   axial, w2=0: (t,S) equation - (l-1)(l+2) b w1/(2a^2): 0
+ALL ZERO
+
+---- data/logs/check_bounds.txt
+(a) identity for P, residual: 0
+    Lap_b N + lam N = 0
+    P-1 - sin^2(theta)(a'^2-1+lam a^2/(m+2)) = 0
+(b1) residual: 0
+(b2) residual: 0
+(b3) residual: 0
+l=2 bound with K>=lam/(m+2) minus lam(3-m)/(m+2): 0
+l=2 value at K=lam/2 minus 2 lam: 0
+ALL ZERO
+
+---- data/logs/check_cluster.txt
+metric at the point positive definite: True
+  (a) Bochner formula (generic metric, f, u): 0
+  (b) cone: u Ric - m Hess u [00]: 0
+  (b) cone: Hess f - g [00]: 0
+  (b) cone: u Ric - m Hess u [01]: 0
+  (b) cone: Hess f - g [01]: 0
+  (b) cone: u Ric - m Hess u [02]: 0
+  (b) cone: Hess f - g [02]: 0
+  (b) cone: u Ric - m Hess u [11]: 0
+  (b) cone: Hess f - g [11]: 0
+  (b) cone: u Ric - m Hess u [12]: 0
+  (b) cone: Hess f - g [12]: 0
+  (b) cone: u Ric - m Hess u [22]: 0
+  (b) cone: Hess f - g [22]: 0
+  (b) cone: mu - (m-1): 0
+  (b) cone: <du,df> - u: 0
+  (b) cone: L f - (m+3): 0
+(c) link diameter / pi = 1/sqrt(m+1) < 1 for m > 0: trivially true for m>0
+ALL ZERO
+
+---- data/logs/check_cone.txt
+  (2.1) eq. 1 on the cone: 0
+  (2.1) eq. 2 on the cone: 0
+  (2.1) eq. 3 on the cone: 0
+  (2.1) eq. 1 on the sine-cone, lambda=m+2: 0
+  (2.1) eq. 2 on the sine-cone, lambda=m+2: 0
+  (2.1) eq. 3 on the sine-cone, lambda=m+2: 0
+  (2.7) cone: t^2 r + (m+1)(l-1)(l+2): 0
+  (2.7) cone: t p - (m+2): 0
+  (2.7) sine-cone: r + (m+1)(l-1)(l+2)/sin^2 + 2m: 0
+  radial mode: minor 12 is divisible by (x+1)(x^2+(m+1)x+2(m+1)): 0
+  radial mode: minor 13 is divisible by (x+1)(x^2+(m+1)x+2(m+1)): 0
+  radial mode: minor 23 is divisible by (x+1)(x^2+(m+1)x+2(m+1)): 0
+  discriminant of x^2+(m+1)x+2(m+1): (m - 7)*(m + 1)   (x=-1 is the shift of t)
+ALL ZERO
+
+---- data/logs/check_family.txt
+scalar eq: 0
+tensor eq (Ric^-..)-(Ric_g-..)+2(scalar) g^ : Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+M=3 exact family: Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]]) 0
+ALL ZERO
+
+---- data/logs/check_link.txt
+(1) E_2 component 00                                         ZERO
+(1) E_2 component 01                                         ZERO
+(1) E_2 component 02                                         ZERO
+(1) E_2 component 11                                         ZERO
+(1) E_2 component 12                                         ZERO
+(1) E_2 component 22                                         ZERO
+(1) mu                                                       ZERO
+(2) first integral                                           ZERO
+(2) f''(l) = -f''(0)                                         ZERO
+(2) equal first integrals                                    ZERO
+(2) (v1-v2)^2 = 1-3 v1 v2 if p^2+pq+q^2 = 1                  ZERO
+(3) flat, Hess u = 0, mu = 1                                 ZERO
+(4) volume ratio                                             ZERO
+(5) sine-cone                                                ZERO
+(6) cone volume: int u^2 dvol = (pi/2) int_axis u^2 ds on the sine-cone ZERO
+(7a) Z = grad u: (3/2)(X(u)A(Y,grad u)-Y(u)A(X,grad u))      ZERO
+(7b) X = grad u, Y, Z orthonormal and orthogonal to it: 3|du|^2 Ric(Y,Z) ZERO
+(7) test solution: E_2 with lambda = 0                       ZERO
+(7c) test solution: dR + (2/u)A(grad u,.) parallel to du     ZERO
+(7) test solution: the identity with the Cotton tensor kept  ZERO
+(7) test solution: Cotton tensor is not 0 (not LCF)          6*M/r**3
+(8) u^2 Ric - ... (theta,theta) = -N(div(u^2 grad N)+lambda u^2 N) ZERO
+(8) N(u Lap u+|du|^2) = div(N u grad u)                      ZERO
+(8) (u^2 N f')' = -lambda u^2 N f                            ZERO
+(8) Ric_rr in dimension 5 = -H'-(sum of squares)             ZERO
+(8) (u^2 (f N'-N f'))' is a combination of the two parts     ZERO
+(8) comparison function of Step 1: v = k coth(k(t+T)) solves v' = k^2-v^2 ZERO
+(8) sine-cone: int N dA = 4 int u^2 N dA = int_axis u^2 ds   ZERO
+ALL ZERO
+
+---- data/logs/check_minprinciple.txt
+Laplacian used below = trace of the Hessian: residual 0
+jets that should have dropped out: set()
+(1) identity (3.10), lambda = 0: residual 0
+(2) |du|^2 identity, lambda = 0: residual 0
+(2b) the same for lambda >= 0, T = |du|^2 + lam u^2/4 - 1: residual 0
+(3) Hess L(e1,e2): residual 0
+    Hess L(e2,e2) - <dn,dL>: residual 0
+    Hess L(e1,e1) - (1/u^2 - 2|dL|^2 - 2<dn,dL>): residual 0
+(4) cone A - 1/3: residual 0
+    cone Z - 1/3: residual 0
+(5) lambda > 0, value at Z = 0 is -(2-2A-lam u^2)(2A lam u^2+(1-lam u^2)Y)/(Y+4A): residual 0
+ALL ZERO  (9 s)
+
+---- data/logs/check_orbit.txt
+(1) Z_ij - [E_ij - E_N h_ij] = [0, 0, 0, 0]
+    Lap L-<dF,dL>-S - N^2 E_u = [0]
+    k - [N^2 K_h + N Lap N - |dN|^2] = [0]
+    N equation: k-[3q-|dF|^2+N^2(mu/u^2-3lam/2)] - N^2[tr_D E/2 - 3E_N/2 + E_u] = [0]
+(2) dk from the integrability of (1) minus formula: [0, 0]
+    dk closed: [0]
+    Lap k - drift: [0]
+(3) at dL=0: dk = [0, 0]
+    at dL=0: Hess k + 6 det(Hess L) hhat = [0, 0, 0, 0]
+ALL ZERO
+
+---- data/logs/check_piece.txt
+L equation 0
+N equation 0
+trace-free 1 0
+trace-free 2 0
+Gauss 0
+ALL ZERO
+
+---- data/logs/check_ring.txt
+  (1) identity for P, off shell: 0
+  (2) kappa where du=0: 0
+      bound: 0
+  (3) cone: P - 1 + (2/3) sin^2: 0
+      cone: kappa + 1: 0
+      cone solves the equation (D part): 0
+      cone solves the equation (circle part): 0
+      cone: mu - 1: 0
+  (4) Green identity of Lemma 3, l = 3..12: 0
+  (5) Schwarzschild x line: equation: 0
+      mu - 1: 0
+      |dN|^2 - 1 at r = 2M: 0
+      kappa + 1 - (1-4w^3+3w^4), w = 2M/r: 0
+ALL ZERO
+
+---- data/logs/check_static.txt
+(1) E(xi,X_x)-c d_y(w u^m), E(xi,X_y)+c d_x(w u^m), c=u^(1-m)/(2N): max residual: 0
+(2) Cotton tensor, 27 components minus formula: max residual: 0
+(3) nabla xi antisymmetric, kappa-[R|xi|^2/2-2Ric(xi,xi)-|D xi|^2/2]: max residual: 0
+(4) cone: tt, t-tangential, tangential minus t[v(Ric_h-3h)-2Hess_h v]: max residual: 0
+ALL ZERO
+
+---- data/logs/check_torus.txt
+0 0
+Liouville: 0 0
+ends: phi(-inf)= -2*c  phi(+inf)= 2*c  sigma'(-inf)= 1  sigma'(+inf)= -1
+constraint gives k^2 = 1
+ALL ZERO
+
+---- data/logs/check_uniform.txt
+  (2.14) first integral: 0
+  (2.15) F=b'^2+lam b^2/(m+2)-1: F''+(2a'/a+(m-2)b'/b)F'-2(m-1)F/b^2 = 2[(b''+k b)^2+2(a'b'/a+k b)^2+(m-1)F^2/b^2]: 0
+  p' : 0
+  q' : 0
+  Lam' : 0
+  r^2 : 0
+  cone is a fixed point, component 1: 0
+  cone is a fixed point, component 2: 0
+  cone is a fixed point, component 3: 0
+  characteristic polynomial at the cone - (x-2 be)(x^2+(m+1) be x+2(m+1) be^2): 0
+  xi'=-|L|^2-lam: 0
+  v'/v=xi: 0
+  xi^2-|L|^2 = 2/a^2+m(m-1)/b^2-(m+1)lam... constraint: 0
+  |L0|^2 = (2m/N)(a'/a-b'/b)^2: 0
+  a a''-a'^2+1 on the cone: m/(m + 1)   on the sine-cone: m/(m + 1)  (both must be nonzero)
+ALL ZERO
+
+== logs of steps 2-5 (out/)
+
+---- out/R16_ode.txt
+sheet 1: T1 from -8.00 to -1.00, 176 points, M from 4.2480 to 4.5561, T2 from -0.917 to -0.404
+sheet 2: T1 from -8.00 to -2.76, 132 points, M from 3.9714 to 3.9824, T2 from -2.718 to -2.266
+
+---- out/R16_one_curve_again.txt
+start True {'T1': -1.1, 'T2': -0.9, 'K': 0.91852, 'M': np.float64(4.03874), 'res': 5e-05} 1s
+T1 -2.100 T2 -0.6000 K 0.78815 M 3.72922 O 0.1417 Z2E 8.1e-03 res 6.2e-05 par T2 it 2 t 9
+T1 -2.100 T2 -0.4440 K 0.94395 M 4.28982 O 0.1224 Z2E 2.1e-03 res 4.8e-05 par T2 it 8 t 12
+T1 -2.100 T2 -0.4125 K 1.01370 M 4.54845 O 0.1192 Z2E 5.3e-04 res 6.8e-05 par K it 4 t 12
+T1 -2.100 T2 -0.3891 K 1.11260 M 4.89812 O 0.1190 Z2E 4.5e-03 res 1.0e-04 par K it 3 t 12
+T1 -2.100 T2 -0.3810 K 1.24351 M 5.30596 O 0.1246 Z2E 1.0e-02 res 7.2e-05 par K it 8 t 13
+T1 -2.100 T2 -0.3869 K 1.37527 M 5.64344 O 0.1343 Z2E 1.7e-02 res 1.4e-04 par K it 3 t 14
+T1 -2.100 T2 -0.4013 K 1.51523 M 5.92838 O 0.1471 Z2E 2.5e-02 res 3.1e-04 par K it 3 t 14
+T1 -2.100 T2 -0.4196 K 1.65505 M 6.15175 O 0.1612 Z2E 3.4e-02 res 5.0e-04 par K it 3 t 14
+T1 -2.100 T2 -0.4396 K 1.79475 M 6.32831 O 0.1759 Z2E 4.4e-02 res 7.9e-04 par K it 3 t 15
+T1 -2.100 T2 -0.4602 K 1.93439 M 6.46934 O 0.1906 Z2E 5.4e-02 res 2.2e-04 par K it 10 t 16
+T1 -2.100 T2 -0.4808 K 2.07401 M 6.58302 O 0.2052 Z2E 6.5e-02 res 5.5e-04 par K it 4 t 16
+T1 -2.100 T2 -0.5010 K 2.21363 M 6.67624 O 0.2194 Z2E 7.6e-02 res 5.1e-04 par K it 7 t 17
+END K limit 12
+
+---- out/R16_table.txt
+sheet 1 T1 -1.00: 18 points, T2 in [-1.24,-0.83], K in [0.786,2.321], M in [3.679,6.066], min dM/dK 0.65, res <= 1.1e-03 (passed T2 = T1 / K limit)
+     M = 4 at K 0.90683 (T2 -1.019) | K = 1 at M 4.25224 (T2 -0.9085; ODE for LCF: M 4.24802, T2 -0.9175) | K = 2 at M 5.834
+sheet 1 T1 -1.20: 15 points, T2 in [-1.49,-0.67], K in [0.672,2.213], M in [3.368,6.064], min dM/dK 0.70, res <= 7.9e-04 (passed T2 = T1 / K limit)
+     M = 4 at K 0.90232 (T2 -0.838) | K = 1 at M 4.26488 (T2 -0.7536; ODE for LCF: M 4.26489, T2 -0.7536) | K = 2 at M 5.908
+sheet 1 T1 -1.40: 16 points, T2 in [-1.57,-0.55], K in [0.631,2.310], M in [3.265,6.273], min dM/dK 0.60, res <= 1.6e-03 (passed T2 = T1 / K limit)
+     M = 4 at K 0.89604 (T2 -0.715) | K = 1 at M 4.30093 (T2 -0.6292; ODE for LCF: M 4.30096, T2 -0.6292) | K = 2 at M 6.063
+sheet 1 T1 -1.60: 19 points, T2 in [-1.83,-0.46], K in [0.590,2.313], M in [3.169,6.460], min dM/dK 0.58, res <= 1.5e-03 (passed T2 = T1 / K limit)
+     M = 4 at K 0.88767 (T2 -0.625) | K = 1 at M 4.35225 (T2 -0.5363; ODE for LCF: M 4.35226, T2 -0.5363) | K = 2 at M 6.252
+sheet 1 T1 -2.10: 20 points, T2 in [-2.50,-0.38], K in [0.540,2.214], M in [3.065,6.676], min dM/dK 0.67, res <= 7.9e-04 (passed T2 = T1 / K limit)
+     M = 4 at K 0.86520 (T2 -0.504) | K = 1 at M 4.49806 (T2 -0.4175; ODE for LCF: M 4.49812, T2 -0.4175) | K = 2 at M 6.526
+sheet 1 T1 -2.70: 24 points, T2 in [-2.87,-0.40], K in [0.511,2.230], M in [3.017,6.629], min dM/dK 0.67, res <= 1.3e-03 (passed T2 = T1 / K limit)
+     M = 4 at K 0.85010 (T2 -0.471) | K = 1 at M 4.55573 (T2 -0.4100; ODE for LCF: M 4.55581, T2 -0.4099) | K = 2 at M 6.465
+sheet 1 T1 -3.40: 26 points, T2 in [-3.64,-0.42], K in [0.500,1.827], M in [3.000,6.257], min dM/dK 1.04, res <= 2.0e-03 (passed T2 = T1 / step too small (res 2.0e-03))
+     M = 4 at K 0.84904 (T2 -0.481) | K = 1 at M 4.53115 (T2 -0.4294; ODE for LCF: M 4.53115, T2 -0.4294) | K = 2 at 
+sheet 1 T1 -4.20: 27 points, T2 in [-3.96,-0.41], K in [0.488,1.361], M in [2.985,5.547], min dM/dK 1.33, res <= 2.0e-03 (step too small (res 3.7e-04) / step too small (res 2.0e-03))
+     M = 4 at K 0.85122 (T2 -0.488) | K = 1 at M 4.52265 (T2 -0.4305; ODE for LCF: M 4.52269, T2 -0.4304) | K = 2 at 
+sheet 2 T1 -2.90: 16 points, T2 in [-3.07,-1.81], K in [0.966,1.751], M in [3.913,5.382], min dM/dK 1.08, res <= 2.0e-03 (passed T2 = T1 / step too small (res 2.0e-03))
+     M = 4 at K 1.00266 (T2 -2.918), K 1.00295 (T2 -2.893), K 1.00796 (T2 -2.567) | K = 1 at M 3.99442 (T2 -2.9560; ODE for LCF: M 3.99291, T2 -2.9000), M 3.99058 (T2 -2.8236; ODE for LCF: M 3.99291, T2 -2.9000), M 3.98200 (T2 -2.5995; ODE for LCF: M 3.98208, T2 -2.6015) | K = 2 at 
+sheet 2 T1 -3.20: 17 points, T2 in [-3.43,-1.76], K in [0.820,2.269], M in [3.577,5.917], min dM/dK 0.89, res <= 1.4e-03 (passed T2 = T1 / K limit)
+     M = 4 at K 1.00879 (T2 -2.408) | K = 1 at M 3.98015 (T2 -2.4340; ODE for LCF: M 3.98014, T2 -2.4340) | K = 2 at M 5.663
+sheet 2 T1 -3.60: 20 points, T2 in [-3.77,-1.77], K in [0.740,2.228], M in [3.406,5.875], min dM/dK 0.93, res <= 8.7e-04 (passed T2 = T1 / K limit)
+     M = 4 at K 1.01046 (T2 -2.294) | K = 1 at M 3.97666 (T2 -2.3187; ODE for LCF: M 3.97666, T2 -2.3187) | K = 2 at M 5.654
+sheet 2 T1 -4.00: 31 points, T2 in [-4.17,-1.78], K in [0.700,2.221], M in [3.328,5.877], min dM/dK 0.94, res <= 9.2e-04 (passed T2 = T1 / K limit)
+     M = 4 at K 1.01188 (T2 -2.250) | K = 1 at M 3.97367 (T2 -2.2742; ODE for LCF: M 3.97367, T2 -2.2742) | K = 2 at M 5.660
+sheet 2 T1 -4.80: 32 points, T2 in [-4.42,-1.82], K in [0.665,1.671], M in [3.261,5.248], min dM/dK 1.48, res <= 2.0e-03 (running / step too small (res 2.0e-03))
+     M = 4 at K 1.01288 (T2 -2.249) | K = 1 at M 3.97143 (T2 -2.2719; ODE for LCF: M 3.97142, T2 -2.2719) | K = 2 at 
+13 lines, 281 points
+M = 4: smallest distance of K from an integer 0.00266
+K = 1: smallest |M-4| 0.00558, largest difference to the LCF solution of the ODE: M 4.2e-03, T2 7.6e-02
+K = 2: smallest M 5.654
+
+---- out/R16_table_deep.txt
+sheet 1 T1 -5.00:  7 points, T2 in [-0.60,-0.42], K in [0.736,1.017], M in [3.595,4.584], min dM/dK 3.42, res <= 2.0e-03 (step too small (res 2.0e-03))
+     M = 4 at K 0.85151 (T2 -0.487) | K = 1 at M 4.52605 (T2 -0.4282; ODE for LCF: M 4.52611, T2 -0.4281) | K = 2 at 
+sheet 1 T1 -5.80: 11 points, T2 in [-0.60,-0.41], K in [0.736,1.316], M in [3.595,5.445], min dM/dK 2.35, res <= 2.0e-03 (step too small (res 2.0e-03))
+     M = 4 at K 0.85139 (T2 -0.487) | K = 1 at M 4.52619 (T2 -0.4285; ODE for LCF: M 4.52639, T2 -0.4284) | K = 2 at 
+sheet 2 T1 -5.40:  9 points, T2 in [-2.35,-1.82], K in [0.965,1.651], M in [3.895,5.218], min dM/dK 1.50, res <= 2.0e-03 (step too small (res 2.0e-03))
+     M = 4 at K 1.01277 (T2 -2.257) | K = 1 at M 3.97158 (T2 -2.2803; ODE for LCF: M 3.97164, T2 -2.2817) | K = 2 at 
+sheet 2 T1 -6.20:  8 points, T2 in [-2.35,-1.92], K in [0.967,1.347], M in [3.897,4.699], min dM/dK 1.91, res <= 2.0e-03 (step too small (res 2.0e-03))
+     M = 4 at K 1.01268 (T2 -2.256) | K = 1 at M 3.97177 (T2 -2.2789; ODE for LCF: M 3.97196, T2 -2.2841) | K = 2 at 
+4 lines, 35 points
+M = 4: smallest distance of K from an integer 0.01268
+K = 1: smallest |M-4| 0.02823, largest difference to the LCF solution of the ODE: M 2.0e-04, T2 5.2e-03
+
+---- out/R16_table_fine.txt
+sheet 1 T1 -1.40: 17 points, T2 in [-1.74,-0.55], K in [0.615,2.272], M in [3.226,6.251], min dM/dK 0.63, res <= 1.6e-03 (passed T2 = T1 / K limit)
+     M = 4 at K 0.89604 (T2 -0.715) | K = 1 at M 4.30093 (T2 -0.6292; ODE for LCF: M 4.30096, T2 -0.6292) | K = 2 at M 6.063
+sheet 1 T1 -2.10: 20 points, T2 in [-2.50,-0.38], K in [0.540,2.281], M in [3.065,6.718], min dM/dK 0.62, res <= 1.5e-03 (passed T2 = T1 / K limit)
+     M = 4 at K 0.86518 (T2 -0.504) | K = 1 at M 4.49799 (T2 -0.4174; ODE for LCF: M 4.49812, T2 -0.4175) | K = 2 at M 6.525
+sheet 2 T1 -3.60: 20 points, T2 in [-3.83,-1.77], K in [0.749,2.296], M in [3.426,5.935], min dM/dK 0.89, res <= 1.0e-03 (passed T2 = T1 / K limit)
+     M = 4 at K 1.01046 (T2 -2.294) | K = 1 at M 3.97666 (T2 -2.3186; ODE for LCF: M 3.97666, T2 -2.3187) | K = 2 at M 5.654
+3 lines, 57 points
+M = 4: smallest distance of K from an integer 0.01046
+K = 1: smallest |M-4| 0.02334, largest difference to the LCF solution of the ODE: M 1.3e-04, T2 8.3e-05
+K = 2: smallest M 5.654
+
+---- out/R16_table_gap.txt
+sheet 1 T1 -1.80: 19 points, T2 in [-2.07,-0.41], K in [0.563,2.339], M in [3.114,6.632], min dM/dK -0.36, res <= 1.4e-03 (passed T2 = T1 / K limit)
+     M = 4 at K 0.87836 (T2 -0.561) | K = 1 at M 4.41341 (T2 -0.4709; ODE for LCF: M 4.41291, T2 -0.4708) | K = 2 at M 6.413
+sheet 1 T1 -2.40: 22 points, T2 in [-2.80,-0.39], K in [0.528,2.240], M in [3.042,6.684], min dM/dK 0.63, res <= 2.0e-03 (passed T2 = T1 / K limit)
+     M = 4 at K 0.85563 (T2 -0.478) | K = 1 at M 4.54629 (T2 -0.4040; ODE for LCF: M 4.54627, T2 -0.4040) | K = 2 at M 6.515
+sheet 1 T1 -3.00: 29 points, T2 in [-3.10,-0.41], K in [0.500,1.619], M in [3.000,6.010], min dM/dK 0.67, res <= 2.0e-03 (step too small (res 3.3e-04) / step too small (res 2.0e-03))
+     M = 4 at K 0.84861 (T2 -0.473) | K = 1 at M 4.54661 (T2 -0.4201; ODE for LCF: M 4.54663, T2 -0.4201) | K = 2 at 
+sheet 1 T1 -3.80: 28 points, T2 in [-4.10,-0.42], K in [0.500,1.459], M in [3.000,5.741], min dM/dK 0.81, res <= 2.0e-03 (passed T2 = T1 / step too small (res 2.0e-03))
+     M = 4 at K 0.85032 (T2 -0.486) | K = 1 at M 4.52352 (T2 -0.4317; ODE for LCF: M 4.52339, T2 -0.4317) | K = 2 at 
+sheet 2 T1 -3.40: 19 points, T2 in [-3.74,-1.76], K in [0.768,2.242], M in [3.465,5.889], min dM/dK 0.92, res <= 1.1e-03 (passed T2 = T1 / K limit)
+     M = 4 at K 1.00962 (T2 -2.339) | K = 1 at M 3.97843 (T2 -2.3647; ODE for LCF: M 3.97843, T2 -2.3647) | K = 2 at M 5.656
+sheet 2 T1 -4.40: 26 points, T2 in [-4.15,-1.82], K in [0.708,1.699], M in [3.344,5.287], min dM/dK 1.44, res <= 2.0e-03 (time / step too small (res 2.0e-03))
+     M = 4 at K 1.01268 (T2 -2.242) | K = 1 at M 3.97194 (T2 -2.2652; ODE for LCF: M 3.97195, T2 -2.2660) | K = 2 at 
+6 lines, 143 points
+M = 4: smallest distance of K from an integer 0.00962
+K = 1: smallest |M-4| 0.02157, largest difference to the LCF solution of the ODE: M 5.0e-04, T2 7.6e-04
+K = 2: smallest M 5.656
+
+---- out/R1_modes_M_scan.txt
+M 3.00  smallest a f'/f at a'=0 for l=2: 1.6513 at tau -0.05   (69 values of tau)
+M 3.25  smallest a f'/f at a'=0 for l=2: 1.5997 at tau -0.05   (69 values of tau)
+M 3.50  smallest a f'/f at a'=0 for l=2: 1.5478 at tau -0.05   (69 values of tau)
+M 3.75  smallest a f'/f at a'=0 for l=2: 1.4954 at tau -0.05   (69 values of tau)
+M 4.00  smallest a f'/f at a'=0 for l=2: 1.4423 at tau -0.05   (69 values of tau)
+M 4.25  smallest a f'/f at a'=0 for l=2: 1.3884 at tau -0.05   (69 values of tau)
+M 4.50  smallest a f'/f at a'=0 for l=2: 1.3334 at tau -0.05   (69 values of tau)
+M 4.75  smallest a f'/f at a'=0 for l=2: 1.2668 at tau 0.05   (69 values of tau)
+M 5.00  smallest a f'/f at a'=0 for l=2: 1.1766 at tau 0.05   (69 values of tau)
+M 5.25  smallest a f'/f at a'=0 for l=2: 1.0826 at tau 0.05   (69 values of tau)
+M 5.50  smallest a f'/f at a'=0 for l=2: 0.9848 at tau 0.05   (69 values of tau)
+M 5.75  smallest a f'/f at a'=0 for l=2: 0.8828 at tau 0.05   (69 values of tau)
+M 6.00  smallest a f'/f at a'=0 for l=2: 0.7766 at tau 0.05   (69 values of tau)
+M 6.25  smallest a f'/f at a'=0 for l=2: 0.6658 at tau 0.05   (69 values of tau)
+M 6.50  smallest a f'/f at a'=0 for l=2: 0.5503 at tau 0.05   (69 values of tau)
+M 6.75  smallest a f'/f at a'=0 for l=2: 0.4296 at tau 0.05   (69 values of tau)
+M 7.00  smallest a f'/f at a'=0 for l=2: 0.3033 at tau 0.05   (69 values of tau)
+M 7.25  smallest a f'/f at a'=0 for l=2: 0.1710 at tau 0.05   (69 values of tau)
+M 7.50  smallest a f'/f at a'=0 for l=2: 0.0309 at tau 0.10   (69 values of tau)
+M 7.75  smallest a f'/f at a'=0 for l=2: -0.1415 at tau 0.10   (69 values of tau)
+M 8.00  smallest a f'/f at a'=0 for l=2: -0.3244 at tau 0.10   (69 values of tau)
+M 8.25  smallest a f'/f at a'=0 for l=2: -0.5188 at tau 0.10   (69 values of tau)
+M 8.50  smallest a f'/f at a'=0 for l=2: -0.7261 at tau 0.10   (69 values of tau)
+M 8.75  smallest a f'/f at a'=0 for l=2: -0.9481 at tau 0.10   (69 values of tau)
+M 9.00  smallest a f'/f at a'=0 for l=2: -1.1866 at tau 0.10   (69 values of tau)
+shooting solutions checked 1725 smallest value -1.1866 at (M,tau)=(9.00,0.10) not reached a'=0: []
+
+---- out/R3_lcf_unequal_M4.txt
+M 4.0000: (-7.92096, -7.92096)  (-6.29864, -6.29864)  (-4.67635, -4.67635)  (-3.05459, -3.05459)  (-1.44567, -1.44567)
+
+---- out/R3_second_branch_again.txt
+0.2     T1 -2.8282 T2 -2.6282 K-1 +0.0077093 O 0.14218 Z2E 3.289e-04 res 8.7e-05 True it 24 15s
+0.4     T1 -2.9434 T2 -2.5434 K-1 +0.0079394 O 0.14241 Z2E 3.393e-04 res 8.6e-05 True it 5 18s
+0.7     T1 -3.1362 T2 -2.4362 K-1 +0.0085440 O 0.14298 Z2E 3.666e-04 res 8.3e-05 True it 5 20s
+1.0     T1 -3.3532 T2 -2.3532 K-1 +0.0094158 O 0.14367 Z2E 4.059e-04 res 8.2e-05 True it 5 23s
+1.4     T1 -3.6806 T2 -2.2806 K-1 +0.0107912 O 0.14452 Z2E 4.680e-04 res 8.4e-05 True it 17 34s
+
+---- out/R3_third_branch_table.txt
+third branch; K-1 and residual r at mean depth -0.08, 0, +0.08 from the predicted one; e: place of the minimum of r (parabola through r^2); K-1 there; value predicted by scaling
+  d 0.40  K-1 -0.000488 -0.000678 -0.000889   r 3.86e-05 1.96e-05 3.57e-05   e +0.004  depths -4.562 -4.162  K-1 = -0.000688  predicted -0.000696 (ratio 0.988)  LCF defect 2.9e-05
+  d 0.55  K-1 -0.000520 -0.000701 -0.000901   r 4.97e-05 1.81e-05 4.56e-05   e +0.004  depths -4.655 -4.105  K-1 = -0.000711  predicted -0.000720 (ratio 0.988)  LCF defect 3.0e-05
+  d 0.70  K-1 -0.000560 -0.000732 -0.000919   r 5.99e-05 1.78e-05 5.40e-05   e +0.005  depths -4.754 -4.054  K-1 = -0.000742  predicted -0.000750 (ratio 0.990)  LCF defect 3.1e-05
+  d 0.85  K-1 -0.000606 -0.000768 -0.000941   r 6.89e-05 1.80e-05 6.10e-05   e +0.005  depths -4.859 -4.009  K-1 = -0.000779  predicted -0.000785 (ratio 0.992)  LCF defect 3.3e-05
+  d 1.00  K-1 -0.000657 -0.000810 -0.000968   r 7.61e-05 1.88e-05 6.62e-05   e +0.006  depths -4.970 -3.970  K-1 = -0.000821  predicted -0.000826 (ratio 0.994)  LCF defect 3.5e-05
+  d 1.20  K-1 -0.000729 -0.000870 -0.001011   r 8.32e-05 2.02e-05 7.04e-05   e +0.007  depths -5.127 -3.927  K-1 = -0.000882  predicted -0.000886 (ratio 0.997)  LCF defect 3.7e-05
+  d 1.40  K-1 -0.000799 -0.000932 -0.001060   r 8.76e-05 2.16e-05 7.19e-05   e +0.008  depths -5.295 -3.895  K-1 = -0.000946  predicted -0.000947 (ratio 0.999)  LCF defect 4.0e-05
+  d 1.60  K-1 -0.000862 -0.000990 -0.001110   r 8.95e-05 2.27e-05 7.14e-05   e +0.010  depths -5.472 -3.872  K-1 = -0.001005  predicted -0.001005 (ratio 1.000)  LCF defect 4.3e-05
+  d 1.80  K-1 -0.000912 -0.001039 -0.001156   r 8.96e-05 2.32e-05 6.99e-05   e +0.011  depths -5.659 -3.859  K-1 = -0.001055  predicted -0.001054 (ratio 1.001)  LCF defect 4.5e-05
+  d 2.00  K-1 -0.000947 -0.001076 -0.001193   r 8.86e-05 2.35e-05 6.79e-05   e +0.011  depths -5.854 -3.854  K-1 = -0.001093  predicted -0.001091 (ratio 1.002)  LCF defect 4.6e-05
+  d 2.30  K-1 -0.000973 -0.001106 -0.001227   r 8.65e-05 2.34e-05 6.54e-05   e +0.012  depths -6.154 -3.854  K-1 = -0.001125  predicted -0.001123 (ratio 1.002)  LCF defect 4.8e-05
+
+---- out/R3_wedge_unequal_table.txt
+two equal tips, shallow: 4 states, max res 7.6e-05, K-1 between -0.12493 and -0.08290
+   depths  -0.9000  -0.9000   K-1 =  -0.12493   LCF defect 5.9e-03   res 8e-05   R = 0.02765
+   depths  -0.9500  -0.9500   K-1 =  -0.11044   LCF defect 5.3e-03   res 6e-05   R = 0.01383
+   depths  -1.0000  -1.0000   K-1 =  -0.09641   LCF defect 4.7e-03   res 5e-05   R = 0.00108
+   depths  -1.0500  -1.0500   K-1 =  -0.08290   LCF defect 4.1e-03   res 5e-05   R = 0.01052
+two equal tips, deep: 27 states, max res 1.2e-04, K-1 between -0.00287 and 0.03281
+   depths  -2.0000  -2.0000   K-1 =   0.03281   LCF defect 1.5e-03   res 1e-04   R = 0.04095
+   depths  -2.1000  -2.1000   K-1 =   0.03090   LCF defect 1.4e-03   res 1e-04   R = 0.03356
+   depths  -2.2000  -2.2000   K-1 =   0.02781   LCF defect 1.2e-03   res 1e-04   R = 0.02622
+   depths  -2.3000  -2.3000   K-1 =   0.02400   LCF defect 1.0e-03   res 1e-04   R = 0.01947
+   depths  -2.4000  -2.4000   K-1 =   0.01987   LCF defect 8.6e-04   res 1e-04   R = 0.01342
+   depths  -2.5000  -2.5000   K-1 =   0.01575   LCF defect 6.8e-04   res 1e-04   R = 0.00824
+   depths  -2.6000  -2.6000   K-1 =   0.01186   LCF defect 5.1e-04   res 1e-04   R = 0.00399
+   depths  -2.6500  -2.6500   K-1 =   0.01006   LCF defect 4.3e-04   res 9e-05   R = 0.00220
+   depths  -2.7000  -2.7000   K-1 =   0.00837   LCF defect 3.6e-04   res 9e-05   R = 0.00064
+   depths  -2.7500  -2.7500   K-1 =   0.00680   LCF defect 2.9e-04   res 9e-05   R = 0.00070
+   depths  -2.8000  -2.8000   K-1 =   0.00536   LCF defect 2.3e-04   res 9e-05   R = 0.00185
+   depths  -2.8500  -2.8500   K-1 =   0.00405   LCF defect 1.7e-04   res 9e-05   R = 0.00280
+   depths  -2.9000  -2.9000   K-1 =   0.00285   LCF defect 1.2e-04   res 9e-05   R = 0.00358
+   depths  -3.0000  -3.0000   K-1 =   0.00088   LCF defect 3.6e-05   res 9e-05   R = 0.00466
+   depths  -3.1000  -3.1000   K-1 =  -0.00062   LCF defect 2.9e-05   res 9e-05   R = 0.00520
+   depths  -3.2000  -3.2000   K-1 =  -0.00169   LCF defect 7.5e-05   res 9e-05   R = 0.00533
+   depths  -3.3000  -3.3000   K-1 =  -0.00238   LCF defect 1.1e-04   res 1e-04   R = 0.00514
+   depths  -3.4000  -3.4000   K-1 =  -0.00277   LCF defect 1.2e-04   res 1e-04   R = 0.00473
+   depths  -3.6000  -3.6000   K-1 =  -0.00287   LCF defect 1.3e-04   res 1e-04   R = 0.00356
+   depths  -3.8000  -3.8000   K-1 =  -0.00242   LCF defect 1.1e-04   res 1e-04   R = 0.00229
+   depths  -4.0000  -4.0000   K-1 =  -0.00175   LCF defect 7.9e-05   res 9e-05   R = 0.00119
+   depths  -4.2000  -4.2000   K-1 =  -0.00107   LCF defect 4.9e-05   res 9e-05   R = 0.00037
+   depths  -4.3000  -4.3000   K-1 =  -0.00077   LCF defect 3.6e-05   res 9e-05   R = 0.00009
+   depths  -4.4000  -4.4000   K-1 =  -0.00050   LCF defect 2.4e-05   res 9e-05   R = 0.00015
+   depths  -4.5000  -4.5000   K-1 =  -0.00028   LCF defect 1.3e-05   res 9e-05   R = 0.00030
+   depths  -4.6000  -4.6000   K-1 =  -0.00005   LCF defect 3.1e-06   res 8e-05   R = 0.00043
+   depths  -4.8000  -4.8000   K-1 =   0.00011   LCF defect 5.7e-06   res 8e-05   R = 0.00048
+first unequal branch: 18 states, max res 1.5e-04, K-1 between -0.15134 and -0.09538
+   depths  -1.0556  -0.9556   K-1 =  -0.09538   LCF defect 4.6e-03   res 5e-05
+   depths  -1.1089  -0.9089   K-1 =  -0.09594   LCF defect 4.7e-03   res 5e-05
+   depths  -1.1931  -0.8431   K-1 =  -0.09750   LCF defect 4.7e-03   res 4e-05
+   depths  -1.2823  -0.7823   K-1 =  -0.09988   LCF defect 4.7e-03   res 5e-05
+   depths  -1.4094  -0.7094   K-1 =  -0.10426   LCF defect 4.8e-03   res 6e-05
+   depths  -1.5460  -0.6460   K-1 =  -0.10990   LCF defect 4.8e-03   res 7e-05
+   depths  -1.6923  -0.5923   K-1 =  -0.11652   LCF defect 4.9e-03   res 8e-05
+   depths  -1.8488  -0.5488   K-1 =  -0.12376   LCF defect 5.0e-03   res 9e-05
+   depths  -2.0155  -0.5155   K-1 =  -0.13109   LCF defect 5.1e-03   res 1e-04
+   depths  -2.1922  -0.4922   K-1 =  -0.13789   LCF defect 5.2e-03   res 7e-05
+   depths  -2.3780  -0.4780   K-1 =  -0.14355   LCF defect 5.3e-03   res 7e-05
+   depths  -2.5714  -0.4714   K-1 =  -0.14769   LCF defect 5.4e-03   res 8e-05
+   depths  -2.7703  -0.4703   K-1 =  -0.15021   LCF defect 5.5e-03   res 9e-05
+   depths  -2.9726  -0.4726   K-1 =  -0.15134   LCF defect 5.6e-03   res 1e-04
+   depths  -3.2785  -0.4785   K-1 =  -0.15130   LCF defect 5.6e-03   res 1e-04
+   depths  -3.5837  -0.4837   K-1 =  -0.15037   LCF defect 5.6e-03   res 1e-04
+   depths  -3.9873  -0.4873   K-1 =  -0.14918   LCF defect 5.6e-03   res 2e-04
+   depths  -4.4879  -0.4879   K-1 =  -0.14852   LCF defect 5.6e-03   res 6e-05
+second unequal branch: 17 states, max res 9.1e-05, K-1 between 0.00771 and 0.01288
+   depths  -2.7327  -2.6827   K-1 =   0.00814   LCF defect 3.5e-04   res 9e-05
+   depths  -2.7676  -2.6676   K-1 =   0.00786   LCF defect 3.4e-04   res 9e-05
+   depths  -2.8282  -2.6282   K-1 =   0.00771   LCF defect 3.3e-04   res 9e-05
+   depths  -2.8845  -2.5845   K-1 =   0.00781   LCF defect 3.3e-04   res 9e-05
+   depths  -2.9435  -2.5435   K-1 =   0.00794   LCF defect 3.4e-04   res 9e-05
+   depths  -3.0369  -2.4869   K-1 =   0.00820   LCF defect 3.5e-04   res 9e-05
+   depths  -3.1362  -2.4362   K-1 =   0.00854   LCF defect 3.7e-04   res 9e-05
+   depths  -3.2417  -2.3917   K-1 =   0.00895   LCF defect 3.8e-04   res 9e-05
+   depths  -3.3532  -2.3532   K-1 =   0.00942   LCF defect 4.1e-04   res 8e-05
+   depths  -3.5116  -2.3116   K-1 =   0.01009   LCF defect 4.4e-04   res 8e-05
+   depths  -3.6806  -2.2806   K-1 =   0.01079   LCF defect 4.7e-04   res 9e-05
+   depths  -3.8597  -2.2597   K-1 =   0.01145   LCF defect 5.0e-04   res 9e-05
+   depths  -4.0477  -2.2477   K-1 =   0.01202   LCF defect 5.2e-04   res 9e-05
+   depths  -4.2428  -2.2428   K-1 =   0.01244   LCF defect 5.4e-04   res 9e-05
+   depths  -4.5442  -2.2442   K-1 =   0.01280   LCF defect 5.6e-04   res 9e-05
+   depths  -4.8500  -2.2500   K-1 =   0.01288   LCF defect 5.6e-04   res 9e-05
+   depths  -5.2572  -2.2572   K-1 =   0.01279   LCF defect 5.6e-04   res 9e-05
+
+---- out/R4_verify_full_q3.txt
+necklace_q3_lev1_min.pkl K 3.00000 M 4.838771 h 8e-03 max / median relative residuals: 3.7e-05/3.5e-07 7.5e-05/2.2e-07
+necklace_q3_lev1_min.pkl K 3.00000 M 4.838771 h 4e-03 max / median relative residuals: 3.7e-05/3.5e-07 7.6e-05/2.2e-07
+
+---- out/T42_ode_family.txt
+phi_tip -0.1795 M ['6.2514100'] phi_eq ['0.057326'] constraint ['-4.3e-14']
+phi_tip -0.4322 M ['5.0922349'] phi_eq ['0.117140'] constraint ['-2.4e-13']
+phi_tip -0.8822 M ['4.3147472'] phi_eq ['0.162077'] constraint ['-6.4e-12']
+phi_tip -1.4457 M ['3.9999919'] phi_eq ['0.164826'] constraint ['-5.8e-09']
+
+---- out/T42_wedge_fast_test.txt
+phi -1.00 lev 0 n 1248: 2.4e-03 -> 1.2e-04 True it 2  K 0.9035923 (ddwedge 0.903590)  O 0.16408 Z2E 4.71e-03  R 1.080e-03  1s
+phi -1.00 lev 1 n 1617: 9.1e-04 -> 7.4e-05 True it 2  K 0.9035899 (ddwedge 0.903590)  O 0.16408 Z2E 4.70e-03  R 1.082e-03  2s
+phi -2.00 lev 0 n 1584: 4.6e-03 -> 1.7e-04 True it 2  K 1.0328088 (ddwedge 1.032808)  O 0.15114 Z2E 1.48e-03  R 4.084e-02  3s
+phi -2.00 lev 1 n 2037: 1.8e-03 -> 1.2e-04 True it 2  K 1.0328064 (ddwedge 1.032808)  O 0.15114 Z2E 1.48e-03  R 4.095e-02  4s
+phi -2.20 lev 0 n 1920: 4.3e-03 -> 1.5e-04 True it 2  K 1.0278124 (ddwedge 1.027811)  O 0.14705 Z2E 1.22e-03  R 2.614e-02  5s
+phi -2.20 lev 1 n 2457: 1.5e-03 -> 1.1e-04 True it 2  K 1.0278091 (ddwedge 1.027811)  O 0.14705 Z2E 1.22e-03  R 2.622e-02  6s
+
+---- out/check_ring_num.txt
+wedge_B_down_lev1.pkl  K 1.22418 tip -0.0000  max P-1 = -1.2e-07  min kappa+1 = -9.4e-06  max kappa+1 = 0.0000  kappa+1 at O from the formula 0.0000, at the sample point next to O (|zeta|=0.108) -0.0000
+wedge_B_up_lev1.pkl    K 2.01137 tip -2.7897  max P-1 = -2.7e-08  min kappa+1 = -6.2e-04  max kappa+1 = 0.0010  kappa+1 at O from the formula 0.0035, at the sample point next to O (|zeta|=0.069) 0.0010
+wedge_C_lev1.pkl       K 0.87084 tip -2.0476  max P-1 = -6.9e-07  min kappa+1 = -1.1e-01  max kappa+1 = 0.0147  kappa+1 at O from the formula -0.0423, at the sample point next to O (|zeta|=0.085) -0.0318
+wedge_state_169_lev1.pkl K 1.69000 tip -0.8002  max P-1 = -2.4e-08  min kappa+1 = -3.5e-02  max kappa+1 = 0.0000  kappa+1 at O from the formula -0.0514, at the sample point next to O (|zeta|=0.103) -0.0348
+wedge_state_181_lev1.pkl K 1.81000 tip -1.0051  max P-1 = -5.7e-08  min kappa+1 = -2.4e-02  max kappa+1 = 0.0000  kappa+1 at O from the formula -0.0301, at the sample point next to O (|zeta|=0.056) -0.0221
+wedge_state_205_lev1.pkl K 2.05000 tip -1.6799  max P-1 = -4.2e-08  min kappa+1 = -1.9e-05  max kappa+1 = 0.0051  kappa+1 at O from the formula 0.0091, at the sample point next to O (|zeta|=0.052) 0.0051
+
+---- out/check_uniform_num.txt
+m=1.5  cone: a/b -> 1.41421, bottom of the spectrum l=2: 2.3125, l=3: 5.3125;  b_*=0.2928
+  b(0)=0.0784913003 T=2.983486 max(a'^2+a^2)-1=-1.2e-07 max(b'^2+b^2)-1=-7.8e-01 min b_crit/b_*=1.573 max a/b=1.67629 dist sine-cone=1.7e-02 nu_2=1.6900 nu_3=4.0675 (change on halving the grid 2e-05)
+  b(0)=0.0145659968 T=3.112588 max(a'^2+a^2)-1=-1.2e-07 max(b'^2+b^2)-1=-7.7e-01 min b_crit/b_*=1.522 max a/b=1.66460 dist sine-cone=2.3e-03 nu_2=1.7161 nu_3=4.1201 (change on halving the grid 2e-05)
+  b(0)=0.0026765999 T=3.136270 max(a'^2+a^2)-1=-1.2e-07 max(b'^2+b^2)-1=-7.7e-01 min b_crit/b_*=1.528 max a/b=1.66420 dist sine-cone=2.7e-04 nu_2=1.7169 nu_3=4.1219 (change on halving the grid 2e-05)
+  b(0)=0.0004917035 T=3.140615 max(a'^2+a^2)-1=-1.2e-07 max(b'^2+b^2)-1=-7.7e-01 min b_crit/b_*=1.527 max a/b=1.66419 dist sine-cone=3.3e-05 nu_2=1.7169 nu_3=4.1220 (change on halving the grid 1e-05)
+m=2.0  cone: a/b -> 1.00000, bottom of the spectrum l=2: 4.7500, l=3: 10.7500;  b_*=0.4082
+  b(0)=0.1177939692 T=2.935377 max(a'^2+a^2)-1=-3.3e-07 max(b'^2+b^2)-1=-6.4e-01 min b_crit/b_*=1.444 max a/b=1.16120 dist sine-cone=1.8e-02 nu_2=3.5642 nu_3=8.5119 (change on halving the grid 5e-05)
+  b(0)=0.0235710380 T=3.100945 max(a'^2+a^2)-1=-3.3e-07 max(b'^2+b^2)-1=-6.3e-01 min b_crit/b_*=1.412 max a/b=1.15016 dist sine-cone=1.7e-03 nu_2=3.6346 nu_3=8.6600 (change on halving the grid 3e-05)
+  b(0)=0.0046564506 T=3.133571 max(a'^2+a^2)-1=-3.3e-07 max(b'^2+b^2)-1=-6.3e-01 min b_crit/b_*=1.414 max a/b=1.14972 dist sine-cone=1.5e-04 nu_2=3.6371 nu_3=8.6657 (change on halving the grid 2e-05)
+  b(0)=0.0009193976 T=3.140009 max(a'^2+a^2)-1=-3.3e-07 max(b'^2+b^2)-1=-6.3e-01 min b_crit/b_*=1.414 max a/b=1.14970 dist sine-cone=1.3e-05 nu_2=3.6372 nu_3=8.6659 (change on halving the grid 2e-05)
+m=3.0  cone: a/b -> 0.70711, bottom of the spectrum l=2: 10.0000, l=3: 22.0000;  b_*=0.5477
+  b(0)=0.1786910352 T=2.846562 max(a'^2+a^2)-1=-9.7e-07 max(b'^2+b^2)-1=-4.7e-01 min b_crit/b_*=1.306 max a/b=0.79370 dist sine-cone=1.6e-02 nu_2=7.8273 nu_3=18.4043 (change on halving the grid 5e-05)
+  b(0)=0.0380498837 T=3.079797 max(a'^2+a^2)-1=-1.0e-06 max(b'^2+b^2)-1=-4.7e-01 min b_crit/b_*=1.290 max a/b=0.78204 dist sine-cone=7.8e-04 nu_2=8.0825 nu_3=18.9248 (change on halving the grid 4e-05)
+  b(0)=0.0079180133 T=3.128743 max(a'^2+a^2)-1=-1.0e-06 max(b'^2+b^2)-1=-4.7e-01 min b_crit/b_*=1.291 max a/b=0.78153 dist sine-cone=3.4e-05 nu_2=8.0936 nu_3=18.9477 (change on halving the grid 4e-05)
+  b(0)=0.0016460670 T=3.138921 max(a'^2+a^2)-1=-1.0e-06 max(b'^2+b^2)-1=-4.7e-01 min b_crit/b_*=1.291 max a/b=0.78150 dist sine-cone=1.5e-06 nu_2=8.0940 nu_3=18.9487 (change on halving the grid 1e-05)
+  b(0)=0.0003421844 T=3.141037 max(a'^2+a^2)-1=-1.0e-06 max(b'^2+b^2)-1=-4.7e-01 min b_crit/b_*=1.291 max a/b=0.78150 dist sine-cone=6.3e-08 nu_2=8.0940 nu_3=18.9488 (change on halving the grid 8e-06)
+bounds hold in all cases
+
+---- out/indep_3_10.txt
+second-order jets left free: [A11, A20, u11, u20]
+third-order jets left free: [A21, A30, u21, u30]  (1 s)
+jets in u^2 LQ/(uN^1/2) before dQ = 0: [A11, A20, u11, u20, u21, u30]
+second-order jets that occur in dQ: [u11, u20]
+jets left after dQ = 0 (must be none): []
+(3.10), lambda = 0, residual: 0
+u^2|zeta|^2 - (Y - 4Z + 4A): 0
+lambda > 0 remark (Z = 0), residual: 0
+INDEPENDENT CHECK OK  (13 s)
+
+---- out/num_minprinciple.txt
+Z=  0.85060 A= 0.47318 Y=  1.52903  lhs=   -4.77963365 rhs=   -4.77963365 err=7.5e-15
+Z=  1.46302 A= 0.90537 Y=  2.36414  lhs=  -25.86683424 rhs=  -25.86683424 err=5.8e-15
+Z=  1.10979 A= 0.65899 Y=  1.86898  lhs=  -11.75688255 rhs=  -11.75688255 err=1.1e-14
+Z=  1.28458 A= 0.78146 Y=  2.11161  lhs=  -18.07518364 rhs=  -18.07518364 err=3.2e-15
+Z=  1.23537 A= 0.74712 Y=  2.04270  lhs=  -16.16490324 rhs=  -16.16490324 err=1.8e-14
+Z=  0.70868 A= 0.36643 Y=  1.37059  lhs=   -2.16650162 rhs=   -2.16650162 err=3.2e-13
+Z=  1.32221 A= 0.80767 Y=  2.16455  lhs=  -19.60559091 rhs=  -19.60559091 err=6.9e-16
+Z=  0.87695 A= 0.49246 Y=  1.56162  lhs=   -5.35870194 rhs=   -5.35870194 err=3.4e-13
+Z=  0.90113 A= 0.51005 Y=  1.59208  lhs=   -5.91597997 rhs=   -5.91597997 err=9.1e-15
+Z=  1.33446 A= 0.81619 Y=  2.18182  lhs=  -20.11659194 rhs=  -20.11659194 err=3.8e-14
+Z=  1.23516 A= 0.74698 Y=  2.04241  lhs=  -16.15704942 rhs=  -16.15704942 err=1.0e-14
+Z=  1.43310 A= 0.88465 Y=  2.32157  lhs=  -24.46589366 rhs=  -24.46589366 err=8.2e-15
+cases 401 with Z<0: 0 worst relative error 1.5e-08
+
+---- out/num_volume.txt
+b(0)          Vol        int_D N    4 int u^2 N  int_axis u^2  max_axis u  L(axis)
+5.000000e-01  6.978864  1.11072073 1.11072073 1.11072073   0.50000   4.44288
+1.177940e-01  6.584061  1.04788585 1.04788585 1.04788585   0.58959   5.87075
+2.357104e-02  6.579770  1.04720297 1.04720297 1.04720297   0.57629   6.20189
+4.656451e-03  6.579737  1.04719759 1.04719759 1.04719759   0.57744   6.26714
+9.193976e-04  6.579736  1.04719755 1.04719755 1.04719755   0.57734   6.28002
+1.815277e-04  6.579736  1.04719755 1.04719755 1.04719755   0.57735   6.28256
+3.584115e-05  6.579736  1.04719755 1.04719755 1.04719755   0.57735   6.28306
+sine-cone: Vol 2pi^2/3 = 6.579736, int = pi/3 = 1.04719755, max u = 0.57735, L = 6.28319
+state                     K        int N dA    int u^2 N dA  (1/2) int_axis u^2 ds     (lambda = mu = 2; one half wedge)
+wedge_B_down_lev1.pkl    1.22418  1.28314186  1.28314186  1.28314104
+wedge_B_up_lev1.pkl      2.01137  0.73541880  0.73532700  0.73566082
+wedge_C_lev1.pkl         0.87084  1.74490587  1.74425001  1.74287620
+wedge_state_169_lev1.pkl 1.69000  0.90308842  0.90307080  0.90313654
+wedge_state_181_lev1.pkl 1.81000  0.83345791  0.83342074  0.83355289
+wedge_state_205_lev1.pkl 2.05000  0.71945004  0.71934121  0.71973943
+
+ALL COMMANDS ENDED AS EXPECTED

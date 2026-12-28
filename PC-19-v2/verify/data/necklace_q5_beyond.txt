@@ -1,0 +1,10 @@
+K 5 phi_T1 -1.4672 M 5.8844953 phi_T2 -0.05571 phi_O 0.23150 res 1.2e-05 nb 295 it 2 t 2
+K 5 phi_T1 -1.5972 M 5.9059604 phi_T2 -0.05933 phi_O 0.22368 res 1.2e-05 nb 300 it 6 t 11
+K 5 phi_T1 -1.7662 M 5.9854255 phi_T2 -0.06515 phi_O 0.21699 res 1.1e-05 nb 306 it 6 t 21
+K 5 phi_T1 -1.9662 M 6.1092945 phi_T2 -0.07175 phi_O 0.21493 res 1.1e-05 nb 311 it 6 t 32
+K 5 phi_T1 -2.1662 M 6.2067471 phi_T2 -0.07605 phi_O 0.21740 res 1.1e-05 nb 317 it 6 t 43
+K 5 phi_T1 -2.3662 M 6.2526320 phi_T2 -0.07753 phi_O 0.22117 res 1.2e-05 nb 321 it 6 t 54
+K 5 phi_T1 -2.5662 M 6.2572063 phi_T2 -0.07703 phi_O 0.22422 res 1.3e-05 nb 328 it 6 t 65
+K 5 phi_T1 -2.7662 M 6.2400213 phi_T2 -0.07570 phi_O 0.22593 res 2.0e-04 nb 328 it 6 t 76
+K 5 phi_T1 -2.9662 M 6.2106541 phi_T2 -0.07436 phi_O 0.22655 res 1.6e-03 nb 335 it 6 t 88
+K 5 phi_T1 -3.0000 M 6.2017523 phi_T2 -0.07417 phi_O 0.22663 res 2.3e-03 nb 335 it 5 t 97
