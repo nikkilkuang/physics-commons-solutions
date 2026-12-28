@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-1680",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-27T01:51:38Z",
+  "ended": "2026-12-27T10:37:38Z",
+  "events": 1839,
+  "events_with_time": 1839,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the follow-up run is included, from the task prompt (2026-12-27T01:51:38Z) to the result of its last command (10:37:38Z), shortly before the run was stopped. The events of the 13 subagents that it launched are not included: 11 fresh-context reviewers and the agent that wrote the second program for (C1)-(C8), whose 12 reports are in ../reviews/, and one more reviewer, started at 10:37:30Z, which wrote no report.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (488 outputs, 4,255,436 characters), outputs that are mostly numbers (tables) to 400 characters (63 outputs, 79,450 characters), and string fields of tool inputs (commands, code) to 2000 characters (132 inputs, 569,843 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion (3,329 records): the internal records of the Claude Code session file (copies of the API requests, with the system prompt and the tool listings; copies of tool calls; routing, queue and cost records) and the harness's attachments (environment, listings, reminders, status lines). Kept: all user, assistant and system records, and the 23 notifications of finished background commands and finished subagents that the harness delivered to the agent, as system notes.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures were omitted."
+  ],
+  "removed": {
+    "home directory": 29
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "3698467d95b079c74dd1e94d3a7f3c0ec0b91b2fa1c4d47b37b029a0f1403092",
+      "records": 2288
+    }
+  ]
+}

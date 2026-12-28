@@ -1,0 +1,887 @@
+== environment
+Python 3.12.16 | python-flint 0.9.0 | numpy 2.2.6 | sympy 1.14.0 | mpmath 1.3.0
+
+== step 1: python3 run_all.py (verify/, arb/, arb/certify_4096.py; logs in logs/)
+ok      11.4 s  verify/verify_seed_algebra.py
+ok       0.4 s  verify/verify_seed_positivity.py
+ok       1.1 s  verify/verify_cht_exact.py alg
+ok       1.2 s  verify/verify_seed_charges.py
+ok       1.4 s  verify/verify_cht_exact.py hor
+ok       1.0 s  verify/verify_cht_ricci_modp.py
+ok       2.4 s  verify/verify_seed_axes.py
+ok       2.7 s  verify/check_contact_spin.py ricci
+ok       1.2 s  verify/verify_sigma_model.py
+ok       1.1 s  verify/verify_cht_rank.py
+ok       1.6 s  verify/check_cht_numeric.py
+ok       0.4 s  arb/contact_separated.py
+ok       6.4 s  verify/verify_seed_flat_end.py
+ok       6.6 s  verify/verify_cht_is_ps.py
+ok       6.3 s  arb/check_exterior_point.py
+ok      12.1 s  verify/check_contact_spin.py contact
+ok      10.4 s  verify/verify_sigma_identity.py
+ok       8.5 s  verify/check_durkee_orbit.py
+ok       6.2 s  arb/check_interior_point.py
+ok       4.6 s  arb/check_residual_point.py
+ok      19.4 s  verify/verify_cht_exact.py kappa
+ok      26.0 s  verify/verify_seed_horizon.py
+ok      26.3 s  arb/certify_4096.py
+23 of 23 passed, 64 s
+
+== step 2: bash second_code/run_all.sh (logs in second_code/out/)
+ok         test_metric            status 0 (wanted 0)     1 s   Sun Dec 27 20:12:22 UTC 2026
+ok         test_ops               status 0 (wanted 0)     0 s   Sun Dec 27 20:12:22 UTC 2026
+ok         test_operator          status 0 (wanted 0)     0 s   Sun Dec 27 20:12:22 UTC 2026
+ok         test_residual          status 0 (wanted 0)     1 s   Sun Dec 27 20:12:23 UTC 2026
+ok         test_ext               status 0 (wanted 0)     0 s   Sun Dec 27 20:12:23 UTC 2026
+ok         test_text_formulas     status 0 (wanted 0)     0 s   Sun Dec 27 20:12:23 UTC 2026
+ok         test_tderiv            status 0 (wanted 0)     1 s   Sun Dec 27 20:12:24 UTC 2026
+ok         test_boxes             status 0 (wanted 0)    18 s   Sun Dec 27 20:12:42 UTC 2026
+ok         test_interior          status 0 (wanted 0)    16 s   Sun Dec 27 20:12:58 UTC 2026
+ok         cert_dtP               status 0 (wanted 0)     2 s   Sun Dec 27 20:13:00 UTC 2026
+ok         cert_C2_C3             status 0 (wanted 0)     9 s   Sun Dec 27 20:13:09 UTC 2026
+ok         cert_C5                status 0 (wanted 0)    21 s   Sun Dec 27 20:13:30 UTC 2026
+ok         cert_C5_sharp          status 0 (wanted 0)    26 s   Sun Dec 27 20:13:56 UTC 2026
+ok         cert_C4_C6_C8          status 0 (wanted 0)     3 s   Sun Dec 27 20:13:59 UTC 2026
+ok         cert_C7_054            status 0 (wanted 0)    26 s   Sun Dec 27 20:14:25 UTC 2026
+ok         cert_C7_057            status 0 (wanted 0)    26 s   Sun Dec 27 20:14:51 UTC 2026
+ok         cert_C1                status 0 (wanted 0)     2 s   Sun Dec 27 20:14:53 UTC 2026
+ok         cert_C1_literal        status 0 (wanted 0)     1 s   Sun Dec 27 20:14:54 UTC 2026
+ok         cert_C1_sharp          status 0 (wanted 0)    10 s   Sun Dec 27 20:15:04 UTC 2026
+ok         cert_C1_literal_sharp  status 0 (wanted 0)    10 s   Sun Dec 27 20:15:14 UTC 2026
+ok         ctrl_C2                status 1 (wanted fail)     3 s   Sun Dec 27 20:15:17 UTC 2026
+ok         ctrl_C3                status 1 (wanted fail)     3 s   Sun Dec 27 20:15:20 UTC 2026
+ok         ctrl_C5_C1             status 1 (wanted fail)    22 s   Sun Dec 27 20:15:42 UTC 2026
+ok         ctrl_C5_J2             status 1 (wanted fail)    24 s   Sun Dec 27 20:16:06 UTC 2026
+ok         ctrl_C6                status 1 (wanted fail)     3 s   Sun Dec 27 20:16:09 UTC 2026
+ok         ctrl_C7_swap           status 1 (wanted fail)     7 s   Sun Dec 27 20:16:16 UTC 2026
+ok         ctrl_C1                status 1 (wanted fail)     1 s   Sun Dec 27 20:16:17 UTC 2026
+ok         stab_C2_C3_p64         status 0 (wanted 0)     3 s   Sun Dec 27 20:16:20 UTC 2026
+ok         stab_C2_C3_p160        status 0 (wanted 0)     3 s   Sun Dec 27 20:16:23 UTC 2026
+ok         stab_C5_p64            status 0 (wanted 0)    21 s   Sun Dec 27 20:16:44 UTC 2026
+ok         stab_C1_p64            status 0 (wanted 0)     3 s   Sun Dec 27 20:16:47 UTC 2026
+ok         stab_C1_p160           status 0 (wanted 0)     4 s   Sun Dec 27 20:16:51 UTC 2026
+ok         stab_C1_shift          status 0 (wanted 0)     1 s   Sun Dec 27 20:16:52 UTC 2026
+ok         explore_d              status 0 (wanted 0)     2 s   Sun Dec 27 20:16:54 UTC 2026
+ok         explore_C              status 0 (wanted 0)     1 s   Sun Dec 27 20:16:55 UTC 2026
+ok         literal_c1             status 0 (wanted 0)    32 s   Sun Dec 27 20:17:27 UTC 2026
+ok         readings               status 0 (wanted 0)     0 s   Sun Dec 27 20:17:27 UTC 2026
+all runs ended as expected
+
+== logs of step 1
+
+---- logs/arb_certify_4096.txt
+polynomials
+   exact polynomials rebuilt from the metric, identical to the files PROVED  
+   (0.1 s)
+contact
+   contact enclosed; .945850540797048463205 < t_* < ...2075       PROVED  t_* = 0.945850540797048463206139247 +- 1e-26
+   no other zero of (P, P_x, P_j) in D for .9458505407970484632 <= t <= t_* PROVED  178 boxes
+   d_t p < 0 on D for t in [t_*-.57/N, t_*], Hess p > 0 near the contact PROVED  d_t p < -1.560
+   (0.8 s)
+exterior
+N0=4096, tol=0.5, 16 parameter pieces of [t_*-0.57/N0, t_*], start s_D=0.999999
+leaves inside the excluded well 482, accepted exterior leaves 7284, subdivisions 7750, max depth 16
+min Phat > 0.0000563010 at (-0.265625, -0.2578125, 0.59375, 0.59765625) ;  max relative loss < 0.499881 at (-0.125, -0.0625, 0.5, 0.5625)
+time 2.3 s
+   (A1) loss < 1/2 of ell P on {s_D >= 1}, ell >= 4096            PROVED  
+   (2.3 s)
+interior
+   grid 48^2 on D
+   lambda_min tensor matrix (with and without Z0) > -0.3285       PROVED  -0.327987462 -0.327683014
+   lambda_min covector matrix (with and without Z0) > -0.0570     PROVED  -0.0564271659 -0.0564478553
+   N(P-V_alpha) > 0.3700                                          PROVED  0.370623872
+   0.829 < H_1 < 1.1750                                           PROVED  0.829169288 1.17426591
+   |C_1| < 2.330 on the overlap (tensors and covectors)           PROVED  2.31234940 0.608325583
+   0.968 < H_2 < 1.0045                                           PROVED  0.968325135 1.00393664
+   |C_2| < 4.830 on the overlap (tensors and covectors)           PROVED  4.81436635 1.66244501
+   (5.6 s)
+overlap
+   0.7020 < J_1 < 1.4600                                          PROVED  0.703088839 1.45832666
+   0.0456 < J_2 < 8.9000                                          PROVED  0.0457033669 8.86846075
+   4r+(12K0^2+2|Riem|)/N < 0.9750 on the overlap                  PROVED  0.967532890
+   K_0 < 0.4220 on the overlap                                    PROVED  0.414890439
+   (3.4 s)
+residual
+   sigma=0.54: |E| < 0.00125, l_c(u) > 0.98, eps < 0.0181         PROVED  |E|<0.00113342223 l_c(u)>0.981942984
+   sigma=0.54: lambda < - eta |E|/c_M                             PROVED  lambda=-0.00893175066 eta|E|/c_M<0.00350000001
+   sigma=0.57: |E| < 0.00125, l_c(u) > 0.98, eps < 0.0181         PROVED  |E|<0.00116954064 l_c(u)>0.981943471
+   sigma=0.57: lambda > + eta |E|/c_M                             PROVED  lambda=0.0118604819 eta|E|/c_M<0.00350000001
+   (13.9 s)
+join
+   lift eta <= gamma and eta <= 2(alpha_i-delta)w_i               PROVED  
+   masses m1, m2, m3 > m = 0.0537 > c_M                           PROVED  0.0537651105 0.288833110 0.190333110 ; c_M=0.05
+   joining inequality on 1/2 <= s_D <= 1 (2 directions, 2 endpoints) PROVED  minimum > 0.00522978952
+   (0.0 s)
+all requested stages passed; total 26.1 s
+
+---- logs/arb_check_exterior_point.txt
+x=   -0.5 j=    0.3  P=0.0346921 r=0.0937258 K0^2=0.0318402 |Riem|=0.361339 bound=11.5323 ratio=0.002679  rel.err ['1.2e-17', '9.3e-18', '2.7e-17']  Ric 1.9e-28
+x=    0.3 j=    0.2  P=0.0931449 r=0.100923 K0^2=0.00574918 |Riem|=0.199762 bound=10.7995 ratio=0.001072  rel.err ['3.8e-18', '4.4e-18', '1.9e-17']  Ric 2.9e-28
+x=   -0.2 j=   0.62  P=0.00133794 r=0.206287 K0^2=0.122871 |Riem|=1.04328 bound=12.7626 ratio=0.1518  rel.err ['2.6e-18', '5.2e-18', '7.3e-18']  Ric 1.5e-29
+x=   -0.9 j=   0.05  P=0.0420746 r=0.0191461 K0^2=0.00103393 |Riem|=0.0353416 bound=5.16612 ratio=0.000459  rel.err ['1.7e-18', '7.1e-18', '1.7e-17']  Ric 8.2e-24
+x=    0.7 j=    0.9  P=0.549958 r=0.572807 K0^2=0.0294767 |Riem|=1.14075 bound=61.4109 ratio=0.00103  rel.err ['9.6e-19', '1.7e-18', '3.9e-18']  Ric 3.0e-26
+x=  -0.99 j=  0.004  P=0.00595572 r=0.00262449 K0^2=2.52815e-7 |Riem|=0.000367634 bound=0.699195 ratio=0.0004443  rel.err ['5.1e-18', '2.7e-17', '4.7e-17']  Ric 2.3e-17
+x=   -0.3 j=   0.98  P=0.235242 r=0.194936 K0^2=0.395793 |Riem|=2.75354 bound=27.0089 ratio=0.0008241  rel.err ['2.8e-18', '6.6e-18', '5.9e-18']  Ric 2.3e-22
+x=  0.999 j=    0.5  P=109.68 r=109.716 K0^2=0.000699783 |Riem|=0.436775 bound=9952.91 ratio=0.0009877  rel.err ['2.6e-19', '5.5e-19', '2.3e-15']  Ric 1.0e-14
+x=    0.1 j= 0.0005  P=23.2034 r=11.6075 K0^2=0.000239137 |Riem|=0.0538685 bound=530.206 ratio=0.0004912  rel.err ['7.5e-19', '1.7e-18', '9.1e-16']  Ric 6.4e-13
+x=-0.9995 j=    0.6  P=76.3317 r=76.3689 K0^2=0.0247915 |Riem|=0.702219 bound=6931.13 ratio=0.0009879  rel.err ['6.2e-19', '1.3e-18', '1.4e-16']  Ric 6.4e-13
+largest relative discrepancy 2.32e-15 time 5.1
+
+---- logs/arb_check_interior_point.txt
+z=(0.05,-0.11) ell=4096 rank 2: |A v|_max = 13.4832, relative discrepancy 2.2e-29, imaginary part 0.0
+z=(0.05,-0.11) ell=4096 rank 1: |A v|_max = 6.09075, relative discrepancy 5.17e-32, imaginary part 0.0
+z=(-0.13,0.2) ell=8192 rank 2: |A v|_max = 92.1747, relative discrepancy 3.62e-30, imaginary part 0.0
+z=(-0.13,0.2) ell=8192 rank 1: |A v|_max = 82.0413, relative discrepancy 3.91e-33, imaginary part 0.0
+z=(0.0625,0.03125) ell=3 rank 2: |A v|_max = 13.259, relative discrepancy 3.21e-26, imaginary part 0.0
+z=(0.0625,0.03125) ell=3 rank 1: |A v|_max = 8.30344, relative discrepancy 5.43e-29, imaginary part 0.0
+largest discrepancy 3.21e-26 time 5.0 s
+
+---- logs/arb_check_residual_point.txt
+residual at z=(0.03125,-0.0625): |e| = 0.000431085, largest component discrepancy 2.73e-30
+   mu discrepancy 1.56e-39, |h|_+^2 mu relative discrepancy 4.98e-36, |J2 J2^{-1} - 1| 2.8e-37
+residual at z=(-0.046875,0.09375): |e| = 0.0205969, largest component discrepancy 3.29e-30
+   mu discrepancy 1.15e-39, |h|_+^2 mu relative discrepancy 7.38e-36, |J2 J2^{-1} - 1| 2.0e-37
+largest discrepancy 3.29e-30, time 3.1 s
+
+---- logs/arb_contact_separated.txt
+(I) PN = 2[U0(x)|G(y)| + V0(y)G(x)]: True;  V0(-1/u) = 0 on the curve: True
+(a) f > f(x0) for |x-x0| >= 0.02 and g > g(j0) for |j-j0| >= 0.03, all t in That: proved (14923 intervals)
+(b) f'' > 0 and g'' > 0 in between: proved
+(c) d_t f + d_t g < [-2.530 +/- 1.80e-4] for these x, j: proved
+(d) m(t0-1e-29) = [2.649e-29 +/- 1.55e-33] > 0 > m(t0+1e-29) = [-2.711e-29 +/- 3.60e-33]: proved
+=> (S5)(a) with t_* = 0.945850540797048463206139246798 +- 1e-29, x_* = -0.266270940680475234471623757 +- 1e-26, j_* = 0.634977326662404954176291670 +- 1e-26
+contact_separated: passed (0.3 s)
+
+---- logs/verify_check_cht_numeric.txt
+params ['0.31', '0.22', '0.47']  max|Ric| = 1.11e-22  max|g| = 2.87
+  K signs 1 1 x=-0.6 G(K,.) = ['-1.94e-15', '3.28e-15', '1.19e-15']
+  kappa: numeric/closed form = 1.00000000006
+  K signs 1 1 x=0.4 G(K,.) = ['-1.24e-15', '1.84e-15', '8.27e-16']
+  kappa: numeric/closed form = 1.00000000002
+  cone constant at x=1: 1.24728794207  (CHT: 1.24728794207)
+  cone constant at x=-1: 1.0  (CHT: 1)
+  cone constant at y=-1: 1.0  (CHT: 1)
+params ['0.2678', '0.2533', '0.51']  max|Ric| = 6.91e-22  max|g| = 5.02
+  K signs 1 1 x=-0.6 G(K,.) = ['-1.16e-15', '2.75e-15', '6.37e-16']
+  kappa: numeric/closed form = 1.00000000044
+  K signs 1 1 x=0.4 G(K,.) = ['-7.21e-16', '1.67e-15', '4.04e-16']
+  kappa: numeric/closed form = 1.00000000009
+  cone constant at x=1: 0.973716078067  (CHT: 0.973716078067)
+  cone constant at x=-1: 1.0  (CHT: 1)
+  cone constant at y=-1: 1.0  (CHT: 1)
+done in 0.9 s
+
+---- logs/verify_check_contact_spin_contact.txt
+t_* = 0.9458505407970484632061  x_* = -0.266270940680475  y_* = -2.73585043006065
+omega = ['1.16491878969', '3.24601234676']  a = 2.43860943387  (omega1^2+omega2^2)/(2a^2)-1 = 4.82e-25
+covector spectrum of M / a: ['-2.0', '-6.31389e-19', '2.14097e-44', '6.31389e-19', '2.0']  max |Im|/a: 7.19e-19
+tensor spectrum of M / a: ['-4.0', '-2.0', '-2.0', '-2.0', '-1.0382e-11', '-6.4163e-12', '-1.2183e-33', '-1.2038e-50', '8.2098e-51', '6.4163e-12', '1.0382e-11', '2.0', '2.0', '2.0', '4.0']  max |Im|/a: 1.09e-11
+gamma_* = 5.34350659902  b = -dP/dt = 9.66683808265  sigma_* = 0.552766742686
+all contact checks passed in 11.0 s
+
+---- logs/verify_check_contact_spin_ricci.txt
+max |Ric| at a generic point: 5.2173e-27
+ricci part passed in 1.6 s
+
+---- logs/verify_check_durkee_orbit.txt
+A(x,y) = G(x) alpha(y) + G(y) beta(x): True
+L(x,y) = G(x) gamma(y) - G(y) gamma(x): True
+A(x,y)A(y,x) + L^2 = G G H H (1-nu)^2: True
+H, G, F, J agree with Pomeransky-Sen'kov: True
+angular inverse metric * G(x)G(y) = U(x)G(y) - V(y)G(x): True
+V(y_h) = -(1-u^2)(1-u^2t^2)[Phi sqrt(t)(1+u^2) + Psi u(1+t)]^2/u^2: True
+lambda_* = 0.5211559426770445328
+nu_*     = 0.067848296228545776766
+x_* = -0.26627094068047523447, y_* = -2.7358504300606466834, y_h = -3.7337203348420299188
+lambda_*/(2 sqrt(nu_*)) - 1 = 0.00038742855   (0 at extremality)
+numbers printed in (6.4), (6.5): True
+separation constant c_* (Psi = 2, Phi = -1) = 1.2757826088484709968 ; from the y equation: 1.2757826088484709968
+the same separation constant from both equations: True
+U at the orbit: value 0.0, first derivative 4.7807755e-28, second derivative 1.8636935
+U = U' = 0 < U'': True
+V at the orbit: value -2.8812082e-28, first derivative 1.0143675e-29, second derivative 0.24002996
+V = V' = 0 < V'': True
+ratio Phi/Psi = -1/2 at t_*: interior turning points of V/(-G) at y = ['-2.73591'] ; W(y_*)+c_* = -5.4162e-28
+exactly one interior turning point on the grid, a minimum at y_*: True
+case Phi = 0: V_eff = -beta/G increasing on all 71478 grid steps (floating point): True
+t = 0.86, Phi/Psi = -0.4814, c = 0.2962: U_0/G - c = ['0.000905', '-0.00227', '0.00112'], V_0/|G| + c = ['0.000423', '-0.000338', '0.000132'], excess lambda/(2 sqrt nu) - 1 = 0.00284
+   trapped in -0.36 < x < -0.14, -3.32 < y < -2.88, outside the horizon y_h = -3.74431: True
+t = 0.90, Phi/Psi = -0.48775, c = 0.3075: U_0/G - c = ['0.00181', '-0.00423', '0.00153'], V_0/|G| + c = ['0.00441', '-0.00409', '0.00150'], excess lambda/(2 sqrt nu) - 1 = 0.00139
+   trapped in -0.40 < x < -0.11, -3.50 < y < -2.55, outside the horizon y_h = -3.73803: True
+t = 0.9457155, Phi/Psi = -0.4960, c = 0.3212: U_0/G - c = ['0.00259', '-0.00627', '0.00274'], V_0/|G| + c = ['0.0500', '-0.00569', '0.00180'], excess lambda/(2 sqrt nu) - 1 = 0.000389
+   trapped in -0.43 < x < -0.08, -3.68 < y < -2.43, outside the horizon y_h = -3.73373: True
+scan: no trapped geodesic on the curve u = u(t) at t = 0.80, some at t = 0.88: True
+scan: trapped geodesics on the curve u = u(t) from t = 0.8431 on, at Phi/Psi = 0.958 times the co-rotating ratio, lambda/(2 sqrt nu)-1 = 3.64e-03 (text: 0.8431, less than 6% off, 3.64e-03): True
+scan: no trapped geodesic for u = 0.03 at t = 0.80, some at t = 0.88: True
+scan: trapped geodesics for u = 0.03 from t = 0.8232 on, at Phi/Psi = 0.945 times the co-rotating ratio, lambda/(2 sqrt nu)-1 = 4.74e-03 (text: 0.8232, less than 6% off, 4.74e-03): True
+lambda + nu increases along the curve and stays below 11 - 6 sqrt 3 = 0.6077 < 0.61: True
+all checks of Part 6 passed in 7.6 s
+
+---- logs/verify_verify_cht_exact_alg.txt
+  terms: Hxy 50, Fxy 660, Fyx 660
+  G_phiphi: H(y,x) cancels           True  (0.1 s)
+  G_psipsi: H(y,x) cancels           True  (0.1 s)
+  G_phipsi: H(y,x) cancels           True  (0.1 s)
+  G_phiphi=0 on y=-1                 True  (0.1 s)
+  G_phipsi=0 on y=-1, x=+-1          True  (0.1 s)
+  G_psipsi=0 on x=+-1                True  (0.1 s)
+  cone constant 1 on y=-1: True
+  cone constant on x=+1 equals kE: True
+  cone constant on x=-1 equals 1: True
+  flat normalisation of the end (phi, psi planes): True True ; G_tt -> -1: True
+  flat normalisation of the end (meridional part): True
+part alg done in 0.1 s
+
+---- logs/verify_verify_cht_exact_hor.txt
+  terms: Hxy 50, Fxy 660, Fyx 660
+  G(K,T)=0 on y=-1/m:        True (0.1 s)
+  G(K,phi)=0 on y=-1/m:      True (0.4 s)
+  G(K,psi)=0 on y=-1/m:      True (0.7 s)
+part hor done in 0.7 s
+
+---- logs/verify_verify_cht_exact_kappa.txt
+  terms: Hxy 50, Fxy 660, Fyx 660
+  -G(K,K): H(y,x) cancels            True  (0.1 s)
+  -G(K,K) = (1+m y) S_K              True  (0.1 s)
+  kappa^2 = closed form (exact, all x,m,n,l): True  (18.7 s)
+part kappa done in 18.7 s
+
+---- logs/verify_verify_cht_is_ps.txt
+  G_tt                         True (0.2 s)
+  Lambda                       True (0.2 s)
+  G_tphi^2                     True (0.3 s)
+  G_tpsi^2                     True (0.3 s)
+  G_phiphi                     True (3.0 s)
+  G_psipsi                     True (4.0 s)
+  G_phipsi^2                   True (5.1 s)
+  signs of G_tphi, G_tpsi, G_phipsi agree at the test point: True
+CHT at the balance condition = PS seed, all components.  5.9 s
+
+---- logs/verify_verify_cht_rank.txt
+kE^2 on the balanced family: 1
+d log kE = [-2*(t + 1)*(t*u**2 - 1)/((u - 1)*(u + 1)*(t*u - 1)*(t*u + 1)), 0, -(t + 1)*(u**2 + 1)**2*(t*u**2 - 1)/((u - 1)**2*(u + 1)**2*(t*u - 1)*(t*u + 1))]
+D = -(t + 1)*(u**2 + 1)*(t*u**2 - 1)**2*(t**2*u**4 + t**2*u**2 + t*u**4 - 6*t*u**2 + t + u**2 + 1)/(2*t*u**2*(t - 1)*(u - 1)**3*(u + 1)**3*(t*u - 1)**2*(t*u + 1)**2)
+D = closed form (2.9): True
+at t_*: u = 0.267829379364137, D = -592.890509887268;  0.5 s
+
+---- logs/verify_verify_cht_ricci_modp.txt
+Ric(CHT) = 0 at 25 random points of F_p^5, p = 2^61-1; the control with a wrong coefficient fails as it should.  0.3 s
+
+---- logs/verify_verify_seed_algebra.txt
+G_phiphi: divisible by H(y,x): True
+G_phipsi: divisible by H(y,x): True
+G_psipsi: divisible by H(y,x): True
+G_phiphi at y=-1 = 0
+G_phipsi at y=-1 = 0
+G_tphi at y=-1 = 0
+G_psipsi at x=1 = 0
+G_phipsi at x=1 = 0
+G_tpsi at x=1 = 0
+G_psipsi at x=-1 = 0
+G_phipsi at x=-1 = 0
+G_tpsi at x=-1 = 0
+det identity: True
+all seed algebra checks passed in 10.2 s
+
+---- logs/verify_verify_seed_axes.txt
+x=1 cone identity: True
+x=-1 cone identity: True
+y=-1 cone identity: True
+cone regularity on all three axis rods verified in 1.3 s
+
+---- logs/verify_verify_seed_charges.txt
+mu0 = 8*u*(w**2 + 1)/((u - 1)*(u*w**2 - 1))
+c_phi/c_psi = (u**4*w**4 + u**3*w**4 + u**3*w**2 - 6*u**2*w**2 + u*w**2 + u + 1)/(2*u*w*(u - 1)*(u*w**2 - 1))
+closed forms of mu0 and c_phi/c_psi, and num-den = (lambda-2 sqrt v)(1+sqrt v)^2+(1-v)^2 > 0: True
+at t_*: ['7.62631398506', '-17.2682876479', '-4.26162256016', '4.05204529592']
+numerical : 7.62631323823 -17.2682857832 -4.26162220365
+ratio along the seeds, t = .05,.3,.6,.9,.99: ['25.9568', '6.83734', '4.75067', '4.10486', '4.00883']
+
+---- logs/verify_verify_seed_flat_end.txt
+G_phiphi/a^2 -> 1  order 0
+G_psipsi/b^2 -> 1  order 0
+-G_tt -> 1
+ratio XX: 1  ratio YY: 1  cross: 0
+orders of G_tphi, G_tpsi numerators (in e): 1 1
+flat end verified in 5.3 s
+
+---- logs/verify_verify_seed_horizon.txt
+Om_phi = s/(2*(u + 1)*(u*w**2 + 1))
+Om_psi = s*w*(u**2 + 1)/(2*u*(u + 1)*(w**2 + 1)*(u*w**2 + 1))
+ratio - w(1+u^2)/(u(1+w^2)) = 0
+G(T,K) at horizon: 0
+kappa^2 (k=1) = (u - 1)**2*(w - 1)**2*(w + 1)**2*(u*w - 1)**2*(u*w + 1)**2/(16*u**2*(w**2 + 1)**2*(u*w**2 + 1)**2)
+kappa = (1-u)(1-t)(1-u^2 t)/(4u(1+t)(1+ut)), as in (S3): True
+(Om_phi/kappa)^2 = 4*u**2*(w**2 + 1)**2*(u*w**2 - 1)*(u*w**2 + 1)/((u - 1)*(u + 1)*(w - 1)**2*(w + 1)**2*(u*w - 1)**2*(u*w + 1)**2)
+horizon checks done in 24.7 s
+
+---- logs/verify_verify_seed_positivity.txt
+H terms 54 deg (2, 2, 6, 6) u-power 0
+Hyx terms 51 deg (2, 2, 6, 6) u-power 0
+A1 terms 1084 deg (4, 3, 16, 14) u-power 2
+A2 terms 346 deg (2, 4, 10, 10) u-power 0
+A3 terms 398 deg (2, 3, 11, 11) u-power 1
+O1 terms 23 deg (2, 1, 5, 4) u-power 1
+O2 terms 3 deg (0, 1, 1, 1) u-power 0
+PN terms 1224 deg (4, 4, 12, 10) u-power 2
+  H:   374 coefficients, minimum 1, negative 0, all four corners positive: True
+ A1:  3916 coefficients, minimum 2, negative 0, all four corners positive: True
+ A2:  1534 coefficients, minimum 2, negative 0, all four corners positive: True
+ E5:  4734 coefficients, minimum 1, negative 0, all four corners positive: True
+positivity certificates verified in 0.3 s
+
+---- logs/verify_verify_sigma_identity.txt
+(A) Ricci of a block-diagonal 5-metric, 3 random 2-jets: True (5.1 s)
+(B) t-A entry: True ; A-B entry: True (5.7 s)
+(C) matrix identity for Phi: True ; control with a wrong sign fails: True (9.5 s)
+
+---- logs/verify_verify_sigma_model.txt
+(1)-(3) hold exactly at 12 random points of F_p^5  (0.1 s)
+(4) tr U^2 formula verified  (0.3 s)
+
+== logs of step 2
+
+---- second_code/out/SUMMARY.txt
+ok         test_metric            status 0 (wanted 0)     1 s   Sun Dec 27 20:12:22 UTC 2026
+ok         test_ops               status 0 (wanted 0)     0 s   Sun Dec 27 20:12:22 UTC 2026
+ok         test_operator          status 0 (wanted 0)     0 s   Sun Dec 27 20:12:22 UTC 2026
+ok         test_residual          status 0 (wanted 0)     1 s   Sun Dec 27 20:12:23 UTC 2026
+ok         test_ext               status 0 (wanted 0)     0 s   Sun Dec 27 20:12:23 UTC 2026
+ok         test_text_formulas     status 0 (wanted 0)     0 s   Sun Dec 27 20:12:23 UTC 2026
+ok         test_tderiv            status 0 (wanted 0)     1 s   Sun Dec 27 20:12:24 UTC 2026
+ok         test_boxes             status 0 (wanted 0)    18 s   Sun Dec 27 20:12:42 UTC 2026
+ok         test_interior          status 0 (wanted 0)    16 s   Sun Dec 27 20:12:58 UTC 2026
+ok         cert_dtP               status 0 (wanted 0)     2 s   Sun Dec 27 20:13:00 UTC 2026
+ok         cert_C2_C3             status 0 (wanted 0)     9 s   Sun Dec 27 20:13:09 UTC 2026
+ok         cert_C5                status 0 (wanted 0)    21 s   Sun Dec 27 20:13:30 UTC 2026
+ok         cert_C5_sharp          status 0 (wanted 0)    26 s   Sun Dec 27 20:13:56 UTC 2026
+ok         cert_C4_C6_C8          status 0 (wanted 0)     3 s   Sun Dec 27 20:13:59 UTC 2026
+ok         cert_C7_054            status 0 (wanted 0)    26 s   Sun Dec 27 20:14:25 UTC 2026
+ok         cert_C7_057            status 0 (wanted 0)    26 s   Sun Dec 27 20:14:51 UTC 2026
+ok         cert_C1                status 0 (wanted 0)     2 s   Sun Dec 27 20:14:53 UTC 2026
+ok         cert_C1_literal        status 0 (wanted 0)     1 s   Sun Dec 27 20:14:54 UTC 2026
+ok         cert_C1_sharp          status 0 (wanted 0)    10 s   Sun Dec 27 20:15:04 UTC 2026
+ok         cert_C1_literal_sharp  status 0 (wanted 0)    10 s   Sun Dec 27 20:15:14 UTC 2026
+ok         ctrl_C2                status 1 (wanted fail)     3 s   Sun Dec 27 20:15:17 UTC 2026
+ok         ctrl_C3                status 1 (wanted fail)     3 s   Sun Dec 27 20:15:20 UTC 2026
+ok         ctrl_C5_C1             status 1 (wanted fail)    22 s   Sun Dec 27 20:15:42 UTC 2026
+ok         ctrl_C5_J2             status 1 (wanted fail)    24 s   Sun Dec 27 20:16:06 UTC 2026
+ok         ctrl_C6                status 1 (wanted fail)     3 s   Sun Dec 27 20:16:09 UTC 2026
+ok         ctrl_C7_swap           status 1 (wanted fail)     7 s   Sun Dec 27 20:16:16 UTC 2026
+ok         ctrl_C1                status 1 (wanted fail)     1 s   Sun Dec 27 20:16:17 UTC 2026
+ok         stab_C2_C3_p64         status 0 (wanted 0)     3 s   Sun Dec 27 20:16:20 UTC 2026
+ok         stab_C2_C3_p160        status 0 (wanted 0)     3 s   Sun Dec 27 20:16:23 UTC 2026
+ok         stab_C5_p64            status 0 (wanted 0)    21 s   Sun Dec 27 20:16:44 UTC 2026
+ok         stab_C1_p64            status 0 (wanted 0)     3 s   Sun Dec 27 20:16:47 UTC 2026
+ok         stab_C1_p160           status 0 (wanted 0)     4 s   Sun Dec 27 20:16:51 UTC 2026
+ok         stab_C1_shift          status 0 (wanted 0)     1 s   Sun Dec 27 20:16:52 UTC 2026
+ok         explore_d              status 0 (wanted 0)     2 s   Sun Dec 27 20:16:54 UTC 2026
+ok         explore_C              status 0 (wanted 0)     1 s   Sun Dec 27 20:16:55 UTC 2026
+ok         literal_c1             status 0 (wanted 0)    32 s   Sun Dec 27 20:17:27 UTC 2026
+ok         readings               status 0 (wanted 0)     0 s   Sun Dec 27 20:17:27 UTC 2026
+all runs ended as expected
+
+---- second_code/out/cert_C1.txt
+start: Sun Dec 27 20:14:51 UTC 2026
+command: python3 exterior.py 1 8 1 2
+
+(C1) with |Riem|_+, TOL=1/2: 1 t-pieces, accepted boxes 1127, excluded boxes (inside s_D<0.999999) 24, failed 0, max depth 11, 1.1 s
+(C1) PROVED: loss/(4096 P_t) <= 0.49948 (box (-0.296875, -0.28125, 0.59375, 0.6015625)), Phat=(W/R^2)P_t >= 3.303e-5, W=ja/(j+a)
+
+exit status: 0
+end: Sun Dec 27 20:14:53 UTC 2026
+
+---- second_code/out/cert_C1_literal.txt
+start: Sun Dec 27 20:14:53 UTC 2026
+command: python3 exterior.py 1 8 1 2 literal
+
+(C1) literal form with sqrt(17S^2+4B^2), TOL=1/2: 1 t-pieces, accepted boxes 1129, excluded boxes (inside s_D<0.999999) 24, failed 0, max depth 11, 0.9 s
+(C1) PROVED: loss/(4096 P_t) <= 0.49562 (box (-0.34375, -0.3125, 0.65625, 0.671875)), Phat=(W/R^2)P_t >= 3.303e-5, W=ja/(j+a)
+
+exit status: 0
+end: Sun Dec 27 20:14:54 UTC 2026
+
+---- second_code/out/cert_C1_literal_sharp.txt
+start: Sun Dec 27 20:15:04 UTC 2026
+command: python3 exterior.py 16 8 37 100 literal
+
+(C1) literal form with sqrt(17S^2+4B^2), TOL=37/100: 16 t-pieces, accepted boxes 18698, excluded boxes (inside s_D<0.999999) 474, failed 0, max depth 14, 9.7 s
+(C1) PROVED: loss/(4096 P_t) <= 0.37000 (box (-0.271484375, -0.26953125, 0.671875, 0.673828125)), Phat=(W/R^2)P_t >= 3.640e-5, W=ja/(j+a)
+
+exit status: 0
+end: Sun Dec 27 20:15:14 UTC 2026
+
+---- second_code/out/cert_C1_sharp.txt
+start: Sun Dec 27 20:14:54 UTC 2026
+command: python3 exterior.py 16 8 37 100
+
+(C1) with |Riem|_+, TOL=37/100: 16 t-pieces, accepted boxes 18623, excluded boxes (inside s_D<0.999999) 468, failed 0, max depth 13, 10.0 s
+(C1) PROVED: loss/(4096 P_t) <= 0.36999 (box (-0.125, 0.0, 0.375, 0.4375)), Phat=(W/R^2)P_t >= 3.640e-5, W=ja/(j+a)
+
+exit status: 0
+end: Sun Dec 27 20:15:04 UTC 2026
+
+---- second_code/out/cert_C2_C3.txt
+start: Sun Dec 27 20:13:00 UTC 2026
+command: python3 c2c3.py 48 48 8
+
+(C2),(C3): start grid 48x48, failed: 0
+  boxes 2304, max depth 0, time 8.6 s
+  (C2) PROVED: H1 in (0.829170,1.174263)  H2 in (0.968325,1.003930)  N(P-V_alpha) > 0.37133   for all t in I (uses d_t P<0 on D x I, see dtp_sign.py)
+  (C3) PROVED: Xi_N-gamma S0 >= -0.3268 (tensors), -0.3267 (tensors, Z0=0); Xi_N >= -0.0557 (covectors), -0.0557 (covectors, Z0=0)
+
+exit status: 0
+end: Sun Dec 27 20:13:09 UTC 2026
+
+---- second_code/out/cert_C4_C6_C8.txt
+start: Sun Dec 27 20:13:56 UTC 2026
+command: python3 c468.py
+
+(C4) PROVED: eps <= 0.0180505 < 0.0181   (with the asymptotic upper bound for erfc: 0.0180850)
+ground energy o = 0.24733311, gap 0.145399 > eta True, gamma>=eta True; m1 = 0.053765 > 0.0537 True; m2 = 0.288833 > 0.288 True; m3 = 0.190333 > 0.190 True
+   (C6) i=1 a=1.1*0.0456 Sturm roots in [0,1]: 0, value at 0: 0.057663, exact lower bound (Bernstein) 0.009649, sampled minimum 0.009650
+   (C6) i=1 a=1.1*8.9    Sturm roots in [0,1]: 0, value at 0: 0.057663, exact lower bound (Bernstein) 0.034464, sampled minimum 0.034465
+   (C6) i=2 a=1.1*0.0456 Sturm roots in [0,1]: 0, value at 0: 0.023006, exact lower bound (Bernstein) 0.006079, sampled minimum 0.006079
+   (C6) i=2 a=1.1*8.9    Sturm roots in [0,1]: 0, value at 0: 0.023006, exact lower bound (Bernstein) 0.009061, sampled minimum 0.009062
+(C6) PROVED
+(C8) PROVED: |lambda| = 0.008931751 (sigma=.54, sign -1), 0.011860482 (sigma=.57, sign +1) > 0.0035 = eta*0.00125/c_M
+
+exit status: 0
+end: Sun Dec 27 20:13:59 UTC 2026
+
+---- second_code/out/cert_C5.txt
+start: Sun Dec 27 20:13:09 UTC 2026
+command: python3 c5.py 32 8
+
+(C5): start grid 32x32 without the inner half (768 boxes), failed: 0
+  boxes 4788, max depth 4, time 21.2 s
+  (C5) PROVED: 0.702 < J_1 < 1.46 ; 0.0456 < J_2 < 8.9 ; ||C_1|| < 2.33, ||C_2|| < 4.83 (both ranks) ; K_0 < 0.41703 ; e < 0.95441
+
+exit status: 0
+end: Sun Dec 27 20:13:30 UTC 2026
+
+---- second_code/out/cert_C5_sharp.txt
+start: Sun Dec 27 20:13:30 UTC 2026
+command: python3 c5.py 32 8 sharp
+
+(C5): start grid 32x32 without the inner half (768 boxes), failed: 0
+  boxes 5427, max depth 6, time 25.7 s
+  (C5) PROVED: 0.703 < J_1 < 1.4585 ; 0.04569 < J_2 < 8.87 ; ||C_1|| < 1.9, ||C_2|| < 3.64 (both ranks) ; K_0 < 0.41199 ; e < 0.94493
+
+exit status: 0
+end: Sun Dec 27 20:13:56 UTC 2026
+
+---- second_code/out/cert_C7_054.txt
+start: Sun Dec 27 20:13:59 UTC 2026
+command: python3 c7.py 80 8 -1
+
+sigma=0.54: ||phi e_lin|| <= 0.0004255, remainder <= 0.0001230, commutator <= 0.0000338, |lambda| eps <= 0.0001613 ; ||E|| <= 0.0007434 (needed < 0.00125) ; l_N(u) >= 0.999625 (needed > 0.98) : True  (6400 boxes, mass 1.000000000000, 25.9 s)
+(C7) PROVED for sigma=0.54
+
+exit status: 0
+end: Sun Dec 27 20:14:25 UTC 2026
+
+---- second_code/out/cert_C7_057.txt
+start: Sun Dec 27 20:14:25 UTC 2026
+command: python3 c7.py 80 8 1
+
+sigma=0.57: ||phi e_lin|| <= 0.0004140, remainder <= 0.0001199, commutator <= 0.0000337, |lambda| eps <= 0.0002141 ; ||E|| <= 0.0007816 (needed < 0.00125) ; l_N(u) >= 0.999626 (needed > 0.98) : True  (6400 boxes, mass 1.000000000000, 25.7 s)
+(C7) PROVED for sigma=0.57
+
+exit status: 0
+end: Sun Dec 27 20:14:51 UTC 2026
+
+---- second_code/out/cert_dtP.txt
+start: Sun Dec 27 20:12:58 UTC 2026
+command: python3 dtp_sign.py
+
+d_t P_t < 0 on closed D x [t_*-0.57/4096, t_*]: PROVED   (576 boxes, 1.2 s);  range of d_t P in (-1.0121, -0.5004)
+
+exit status: 0
+end: Sun Dec 27 20:13:00 UTC 2026
+
+---- second_code/out/ctrl_C1.txt
+start: Sun Dec 27 20:16:16 UTC 2026
+command: python3 exterior.py 1 8 33 100
+
+(C1) with |Riem|_+, TOL=33/100: 1 t-pieces, accepted boxes 1281, excluded boxes (inside s_D<0.999999) 62, failed 42, max depth 24, 1.0 s
+   FAILED t-piece 0 box x in [-0.258118,-0.258057], j in [0.597015,0.597046]
+   FAILED t-piece 0 box x in [-0.258179,-0.258118], j in [0.597015,0.597046]
+   FAILED t-piece 0 box x in [-0.258240,-0.258179], j in [0.597015,0.597046]
+   FAILED t-piece 0 box x in [-0.258301,-0.258240], j in [0.597015,0.597046]
+   FAILED t-piece 0 box x in [-0.258301,-0.258240], j in [0.596985,0.597015]
+   FAILED t-piece 0 box x in [-0.258362,-0.258301], j in [0.597015,0.597046]
+   FAILED t-piece 0 box x in [-0.258362,-0.258301], j in [0.596985,0.597015]
+   FAILED t-piece 0 box x in [-0.258423,-0.258362], j in [0.597015,0.597046]
+   FAILED t-piece 0 box x in [-0.258423,-0.258362], j in [0.596985,0.597015]
+   FAILED t-piece 0 box x in [-0.258484,-0.258423], j in [0.597015,0.597046]
+   FAILED t-piece 0 box x in [-0.258484,-0.258423], j in [0.596985,0.597015]
+   FAILED t-piece 0 box x in [-0.258545,-0.258484], j in [0.597015,0.597046]
+   FAILED t-piece 0 box x in [-0.258545,-0.258484], j in [0.596985,0.597015]
+   FAILED t-piece 0 box x in [-0.258545,-0.258484], j in [0.596954,0.596985]
+   FAILED t-piece 0 box x in [-0.258606,-0.258545], j in [0.597015,0.597046]
+   FAILED t-piece 0 box x in [-0.258606,-0.258545], j in [0.596985,0.597015]
+   FAILED t-piece 0 box x in [-0.258667,-0.258606], j in [0.597015,0.597046]
+   FAILED t-piece 0 box x in [-0.258667,-0.258606], j in [0.596985,0.597015]
+   FAILED t-piece 0 box x in [-0.258606,-0.258545], j in [0.596954,0.596985]
+   FAILED t-piece 0 box x in [-0.258667,-0.258606], j in [0.596954,0.596985]
+
+exit status: 1
+end: Sun Dec 27 20:16:17 UTC 2026
+
+---- second_code/out/ctrl_C2.txt
+start: Sun Dec 27 20:15:14 UTC 2026
+command: python3 c2c3.py 24 24 8 controlP
+
+(C2),(C3): start grid 24x24, failed: 4
+    ('FAIL', -1.46484375e-05, -0.0250244140625, 1.46484375e-05, 2.44140625e-05)
+    ('FAIL', -1.46484375e-05, -0.0223388671875, 1.46484375e-05, 2.44140625e-05)
+    ('FAIL', 0.0018896484375, -0.0252685546875, 1.46484375e-05, 2.44140625e-05)
+    ('FAIL', 0.0012451171875, -0.0234130859375, 1.46484375e-05, 2.44140625e-05)
+
+exit status: 1
+end: Sun Dec 27 20:15:17 UTC 2026
+
+---- second_code/out/ctrl_C3.txt
+start: Sun Dec 27 20:15:17 UTC 2026
+command: python3 c2c3.py 24 24 8 controlXi
+
+(C2),(C3): start grid 24x24, failed: 4
+    ('FAIL', -1.46484375e-05, -2.44140625e-05, 1.46484375e-05, 2.44140625e-05)
+    ('FAIL', -7.32421875e-05, 0.0095947265625, 1.46484375e-05, 2.44140625e-05)
+    ('FAIL', 0.0014208984375, -2.44140625e-05, 1.46484375e-05, 2.44140625e-05)
+    ('FAIL', 0.0001025390625, 0.0093994140625, 1.46484375e-05, 2.44140625e-05)
+
+exit status: 1
+end: Sun Dec 27 20:15:20 UTC 2026
+
+---- second_code/out/ctrl_C5_C1.txt
+start: Sun Dec 27 20:15:20 UTC 2026
+command: python3 c5.py 16 8 controlC
+
+(C5): start grid 16x16 without the inner half (192 boxes), failed: 1
+    ('FAIL', 0.1799560546875, -0.2873291015625, 4.39453125e-05, 7.32421875e-05)
+
+exit status: 1
+end: Sun Dec 27 20:15:42 UTC 2026
+
+---- second_code/out/ctrl_C5_J2.txt
+start: Sun Dec 27 20:15:42 UTC 2026
+command: python3 c5.py 16 8 controlJ
+
+(C5): start grid 16x16 without the inner half (192 boxes), failed: 1
+    ('FAIL', 0.1799560546875, -0.2994873046875, 4.39453125e-05, 7.32421875e-05)
+
+exit status: 1
+end: Sun Dec 27 20:16:06 UTC 2026
+
+---- second_code/out/ctrl_C6.txt
+start: Sun Dec 27 20:16:06 UTC 2026
+command: python3 c468.py control
+
+(C4) PROVED: eps <= 0.0180505 < 0.0181   (with the asymptotic upper bound for erfc: 0.0180850)
+ground energy o = 0.24733311, gap 0.145399 > eta True, gamma>=eta True; m1 = 0.053765 > 0.0537 True; m2 = 0.288833 > 0.288 True; m3 = 0.190333 > 0.190 True
+   (C6) i=1 a=1.1*0.0456 Sturm roots in [0,1]: 0, value at 0: 0.007663, exact lower bound (Bernstein) 0.007663, sampled minimum 0.007663
+   (C6) i=1 a=1.1*8.9    Sturm roots in [0,1]: 2, value at 0: 0.007663, exact lower bound (Bernstein) -0.009034, sampled minimum -0.009033
+   (C6) i=2 a=1.1*0.0456 Sturm roots in [0,1]: 1, value at 0: -0.026994, exact lower bound (Bernstein) -0.026994, sampled minimum -0.026994
+   (C6) i=2 a=1.1*8.9    Sturm roots in [0,1]: 1, value at 0: -0.026994, exact lower bound (Bernstein) -0.032870, sampled minimum -0.032869
+(C6) NOT PROVED
+(C8) PROVED: |lambda| = 0.008931751 (sigma=.54, sign -1), 0.011860482 (sigma=.57, sign +1) > 0.00175 = eta*0.00125/c_M
+
+exit status: 1
+end: Sun Dec 27 20:16:09 UTC 2026
+
+---- second_code/out/ctrl_C7_swap.txt
+start: Sun Dec 27 20:16:09 UTC 2026
+command: python3 c7.py 40 8 -1 swap
+
+sigma=0.54: ||phi e_lin|| <= 0.0208715, remainder <= 0.0010002, commutator <= 0.0000835, |lambda| eps <= 0.0002141 ; ||E|| <= 0.0221692 (needed < 0.00125) ; l_N(u) >= 0.999626 (needed > 0.98) : False  (1600 boxes, mass 1.000000000000, 7.0 s)
+(C7) NOT PROVED for sigma=0.54
+
+exit status: 1
+end: Sun Dec 27 20:16:16 UTC 2026
+
+---- second_code/out/explore_C.txt
+start: Sun Dec 27 20:16:54 UTC 2026
+command: python3 explore_C.py
+
+1 C                        max 1.8911 at (0.180,-0.300)  min 1.1935
+1 B                        max 1.9243 at (0.180,-0.300)  min 1.4365
+1 C with + dlogmu          max 2.0291 at (0.180,-0.300)  min 1.5767
+1 2H SY                    max 1.9110 at (0.180,-0.300)  min 1.3122
+1 Frobenius C              max 2.5837 at (0.180,-0.300)  min 2.1528
+1 sqrt(1-norm*inf-norm)    max 4.1357 at (0.180,-0.300)  min 2.4814
+1 | |C| |                  max 2.2078 at (0.180,-0.300)  min 1.6000
+1 sym C                    max 1.0644 at (0.180,-0.300)  min 0.7796
+1 skew C                   max 0.9879 at (0.180,-0.300)  min 0.6409
+1 |H dlogmu|               max 0.3594 at (-0.180,0.300)  min 0.3130
+1 sqrt(max row sum C^T C)  max 2.2860 at (0.180,-0.300)  min 1.5391
+1 sqrt(max row sum C C^T)  max 2.4717 at (0.180,-0.300)  min 1.5615
+2 C                        max 3.6162 at (-0.180,0.300)  min 3.2077
+2 B                        max 3.6177 at (-0.180,0.300)  min 3.2097
+2 C with + dlogmu          max 3.9237 at (-0.180,0.300)  min 3.6146
+2 2H SY                    max 3.7032 at (-0.180,0.300)  min 3.3310
+2 Frobenius C              max 5.0286 at (-0.180,0.300)  min 4.1012
+2 sqrt(1-norm*inf-norm)    max 7.0784 at (-0.165,0.300)  min 6.3388
+2 | |C| |                  max 4.1433 at (-0.180,0.300)  min 3.5904
+2 sym C                    max 1.7339 at (-0.165,0.300)  min 1.5647
+2 skew C                   max 2.1876 at (-0.180,0.300)  min 1.8333
+2 |H dlogmu|               max 0.6139 at (-0.180,-0.300)  min 0.5253
+2 sqrt(max row sum C^T C)  max 4.6932 at (-0.180,0.300)  min 4.1703
+2 sqrt(max row sum C C^T)  max 4.8450 at (-0.180,0.300)  min 4.1860
+largest K_0  0.404146 at (-0.180,0.300), sigma=0.54
+largest e    0.925451 at (-0.180,0.300), sigma=0.54
+
+exit status: 0
+end: Sun Dec 27 20:16:55 UTC 2026
+
+---- second_code/out/explore_d.txt
+start: Sun Dec 27 20:16:52 UTC 2026
+command: python3 explore_d.py
+
+time 1.7439992427825928
+sigma=.54
+ N(P-Va) min 0.371663 at (0.000,-0.025) max 3.569464 at (-0.180,0.300) | overlap: min 0.384510 (0.000,-0.300) max 3.569464 (-0.180,0.300)
+      H1 min 0.829178 at (-0.180,-0.300) max 1.174257 at (0.180,0.300) | overlap: min 0.829178 (-0.180,-0.300) max 1.174257 (0.180,0.300)
+      H2 min 0.968325 at (0.180,0.300) max 1.003902 at (-0.045,-0.150) | overlap: min 0.968325 (0.180,0.300) max 1.003902 (-0.045,-0.150)
+       T min -0.326350 at (0.000,0.000) max 2.745977 at (-0.180,0.300) | overlap: min -0.296270 (0.000,-0.300) max 2.745977 (-0.180,0.300)
+      T0 min -0.326284 at (0.000,0.000) max 2.746152 at (-0.180,0.300) | overlap: min -0.296254 (0.000,-0.300) max 2.746152 (-0.180,0.300)
+       V min -0.055488 at (0.000,0.000) max 3.075708 at (-0.180,0.300) | overlap: min -0.014954 (0.000,-0.150) max 3.075708 (-0.180,0.300)
+      V0 min -0.055510 at (0.000,0.000) max 3.075689 at (-0.180,0.300) | overlap: min -0.014977 (0.000,-0.150) max 3.075689 (-0.180,0.300)
+   J1min min 0.703216 at (0.180,0.300) max 0.999288 at (0.000,0.000) | overlap: min 0.703216 (0.180,0.300) max 0.993467 (-0.120,-0.050)
+   J1max min 1.000327 at (0.000,0.000) max 1.458118 at (-0.180,-0.300) | overlap: min 1.003644 (0.165,0.050) max 1.458118 (-0.180,-0.300)
+   J2min min 0.045708 at (0.180,-0.300) max 0.101910 at (-0.180,0.300) | overlap: min 0.045708 (0.180,-0.300) max 0.101910 (-0.180,0.300)
+   J2max min 5.566630 at (0.180,0.150) max 8.864773 at (-0.180,-0.300) | overlap: min 5.566630 (0.180,0.150) max 8.864773 (-0.180,-0.300)
+     C1T min 1.193512 at (-0.180,0.000) max 1.891097 at (0.180,-0.300) | overlap: min 1.193512 (-0.180,0.000) max 1.891097 (0.180,-0.300)
+     C2T min 3.207731 at (0.180,-0.300) max 3.616206 at (-0.180,0.300) | overlap: min 3.207731 (0.180,-0.300) max 3.616206 (-0.180,0.300)
+     C1V min 0.532008 at (0.180,-0.300) max 0.573232 at (0.000,0.300) | overlap: min 0.532008 (0.180,-0.300) max 0.573232 (0.000,0.300)
+     C2V min 0.956379 at (-0.180,-0.300) max 1.572492 at (-0.060,0.300) | overlap: min 0.956379 (-0.180,-0.300) max 1.572492 (-0.060,0.300)
+    |Z0| min 2.889052 at (-0.180,-0.300) max 4.587980 at (-0.180,0.300) | overlap: min 2.889052 (-0.180,-0.300) max 4.587980 (-0.180,0.300)
+sigma=.57
+ N(P-Va) min 0.392177 at (0.000,-0.050) max 3.593443 at (-0.180,0.300) | overlap: min 0.402592 (0.000,-0.300) max 3.593443 (-0.180,0.300)
+      H1 min 0.829178 at (-0.180,-0.300) max 1.174258 at (0.180,0.300) | overlap: min 0.829178 (-0.180,-0.300) max 1.174258 (0.180,0.300)
+      H2 min 0.968345 at (0.180,0.300) max 1.003919 at (-0.045,-0.150) | overlap: min 0.968345 (0.180,0.300) max 1.003919 (-0.045,-0.150)
+       T min -0.305555 at (0.000,0.000) max 2.769960 at (-0.180,0.300) | overlap: min -0.278176 (0.000,-0.300) max 2.769960 (-0.180,0.300)
+      T0 min -0.305489 at (0.000,0.000) max 2.770135 at (-0.180,0.300) | overlap: min -0.278159 (0.000,-0.300) max 2.770135 (-0.180,0.300)
+       V min -0.034695 at (0.000,0.000) max 3.099690 at (-0.180,0.300) | overlap: min 0.004433 (0.000,-0.150) max 3.099690 (-0.180,0.300)
+      V0 min -0.034717 at (0.000,0.000) max 3.099671 at (-0.180,0.300) | overlap: min 0.004410 (0.000,-0.150) max 3.099671 (-0.180,0.300)
+   J1min min 0.703202 at (0.180,0.300) max 0.999248 at (0.000,0.000) | overlap: min 0.703202 (0.180,0.300) max 0.993468 (-0.120,-0.050)
+   J1max min 1.000345 at (0.000,0.000) max 1.458094 at (-0.180,-0.300) | overlap: min 1.003645 (0.165,0.050) max 1.458094 (-0.180,-0.300)
+   J2min min 0.045709 at (0.180,-0.300) max 0.101912 at (-0.180,0.300) | overlap: min 0.045709 (0.180,-0.300) max 0.101912 (-0.180,0.300)
+   J2max min 5.566762 at (0.180,0.150) max 8.864709 at (-0.180,-0.300) | overlap: min 5.566762 (0.180,0.150) max 8.864709 (-0.180,-0.300)
+     C1T min 1.193509 at (-0.180,0.000) max 1.891074 at (0.180,-0.300) | overlap: min 1.193509 (-0.180,0.000) max 1.891074 (0.180,-0.300)
+     C2T min 3.207744 at (0.180,-0.300) max 3.616245 at (-0.180,0.300) | overlap: min 3.207744 (0.180,-0.300) max 3.616245 (-0.180,0.300)
+     C1V min 0.532010 at (0.180,-0.300) max 0.573234 at (0.000,0.300) | overlap: min 0.532010 (0.180,-0.300) max 0.573234 (0.000,0.300)
+     C2V min 0.956408 at (-0.180,-0.300) max 1.572532 at (-0.060,0.300) | overlap: min 0.956408 (-0.180,-0.300) max 1.572532 (-0.060,0.300)
+    |Z0| min 2.889139 at (-0.180,-0.300) max 4.588124 at (-0.180,0.300) | overlap: min 2.889139 (-0.180,-0.300) max 4.588124 (-0.180,0.300)
+
+exit status: 0
+end: Sun Dec 27 20:16:54 UTC 2026
+
+---- second_code/out/literal_c1.txt
+start: Sun Dec 27 20:16:55 UTC 2026
+command: python3 literal_c1.py
+
+13244 points with s_D>=0.999999
+largest literal (C1) quotient LHS/(N P_t): 0.33945 at x=-0.26661 j=0.59702 sigma=0.000   (must be < 0.5)
+largest quotient with the true |Riem|_+ : 0.33701 at x=-0.26661 j=0.59702 sigma=0.000
+largest |Riem|_+/sqrt(17S^2+4B^2): 0.11384 at x=-0.172820 j=0.999935 (must be <= 1);  K_0^2 by (5.2) against brute force: relative deviation <= 1.8e-46
+
+exit status: 0
+end: Sun Dec 27 20:17:27 UTC 2026
+
+---- second_code/out/readings.txt
+start: Sun Dec 27 20:17:27 UTC 2026
+command: python3 readings.py
+
+(b) 1/|det F| for the orbit frame: 3.208653
+z=(0.00,0.00)  (a) smallest eigenvalue of Xi_N-gamma S_0: row-wise -0.32635, column-wise -1.44726    (b) eigenvalues of J_1: frame (0.9993,1.0003), coordinates (3.2064,3.2097)
+z=(0.00,-0.10)  (a) smallest eigenvalue of Xi_N-gamma S_0: row-wise -0.30814, column-wise -1.41534    (b) eigenvalues of J_1: frame (0.9308,1.1083), coordinates (2.9865,3.5562)
+z=(0.10,0.10)  (a) smallest eigenvalue of Xi_N-gamma S_0: row-wise 0.20305, column-wise -0.91492    (b) eigenvalues of J_1: frame (0.8771,1.0522), coordinates (2.8143,3.3762)
+z=(0.18,0.30)  (a) smallest eigenvalue of Xi_N-gamma S_0: row-wise 1.96703, column-wise 0.90795    (b) eigenvalues of J_1: frame (0.7032,1.2137), coordinates (2.2564,3.8944)
+z=(-0.18,-0.30)  (a) smallest eigenvalue of Xi_N-gamma S_0: row-wise 0.95327, column-wise -0.07740    (b) eigenvalues of J_1: frame (0.8569,1.4581), coordinates (2.7494,4.6786)
+
+exit status: 0
+end: Sun Dec 27 20:17:27 UTC 2026
+
+---- second_code/out/stab_C1_p160.txt
+start: Sun Dec 27 20:16:47 UTC 2026
+command: env SC_PREC=160 python3 exterior.py 4 8 1 2 literal
+
+(C1) literal form with sqrt(17S^2+4B^2), TOL=1/2: 4 t-pieces, accepted boxes 4486, excluded boxes (inside s_D<0.999999) 82, failed 0, max depth 11, 3.5 s
+(C1) PROVED: loss/(4096 P_t) <= 0.49794 (box (-0.296875, -0.28125, 0.59375, 0.6015625)), Phat=(W/R^2)P_t >= 3.160e-5, W=ja/(j+a)
+
+exit status: 0
+end: Sun Dec 27 20:16:51 UTC 2026
+
+---- second_code/out/stab_C1_p64.txt
+start: Sun Dec 27 20:16:44 UTC 2026
+command: env SC_PREC=64 python3 exterior.py 4 8 1 2 literal
+
+(C1) literal form with sqrt(17S^2+4B^2), TOL=1/2: 4 t-pieces, accepted boxes 4486, excluded boxes (inside s_D<0.999999) 82, failed 0, max depth 11, 2.7 s
+(C1) PROVED: loss/(4096 P_t) <= 0.49794 (box (-0.296875, -0.28125, 0.59375, 0.6015625)), Phat=(W/R^2)P_t >= 3.160e-5, W=ja/(j+a)
+
+exit status: 0
+end: Sun Dec 27 20:16:47 UTC 2026
+
+---- second_code/out/stab_C1_shift.txt
+start: Sun Dec 27 20:16:51 UTC 2026
+command: python3 exterior.py 4 8 1 2 literal shift
+
+(C1) literal form with sqrt(17S^2+4B^2), TOL=1/2: 4 t-pieces, accepted boxes 1667, excluded boxes (inside s_D<0.999999) 66, failed 0, max depth 10, 1.1 s
+(C1) PROVED: loss/(4096 P_t) <= 0.49837 (box (-0.3125, -0.296875, 0.59375, 0.609375)), Phat=(W/R^2)P_t >= 3.164e-5, W=ja/(j+a)
+
+exit status: 0
+end: Sun Dec 27 20:16:52 UTC 2026
+
+---- second_code/out/stab_C2_C3_p160.txt
+start: Sun Dec 27 20:16:20 UTC 2026
+command: env SC_PREC=160 python3 c2c3.py 24 24 8
+
+(C2),(C3): start grid 24x24, failed: 0
+  boxes 576, max depth 0, time 2.9 s
+  (C2) PROVED: H1 in (0.829147,1.174274)  H2 in (0.968324,1.003950)  N(P-V_alpha) > 0.37076   for all t in I (uses d_t P<0 on D x I, see dtp_sign.py)
+  (C3) PROVED: Xi_N-gamma S0 >= -0.3282 (tensors), -0.3278 (tensors, Z0=0); Xi_N >= -0.0566 (covectors), -0.0566 (covectors, Z0=0)
+
+exit status: 0
+end: Sun Dec 27 20:16:23 UTC 2026
+
+---- second_code/out/stab_C2_C3_p64.txt
+start: Sun Dec 27 20:16:17 UTC 2026
+command: env SC_PREC=64 python3 c2c3.py 24 24 8
+
+(C2),(C3): start grid 24x24, failed: 0
+  boxes 576, max depth 0, time 2.4 s
+  (C2) PROVED: H1 in (0.829147,1.174274)  H2 in (0.968324,1.003950)  N(P-V_alpha) > 0.37076   for all t in I (uses d_t P<0 on D x I, see dtp_sign.py)
+  (C3) PROVED: Xi_N-gamma S0 >= -0.3282 (tensors), -0.3278 (tensors, Z0=0); Xi_N >= -0.0566 (covectors), -0.0566 (covectors, Z0=0)
+
+exit status: 0
+end: Sun Dec 27 20:16:20 UTC 2026
+
+---- second_code/out/stab_C5_p64.txt
+start: Sun Dec 27 20:16:23 UTC 2026
+command: env SC_PREC=64 python3 c5.py 24 8
+
+(C5): start grid 24x24 without the inner half (432 boxes), failed: 0
+  boxes 4164, max depth 5, time 20.2 s
+  (C5) PROVED: 0.702 < J_1 < 1.46 ; 0.0456 < J_2 < 8.9 ; ||C_1|| < 2.33, ||C_2|| < 4.83 (both ranks) ; K_0 < 0.42139 ; e < 0.96419
+
+exit status: 0
+end: Sun Dec 27 20:16:44 UTC 2026
+
+---- second_code/out/test_boxes.txt
+start: Sun Dec 27 20:12:24 UTC 2026
+command: python3 test_boxes.py
+
+boxes 1127, points 6762, violations 0
+largest quotient  true/bound: lhs 0.8794, P 0.9975, r 0.8795, K0^2 0.8501, Riem 0.7500;  largest true ratio loss/(N P) 0.34596
+
+exit status: 0
+end: Sun Dec 27 20:12:42 UTC 2026
+
+---- second_code/out/test_ext.txt
+start: Sun Dec 27 20:12:23 UTC 2026
+command: python3 test_ext.py
+
+scaled S, B of (5.5) against the definition from the raw metric: relative deviation <= 1.1e-52
+(-0.094288,0.558577)  hor: 1.5e-53 3.8e-54 6.2e-52 2.8e-47  inf: 1.5e-53 3.8e-54 6.2e-52 2.8e-47  values P=[0.008949 +/- 3.75e-7] r=[0.1792 +/- 1.33e-5] K0^2=[0.08490 +/- 1.63e-6] |Riem|=[0.8306 +/- 3.96e-5] ratio=[0.0392 +/- 4.93e-5]
+(0.839937,0.466337)  hor: 2.0e-56 6.3e-56 2.0e-53 1.8e-50  inf: 2.0e-56 6.3e-56 2.0e-53 1.8e-50  values P=[0.5858 +/- 3.09e-5] r=[0.6267 +/- 4.38e-5] K0^2=[0.005365 +/- 1.72e-7] |Riem|=[0.4305 +/- 4.07e-5] ratio=[0.00209 +/- 3.58e-7]
+(0.015526,0.585637)  hor: 8.9e-54 5.3e-54 8.0e-52 8.5e-47  inf: 8.9e-54 5.3e-54 8.0e-52 8.5e-47  values P=[0.01970 +/- 1.75e-6] r=[0.1844 +/- 8.50e-6] K0^2=[0.08136 +/- 2.12e-6] |Riem|=[0.8579 +/- 3.38e-6] ratio=[0.0183 +/- 4.13e-6]
+(-0.624373,0.511670)  hor: 1.6e-54 1.6e-54 2.5e-52 5.8e-48  inf: 1.6e-54 1.6e-54 2.5e-52 5.8e-48  values P=[0.04351 +/- 3.70e-6] r=[0.1698 +/- 3.96e-5] K0^2=[0.08776 +/- 3.32e-6] |Riem|=[0.7952 +/- 1.24e-5] ratio=[0.00763 +/- 1.84e-6]
+(0.257168,0.787117)  hor: 5.2e-53 2.2e-52 2.9e-50 1.8e-42  inf: 5.2e-53 2.2e-52 2.9e-50 1.8e-42  values P=[0.1060 +/- 4.13e-5] r=[0.2415 +/- 2.10e-5] K0^2=[0.1014 +/- 3.46e-5] |Riem|=[1.273 +/- 1.94e-4] ratio=[0.00445 +/- 1.93e-6]
+(0.300000,0.999999)  hor: 2.6e-41 9.5e-40 8.4e-38 1.8e-06  inf: 2.6e-41 9.5e-40 8.4e-38 1.8e-06  values P=[0.4133 +/- 5.78e-6] r=[0.2430 +/- 3.16e-5] K0^2=[0.1514 +/- 4.44e-5] |Riem|=[2.032 +/- 4.26e-4] ratio=[0.00115 +/- 1.29e-7]
+(-0.999990,0.500000)  hor: 1.5e-56 3.0e-56 2.5e-53 9.0e-51  inf: 1.5e-56 3.0e-56 2.5e-53 9.0e-51  values P=[3.022e+3 +/- 0.105] r=[3.022e+3 +/- 0.0778] K0^2=[0.02982 +/- 9.48e-8] |Riem|=[0.5831 +/- 4.71e-5] ratio=[0.00195 +/- 3.15e-6]
+(0.999999,0.000001)  hor: 1.5e-55 5.3e-55 1.4e-47 7.2e-49  inf: 1.5e-55 5.3e-55 1.4e-47 7.2e-49  values P=[6.326e+4 +/- 3.95] r=[4.339e+4 +/- 2.85] K0^2=[2.314e-14 +/- 9.61e-19] |Riem|=[0.09487 +/- 1.82e-6] ratio=[0.00134 +/- 3.49e-7]
+(-0.999990,0.000020)  hor: 2.3e-56 1.4e-55 2.5e-53 4.0e-51  inf: 2.3e-56 1.4e-55 2.1e-54 4.0e-51  values P=[2.214e-5 +/- 4.96e-9] r=[1.362e-5 +/- 2.26e-9] K0^2=[4.223e-17 +/- 2.56e-21] |Riem|=[3.529e-9 +/- 2.00e-13] ratio=[0.00120 +/- 1.05e-6]
+(0.999990,0.999990)  hor: 9.4e-49 5.5e-48 6.6e-40 5.0e-24  inf: 9.4e-49 5.5e-48 6.6e-40 5.0e-24  values P=[1.896e+4 +/- 4.60] r=[1.896e+4 +/- 4.72] K0^2=[1.459e-5 +/- 1.23e-9] |Riem|=[1.056 +/- 2.48e-4] ratio=[0.00195 +/- 3.12e-6]
+(-0.999999,0.999999)  hor: 3.6e-47 2.2e-46 1.9e-38 6.5e-19  inf: 3.6e-47 2.2e-46 1.9e-38 6.5e-19  values P=[6.522e+4 +/- 4.23] r=[6.522e+4 +/- 4.34] K0^2=[0.0003349 +/- 4.88e-8] |Riem|=[1.090 +/- 3.56e-4] ratio=[0.00195 +/- 3.13e-6]
+(0.200000,0.000000)  hor: 9.8e-55 7.1e-54 8.3e-52 8.6e-48  inf: 9.8e-55 7.1e-54 8.3e-52 8.6e-48  values P=[1.274e+5 +/- 26.8] r=[6.371e+4 +/- 3.38] K0^2=[0.0001963 +/- 1.88e-8] |Riem|=[0.05749 +/- 3.80e-6] ratio=[0.000977 +/- 4.38e-7]
+
+exit status: 0
+end: Sun Dec 27 20:12:23 UTC 2026
+
+---- second_code/out/test_interior.txt
+start: Sun Dec 27 20:12:42 UTC 2026
+command: python3 test_interior.py
+
+(a) enclosure test: 1116800 comparisons, 0 failures; largest gap of the affine lower bound of N(P-V_alpha): 2.46e-02
+(b) 4000 points, t in I: H1 in (0.829198,1.174167) H2 in (0.968358,1.003908) min N(P-V_a)=0.371812; min Xi_N-gamma S0: -0.325790, -0.325724 (Z0=0); covectors -0.055027, -0.055049 (Z0=0)
+    overlap 2377 points: J1 in (0.703281,1.457987), J2 in (0.045714,8.864039), |C1|<=1.88964, |C2|<=3.61483 (tensors), 0.57324, 1.57252 (covectors)
+(c) side -1: ||phi_N e||_{L^2(R^2)} by 24x24 Gauss-Hermite quadrature (no proof): 0.0004254
+(c) side 1: ||phi_N e||_{L^2(R^2)} by 24x24 Gauss-Hermite quadrature (no proof): 0.0004139
+
+exit status: 0
+end: Sun Dec 27 20:12:58 UTC 2026
+
+---- second_code/out/test_metric.txt
+start: Sun Dec 27 20:12:21 UTC 2026
+command: python3 test_metric.py
+
+x=-0.6581 j=0.7779 t=0.945851  max|Ric| <= 8.67e-50   max|Riem| = 1.226e+03   det+rho^2: [+/- 6.88e-55]
+x=0.4748 j=0.3041 t=0.641850  max|Ric| <= 9.87e-55   max|Riem| = 5.141e+01   det+rho^2: [+/- 1.91e-56]
+x=-0.0909 j=0.6213 t=0.844219  max|Ric| <= 1.01e-51   max|Riem| = 2.783e+02   det+rho^2: [+/- 2.73e-55]
+x=-0.7311 j=0.1227 t=0.876678  max|Ric| <= 9.77e-52   max|Riem| = 1.245e+03   det+rho^2: [+/- 4.73e-54]
+
+exit status: 0
+end: Sun Dec 27 20:12:22 UTC 2026
+
+---- second_code/out/test_operator.txt
+start: Sun Dec 27 20:12:22 UTC 2026
+command: python3 test_operator.py
+
+ell=4096 z=(0.044,0.145): W_2: |dev|<=3.8e-15 (size 9.3e+03, asym 7.3e-15);  W_1: |dev|<=2.2e-15 (size 5.4e+03);  |v|_+^2 mu: dev [+/- 9.72e-20] of [14.333 +/- 1.33e-4];  n.n=[-1.0000 +/- 3e-10], n_flat(e1),(e2)=[+/- 5.50e-23] [+/- 7.08e-23]
+ell=8192 z=(0.047,-0.275): W_2: |dev|<=7.1e-15 (size 6.3e+04, asym 1.4e-14);  W_1: |dev|<=4.7e-15 (size 3.9e+04);  |v|_+^2 mu: dev [+/- 4.87e-20] of [14.617 +/- 3.95e-4];  n.n=[-1.0000 +/- 3e-10], n_flat(e1),(e2)=[+/- 5.63e-23] [+/- 6.61e-23]
+ell=3 z=(-0.064,0.178): W_2: |dev|<=1.1e-19 (size 5.6e+00, asym 2.5e-20);  W_1: |dev|<=4.3e-21 (size 2.6e+00);  |v|_+^2 mu: dev [+/- 1.38e-19] of [15.043 +/- 3.11e-4];  n.n=[-1.0000 +/- 1e-9], n_flat(e1),(e2)=[+/- 6.88e-23] [+/- 8.65e-23]
+gauge identity W_2 L_xi g = L_{W_1 xi} g: |dev| <= 5.8e-20, size 1.6e+01
+
+exit status: 0
+end: Sun Dec 27 20:12:22 UTC 2026
+
+---- second_code/out/test_ops.txt
+start: Sun Dec 27 20:12:22 UTC 2026
+command: python3 test_ops.py
+
+z=(-0.094,0.027) Riem 1.4e-21  X 2.7e-22  Y 2.4e-22  V 3.1e-22   P 1.3e-22 ; N*P=2.449758 mu=0.997007
+z=(-0.047,0.062) Riem 1.4e-21  X 3.0e-22  Y 2.6e-22  V 3.2e-22   P 1.3e-22 ; N*P=1.008129 mu=0.976703
+z=(0.045,-0.261) Riem 1.2e-21  X 1.6e-22  Y 1.9e-22  V 2.2e-22   P 8.5e-23 ; N*P=2.564255 mu=1.115523
+
+exit status: 0
+end: Sun Dec 27 20:12:22 UTC 2026
+
+---- second_code/out/test_residual.txt
+start: Sun Dec 27 20:12:22 UTC 2026
+command: python3 test_residual.py
+
+side -1: max |e_code - e_brute| <= 1.6e-18, |e| = 3.263e-04, imaginary part <= 0.0e+00
+side 1: max |e_code - e_brute| <= 2.0e-18, |e| = 1.043e-03, imaginary part <= 0.0e+00
+
+exit status: 0
+end: Sun Dec 27 20:12:23 UTC 2026
+
+---- second_code/out/test_tderiv.txt
+start: Sun Dec 27 20:12:23 UTC 2026
+command: python3 test_tderiv.py
+
+on D: d_t of the base functions and of their z-derivatives: relative deviation <= 9.4e-40 ; d_t P: 5.0e-40   (540 comparisons)
+exterior: d_t of the polynomial coefficients: relative deviation <= 1.5e-40 ; d_t Psi: 6.0e-40 (largest |d_t Psi| 0.132)
+exterior: Psi against P_t j(1-x^2)/R^2 (brute force): relative deviation <= 1.5e-91
+
+exit status: 0
+end: Sun Dec 27 20:12:24 UTC 2026
+
+---- second_code/out/test_text_formulas.txt
+start: Sun Dec 27 20:12:23 UTC 2026
+command: python3 test_text_formulas.py
+
+(5.2) with signs: K 3.6e-49, k(n) 2.8e-54, P_t 7.4e-54, g(nabla_k# m_A,d_i) 4.6e-52
+(5.4): largest quotients left/right 0.6935 0.7895 0.7607 (<=1)
+sqrt(-det g) R^4/H at 8 points: relative spread 1.6e-55
+(5.7) off-diagonal blocks: 4.0e-46
+at the point (x',j',t') of 5.8: P=[-1.40152e-28 +/- 2.48e-34] P_x=[1.57564e-28 +/- 6.83e-35] P_j=[-7.18647e-28 +/- 3.87e-35] P_xx/2=[0.299675 +/- 3.65e-7] P_xj=[4.26543e-28 +/- 7.25e-35] P_jj/2=[0.436284 +/- 2.45e-7] P_t=[-0.693427 +/- 2.02e-7]
+   in z-units: P = [0.054216714 +/- 3.10e-10] z1^2 + [2.295e-29 +/- 2.58e-33] z1 z2 + [0.0069827125 +/- 1.26e-11] z2^2;  w_1^2=0.05421671, w_2^2=0.00698271
+
+exit status: 0
+end: Sun Dec 27 20:12:23 UTC 2026
+
+== result: run_all.py exit status 0, second_code/run_all.sh exit status 0
+ALL CHECKS ENDED AS EXPECTED
