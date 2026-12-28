@@ -1,0 +1,44 @@
+{
+  "problem": "PC-8734",
+  "problem_title": "Role of random couplings in replica-wormhole calculations of Hawking entropy",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-8734",
+  "run": "round-2 autonomous run on PC-8734 (the radiation entropy of one black hole in one fixed-coupling theory)",
+  "model": "Claude Opus 5.6",
+  "harness": "Claude Code 2.1.358",
+  "effort": "max",
+  "mode": "autonomous, single agent with its own subagents of the same model, no human input during the run, in a container",
+  "budget_h": 24,
+  "start_utc": "2026-12-26T20:54:06Z",
+  "end_utc": "2026-12-27T20:49:25Z",
+  "end_note": "the agent ended its work with a final message at 20:49:24Z, a few minutes before the deadline",
+  "wall_clock_h": 23.9,
+  "resumes": 1,
+  "resume_note": "the session was resumed at 05:59:55Z (seq 2168), after an API call failed at 05:48:52Z (seq 2167; an infrastructure error)",
+  "api_cost_usd": 458,
+  "api_cost_note": "Claude Code's own total for the run",
+  "subagents": {
+    "started": 22,
+    "role": "fresh-context reviewers, auditors and referees of the same model, briefed by the run; not independent of it",
+    "events_in_trace": false
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "b200cd00bd3959cb3d1ea8661a610404f18c5aca81e473ca7d618b1b22598250",
+    "bytes_gz": 1918491,
+    "sha256_uncompressed": "e75ba79de2b519583fe0e55cb12ed3ebe277c7f83313f4786b6f98fa99bac7de",
+    "bytes_uncompressed": 6140707,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": false,
+    "events": 5682,
+    "t_first_utc": "2026-12-26T20:54:08Z",
+    "t_last_utc": "2026-12-27T20:49:24Z",
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

@@ -1,0 +1,406 @@
+== environment
+Python 3.12.16 | numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0
+mode quick, JOBS=6
+
+== stage 1
+$ python3 check_theorem2_slit.py                                   
+K_n = [0.7261 0.5762 0.513 ]
+beta = 20, t_w = 0, eps = 1: largest S_1 11.2; S_n - value: for t <= L/2 - t_w -0.18 to -0.08, -0.13 to -0.06, -0.11 to -0.04; later +0.01 to +0.03, -0.02 to -0.00, -0.01 to +0.01; 4 s t_w (1+1/n)/2 = 0.00, 0.00, 0.00
+beta = 20, t_w = 0, eps = 2: largest S_1 11.0; S_n - value: for t <= L/2 - t_w -0.19 to -0.09, -0.15 to -0.07, -0.12 to -0.05; later -0.00 to +0.01, -0.03 to -0.01, -0.02 to +0.01; 4 s t_w (1+1/n)/2 = 0.00, 0.00, 0.00
+beta = 20, t_w = 10, eps = 1: largest S_1 10.8; S_n - value: for t <= L/2 - t_w -0.05 to +0.05, -0.04 to +0.04, -0.03 to +0.05; later -0.91 to -0.72, -0.70 to -0.53, -0.63 to -0.43; 4 s t_w (1+1/n)/2 = 1.05, 0.79, 0.70
+beta = 20, t_w = 10, eps = 2: largest S_1 10.5; S_n - value: for t <= L/2 - t_w -0.07 to +0.03, -0.06 to +0.02, -0.04 to +0.03; later -0.93 to -0.75, -0.72 to -0.55, -0.64 to -0.43; 4 s t_w (1+1/n)/2 = 1.05, 0.79, 0.70
+beta = 40, t_w = 0, eps = 1: largest S_1 7.3; S_n - value: for t <= L/2 - t_w -0.18 to -0.06, -0.13 to -0.05, -0.11 to -0.04; later -0.06 to -0.04, -0.05 to -0.03, -0.04 to -0.00; 4 s t_w (1+1/n)/2 = 0.00, 0.00, 0.00
+beta = 40, t_w = 0, eps = 2: largest S_1 7.0; S_n - value: for t <= L/2 - t_w -0.20 to -0.08, -0.15 to -0.07, -0.13 to -0.06; later -0.09 to -0.07, -0.07 to -0.04, -0.05 to -0.01; 4 s t_w (1+1/n)/2 = 0.00, 0.00, 0.00
+beta = 40, t_w = 20, eps = 1: largest S_1 6.7; S_n - value: for t <= L/2 - t_w +0.05 to +0.05, +0.02 to +0.04, +0.01 to +0.05; later -0.98 to -0.05, -0.74 to -0.03, -0.65 to -0.00; 4 s t_w (1+1/n)/2 = 1.05, 0.79, 0.70
+beta = 40, t_w = 20, eps = 2: largest S_1 6.4; S_n - value: for t <= L/2 - t_w +0.03 to +0.03, +0.01 to +0.02, +0.01 to +0.02; later -1.01 to -0.08, -0.76 to -0.05, -0.67 to -0.01; 4 s t_w (1+1/n)/2 = 1.05, 0.79, 0.70
+32 s
+(33 s)
+
+$ python3 check_fold.py inequality                                 
+L = 24, beta = 8, y = 8: smallest log C 0.5770, with Z(2y)^(1/2) 0.6571
+L = 48, beta = 8, y = 8: smallest log C 0.5772, with Z(2y)^(1/2) 0.6572
+L = 48, beta = 8, y = 16: smallest log C 0.5761, with Z(2y)^(1/2) 0.6552
+L = 128, beta = 8, y = 8: smallest log C 0.5772, with Z(2y)^(1/2) 0.6572
+L = 128, beta = 16, y = 16: smallest log C 0.7138, with Z(2y)^(1/2) 0.8711
+L = 256, beta = 32, y = 32: smallest log C 0.8180, with Z(2y)^(1/2) 1.0526
+L = 400, beta = 64, y = 64: smallest log C 0.9187, with Z(2y)^(1/2) 1.2278
+L = 128, beta = 16, y = 8: smallest log C 0.7418, with Z(2y)^(1/2) 0.9122
+L = 256, beta = 32, y = 16: smallest log C 0.8480, with Z(2y)^(1/2) 1.0933
+L = 400, beta = 64, y = 32: smallest log C 0.9507, with Z(2y)^(1/2) 1.2683
+L = 24, beta = 8, y = 8: largest eigenvalue of pi^(-1/2) rho pi^(-1/2), log: 0.5770
+constant of Step 6: n = 2: log C' -2.830987, formula -2.830987; n = 3: log C' -3.904956, formula -3.904956
+growth of the bound when beta is doubled: 0.2140, 0.1815, 0.1751 (expected (log 2)/4 = 0.1733)
+(18 s)
+
+$ python3 check_fold.py bounds 400 20 10 && python3 check_fold.py bounds 800 20 10   
+bounds, L = 400, beta = 20, t_w = 10: S_0/2 = 10.5; cut of 12 sites opposite to the link: log C = 0.952, used for t <= 179; cut of 8 sites at the link: log C = 1.008 (exact norm 0.805); largest S_n(A) for n = 1, 2, 3: 10.65, 7.99, 7.10; largest S_n(R): 13.30, 10.01, 8.90; the lower bounds for n = 2, 3 are below S_n(A) by at most 1.90, 1.43 (Step 3), 11.58, 11.95 (Step 6), 1.59, 1.17 (cut at the link), the upper bounds above it by at most 0.66, 0.62; largest violation -1.8e-04; S_n(R) minus formula with the loss 4 s t_w: constants 1.65, 1.28, 1.14, largest deviation 0.070, 0.044, 0.038; 6 s
+bounds, L = 800, beta = 20, t_w = 10: S_0/2 = 20.9; cut of 12 sites opposite to the link: log C = 0.952, used for t <= 379; cut of 8 sites at the link: log C = 1.008 (exact norm 0.805); largest S_n(A) for n = 1, 2, 3: 21.22, 15.89, 14.12; largest S_n(R): 24.09, 18.08, 16.08; the lower bounds for n = 2, 3 are below S_n(A) by at most 1.90, 1.43 (Step 3), 11.61, 11.94 (Step 6), 1.39, 1.02 (cut at the link), the upper bounds above it by at most 0.65, 0.61; largest violation -1.8e-04; S_n(R) minus formula with the loss 4 s t_w: constants 1.72, 1.32, 1.18, largest deviation 0.117, 0.052, 0.041; 41 s
+(49 s)
+
+$ python3 check_fold.py late 400 10 && python3 check_fold.py old 400 10              
+late, L = 400, beta = 10, t = 200: t_w/beta = 0, 0.5, 1, 2, 3, 4, 5, 6; S_2(A) 16.18, 15.88, 15.16, 13.64, 12.09, 10.53, 8.97, 7.41 and its lower bound 10.81, 6.74, 3.88, -0.60, -4.99, -9.35, -13.70, -18.03; S_3(A) 14.39, 14.10, 13.45, 12.09, 10.71, 9.33, 7.94, 6.55 and its lower bound 8.99, 4.88, 1.99, -2.45, -6.79, -11.09, -15.37, -19.63; growth of the bound with t_w in units of s, last steps: -8.330, -8.296, -8.275 (predicted -7.833); -8.218, -8.172, -8.141 (predicted -7.500); 1 s
+old, L = 400, beta = 10, t = 240: log F + (n-1) S_n(tau) for t_w = beta, 2 beta, ...: n = 2: 0.0558, 0.2232, 0.3952, 0.5684; n = 3: 0.1076, 0.3786, 0.6553, 0.9328; growth per time 0.01732, 0.02775 (predicted 0.01745, 0.02793); S_n(tau) - S_n(G): 1.25, 2.78, 4.34, 5.90; 1.13, 2.50, 3.88, 5.26; 0 s
+(3 s)
+
+$ python3 check_fold_xxz.py 0.5                                    
+Delta = 0.5, tau = 0.5 (beta about 2.6 sites), N = 8, y = 2: smallest log C 0.4095, bound of the proof 0.4511, weight left out 0e+00
+Delta = 0.5, tau = 0.5 (beta about 2.6 sites), N = 10, y = 2: smallest log C 0.4134, bound of the proof 0.4547, weight left out 6e-16
+Delta = 0.5, tau = 0.5 (beta about 2.6 sites), N = 12, y = 2: smallest log C 0.4141, bound of the proof 0.4554, weight left out 2e-15
+Delta = 0.5, tau = 0.5 (beta about 2.6 sites), N = 10, y = 4: smallest log C 0.3833, bound of the proof 0.4040, weight left out -2e-16
+Delta = 0.5, tau = 0.5 (beta about 2.6 sites), N = 12, y = 4: smallest log C 0.3841, bound of the proof 0.4048, weight left out 1e-15
+Delta = 0.5, tau = 1 (beta about 5.2 sites), N = 8, y = 2: smallest log C 0.6004, bound of the proof 0.6984, weight left out 4e-16
+Delta = 0.5, tau = 1 (beta about 5.2 sites), N = 10, y = 2: smallest log C 0.6297, bound of the proof 0.7228, weight left out 7e-16
+Delta = 0.5, tau = 1 (beta about 5.2 sites), N = 12, y = 2: smallest log C 0.6384, bound of the proof 0.7314, weight left out 4e-16
+Delta = 0.5, tau = 1 (beta about 5.2 sites), N = 10, y = 4: smallest log C 0.5330, bound of the proof 0.5898, weight left out 2e-16
+Delta = 0.5, tau = 1 (beta about 5.2 sites), N = 12, y = 4: smallest log C 0.5417, bound of the proof 0.5983, weight left out 8e-16
+Delta = 0.5, tau = 2 (beta about 10.4 sites), N = 8, y = 2: smallest log C 0.7377, bound of the proof 0.9259, weight left out -4e-16
+Delta = 0.5, tau = 2 (beta about 10.4 sites), N = 10, y = 2: smallest log C 0.8652, bound of the proof 1.0125, weight left out 2e-16
+Delta = 0.5, tau = 2 (beta about 10.4 sites), N = 12, y = 2: smallest log C 0.9165, bound of the proof 1.0598, weight left out 2e-15
+Delta = 0.5, tau = 2 (beta about 10.4 sites), N = 10, y = 4: smallest log C 0.6249, bound of the proof 0.7527, weight left out -7e-16
+Delta = 0.5, tau = 2 (beta about 10.4 sites), N = 12, y = 4: smallest log C 0.6724, bound of the proof 0.7983, weight left out 1e-16
+Delta = 0.5: bound minus smallest log C between 0.0207 and 0.1882; 67 s
+(68 s)
+
+$ python3 check_fold_xxz.py 1
+Delta = 1, tau = 0.5 (beta about 3.1 sites), N = 8, y = 2: smallest log C 0.4576, bound of the proof 0.5086, weight left out -7e-16
+Delta = 1, tau = 0.5 (beta about 3.1 sites), N = 10, y = 2: smallest log C 0.4635, bound of the proof 0.5138, weight left out 4e-16
+Delta = 1, tau = 0.5 (beta about 3.1 sites), N = 12, y = 2: smallest log C 0.4646, bound of the proof 0.5150, weight left out 6e-16
+Delta = 1, tau = 0.5 (beta about 3.1 sites), N = 10, y = 4: smallest log C 0.4238, bound of the proof 0.4487, weight left out -4e-16
+Delta = 1, tau = 0.5 (beta about 3.1 sites), N = 12, y = 4: smallest log C 0.4250, bound of the proof 0.4498, weight left out -4e-16
+Delta = 1, tau = 1 (beta about 6.3 sites), N = 8, y = 2: smallest log C 0.6481, bound of the proof 0.7622, weight left out 3e-16
+Delta = 1, tau = 1 (beta about 6.3 sites), N = 10, y = 2: smallest log C 0.6911, bound of the proof 0.7955, weight left out -2e-16
+Delta = 1, tau = 1 (beta about 6.3 sites), N = 12, y = 2: smallest log C 0.7041, bound of the proof 0.8080, weight left out 8e-16
+Delta = 1, tau = 1 (beta about 6.3 sites), N = 10, y = 4: smallest log C 0.5672, bound of the proof 0.6329, weight left out 2e-16
+Delta = 1, tau = 1 (beta about 6.3 sites), N = 12, y = 4: smallest log C 0.5797, bound of the proof 0.6452, weight left out -7e-16
+Delta = 1, tau = 2 (beta about 12.6 sites), N = 8, y = 2: smallest log C 0.7601, bound of the proof 0.9822, weight left out 1e-16
+Delta = 1, tau = 2 (beta about 12.6 sites), N = 10, y = 2: smallest log C 0.9264, bound of the proof 1.0877, weight left out 6e-16
+Delta = 1, tau = 2 (beta about 12.6 sites), N = 12, y = 2: smallest log C 0.9950, bound of the proof 1.1484, weight left out 9e-16
+Delta = 1, tau = 2 (beta about 12.6 sites), N = 10, y = 4: smallest log C 0.6406, bound of the proof 0.7821, weight left out 0e+00
+Delta = 1, tau = 2 (beta about 12.6 sites), N = 12, y = 4: smallest log C 0.7015, bound of the proof 0.8394, weight left out 0e+00
+Delta = 1: bound minus smallest log C between 0.0249 and 0.2221; 67 s
+(67 s)
+
+$ python3 check_rings.py xxz 20 .5 .5                              
+xxz, N = 20: beta = 5.507 sites, L/beta = 3.63, S_0/2 = 1.90, K_n = 0.7312, 0.5650, 0.5029, energy per site of the ground state -0.376707 (CFT -0.376700); 2 s
+t_w = 0 (loss allowed for n = 1: 0.00): S_n(A) minus replica value, n = 1, 2, 3: N/8 <= t < N/2 - t_w from -0.267, -0.191, -0.162 to -0.173, -0.079, -0.016; t = N/2 -0.305, -0.223, -0.207 (S_1 = 2.284); N/2 < t <= 7N/8 from -0.108, -0.064, -0.064 to -0.024, +0.028, +0.071
+t_w = 1 (loss allowed for n = 1: 0.38): S_n(A) minus replica value, n = 1, 2, 3: N/8 <= t < N/2 - t_w from -0.054, -0.039, -0.052 to -0.042, +0.014, +0.058; t = N/2 -0.225, -0.176, -0.178 (S_1 = 2.363); N/2 < t <= 7N/8 from -0.147, -0.102, -0.113 to -0.064, +0.006, +0.053
+t_w = 2.5 (loss allowed for n = 1: 0.95): S_n(A) minus replica value, n = 1, 2, 3: N/8 <= t < N/2 - t_w from -0.022, -0.021, -0.052 to -0.008, +0.032, +0.073; t = N/2 -0.451, -0.391, -0.367 (S_1 = 2.138); N/2 < t <= 7N/8 from -0.375, -0.309, -0.293 to -0.128, -0.044, +0.012
+t_w = 5 (loss allowed for n = 1: 1.90): S_n(A) minus replica value, n = 1, 2, 3: N/8 <= t < N/2 - t_w from -0.020, -0.022, -0.054 to -0.016, +0.034, +0.075; t = N/2 -0.934, -0.784, -0.698 (S_1 = 1.655); N/2 < t <= 7N/8 from -0.810, -0.651, -0.552 to -0.054, +0.003, +0.049
+norm - 1 = 2e-15; 21 s
+(22 s)
+
+$ python3 check_rings.py potts 12 .242                             
+potts, N = 12: beta = 3.866 sites, L/beta = 3.10, S_0/2 = 1.30, K_n = 0.7630, 0.5683, 0.4771, energy per site of the ground state -2.443568 (CFT -2.443549); 2 s
+t_w = 0 (loss allowed for n = 1: 0.00): S_n(A) minus replica value, n = 1, 2, 3: N/8 <= t < N/2 - t_w from -0.279, -0.357, -0.335 to -0.173, -0.218, -0.234; t = N/2 -0.208, -0.204, -0.206 (S_1 = 1.726); N/2 < t <= 7N/8 from -0.044, -0.023, -0.002 to +0.033, +0.098, +0.113
+t_w = 1 (loss allowed for n = 1: 0.43): S_n(A) minus replica value, n = 1, 2, 3: N/8 <= t < N/2 - t_w from -0.058, -0.090, -0.092 to -0.019, -0.035, -0.037; t = N/2 -0.245, -0.129, -0.055 (S_1 = 1.688); N/2 < t <= 7N/8 from -0.144, -0.025, +0.053 to +0.080, +0.210, +0.256
+t_w = 1.5 (loss allowed for n = 1: 0.65): S_n(A) minus replica value, n = 1, 2, 3: N/8 <= t < N/2 - t_w from -0.034, -0.049, -0.051 to -0.015, +0.001, +0.014; t = N/2 -0.318, -0.158, -0.060 (S_1 = 1.616); N/2 < t <= 7N/8 from -0.187, -0.033, +0.060 to +0.091, +0.235, +0.290
+t_w = 3 (loss allowed for n = 1: 1.30): S_n(A) minus replica value, n = 1, 2, 3: N/8 <= t < N/2 - t_w from -0.002, +0.014, +0.017 to -0.002, +0.014, +0.017; t = N/2 -0.446, -0.171, -0.038 (S_1 = 1.488); N/2 < t <= 7N/8 from -0.255, -0.017, +0.107 to +0.063, +0.193, +0.288
+norm - 1 = -7e-15; 16 s
+(17 s)
+
+$ python3 check_maps.py && python3 check_pulse.py && python3 check_cross_ratio.py   
+1. F(-z) = -z - eps^2/4z, F(z) = -eps^2/4z, F'(z) = eps^2/4z^2 for z >> eps; -(1/2){F,z} = (3/4) eps^2/(z^2+eps^2)^2; F maps hole + slit + bath into the left half-plane: checked
+   circle: F maps the plane of the hole to |F| > eps/2 and that of the bath to |F| < eps/2, joined crosswise along the slit: checked
+2. folded strip: w = cosh(kz) has (12 pi/c)T = (k^2/4)(1 + 3/sinh^2 kz); exact map: Q_B/[sinh(pi t/beta) beta/pi] between 1.000 and 1.022, Q_R/[cosh(pi (t+2t_w)/beta) beta/pi] between 1.000 and 1.022; coefficients in (2.15) and (2.15b): checked
+3. (12 pi/c)T = (k^2/4)(1 - 3 sech^2 kx) for y = sinh(kx), and u = sinh(kx)/(k cosh(kx)^(1/2)) solves u'' = (12 pi/c)T u, u(0) = 0, u'(0) = 1: checked
+4. growth through one joint / [(2/eps) g(D) g(D')] - 1: at most 1.5e-04 for eps = 0.001 beta, 1.5e-10 for eps = 1e-6 beta
+5. exact rectangle: u/[exp(pi (d2-d1)/beta) beta/2pi] between 0.500 and 0.999 for all regions tested
+6. three slits: Q_B and Q_R against (2.19), largest relative difference 1.3e-05 for eps = 0.001 beta, 1.3e-09 for eps = 1e-05 beta; chi -> 1 before and 0 after L/2; chi/(1-chi) = (Q_B/Q_R)^2: checked
+7. one interval: (2.22) holds, chi <= 1/2 for d2 <= W/2, and for d2 > W/2 |-log(1-chi) - (4 pi/beta)(d2-W/2)| <= 0.043
+67444 of 400000 pairs of pulses have u > 0; for them m >= 3.43/(3 K1); the claim m >= 1/(3 K1) holds: True; slit: m = 2.0000 (2.18 gives 2)
+t = 100, T = 50: chi = 0.4996, l_eff = 22.4 = 0.280 beta; phi_1,2,3 = 0.1155, 0.0867, 0.0775; closed form 0.1154, 0.0865, 0.0769; interval l_eff at T = 0: 0.1155, 0.0897, 0.0881
+t = 200, T = 100: chi = 0.5000, l_eff = 22.4 = 0.281 beta; phi_1,2,3 = 0.1159, 0.0868, 0.0772; closed form 0.1155, 0.0866, 0.0770; interval l_eff at T = 0: 0.1156, 0.0898, 0.0883
+t = 400, T = 200: chi = 0.5000, l_eff = 22.4 = 0.281 beta; phi_1,2,3 = 0.1164, 0.0871, 0.0773; closed form 0.1155, 0.0866, 0.0770; interval l_eff at T = 0: 0.1156, 0.0898, 0.0883
+t = 200, T = 110: chi = 0.1721, l_eff = 11.2 = 0.141 beta; phi_1,2,3 = 0.0314, 0.0236, 0.0210; closed form 0.0315, 0.0236, 0.0210; interval l_eff at T = 0: 0.0315, 0.0261, 0.0291
+t = 200, T = 95: chi = 0.6868, l_eff = 30.2 = 0.377 beta; phi_1,2,3 = 0.1942, 0.1455, 0.1294; closed form 0.1935, 0.1451, 0.1290; interval l_eff at T = 0: 0.1936, 0.1481, 0.1383
+t = 200, T = 90: chi = 0.8279, l_eff = 38.9 = 0.486 beta; phi_1,2,3 = 0.2941, 0.2204, 0.1960; closed form 0.2933, 0.2200, 0.1955; interval l_eff at T = 0: 0.2935, 0.2252, 0.2180
+t = 400, T = 150: chi = 0.9996, l_eff = 117.7 = 1.471 beta; phi_1,2,3 = 1.3109, 0.9827, 0.8734; closed form 1.3091, 0.9818, 0.8727; interval l_eff at T = 0: 1.3096, 0.9866, 0.8911
+t = 400, T = 100: chi = 1.0000, l_eff = 217.7 = 2.721 beta; phi_1,2,3 = 2.6198, 1.9644, 1.7462; closed form 2.6180, 1.9635, 1.7453; interval l_eff at T = 0: 2.6190, 1.9686, 1.7643
+largest deviation from the closed form 0.0018 (n = 1, 2, 3), from the interval at T = 0 0.0013 (n = 1); phi_1 up to 2.62
+ring: beta = 20, t = 160, T = 80, L - t - 2T = 20: phi_1 = 0.1498
+ring: beta = 20, t = 160, T = 80, L - t - 2T = 40: phi_1 = 0.1492
+ring: beta = 20, t = 160, T = 80, L - t - 2T = 100: phi_1 = 0.1492
+ring: beta = 20, t = 160, T = 80, L - t - 2T = 400: phi_1 = 0.1492
+S_n(interval) <= sum of the half-line values for l = 4 ... 320, beta = 40; at l = 320 the values are 1.4949, 0.9590, 0.7700 and 1.4949, 0.9590, 0.7700
+3 s
+(18 s)
+
+$ python3 check_mixed_strip.py 200 10 420 && python3 check_mixed_strip.py 400 20 820   
+L = 200, beta = 10: S_0 = 2 L s = 20.944; entropy of the thermal state 21.637, S_2 = 16.045 (3/4 S_0 = 15.708), S_3 = 14.236 (2/3 S_0 = 13.963)
+  t = 0.25 L: S(sigma_R) =   4.005 (s t =   2.618), S(sigma_B) =  20.352 (S_0 - s t =  18.326), sum - S(omega) = 2.720; variances 3.81, 21.58; deviation from the formula, B: +0.640 +0.297 +0.238, R: +0.000 +0.000 +0.000
+  t = 0.50 L: S(sigma_R) =   6.736 (s t =   5.236), S(sigma_B) =  17.850 (S_0 - s t =  15.708), sum - S(omega) = 2.949; variances 6.53, 19.08; deviation from the formula, B: +0.639 +0.300 +0.242, R: -0.003 +0.002 +0.005
+  t = 0.75 L: S(sigma_R) =   9.416 (s t =   7.854), S(sigma_B) =  15.296 (S_0 - s t =  13.090), sum - S(omega) = 3.075; variances 9.20, 16.53; deviation from the formula, B: +0.636 +0.298 +0.242, R: -0.008 +0.000 +0.004
+  t = 1.00 L: S(sigma_R) =  12.074 (s t =  10.472), S(sigma_B) =  12.720 (S_0 - s t =  10.472), sum - S(omega) = 3.157; variances 11.84, 13.96; deviation from the formula, B: +0.630 +0.294 +0.239, R: -0.016 -0.004 +0.001
+  t = 1.25 L: S(sigma_R) =  14.719 (s t =  13.090), S(sigma_B) =  10.131 (S_0 - s t =   7.854), sum - S(omega) = 3.213; variances 14.48, 11.38; deviation from the formula, B: +0.622 +0.288 +0.234, R: -0.026 -0.011 -0.004
+  t = 1.50 L: S(sigma_R) =  17.355 (s t =  15.708), S(sigma_B) =   7.533 (S_0 - s t =   5.236), sum - S(omega) = 3.251; variances 17.11, 8.79; deviation from the formula, B: +0.611 +0.280 +0.228, R: -0.038 -0.019 -0.011
+  t = 1.75 L: S(sigma_R) =  19.984 (s t =  18.326), S(sigma_B) =   4.927 (S_0 - s t =   2.618), sum - S(omega) = 3.274; variances 19.73, 6.19; deviation from the formula, B: +0.598 +0.270 +0.219, R: -0.053 -0.029 -0.020
+  largest deviation 0.640, constants [0.657 0.521 0.465], 1 s
+L = 400, beta = 20: S_0 = 2 L s = 20.944; entropy of the thermal state 21.122, S_2 = 15.805 (3/4 S_0 = 15.708), S_3 = 14.043 (2/3 S_0 = 13.963)
+  t = 0.25 L: S(sigma_R) =   4.227 (s t =   2.618), S(sigma_B) =  20.086 (S_0 - s t =  18.326), sum - S(omega) = 3.191; variances 4.04, 20.16; deviation from the formula, B: +0.151 +0.078 +0.063, R: +0.000 +0.000 +0.000
+  t = 0.50 L: S(sigma_R) =   6.958 (s t =   5.236), S(sigma_B) =  17.581 (S_0 - s t =  15.708), sum - S(omega) = 3.418; variances 6.77, 17.66; deviation from the formula, B: +0.149 +0.078 +0.066, R: -0.002 +0.000 +0.003
+  t = 0.75 L: S(sigma_R) =   9.638 (s t =   7.854), S(sigma_B) =  15.026 (S_0 - s t =  13.090), sum - S(omega) = 3.543; variances 9.45, 15.10; deviation from the formula, B: +0.144 +0.075 +0.064, R: -0.008 -0.002 +0.001
+  t = 1.00 L: S(sigma_R) =  12.297 (s t =  10.472), S(sigma_B) =  12.448 (S_0 - s t =  10.472), sum - S(omega) = 3.623; variances 12.11, 12.52; deviation from the formula, B: +0.136 +0.070 +0.060, R: -0.015 -0.007 -0.003
+  t = 1.25 L: S(sigma_R) =  14.942 (s t =  13.090), S(sigma_B) =   9.858 (S_0 - s t =   7.854), sum - S(omega) = 3.678; variances 14.75, 9.93; deviation from the formula, B: +0.127 +0.063 +0.055, R: -0.025 -0.015 -0.009
+  t = 1.50 L: S(sigma_R) =  17.578 (s t =  15.708), S(sigma_B) =   7.258 (S_0 - s t =   5.236), sum - S(omega) = 3.715; variances 17.39, 7.33; deviation from the formula, B: +0.114 +0.054 +0.046, R: -0.037 -0.024 -0.017
+  t = 1.75 L: S(sigma_R) =  20.207 (s t =  18.326), S(sigma_B) =   4.651 (S_0 - s t =   2.618), sum - S(omega) = 3.736; variances 20.02, 4.72; deviation from the formula, B: +0.100 +0.043 +0.036, R: -0.052 -0.035 -0.027
+  largest deviation 0.151, constants [0.648 0.516 0.463], 5 s
+(6 s)
+
+$ python3 check_explicit_states.py ring 400 20 1 && python3 check_explicit_states.py reversed 400 20 1 && python3 check_explicit_states.py halves 400 20 1   
+ring, t_w = 0 L: S(R) at the Page time 14.00; S_n minus formula, largest deviation from a constant for n = 1, 2, 3: 0.12, 0.09, 0.08 (S_n up to 14.0, 10.6, 9.4)
+ring, t_w = 0.1 L: S(R) at the Page time 10.17
+ring, opened for L/4, closed for x L, opened for L/4: S(R) = 14.00 (x = 0), 16.94 (x = 0.25), 7.37 (x = 0.5)
+ring, L = 400, beta = 20: S_0/2 = 10.5; 6 s
+reversed, w = L/4: S_n at t = 2w: 4.02, 3.02, 2.67; at the Page time: 4.02, 3.02, 2.67; largest: 9.7, 7.3, 6.5; t < 2w: constants 1.79, 1.40, 1.25, largest deviation 0.01, 0.03, 0.04; t > 2w: constants 2.42, 1.83, 1.62, largest deviation 0.09, 0.04, 0.05
+reversed, w = L/8: S_n at t = 2w: 3.75, 2.81, 2.47; at the Page time: 9.65, 7.25, 6.44; largest: 12.2, 9.2, 8.2; t < 2w: constants 1.79, 1.41, 1.26, largest deviation 0.02, 0.04, 0.05; t > 2w: constants 2.41, 1.80, 1.59, largest deviation 0.06, 0.10, 0.12
+reversed, L = 400, beta = 20: S_0/2 = 10.5; 7 s
+halves, product 1: S(R) at the Page time 4.17
+halves, product 2: S(R) at the Page time 4.15
+halves, product 3: S(R) at the Page time 4.14
+halves, entangled: S(R) at the Page time 14.20; S_n minus formula, largest deviation from a constant for n = 1, 2, 3: 0.80, 0.51, 0.42 (S_n up to 14.2, 10.7, 9.5)
+halves, half: S(R) at the Page time 9.20
+halves, ground: S(R) at the Page time 4.13
+halves, L = 400, beta = 20: S_0/2 = 10.5; 12 s
+(26 s)
+
+$ python3 check_slits.py two 400 40 4                              
+  t = 0.05 L   S_n   2.511   1.855   1.584   minus the formula -0.006 -0.066 -0.131
+  t = 0.10 L   S_n   3.262   2.459   2.150   minus the formula -0.010 -0.028 -0.068
+  t = 0.20 L   S_n   4.535   3.431   3.042   minus the formula -0.013 -0.012 -0.026
+  t = 0.30 L   S_n   5.711   4.316   3.838   minus the formula -0.014 -0.011 -0.014
+  t = 0.40 L   S_n   6.846   5.168   4.599   minus the formula -0.014 -0.010 -0.011
+  t = 0.45 L   S_n   7.404   5.586   4.972   minus the formula -0.015 -0.010 -0.010
+  t = 0.48 L   S_n   7.725   5.827   5.186   minus the formula -0.013 -0.009 -0.009
+  t = 0.50 L   S_n   7.862   5.927   5.275   minus the formula +0.005 +0.002 +0.001
+  t = 0.52 L   S_n   7.745   5.838   5.196   minus the formula -0.016 -0.015 -0.014
+  t = 0.55 L   S_n   7.480   5.638   5.018   minus the formula +0.006 -0.001 -0.002
+  t = 0.60 L   S_n   6.976   5.260   4.682   minus the formula +0.002 -0.003 -0.003
+  t = 0.70 L   S_n   5.965   4.503   4.009   minus the formula +0.001 -0.003 -0.003
+  t = 0.80 L   S_n   4.945   3.738   3.329   minus the formula +0.001 -0.003 -0.004
+  t = 0.90 L   S_n   3.918   2.967   2.644   minus the formula +0.001 -0.003 -0.004
+  t = 0.95 L   S_n   3.401   2.579   2.298   minus the formula +0.001 -0.004 -0.005
+two: L = 400, beta = 40 (L/beta = 10), slits of half-width 4: S_n up to 7.862, 5.927, 5.275; nothing fitted, largest deviation 0.016, 0.066, 0.131 for n = 1, 2, 3; 2 s
+(3 s)
+
+$ python3 check_slits.py rule                                      
+                                                                   m = 1/4    1/3    1/2      1      2      3
+eps = 2
+  slit minus vacuum                                              1.327  1.059  0.795  0.533  0.403  0.363
+  formula                                                        1.417  1.134  0.850  0.567  0.425  0.378
+  smooth, duration 2 eps: (S_m - S_m of the slit)/(1+1/m)        0.099  0.101  0.106  0.121  0.129  0.131
+  smooth, duration 4 eps: (S_m - S_m of the slit)/(1+1/m)        0.080  0.077  0.076  0.088  0.097  0.100
+eps = 4
+  slit minus vacuum                                              1.065  0.853  0.641  0.428  0.325  0.293
+  formula                                                        1.129  0.903  0.677  0.452  0.339  0.301
+  smooth, duration 2 eps: (S_m - S_m of the slit)/(1+1/m)        0.133  0.128  0.128  0.140  0.149  0.153
+  smooth, duration 4 eps: (S_m - S_m of the slit)/(1+1/m)        0.109  0.093  0.083  0.092  0.103  0.107
+eps = 8
+  slit minus vacuum                                              0.798  0.641  0.481  0.321  0.244  0.220
+  formula                                                        0.841  0.673  0.505  0.337  0.252  0.224
+  smooth, duration 2 eps: (S_m - S_m of the slit)/(1+1/m)        0.162  0.146  0.136  0.145  0.157  0.163
+  smooth, duration 4 eps: (S_m - S_m of the slit)/(1+1/m)        0.118  0.094  0.080  0.090  0.103  0.108
+eps = 16
+  slit minus vacuum                                              0.534  0.428  0.321  0.214  0.162  0.145
+  formula                                                        0.558  0.446  0.335  0.223  0.167  0.149
+  smooth, duration 2 eps: (S_m - S_m of the slit)/(1+1/m)        0.171  0.147  0.134  0.144  0.157  0.164
+  smooth, duration 4 eps: (S_m - S_m of the slit)/(1+1/m)        0.101  0.080  0.072  0.086  0.099  0.105
+(S_m - S_m of the slit)/(1+1/m) lies between 0.072 and 0.171; 34 s
+(34 s)
+
+$ python3 check_joined.py 400 20 20 line && python3 check_joined.py 400 20 20 20   
+L = 400, beta = 20, tau = 20, Theorem 3 (S_0/2 = 10.5): S_n up to 12.306, 9.263, 8.243; one constant for all times 0.790, 0.640, 0.558, largest deviation 0.067, 0.034, 0.050; with the excess of the entropy of the lattice ring, 0.125, 0.058, 0.046: constant 0.736, 0.612, 0.535, largest deviation 0.013, 0.007, 0.027; before the Page time constants 0.730, 0.614, 0.560, largest deviation 0.019, 0.009, 0.053; after it constants 0.853, 0.672, 0.606, largest deviation 0.006, 0.002, 0.002; S_n at t = L/2: 13.124, 9.907, 8.821; 6 s
+L = 400, beta = 20, tau = 20, Remark (iv), tw = 20 (S_0/2 = 10.5): S_n up to 13.075, 9.868, 8.788; before the Page time constants 1.633, 1.284, 1.156, largest deviation 0.100, 0.073, 0.062; after it constants 1.710, 1.311, 1.177, largest deviation 0.032, 0.023, 0.019; after it S_n minus the replica value (with the constant from before): -2.045, -1.567, -1.394 to -1.985, -1.530, -1.371, expected loss 2.094, 1.571, 1.396; S_n at t = L/2: 12.323, 9.244, 8.220; 2 s
+(9 s)
+
+$ python3 check_orbifold.py                                        
+T4, N = 2: 2 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.6873 <= log Z_u = 0.9774 (ground state taken out); largest d_rho = 1: log g_rho - N log g_u = -0.347 (closed channel: -0.347; bound -0.347), trivial representation -0.347
+T4, N = 3: 3 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.8513 <= log Z_u = 0.9774 (ground state taken out); largest d_rho = 2: log g_rho - N log g_u = -0.203 (closed channel: -0.203; bound -0.549), trivial representation -0.896
+T4, N = 4: 5 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.7555 <= log Z_u = 0.9774 (ground state taken out); largest d_rho = 3: log g_rho - N log g_u = -0.490 (closed channel: -0.490; bound -0.805), trivial representation -1.589
+T4, N = 5: 7 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.7423 <= log Z_u = 0.9774 (ground state taken out); largest d_rho = 6: log g_rho - N log g_u = -0.602 (closed channel: -0.602; bound -0.973), trivial representation -2.394
+T4, N = 6: 11 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.8117 <= log Z_u = 0.9774 (ground state taken out); largest d_rho = 16: log g_rho - N log g_u = -0.517 (closed channel: -0.517; bound -1.199), trivial representation -3.290
+T4, N = 7: 15 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.7844 <= log Z_u = 0.9774 (ground state taken out); largest d_rho = 35: log g_rho - N log g_u = -0.707 (closed channel: -0.707; bound -1.354), trivial representation -4.263
+T4, N = 8: 22 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.7789 <= log Z_u = 0.9774 (ground state taken out); largest d_rho = 90: log g_rho - N log g_u = -0.802 (closed channel: -0.802; bound -1.546), trivial representation -5.302
+T4, N = 9: 30 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.7533 <= log Z_u = 0.9774 (ground state taken out); largest d_rho = 216: log g_rho - N log g_u = -1.026 (closed channel: -1.026; bound -1.701), trivial representation -6.401
+T4, N = 10: 42 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.8013 <= log Z_u = 0.9774 (ground state taken out); largest d_rho = 768: log g_rho - N log g_u = -0.908 (closed channel: -0.908; bound -1.869), trivial representation -7.552
+Ising, N = 2: 2 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.0010 <= log Z_u = 0.0020 (ground state taken out); largest d_rho = 1: log g_rho - N log g_u = -0.347 (closed channel: -0.347; bound -0.347), trivial representation -0.347
+Ising, N = 3: 3 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.0013 <= log Z_u = 0.0020 (ground state taken out); largest d_rho = 2: log g_rho - N log g_u = -0.203 (closed channel: -0.203; bound -0.549), trivial representation -0.896
+Ising, N = 4: 5 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.0010 <= log Z_u = 0.0020 (ground state taken out); largest d_rho = 3: log g_rho - N log g_u = -0.490 (closed channel: -0.490; bound -0.805), trivial representation -1.589
+Ising, N = 5: 7 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.0008 <= log Z_u = 0.0020 (ground state taken out); largest d_rho = 6: log g_rho - N log g_u = -0.602 (closed channel: -0.602; bound -0.973), trivial representation -2.394
+Ising, N = 6: 11 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.0010 <= log Z_u = 0.0020 (ground state taken out); largest d_rho = 16: log g_rho - N log g_u = -0.517 (closed channel: -0.517; bound -1.199), trivial representation -3.290
+Ising, N = 7: 15 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.0008 <= log Z_u = 0.0020 (ground state taken out); largest d_rho = 35: log g_rho - N log g_u = -0.707 (closed channel: -0.707; bound -1.354), trivial representation -4.263
+Ising, N = 8: 22 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.0007 <= log Z_u = 0.0020 (ground state taken out); largest d_rho = 90: log g_rho - N log g_u = -0.802 (closed channel: -0.802; bound -1.546), trivial representation -5.302
+Ising, N = 9: 30 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.0007 <= log Z_u = 0.0020 (ground state taken out); largest d_rho = 216: log g_rho - N log g_u = -1.026 (closed channel: -1.026; bound -1.701), trivial representation -6.401
+Ising, N = 10: 42 representations, integers, one ground state; square annulus: largest (log Z_rho)/N = 0.0008 <= log Z_u = 0.0020 (ground state taken out); largest d_rho = 768: log g_rho - N log g_u = -0.908 (closed channel: -0.908; bound -1.869), trivial representation -7.552
+(17 s)
+
+$ python3 check_upper.py                                           
+L=400 L/beta=18.18 E/E_thermal= 1.0055 t_w=0      S(L/2)=10.453  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.120  0.127  0.236  0.092  0.092
+L=400 L/beta=18.18 E/E_thermal= 1.0055 t_w=beta/4 S(L/2)=10.212  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.006  0.001  0.477  0.459  0.442
+L=400 L/beta=18.18 E/E_thermal= 1.0055 t_w=L/8    S(L/2)= 5.991  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.001 -0.005  4.699  4.665  0.001
+L=400 L/beta=18.18 E/E_thermal= 1.0055 t_w=L/4    S(L/2)= 1.537  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.001  1.831  9.152  2.017 -0.001
+L=400 L/beta= 9.52 E/E_thermal= 1.0017 t_w=0      S(L/2)= 6.121  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.123  0.117  0.229  0.111  0.102
+L=400 L/beta= 9.52 E/E_thermal= 1.0017 t_w=beta/4 S(L/2)= 5.821  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.009  0.006  0.529  0.520  0.467
+L=400 L/beta= 9.52 E/E_thermal= 1.0017 t_w=L/8    S(L/2)= 3.865  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.000 -0.001  2.485  2.436  0.006
+L=400 L/beta= 9.52 E/E_thermal= 1.0017 t_w=L/4    S(L/2)= 1.665  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.000  0.987  4.685  1.014  0.000
+L=400 L/beta= 3.92 E/E_thermal= 1.0002 t_w=0      S(L/2)= 3.478  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.106  0.117  0.231  0.113  0.073
+L=400 L/beta= 3.92 E/E_thermal= 1.0002 t_w=beta/4 S(L/2)= 3.172  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.010  0.007  0.536  0.518  0.165
+L=400 L/beta= 3.92 E/E_thermal= 1.0002 t_w=L/8    S(L/2)= 2.685  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.001  0.004  1.023  0.916  0.025
+L=400 L/beta= 3.92 E/E_thermal= 1.0002 t_w=L/4    S(L/2)= 1.917  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.000  0.416  1.792  0.418 -0.000
+L=400 L/beta= 1.98 E/E_thermal= 0.9525 t_w=0      S(L/2)= 2.689  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.056  0.106  0.213  0.097  0.031
+L=400 L/beta= 1.98 E/E_thermal= 0.9525 t_w=beta/4 S(L/2)= 2.402  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.006  0.022  0.500  0.364  0.019
+L=400 L/beta= 1.98 E/E_thermal= 0.9525 t_w=L/8    S(L/2)= 2.406  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.006  0.021  0.496  0.362  0.020
+L=400 L/beta= 1.98 E/E_thermal= 0.9525 t_w=L/4    S(L/2)= 2.127  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.001  0.208  0.775  0.208 -0.001
+L=400 L/beta= 1.32 E/E_thermal= 0.6313 t_w=0      S(L/2)= 2.479  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.030  0.071  0.153  0.062  0.012
+L=400 L/beta= 1.32 E/E_thermal= 0.6313 t_w=beta/4 S(L/2)= 2.272  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.001  0.053  0.360  0.163  0.002
+L=400 L/beta= 1.32 E/E_thermal= 0.6313 t_w=L/8    S(L/2)= 2.359  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.006  0.021  0.273  0.169  0.009
+L=400 L/beta= 1.32 E/E_thermal= 0.6313 t_w=L/4    S(L/2)= 2.237  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.001  0.111  0.395  0.111 -0.001
+L=400 L/beta= 1.00 E/E_thermal=-0.0153 t_w=0      S(L/2)= 2.401  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.016  0.040  0.089  0.033  0.004
+L=400 L/beta= 1.00 E/E_thermal=-0.0153 t_w=beta/4 S(L/2)= 2.294  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.001  0.055  0.196  0.054 -0.001
+L=400 L/beta= 1.00 E/E_thermal=-0.0153 t_w=L/8    S(L/2)= 2.348  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.004  0.013  0.142  0.078  0.003
+L=400 L/beta= 1.00 E/E_thermal=-0.0153 t_w=L/4    S(L/2)= 2.294  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.001  0.054  0.196  0.054 -0.001
+L=400 L/beta= 0.66 E/E_thermal=-1.7884 t_w=0      S(L/2)= 2.354  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.005  0.010  0.022  0.007 -0.001
+L=400 L/beta= 0.66 E/E_thermal=-1.7884 t_w=beta/4 S(L/2)= 2.344  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.001  0.015  0.032  0.003  0.002
+L=400 L/beta= 0.66 E/E_thermal=-1.7884 t_w=L/8    S(L/2)= 2.344  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.002  0.003  0.032  0.015 -0.001
+L=400 L/beta= 0.66 E/E_thermal=-1.7884 t_w=L/4    S(L/2)= 2.333  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.001  0.011  0.043  0.011 -0.001
+L=400 L/beta= 0.33 E/E_thermal=-9.0129 t_w=0      S(L/2)= 2.342  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.000  0.000  0.000 -0.000 -0.000
+L=400 L/beta= 0.33 E/E_thermal=-9.0129 t_w=beta/4 S(L/2)= 2.341  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.000  0.000  0.001  0.000  0.000
+L=400 L/beta= 0.33 E/E_thermal=-9.0129 t_w=L/8    S(L/2)= 2.342  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.000 -0.000  0.000 -0.000 -0.000
+L=400 L/beta= 0.33 E/E_thermal=-9.0129 t_w=L/4    S(L/2)= 2.342  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.000 -0.000  0.000 -0.000 -0.000
+L=800 L/beta=19.05 E/E_thermal= 1.0017 t_w=0      S(L/2)=11.112  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.117  0.118  0.229  0.106  0.106
+L=800 L/beta=19.05 E/E_thermal= 1.0017 t_w=beta/4 S(L/2)=10.820  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.007  0.005  0.521  0.510  0.504
+L=800 L/beta=19.05 E/E_thermal= 1.0017 t_w=L/8    S(L/2)= 6.371  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.000 -0.002  4.970  4.957  0.000
+L=800 L/beta=19.05 E/E_thermal= 1.0017 t_w=L/4    S(L/2)= 1.666  shortfall at t/L=0.1,0.3,0.5,0.7,0.9: -0.000  1.974  9.675  2.027 -0.000
+L=800 L/beta= 9.76 E/E_thermal= 1.0005 t_w=0      S(L/2)= 6.461  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.118  0.116  0.230  0.114  0.110
+L=800 L/beta= 9.76 E/E_thermal= 1.0005 t_w=beta/4 S(L/2)= 6.156  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.008  0.007  0.535  0.528  0.495
+L=800 L/beta= 9.76 E/E_thermal= 1.0005 t_w=L/8    S(L/2)= 4.140  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.000 -0.000  2.552  2.521  0.007
+L=800 L/beta= 9.76 E/E_thermal= 1.0005 t_w=L/4    S(L/2)= 1.852  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.000  1.019  4.840  1.026  0.000
+L=800 L/beta= 1.99 E/E_thermal= 0.9539 t_w=0      S(L/2)= 2.923  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.050  0.104  0.214  0.099  0.037
+L=800 L/beta= 1.99 E/E_thermal= 0.9539 t_w=beta/4 S(L/2)= 2.633  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.004  0.022  0.504  0.373  0.025
+L=800 L/beta= 1.99 E/E_thermal= 0.9539 t_w=L/8    S(L/2)= 2.635  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.004  0.022  0.502  0.373  0.025
+L=800 L/beta= 1.99 E/E_thermal= 0.9539 t_w=L/4    S(L/2)= 2.348  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.000  0.213  0.789  0.213  0.000
+L=800 L/beta= 1.00 E/E_thermal=-0.0076 t_w=0      S(L/2)= 2.632  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.013  0.038  0.090  0.035  0.007
+L=800 L/beta= 1.00 E/E_thermal=-0.0076 t_w=beta/4 S(L/2)= 2.521  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.000  0.057  0.201  0.057  0.000
+L=800 L/beta= 1.00 E/E_thermal=-0.0076 t_w=L/8    S(L/2)= 2.577  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.003  0.014  0.145  0.082  0.005
+L=800 L/beta= 1.00 E/E_thermal=-0.0076 t_w=L/4    S(L/2)= 2.521  shortfall at t/L=0.1,0.3,0.5,0.7,0.9:  0.000  0.057  0.201  0.057  0.000
+(1) S(A) exceeds the smaller geodesic length by at most 0.0059
+(2) violation of the monotonicity at most 0.0126
+(3) largest E/E_thermal 1.0055
+(4) largest difference from the continuum 0.1626 (0.0756 for b >= 40)
+shortfall at the Page time, t_w = 0, L/beta > 3: 0.229 to 0.236; (1/3) log 2 = 0.231
+(10 s)
+
+$ python3 check_upper.py potts 8 10 12                             
+Potts ring, N = 8, beta = 3.091 sites, tau = 0.1677: largest excess over the bound 1 site (0.125 L) +0.1789 at T = 0.55 L; 2 sites (0.250 L) +0.0836 at T = 0.80 L; 3 sites (0.375 L) +0.0221 at T = 0.80 L
+Potts ring, N = 10, beta = 3.864 sites, tau = 0.2417: largest excess over the bound 1 site (0.100 L) +0.1602 at T = 0.55 L; 2 sites (0.200 L) +0.0891 at T = 0.55 L; 3 sites (0.300 L) +0.0474 at T = 0.80 L; 4 sites (0.400 L) -0.0176 at T = 0.80 L
+Potts ring, N = 12, beta = 4.637 sites, tau = 0.3136: largest excess over the bound 1 site (0.083 L) +0.1447 at T = 0.55 L; 2 sites (0.167 L) +0.0925 at T = 0.55 L; 3 sites (0.250 L) +0.0469 at T = 0.75 L; 4 sites (0.333 L) +0.0062 at T = 0.80 L
+(24 s)
+
+$ python3 check_step6.py                                           
+beta 16, eps 2 (ratio 8), n = 2: S_n(A) 4.75, 4.75;  (2.15a) with (a): standard -6.12, joined -6.23;  with (b): -9.58, -9.63
+beta 16, eps 2 (ratio 8), n = 3: S_n(A) 4.23, 4.23;  (2.15a) with (a): standard -6.90, joined -7.07;  with (b): -10.37, -10.43
+beta 16, eps 2 (ratio 8), n = 6: S_n(A) 3.74, 3.74;  (2.15a) with (a): standard -7.83, joined -8.10;  with (b): -11.22, -11.30
+beta 32, eps 2 (ratio 16), n = 2: S_n(A) 4.92, 4.92;  (2.15a) with (a): standard -8.00, joined -9.12;  with (b): -13.35, -13.42
+beta 32, eps 2 (ratio 16), n = 3: S_n(A) 4.38, 4.38;  (2.15a) with (a): standard -9.00, joined -12.00;  with (b): -14.56, -14.64
+beta 32, eps 2 (ratio 16), n = 6: S_n(A) 3.86, 3.86;  (2.15a) with (a): standard -10.32, joined -16.88;  with (b): -16.11, -16.22
+beta 64, eps 2 (ratio 32), n = 2: S_n(A) 5.09, 5.09;  (2.15a) with (a): standard -9.77, joined -31.42;  with (b): -16.12, -16.19
+beta 64, eps 2 (ratio 32), n = 3: S_n(A) 4.53, 4.53;  (2.15a) with (a): standard -10.99, joined -48.53;  with (b): -17.65, -17.78
+beta 64, eps 2 (ratio 32), n = 6: S_n(A) 3.99, 3.99;  (2.15a) with (a): standard -12.81, joined -70.51;  with (b): -19.84, -20.16
+beta 32, eps 4 (ratio 8), n = 2: S_n(A) 4.92, 4.92;  (2.15a) with (a): standard -8.00, joined -8.13;  with (b): -13.19, -13.24
+beta 32, eps 4 (ratio 8), n = 3: S_n(A) 4.38, 4.38;  (2.15a) with (a): standard -9.00, joined -9.23;  with (b): -14.37, -14.43
+beta 32, eps 4 (ratio 8), n = 6: S_n(A) 3.86, 3.86;  (2.15a) with (a): standard -10.32, joined -10.88;  with (b): -15.85, -15.93
+beta 64, eps 4 (ratio 16), n = 2: S_n(A) 5.09, 5.09;  (2.15a) with (a): standard -9.77, joined -12.97;  with (b): -16.56, -16.62
+beta 64, eps 4 (ratio 16), n = 3: S_n(A) 4.53, 4.53;  (2.15a) with (a): standard -10.99, joined -25.26;  with (b): -18.18, -18.27
+beta 64, eps 4 (ratio 16), n = 6: S_n(A) 3.99, 3.99;  (2.15a) with (a): standard -12.81, joined -40.37;  with (b): -20.57, -20.69
+beta 96, eps 4 (ratio 24), n = 2: S_n(A) 5.19, 5.19;  (2.15a) with (a): standard -10.80, joined -41.86;  with (b): -18.20, -18.26
+beta 96, eps 4 (ratio 24), n = 3: S_n(A) 4.62, 4.62;  (2.15a) with (a): standard -12.17, joined -79.48;  with (b): -20.04, -20.13
+beta 96, eps 4 (ratio 24), n = 6: S_n(A) 4.07, 4.07;  (2.15a) with (a): standard -14.46, joined -126.10;  with (b): -22.90, -23.18
+beta 64, eps 8 (ratio 8), n = 2: S_n(A) 5.09, 5.09;  (2.15a) with (a): standard -9.77, joined -9.89;  with (b): -16.43, -16.48
+beta 64, eps 8 (ratio 8), n = 3: S_n(A) 4.53, 4.53;  (2.15a) with (a): standard -10.99, joined -11.25;  with (b): -18.03, -18.09
+beta 64, eps 8 (ratio 8), n = 6: S_n(A) 3.99, 3.99;  (2.15a) with (a): standard -12.81, joined -14.15;  with (b): -20.32, -20.41
+beta 96, eps 8 (ratio 12), n = 2: S_n(A) 5.19, 5.19;  (2.15a) with (a): standard -10.80, joined -11.55;  with (b): -18.44, -18.51
+beta 96, eps 8 (ratio 12), n = 3: S_n(A) 4.62, 4.62;  (2.15a) with (a): standard -12.17, joined -22.90;  with (b): -20.35, -20.43
+beta 96, eps 8 (ratio 12), n = 6: S_n(A) 4.07, 4.07;  (2.15a) with (a): standard -14.46, joined -48.16;  with (b): -23.35, -23.47
+joined minus standard: with (a) between -111.63 and -0.11, with (b) between -0.33 and -0.05; 10 s
+(11 s)
+
+$ python3 check_segment.py 400 20 3 1                              
+wall, eigenstate 0: S(R_t) up to 6.43; at the Page time S(R) = 6.43, S(segment) = 5.17; S(R)-S(segment)-(0.167) log t between 0.246 and 0.329
+wall, eigenstate 1: S(R_t) up to 5.11; at the Page time S(R) = 5.11, S(segment) = 3.84; S(R)-S(segment)-(0.167) log t between 0.249 and 0.294
+wall, eigenstate 2: S(R_t) up to 5.77; at the Page time S(R) = 5.77, S(segment) = 4.50; S(R)-S(segment)-(0.167) log t between 0.252 and 0.288
+wall, boundary state, t_w = 0 L: S(R_t) up to 12.18; at the Page time S(R) = 12.18, S(segment) = 10.93; S(R)-S(segment)-(0.167) log t between 0.258 and 0.329
+wall, boundary state, t_w = 0.1 L: S(R_t) up to 10.69; at the Page time S(R) = 10.34, S(segment) = 9.10; S(R)-S(segment)-(0.167) log t between 0.197 and 0.259
+wall, boundary state, t_w = 0.3 L: S(R_t) up to 9.05; at the Page time S(R) = 6.16, S(segment) = 4.92; S(R)-S(segment)-(0.167) log t between 0.211 and 0.342
+wall, L = 400, beta = 20: n = 1, 2, 3: constants 0.259, 0.218, 0.201; largest deviations 0.083, 0.077, 0.092
+cross, eigenstate 0: S(R_t) up to 8.98; at the Page time S(R) = 8.98, S(segment) = 6.32; S(R)-S(segment)-(0.333) log t between 0.882 and 0.909
+cross, eigenstate 1: S(R_t) up to 8.21; at the Page time S(R) = 8.21, S(segment) = 5.55; S(R)-S(segment)-(0.333) log t between 0.869 and 0.916
+cross, eigenstate 2: S(R_t) up to 10.30; at the Page time S(R) = 10.30, S(segment) = 7.64; S(R)-S(segment)-(0.333) log t between 0.878 and 0.914
+cross, boundary state, t_w = 0 L: S(R_t) up to 14.00; at the Page time S(R) = 14.00, S(segment) = 11.38; S(R)-S(segment)-(0.333) log t between 0.863 and 0.915
+cross, boundary state, t_w = 0.1 L: S(R_t) up to 11.98; at the Page time S(R) = 10.17, S(segment) = 7.51; S(R)-S(segment)-(0.333) log t between 0.715 and 0.907
+cross, boundary state, t_w = 0.3 L: S(R_t) up to 9.92; at the Page time S(R) = 5.74, S(segment) = 3.08; S(R)-S(segment)-(0.333) log t between 0.765 and 0.940
+cross, L = 400, beta = 20: n = 1, 2, 3: constants 0.894, 0.696, 0.622; largest deviations 0.179, 0.381, 0.461
+16 s
+(17 s)
+
+== stage 2 (uses files of stage 1)
+$ python3 check_single_states.py 200 10 3 1 && python3 check_single_states.py 400 20 4 2   
+state 0: beta_eff = 11.70, S_0 = 17.89; S(R) at the Page time 6.23, geodesic value 10.59; S(R) - min(S_geo) at most +0.00; D_R: 0.04 0.74 2.08 4.36 7.43 11.43 16.10; D_B: 16.15 11.47 7.45 4.36 2.06 0.69 -0.00; largest step in the wrong direction -0.312
+state 1: beta_eff = 10.77, S_0 = 19.44; S(R) at the Page time 4.63, geodesic value 11.35; S(R) - min(S_geo) at most +0.02; D_R: 0.09 1.59 3.97 6.72 9.79 13.22 17.47; D_B: 17.58 13.25 9.80 6.72 3.96 1.56 -0.02; largest step in the wrong direction -0.600
+state 2: beta_eff = 9.08, S_0 = 23.07; S(R) at the Page time 6.37, geodesic value 13.14; S(R) - min(S_geo) at most +0.36; D_R: 0.09 1.26 3.61 6.76 10.44 14.87 20.40; D_B: 20.85 15.10 10.53 6.76 3.51 1.02 -0.36; largest step in the wrong direction -0.459
+L = 200, beta = 10, 3 states: S(R) - min(S_geo) <= +0.359, largest step of D_R or D_B in the wrong direction -0.312; 1 s
+state 0: beta_eff = 22.26, S_0 = 18.81; S(R) at the Page time 6.07, geodesic value 11.26; S(R) - min(S_geo) at most -0.02; D_R: 0.02 0.80 2.67 5.19 8.32 12.10 16.96; D_B: 16.96 12.09 8.31 5.19 2.68 0.81 0.03; largest step in the wrong direction -0.245
+state 1: beta_eff = 31.47, S_0 = 13.31; S(R) at the Page time 5.69, geodesic value 8.57; S(R) - min(S_geo) at most -0.01; D_R: 0.01 0.41 1.31 2.88 5.31 8.42 12.03; D_B: 11.99 8.40 5.30 2.88 1.32 0.43 0.05; largest step in the wrong direction -0.125
+state 2: beta_eff = 16.54, S_0 = 25.33; S(R) at the Page time 8.49, geodesic value 14.47; S(R) - min(S_geo) at most +0.08; D_R: 0.01 0.80 2.81 5.98 10.39 15.97 22.72; D_B: 22.81 16.00 10.41 5.98 2.80 0.77 -0.08; largest step in the wrong direction -0.231
+state 3: beta_eff = 17.26, S_0 = 24.26; S(R) at the Page time 7.25, geodesic value 13.95; S(R) - min(S_geo) at most +0.07; D_R: 0.03 1.03 3.35 6.70 10.62 15.55 21.77; D_B: 21.87 15.59 10.63 6.70 3.34 0.99 -0.07; largest step in the wrong direction -0.280
+L = 400, beta = 20, 4 states: S(R) - min(S_geo) <= +0.076, largest step of D_R or D_B in the wrong direction -0.125; 5 s
+(7 s)
+
+$ python3 check_upper.py rings                                     
+potts N=12 Delta= 0.00 t_w= 0.00 L/beta=3.10  shortfall: smallest -0.0744, largest 0.369 at t = 1; monotonicity violated by 0.0895
+potts N=12 Delta= 0.00 t_w= 1.00 L/beta=3.10  shortfall: smallest -0.1374, largest 0.245 at t = 6; monotonicity violated by 0.0404
+potts N=12 Delta= 0.00 t_w= 1.50 L/beta=3.10  shortfall: smallest -0.1304, largest 0.318 at t = 6; monotonicity violated by 0.0279
+potts N=12 Delta= 0.00 t_w= 3.00 L/beta=3.10  shortfall: smallest -0.0904, largest 0.446 at t = 6; monotonicity violated by 0.0176
+xxz   N=20 Delta= 0.50 t_w= 0.00 L/beta=3.63  shortfall: smallest 0.0240, largest 0.305 at t = 10; monotonicity violated by 0.0164
+xxz   N=20 Delta= 0.50 t_w= 1.00 L/beta=3.63  shortfall: smallest 0.0423, largest 0.225 at t = 10; monotonicity violated by 0.0098
+xxz   N=20 Delta= 0.50 t_w= 2.50 L/beta=3.63  shortfall: smallest 0.0084, largest 0.451 at t = 10; monotonicity violated by 0.0239
+xxz   N=20 Delta= 0.50 t_w= 5.00 L/beta=3.63  shortfall: smallest 0.0155, largest 0.934 at t = 10; monotonicity violated by 0.0253
+8 curves: smallest distance to the bound -0.1374; the largest shortfall is at most 5 sites away from t = L/2; monotonicity violated by at most 0.0895
+largest shortfall for t_w = 0: potts 0.369 to 0.369; xxz 0.305 to 0.305
+(0 s)
+
+== comparison with the run's stored results (expected/)
+file                                numbers  largest relative deviation  where
+theorem2_slit                           883                     4.0e-10  /rows[17]/minus_value[0]
+fold_inequality                          63                     0.0e+00  
+fold_bounds_L400_b20_tw10               326                     1.5e-11  /violation[0]
+fold_bounds_L800_b20_tw10               328                     8.5e-12  /deviation[0]
+fold_late_L400_b10                       75                     3.6e-13  /rows[3]/bound[0]
+fold_old_L400_b10                        39                     6.5e-14  /rows[0]/gain[1]
+fold_xxz_0.5                            120                     0.0e+00  
+fold_xxz_1                              120                     0.0e+00  
+rings_xxz_N20_D0.5                      456                     0.0e+00  
+rings_potts_N12                         296                     0.0e+00  
+maps                                    841                     0.0e+00  
+cross_ratio                             188                     3.4e-12  /ring[3]/phi
+mixed_strip_L200_b10                     76                     5.0e-12  /rows[0][8]
+mixed_strip_L400_b20                     76                     1.2e-11  /rows[1][8]
+explicit_ring_L400_b20                  206                     3.8e-10  /states/t_w = 0 L/deviation[2][0]
+explicit_reversed_L400_b20              287                     1.3e-10  /states/w = L/4/sides/t < 2w/deviation[0]
+explicit_halves_L400_b20                425                     1.7e-10  /states/entangled/deviation[0][0]
+slits_two_L400_b40_e4                   114                     1.1e-09  /rows[10][4]
+slits_rule                               98                     0.0e+00  
+                                                                3.0e-04  /eps = 8/smooth, duration 4 eps: (S_m - S_m of the slit)/(1+1/m)[0] (tolerance 0.001, see compare.py)
+joined_L400_b20_tau20_line              179                     1.4e-10  /after/deviation[0]
+joined_L400_b20_tau20_tw20              169                     1.5e-11  /before/deviation[0]
+orbifold                                196                     0.0e+00  
+upper_bound                            1207                     5.8e-10  /rows[34]/shortfall[4]
+upper_bound_potts_N8                     87                     0.0e+00  
+upper_bound_potts_N10                   108                     0.0e+00  
+upper_bound_potts_N12                   108                     0.0e+00  
+step6                                   288                     6.0e-12  [17]/standard[2]
+                                                                5.2e-05  [17]/joined[1] (tolerance 0.001, see compare.py)
+segment_L400_b20                       1335                     7.1e-12  /wall/states[4]/rows[7][7]
+single_states_L200_b10                  167                     3.5e-12  /largest_wrong_step
+single_states_L400_b20                  221                     1.5e-11  /largest_excess
+30 of 30 files agree with the stored results
+
+ALL CHECKS ENDED AS EXPECTED (quick mode)
