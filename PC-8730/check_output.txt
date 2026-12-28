@@ -1,0 +1,691 @@
+== environment
+Python 3.12.16 | numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0
+== running 66 jobs, 6 at a time
+== all jobs finished in 321 s
+
+==== quick: python3 quick_check.py   [exit 0, 3 s]
+1. Theorem 1: component with n=2 replicas, C = M b = 0.5+1.5i (complex, because the emission times differ)
+   critical point Q=0: u=1.2034-0.9840i, Re(exponent)/M relative to u_0: +0.000
+   critical point Q=1: u=1.8493-3.8536i, Re(exponent)/M relative to u_0: +9.625
+   critical point Q=2: u=2.8279-7.5524i, Re(exponent)/M relative to u_0: +24.153
+   M=10: exact integral / saddle u_0 = 1.06478+0.01910i
+   M=20: exact integral / saddle u_0 = 1.03159+0.00925i
+   M=40: exact integral / saddle u_0 = 1.01560+0.00455i
+   -> weight 1 for u_0 up to O(1/M); a term of a winding saddle would be larger by e^{9.6 M} or more: PASS
+2. Theorem 2: n=3, {12}{3}; brane mass M=6, beta M=1, emission window T=1000 beta
+   integral over real emission times / positive integral over one real energy = 0.9967 (imaginary part 7e-11)
+   the integrand at t_3-t_1 = 0 times beta_H exceeds the integral by a factor 2.1e+07: the real times alone do not show the saddle
+   saddle: t_3-t_1 = i * 0.3269 beta_H (Theorem 2: 1/3 at large M); saddle value / integral = 0.9757
+   -> one saddle, weight +1, imaginary relative emission time: PASS
+3. Theorem 3: k=5 radiation states, black hole with D=7 states
+   all non-crossing topologies      Tr rho Tr rho^3 - (Tr rho^2)^2 = 1/35
+   only Hawking + fully connected   Tr rho Tr rho^3 - (Tr rho^2)^2 = -2/35
+   (this difference cannot be negative for a density matrix) -> partially connected topologies are needed: PASS
+4. Proposition 9(c): int_0^inf dE e^{S(E)-bE} in AdS4, E=(r+r^3)/2G, S=pi r^2/G
+   steepest-ascent curves at 150 random complex b (101 with weight 1): 0 disagree with |1+3 r_+^2|>2
+   b=4.2+0.3i, |1+3 r_+^2|=1.94: (integral - path from r=0)/(term of r_+) = 0.000-0.000i, 0.000-0.000i, 0.000-0.000i for G=1/10, 1/20, 1/30; expected 0
+   b=4.2+1.5i, |1+3 r_+^2|=2.38: (integral - path from r=0)/(term of r_+) = 1.004-0.007i, 1.002-0.004i, 1.000-0.003i for G=1/10, 1/20, 1/30; expected 1
+   -> PASS
+ALL PASS
+
+==== check0: python3 check0_reduction.py   [exit 0, 5 s]
+(i)   mu=1.5 s=0.3  ratio-1 = -1.2e-14
+(i)   mu=2.5 s=1.1  ratio-1 = -1.3e-14
+(i)   mu=4.0 s=2.0  ratio-1 = -1.8e-14
+(ii)  b=2.0: wave packet at s=0.7, |ratio-1| for s-cutoff 6, 9, 12: 3.1e-14 3.1e-14 3.1e-14
+(ii)  b=(2+3j): wave packet at s=0.7, |ratio-1| for s-cutoff 6, 9, 12: 1.3e-14 1.3e-14 1.3e-14
+(ii)  b=(1.5-4j): wave packet at s=1.2, |ratio-1| for s-cutoff 6, 9, 12: 7.1e-14 7.6e-14 7.6e-14
+(ii)  b=(2+8j): wave packet at s=1.0, |ratio-1| for s-cutoff 6, 9, 12: 3.1e-14 3.1e-14 3.1e-14
+(iii) n=1 mu=2.0 B=(1+2j): |ratio-1| = 4.0e-14
+(iii) n=3 mu=1.5 B=(0.5-1j): |ratio-1| = 2.5e-16
+
+==== check1a: python3 check1_critical_points.py   [exit 0, 15 s]
+n=1: 40 random C, (critical points in Re u>0, in Re u<0) = {(1, 0)}
+n=2: 40 random C, (critical points in Re u>0, in Re u<0) = {(1, 0)}
+n=3: 40 random C, (critical points in Re u>0, in Re u<0) = {(1, 0)}
+n=5: 40 random C, (critical points in Re u>0, in Re u<0) = {(1, 0)}
+n=8: 40 random C, (critical points in Re u>0, in Re u<0) = {(1, 0)}
+n=2 B=0.5 tau=0.0: u_0=2.7708+0.0000i, Re F_0=6.2408 |  Q=1: u=13.173+0.000i  Re F_Q-Re F_0=47.462 ; Q=2: u=25.447+0.000i  Re F_Q-Re F_0=168.596 ; Q=4: u=50.424+0.000i  Re F_Q-Re F_0=645.090
+n=2 B=0.5 tau=1.5: u_0=1.2034-0.9840i, Re F_0=3.9502 |  Q=1: u=1.849-3.854i  Re F_Q-Re F_0=9.625 ; Q=2: u=2.828-7.552i  Re F_Q-Re F_0=24.153 ; Q=4: u=5.185-15.081i  Re F_Q-Re F_0=74.284
+n=3 B=0.3 tau=2.0: u_0=0.9172-0.5397i, Re F_0=2.9005 |  Q=1: u=1.323-2.089i  Re F_Q-Re F_0=7.488 ; Q=2: u=1.303-4.689i  Re F_Q-Re F_0=15.662 ; Q=4: u=1.885-10.761i  Re F_Q-Re F_0=35.159
+n=1 B=1.0 tau=2.0: u_0=1.1088-1.4093i, Re F_0=3.8894 |  Q=1: u=2.093-3.782i  Re F_Q-Re F_0=9.885 ; Q=2: u=3.268-6.286i  Re F_Q-Re F_0=26.688 ; Q=4: u=5.726-11.310i  Re F_Q-Re F_0=83.130
+
+==== check1b_n2: python3 check1_homology.py 2   [exit 0, 2 s]
+n=2 trials=12  max |y_cross| = 0.2957 (<1)   max |int_J/int_R - 1| = 3.82e-12
+
+==== check1b_n3: python3 check1_homology.py 3   [exit 0, 2 s]
+n=3 trials=12  max |y_cross| = 0.2056 (<1)   max |int_J/int_R - 1| = 2.12e-11
+
+==== check1b_n4: python3 check1_homology.py 4   [exit 0, 2 s]
+n=4 trials=12  max |y_cross| = 0.1679 (<1)   max |int_J/int_R - 1| = 7.04e-10
+
+==== check1b_n6: python3 check1_homology.py 6   [exit 0, 1 s]
+n=6 trials=12  max |y_cross| = 0.1010 (<1)   max |int_J/int_R - 1| = 1.30e-14
+
+==== check1c: python3 check1_stokes_n1.py   [exit 0, 27 s]
+B=0.10 Stokes window in tau: ['0.0124', '1.8172']
+B=0.20 Stokes window in tau: ['0.0498', '1.6989']
+B=0.30 Stokes window in tau: ['0.1154', '1.5602']
+B=0.40 Stokes window in tau: ['0.2201', '1.3889']
+B=0.50 Stokes window in tau: ['0.3995', '1.1480']
+B=0.55 Stokes window in tau: ['0.5815', '0.9370']
+B=0.60 Stokes window in tau: []
+critical B_c (no window for B>B_c): 0.56411 at tau=0.7548
+criterion vs traced thimble: mismatches = 0 of 40
+B=0.114 tau=0.924 M= 4: J crosses at y1=1.444, passes  3 poles; |residues/integral| 2.6e-05, exp(M(r(y1)-Re F(u0))) 8.4e-05; mismatch 2e-16
+B=0.124 tau=1.674 M= 8: J crosses at y1=1.045, passes  1 poles; |residues/integral| 5.7e-08, exp(M(r(y1)-Re F(u0))) 6.6e-08; mismatch 1e-16
+B=0.085 tau=0.277 M=16: J crosses at y1=3.984, passes 49 poles; |residues/integral| 5.9e-46, exp(M(r(y1)-Re F(u0))) 7.1e-45; mismatch 0e+00
+B=0.234 tau=0.945 M= 2: J crosses at y1=1.349, passes  2 poles; |residues/integral| 1.7e-03, exp(M(r(y1)-Re F(u0))) 4.4e-03; mismatch 0e+00
+B=0.381 tau=0.532 M= 4: J crosses at y1=1.377, passes  3 poles; |residues/integral| 1.3e-12, exp(M(r(y1)-Re F(u0))) 4.3e-12; mismatch 8e-18
+B=0.119 tau=1.429 M= 8: J crosses at y1=1.142, passes  2 poles; |residues/integral| 5.6e-08, exp(M(r(y1)-Re F(u0))) 1.6e-07; mismatch 1e-16
+B=0.385 tau=0.947 M=16: J crosses at y1=1.190, passes  4 poles; |residues/integral| 3.9e-28, exp(M(r(y1)-Re F(u0))) 1.7e-27; mismatch 2e-16
+B=0.458 tau=1.011 M= 2: J crosses at y1=1.086, passes  1 poles; |residues/integral| 1.5e-04, exp(M(r(y1)-Re F(u0))) 1.5e-04; mismatch 1e-16
+B=0.327 tau=0.896 M= 4: J crosses at y1=1.284, passes  2 poles; |residues/integral| 9.7e-08, exp(M(r(y1)-Re F(u0))) 2.5e-07; mismatch 2e-16
+B=0.227 tau=1.085 M= 8: J crosses at y1=1.260, passes  3 poles; |residues/integral| 1.2e-10, exp(M(r(y1)-Re F(u0))) 4.2e-10; mismatch 1e-16
+B=0.168 tau=1.454 M=16: J crosses at y1=1.112, passes  3 poles; |residues/integral| 3.4e-15, exp(M(r(y1)-Re F(u0))) 1.4e-14; mismatch 5e-16
+B=0.284 tau=0.535 M= 2: J crosses at y1=1.653, passes  2 poles; |residues/integral| 1.9e-06, exp(M(r(y1)-Re F(u0))) 4.0e-06; mismatch 0e+00
+decomposition inside the window: largest mismatch 4.7e-16; residues below the bound: True
+B=0.458 tau=1.011 M=2: real line 2.712905376757+1.880690910719i; J alone differs by 1.5e-04, J - residues by 8.2e-16
+B=0.234 tau=0.945 M=2: real line -0.683482769346-3.198704259054i; J alone differs by 1.7e-03, J - residues by 1.2e-15
+B=0.300 tau=0.900 M=2: real line 0.094634050974-3.177520611944i; J alone differs by 7.4e-04, J - residues by 1.1e-15
+
+==== check1_surfaces: python3 check1_other_surfaces.py   [exit 0, 14 s]
+annulus, 200 random (m,C): number of critical points with Re u>0 = {0}
+annulus without branes against the closed formula: relative error 1.8e-14
+annulus, branes (1, 1), C=((0.5+1.5j), (0.8-0.7j)): exact/edge  M=10: 0.99813+0.00049i  M=40: 0.99962+0.00010i  M=160: 0.99991+0.00002i  M=640: 0.99998+0.00001i
+annulus, branes (2, 1), C=((1-2j), (0.5+1j)): exact/edge  M=10: 0.99777+0.00189i  M=40: 0.99953+0.00046i  M=160: 0.99989+0.00011i  M=640: 0.99997+0.00003i
+handle, branes (3,), C=((1.5+2j),): exact/edge  M=10: 0.99930+0.00040i  M=40: 0.99982+0.00010i  M=160: 0.99996+0.00003i  M=640: 0.99999+0.00001i
+winding branes, circle with its own geodesic, s=0, l=-2 pi i sum j_a, 100 cases: |gradient| 5e-16, |height - edge| 0e+00
+winding branes, two circles, s != 0, 200 cases: |gradient| 4e-15, |height - edge - Re V(2 pi q)| 3e-15, smallest height - edge 0.770
+real critical points u=u_0(B), l=|tau| u for C=B+-i tau: |gradient| 4e-14
+largest Re S - edge at 100000 random points of the contour (two circles): -6.9e-07
+PASS
+
+==== check1e_proof: python3 check1_windings.py proof   [exit 0, 12 s]
+(3.5): largest relative deviation 1.9e-12
+C.1: one solution u(p) for each p, critical values (C.2), Hessian (1+u^2)^n F''(u), V'(p)=u(p), Re V increasing and Im V decreasing;
+     Re V(2 pi K)-Re V(2 pi (K-1)), K=1..5: at least 0.28
+C.2: delta(Theta) decreases from 0 to Im F(u_0); for n>=2 Im F(u_0) in (-3.020, -0.0005), y_1 in (0.0001, 0.490)
+0 of 200 random (n,C), n<=7, violate a statement
+PASS
+
+==== check1e_n1: python3 check1_windings.py n1   [exit 0, 16 s]
+one brane: weight of x=i(arctan u+pi j), |j|<=4; thimbles oriented towards increasing Re x
+  C=0.05+0.10i: |Im F(u_0)|/2pi=6.632, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.05+1.00i: |Im F(u_0)|/2pi=1.235, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.10+0.30i: |Im F(u_0)|/2pi=2.744, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.10+1.00i: |Im F(u_0)|/2pi=1.214, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.10+1.50i: |Im F(u_0)|/2pi=0.952, nonzero weights {j: weight} = {0: 1}
+  C=0.30+1.00i: |Im F(u_0)|/2pi=1.096, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.50+0.60i: |Im F(u_0)|/2pi=1.033, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.50+1.00i: |Im F(u_0)|/2pi=0.950, nonzero weights {j: weight} = {0: 1}
+  C=0.50+0.30i: |Im F(u_0)|/2pi=0.856, nonzero weights {j: weight} = {0: 1}
+  C=1.00+1.00i: |Im F(u_0)|/2pi=0.613, nonzero weights {j: weight} = {0: 1}
+  C=1.00+5.00i: |Im F(u_0)|/2pi=0.442, nonzero weights {j: weight} = {0: 1}
+  C=2.00+0.50i: |Im F(u_0)|/2pi=0.156, nonzero weights {j: weight} = {0: 1}
+  C=0.02+3.00i: |Im F(u_0)|/2pi=0.664, nonzero weights {j: weight} = {0: 1}
+j=1 (u=0) has weight 1 if |Im F(u_0)|>2pi and 0 otherwise; all others except j=0 have weight 0: PASS
+
+==== check1e_n2_a: python3 check1_windings.py n2 0.1 1 0.1 4 0.3 1 0.3 2.5 0.5 0.3 0.5 0.6 0.5 1   [exit 0, 28 s]
+  n=2 C=0.10+1.00i: 15 critical points (0 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.86, |exp(i dIm G)-1|<2e-06
+  n=2 C=0.10+4.00i: 15 critical points (0 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.70, |exp(i dIm G)-1|<3e-06
+  n=2 C=0.30+1.00i: 15 critical points (2 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.70, |exp(i dIm G)-1|<4e-06
+  n=2 C=0.30+2.50i: 15 critical points (1 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.70, |exp(i dIm G)-1|<3e-06
+  n=2 C=0.50+0.30i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.70, |exp(i dIm G)-1|<6e-06
+  n=2 C=0.50+0.60i: 15 critical points (5 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.69, |exp(i dIm G)-1|<5e-06
+  n=2 C=0.50+1.00i: 15 critical points (5 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.70, |exp(i dIm G)-1|<5e-06
+only the critical point without winding has nonzero weight: PASS
+
+==== check1e_n2_b: python3 check1_windings.py n2 0.5 1.5 0.5 2.5 0.5 6 1 0.3 1 1 1 1.5 1 3   [exit 0, 13 s]
+  n=2 C=0.50+1.50i: 15 critical points (5 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.69, |exp(i dIm G)-1|<4e-06
+  n=2 C=0.50+2.50i: 15 critical points (2 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.67, |exp(i dIm G)-1|<3e-06
+  n=2 C=0.50+6.00i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.35, |exp(i dIm G)-1|<7e-07
+  n=2 C=1.00+0.30i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.70, |exp(i dIm G)-1|<4e-06
+  n=2 C=1.00+1.00i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.68, |exp(i dIm G)-1|<5e-06
+  n=2 C=1.00+1.50i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.65, |exp(i dIm G)-1|<5e-06
+  n=2 C=1.00+3.00i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.65, |exp(i dIm G)-1|<4e-06
+only the critical point without winding has nonzero weight: PASS
+
+==== check1e_n2_c: python3 check1_windings.py n2 1 8 2 0.5 2 1.5 2 4 2 8 5 3   [exit 0, 10 s]
+  n=2 C=1.00+8.00i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.21, |exp(i dIm G)-1|<6e-07
+  n=2 C=2.00+0.50i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 1.07, |exp(i dIm G)-1|<2e-06
+  n=2 C=2.00+1.50i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.68, |exp(i dIm G)-1|<3e-06
+  n=2 C=2.00+4.00i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.66, |exp(i dIm G)-1|<2e-06
+  n=2 C=2.00+8.00i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.31, |exp(i dIm G)-1|<5e-07
+  n=2 C=5.00+3.00i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.93, |exp(i dIm G)-1|<6e-07
+only the critical point without winding has nonzero weight: PASS
+
+==== check1e_n3: python3 check1_windings.py n3 0.2 6 0.5 4 1 2.5 1 4 1 6 2 3 2 5   [exit 0, 20 s]
+  n=3 C=0.20+6.00i: 10 critical points (5 above the maximum on R^n), nonzero |weight|: {(0, 0, 0): 1}; largest step of the angle 0.98, |exp(i dIm G)-1|<7e-06
+  n=3 C=0.50+4.00i: 10 critical points (2 above the maximum on R^n), nonzero |weight|: {(0, 0, 0): 1}; largest step of the angle 1.00, |exp(i dIm G)-1|<2e-05
+  n=3 C=1.00+2.50i: 10 critical points (2 above the maximum on R^n), nonzero |weight|: {(0, 0, 0): 1}; largest step of the angle 1.00, |exp(i dIm G)-1|<2e-05
+  n=3 C=1.00+4.00i: 10 critical points (5 above the maximum on R^n), nonzero |weight|: {(0, 0, 0): 1}; largest step of the angle 1.00, |exp(i dIm G)-1|<2e-05
+  n=3 C=1.00+6.00i: 10 critical points (5 above the maximum on R^n), nonzero |weight|: {(0, 0, 0): 1}; largest step of the angle 1.00, |exp(i dIm G)-1|<5e-06
+  n=3 C=2.00+3.00i: 10 critical points (5 above the maximum on R^n), nonzero |weight|: {(0, 0, 0): 1}; largest step of the angle 1.00, |exp(i dIm G)-1|<6e-06
+  n=3 C=2.00+5.00i: 10 critical points (5 above the maximum on R^n), nonzero |weight|: {(0, 0, 0): 1}; largest step of the angle 0.99, |exp(i dIm G)-1|<6e-06
+only the critical point without winding has nonzero weight: PASS
+
+==== check1e_n3_b: python3 check1_windings.py n3 0.5 2.5   [exit 0, 41 s]
+  n=3 C=0.50+2.50i: 10 critical points (1 above the maximum on R^n), nonzero |weight|: {(0, 0, 0): 1}; largest step of the angle 1.00, |exp(i dIm G)-1|<2e-05
+only the critical point without winding has nonzero weight: PASS
+
+==== check1e_n1exact: python3 check1_windings.py n1exact   [exit 0, 40 s]
+statements of the proof: 0 of 300 random C violate one; Im F(u_0)<-2 pi for 94 of them
+exact integral over R-i pi against the thimble of u_0 alone, and with the thimble of u=0 (relative deviations):
+  C=0.07+0.25i: weight of u=0: 1; with the density of states: 2e-16 with u_0 alone (term of u=0: 1e-17); without it: 2e+00 and 8e-02 with u_0 alone, 2e-16 with both
+  C=0.10+0.50i: weight of u=0: 1; with the density of states: 1e-15 with u_0 alone (term of u=0: 3e-17); without it: 1e+00 and 1e-02 with u_0 alone, 1e-15 with both
+  C=0.25+0.65i: weight of u=0: 1; with the density of states: 6e-16 with u_0 alone (term of u=0: 7e-17); without it: 1e+00 and 8e-03 with u_0 alone, 9e-16 with both
+  C=0.20+1.10i: weight of u=0: 1; with the density of states: 5e-16 with u_0 alone (term of u=0: 3e-18); without it: 3e-01 and 3e-03 with u_0 alone, 6e-16 with both
+  C=0.40+0.50i: weight of u=0: 1; with the density of states: 4e-16 with u_0 alone (term of u=0: 1e-17); without it: 6e-01 and 1e-02 with u_0 alone, 3e-16 with both
+  C=0.50+0.60i: weight of u=0: 1; with the density of states: 4e-16 with u_0 alone (term of u=0: 2e-17); without it: 8e-01 and 8e-03 with u_0 alone, 3e-16 with both
+  C=0.30+1.50i: weight of u=0: 0; with the density of states: 1e-15 with u_0 alone (term of u=0: 1e-18); without it: 6e-16 and 1e-15 with u_0 alone, 1e-15 with both
+  C=0.20+2.00i: weight of u=0: 0; with the density of states: 6e-16 with u_0 alone (term of u=0: 9e-19); without it: 1e-16 and 6e-16 with u_0 alone, 6e-16 with both
+  C=0.50+1.30i: weight of u=0: 0; with the density of states: 6e-16 with u_0 alone (term of u=0: 1e-18); without it: 1e-16 and 7e-16 with u_0 alone, 7e-16 with both
+  C=1.00+0.30i: weight of u=0: 0; with the density of states: 8e-16 with u_0 alone (term of u=0: 8e-18); without it: 2e-15 and 8e-16 with u_0 alone, 2e-15 with both
+  C=1.30+1.20i: weight of u=0: 0; with the density of states: 5e-16 with u_0 alone (term of u=0: 1e-18); without it: 2e-16 and 4e-16 with u_0 alone, 4e-16 with both
+  C=0.40+4.00i: weight of u=0: 0; with the density of states: 1e-15 with u_0 alone (term of u=0: 4e-19); without it: 4e-16 and 9e-16 with u_0 alone, 9e-16 with both
+Im F(u_0)<-2 pi is possible only for B<0.5216 (there tau=0.629); smallest Im F(u_0)+2 pi for B=0.53, 0.6, 0.8, 1.1, 1.5: 0.076; for B=0.05, 0.2, 0.4, 0.51 it is negative: True
+PASS
+
+==== check1f_integral: python3 check1_all_lengths.py integral   [exit 0, 16 s]
+n=1, mu=1.5, pieces 0.4+0.5i, 0.3+0.6i, 0.5+0.2i, 0.35+0i: integral over the lengths / integral over s - 1 = 1.9e-14
+n=1, mu=2.5, pieces 0.2+0.9i, 0.3-0.4i, 0.3+0.2i, 0.2-0.1i, 0.6+0i: integral over the lengths / integral over s - 1 = 7.0e-14
+n=2, mu=1.5, pieces 0.4+0.5i, 0.5+0.2i | 0.3+0.8i, 0.4-0.3i, 0.2+0.3i: integral over the lengths / integral over s - 1 = 1.1e-13
+n=2, mu=2, pieces 0.5+1i, 0.5+1i, 0.5+1i | 0.5-1.2i, 0.5-1.2i, 0.5-1.2i: integral over the lengths / integral over s - 1 = 2.0e-13
+n=3, mu=1.4, pieces 0.4+0.6i, 0.4+0.6i | 0.4+0.6i, 0.4+0.6i | 0.4+0.6i, 0.4+0.6i: integral over the lengths / integral over s - 1 = 1.0e-13
+n=3, mu=2, pieces 0.6-1i | 0.3+0.7i, 0.5+0i | 0.2+0.2i, 0.4+0.8i: integral over the lengths / integral over s - 1 = 7.6e-14
+n=4, mu=1.6, pieces 0.5+0.8i | 0.4-0.6i | 0.3+0.5i, 0.2+0i | 0.5+0i: integral over the lengths / integral over s - 1 = 9.7e-14
+n=0, pieces 0.6+0i, 0.5+0.8i, 0.4+0.3i, 0.5+0.6i, 0.7+0i: integral over the lengths / integral over s - 1 = 5.9e-15
+n=0, pieces 0.5+0i, 0.6-0.5i, 0.5+0.9i, 0.4-0.2i, 0.3+0.3i, 0.8+0i: integral over the lengths / integral over s - 1 = 2.7e-13
+300 random real polygons with 4 to 8 vertices, two random triangulations: sums over the corners agree, and lambda_13 lambda_24 = lambda_12 lambda_34+lambda_14 lambda_23, to 6.7e-16
+small pieces, n=1, mu=1.5, b=(2+3j): N=50, 100, 200, 400 equal pieces against (2.1): 2.9e-02 1.5e-02 7.5e-03 3.8e-03
+small pieces, n=2, mu=2, b=(1.5-2j): N=50, 100, 200, 400 equal pieces against (2.1): 1.7e-02 8.8e-03 4.4e-03 2.2e-03
+small pieces, n=3, mu=1.5, b=(1+2.5j): N=50, 100, 200, 400 equal pieces against (2.1): 8.6e-03 4.3e-03 2.2e-03 1.1e-03
+bound on |kappa_eps(s)|, 3000 random (eps,s) with |eps|=0.001..2, s<8/|eps|: largest log(|kappa|/bound) = -0.31
+|kappa e^{eps s^2/2}-1|/|eps|, largest value for s^2|eps|<=1, 9, 36 and |eps|=1e-2, 1e-3, 1e-4: 0.063 0.063 0.063 | 0.972 0.980 0.980 | 13.248 13.496 13.525
+PASS
+
+==== check1f_space: python3 check1_all_lengths.py space   [exit 0, 1 s]
+300 random complex polygons with 3 to 9 sides: (C.8) 1e-15; corner terms at a point add up to a_k for a random triangulation 6e-16; (C.10) 6e-16; (C.11) 7e-10 (central differences)
+  random sets of n sides as branes, the other N sides fixed: dimension N+2n-3 in all cases: yes; |dS_t|: norm on the tangent space against the minimum over Q 2e-08
+PASS
+
+==== check1f_saddle: python3 check1_all_lengths.py saddle   [exit 0, 4 s]
+unequal segments, all emission times; pieces of equal modulus, N odd
+n=5, segments 0.253-1.84i 0.253-0.78i 0.253-0.116i 0.253+0.435i 0.253+0.521i, path Euclidean-real-Euclidean, N=311, D=318: |gradient at u_0|/largest term 2e-14; |S_0-limit| 8.4e-07; extra windings higher by 6.02 17.56 35.37
+n=1, segments 0.462-1.11i, path straight, N=105, D=104: |gradient at u_0|/largest term 4e-13; |S_0-limit| 1.3e-04; extra windings higher by 14.82 41.24 80.01
+n=3, segments 0.994-5.65i 0.994-13.3i 0.994+0.957i, path Euclidean-real-Euclidean, N=201, D=204: |gradient at u_0|/largest term 3e-14; |S_0-limit| 2.4e-05; extra windings higher by 1.29 3.31 5.85
+n=4, segments 0.315+0.1i 0.315-4.49i 0.315+0.32i 0.315+0.34i, path straight, N=65, D=70: |gradient at u_0|/largest term 2e-15; |S_0-limit| 6.9e-05; extra windings higher by 5.25 12.89 22.07
+n=3, segments 0.633+4.13i 0.633-0.225i 0.633-3.18i, path Euclidean-real-Euclidean, N=71, D=74: |gradient at u_0|/largest term 9e-15; |S_0-limit| 4.5e-04; extra windings higher by 10.33 33.58 73.46
+n=1, segments 1.33+16.1i, path straight, N=105, D=104: |gradient at u_0|/largest term 2e-13; |S_0-limit| 8.4e-05; extra windings higher by 0.76 2.02 3.42
+n=2, segments 1.18-1.2i 1.18+6.79i, path Euclidean-real-Euclidean, N=113, D=114: |gradient at u_0|/largest term 5e-15; |S_0-limit| 1.4e-04; extra windings higher by 4.29 10.35 18.18
+n=4, segments 2.58-10.7i 2.58+11.8i 2.58+20.2i 2.58-4.36i, path straight, N=89, D=94: |gradient at u_0|/largest term 1e-15; |S_0-limit| 3.9e-04; extra windings higher by 1.70 4.44 8.09
+n=5, segments 0.149+1.31i 0.149-0.221i 0.149+0.309i 0.149+0.0837i 0.149-0.727i, path Euclidean-real-Euclidean, N=243, D=250: |gradient at u_0|/largest term 4e-15; |S_0-limit| 4.6e-07; extra windings higher by 7.26 24.95 59.54
+n=2, segments 0.902+1.36i 0.902-3.14i, path straight, N=89, D=90: |gradient at u_0|/largest term 6e-15; |S_0-limit| 2.7e-04; extra windings higher by 10.33 29.42 58.44
+n=4, segments 1.86-11.2i 1.86-5.41i 1.86+21.7i 1.86+1.32i, path Euclidean-real-Euclidean, N=499, D=504: |gradient at u_0|/largest term 3e-14; |S_0-limit| 1.8e-05; extra windings higher by 3.28 8.75 16.49
+n=1, segments 4.36+15.8i, path straight, N=105, D=104: |gradient at u_0|/largest term 1e-13; |S_0-limit| 7.5e-05; extra windings higher by 1.28 3.33 5.93
+tau=0: geodesics between points at equal or neighbouring times, gaps dt between the times
+n=4, C=21, emission times [0.0, 1.75, -0.88, 1.75]: gap dt=0.22, 0.11, 0.055 (D up to 181): largest |Im l| at the saddle 0.063 0.032 0.016; largest corner phase on the contour 1.087 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -4.3e-03
+n=2, C=2.6, emission times [0.0, 0.0]: gap dt=0.19, 0.095, 0.048 (D up to 9): largest |Im l| at the saddle 0.000 0.000 0.000; largest corner phase on the contour 0.000 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -9.0e-02
+n=2, C=0.548, emission times [0.0, 0.53]: gap dt=0.044, 0.022, 0.011 (D up to 105): largest |Im l| at the saddle 0.002 0.001 0.001; largest corner phase on the contour 1.543 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -3.4e-03
+n=2, C=1.72, emission times [0.0, 1.74]: gap dt=0.14, 0.072, 0.036 (D up to 105): largest |Im l| at the saddle 0.020 0.011 0.005; largest corner phase on the contour 1.485 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -5.3e-03
+n=5, C=13.8, emission times [0.0, -1.27, -1.27, -2.54, 1.27]: gap dt=0.32, 0.16, 0.079 (D up to 123): largest |Im l| at the saddle 0.155 0.079 0.040; largest corner phase on the contour 1.302 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -7.9e-03
+n=4, C=1.4, emission times [0.0, 0.16, -0.16, 0.05]: gap dt=0.014, 0.0068, 0.0034 (D up to 245): largest |Im l| at the saddle 0.010 0.005 0.003; largest corner phase on the contour 1.553 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -2.3e-03
+n=5, C=1.72, emission times [0.0, 0.31, -0.31, -0.1, 0.1]: gap dt=0.026, 0.013, 0.0064 (D up to 251): largest |Im l| at the saddle 0.021 0.010 0.005; largest corner phase on the contour 1.554 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -1.1e-03
+n=4, C=16.4, emission times [0.0, 3.95, -3.95, 0.0]: gap dt=0.33, 0.16, 0.082 (D up to 213): largest |Im l| at the saddle 0.129 0.065 0.033; largest corner phase on the contour 1.369 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -3.8e-03
+n=5, C=1.55, emission times [0.0, -0.2, -0.2, -0.4, -0.6]: gap dt=0.05, 0.025, 0.012 (D up to 123): largest |Im l| at the saddle 0.041 0.021 0.010; largest corner phase on the contour 1.540 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -4.2e-03
+n=2, C=1.32, emission times [0.0, -1.43]: gap dt=0.12, 0.06, 0.03 (D up to 105): largest |Im l| at the saddle 0.014 0.007 0.004; largest corner phase on the contour 1.505 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -4.7e-03
+PASS
+
+==== check1f_points: python3 check1_all_lengths.py points   [exit 0, 7 s]
+equal pieces, 300 random (n,C,N), n<=5, 6<=N<40, |arg C|<=0.98 pi/2: 109384 roots; u_0 found in 300 cases; other points not higher than u_0: 0; smallest difference of Re S: 0.376
+PASS
+
+==== check1f_heights: python3 check1_all_lengths.py heights   [exit 0, 18 s]
+inequalities at Re u=0, 200,000 random (Y,phi): p<=kappa b: smallest relative margin 4.0e-07; kappa b<=(p+q)/2: 1.4e-13; q-p=2 cos(phi)/Y up to 9e-10
+all critical points for 100 random divisions, n<=4, pieces of equal modulus eps, up to three phases phi_t: 10850 points; 294 on the curve through u_0; all others have Re V >= 1.537 * 4 min cos(phi)/eps; Re V(u_0) is below this bound in 87 divisions; violations: 0
+n=2, 51 pieces of length 0.01 and 1000 of length 0.0002: critical point at u=1324.26i with Re V=-17569.9, V(u_0)=5.5731
+n=2, 250 pieces of length 0.0020473 and 251 of length 0.0019449: critical point at u=1.90632e+08i with Re V=-3.80259e+08, V(u_0)=4.9339
+PASS
+
+==== check1f_uniform: python3 check1_all_lengths.py uniform   [exit 0, 30 s]
+(a) n=0..5, Re C=0.05..20, 0<=|Im C|<=10^6, N=3..1001: Re V(u_0) falls with |Im C|; K/4 divided by (pi^2/2)(1+2n/Re C): between 1.0000 and 1.0063
+(b) N = smallest odd number above K/4 (N=5..45), 15 values of Im C with |C|<=N each: 315 cases, 89820 roots; u_0 found in 315 cases, Re V(u_0) / (4 N Re C/|C|^2) <= 0.9809; 2655 points with extra windings on the curve through u_0; all others have Re V / (4 N Re C/|C|^2) >= 2.0175; smallest Re V / Re V(u_0) of all points except u_0: 2.652
+(c) smallest |C|/N (steps of 0.05) at which another critical point is lower than u_0: n=1, Re C=0.5, N=25: |C|/N=2.25, u=0.00-1.00i; n=1, Re C=2, N=11: |C|/N=2.60, u=0.00-1.00i; n=2, Re C=1, N=25: |C|/N=2.40, u=0.00-1.00i; n=3, Re C=5, N=11: |C|/N=3.25, u=-0.00-1.00i; n=1, Re C=0.5, N=3: |C|/N=2.95, u=-0.00+1.01i; n=2, Re C=0.5, N=3: |C|/N=3.80, u=0.05-1.00i; n=3, Re C=0.5, N=3: |C|/N=4.80, u=0.09-0.96i
+PASS
+
+==== check1f_infinity: python3 check1_all_lengths.py infinity   [exit 0, 78 s]
+n=1, pieces per segment (3,), eps=0.5: N=3 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.76e-01 8.94e-01 8.94e-01
+n=2, pieces per segment (1, 2), eps=0.5: N=3 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.75e-01 8.94e-01 8.94e-01
+n=3, pieces per segment (1, 1, 1), eps=0.3: N=3 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.77e-01 8.94e-01 8.94e-01
+n=1, pieces per segment (5,), eps=0.5: N=5 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.09e-01 8.43e-01 8.94e-01
+n=2, pieces per segment (2, 3), eps=0.3: N=5 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.28e-01 8.94e-01 8.94e-01
+n=4, pieces per segment (1, 1, 1, 2), eps=0.5: N=5 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.79e-01 8.94e-01 8.94e-01
+n=2, pieces per segment (3, 4), eps=0.4: N=7 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.33e-01 8.94e-01 8.94e-01
+n=2, pieces per segment (1, 1), eps=0.5: N=2 even: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 1.07e-03 2.84e-04 3.53e-04
+n=2, pieces per segment (2, 2), eps=0.5: N=4 even: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 1.45e-03 4.83e-04 4.10e-04
+n=2, N=2, all Q_k=1, X_b=0: |dS|<=1.415 at A = 2e+05 1e+04 1e+04 3e+03 5e+01
+n=2, N=4, all Q_k=1, X_b=0: |dS|<=1.415 at A = 2e+05 3e+04 5e+03 3e+02 1e+01
+n=2, N=6, all Q_k=1, X_b=0: |dS|<=1.415 at A = 4e+05 1e+05 5e+03 2e+03 3e+02
+PASS
+
+==== check1f_laplace: python3 check1_all_lengths.py laplace   [exit 0, 91 s]
+kappa_e(s), complex e and s: recursion of the Bessel functions, 360 random cases, 1e-13; against K_{2is}(4/e), 40 cases, 9e-14
+no branes, C=2+3i, Euclidean-real-Euclidean, N=61, D=58: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 0.99811-0.00265i  0.99953-0.00066i  0.99988-0.00017i  0.99997-0.00004i
+one replica, C=1+2i, same path, N=129, D=128: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 0.99890-0.00171i  0.99973-0.00043i  0.99993-0.00011i  0.99998-0.00003i
+one replica, C=4-9i, same path, N=121, D=120: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 0.99732+0.00552i  0.99934+0.00138i  0.99983+0.00034i  0.99996+0.00009i
+n=2, C=0.5+1.5i, equal segments, N=79, D=80: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00062-0.00122i  1.00015-0.00031i  1.00004-0.00008i  1.00001-0.00002i
+n=5, C=0.8+2i, equal segments, N=139, D=146: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.01009-0.00109i  1.00251-0.00027i  1.00063-0.00007i  1.00016-0.00002i
+n=3, C=1.5, emission times 0, 0.4, -0.2, N=123, D=126: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00269+0.00000i  1.00067+0.00000i  1.00017+0.00000i  1.00004+0.00000i
+n=4, C=2, emission times 0, 1, -0.5, 0.75, N=489, D=494: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00578+0.00000i  1.00144+0.00000i  1.00036+0.00000i  1.00009-0.00000i
+n=2, unequal segments: C_a=0.102+0.0627i, 0.145-0.7i, N=7, D=8: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00100+0.00057i  1.00025+0.00014i  1.00006+0.00004i  1.00002+0.00001i
+n=2, unequal segments: C_a=0.0635-0.697i, 0.0725+0.797i, N=15, D=16: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00126-0.00046i  1.00031-0.00011i  1.00008-0.00003i  1.00002-0.00001i
+n=2, unequal segments: C_a=0.336+0.298i, 0.0904-0.745i, N=9, D=10: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00084+0.00039i  1.00021+0.00010i  1.00005+0.00002i  1.00001+0.00001i
+n=3, unequal segments: C_a=0.0255+0.359i, 0.0424-0.598i, 0.0204+0.118i, N=9, D=12: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00384+0.00012i  1.00096+0.00003i  1.00024+0.00001i  1.00006+0.00000i
+n=3, unequal segments: C_a=0.0482+0.397i, 0.0723-0.596i, 0.168+0.0296i, N=13, D=16: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00363+0.00016i  1.00091+0.00004i  1.00023+0.00001i  1.00006+0.00000i
+n=4, unequal segments: C_a=0.12+0.434i, 0.153-0.887i, 0.209+0i, 0.0723+0.596i, N=15, D=20: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00668-0.00011i  1.00167-0.00003i  1.00042-0.00001i  1.00010-0.00000i
+PASS
+
+==== check1f_insertions: python3 check1_all_lengths.py insertions   [exit 0, 58 s]
+n=2, N=3, eps=0.1, phases 0.6 | -1.3 -1.1, D=4: exact / (saddle u_0 + one loop), M=4, 8, 16, 32: without insertion 1.0093+0.0009i  1.0047+0.0005i  1.0023+0.0002i  1.0012+0.0001i; with insertion 1.0140-0.0003i  1.0070-0.0002i  1.0035-0.0001i  1.0017-0.0000i; the lowest other critical point is higher by 22.42 M; cancellation in the last sum 3e+07
+n=2, N=5, eps=0.1, phases 1.35 1.1 | -1.35 -0.4 1.2, D=6: exact / (saddle u_0 + one loop), M=4, 8, 16, 32: without insertion 1.0088-0.0011i  1.0044-0.0005i  1.0022-0.0003i  1.0011-0.0001i; with insertion 1.0048+0.0004i  1.0024+0.0002i  1.0012+0.0001i  1.0006+0.0001i; the lowest other critical point is higher by 16.75 M; cancellation in the last sum 8e+05
+n=2, N=5, eps=0.12, phases -1.3 -1.2 -1.3 | 1.3 1.2, D=6: exact / (saddle u_0 + one loop), M=4, 8, 16, 32: without insertion 1.0092+0.0012i  1.0046+0.0006i  1.0023+0.0003i  1.0012+0.0001i; with insertion 0.9851-0.0047i  0.9924-0.0024i  0.9962-0.0012i  0.9981-0.0006i; the lowest other critical point is higher by 16.76 M; cancellation in the last sum 2e+03
+n=2, N=7, eps=0.08, phases 1.3 1.35 0 | -1.3 -1.35 -1.2 0.5, D=8: exact / (saddle u_0 + one loop), M=4, 8, 16, 32: without insertion 1.0085+0.0003i  1.0043+0.0001i  1.0021+0.0001i  1.0011+0.0000i; with insertion 1.1557-0.0001i  1.0725-0.0000i  1.0350-0.0000i  1.0172-0.0000i; the lowest other critical point is higher by 21.65 M; cancellation in the last sum 2e+00
+n=1, N=3, eps=0.1, phases 0.6 0 0, D=2: exact / (saddle u_0 + one loop), M=4, 8, 16, 32: without insertion 0.9987-0.0003i  0.9994-0.0001i  0.9997-0.0001i  0.9998-0.0000i; with insertion 0.9993-0.0000i  0.9996-0.0000i  0.9998-0.0000i  0.9999-0.0000i; the lowest other critical point is higher by 82.49 M; cancellation in the last sum 2e+03
+n=1, N=5, eps=0.1, phases -0.6 -0.5 0.4 0 0, D=4: exact / (saddle u_0 + one loop), M=4, 8, 16, 32: without insertion 0.9975+0.0003i  0.9988+0.0002i  0.9994+0.0001i  0.9997+0.0000i; with insertion 0.9976+0.0003i  0.9988+0.0001i  0.9994+0.0001i  0.9997+0.0000i; the lowest other critical point is higher by 72.26 M; cancellation in the last sum 2e+00
+n=3, N=3, eps=0.15, phases 1.2 | -1.3 | 0.9, D=6: exact / (saddle u_0 + one loop), M=4, 8, 16, 32: without insertion 1.0303-0.0009i  1.0150-0.0005i  1.0075-0.0002i  1.0037-0.0001i; with insertion 0.9819+0.0008i  0.9909+0.0004i  0.9954+0.0002i  0.9977+0.0001i; the lowest other critical point is higher by 14.27 M; cancellation in the last sum 5e+00
+n=3, N=5, eps=0.12, phases 1.3 -0.5 | -1.25 | 1.1 -1.3, D=8: exact / (saddle u_0 + one loop), M=4, 8, 16, 32: without insertion 1.0297+0.0005i  1.0147+0.0003i  1.0073+0.0001i  1.0037+0.0001i; with insertion 1.0684-0.0015i  1.0333-0.0007i  1.0164-0.0004i  1.0082-0.0002i; the lowest other critical point is higher by 17.86 M; cancellation in the last sum 2e+00
+n=2, N=2, eps=0.1, phases 1.2 | -1.3, D=3: exact / (saddle u_0 + one loop), M=4, 8, 16, 32: without insertion 1.0102+0.0000i  1.0051+0.0000i  1.0025-0.0000i  1.0013-0.0000i; with insertion 1.0024+0.0003i  1.0012+0.0002i  1.0006+0.0001i  1.0003+0.0000i; the lowest other critical point is higher by 19.12 M; cancellation in the last sum 1e+00
+n=2, N=4, eps=0.1, phases 1.3 -0.4 | -1.2 0.7, D=5: exact / (saddle u_0 + one loop), M=4, 8, 16, 32: without insertion 1.0088-0.0002i  1.0044-0.0001i  1.0022-0.0001i  1.0011-0.0000i; with insertion 1.0599+0.0017i  1.0290+0.0008i  1.0143+0.0004i  1.0071+0.0002i; the lowest other critical point is higher by 21.31 M; cancellation in the last sum 2e+00
+PASS
+
+==== check1f_thimble: python3 check1_all_lengths.py thimble   [exit 0, 53 s]
+equal moduli 0.699, phases -0.618 0.299 0.805: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000+0.000000i 1.000000+0.000000i 1.000000+0.000000i
+equal moduli 0.456, phases -1.373 -0.182 -0.044: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000-0.000000i 1.000000-0.000000i 1.000000-0.000000i
+equal moduli 0.0755, phases 0.825 -0.535 0.595: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000-0.000000i 1.000000+0.000000i 1.000000+0.000000i
+equal moduli 0.144, phases 0.698 -0.639 0.820: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000-0.000000i 1.000000+0.000000i 1.000000+0.000000i
+equal moduli 0.967, phases 0.604 0.158 1.227: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000+0.000000i 1.000000+0.000000i 1.000000+0.000000i
+equal moduli 0.0808, phases -0.377 0.307 -0.065: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000+0.000000i 1.000000-0.000000i 1.000000-0.000000i
+different moduli 0.2434, 0.3858, 1.1837, phases 0.3505, 0.6905, -1.0088: critical point at E_02=0.1654-0.3051i, E_13=0.9314+0.5075i (gradient 2e-14) lower than u_0 by 0.4586
+  integral over R^2 / integral over the thimble of u_0 for M=1, 2, 3, 4: 1.362938-0.111836i 1.117309+0.216561i 0.881955+0.104037i 0.918188-0.057449i; (difference) / (integral over the thimble of the lower point): 1.000000+0.000000i 1.000000-0.000000i 0.999999-0.000001i 0.999206-0.000051i
+PASS
+
+==== check1f_times: python3 check1_all_lengths.py times   [exit 0, 256 s]
+blocks of 1+1 replicas, N_B=3, 3, M beta=0.5, 4 lengths + 1 times: C_B=0.5000 0.5000 at the saddle (|B| M beta=0.5 0.5), gradient 1e-14; integral / (joint saddle + one loop), M=4 8 16 32: 1.0013  1.0006  1.0003  1.0002; with random factors: 0.9972-0.0003i  0.9986-0.0001i  0.9993-0.0001i  0.9996-0.0000i; integrand at the ends of the times 5e-14; 40 other critical points found, 24 of them lower, the lowest of the others higher by 14.965 M
+blocks of 2+1 replicas, N_B=3, 3, M beta=0.3, 6 lengths + 1 times: C_B=0.1701 0.7299 at the saddle (|B| M beta=0.6 0.3), gradient 2e-14; integral / (joint saddle + one loop), M=4 8 16 32: 1.0210  1.0103  1.0051  1.0025; with random factors: 1.0313+0.0006i  1.0153+0.0003i  1.0076+0.0001i  1.0038+0.0001i; integrand at the ends of the times 4e-12; 59 other critical points found, 31 of them lower, the lowest of the others higher by 1.048 M
+blocks of 2+1 replicas, N_B=3, 3, M beta=1, 6 lengths + 1 times: C_B=0.9535 2.0465 at the saddle (|B| M beta=2 1), gradient 3e-15; integral / (joint saddle + one loop), M=4 8 16 32: 1.0238  1.0116  1.0057  1.0028; with random factors: 0.9917+0.0047i  0.9958+0.0022i  0.9979+0.0011i  0.9989+0.0005i; integrand at the ends of the times 7e-11; 61 other critical points found, 34 of them lower, the lowest of the others higher by 1.564 M
+blocks of 2+1 replicas, N_B=5, 5, M beta=0.5, 10 lengths + 1 times: C_B=0.3627 1.1373 at the saddle (|B| M beta=1 0.5), gradient 2e-14; integral / (joint saddle + one loop), M=4 8 16 32: 1.0220  1.0107  1.0053  1.0026; with random factors: 1.0147-0.0011i  1.0073-0.0005i  1.0036-0.0002i  1.0018-0.0001i; integrand at the ends of the times 6e-12; 254 other critical points found, 108 of them lower, the lowest of the others higher by 0.135 M
+blocks of 2+1 replicas, N_B=7, 9, M beta=0.8, 16 lengths + 1 times: C_B=0.7000 1.7000 at the saddle (|B| M beta=1.6 0.8), gradient 5e-14; integral / (joint saddle + one loop), M=4 8 16 32: 1.0201  1.0098  1.0048  1.0024; with random factors: 1.2140+0.0319i  1.0988+0.0134i  1.0476+0.0062i  1.0234+0.0030i; integrand at the ends of the times 6e-10
+blocks of 2+1+1 replicas, N_B=3, 3, 3, M beta=0.4, 8 lengths + 2 times: C_B=0.1650 0.7175 0.7175 at the saddle (|B| M beta=0.8 0.4 0.4), gradient 2e-14; integral / (joint saddle + one loop), M=4 8 16: 1.0260  1.0127  1.0063; with random factors: 1.0109-0.0007i  1.0054-0.0004i  1.0027-0.0002i; integrand at the ends of the times 4e-15
+blocks of 3+1 replicas, N_B=5, 3, M beta=1.5, 10 lengths + 1 times: C_B=1.4680 4.5320 at the saddle (|B| M beta=4.5 1.5), gradient 2e-14; integral / (joint saddle + one loop), M=8 16 32: 1.0283  1.0139  1.0069; with random factors: 1.0466+0.0043i  1.0230+0.0019i  1.0115+0.0009i; integrand at the ends of the times 9e-11; 155 other critical points found, 65 of them lower, the lowest of the others higher by 1.212 M
+blocks of 2+1 replicas, N_B=3, 3, M beta=1, 6 lengths + 1 times: C_B=0.8053 2.1947 at the saddle (|B| M beta=2 1), gradient 1e-15; integral / (joint saddle + one loop), M=4 8 16 32: 1.0161  1.0079  1.0039  1.0019; with random factors: 1.0071+0.0076i  1.0034+0.0037i  1.0016+0.0018i  1.0008+0.0009i; integrand at the ends of the times 4e-10; factor exp(0.6 M C_1): the points with the angles (4 pi, 0) and (0, 4 pi) are higher than the saddle by 0.878 M and -3.952 M
+blocks of 2+1 replicas, N_B=3, 3, M beta=1, 6 lengths + 1 times: C_B=1.1730 1.8270 at the saddle (|B| M beta=2 1), gradient 8e-16; integral / (joint saddle + one loop), M=4 8 16 32: 1.0235  1.0116  1.0057  1.0029; with random factors: 0.9857+0.0000i  0.9929+0.0000i  0.9964+0.0000i  0.9982+0.0000i; integrand at the ends of the times 2e-11; factor exp(-0.8 M C_1): the points with the angles (4 pi, 0) and (0, 4 pi) are higher than the saddle by -3.498 M and 0.776 M
+blocks of 2+1 replicas, M beta=0.3: heights/M above the saddle for N_B=3 9 33 101 of the points with the angles (4 pi, 0 pi): -1.64464 -0.18188 -0.01353 -0.00144, leading order for N_B=101: -0.00144; (0 pi, 4 pi): -3.94678 -0.45915 -0.03436 -0.00367, leading order for N_B=101: -0.00367; (4 pi, 2 pi): 45.54 49.01 49.42 49.45
+blocks of 2+1 replicas, M beta=1: heights/M above the saddle for N_B=3 9 33 101 of the points with the angles (4 pi, 0 pi): -1.11303 -0.11704 -0.00866 -0.00092, leading order for N_B=101: -0.00092; (0 pi, 4 pi): -2.15484 -0.24191 -0.01803 -0.00193, leading order for N_B=101: -0.00193; (4 pi, 2 pi): 15.83 17.39 17.57 17.58
+blocks of 1+1 replicas, M beta=0.1, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 116.524 M, 116.526 M to 0.008106 M, 8.287e-07 M, where |C_B|=N_B; smallest Re C_B 0.1000, 0.1000
+blocks of 1+1 replicas, M beta=0.5, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 31.289 M, 31.290 M to 0.009544 M, 9.759e-07 M, where |C_B|=N_B; smallest Re C_B 0.5000, 0.5000
+blocks of 1+1 replicas, M beta=2, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 11.496 M, 11.496 M to 0.01525 M, 1.561e-06 M, where |C_B|=N_B; smallest Re C_B 2.0000, 2.0000
+blocks of 2+1 replicas, M beta=0.3, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 20.167 M, 20.167 M to 15.11 M, 15.11 M, where Re C_B=0, C_1=-0.002+0.460i
+blocks of 2+1 replicas, M beta=0.5, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 15.453 M, 15.453 M to 8.897 M, 8.897 M, where Re C_B=0, C_1=-0.003+1.438i
+blocks of 2+1 replicas, M beta=0.8, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 12.055 M, 12.055 M to 0.0161 M, 1.648e-06 M, where |C_B|=N_B; smallest Re C_B 0.1154, 0.1152
+blocks of 2+1 replicas, M beta=1, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 10.676 M, 10.676 M to 0.01689 M, 1.729e-06 M, where |C_B|=N_B; smallest Re C_B 0.4254, 0.4251
+blocks of 2+1 replicas, M beta=2, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 7.129 M, 7.129 M to 0.02313 M, 2.279e-06 M, where |C_B|=N_B; smallest Re C_B 1.9563, 1.9561
+blocks of 2+1 replicas, M beta=5, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 3.819 M, 3.819 M to 0.03978 M, 4.101e-06 M, where |C_B|=N_B; smallest Re C_B 6.4854, 6.4852
+blocks of 2+1 replicas, M beta=20, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 1.197 M, 1.197 M to 0.1226 M, 1.285e-05 M, where |C_B|=N_B; smallest Re C_B 28.9987, 28.9985
+blocks of 2+2 replicas, M beta=0.1, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 16.049 M, 16.049 M to 0.01619 M, 1.657e-06 M, where |C_B|=N_B; smallest Re C_B 0.2000, 0.2000
+blocks of 2+2 replicas, M beta=1, N_B=101, 10001: on the manifold of steepest descent of the times the real part falls from 7.398 M, 7.398 M to 0.02284 M, 2.342e-06 M, where |C_B|=N_B; smallest Re C_B 2.0000, 2.0000
+PASS
+
+==== check1e_borel_n1_a: python3 check22_borel.py 1 26 0.1 1 0.3 1 0.5 0.6   [exit 0, 23 s]
+  n=1 C=0.10+1.00i: Im F(u_0)/2pi=-1.214; M=3.7: |exact/Borel sum at u_0 - 1|=4e-08, one term of a point u=0: 4e-08 -> weight 1.000000 (error estimate 7e-11)
+  n=1 C=0.30+1.00i: Im F(u_0)/2pi=-1.096; M=2.3: |exact/Borel sum at u_0 - 1|=5e-06, one term of a point u=0: 5e-06 -> weight 1.000000 (error estimate 2e-09)
+  n=1 C=0.50+0.60i: Im F(u_0)/2pi=-1.033; M=2.3: |exact/Borel sum at u_0 - 1|=3e-09, one term of a point u=0: 3e-09 -> weight 1.000000 (error estimate 1e-04)
+weights of the points u=0: PASS
+
+==== check1e_borel_n1_b: python3 check22_borel.py 1 26 0.5 1 1 1 0.6 -0.8   [exit 0, 23 s]
+  n=1 C=0.50+1.00i: Im F(u_0)/2pi=-0.950; M=5.3: |exact/Borel sum at u_0 - 1|=1e-20, one term of a point u=0: 2e-14 -> weight -0.000001 (error estimate 2e-05)
+  n=1 C=1.00+1.00i: Im F(u_0)/2pi=-0.613; M=3.7: |exact/Borel sum at u_0 - 1|=4e-19, one term of a point u=0: 2e-10 -> weight -0.000000 (error estimate 2e-08)
+  n=1 C=0.60-0.80i: Im F(u_0)/2pi=+0.899; M=3.7: |exact/Borel sum at u_0 - 1|=1e-17, one term of a point u=0: 3e-12 -> weight -0.000004 (error estimate 5e-06)
+weights of the points u=0: PASS
+
+==== check1e_borel_n2_a: python3 check22_borel.py 2 26 0.1 0.3 0.3 0.3 0.5 1.5   [exit 0, 22 s]
+  n=2 C=0.10+0.30i: Im F(u_0)/2pi=-0.390; M=3.7: |exact/Borel sum at u_0 - 1|=5e-19, one term of a point u=0: 2e-11 -> weight -0.000000 (error estimate 7e-07)
+  n=2 C=0.30+0.30i: Im F(u_0)/2pi=-0.242; M=3.7: |exact/Borel sum at u_0 - 1|=3e-18, one term of a point u=0: 1e-10 -> weight -0.000000 (error estimate 7e-08)
+  n=2 C=0.50+1.50i: Im F(u_0)/2pi=-0.359; M=5.3: |exact/Borel sum at u_0 - 1|=3e-21, one term of a point u=0: 2e-09 -> weight -0.000000 (error estimate 1e-10)
+weights of the points u=0: PASS
+
+==== check1e_borel_n2_b: python3 check22_borel.py 2 26 0.1 1 1 2 0.2 -0.7   [exit 0, 18 s]
+  n=2 C=0.10+1.00i: Im F(u_0)/2pi=-0.442; M=5.3: |exact/Borel sum at u_0 - 1|=1e-21, one term of a point u=0: 3e-11 -> weight 0.000000 (error estimate 5e-10)
+  n=2 C=1.00+2.00i: Im F(u_0)/2pi=-0.303; M=5.3: |exact/Borel sum at u_0 - 1|=2e-21, one term of a point u=0: 4e-08 -> weight 0.000000 (error estimate 8e-12)
+  n=2 C=0.20-0.70i: Im F(u_0)/2pi=+0.393; M=3.7: |exact/Borel sum at u_0 - 1|=4e-18, one term of a point u=0: 6e-09 -> weight 0.000000 (error estimate 2e-08)
+weights of the points u=0: PASS
+
+==== check1e_borel_n3: python3 check22_borel.py 3 26 0.5 1.5 0.3 2 0.2 0.5 1 1   [exit 0, 26 s]
+  n=3 C=0.50+1.50i: Im F(u_0)/2pi=-0.165; M=5.3: |exact/Borel sum at u_0 - 1|=7e-21, one term of a point u=0: 2e-07 -> weight -0.000000 (error estimate 7e-12)
+  n=3 C=0.30+2.00i: Im F(u_0)/2pi=-0.207; M=5.3: |exact/Borel sum at u_0 - 1|=1e-20, one term of a point u=0: 4e-07 -> weight -0.000000 (error estimate 1e-12)
+  n=3 C=0.20+0.50i: Im F(u_0)/2pi=-0.088; M=5.3: |exact/Borel sum at u_0 - 1|=1e-21, one term of a point u=0: 7e-09 -> weight 0.000000 (error estimate 2e-11)
+  n=3 C=1.00+1.00i: Im F(u_0)/2pi=-0.097; M=5.3: |exact/Borel sum at u_0 - 1|=2e-21, one term of a point u=0: 2e-07 -> weight -0.000000 (error estimate 4e-13)
+weights of the points u=0: PASS
+
+==== check1e_borel_n5: python3 check22_borel.py 5 26 0.3 1   [exit 0, 8 s]
+  n=5 C=0.30+1.00i: Im F(u_0)/2pi=-0.038; M=5.3: |exact/Borel sum at u_0 - 1|=4e-20, one term of a point u=0: 5e-05 -> weight -0.000000 (error estimate 4e-14)
+weights of the points u=0: PASS
+
+==== check1e_borel_Z_n1_a: python3 check22_borel.py 1 26 q=Z 0.1 1 0.3 1 0.5 0.6 0.5 1   [exit 0, 17 s]
+  n=1 C=0.10+1.00i: |Im F(u_0)|/2pi=1.214; M=2.3: |Z_n/Borel sum at u_0 - 1|=6e-36 (error estimate 9e-37); e^{-M F(u_0)}=2e-05
+  n=1 C=0.30+1.00i: |Im F(u_0)|/2pi=1.096; M=2.3: |Z_n/Borel sum at u_0 - 1|=2e-36 (error estimate 8e-36); e^{-M F(u_0)}=2e-06
+  n=1 C=0.50+0.60i: |Im F(u_0)|/2pi=1.033; M=3.7: |Z_n/Borel sum at u_0 - 1|=8e-36 (error estimate 3e-35); e^{-M F(u_0)}=4e-15
+  n=1 C=0.50+1.00i: |Im F(u_0)|/2pi=0.950; M=2.3: |Z_n/Borel sum at u_0 - 1|=2e-36 (error estimate 2e-35); e^{-M F(u_0)}=7e-07
+Z_n = Borel sum at u_0: PASS
+
+==== check1e_borel_Z_n1_b: python3 check22_borel.py 1 26 q=Z 1 0 2 1 0.4 -0.7   [exit 0, 9 s]
+  n=1 C=1.00+0.00i: |Im F(u_0)|/2pi=0.000; M=2.3: |Z_n/Borel sum at u_0 - 1|=1e-35 (error estimate 5e-36); e^{-M F(u_0)}=4e-10
+  n=1 C=2.00+1.00i: |Im F(u_0)|/2pi=0.277; M=5.3: |Z_n/Borel sum at u_0 - 1|=2e-35 (error estimate 6e-36); e^{-M F(u_0)}=3e-12
+  n=1 C=0.40-0.70i: |Im F(u_0)|/2pi=1.159; M=2.3: |Z_n/Borel sum at u_0 - 1|=2e-35 (error estimate 3e-35); e^{-M F(u_0)}=1e-08
+Z_n = Borel sum at u_0: PASS
+
+==== check1e_borel_Z_n2: python3 check22_borel.py 2 26 q=Z 0.3 0.3 1 2 1 0   [exit 0, 11 s]
+  n=2 C=0.30+0.30i: |Im F(u_0)|/2pi=0.242; M=5.3: |Z_n/Borel sum at u_0 - 1|=4e-31 (error estimate 7e-28); e^{-M F(u_0)}=9e-16
+  n=2 C=1.00+2.00i: |Im F(u_0)|/2pi=0.303; M=5.3: |Z_n/Borel sum at u_0 - 1|=1e-28 (error estimate 5e-26); e^{-M F(u_0)}=2e-08
+  n=2 C=1.00+0.00i: |Im F(u_0)|/2pi=0.000; M=5.3: |Z_n/Borel sum at u_0 - 1|=7e-31 (error estimate 2e-27); e^{-M F(u_0)}=4e-12
+Z_n = Borel sum at u_0: PASS
+
+==== check1e_borel_Z_n3: python3 check22_borel.py 3 26 q=Z 0.5 1.5 0.3 2   [exit 0, 7 s]
+  n=3 C=0.50+1.50i: |Im F(u_0)|/2pi=0.165; M=5.3: |Z_n/Borel sum at u_0 - 1|=7e-28 (error estimate 2e-24); e^{-M F(u_0)}=8e-08
+  n=3 C=0.30+2.00i: |Im F(u_0)|/2pi=0.207; M=5.3: |Z_n/Borel sum at u_0 - 1|=2e-27 (error estimate 1e-24); e^{-M F(u_0)}=2e-07
+Z_n = Borel sum at u_0: PASS
+
+==== check1e_borel_q2_n2: python3 check22_borel.py 2 30 q=2 8 0.1 8 -0.1   [exit 0, 9 s]
+  n=2 q=2 C=8.00+0.10i, M=3.1: |exact/Borel sum at the saddle - 1|=2e-16; e^{M(V(p)-V)} for p=2 pi (q-J), J=1..3: 9e-08 5e-10 9e-08; all weights below 3e-07
+  n=2 q=2 C=8.00-0.10i, M=3.1: |exact/Borel sum at the saddle - 1|=2e-16; e^{M(V(p)-V)} for p=2 pi (q-J), J=1..3: 9e-08 5e-10 9e-08; all weights below 3e-07
+weights of all points below the saddle: PASS
+
+==== check1e_borel_q2_n3: python3 check22_borel.py 3 30 q=2 10 0.1 10 -0.1   [exit 0, 7 s]
+  n=3 q=2 C=10.00+0.10i, M=5.3: |exact/Borel sum at the saddle - 1|=9e-23; e^{M(V(p)-V)} for p=2 pi (q-J), J=1..3: 1e-09 2e-12 1e-09; all weights below 5e-11
+  n=3 q=2 C=10.00-0.10i, M=5.3: |exact/Borel sum at the saddle - 1|=9e-23; e^{M(V(p)-V)} for p=2 pi (q-J), J=1..3: 1e-09 2e-12 1e-09; all weights below 5e-11
+weights of all points below the saddle: PASS
+
+==== check1e_borel_q3_n3: python3 check22_borel.py 3 30 q=3 15 0.1 15 -0.1   [exit 0, 7 s]
+  n=3 q=3 C=15.00+0.10i, M=1.9: |exact/Borel sum at the saddle - 1|=1e-12; e^{M(V(p)-V)} for p=2 pi (q-J), J=1..5: 9e-05 4e-07 6e-08 4e-07 9e-05; all weights below 2e-05
+  n=3 q=3 C=15.00-0.10i, M=1.9: |exact/Borel sum at the saddle - 1|=1e-12; e^{M(V(p)-V)} for p=2 pi (q-J), J=1..5: 9e-05 4e-07 6e-08 4e-07 9e-05; all weights below 2e-05
+weights of all points below the saddle: PASS
+
+==== check1e_borel_q3_n4: python3 check22_borel.py 4 30 q=3 15 0.1 15 -0.1   [exit 0, 8 s]
+  n=4 q=3 C=15.00+0.10i, M=1.9: |exact/Borel sum at the saddle - 1|=3e-13; e^{M(V(p)-V)} for p=2 pi (q-J), J=1..5: 2e-04 1e-06 3e-07 1e-06 2e-04; all weights below 1e-06
+  n=4 q=3 C=15.00-0.10i, M=1.9: |exact/Borel sum at the saddle - 1|=3e-13; e^{M(V(p)-V)} for p=2 pi (q-J), J=1..5: 2e-04 1e-06 3e-07 1e-06 2e-04; all weights below 1e-06
+weights of all points below the saddle: PASS
+
+==== check1e_borel_sinh3: python3 check22_borel.py 3 30 q=S 15 0 20 0 15 0.1   [exit 0, 39 s]
+  n=3 C=15.00+0.00i, M=1.9: |pi|=3: |exact/Borel sum at the saddle with 6 pi - 1|=7.8e-07, coefficient of the saddle with 2 pi: -2.99999689+0.0e+00i (error estimate 2e-05); |pi|=2: |exact/Borel sum at the saddle with 4 pi - 1|=2.2e-04, the rest divided by the edge term: 1.00000000 (error estimate 1e-09)
+  n=3 C=20.00+0.00i, M=1.9: |pi|=3: |exact/Borel sum at the saddle with 6 pi - 1|=1.3e-05, coefficient of the saddle with 2 pi: -2.99999993+0.0e+00i (error estimate 4e-07); |pi|=2: |exact/Borel sum at the saddle with 4 pi - 1|=8.9e-04, the rest divided by the edge term: 1.00000000 (error estimate 2e-10)
+  n=3 C=15.00+0.10i, M=1.9: |pi|=3: |exact/Borel sum at the saddle with 6 pi - 1|=7.9e-07, coefficient of the saddle with 2 pi: -2.99999691-3.2e-07i (error estimate 2e-05); |pi|=2: |exact/Borel sum at the saddle with 4 pi - 1|=2.2e-04, the rest divided by the edge term: 1.00000000 (error estimate 8e-10)
+second exponential of the density of states: PASS
+
+==== check1d_0: python3 check1_asymptotics.py 0   [exit 0, 2 s]
+n=1 B=1.00 tau=2.00 u0=1.1088-1.4093i y_cross=-0.680  exact/saddle, M=5,10,20,40,80,160: ['1.02296+0.03763i', '1.01161+0.01859i', '1.00584+0.00924i', '1.00293+0.00460i', '1.00146+0.00230i', '1.00073+0.00115i']
+   M=5: |thimble/real-line(mpmath, 40 digits, converged step 0.02) - 1| = 1.6e-15
+   M=10: |thimble/real-line(mpmath, 60 digits, converged step 0.01) - 1| = 3.3e-15
+
+==== check1d_1: python3 check1_asymptotics.py 1   [exit 0, 1 s]
+n=2 B=0.50 tau=1.50 u0=1.2034-0.9840i y_cross=-0.376  exact/saddle, M=5,10,20,40,80,160: ['1.13652+0.04077i', '1.06478+0.01910i', '1.03159+0.00925i', '1.01560+0.00455i', '1.00775+0.00226i', '1.00386+0.00113i']
+   M=5: |thimble/real-line(mpmath, 40 digits, converged step 0.02) - 1| = 2.0e-15
+   M=10: |thimble/real-line(mpmath, 60 digits, converged step 0.02) - 1| = 2.8e-15
+
+==== check1d_2: python3 check1_asymptotics.py 2   [exit 0, 2 s]
+n=3 B=0.30 tau=2.00 u0=0.9172-0.5397i y_cross=-0.215  exact/saddle, M=5,10,20,40,80,160: ['1.33668+0.03165i', '1.15188+0.01418i', '1.07232+0.00672i', '1.03531+0.00327i', '1.01745+0.00161i', '1.00867+0.00080i']
+   M=5: |thimble/real-line(mpmath, 40 digits, converged step 0.02) - 1| = 1.1e-15
+   M=10: |thimble/real-line(mpmath, 60 digits, converged step 0.02) - 1| = 2.3e-15
+
+==== check1d_3: python3 check1_asymptotics.py 3   [exit 0, 3 s]
+n=2 B=0.20 tau=5.00 u0=0.4869-0.7118i y_cross=-0.435  exact/saddle, M=5,10,20,40,80,160: ['1.15846+0.14300i', '1.07722+0.06651i', '1.03814+0.03209i', '1.01895+0.01576i', '1.00945+0.00781i', '1.00472+0.00389i']
+   M=5: |thimble/real-line(mpmath, 40 digits, converged step 0.01) - 1| = 4.5e-16
+   M=10: |thimble/real-line(mpmath, 60 digits, converged step 0.005) - 1| = 2.5e-15
+
+==== check2_curve_k10: python3 check2_realtime_replicas.py curve 10   [exit 0, 5 s]
+k=10 dim B=800 mean Heisenberg time 2 pi D ~ 15174
+k=10 T=   100 N=kT/2pi=   159.2  TrR^n sim/planar n=2,3,4: 0.8977 0.8314 0.7735   S_vN sim 4.0385 planar 3.8843
+k=10 T=   300 N=kT/2pi=   477.5  TrR^n sim/planar n=2,3,4: 0.9622 0.9376 0.9158   S_vN sim 4.9695 planar 4.9127
+k=10 T=  1000 N=kT/2pi=  1591.5  TrR^n sim/planar n=2,3,4: 0.9857 0.9745 0.9647   S_vN sim 5.8901 planar 5.8719
+k=10 T=  3000 N=kT/2pi=  4774.6  TrR^n sim/planar n=2,3,4: 0.9974 0.9987 1.0059   S_vN sim 6.3925 planar 6.3889
+k=10 T= 10000 N=kT/2pi= 15915.5  TrR^n sim/planar n=2,3,4: 1.0028 1.0143 1.0404   S_vN sim 6.5887 planar 6.5893
+
+==== check2_curve_k60: python3 check2_realtime_replicas.py curve 60   [exit 0, 5 s]
+k=60 dim B=800 mean Heisenberg time 2 pi D ~ 15174
+k=60 T=   100 N=kT/2pi=   954.9  TrR^n sim/planar n=2,3,4: 0.9198 0.8654 0.8165   S_vN sim 5.6192 planar 5.5006
+k=60 T=   300 N=kT/2pi=  2864.8  TrR^n sim/planar n=2,3,4: 0.9786 0.9611 0.9449   S_vN sim 6.2281 planar 6.2005
+k=60 T=  1000 N=kT/2pi=  9549.3  TrR^n sim/planar n=2,3,4: 0.9970 0.9941 0.9914   S_vN sim 6.5345 planar 6.5320
+k=60 T=  3000 N=kT/2pi= 28647.9  TrR^n sim/planar n=2,3,4: 0.9990 0.9978 0.9970   S_vN sim 6.6281 planar 6.6274
+k=60 T= 10000 N=kT/2pi= 95493.0  TrR^n sim/planar n=2,3,4: 1.0017 1.0061 1.0147   S_vN sim 6.6602 planar 6.6608
+
+==== check2_curve_k200: python3 check2_realtime_replicas.py curve 200   [exit 0, 5 s]
+k=200 dim B=800 mean Heisenberg time 2 pi D ~ 15174
+k=200 T=   100 N=kT/2pi=  3183.1  TrR^n sim/planar n=2,3,4: 0.9484 0.9037 0.8621   S_vN sim 6.3056 planar 6.2467
+k=200 T=   300 N=kT/2pi=  9549.3  TrR^n sim/planar n=2,3,4: 0.9898 0.9780 0.9658   S_vN sim 6.5397 planar 6.5320
+k=200 T=  1000 N=kT/2pi= 31831.0  TrR^n sim/planar n=2,3,4: 0.9999 1.0005 1.0021   S_vN sim 6.6324 planar 6.6322
+k=200 T=  3000 N=kT/2pi= 95493.0  TrR^n sim/planar n=2,3,4: 1.0002 1.0006 1.0014   S_vN sim 6.6608 planar 6.6608
+k=200 T= 10000 N=kT/2pi=318309.9  TrR^n sim/planar n=2,3,4: 1.0005 1.0017 1.0040   S_vN sim 6.6707 planar 6.6709
+
+==== check2_imag_M3_b1: python3 check2_imaginary_times.py 3 1   [exit 0, 6 s]
+M=  3 b=1.00  sigma*/b=1.13052 (M->oo formula (4.2): 1.05680, ratio-1=+0.0698)  shifted/direct-1=3.0e-08  max|integrand|/saddle=1.000000 at tau=0.0e+00  saddle+1-loop/exact=0.94736  int|real-axis integrand|/exact=1.22e+03
+
+==== check2_imag_M6_b1: python3 check2_imaginary_times.py 6 1   [exit 0, 6 s]
+M=  6 b=1.00  sigma*/b=1.09182 (M->oo formula (4.2): 1.05680, ratio-1=+0.0331)  shifted/direct-1=2.0e-11  max|integrand|/saddle=1.000000 at tau=0.0e+00  saddle+1-loop/exact=0.97566  int|real-axis integrand|/exact=1.86e+06
+
+==== check2_imag_M12_b1: python3 check2_imaginary_times.py 12 1   [exit 0, 6 s]
+M= 12 b=1.00  sigma*/b=1.07389 (M->oo formula (4.2): 1.05680, ratio-1=+0.0162)  shifted/direct-1=-2.6e-16  max|integrand|/saddle=1.000000 at tau=0.0e+00  saddle+1-loop/exact=0.98827  int|real-axis integrand|/exact=4.31e+12
+
+==== check2_imag_M24_b1: python3 check2_imaginary_times.py 24 1   [exit 0, 5 s]
+M= 24 b=1.00  sigma*/b=1.06524 (M->oo formula (4.2): 1.05680, ratio-1=+0.0080)  shifted/direct-1=-4.7e-20  max|integrand|/saddle=1.000000 at tau=0.0e+00  saddle+1-loop/exact=0.99423  int|real-axis integrand|/exact=2.31e+25
+
+==== check2_imag_M12_b0.4: python3 check2_imaginary_times.py 12 0.4   [exit 0, 5 s]
+M= 12 b=0.40  sigma*/b=1.36555 (M->oo formula (4.2): 1.34969, ratio-1=+0.0117)  shifted/direct-1=-2.8e-16  max|integrand|/saddle=1.000000 at tau=0.0e+00  saddle+1-loop/exact=0.99159  int|real-axis integrand|/exact=1.27e+34
+
+==== check2_imag_M24_b0.4: python3 check2_imaginary_times.py 24 0.4   [exit 0, 5 s]
+M= 24 b=0.40  sigma*/b=1.35755 (M->oo formula (4.2): 1.34969, ratio-1=+0.0058)  shifted/direct-1=-2.3e-20  max|integrand|/saddle=1.000000 at tau=0.0e+00  saddle+1-loop/exact=0.99585  int|real-axis integrand|/exact=1.25e+68
+
+==== check2_imag_M12_b3: python3 check2_imaginary_times.py 12 3   [exit 0, 5 s]
+M= 12 b=3.00  sigma*/b=0.78469 (M->oo formula (4.2): 0.77087, ratio-1=+0.0179)  shifted/direct-1=-3.1e-14  max|integrand|/saddle=1.000000 at tau=0.0e+00  saddle+1-loop/exact=0.98411  int|real-axis integrand|/exact=1.47e+04
+
+==== check2_window_1: python3 check2_window.py 1   [exit 0, 1 s]
+blocks (3, 1)    beta M=0.05: u_pi=6.2983, M b_B = -0.349 0.549, log f_B concave at E_pi: NO yes;   exact/(saddle + one loop), M=5..160: 0.9976 0.9989 0.9995 0.9997 0.9999 0.9999
+blocks (3, 1)    beta M=0.30: u_pi=2.5192, M b_B = -0.347 1.547, log f_B concave at E_pi: yes yes;   exact/(saddle + one loop), M=5..160: 0.9980 0.9991 0.9996 0.9998 0.9999 1.0000
+blocks (4, 2, 1) beta M=0.10: u_pi=2.6727, M b_B = -1.279 0.536 1.443, log f_B concave at E_pi: NO yes yes;   exact/(saddle + one loop), M=5..160: 0.9991 0.9996 0.9998 0.9999 1.0000 1.0000
+blocks (4, 2, 1) beta M=1.00: u_pi=1.0619, M b_B = -0.226 2.845 4.381, log f_B concave at E_pi: yes yes yes;   exact/(saddle + one loop), M=5..160: 0.9995 0.9998 0.9999 1.0000 1.0000 1.0000
+blocks (5, 1)    beta M=0.02: u_pi=1.6672, M b_B = -2.412 2.532, log f_B concave at E_pi: yes yes;   exact/(saddle + one loop), M=5..160: 1.0020 1.0009 1.0004 1.0002 1.0001 1.0001
+
+==== check2_window_M4: python3 check2_window.py 2 4 0.6   [exit 0, 3 s]
+M=4 beta M=0.6: max log h(omega)/h(0) = 16.71 at omega = -236.1; sigma_{12}/beta = 1.307
+   T =   100 beta: A(T)/A(inf) for w/beta = 0 (sharp), 0.5, 1, 2: 1.099e+03 1.0065 0.9937 0.9798
+   T =  1000 beta: A(T)/A(inf) for w/beta = 0 (sharp), 0.5, 1, 2: 110.7922 1.0006 0.9994 0.9980
+   T = 10000 beta: A(T)/A(inf) for w/beta = 0 (sharp), 0.5, 1, 2: 11.9792 1.0001 0.9999 0.9998
+
+==== check2_window_M12: python3 check2_window.py 2 12 1   [exit 0, 3 s]
+M=12 beta M=1: max log h(omega)/h(0) = 29.09 at omega = -832.2; sigma_{12}/beta = 1.082
+   T =   100 beta: A(T)/A(inf) for w/beta = 0 (sharp), 0.5, 1, 2: 9.080e+07 1.0022 0.9921 0.9790
+   T =  1000 beta: A(T)/A(inf) for w/beta = 0 (sharp), 0.5, 1, 2: 9.080e+06 1.0002 0.9992 0.9979
+   T = 10000 beta: A(T)/A(inf) for w/beta = 0 (sharp), 0.5, 1, 2: 9.080e+05 1.0000 0.9999 0.9998
+
+==== check3_part1: python3 check3_all_or_nothing.py 1   [exit 0, 1 s]
+m1*m3-m2^2  planar, all weights one : 1/(D*k)
+m1*m3-m2^2  Hawking + fully connected: -2/(D*k)
+exact m3 (w=1, incl. crossing) - planar: 1/(D**2*k**2)
+
+==== check3_scan_D1: python3 check3_all_or_nothing.py 2 1 14   [exit 0, 0 s]
+D=1 n= 2 survivors 3 [(0,), (1,), (-1,)]
+D=1 n= 3 survivors 4 [(0, 0), (0, 1), (1, 1), (-1, 1)]
+D=1 n= 4 survivors 3 [(0, 0, 0), (1, 1, 1), (-1, 1, -1)]
+D=1 n= 5 survivors 3 [(0, 0, 0, 0), (1, 1, 1, 1), (-1, 1, -1, 1)]
+D=1 n= 6 survivors 3 [(0, 0, 0, 0, 0), (1, 1, 1, 1, 1), (-1, 1, -1, 1, -1)]
+D=1 n= 7 survivors 3 [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1)]
+D=1 n= 8 survivors 3 [(0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1)]
+D=1 n= 9 survivors 3 [(0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1)]
+D=1 n=10 survivors 3 [(0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1)]
+D=1 n=11 survivors 3 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1)]
+D=1 n=12 survivors 3 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1)]
+D=1 n=13 survivors 3 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1)]
+D=1 n=14 survivors 3 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1)]
+
+==== check3_scan_D2: python3 check3_all_or_nothing.py 2 2 14   [exit 0, 0 s]
+D=2 n= 2 survivors 3 [(0,), (1,), (-1,)]
+D=2 n= 3 survivors 5 [(0, 0), (0, 1), (0, -1), (1, 1), (-1, 1)]
+D=2 n= 4 survivors 8 
+D=2 n= 5 survivors 7 
+D=2 n= 6 survivors 9 
+D=2 n= 7 survivors 6 [(0, 0, 0, 0, 0, 0), (0, 1, 0, 1, 0, 0), (0, 1, 0, 1, 0, 1), (0, 1, 0, 1, 0, -1), (1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1)]
+D=2 n= 8 survivors 6 [(0, 0, 0, 0, 0, 0, 0), (0, 1, 0, 1, 0, 1, 0), (0, 1, 0, 1, 0, 1, 1), (0, 1, 0, 1, 0, 1, -1), (1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1)]
+D=2 n= 9 survivors 6 [(0, 0, 0, 0, 0, 0, 0, 0), (0, 1, 0, 1, 0, 1, 0, 0), (0, 1, 0, 1, 0, 1, 0, 1), (0, 1, 0, 1, 0, 1, 0, -1), (1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1)]
+D=2 n=10 survivors 6 [(0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 1, 0, 1, 0, 1, 0, 1, 0), (0, 1, 0, 1, 0, 1, 0, 1, 1), (0, 1, 0, 1, 0, 1, 0, 1, -1), (1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1)]
+D=2 n=11 survivors 6 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 1, 0, 1, 0, 1, 0, 1, 0, 0), (0, 1, 0, 1, 0, 1, 0, 1, 0, 1), (0, 1, 0, 1, 0, 1, 0, 1, 0, -1), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1)]
+D=2 n=12 survivors 6 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0), (0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 1), (0, 1, 0, 1, 0, 1, 0, 1, 0, 1, -1), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1)]
+D=2 n=13 survivors 6 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0), (0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1), (0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, -1), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1)]
+D=2 n=14 survivors 6 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0), (0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 1), (0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, -1), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1)]
+
+==== check3_scan_D3: python3 check3_all_or_nothing.py 2 3 14   [exit 0, 0 s]
+D=3 n= 2 survivors 3 [(0,), (1,), (-1,)]
+D=3 n= 3 survivors 7 
+D=3 n= 4 survivors 13 
+D=3 n= 5 survivors 22 
+D=3 n= 6 survivors 17 
+D=3 n= 7 survivors 23 
+D=3 n= 8 survivors 6 [(0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 1, 0), (0, 0, 0, 0, 0, 1, 1), (0, 0, 0, 0, 0, 1, -1), (1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1)]
+D=3 n= 9 survivors 4 [(0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 1), (1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1)]
+D=3 n=10 survivors 3 [(0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1)]
+D=3 n=11 survivors 3 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1)]
+D=3 n=12 survivors 3 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1)]
+D=3 n=13 survivors 3 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1)]
+D=3 n=14 survivors 3 [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1)]
+
+==== check3_scan_D4: python3 check3_all_or_nothing.py 2 4 14   [exit 0, 1 s]
+D=4 n= 2 survivors 3 [(0,), (1,), (-1,)]
+D=4 n= 3 survivors 9 
+D=4 n= 4 survivors 15 
+D=4 n= 5 survivors 32 
+D=4 n= 6 survivors 48 
+D=4 n= 7 survivors 103 
+D=4 n= 8 survivors 185 
+D=4 n= 9 survivors 122 
+D=4 n=10 survivors 114 
+D=4 n=11 survivors 88 
+D=4 n=12 survivors 87 
+D=4 n=13 survivors 84 
+D=4 n=14 survivors 84 
+
+==== check3_scaling: python3 check3_scaling.py   [exit 0, 2 s]
+Part A: smallest n for which M_1..M_n violates positivity (- : none up to n = 12), r = 1/2, 1, 3, 10, 100, 10^6
+  one energy    w = 1                     -   -   -   -   -   -
+  one energy    Hawking only              -   -   -   -   -   -
+  one energy    w_m = 2^(m-1)             -   -   -   -   -   -
+  one energy    Catalan 1,1,2,5,14        -   -   -   -   -   -
+  one energy    w_m = 2^(m-2), w_1 = 1    -   -   -   -   -   -
+  one energy    w_m = 1/2 for m >= 2      -   -   -   -   -   -
+  one energy    w_2 = 0, rest 1           5   5   4   4   4   4
+  one energy    w_3 = 0, rest 1           5   5   3   3   3   3
+  one energy    w_m = 0 for m > 5         -   8   6   6   6   6
+  one energy    signs (-1)^(m-1)          3   3   2   2   2   2
+  one energy    w_4 = 2, rest 1           7   5   5   5   5   5
+  two energies  w = 1                     -   -   -   -   -   -
+  two energies  Hawking only              -   -   -   -   -   -
+  two energies  w_m = 2^(m-1)             -   -   -   -   -   -
+  two energies  Catalan 1,1,2,5,14        -   -   -   -   -   -
+  two energies  w_m = 2^(m-2), w_1 = 1    -   -   -   -   -   -
+  two energies  w_m = 1/2 for m >= 2      -   -   -   -   -   -
+  two energies  w_2 = 0, rest 1           5   5   4   4   4   4
+  two energies  w_3 = 0, rest 1           5   5   3   3   3   3
+  two energies  w_m = 0 for m > 5        11   6   6   6   6   6
+  two energies  signs (-1)^(m-1)          3   3   2   2   2   2
+  two energies  w_4 = 2, rest 1           7   5   5   5   5   5
+Part B: integer weights -1 <= w_m <= 3, r -> oo (the last weight w_m is bounded only by the next order, so the list shows w_2..w_{m-1})
+  one energy    M_1..M_3 : (w_2..w_2) must be one of [(0,), (1,)]
+  one energy    M_1..M_4 : (w_2..w_3) must be one of [(0, 0), (1, 1)]
+  one energy    M_1..M_5 : (w_2..w_4) must be one of [(0, 0, 0), (1, 1, 1)]
+  one energy    M_1..M_6 : (w_2..w_5) must be one of [(0, 0, 0, 0), (1, 1, 1, 1)]
+  one energy    M_1..M_7 : (w_2..w_6) must be one of [(0, 0, 0, 0, 0), (1, 1, 1, 1, 1)]
+  one energy    M_1..M_8 : (w_2..w_7) must be one of [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1)]
+  one energy    M_1..M_9 : (w_2..w_8) must be one of [(0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1)]
+  one energy    M_1..M_10: (w_2..w_9) must be one of [(0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1)]
+  one energy    M_1..M_11: (w_2..w_10) must be one of [(0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1)]
+  one energy    M_1..M_12: (w_2..w_11) must be one of [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)]
+  two energies  M_1..M_3 : (w_2..w_2) must be one of [(0,), (1,)]
+  two energies  M_1..M_4 : (w_2..w_3) must be one of [(0, 0), (1, 1)]
+  two energies  M_1..M_5 : (w_2..w_4) must be one of [(0, 0, 0), (1, 1, 1)]
+  two energies  M_1..M_6 : (w_2..w_5) must be one of [(0, 0, 0, 0), (1, 1, 1, 1)]
+  two energies  M_1..M_7 : (w_2..w_6) must be one of [(0, 0, 0, 0, 0), (1, 1, 1, 1, 1)]
+  two energies  M_1..M_8 : (w_2..w_7) must be one of [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1)]
+  two energies  M_1..M_9 : (w_2..w_8) must be one of [(0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1)]
+  two energies  M_1..M_10: (w_2..w_9) must be one of [(0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1)]
+  two energies  M_1..M_11: (w_2..w_10) must be one of [(0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1)]
+  two energies  M_1..M_12: (w_2..w_11) must be one of [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)]
+Part C: 60 random laws omega with 3 atoms, 2 choices of nu, r = 1/3, 2, 50: 0 violations
+
+== comparison with the run's stored outputs (expected/)
+MATCH     quick  (identical)
+MATCH     check0  (identical)
+MATCH     check1a  (identical)
+MATCH     check1b_n2  (identical)
+MATCH     check1b_n3  (identical)
+MATCH     check1b_n4  (identical)
+MATCH     check1b_n6  (identical)
+MATCH     check1c  (identical)
+MATCH     check1_surfaces  (1 line(s) differ only in a last printed digit or in round-off residuals)
+    line 7: 4e-15 (stored 5e-15)
+MATCH     check1e_proof  (identical)
+MATCH     check1e_n1  (identical)
+MATCH     check1e_n2_a  (identical)
+MATCH     check1e_n2_b  (identical)
+MATCH     check1e_n2_c  (identical)
+MATCH     check1e_n3  (identical)
+MATCH     check1e_n3_b  (identical)
+MATCH     check1e_n1exact  (identical)
+MATCH     check1f_integral  (identical)
+MATCH     check1f_space  (identical)
+MATCH     check1f_saddle  (identical)
+MATCH     check1f_points  (identical)
+MATCH     check1f_heights  (identical)
+MATCH     check1f_uniform  (identical)
+MATCH     check1f_infinity  (identical)
+MATCH     check1f_laplace  (identical)
+MATCH     check1f_insertions  (identical)
+MATCH     check1f_thimble  (1 line(s) differ only in a last printed digit or in round-off residuals)
+    line 8: -0.000051 (stored -0.000052)
+MATCH     check1f_times  (identical)
+MATCH     check1e_borel_n1_a  (identical)
+MATCH     check1e_borel_n1_b  (identical)
+MATCH     check1e_borel_n2_a  (identical)
+MATCH     check1e_borel_n2_b  (identical)
+MATCH     check1e_borel_n3  (identical)
+MATCH     check1e_borel_n5  (identical)
+MATCH     check1e_borel_Z_n1_a  (identical)
+MATCH     check1e_borel_Z_n1_b  (identical)
+MATCH     check1e_borel_Z_n2  (identical)
+MATCH     check1e_borel_Z_n3  (identical)
+MATCH     check1e_borel_q2_n2  (identical)
+MATCH     check1e_borel_q2_n3  (identical)
+MATCH     check1e_borel_q3_n3  (identical)
+MATCH     check1e_borel_q3_n4  (identical)
+MATCH     check1e_borel_sinh3  (identical)
+MATCH     check1d_0  (identical)
+MATCH     check1d_1  (identical)
+MATCH     check1d_2  (identical)
+MATCH     check1d_3  (identical)
+MATCH     check2_curve_k10  (identical)
+MATCH     check2_curve_k60  (identical)
+MATCH     check2_curve_k200  (identical)
+MATCH     check2_imag_M3_b1  (identical)
+MATCH     check2_imag_M6_b1  (identical)
+MATCH     check2_imag_M12_b1  (identical)
+MATCH     check2_imag_M24_b1  (identical)
+MATCH     check2_imag_M12_b0.4  (identical)
+MATCH     check2_imag_M24_b0.4  (identical)
+MATCH     check2_imag_M12_b3  (identical)
+MATCH     check2_window_1  (identical)
+MATCH     check2_window_M4  (identical)
+MATCH     check2_window_M12  (identical)
+MATCH     check3_part1  (identical)
+MATCH     check3_scan_D1  (identical)
+MATCH     check3_scan_D2  (identical)
+MATCH     check3_scan_D3  (identical)
+MATCH     check3_scan_D4  (identical)
+MATCH     check3_scaling  (identical)
+66 of 66 outputs agree with the run's stored outputs
+
+ALL JOBS EXITED WITH 0 AND ALL OUTPUTS AGREE

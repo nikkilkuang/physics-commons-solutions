@@ -1,0 +1,10 @@
+equal moduli 0.699, phases -0.618 0.299 0.805: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000+0.000000i 1.000000+0.000000i 1.000000+0.000000i
+equal moduli 0.456, phases -1.373 -0.182 -0.044: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000-0.000000i 1.000000-0.000000i 1.000000-0.000000i
+equal moduli 0.0755, phases 0.825 -0.535 0.595: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000-0.000000i 1.000000+0.000000i 1.000000+0.000000i
+equal moduli 0.144, phases 0.698 -0.639 0.820: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000-0.000000i 1.000000+0.000000i 1.000000+0.000000i
+equal moduli 0.967, phases 0.604 0.158 1.227: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000+0.000000i 1.000000+0.000000i 1.000000+0.000000i
+equal moduli 0.0808, phases -0.377 0.307 -0.065: integral over R^2 / integral over the thimble of u_0 for M=1, 2, 4: 1.000000+0.000000i 1.000000-0.000000i 1.000000-0.000000i
+different moduli 0.2434, 0.3858, 1.1837, phases 0.3505, 0.6905, -1.0088: critical point at E_02=0.1654-0.3051i, E_13=0.9314+0.5075i (gradient 2e-14) lower than u_0 by 0.4586
+  integral over R^2 / integral over the thimble of u_0 for M=1, 2, 3, 4: 1.362938-0.111836i 1.117309+0.216561i 0.881955+0.104037i 0.918188-0.057449i; (difference) / (integral over the thimble of the lower point): 1.000000+0.000000i 1.000000-0.000000i 0.999999-0.000001i 0.999206-0.000052i
+PASS
+[exit 0, 55 s] python3 check1_all_lengths.py thimble

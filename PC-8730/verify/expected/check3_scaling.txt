@@ -1,0 +1,46 @@
+Part A: smallest n for which M_1..M_n violates positivity (- : none up to n = 12), r = 1/2, 1, 3, 10, 100, 10^6
+  one energy    w = 1                     -   -   -   -   -   -
+  one energy    Hawking only              -   -   -   -   -   -
+  one energy    w_m = 2^(m-1)             -   -   -   -   -   -
+  one energy    Catalan 1,1,2,5,14        -   -   -   -   -   -
+  one energy    w_m = 2^(m-2), w_1 = 1    -   -   -   -   -   -
+  one energy    w_m = 1/2 for m >= 2      -   -   -   -   -   -
+  one energy    w_2 = 0, rest 1           5   5   4   4   4   4
+  one energy    w_3 = 0, rest 1           5   5   3   3   3   3
+  one energy    w_m = 0 for m > 5         -   8   6   6   6   6
+  one energy    signs (-1)^(m-1)          3   3   2   2   2   2
+  one energy    w_4 = 2, rest 1           7   5   5   5   5   5
+  two energies  w = 1                     -   -   -   -   -   -
+  two energies  Hawking only              -   -   -   -   -   -
+  two energies  w_m = 2^(m-1)             -   -   -   -   -   -
+  two energies  Catalan 1,1,2,5,14        -   -   -   -   -   -
+  two energies  w_m = 2^(m-2), w_1 = 1    -   -   -   -   -   -
+  two energies  w_m = 1/2 for m >= 2      -   -   -   -   -   -
+  two energies  w_2 = 0, rest 1           5   5   4   4   4   4
+  two energies  w_3 = 0, rest 1           5   5   3   3   3   3
+  two energies  w_m = 0 for m > 5        11   6   6   6   6   6
+  two energies  signs (-1)^(m-1)          3   3   2   2   2   2
+  two energies  w_4 = 2, rest 1           7   5   5   5   5   5
+Part B: integer weights -1 <= w_m <= 3, r -> oo (the last weight w_m is bounded only by the next order, so the list shows w_2..w_{m-1})
+  one energy    M_1..M_3 : (w_2..w_2) must be one of [(0,), (1,)]
+  one energy    M_1..M_4 : (w_2..w_3) must be one of [(0, 0), (1, 1)]
+  one energy    M_1..M_5 : (w_2..w_4) must be one of [(0, 0, 0), (1, 1, 1)]
+  one energy    M_1..M_6 : (w_2..w_5) must be one of [(0, 0, 0, 0), (1, 1, 1, 1)]
+  one energy    M_1..M_7 : (w_2..w_6) must be one of [(0, 0, 0, 0, 0), (1, 1, 1, 1, 1)]
+  one energy    M_1..M_8 : (w_2..w_7) must be one of [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1)]
+  one energy    M_1..M_9 : (w_2..w_8) must be one of [(0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1)]
+  one energy    M_1..M_10: (w_2..w_9) must be one of [(0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1)]
+  one energy    M_1..M_11: (w_2..w_10) must be one of [(0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1)]
+  one energy    M_1..M_12: (w_2..w_11) must be one of [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)]
+  two energies  M_1..M_3 : (w_2..w_2) must be one of [(0,), (1,)]
+  two energies  M_1..M_4 : (w_2..w_3) must be one of [(0, 0), (1, 1)]
+  two energies  M_1..M_5 : (w_2..w_4) must be one of [(0, 0, 0), (1, 1, 1)]
+  two energies  M_1..M_6 : (w_2..w_5) must be one of [(0, 0, 0, 0), (1, 1, 1, 1)]
+  two energies  M_1..M_7 : (w_2..w_6) must be one of [(0, 0, 0, 0, 0), (1, 1, 1, 1, 1)]
+  two energies  M_1..M_8 : (w_2..w_7) must be one of [(0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1)]
+  two energies  M_1..M_9 : (w_2..w_8) must be one of [(0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1)]
+  two energies  M_1..M_10: (w_2..w_9) must be one of [(0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1)]
+  two energies  M_1..M_11: (w_2..w_10) must be one of [(0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1)]
+  two energies  M_1..M_12: (w_2..w_11) must be one of [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)]
+Part C: 60 random laws omega with 3 atoms, 2 choices of nu, r = 1/3, 2, 50: 0 violations
+[exit 0, 2 s] python3 check3_scaling.py

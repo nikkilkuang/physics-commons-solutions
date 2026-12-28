@@ -1,0 +1,14 @@
+D=4 n= 2 survivors 3 [(0,), (1,), (-1,)]
+D=4 n= 3 survivors 9 
+D=4 n= 4 survivors 15 
+D=4 n= 5 survivors 32 
+D=4 n= 6 survivors 48 
+D=4 n= 7 survivors 103 
+D=4 n= 8 survivors 185 
+D=4 n= 9 survivors 122 
+D=4 n=10 survivors 114 
+D=4 n=11 survivors 88 
+D=4 n=12 survivors 87 
+D=4 n=13 survivors 84 
+D=4 n=14 survivors 84 
+[exit 0, 1 s] python3 check3_all_or_nothing.py 2 4 14

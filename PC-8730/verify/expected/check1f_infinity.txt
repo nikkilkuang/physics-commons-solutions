@@ -1,0 +1,14 @@
+n=1, pieces per segment (3,), eps=0.5: N=3 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.76e-01 8.94e-01 8.94e-01
+n=2, pieces per segment (1, 2), eps=0.5: N=3 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.75e-01 8.94e-01 8.94e-01
+n=3, pieces per segment (1, 1, 1), eps=0.3: N=3 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.77e-01 8.94e-01 8.94e-01
+n=1, pieces per segment (5,), eps=0.5: N=5 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.09e-01 8.43e-01 8.94e-01
+n=2, pieces per segment (2, 3), eps=0.3: N=5 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.28e-01 8.94e-01 8.94e-01
+n=4, pieces per segment (1, 1, 1, 2), eps=0.5: N=5 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.79e-01 8.94e-01 8.94e-01
+n=2, pieces per segment (3, 4), eps=0.4: N=7 odd: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 8.33e-01 8.94e-01 8.94e-01
+n=2, pieces per segment (1, 1), eps=0.5: N=2 even: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 1.07e-03 2.84e-04 3.53e-04
+n=2, pieces per segment (2, 2), eps=0.5: N=4 even: smallest |dS|/(1+A) for A>=1e2, 1e4, 1e6: 1.45e-03 4.83e-04 4.10e-04
+n=2, N=2, all Q_k=1, X_b=0: |dS|<=1.415 at A = 2e+05 1e+04 1e+04 3e+03 5e+01
+n=2, N=4, all Q_k=1, X_b=0: |dS|<=1.415 at A = 2e+05 3e+04 5e+03 3e+02 1e+01
+n=2, N=6, all Q_k=1, X_b=0: |dS|<=1.415 at A = 4e+05 1e+05 5e+03 2e+03 3e+02
+PASS
+[exit 0, 80 s] python3 check1_all_lengths.py infinity

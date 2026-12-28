@@ -1,0 +1,17 @@
+n=1, mu=1.5, pieces 0.4+0.5i, 0.3+0.6i, 0.5+0.2i, 0.35+0i: integral over the lengths / integral over s - 1 = 1.9e-14
+n=1, mu=2.5, pieces 0.2+0.9i, 0.3-0.4i, 0.3+0.2i, 0.2-0.1i, 0.6+0i: integral over the lengths / integral over s - 1 = 7.0e-14
+n=2, mu=1.5, pieces 0.4+0.5i, 0.5+0.2i | 0.3+0.8i, 0.4-0.3i, 0.2+0.3i: integral over the lengths / integral over s - 1 = 1.1e-13
+n=2, mu=2, pieces 0.5+1i, 0.5+1i, 0.5+1i | 0.5-1.2i, 0.5-1.2i, 0.5-1.2i: integral over the lengths / integral over s - 1 = 2.0e-13
+n=3, mu=1.4, pieces 0.4+0.6i, 0.4+0.6i | 0.4+0.6i, 0.4+0.6i | 0.4+0.6i, 0.4+0.6i: integral over the lengths / integral over s - 1 = 1.0e-13
+n=3, mu=2, pieces 0.6-1i | 0.3+0.7i, 0.5+0i | 0.2+0.2i, 0.4+0.8i: integral over the lengths / integral over s - 1 = 7.6e-14
+n=4, mu=1.6, pieces 0.5+0.8i | 0.4-0.6i | 0.3+0.5i, 0.2+0i | 0.5+0i: integral over the lengths / integral over s - 1 = 9.7e-14
+n=0, pieces 0.6+0i, 0.5+0.8i, 0.4+0.3i, 0.5+0.6i, 0.7+0i: integral over the lengths / integral over s - 1 = 5.9e-15
+n=0, pieces 0.5+0i, 0.6-0.5i, 0.5+0.9i, 0.4-0.2i, 0.3+0.3i, 0.8+0i: integral over the lengths / integral over s - 1 = 2.7e-13
+300 random real polygons with 4 to 8 vertices, two random triangulations: sums over the corners agree, and lambda_13 lambda_24 = lambda_12 lambda_34+lambda_14 lambda_23, to 6.7e-16
+small pieces, n=1, mu=1.5, b=(2+3j): N=50, 100, 200, 400 equal pieces against (2.1): 2.9e-02 1.5e-02 7.5e-03 3.8e-03
+small pieces, n=2, mu=2, b=(1.5-2j): N=50, 100, 200, 400 equal pieces against (2.1): 1.7e-02 8.8e-03 4.4e-03 2.2e-03
+small pieces, n=3, mu=1.5, b=(1+2.5j): N=50, 100, 200, 400 equal pieces against (2.1): 8.6e-03 4.3e-03 2.2e-03 1.1e-03
+bound on |kappa_eps(s)|, 3000 random (eps,s) with |eps|=0.001..2, s<8/|eps|: largest log(|kappa|/bound) = -0.31
+|kappa e^{eps s^2/2}-1|/|eps|, largest value for s^2|eps|<=1, 9, 36 and |eps|=1e-2, 1e-3, 1e-4: 0.063 0.063 0.063 | 0.972 0.980 0.980 | 13.248 13.496 13.525
+PASS
+[exit 0, 16 s] python3 check1_all_lengths.py integral

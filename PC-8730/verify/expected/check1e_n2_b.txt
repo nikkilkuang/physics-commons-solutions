@@ -1,0 +1,9 @@
+  n=2 C=0.50+1.50i: 15 critical points (5 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.69, |exp(i dIm G)-1|<4e-06
+  n=2 C=0.50+2.50i: 15 critical points (2 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.67, |exp(i dIm G)-1|<3e-06
+  n=2 C=0.50+6.00i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.35, |exp(i dIm G)-1|<7e-07
+  n=2 C=1.00+0.30i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.70, |exp(i dIm G)-1|<4e-06
+  n=2 C=1.00+1.00i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.68, |exp(i dIm G)-1|<5e-06
+  n=2 C=1.00+1.50i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.65, |exp(i dIm G)-1|<5e-06
+  n=2 C=1.00+3.00i: 15 critical points (8 above the maximum on R^n), nonzero |weight|: {(0, 0): 1}; largest step of the angle 0.65, |exp(i dIm G)-1|<4e-06
+only the critical point without winding has nonzero weight: PASS
+[exit 0, 12 s] python3 check1_windings.py n2 0.5 1.5 0.5 2.5 0.5 6 1 0.3 1 1 1 1.5 1 3

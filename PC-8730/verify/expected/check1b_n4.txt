@@ -1,0 +1,2 @@
+n=4 trials=12  max |y_cross| = 0.1679 (<1)   max |int_J/int_R - 1| = 7.04e-10
+[exit 0, 1 s] python3 check1_homology.py 4

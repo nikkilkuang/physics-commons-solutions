@@ -1,0 +1,5 @@
+M=4 beta M=0.6: max log h(omega)/h(0) = 16.71 at omega = -236.1; sigma_{12}/beta = 1.307
+   T =   100 beta: A(T)/A(inf) for w/beta = 0 (sharp), 0.5, 1, 2: 1.099e+03 1.0065 0.9937 0.9798
+   T =  1000 beta: A(T)/A(inf) for w/beta = 0 (sharp), 0.5, 1, 2: 110.7922 1.0006 0.9994 0.9980
+   T = 10000 beta: A(T)/A(inf) for w/beta = 0 (sharp), 0.5, 1, 2: 11.9792 1.0001 0.9999 0.9998
+[exit 0, 3 s] python3 check2_window.py 2 4 0.6

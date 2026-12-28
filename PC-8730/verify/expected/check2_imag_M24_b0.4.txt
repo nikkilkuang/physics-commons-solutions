@@ -1,0 +1,2 @@
+M= 24 b=0.40  sigma*/b=1.35755 (M->oo formula (4.2): 1.34969, ratio-1=+0.0058)  shifted/direct-1=-2.3e-20  max|integrand|/saddle=1.000000 at tau=0.0e+00  saddle+1-loop/exact=0.99585  int|real-axis integrand|/exact=1.25e+68
+[exit 0, 8 s] python3 check2_imaginary_times.py 24 0.4

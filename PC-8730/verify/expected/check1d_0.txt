@@ -1,0 +1,4 @@
+n=1 B=1.00 tau=2.00 u0=1.1088-1.4093i y_cross=-0.680  exact/saddle, M=5,10,20,40,80,160: ['1.02296+0.03763i', '1.01161+0.01859i', '1.00584+0.00924i', '1.00293+0.00460i', '1.00146+0.00230i', '1.00073+0.00115i']
+   M=5: |thimble/real-line(mpmath, 40 digits, converged step 0.02) - 1| = 1.6e-15
+   M=10: |thimble/real-line(mpmath, 60 digits, converged step 0.01) - 1| = 3.3e-15
+[exit 0, 3 s] python3 check1_asymptotics.py 0

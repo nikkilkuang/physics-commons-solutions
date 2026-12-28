@@ -1,0 +1,4 @@
+  n=3 q=2 C=10.00+0.10i, M=5.3: |exact/Borel sum at the saddle - 1|=9e-23; e^{M(V(p)-V)} for p=2 pi (q-J), J=1..3: 1e-09 2e-12 1e-09; all weights below 5e-11
+  n=3 q=2 C=10.00-0.10i, M=5.3: |exact/Borel sum at the saddle - 1|=9e-23; e^{M(V(p)-V)} for p=2 pi (q-J), J=1..3: 1e-09 2e-12 1e-09; all weights below 5e-11
+weights of all points below the saddle: PASS
+[exit 0, 14 s] python3 check22_borel.py 3 30 q=2 10 0.1 10 -0.1

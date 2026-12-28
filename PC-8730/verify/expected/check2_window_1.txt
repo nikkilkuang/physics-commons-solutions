@@ -1,0 +1,6 @@
+blocks (3, 1)    beta M=0.05: u_pi=6.2983, M b_B = -0.349 0.549, log f_B concave at E_pi: NO yes;   exact/(saddle + one loop), M=5..160: 0.9976 0.9989 0.9995 0.9997 0.9999 0.9999
+blocks (3, 1)    beta M=0.30: u_pi=2.5192, M b_B = -0.347 1.547, log f_B concave at E_pi: yes yes;   exact/(saddle + one loop), M=5..160: 0.9980 0.9991 0.9996 0.9998 0.9999 1.0000
+blocks (4, 2, 1) beta M=0.10: u_pi=2.6727, M b_B = -1.279 0.536 1.443, log f_B concave at E_pi: NO yes yes;   exact/(saddle + one loop), M=5..160: 0.9991 0.9996 0.9998 0.9999 1.0000 1.0000
+blocks (4, 2, 1) beta M=1.00: u_pi=1.0619, M b_B = -0.226 2.845 4.381, log f_B concave at E_pi: yes yes yes;   exact/(saddle + one loop), M=5..160: 0.9995 0.9998 0.9999 1.0000 1.0000 1.0000
+blocks (5, 1)    beta M=0.02: u_pi=1.6672, M b_B = -2.412 2.532, log f_B concave at E_pi: yes yes;   exact/(saddle + one loop), M=5..160: 1.0020 1.0009 1.0004 1.0002 1.0001 1.0001
+[exit 0, 1 s] python3 check2_window.py 1

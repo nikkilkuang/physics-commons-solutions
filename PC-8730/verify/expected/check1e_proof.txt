@@ -1,0 +1,7 @@
+(3.5): largest relative deviation 1.9e-12
+C.1: one solution u(p) for each p, critical values (C.2), Hessian (1+u^2)^n F''(u), V'(p)=u(p), Re V increasing and Im V decreasing;
+     Re V(2 pi K)-Re V(2 pi (K-1)), K=1..5: at least 0.28
+C.2: delta(Theta) decreases from 0 to Im F(u_0); for n>=2 Im F(u_0) in (-3.020, -0.0005), y_1 in (0.0001, 0.490)
+0 of 200 random (n,C), n<=7, violate a statement
+PASS
+[exit 0, 12 s] python3 check1_windings.py proof

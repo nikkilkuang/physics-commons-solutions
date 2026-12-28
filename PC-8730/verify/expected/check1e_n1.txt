@@ -1,0 +1,16 @@
+one brane: weight of x=i(arctan u+pi j), |j|<=4; thimbles oriented towards increasing Re x
+  C=0.05+0.10i: |Im F(u_0)|/2pi=6.632, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.05+1.00i: |Im F(u_0)|/2pi=1.235, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.10+0.30i: |Im F(u_0)|/2pi=2.744, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.10+1.00i: |Im F(u_0)|/2pi=1.214, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.10+1.50i: |Im F(u_0)|/2pi=0.952, nonzero weights {j: weight} = {0: 1}
+  C=0.30+1.00i: |Im F(u_0)|/2pi=1.096, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.50+0.60i: |Im F(u_0)|/2pi=1.033, nonzero weights {j: weight} = {0: 1, 1: 1}
+  C=0.50+1.00i: |Im F(u_0)|/2pi=0.950, nonzero weights {j: weight} = {0: 1}
+  C=0.50+0.30i: |Im F(u_0)|/2pi=0.856, nonzero weights {j: weight} = {0: 1}
+  C=1.00+1.00i: |Im F(u_0)|/2pi=0.613, nonzero weights {j: weight} = {0: 1}
+  C=1.00+5.00i: |Im F(u_0)|/2pi=0.442, nonzero weights {j: weight} = {0: 1}
+  C=2.00+0.50i: |Im F(u_0)|/2pi=0.156, nonzero weights {j: weight} = {0: 1}
+  C=0.02+3.00i: |Im F(u_0)|/2pi=0.664, nonzero weights {j: weight} = {0: 1}
+j=1 (u=0) has weight 1 if |Im F(u_0)|>2pi and 0 otherwise; all others except j=0 have weight 0: PASS
+[exit 0, 24 s] python3 check1_windings.py n1

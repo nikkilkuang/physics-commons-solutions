@@ -1,0 +1,4 @@
+300 random complex polygons with 3 to 9 sides: (C.8) 1e-15; corner terms at a point add up to a_k for a random triangulation 6e-16; (C.10) 6e-16; (C.11) 7e-10 (central differences)
+  random sets of n sides as branes, the other N sides fixed: dimension N+2n-3 in all cases: yes; |dS_t|: norm on the tangent space against the minimum over Q 2e-08
+PASS
+[exit 0, 1 s] python3 check1_all_lengths.py space

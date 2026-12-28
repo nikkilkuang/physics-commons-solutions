@@ -1,0 +1,6 @@
+inequalities at Re u=0, 200,000 random (Y,phi): p<=kappa b: smallest relative margin 4.0e-07; kappa b<=(p+q)/2: 1.4e-13; q-p=2 cos(phi)/Y up to 9e-10
+all critical points for 100 random divisions, n<=4, pieces of equal modulus eps, up to three phases phi_t: 10850 points; 294 on the curve through u_0; all others have Re V >= 1.537 * 4 min cos(phi)/eps; Re V(u_0) is below this bound in 87 divisions; violations: 0
+n=2, 51 pieces of length 0.01 and 1000 of length 0.0002: critical point at u=1324.26i with Re V=-17569.9, V(u_0)=5.5731
+n=2, 250 pieces of length 0.0020473 and 251 of length 0.0019449: critical point at u=1.90632e+08i with Re V=-3.80259e+08, V(u_0)=4.9339
+PASS
+[exit 0, 20 s] python3 check1_all_lengths.py heights

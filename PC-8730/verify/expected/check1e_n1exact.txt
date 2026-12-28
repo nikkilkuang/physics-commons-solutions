@@ -1,0 +1,17 @@
+statements of the proof: 0 of 300 random C violate one; Im F(u_0)<-2 pi for 94 of them
+exact integral over R-i pi against the thimble of u_0 alone, and with the thimble of u=0 (relative deviations):
+  C=0.07+0.25i: weight of u=0: 1; with the density of states: 2e-16 with u_0 alone (term of u=0: 1e-17); without it: 2e+00 and 8e-02 with u_0 alone, 2e-16 with both
+  C=0.10+0.50i: weight of u=0: 1; with the density of states: 1e-15 with u_0 alone (term of u=0: 3e-17); without it: 1e+00 and 1e-02 with u_0 alone, 1e-15 with both
+  C=0.25+0.65i: weight of u=0: 1; with the density of states: 6e-16 with u_0 alone (term of u=0: 7e-17); without it: 1e+00 and 8e-03 with u_0 alone, 9e-16 with both
+  C=0.20+1.10i: weight of u=0: 1; with the density of states: 5e-16 with u_0 alone (term of u=0: 3e-18); without it: 3e-01 and 3e-03 with u_0 alone, 6e-16 with both
+  C=0.40+0.50i: weight of u=0: 1; with the density of states: 4e-16 with u_0 alone (term of u=0: 1e-17); without it: 6e-01 and 1e-02 with u_0 alone, 3e-16 with both
+  C=0.50+0.60i: weight of u=0: 1; with the density of states: 4e-16 with u_0 alone (term of u=0: 2e-17); without it: 8e-01 and 8e-03 with u_0 alone, 3e-16 with both
+  C=0.30+1.50i: weight of u=0: 0; with the density of states: 1e-15 with u_0 alone (term of u=0: 1e-18); without it: 6e-16 and 1e-15 with u_0 alone, 1e-15 with both
+  C=0.20+2.00i: weight of u=0: 0; with the density of states: 6e-16 with u_0 alone (term of u=0: 9e-19); without it: 1e-16 and 6e-16 with u_0 alone, 6e-16 with both
+  C=0.50+1.30i: weight of u=0: 0; with the density of states: 6e-16 with u_0 alone (term of u=0: 1e-18); without it: 1e-16 and 7e-16 with u_0 alone, 7e-16 with both
+  C=1.00+0.30i: weight of u=0: 0; with the density of states: 8e-16 with u_0 alone (term of u=0: 8e-18); without it: 2e-15 and 8e-16 with u_0 alone, 2e-15 with both
+  C=1.30+1.20i: weight of u=0: 0; with the density of states: 5e-16 with u_0 alone (term of u=0: 1e-18); without it: 2e-16 and 4e-16 with u_0 alone, 4e-16 with both
+  C=0.40+4.00i: weight of u=0: 0; with the density of states: 1e-15 with u_0 alone (term of u=0: 4e-19); without it: 4e-16 and 9e-16 with u_0 alone, 9e-16 with both
+Im F(u_0)<-2 pi is possible only for B<0.5216 (there tau=0.629); smallest Im F(u_0)+2 pi for B=0.53, 0.6, 0.8, 1.1, 1.5: 0.076; for B=0.05, 0.2, 0.4, 0.51 it is negative: True
+PASS
+[exit 0, 58 s] python3 check1_windings.py n1exact

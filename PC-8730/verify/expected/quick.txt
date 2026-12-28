@@ -1,0 +1,24 @@
+1. Theorem 1: component with n=2 replicas, C = M b = 0.5+1.5i (complex, because the emission times differ)
+   critical point Q=0: u=1.2034-0.9840i, Re(exponent)/M relative to u_0: +0.000
+   critical point Q=1: u=1.8493-3.8536i, Re(exponent)/M relative to u_0: +9.625
+   critical point Q=2: u=2.8279-7.5524i, Re(exponent)/M relative to u_0: +24.153
+   M=10: exact integral / saddle u_0 = 1.06478+0.01910i
+   M=20: exact integral / saddle u_0 = 1.03159+0.00925i
+   M=40: exact integral / saddle u_0 = 1.01560+0.00455i
+   -> weight 1 for u_0 up to O(1/M); a term of a winding saddle would be larger by e^{9.6 M} or more: PASS
+2. Theorem 2: n=3, {12}{3}; brane mass M=6, beta M=1, emission window T=1000 beta
+   integral over real emission times / positive integral over one real energy = 0.9967 (imaginary part 7e-11)
+   the integrand at t_3-t_1 = 0 times beta_H exceeds the integral by a factor 2.1e+07: the real times alone do not show the saddle
+   saddle: t_3-t_1 = i * 0.3269 beta_H (Theorem 2: 1/3 at large M); saddle value / integral = 0.9757
+   -> one saddle, weight +1, imaginary relative emission time: PASS
+3. Theorem 3: k=5 radiation states, black hole with D=7 states
+   all non-crossing topologies      Tr rho Tr rho^3 - (Tr rho^2)^2 = 1/35
+   only Hawking + fully connected   Tr rho Tr rho^3 - (Tr rho^2)^2 = -2/35
+   (this difference cannot be negative for a density matrix) -> partially connected topologies are needed: PASS
+4. Proposition 9(c): int_0^inf dE e^{S(E)-bE} in AdS4, E=(r+r^3)/2G, S=pi r^2/G
+   steepest-ascent curves at 150 random complex b (101 with weight 1): 0 disagree with |1+3 r_+^2|>2
+   b=4.2+0.3i, |1+3 r_+^2|=1.94: (integral - path from r=0)/(term of r_+) = 0.000-0.000i, 0.000-0.000i, 0.000-0.000i for G=1/10, 1/20, 1/30; expected 0
+   b=4.2+1.5i, |1+3 r_+^2|=2.38: (integral - path from r=0)/(term of r_+) = 1.004-0.007i, 1.002-0.004i, 1.000-0.003i for G=1/10, 1/20, 1/30; expected 1
+   -> PASS
+ALL PASS
+[exit 0, 3 s] python3 quick_check.py

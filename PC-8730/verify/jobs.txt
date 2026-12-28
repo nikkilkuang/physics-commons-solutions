@@ -1,0 +1,67 @@
+# The run's checks behind the claimed results, copied unchanged from solution/code/run_all.sh (name|arguments of python3).
+quick|quick_check.py
+check0|check0_reduction.py
+check1a|check1_critical_points.py
+check1b_n2|check1_homology.py 2
+check1b_n3|check1_homology.py 3
+check1b_n4|check1_homology.py 4
+check1b_n6|check1_homology.py 6
+check1c|check1_stokes_n1.py
+check1_surfaces|check1_other_surfaces.py
+check1e_proof|check1_windings.py proof
+check1e_n1|check1_windings.py n1
+check1e_n2_a|check1_windings.py n2 0.1 1 0.1 4 0.3 1 0.3 2.5 0.5 0.3 0.5 0.6 0.5 1
+check1e_n2_b|check1_windings.py n2 0.5 1.5 0.5 2.5 0.5 6 1 0.3 1 1 1 1.5 1 3
+check1e_n2_c|check1_windings.py n2 1 8 2 0.5 2 1.5 2 4 2 8 5 3
+check1e_n3|check1_windings.py n3 0.2 6 0.5 4 1 2.5 1 4 1 6 2 3 2 5
+check1e_n3_b|check1_windings.py n3 0.5 2.5
+check1e_n1exact|check1_windings.py n1exact
+check1f_integral|check1_all_lengths.py integral
+check1f_space|check1_all_lengths.py space
+check1f_saddle|check1_all_lengths.py saddle
+check1f_points|check1_all_lengths.py points
+check1f_heights|check1_all_lengths.py heights
+check1f_uniform|check1_all_lengths.py uniform
+check1f_infinity|check1_all_lengths.py infinity
+check1f_laplace|check1_all_lengths.py laplace
+check1f_insertions|check1_all_lengths.py insertions
+check1f_thimble|check1_all_lengths.py thimble
+check1f_times|check1_all_lengths.py times
+check1e_borel_n1_a|check22_borel.py 1 26 0.1 1 0.3 1 0.5 0.6
+check1e_borel_n1_b|check22_borel.py 1 26 0.5 1 1 1 0.6 -0.8
+check1e_borel_n2_a|check22_borel.py 2 26 0.1 0.3 0.3 0.3 0.5 1.5
+check1e_borel_n2_b|check22_borel.py 2 26 0.1 1 1 2 0.2 -0.7
+check1e_borel_n3|check22_borel.py 3 26 0.5 1.5 0.3 2 0.2 0.5 1 1
+check1e_borel_n5|check22_borel.py 5 26 0.3 1
+check1e_borel_Z_n1_a|check22_borel.py 1 26 q=Z 0.1 1 0.3 1 0.5 0.6 0.5 1
+check1e_borel_Z_n1_b|check22_borel.py 1 26 q=Z 1 0 2 1 0.4 -0.7
+check1e_borel_Z_n2|check22_borel.py 2 26 q=Z 0.3 0.3 1 2 1 0
+check1e_borel_Z_n3|check22_borel.py 3 26 q=Z 0.5 1.5 0.3 2
+check1e_borel_q2_n2|check22_borel.py 2 30 q=2 8 0.1 8 -0.1
+check1e_borel_q2_n3|check22_borel.py 3 30 q=2 10 0.1 10 -0.1
+check1e_borel_q3_n3|check22_borel.py 3 30 q=3 15 0.1 15 -0.1
+check1e_borel_q3_n4|check22_borel.py 4 30 q=3 15 0.1 15 -0.1
+check1e_borel_sinh3|check22_borel.py 3 30 q=S 15 0 20 0 15 0.1
+check1d_0|check1_asymptotics.py 0
+check1d_1|check1_asymptotics.py 1
+check1d_2|check1_asymptotics.py 2
+check1d_3|check1_asymptotics.py 3
+check2_curve_k10|check2_realtime_replicas.py curve 10
+check2_curve_k60|check2_realtime_replicas.py curve 60
+check2_curve_k200|check2_realtime_replicas.py curve 200
+check2_imag_M3_b1|check2_imaginary_times.py 3 1
+check2_imag_M6_b1|check2_imaginary_times.py 6 1
+check2_imag_M12_b1|check2_imaginary_times.py 12 1
+check2_imag_M24_b1|check2_imaginary_times.py 24 1
+check2_imag_M12_b0.4|check2_imaginary_times.py 12 0.4
+check2_imag_M24_b0.4|check2_imaginary_times.py 24 0.4
+check2_imag_M12_b3|check2_imaginary_times.py 12 3
+check2_window_1|check2_window.py 1
+check2_window_M4|check2_window.py 2 4 0.6
+check2_window_M12|check2_window.py 2 12 1
+check3_part1|check3_all_or_nothing.py 1
+check3_scan_D1|check3_all_or_nothing.py 2 1 14
+check3_scan_D2|check3_all_or_nothing.py 2 2 14
+check3_scan_D3|check3_all_or_nothing.py 2 3 14
+check3_scan_D4|check3_all_or_nothing.py 2 4 14
+check3_scaling|check3_scaling.py

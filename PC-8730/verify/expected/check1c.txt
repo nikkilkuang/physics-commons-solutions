@@ -1,0 +1,26 @@
+B=0.10 Stokes window in tau: ['0.0124', '1.8172']
+B=0.20 Stokes window in tau: ['0.0498', '1.6989']
+B=0.30 Stokes window in tau: ['0.1154', '1.5602']
+B=0.40 Stokes window in tau: ['0.2201', '1.3889']
+B=0.50 Stokes window in tau: ['0.3995', '1.1480']
+B=0.55 Stokes window in tau: ['0.5815', '0.9370']
+B=0.60 Stokes window in tau: []
+critical B_c (no window for B>B_c): 0.56411 at tau=0.7548
+criterion vs traced thimble: mismatches = 0 of 40
+B=0.114 tau=0.924 M= 4: J crosses at y1=1.444, passes  3 poles; |residues/integral| 2.6e-05, exp(M(r(y1)-Re F(u0))) 8.4e-05; mismatch 2e-16
+B=0.124 tau=1.674 M= 8: J crosses at y1=1.045, passes  1 poles; |residues/integral| 5.7e-08, exp(M(r(y1)-Re F(u0))) 6.6e-08; mismatch 1e-16
+B=0.085 tau=0.277 M=16: J crosses at y1=3.984, passes 49 poles; |residues/integral| 5.9e-46, exp(M(r(y1)-Re F(u0))) 7.1e-45; mismatch 0e+00
+B=0.234 tau=0.945 M= 2: J crosses at y1=1.349, passes  2 poles; |residues/integral| 1.7e-03, exp(M(r(y1)-Re F(u0))) 4.4e-03; mismatch 0e+00
+B=0.381 tau=0.532 M= 4: J crosses at y1=1.377, passes  3 poles; |residues/integral| 1.3e-12, exp(M(r(y1)-Re F(u0))) 4.3e-12; mismatch 8e-18
+B=0.119 tau=1.429 M= 8: J crosses at y1=1.142, passes  2 poles; |residues/integral| 5.6e-08, exp(M(r(y1)-Re F(u0))) 1.6e-07; mismatch 1e-16
+B=0.385 tau=0.947 M=16: J crosses at y1=1.190, passes  4 poles; |residues/integral| 3.9e-28, exp(M(r(y1)-Re F(u0))) 1.7e-27; mismatch 2e-16
+B=0.458 tau=1.011 M= 2: J crosses at y1=1.086, passes  1 poles; |residues/integral| 1.5e-04, exp(M(r(y1)-Re F(u0))) 1.5e-04; mismatch 1e-16
+B=0.327 tau=0.896 M= 4: J crosses at y1=1.284, passes  2 poles; |residues/integral| 9.7e-08, exp(M(r(y1)-Re F(u0))) 2.5e-07; mismatch 2e-16
+B=0.227 tau=1.085 M= 8: J crosses at y1=1.260, passes  3 poles; |residues/integral| 1.2e-10, exp(M(r(y1)-Re F(u0))) 4.2e-10; mismatch 1e-16
+B=0.168 tau=1.454 M=16: J crosses at y1=1.112, passes  3 poles; |residues/integral| 3.4e-15, exp(M(r(y1)-Re F(u0))) 1.4e-14; mismatch 5e-16
+B=0.284 tau=0.535 M= 2: J crosses at y1=1.653, passes  2 poles; |residues/integral| 1.9e-06, exp(M(r(y1)-Re F(u0))) 4.0e-06; mismatch 0e+00
+decomposition inside the window: largest mismatch 4.7e-16; residues below the bound: True
+B=0.458 tau=1.011 M=2: real line 2.712905376757+1.880690910719i; J alone differs by 1.5e-04, J - residues by 8.2e-16
+B=0.234 tau=0.945 M=2: real line -0.683482769346-3.198704259054i; J alone differs by 1.7e-03, J - residues by 1.2e-15
+B=0.300 tau=0.900 M=2: real line 0.094634050974-3.177520611944i; J alone differs by 7.4e-04, J - residues by 1.1e-15
+[exit 0, 35 s] python3 check1_stokes_n1.py

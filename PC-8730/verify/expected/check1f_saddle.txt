@@ -1,0 +1,26 @@
+unequal segments, all emission times; pieces of equal modulus, N odd
+n=5, segments 0.253-1.84i 0.253-0.78i 0.253-0.116i 0.253+0.435i 0.253+0.521i, path Euclidean-real-Euclidean, N=311, D=318: |gradient at u_0|/largest term 2e-14; |S_0-limit| 8.4e-07; extra windings higher by 6.02 17.56 35.37
+n=1, segments 0.462-1.11i, path straight, N=105, D=104: |gradient at u_0|/largest term 4e-13; |S_0-limit| 1.3e-04; extra windings higher by 14.82 41.24 80.01
+n=3, segments 0.994-5.65i 0.994-13.3i 0.994+0.957i, path Euclidean-real-Euclidean, N=201, D=204: |gradient at u_0|/largest term 3e-14; |S_0-limit| 2.4e-05; extra windings higher by 1.29 3.31 5.85
+n=4, segments 0.315+0.1i 0.315-4.49i 0.315+0.32i 0.315+0.34i, path straight, N=65, D=70: |gradient at u_0|/largest term 2e-15; |S_0-limit| 6.9e-05; extra windings higher by 5.25 12.89 22.07
+n=3, segments 0.633+4.13i 0.633-0.225i 0.633-3.18i, path Euclidean-real-Euclidean, N=71, D=74: |gradient at u_0|/largest term 9e-15; |S_0-limit| 4.5e-04; extra windings higher by 10.33 33.58 73.46
+n=1, segments 1.33+16.1i, path straight, N=105, D=104: |gradient at u_0|/largest term 2e-13; |S_0-limit| 8.4e-05; extra windings higher by 0.76 2.02 3.42
+n=2, segments 1.18-1.2i 1.18+6.79i, path Euclidean-real-Euclidean, N=113, D=114: |gradient at u_0|/largest term 5e-15; |S_0-limit| 1.4e-04; extra windings higher by 4.29 10.35 18.18
+n=4, segments 2.58-10.7i 2.58+11.8i 2.58+20.2i 2.58-4.36i, path straight, N=89, D=94: |gradient at u_0|/largest term 1e-15; |S_0-limit| 3.9e-04; extra windings higher by 1.70 4.44 8.09
+n=5, segments 0.149+1.31i 0.149-0.221i 0.149+0.309i 0.149+0.0837i 0.149-0.727i, path Euclidean-real-Euclidean, N=243, D=250: |gradient at u_0|/largest term 4e-15; |S_0-limit| 4.6e-07; extra windings higher by 7.26 24.95 59.54
+n=2, segments 0.902+1.36i 0.902-3.14i, path straight, N=89, D=90: |gradient at u_0|/largest term 6e-15; |S_0-limit| 2.7e-04; extra windings higher by 10.33 29.42 58.44
+n=4, segments 1.86-11.2i 1.86-5.41i 1.86+21.7i 1.86+1.32i, path Euclidean-real-Euclidean, N=499, D=504: |gradient at u_0|/largest term 3e-14; |S_0-limit| 1.8e-05; extra windings higher by 3.28 8.75 16.49
+n=1, segments 4.36+15.8i, path straight, N=105, D=104: |gradient at u_0|/largest term 1e-13; |S_0-limit| 7.5e-05; extra windings higher by 1.28 3.33 5.93
+tau=0: geodesics between points at equal or neighbouring times, gaps dt between the times
+n=4, C=21, emission times [0.0, 1.75, -0.88, 1.75]: gap dt=0.22, 0.11, 0.055 (D up to 181): largest |Im l| at the saddle 0.063 0.032 0.016; largest corner phase on the contour 1.087 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -4.3e-03
+n=2, C=2.6, emission times [0.0, 0.0]: gap dt=0.19, 0.095, 0.048 (D up to 9): largest |Im l| at the saddle 0.000 0.000 0.000; largest corner phase on the contour 0.000 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -9.0e-02
+n=2, C=0.548, emission times [0.0, 0.53]: gap dt=0.044, 0.022, 0.011 (D up to 105): largest |Im l| at the saddle 0.002 0.001 0.001; largest corner phase on the contour 1.543 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -3.4e-03
+n=2, C=1.72, emission times [0.0, 1.74]: gap dt=0.14, 0.072, 0.036 (D up to 105): largest |Im l| at the saddle 0.020 0.011 0.005; largest corner phase on the contour 1.485 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -5.3e-03
+n=5, C=13.8, emission times [0.0, -1.27, -1.27, -2.54, 1.27]: gap dt=0.32, 0.16, 0.079 (D up to 123): largest |Im l| at the saddle 0.155 0.079 0.040; largest corner phase on the contour 1.302 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -7.9e-03
+n=4, C=1.4, emission times [0.0, 0.16, -0.16, 0.05]: gap dt=0.014, 0.0068, 0.0034 (D up to 245): largest |Im l| at the saddle 0.010 0.005 0.003; largest corner phase on the contour 1.553 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -2.3e-03
+n=5, C=1.72, emission times [0.0, 0.31, -0.31, -0.1, 0.1]: gap dt=0.026, 0.013, 0.0064 (D up to 251): largest |Im l| at the saddle 0.021 0.010 0.005; largest corner phase on the contour 1.554 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -1.1e-03
+n=4, C=16.4, emission times [0.0, 3.95, -3.95, 0.0]: gap dt=0.33, 0.16, 0.082 (D up to 213): largest |Im l| at the saddle 0.129 0.065 0.033; largest corner phase on the contour 1.369 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -3.8e-03
+n=5, C=1.55, emission times [0.0, -0.2, -0.2, -0.4, -0.6]: gap dt=0.05, 0.025, 0.012 (D up to 123): largest |Im l| at the saddle 0.041 0.021 0.010; largest corner phase on the contour 1.540 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -4.2e-03
+n=2, C=1.32, emission times [0.0, -1.43]: gap dt=0.12, 0.06, 0.03 (D up to 105): largest |Im l| at the saddle 0.014 0.007 0.004; largest corner phase on the contour 1.505 (< 1.571); largest eigenvalue of the second derivative of Re S on the contour -4.7e-03
+PASS
+[exit 0, 5 s] python3 check1_all_lengths.py saddle

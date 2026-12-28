@@ -1,0 +1,5 @@
+  n=2 C=0.10+0.30i: Im F(u_0)/2pi=-0.390; M=3.7: |exact/Borel sum at u_0 - 1|=5e-19, one term of a point u=0: 2e-11 -> weight -0.000000 (error estimate 7e-07)
+  n=2 C=0.30+0.30i: Im F(u_0)/2pi=-0.242; M=3.7: |exact/Borel sum at u_0 - 1|=3e-18, one term of a point u=0: 1e-10 -> weight -0.000000 (error estimate 7e-08)
+  n=2 C=0.50+1.50i: Im F(u_0)/2pi=-0.359; M=5.3: |exact/Borel sum at u_0 - 1|=3e-21, one term of a point u=0: 2e-09 -> weight -0.000000 (error estimate 1e-10)
+weights of the points u=0: PASS
+[exit 0, 45 s] python3 check22_borel.py 2 26 0.1 0.3 0.3 0.3 0.5 1.5

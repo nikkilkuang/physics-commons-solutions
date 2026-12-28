@@ -1,0 +1,5 @@
+  n=3 C=15.00+0.00i, M=1.9: |pi|=3: |exact/Borel sum at the saddle with 6 pi - 1|=7.8e-07, coefficient of the saddle with 2 pi: -2.99999689+0.0e+00i (error estimate 2e-05); |pi|=2: |exact/Borel sum at the saddle with 4 pi - 1|=2.2e-04, the rest divided by the edge term: 1.00000000 (error estimate 1e-09)
+  n=3 C=20.00+0.00i, M=1.9: |pi|=3: |exact/Borel sum at the saddle with 6 pi - 1|=1.3e-05, coefficient of the saddle with 2 pi: -2.99999993+0.0e+00i (error estimate 4e-07); |pi|=2: |exact/Borel sum at the saddle with 4 pi - 1|=8.9e-04, the rest divided by the edge term: 1.00000000 (error estimate 2e-10)
+  n=3 C=15.00+0.10i, M=1.9: |pi|=3: |exact/Borel sum at the saddle with 6 pi - 1|=7.9e-07, coefficient of the saddle with 2 pi: -2.99999691-3.2e-07i (error estimate 2e-05); |pi|=2: |exact/Borel sum at the saddle with 4 pi - 1|=2.2e-04, the rest divided by the edge term: 1.00000000 (error estimate 8e-10)
+second exponential of the density of states: PASS
+[exit 0, 74 s] python3 check22_borel.py 3 30 q=S 15 0 20 0 15 0.1

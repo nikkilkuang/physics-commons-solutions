@@ -1,0 +1,5 @@
+(a) n=0..5, Re C=0.05..20, 0<=|Im C|<=10^6, N=3..1001: Re V(u_0) falls with |Im C|; K/4 divided by (pi^2/2)(1+2n/Re C): between 1.0000 and 1.0063
+(b) N = smallest odd number above K/4 (N=5..45), 15 values of Im C with |C|<=N each: 315 cases, 89820 roots; u_0 found in 315 cases, Re V(u_0) / (4 N Re C/|C|^2) <= 0.9809; 2655 points with extra windings on the curve through u_0; all others have Re V / (4 N Re C/|C|^2) >= 2.0175; smallest Re V / Re V(u_0) of all points except u_0: 2.652
+(c) smallest |C|/N (steps of 0.05) at which another critical point is lower than u_0: n=1, Re C=0.5, N=25: |C|/N=2.25, u=0.00-1.00i; n=1, Re C=2, N=11: |C|/N=2.60, u=0.00-1.00i; n=2, Re C=1, N=25: |C|/N=2.40, u=0.00-1.00i; n=3, Re C=5, N=11: |C|/N=3.25, u=-0.00-1.00i; n=1, Re C=0.5, N=3: |C|/N=2.95, u=-0.00+1.01i; n=2, Re C=0.5, N=3: |C|/N=3.80, u=0.05-1.00i; n=3, Re C=0.5, N=3: |C|/N=4.80, u=0.09-0.96i
+PASS
+[exit 0, 31 s] python3 check1_all_lengths.py uniform

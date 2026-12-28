@@ -1,0 +1,11 @@
+annulus, 200 random (m,C): number of critical points with Re u>0 = {0}
+annulus without branes against the closed formula: relative error 1.8e-14
+annulus, branes (1, 1), C=((0.5+1.5j), (0.8-0.7j)): exact/edge  M=10: 0.99813+0.00049i  M=40: 0.99962+0.00010i  M=160: 0.99991+0.00002i  M=640: 0.99998+0.00001i
+annulus, branes (2, 1), C=((1-2j), (0.5+1j)): exact/edge  M=10: 0.99777+0.00189i  M=40: 0.99953+0.00046i  M=160: 0.99989+0.00011i  M=640: 0.99997+0.00003i
+handle, branes (3,), C=((1.5+2j),): exact/edge  M=10: 0.99930+0.00040i  M=40: 0.99982+0.00010i  M=160: 0.99996+0.00003i  M=640: 0.99999+0.00001i
+winding branes, circle with its own geodesic, s=0, l=-2 pi i sum j_a, 100 cases: |gradient| 5e-16, |height - edge| 0e+00
+winding branes, two circles, s != 0, 200 cases: |gradient| 5e-15, |height - edge - Re V(2 pi q)| 3e-15, smallest height - edge 0.770
+real critical points u=u_0(B), l=|tau| u for C=B+-i tau: |gradient| 4e-14
+largest Re S - edge at 100000 random points of the contour (two circles): -6.9e-07
+PASS
+[exit 0, 20 s] python3 check1_other_surfaces.py

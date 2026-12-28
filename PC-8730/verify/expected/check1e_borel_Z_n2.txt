@@ -1,0 +1,5 @@
+  n=2 C=0.30+0.30i: |Im F(u_0)|/2pi=0.242; M=5.3: |Z_n/Borel sum at u_0 - 1|=4e-31 (error estimate 7e-28); e^{-M F(u_0)}=9e-16
+  n=2 C=1.00+2.00i: |Im F(u_0)|/2pi=0.303; M=5.3: |Z_n/Borel sum at u_0 - 1|=1e-28 (error estimate 5e-26); e^{-M F(u_0)}=2e-08
+  n=2 C=1.00+0.00i: |Im F(u_0)|/2pi=0.000; M=5.3: |Z_n/Borel sum at u_0 - 1|=7e-31 (error estimate 2e-27); e^{-M F(u_0)}=4e-12
+Z_n = Borel sum at u_0: PASS
+[exit 0, 16 s] python3 check22_borel.py 2 26 q=Z 0.3 0.3 1 2 1 0

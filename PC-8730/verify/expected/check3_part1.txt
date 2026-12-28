@@ -1,0 +1,4 @@
+m1*m3-m2^2  planar, all weights one : 1/(D*k)
+m1*m3-m2^2  Hawking + fully connected: -2/(D*k)
+exact m3 (w=1, incl. crossing) - planar: 1/(D**2*k**2)
+[exit 0, 1 s] python3 check3_all_or_nothing.py 1

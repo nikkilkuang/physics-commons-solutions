@@ -1,0 +1,7 @@
+k=200 dim B=800 mean Heisenberg time 2 pi D ~ 15174
+k=200 T=   100 N=kT/2pi=  3183.1  TrR^n sim/planar n=2,3,4: 0.9484 0.9037 0.8621   S_vN sim 6.3056 planar 6.2467
+k=200 T=   300 N=kT/2pi=  9549.3  TrR^n sim/planar n=2,3,4: 0.9898 0.9780 0.9658   S_vN sim 6.5397 planar 6.5320
+k=200 T=  1000 N=kT/2pi= 31831.0  TrR^n sim/planar n=2,3,4: 0.9999 1.0005 1.0021   S_vN sim 6.6324 planar 6.6322
+k=200 T=  3000 N=kT/2pi= 95493.0  TrR^n sim/planar n=2,3,4: 1.0002 1.0006 1.0014   S_vN sim 6.6608 planar 6.6608
+k=200 T= 10000 N=kT/2pi=318309.9  TrR^n sim/planar n=2,3,4: 1.0005 1.0017 1.0040   S_vN sim 6.6707 planar 6.6709
+[exit 0, 6 s] python3 check2_realtime_replicas.py curve 200

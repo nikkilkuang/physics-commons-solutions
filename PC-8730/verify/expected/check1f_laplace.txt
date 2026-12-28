@@ -1,0 +1,16 @@
+kappa_e(s), complex e and s: recursion of the Bessel functions, 360 random cases, 1e-13; against K_{2is}(4/e), 40 cases, 9e-14
+no branes, C=2+3i, Euclidean-real-Euclidean, N=61, D=58: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 0.99811-0.00265i  0.99953-0.00066i  0.99988-0.00017i  0.99997-0.00004i
+one replica, C=1+2i, same path, N=129, D=128: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 0.99890-0.00171i  0.99973-0.00043i  0.99993-0.00011i  0.99998-0.00003i
+one replica, C=4-9i, same path, N=121, D=120: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 0.99732+0.00552i  0.99934+0.00138i  0.99983+0.00034i  0.99996+0.00009i
+n=2, C=0.5+1.5i, equal segments, N=79, D=80: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00062-0.00122i  1.00015-0.00031i  1.00004-0.00008i  1.00001-0.00002i
+n=5, C=0.8+2i, equal segments, N=139, D=146: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.01009-0.00109i  1.00251-0.00027i  1.00063-0.00007i  1.00016-0.00002i
+n=3, C=1.5, emission times 0, 0.4, -0.2, N=123, D=126: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00269+0.00000i  1.00067+0.00000i  1.00017+0.00000i  1.00004+0.00000i
+n=4, C=2, emission times 0, 1, -0.5, 0.75, N=489, D=494: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00578+0.00000i  1.00144+0.00000i  1.00036+0.00000i  1.00009-0.00000i
+n=2, unequal segments: C_a=0.102+0.0627i, 0.145-0.7i, N=7, D=8: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00100+0.00057i  1.00025+0.00014i  1.00006+0.00004i  1.00002+0.00001i
+n=2, unequal segments: C_a=0.0635-0.697i, 0.0725+0.797i, N=15, D=16: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00126-0.00046i  1.00031-0.00011i  1.00008-0.00003i  1.00002-0.00001i
+n=2, unequal segments: C_a=0.336+0.298i, 0.0904-0.745i, N=9, D=10: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00084+0.00039i  1.00021+0.00010i  1.00005+0.00002i  1.00001+0.00001i
+n=3, unequal segments: C_a=0.0255+0.359i, 0.0424-0.598i, 0.0204+0.118i, N=9, D=12: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00384+0.00012i  1.00096+0.00003i  1.00024+0.00001i  1.00006+0.00000i
+n=3, unequal segments: C_a=0.0482+0.397i, 0.0723-0.596i, 0.168+0.0296i, N=13, D=16: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00363+0.00016i  1.00091+0.00004i  1.00023+0.00001i  1.00006+0.00000i
+n=4, unequal segments: C_a=0.12+0.434i, 0.153-0.887i, 0.209+0i, 0.0723+0.596i, N=15, D=20: exact / (saddle u_0 + one loop) for M=32, 128, 512, 2048: 1.00668-0.00011i  1.00167-0.00003i  1.00042-0.00001i  1.00010-0.00000i
+PASS
+[exit 0, 88 s] python3 check1_all_lengths.py laplace
