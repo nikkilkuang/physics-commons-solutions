@@ -1,0 +1,39 @@
+PASS inverse metric (ingoing Kerr coordinates), sqrt(-g)=Sigma sin
+PASS scalar wave operator
+PASS (C2) box T = 0
+PASS (C2) box X+iY = 0
+PASS (C2) box Z = 0
+PASS (C2) box T_out = 0
+PASS (C2) box X_- + iY_- = 0
+PASS (C2) box X_- - iY_- = 0
+PASS (C1) horizon condition for 1
+PASS (C1) horizon condition for T_out
+PASS (C1) horizon condition for Z
+PASS (C1) horizon condition for X_- + iY_-
+PASS (C1) horizon condition for X_- - iY_-
+     (for the ingoing chart the condition fails: value for X+iY is -I*a**3/r_p - 2*a**2 + I*a*r_p )
+PASS (C3) static radial equation, l=0..6: smooth solution is a polynomial of degree l
+     leading coefficients: [1, 2/(alpha + 1), 12/((alpha + 1)*(alpha + 2)), 120/((alpha + 1)*(alpha + 2)*(alpha + 3))]
+PASS (C3) reduction of the static wave equation
+     box w_s0 at three points (40 digits): max 1.01e-174
+PASS (C4) box w_s0 = 0 (numerically, 40 digits)
+PASS (C4) divergence of w_s0 = 0
+     horizon means of Sigma*box^r:  T d_T: -(a**2 + r_p**2)/r_p   T w_s0: -1
+PASS (C4) means are -2M and -1
+PASS (C5) scri flux = -(11/3) M^2 delta_ij
+PASS (C6) [d_X,K_X]=d_T, [d_T,K_X]=d_X, [K_X,K_Y]=d_phi
+PASS (C6) a=0: (E-1/u^t)/M = u^t/r0
+     horizon mean of Sigma*box^r(T d_phi): 2*a*(a**2 + r_p**2)/r_p
+PASS (C7) horizon mean of box(T d_phi) = 4 a M
+PASS (C7) kappa1 = -dE/dM|_J, kappa2 = dE/dJ|_M
+PASS (C7) kappa1 - 2 a kappa2 = Omega L/M
+     a=0.6M, r0=6M: kappa2 = 0.0250728232498  Omega L = 0.194918144673   (arXiv:2306.16459: Delta c_F = 0.025072823, Delta c_D = 0.19491814)
+PASS (C8) h_VV = U^2 (smooth), h_Vphi = U (smooth) at the bifurcation sphere
+PASS (C8) dM_H, dJ_H of (6.8) solve delta kappa_H = kappa1 kappa_H, delta Omega_H = kappa1 Omega_H - kappa2 (all M, J; identity in kappa1, kappa2)
+PASS (C9) flat example: V_t = 0, V_i = (3/r)(h_ib l^b - n_i h_nn/2)
+PASS (C9) d_t phi = 2q - q^2, d_r phi = -(2q + q^2), q = (t-r)/(t+r)
+PASS (C10) 1-E^2 = 2/S1, L^2+Q = 2(S2-a^2)/S1, 2a|L|E = (S3-2S2+4a^2-a^2 S1)/S1
+PASS (C10) Delta Sigma (E u^t - 1) = R + Delta [L^2+Q-a^2(1-E^2)cos^2] - a^2 L^2 - 2a|L|E r
+PASS (C10) lower bound = r P(r)
+PASS (C10) r2 S2 - S3 = r1(r2^2-r3 r4) + r2^2(r3+r4);  a^2(3r_+-4)+r_+^3 = 2r_+(4-r_+)(r_+-1);  r_+-a^2 = r_+(r_+-1)
+ALL PASS

@@ -1,0 +1,16 @@
+a=0.6 r0=8 m=0 lmax=10 h=2 T=1000 w=30
+  t=  1000  |u_HCG| 3.67013e+00  |xi| 3.24252e+02  |u_LG| 1.05783e+03   |HCG+L_xi g - LG|/|LG|: 4.9e-07 (all r), 4.9e-07 (r<r0)
+a=0.6 r0=8 m=1 lmax=10 h=2 T=1000 w=30
+  t=  1000  |u_HCG| 1.84257e+03  |xi| 1.13261e+03  |u_LG| 5.16044e+02   |HCG+L_xi g - LG|/|LG|: 4.4e-04 (all r), 4.4e-04 (r<r0)
+a=0.6 r0=8 m=0 lmax=14 h=2 T=1000 w=30
+  t=  1000  |u_HCG| 3.67013e+00  |xi| 3.24252e+02  |u_LG| 1.05783e+03   |HCG+L_xi g - LG|/|LG|: 1.7e-10 (all r), 1.7e-10 (r<r0)
+a=0.6 r0=8 m=1 lmax=14 h=2 T=1000 w=30
+  t=  1000  |u_HCG| 1.84183e+03  |xi| 1.13216e+03  |u_LG| 5.16063e+02   |HCG+L_xi g - LG|/|LG|: 1.7e-07 (all r), 1.7e-07 (r<r0)
+a=0.6 r0=8 m=0 lmax=18 h=2 T=1000 w=30
+  t=  1000  |u_HCG| 3.67013e+00  |xi| 3.24252e+02  |u_LG| 1.05783e+03   |HCG+L_xi g - LG|/|LG|: 1.4e-10 (all r), 1.4e-10 (r<r0)
+a=0.6 r0=8 m=1 lmax=18 h=2 T=1000 w=30
+  t=  1000  |u_HCG| 1.84183e+03  |xi| 1.13216e+03  |u_LG| 5.16063e+02   |HCG+L_xi g - LG|/|LG|: 3.1e-10 (all r), 3.0e-10 (r<r0)
+a=0.6 r0=8 m=0 lmax=22 h=2 T=1000 w=30
+  t=  1000  |u_HCG| 3.67013e+00  |xi| 3.24252e+02  |u_LG| 1.05783e+03   |HCG+L_xi g - LG|/|LG|: 4.1e-10 (all r), 4.1e-10 (r<r0)
+a=0.6 r0=8 m=1 lmax=22 h=2 T=1000 w=30
+  t=  1000  |u_HCG| 1.84183e+03  |xi| 1.13216e+03  |u_LG| 5.16063e+02   |HCG+L_xi g - LG|/|LG|: 7.2e-10 (all r), 7.2e-10 (r<r0)

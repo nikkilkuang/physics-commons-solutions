@@ -1,0 +1,7 @@
+a=-0.8 r0=8.0 J=24 h=5.0 w=10.0: closed form beta^-=-0.32214237+0.45361656j  d^-=17.71331571-38.92922220j
+   t=   500  |h-h_per|=3.659e+03  minus closed form: 2.97e-01 (relative 8.1e-05); effect of the remainder on sum_l H_l1: 6.6e-04;  fitted beta^-=-0.32220430+0.45370560j, d^-=17.755534-38.989733j
+   t=  1000  |h-h_per|=7.939e+03  minus closed form: 1.34e-01 (relative 1.7e-05); effect of the remainder on sum_l H_l1: 3.0e-04;  fitted beta^-=-0.32215947+0.45364084j, d^-=17.735472-38.960660j
+   t=  1500  |h-h_per|=1.222e+04  minus closed form: 7.88e-02 (relative 6.4e-06); effect of the remainder on sum_l H_l1: 1.8e-04;  fitted beta^-=-0.32215151+0.45362956j, d^-=17.730017-38.952923j
+   t=  2000  |h-h_per|=1.650e+04  minus closed form: 4.08e-02 (relative 2.5e-06); effect of the remainder on sum_l H_l1: 9.1e-05;  fitted beta^-=-0.32214889+0.45362594j, d^-=17.727943-38.950141j
+   t=  2500  |h-h_per|=2.078e+04  minus closed form: 1.78e-02 (relative 8.6e-07); effect of the remainder on sum_l H_l1: 8.4e-06;  fitted beta^-=-0.32214792+0.45362470j, d^-=17.727392-38.949664j
+   t=  3000  |h-h_per|=2.507e+04  minus closed form: 4.24e-02 (relative 1.7e-06); effect of the remainder on sum_l H_l1: 9.8e-05;  fitted beta^-=-0.32214780+0.45362468j, d^-=17.728203-38.951241j

@@ -1,0 +1,6 @@
+test a=0.6 r0=8.0, circular equatorial: c/2mu - Omega L = -2.9e-10
+test a=0.9 r0=6.0, circular equatorial: c/2mu - Omega L = -9.0e-11
+test a=0.6 p=10.0 e=0.2 inclination=30.0: c = 0.215626941262, table 0.215626941262
+test a=0.6 p=10.0 e=0.2 inclination=0.0: c = 0.213670453337, table 0.213670453337
+test a=0.6 p=12.0 e=0.5 inclination=180.0: c = 0.164845654957, table 0.164845654957
+200000 random bound retrograde orbits, 0<a<0.999, e<0.95, inclination between 90 and 180 degrees: c > 0 for all; smallest and largest c/(2 mu (1-E)): 2.0032, 6.7368

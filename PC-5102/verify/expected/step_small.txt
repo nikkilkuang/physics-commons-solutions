@@ -1,0 +1,6 @@
+m=2 J=3 HCG h=0.005: largest net growth rate of the scheme +1.403e-01/M
+m=2 J=3 HCG h=0.01: largest net growth rate of the scheme +1.393e-01/M
+m=2 J=3 HCG h=0.02: largest net growth rate of the scheme +1.047e-01/M
+m=2 J=3 HCG h=0.05: largest net growth rate of the scheme +7.039e-02/M
+m=2 J=3 HCG h=0.1: largest net growth rate of the scheme +6.661e-14/M
+m=2 J=3 HCG h=0.5: largest net growth rate of the scheme +3.109e-15/M

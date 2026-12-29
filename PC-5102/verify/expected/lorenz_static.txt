@@ -1,0 +1,84 @@
+a=0.0 r0=8.0 J=10: residual of box(omega)=0: 2e-10
+   growth rate b_H=0.316227766016   closed form 2(E-1/u^t)=0.316227766017   difference -4e-13
+   b_k=-2.000000000001   closed form -2M
+   kappa=0.158113883008   closed form (E-1/u^t)/M=0.158113883008   (E=0.9486832981)
+   s=-0.4807596144;  on the horizon h(chi,chi) varies by 1.4e-12, (L_omega g)(chi,chi)=-0.2500000000 (closed form -kappa_H/M=-0.2500000000) varies by 1e-13
+   r=  192.918: h_tt in [-0.303165, -0.303153];  t-phi odd parts: |Delta h_tr|<7e-05, |h_tth|<3e-13, Delta h_rphi/sin^2 in [-0.223607, -0.223607]
+   r=   16.749: h_tt in [-0.182380, -0.164636];  t-phi odd parts: |Delta h_tr|<5e-12, |h_tth|<2e-13, Delta h_rphi/sin^2 in [-0.223607, -0.223607]
+   r=    8.393: h_tt in [-0.120415, 0.068230];  t-phi odd parts: |Delta h_tr|<2e-12, |h_tth|<1e-13, Delta h_rphi/sin^2 in [-0.223607, -0.223607]
+   r=    7.250: h_tt in [-0.101207, 0.053995];  t-phi odd parts: |Delta h_tr|<2e-12, |h_tth|<1e-13, Delta h_rphi/sin^2 in [-0.223607, -0.223607]
+   r=    2.101: h_tt in [-0.017088, -0.016605];  t-phi odd parts: |Delta h_tr|<2e-12, |h_tth|<1e-12, Delta h_rphi/sin^2 in [-0.223607, -0.223607]
+   r=    2.000: h_tt in [-0.000000, 0.000000];  t-phi odd parts: |Delta h_tr|<3e-12, |h_tth|<3e-12, Delta h_rphi/sin^2 in [-0.223607, -0.223607]
+   h_tt at infinity: -2 kappa=-0.316227766;  -2 kappa + 2E/r at the outermost node listed: -0.306393
+a=0.6 r0=8.0 J=14: residual of box(omega)=0: 7e-07
+   growth rate b_H=0.281744586256   closed form 2(E-1/u^t)=0.281744586263   difference -7e-12
+   b_k=-2.000000000000   closed form -2M
+   kappa=0.140872293128   closed form (E-1/u^t)/M=0.140872293132   (E=0.9430294861)
+   s=-0.6015458102;  on the horizon h(chi,chi) varies by 2.5e-03, (L_omega g)(chi,chi)=-0.2222222222 (closed form -kappa_H/M=-0.2222222222) varies by 2e-07
+   r=  192.918: h_tt in [-0.269099, -0.269087];  t-phi odd parts: |Delta h_tr|<2e-02, |h_tth|<5e-09, Delta h_rphi/sin^2 in [-0.134382, -0.134379]
+   r=   16.749: h_tt in [-0.152853, -0.135021];  t-phi odd parts: |Delta h_tr|<2e-02, |h_tth|<8e-06, Delta h_rphi/sin^2 in [-0.134687, -0.134310]
+   r=    8.393: h_tt in [-0.090936, 0.102171];  t-phi odd parts: |Delta h_tr|<3e-02, |h_tth|<3e-03, Delta h_rphi/sin^2 in [-1.241373, 0.016792]
+   r=    7.250: h_tt in [-0.074500, 0.082544];  t-phi odd parts: |Delta h_tr|<2e-02, |h_tth|<1e-03, Delta h_rphi/sin^2 in [-0.515971, -0.081266]
+   r=    1.900: h_tt in [-0.014715, -0.006054];  t-phi odd parts: |Delta h_tr|<3e-02, |h_tth|<5e-03, Delta h_rphi/sin^2 in [-0.140840, -0.111876]
+   r=    1.800: h_tt in [-0.001626, 0.013935];  t-phi odd parts: |Delta h_tr|<3e-02, |h_tth|<6e-03, Delta h_rphi/sin^2 in [-0.141549, -0.109536]
+   h_tt at infinity: -2 kappa=-0.281744586;  -2 kappa + 2E/r at the outermost node listed: -0.271968
+a=-0.6 r0=8.0 J=14: residual of box(omega)=0: 7e-07
+   growth rate b_H=0.359485700545   closed form 2(E-1/u^t)=0.359485700551   difference -6e-12
+   b_k=-2.000000000000   closed form -2M
+   kappa=0.179742850273   closed form (E-1/u^t)/M=0.179742850275   (E=0.9566281255)
+   s=-0.6936491501;  on the horizon h(chi,chi) varies by 3.5e-03, (L_omega g)(chi,chi)=-0.2222222222 (closed form -kappa_H/M=-0.2222222222) varies by 2e-07
+   r=  192.918: h_tt in [-0.345891, -0.345880];  t-phi odd parts: |Delta h_tr|<2e-02, |h_tth|<7e-09, Delta h_rphi/sin^2 in [-0.191437, -0.191433]
+   r=   16.749: h_tt in [-0.219449, -0.201826];  t-phi odd parts: |Delta h_tr|<2e-02, |h_tth|<1e-05, Delta h_rphi/sin^2 in [-0.191332, -0.190688]
+   r=    8.393: h_tt in [-0.146645, 0.045899];  t-phi odd parts: |Delta h_tr|<4e-02, |h_tth|<4e-03, Delta h_rphi/sin^2 in [-0.393542, 1.327869]
+   r=    7.250: h_tt in [-0.126846, 0.026571];  t-phi odd parts: |Delta h_tr|<3e-02, |h_tth|<1e-03, Delta h_rphi/sin^2 in [-0.260773, 0.344099]
+   r=    1.900: h_tt in [-0.040822, -0.013747];  t-phi odd parts: |Delta h_tr|<4e-02, |h_tth|<7e-03, Delta h_rphi/sin^2 in [-0.200068, -0.158936]
+   r=    1.800: h_tt in [-0.019231, 0.002322];  t-phi odd parts: |Delta h_tr|<4e-02, |h_tth|<8e-03, Delta h_rphi/sin^2 in [-0.201075, -0.155647]
+   h_tt at infinity: -2 kappa=-0.359485701;  -2 kappa + 2E/r at the outermost node listed: -0.349568
+a=0.8 r0=8.0 J=18: residual of box(omega)=0: 5e-05
+   growth rate b_H=0.271916542916   closed form 2(E-1/u^t)=0.271916544033   difference -1e-09
+   b_k=-2.000000000001   closed form -2M
+   kappa=0.135958271458   closed form (E-1/u^t)/M=0.135958272016   (E=0.9415683810)
+   s=-0.6596361478;  on the horizon h(chi,chi) varies by 2.0e-03, (L_omega g)(chi,chi)=-0.1875000000 (closed form -kappa_H/M=-0.1875000000) varies by 8e-06
+   r=  192.918: h_tt in [-0.259388, -0.259376];  t-phi odd parts: |Delta h_tr|<1e-02, |h_tth|<4e-09, Delta h_rphi/sin^2 in [-0.084060, -0.084052]
+   r=   16.749: h_tt in [-0.144444, -0.126594];  t-phi odd parts: |Delta h_tr|<1e-02, |h_tth|<6e-06, Delta h_rphi/sin^2 in [-0.084444, -0.084032]
+   r=    8.393: h_tt in [-0.080855, 0.114226];  t-phi odd parts: |Delta h_tr|<3e-02, |h_tth|<3e-03, Delta h_rphi/sin^2 in [-1.276147, 0.081979]
+   r=    7.250: h_tt in [-0.066057, 0.091010];  t-phi odd parts: |Delta h_tr|<2e-02, |h_tth|<9e-04, Delta h_rphi/sin^2 in [-0.407723, -0.037853]
+   r=    1.697: h_tt in [-0.011405, -0.007987];  t-phi odd parts: |Delta h_tr|<2e-02, |h_tth|<5e-03, Delta h_rphi/sin^2 in [-0.092441, -0.057662]
+   r=    1.600: h_tt in [-0.001274, 0.015142];  t-phi odd parts: |Delta h_tr|<3e-02, |h_tth|<6e-03, Delta h_rphi/sin^2 in [-0.093457, -0.054174]
+   h_tt at infinity: -2 kappa=-0.271916543;  -2 kappa + 2E/r at the outermost node listed: -0.262155
+a=-0.8 r0=8.0 J=18: residual of box(omega)=0: 5e-05
+   growth rate b_H=0.376195698899   closed form 2(E-1/u^t)=0.376195702663   difference -4e-09
+   b_k=-2.000000000001   closed form -2M
+   kappa=0.188097849449   closed form (E-1/u^t)/M=0.188097851331   (E=0.9598909506)
+   s=-0.6088452502;  on the horizon h(chi,chi) varies by 3.1e-03, (L_omega g)(chi,chi)=-0.1875000000 (closed form -kappa_H/M=-0.1875000000) varies by 8e-06
+   r=  192.918: h_tt in [-0.362394, -0.362383];  t-phi odd parts: |Delta h_tr|<2e-02, |h_tth|<7e-09, Delta h_rphi/sin^2 in [-0.135159, -0.135137]
+   r=   16.749: h_tt in [-0.233778, -0.216195];  t-phi odd parts: |Delta h_tr|<2e-02, |h_tth|<1e-05, Delta h_rphi/sin^2 in [-0.134991, -0.134323]
+   r=    8.393: h_tt in [-0.155650, 0.038929];  t-phi odd parts: |Delta h_tr|<4e-02, |h_tth|<3e-03, Delta h_rphi/sin^2 in [-0.383020, 1.689724]
+   r=    7.250: h_tt in [-0.136425, 0.016005];  t-phi odd parts: |Delta h_tr|<3e-02, |h_tth|<1e-03, Delta h_rphi/sin^2 in [-0.201948, 0.375332]
+   r=    1.697: h_tt in [-0.051099, -0.011086];  t-phi odd parts: |Delta h_tr|<4e-02, |h_tth|<8e-03, Delta h_rphi/sin^2 in [-0.147765, -0.092878]
+   r=    1.600: h_tt in [-0.023398, 0.002078];  t-phi odd parts: |Delta h_tr|<4e-02, |h_tth|<9e-03, Delta h_rphi/sin^2 in [-0.149345, -0.089630]
+   h_tt at infinity: -2 kappa=-0.376195699;  -2 kappa + 2E/r at the outermost node listed: -0.366244
+a=0.6 r0=6.0 J=14: residual of box(omega)=0: 7e-07
+   growth rate b_H=0.389836289348   closed form 2(E-1/u^t)=0.389836289346   difference +2e-12
+   b_k=-2.000000000005   closed form -2M
+   kappa=0.194918144674   closed form (E-1/u^t)/M=0.194918144673   (E=0.9276635346)
+   s=-0.6582093401;  on the horizon h(chi,chi) varies by 5.3e-03, (L_omega g)(chi,chi)=-0.2222222222 (closed form -kappa_H/M=-0.2222222222) varies by 2e-07
+   r=  144.689: h_tt in [-0.371706, -0.371691];  t-phi odd parts: |Delta h_tr|<3e-02, |h_tth|<3e-08, Delta h_rphi/sin^2 in [-0.288566, -0.288554]
+   r=   12.562: h_tt in [-0.205713, -0.181983];  t-phi odd parts: |Delta h_tr|<3e-02, |h_tth|<4e-05, Delta h_rphi/sin^2 in [-0.289144, -0.287652]
+   r=    6.295: h_tt in [-0.118868, 0.137129];  t-phi odd parts: |Delta h_tr|<5e-02, |h_tth|<5e-03, Delta h_rphi/sin^2 in [-1.425476, -0.129239]
+   r=    5.438: h_tt in [-0.097476, 0.106406];  t-phi odd parts: |Delta h_tr|<4e-02, |h_tth|<2e-03, Delta h_rphi/sin^2 in [-0.656764, -0.232387]
+   r=    1.873: h_tt in [-0.016210, 0.009977];  t-phi odd parts: |Delta h_tr|<6e-02, |h_tth|<1e-02, Delta h_rphi/sin^2 in [-0.302599, -0.238777]
+   r=    1.800: h_tt in [-0.003494, 0.030020];  t-phi odd parts: |Delta h_tr|<6e-02, |h_tth|<1e-02, Delta h_rphi/sin^2 in [-0.303732, -0.235055]
+   h_tt at infinity: -2 kappa=-0.389836289;  -2 kappa + 2E/r at the outermost node listed: -0.377013
+a=0.6 r0=10.0 J=14: residual of box(omega)=0: 7e-07
+   growth rate b_H=0.220635451947   closed form 2(E-1/u^t)=0.220635451946   difference +4e-13
+   b_k=-2.000000000000   closed form -2M
+   kappa=0.110317725973   closed form (E-1/u^t)/M=0.110317725973   (E=0.9533607189)
+   s=-0.5621256955;  on the horizon h(chi,chi) varies by 1.4e-03, (L_omega g)(chi,chi)=-0.2222222222 (closed form -kappa_H/M=-0.2222222222) varies by 2e-07
+   r=  241.148: h_tt in [-0.210934, -0.210925];  t-phi odd parts: |Delta h_tr|<8e-03, |h_tth|<2e-09, Delta h_rphi/sin^2 in [-0.075147, -0.075146]
+   r=   20.936: h_tt in [-0.121470, -0.107072];  t-phi odd parts: |Delta h_tr|<8e-03, |h_tth|<2e-06, Delta h_rphi/sin^2 in [-0.075366, -0.075228]
+   r=   10.491: h_tt in [-0.073275, 0.082433];  t-phi odd parts: |Delta h_tr|<3e-02, |h_tth|<2e-03, Delta h_rphi/sin^2 in [-1.163091, 0.072497]
+   r=    9.063: h_tt in [-0.059891, 0.068327];  t-phi odd parts: |Delta h_tr|<1e-02, |h_tth|<9e-04, Delta h_rphi/sin^2 in [-0.461701, -0.022444]
+   r=    1.916: h_tt in [-0.013086, -0.010501];  t-phi odd parts: |Delta h_tr|<1e-02, |h_tth|<3e-03, Delta h_rphi/sin^2 in [-0.078766, -0.062815]
+   r=    1.800: h_tt in [-0.000909, 0.007782];  t-phi odd parts: |Delta h_tr|<1e-02, |h_tth|<3e-03, Delta h_rphi/sin^2 in [-0.079224, -0.061301]
+   h_tt at infinity: -2 kappa=-0.220635452;  -2 kappa + 2E/r at the outermost node listed: -0.212729

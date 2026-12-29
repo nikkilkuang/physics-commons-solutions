@@ -1,0 +1,16 @@
+a=0.6 J=12 HCG: eigenvalues next to zero: 3.30e-13-2.4e-13i 9.25e-06+5.3e-07i -9.25e-06-5.3e-07i -5.44e-04-9.8e-08i -5.44e-04-6.4e-10i -5.44e-04+9.8e-08i -5.44e-04+9.9e-08i -5.45e-04+9.7e-08i ; pair: -9.25e-06-5.3e-07i 9.25e-06+5.3e-07i
+   source         raw               : t=500 |u-u_per|=1.394e+03 | t=1000 |u-u_per|=3.020e+03 | t=2000 |u-u_per|=6.273e+03 | t=4000 |u-u_per|=1.278e+04   (|u_per|=52.43)
+   source         amplitudes with the particle's share from the functional and from a separate field solve: relative difference 6.4e-07
+   source         secular amplitudes from the dual zero modes: -d^-=-13.91461580+31.37898191i  -beta^-=0.26172020-0.36556007i   closed form: -13.91328593+31.37731630i  0.26171862-0.36555863i
+   source         projected at t=400: t=500 |u-u_per|=1.023e-01 | t=1000 |u-u_per|=4.123e-02 | t=2000 |u-u_per|=1.390e-02 | t=4000 |u-u_per|=1.852e-03   (|u_per|=52.43)
+   source+random  raw               : t=500 |u-u_per|=1.538e+04 | t=1000 |u-u_per|=3.113e+04 | t=2000 |u-u_per|=6.264e+04 | t=4000 |u-u_per|=1.257e+05   (|u_per|=52.43)
+   source+random  amplitudes with the particle's share from the functional and from a separate field solve: relative difference 1.1e-06
+   source+random  secular amplitudes from the dual zero modes: -d^-=50.46937274+58.72387481i  -beta^-=-4.17650286-1.23232908i
+   source+random  projected at t=400: t=500 |u-u_per|=8.468e-01 | t=1000 |u-u_per|=3.677e-01 | t=2000 |u-u_per|=1.274e-01 | t=4000 |u-u_per|=1.783e-02   (|u_per|=52.43)
+a=0.6 J=12 LG: eigenvalues next to zero: -3.06e-15-6.2e-15i 2.82e-06-6.5e-06i -2.82e-06+6.5e-06i -5.44e-04+3.8e-08i -5.44e-04+1.1e-08i -5.44e-04+9.3e-08i -5.45e-04-2.8e-10i -5.45e-04+5.5e-08i ; pair: -2.82e-06+6.5e-06i 2.82e-06-6.5e-06i
+   source         raw               : t=500 |u-u_per|=3.132e+02 | t=1000 |u-u_per|=6.744e+02 | t=2000 |u-u_per|=1.397e+03 | t=4000 |u-u_per|=2.842e+03   (|u_per|=13.93)
+   source         amplitudes with the particle's share from the functional and from a separate field solve: relative difference 2.4e-08
+   source         projected at t=400: t=500 |u-u_per|=7.600e-03 | t=1000 |u-u_per|=6.496e-03 | t=2000 |u-u_per|=6.028e-03 | t=4000 |u-u_per|=5.481e-03   (|u_per|=13.93)
+   source+random  raw               : t=500 |u-u_per|=7.141e+03 | t=1000 |u-u_per|=1.446e+04 | t=2000 |u-u_per|=2.909e+04 | t=4000 |u-u_per|=5.836e+04   (|u_per|=13.93)
+   source+random  amplitudes with the particle's share from the functional and from a separate field solve: relative difference 1.2e-08
+   source+random  projected at t=400: t=500 |u-u_per|=1.452e-01 | t=1000 |u-u_per|=1.333e-01 | t=2000 |u-u_per|=1.283e-01 | t=4000 |u-u_per|=1.231e-01   (|u_per|=13.93)

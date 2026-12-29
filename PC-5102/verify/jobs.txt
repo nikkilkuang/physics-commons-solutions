@@ -1,0 +1,61 @@
+# The run's checks behind the claimed results: phase|name|arguments of python3, run in code/.
+# The arguments are those of the run's solution/code/reproduce.sh, except where a comment says otherwise.
+# Phase 1 runs one job at a time (each uses 5 processes); phase 2 runs JOBS jobs at a time, one thread each, longest first;
+# phase 3 runs one job at a time after phase 2 (each uses 6 processes).
+#
+# Periodic solutions of the discrete equations and the redshift (Table 3 orbits)
+1|freq_a0.0_r8.0|freq.py 0.0 8.0 30 HCG 5
+1|freq_a0.6_r8.0|freq.py 0.6 8.0 30 HCG 5
+1|freq_a-0.6_r8.0|freq.py -0.6 8.0 30 HCG 5
+1|freq_a0.8_r8.0|freq.py 0.8 8.0 30 HCG 5
+1|freq_a-0.8_r8.0|freq.py -0.8 8.0 30 HCG 5
+1|freq_a0.6_r6.0|freq.py 0.6 6.0 30 HCG 5
+1|freq_a0.9_r8.0|freq.py 0.9 8.0 40 HCG 5
+# Cure (iii): one projection with the dual zero modes (Sec. 8.4)
+2|projection|projection.py 0.6 12 4000 2 1
+# m=1 final state at a=-0.8M, J=24 (a row of the table in Sec. 8.4; started early because it is long)
+2|final_state_a-0.8_r8_J24|test_final_state.py -0.8 8 24 5 10 3000
+# Three production modes evolved from zero data (a=0.6M, r0=8M, J=30); reproduce.sh runs all m >= 1 with "production.py all", which calls "production.py mode" per m
+2|td_m1|production.py mode 0.6 8.0 1 HCG 30 1
+2|td_m2|production.py mode 0.6 8.0 2 HCG 30 1
+2|td_m12|production.py mode 0.6 8.0 12 HCG 30 1
+# Cures (i) and plain switch-on (Sec. 8.4)
+2|cures|cures_m1.py 0.6 8 14 10 4 4000
+# Closed-form final state of m=1, Theorem 3: the other three rows of that table (reproduce.sh also runs a=-0.8M with J=14, too small there)
+2|final_state_a0.0_r8|test_final_state.py 0.0 8 14 4 10 3000
+2|final_state_a0.6_r8|test_final_state.py 0.6 8 14 4 10 3000
+2|final_state_a0.6_r12|test_final_state.py 0.6 12 14 6 15 4000
+# 40-digit identities (Props. 1-3 and others); the run used 2 processes, here 1 (the output is the same)
+2|identities|check_identities.py 1
+# Lorenz-gauge recovery, Theorem 5(a) (Sec. 8.5); reproduce.sh loops over J = 10, 14, 18, 22 and keeps the first and last line
+2|run_lg_m0_J14|run_lg.py 0.6 8 0 14 2 1000 30
+2|run_lg_m1_J14|run_lg.py 0.6 8 1 14 2 1000 30
+# Discrete stability at a=0.6M, m=2, J<=3, 4 (supplement Sec. S18): growing modes of the semi-discrete generator,
+# and the growth rate of the time-stepping scheme for small and large steps.
+# step_generator.py prints the spectrum and then stops with "no form with this gamma" and exit status 1, because the
+# generator has eigenvalues with real part above gamma (reproduce.sh: "stops after the spectrum: no form exists").
+# expect-exit step_generator_J3 1
+# expect-exit step_generator_J4 1
+2|step_generator_J3|step_generator.py 2 3 HCG 1e-3 1,4,16
+2|step_generator_J4|step_generator.py 2 4 HCG 1e-3 1,4,16
+2|step_small|step_small.py
+# Exact computer algebra C1-C10
+2|closed_forms|check_closed_forms.py
+# Sign of c on random bound orbits (Theorem 6(a))
+2|growth_sign|growth_sign.py 200000
+# Stationary m=0 Lorenz-gauge problem: rate c and kappa_0 (Theorems 6(a), 7)
+2|lorenz_static_a0.0_r8|lorenz_static.py 0.0 8 10
+2|lorenz_static_a0.6_r8|lorenz_static.py 0.6 8 14
+2|lorenz_static_a-0.6_r8|lorenz_static.py -0.6 8 14
+2|lorenz_static_a0.8_r8|lorenz_static.py 0.8 8 18
+2|lorenz_static_a-0.8_r8|lorenz_static.py -0.8 8 18
+2|lorenz_static_a0.6_r6|lorenz_static.py 0.6 6 14
+2|lorenz_static_a0.6_r10|lorenz_static.py 0.6 10 14
+# Evolved modes against the periodic solutions (uses the outputs of td_m* and freq_a0.6_r8.0)
+3|assemble_td_a0.6_r8.0|assemble_td.py 0.6 8.0 30
+# Lorenz-gauge F^r from the periodic solutions (the run's table uses "td", which needs all evolved modes and the m=0 runs to 1e5 M)
+3|lorenz_force_a0.0_r8.0|lorenz_force.py 0.0 8.0 30 fd 6
+3|lorenz_force_a0.6_r8.0|lorenz_force.py 0.6 8.0 30 fd 6
+3|lorenz_force_a-0.6_r8.0|lorenz_force.py -0.6 8.0 30 fd 6
+3|lorenz_force_a0.6_r6.0|lorenz_force.py 0.6 6.0 30 fd 6
+3|lorenz_force_a0.9_r8.0|lorenz_force.py 0.9 8.0 40 fd 6

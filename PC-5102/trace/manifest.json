@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-5102",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-26T20:54:48Z",
+  "ended": "2026-12-28T20:51:13Z",
+  "events": 15044,
+  "events_with_time": 15044,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the run is included, from the task prompt (2026-12-26T20:54:48Z) to its last record (2026-12-28T20:51:24Z), at the end of the 48-hour budget. The session was resumed twice after infrastructure errors; it continues in the same session file. The events of the 35 subagents that it launched (fresh-context referees and checkers of the same model) are not included; the notifications of their completion that the harness delivered to the main agent are included.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (3617 outputs, 24,182,189 characters), outputs that are mostly numbers (tables) to 400 characters (1922 outputs, 4,122,846 characters), and string fields of tool inputs (commands, code) to 2000 characters (887 inputs, 2,699,200 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion (30,429 records): the internal records of the Claude Code session file (copies of the API requests, with the system prompt and the tool listings; copies of tool calls; routing, queue, mode and cost records) and the harness's attachments (environment, listings, reminders, status lines). Kept: all user, assistant and system records, and the 79 notifications of finished background commands and finished subagents that the harness delivered to the agent, as system notes.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures were omitted."
+  ],
+  "removed": {
+    "home directory": 284,
+    "email": 2
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "afe639a26d729109693e67df12d95c37c19cad49e838451da7391bf935cf75bd",
+      "records": 19509
+    }
+  ]
+}
