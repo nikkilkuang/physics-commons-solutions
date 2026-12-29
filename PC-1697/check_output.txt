@@ -1,0 +1,859 @@
+== environment
+Python 3.12.16 | numpy 2.2.6 | scipy 1.15.3 | sympy 1.14.0 | mpmath 1.3.0 | python-flint 0.9.0
+mode quick, JOBS=6
+
+== stage 1: algebra, coverage, independent integrations, tests of the verifier, Theorems 9 and 10
+$ python3 cap_cover.py 3/2 .6774 ../data/cap_q1.5_finite.json ../data/cap_q1.5_large.json
+q=3/2: finite part covers [0.6774000, 3604481/65536=55.000015] with 164 intervals (first one starts at 0.6773987); large-amplitude part covers 0<1/a<=75/4096, i.e. a>=54.613333, with 14 intervals
+ALL AMPLITUDES a>=0.6774000 COVERED
+largest |F-r xi|/r: finite 2.22e-01, large 7.74e-01;  Kretschmann scalar <= 132.4 (finite), 79.7 (large, core 30.43);  steps per solution 13...69
+smallest proved lower bound of u_c on the finite part 0.0252;  largest deviation from the vacuum data at x_M 2.01e-15;  curvature maximum 132.4 in [0.94836, 1.00730]
+(0 s)
+
+$ python3 cap_cover.py 8/5 .677 ../data/cap_q1.6_finite.json ../data/cap_q1.6_large.json
+q=8/5: finite part covers [0.6770000, 781517/16384=47.700012] with 124 intervals (first one starts at 0.6769867); large-amplitude part covers 0<1/a<=43/2048, i.e. a>=47.627907, with 12 intervals
+ALL AMPLITUDES a>=0.6770000 COVERED
+largest |F-r xi|/r: finite 1.03e-01, large 3.66e-01;  Kretschmann scalar <= 100.6 (finite), 59.2 (large, core 28.45);  steps per solution 13...64
+smallest proved lower bound of u_c on the finite part 0.0593;  largest deviation from the vacuum data at x_M 2.26e-14;  curvature maximum 100.6 in [0.98673, 1.05618]
+(0 s)
+
+$ python3 cap_cover.py 2 .65 ../data/cap_q2_finite.json ../data/cap_q2_large.json
+q=2: finite part covers [0.6500000, 781517/16384=47.700012] with 107 intervals (first one starts at 0.6499939); large-amplitude part covers 0<1/a<=43/2048, i.e. a>=47.627907, with 12 intervals
+ALL AMPLITUDES a>=0.6500000 COVERED
+largest |F-r xi|/r: finite 1.17e-01, large 1.51e-01;  Kretschmann scalar <= 53.7 (finite), 36.4 (large, core 25.51);  steps per solution 13...65
+smallest proved lower bound of u_c on the finite part 0.2048;  largest deviation from the vacuum data at x_M 7.50e-20;  curvature maximum 53.7 in [3.47754, 3.87032]
+(0 s)
+
+$ python3 cap_cover.py 12/5 .6 ../data/cap_q2.4_finite.json ../data/cap_q2.4_large.json
+q=12/5: finite part covers [0.6000000, 11869643/262144=45.279095] with 104 intervals (first one starts at 0.5999908); large-amplitude part covers 0<1/a<=23/1024, i.e. a>=44.521739, with 14 intervals
+ALL AMPLITUDES a>=0.6000000 COVERED
+largest |F-r xi|/r: finite 8.82e-01, large 5.57e-02;  Kretschmann scalar <= 43.5 (finite), 30.6 (large, core 24.67);  steps per solution 13...65
+smallest proved lower bound of u_c on the finite part 0.2355;  largest deviation from the vacuum data at x_M 3.06e-17;  curvature maximum 43.5 in [2.62347, 2.96957]
+(0 s)
+
+$ python3 cap_derive.py
+Einstein equations with the first-order system inserted (should be combinations of H, M, G):
+(1, 2) ['rs: M/r']
+(2, 2) ['ss: 2H']
+Yang-Mills:
+(1, 2) ratio to G: -1
+constraint propagation:
+H' = [coef of H, M, G] [-2*(k1 + k2 + k3), Y, 0]
+M' = [coef of H, M, G] [0, -k1 - k2 - k3, -2*w]
+G' = [coef of H, M, G] [0, 0, -k1 - k2 - k3]
+(6 s)
+
+$ python3 cap_sys.py
+region A: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+region C: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+scaled system: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Kretschmann: 0 0 0
+core: 0 0
+(34 s)
+
+$ python3 cap_identities.py
+G, M vanish: 0 0
+k2' = z^2... : 0
+k3 (2k2+mu) =: 0
+C' = 2 z^-3 k2 Sig2: 0
+k2'+k2k3 = 3-z^2-2k2^2-mu k2+E1-E2-B: 0
+(ln E)' = (2B-mu k3)/k2, E=eps z/k2: 0
+k2k3-k2^2-k2' = 2B-mu k3: 0
+rho', I': 0 0
+A' = 2A(rho-k1): 0
+J': 0
+|R|' <= : R.R'-part 0
+w equation: 0
+Kretschmann: 0
+(6 s)
+
+$ python3 cap_tm.py
+200 random expressions: violations 0, largest error/bound 0.64
+(1 s)
+
+$ python3 pointcharge_check.py
+Einstein residuals: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Maxwell residual: 0
+chi^2 = (lambda - 1)*(lambda + 3)*(xi - 1)**2*(xi + 1)**2/lambda**2 ; at axis: (lambda - 1)*(lambda + 3)/lambda**2
+a_max: lam*= 1.37228132326901  a= 0.677490746943573  d(a^2)/dlam= 0  chi_axis(lam*)= 0.929707898718  1/chi= 1.07560665170
+(6 s)
+
+$ python3 cap_check.py 3/2 ../data/cap_q1.5_finite.json
+a in [0.67740,0.67760] centre 0.677499: found amplitude 0.677499  u(oo)=6.1e-09  Z(oo)-1=-8.5e-14  constraints 7e-13  max K=56.2702 at s=0.000 (certificate K<=56.5)
+a in [0.67760,0.67782] centre 0.677710: found amplitude 0.677710  u(oo)=7.2e-09  Z(oo)-1=-7.4e-14  constraints 6e-13  max K=56.3241 at s=0.000 (certificate K<=56.6)
+a in [0.67782,0.67811] centre 0.677965: found amplitude 0.677965  u(oo)=8.3e-09  Z(oo)-1=-6.6e-14  constraints 6e-13  max K=56.3891 at s=0.000 (certificate K<=56.7)
+a in [0.67811,0.67848] centre 0.678296: found amplitude 0.678296  u(oo)=9.6e-09  Z(oo)-1=-7.1e-14  constraints 6e-13  max K=56.4735 at s=0.000 (certificate K<=56.8)
+a in [0.67848,0.67897] centre 0.678726: found amplitude 0.678726  u(oo)=1.1e-08  Z(oo)-1=-7.9e-14  constraints 6e-13  max K=56.5831 at s=0.000 (certificate K<=57.0)
+a in [0.67897,0.67960] centre 0.679284: found amplitude 0.679284  u(oo)=1.3e-08  Z(oo)-1=-7.1e-14  constraints 6e-13  max K=56.7254 at s=0.000 (certificate K<=57.2)
+a in [0.67960,0.68042] centre 0.680008: found amplitude 0.680008  u(oo)=1.4e-08  Z(oo)-1=-6.2e-14  constraints 7e-13  max K=56.9104 at s=0.000 (certificate K<=57.5)
+a in [0.68042,0.68148] centre 0.680950: found amplitude 0.680950  u(oo)=1.6e-08  Z(oo)-1=-8.1e-14  constraints 7e-13  max K=57.1508 at s=0.000 (certificate K<=57.9)
+a in [0.68148,0.68287] centre 0.682174: found amplitude 0.682174  u(oo)=1.9e-08  Z(oo)-1=-7.2e-14  constraints 7e-13  max K=57.4633 at s=0.000 (certificate K<=58.4)
+a in [0.68287,0.68466] centre 0.683764: found amplitude 0.683764  u(oo)=2.1e-08  Z(oo)-1=-7.2e-14  constraints 7e-13  max K=57.8697 at s=0.000 (certificate K<=59.0)
+a in [0.68466,0.68700] centre 0.685831: found amplitude 0.685831  u(oo)=2.4e-08  Z(oo)-1=-8.1e-14  constraints 7e-13  max K=58.3982 at s=0.000 (certificate K<=59.9)
+a in [0.68700,0.69004] centre 0.688518: found amplitude 0.688518  u(oo)=2.8e-08  Z(oo)-1=-9.1e-14  constraints 7e-13  max K=59.0856 at s=0.000 (certificate K<=61.0)
+a in [0.69004,0.69392] centre 0.691978: found amplitude 0.691978  u(oo)=3.2e-08  Z(oo)-1=-6.7e-14  constraints 7e-13  max K=59.9707 at s=0.000 (certificate K<=62.4)
+a in [0.69392,0.69887] centre 0.696393: found amplitude 0.696393  u(oo)=3.6e-08  Z(oo)-1=-8.7e-14  constraints 7e-13  max K=61.0994 at s=0.000 (certificate K<=64.1)
+a in [0.69887,0.70514] centre 0.702005: found amplitude 0.702005  u(oo)=4.1e-08  Z(oo)-1=-7.7e-14  constraints 7e-13  max K=62.5313 at s=0.000 (certificate K<=66.4)
+a in [0.70514,0.71307] centre 0.709105: found amplitude 0.709105  u(oo)=4.6e-08  Z(oo)-1=-8.4e-14  constraints 7e-13  max K=64.3349 at s=0.000 (certificate K<=69.3)
+a in [0.71307,0.72302] centre 0.718045: found amplitude 0.718045  u(oo)=5.3e-08  Z(oo)-1=-6.9e-14  constraints 8e-13  max K=66.5865 at s=0.000 (certificate K<=72.9)
+a in [0.72302,0.73547] centre 0.729244: found amplitude 0.729244  u(oo)=5.9e-08  Z(oo)-1=-8.6e-14  constraints 8e-13  max K=69.3640 at s=0.000 (certificate K<=77.4)
+a in [0.73547,0.75094] centre 0.743201: found amplitude 0.743201  u(oo)=6.7e-08  Z(oo)-1=-8.4e-14  constraints 8e-13  max K=72.7343 at s=0.000 (certificate K<=82.9)
+a in [0.75094,0.77006] centre 0.760497: found amplitude 0.760497  u(oo)=7.5e-08  Z(oo)-1=-9.1e-14  constraints 8e-13  max K=76.7288 at s=0.000 (certificate K<=89.5)
+a in [0.77006,0.79355] centre 0.781802: found amplitude 0.781802  u(oo)=8.4e-08  Z(oo)-1=-1.0e-13  constraints 8e-13  max K=81.3021 at s=0.000 (certificate K<=97.2)
+a in [0.79355,0.82220] centre 0.807870: found amplitude 0.807870  u(oo)=9.4e-08  Z(oo)-1=-1.0e-13  constraints 9e-13  max K=86.2705 at s=0.000 (certificate K<=105.7)
+a in [0.82220,0.85689] centre 0.839541: found amplitude 0.839541  u(oo)=1.1e-07  Z(oo)-1=-1.1e-13  constraints 9e-13  max K=91.2385 at s=0.000 (certificate K<=114.5)
+a in [0.85689,0.89859] centre 0.877739: found amplitude 0.877739  u(oo)=1.2e-07  Z(oo)-1=-1.1e-13  constraints 9e-13  max K=95.5385 at s=0.000 (certificate K<=122.7)
+a in [0.89859,0.94836] centre 0.923475: found amplitude 0.923475  u(oo)=1.3e-07  Z(oo)-1=-1.3e-13  constraints 8e-13  max K=98.2347 at s=0.000 (certificate K<=129.4)
+a in [0.94836,1.00730] centre 0.977831: found amplitude 0.977831  u(oo)=1.5e-07  Z(oo)-1=-1.3e-13  constraints 7e-13  max K=98.2659 at s=0.000 (certificate K<=132.3)
+a in [1.00730,1.07656] centre 1.041933: found amplitude 1.041932  u(oo)=1.7e-07  Z(oo)-1=-1.4e-13  constraints 6e-13  max K=94.7749 at s=0.000 (certificate K<=130.4)
+a in [1.07656,1.15739] centre 1.116978: found amplitude 1.116978  u(oo)=2.0e-07  Z(oo)-1=-1.5e-13  constraints 5e-13  max K=87.5450 at s=0.000 (certificate K<=123.1)
+a in [1.15739,1.25107] centre 1.204233: found amplitude 1.204232  u(oo)=2.3e-07  Z(oo)-1=-1.6e-13  constraints 3e-13  max K=77.3016 at s=0.000 (certificate K<=111.8)
+a in [1.25107,1.35877] centre 1.304919: found amplitude 1.304919  u(oo)=2.7e-07  Z(oo)-1=-1.7e-13  constraints 1e-13  max K=65.6290 at s=0.000 (certificate K<=102.5)
+a in [1.35877,1.47936] centre 1.419063: found amplitude 1.419062  u(oo)=3.2e-07  Z(oo)-1=-1.8e-13  constraints 2e-13  max K=54.5224 at s=0.000 (certificate K<=89.2)
+a in [1.47936,1.60001] centre 1.539683: found amplitude 1.539682  u(oo)=3.8e-07  Z(oo)-1=-1.9e-13  constraints 4e-13  max K=47.1030 at s=0.465 (certificate K<=78.9)
+a in [1.57999,1.62999] centre 1.604987: found amplitude 1.604986  u(oo)=4.1e-07  Z(oo)-1=-1.8e-13  constraints 9e-13  max K=45.7584 at s=0.590 (certificate K<=60.0)
+a in [1.62999,1.69499] centre 1.662487: found amplitude 1.662486  u(oo)=4.4e-07  Z(oo)-1=-2.1e-13  constraints 1e-12  max K=45.2267 at s=0.677 (certificate K<=62.6)
+a in [1.69499,1.77949] centre 1.737236: found amplitude 1.737235  u(oo)=4.8e-07  Z(oo)-1=-1.8e-13  constraints 2e-13  max K=45.0009 at s=0.771 (certificate K<=67.1)
+a in [1.77949,1.88933] centre 1.834410: found amplitude 1.834409  u(oo)=5.4e-07  Z(oo)-1=-1.9e-13  constraints 3e-13  max K=45.1469 at s=0.831 (certificate K<=73.4)
+a in [1.88933,2.03214] centre 1.960736: found amplitude 1.960735  u(oo)=6.1e-07  Z(oo)-1=-2.1e-13  constraints 5e-13  max K=45.6961 at s=0.928 (certificate K<=80.1)
+a in [2.03214,2.21221] centre 2.122174: found amplitude 2.122173  u(oo)=7.1e-07  Z(oo)-1=-2.0e-13  constraints 3e-13  max K=46.5870 at s=1.035 (certificate K<=87.1)
+a in [2.21221,2.39837] centre 2.305292: found amplitude 2.305291  u(oo)=8.4e-07  Z(oo)-1=-2.3e-13  constraints 3e-13  max K=47.7169 at s=1.096 (certificate K<=87.8)
+a in [2.39837,2.60575] centre 2.502063: found amplitude 2.502061  u(oo)=9.9e-07  Z(oo)-1=-2.3e-13  constraints 2e-13  max K=48.8390 at s=1.169 (certificate K<=91.4)
+a in [2.60575,2.83140] centre 2.718577: found amplitude 2.718575  u(oo)=1.2e-06  Z(oo)-1=-2.3e-13  constraints 2e-13  max K=50.0068 at s=1.270 (certificate K<=94.3)
+a in [2.83140,3.07002] centre 2.950712: found amplitude 2.950709  u(oo)=1.4e-06  Z(oo)-1=-2.4e-13  constraints 2e-13  max K=51.0834 at s=1.336 (certificate K<=94.4)
+a in [3.07002,3.32437] centre 3.197194: found amplitude 3.197191  u(oo)=1.6e-06  Z(oo)-1=-2.4e-13  constraints 1e-13  max K=52.0791 at s=1.434 (certificate K<=97.0)
+a in [3.32437,3.59744] centre 3.460906: found amplitude 3.460902  u(oo)=1.9e-06  Z(oo)-1=-2.4e-13  constraints 1e-13  max K=52.9900 at s=1.487 (certificate K<=98.8)
+a in [3.59744,3.89119] centre 3.744315: found amplitude 3.744310  u(oo)=2.2e-06  Z(oo)-1=-2.5e-13  constraints 1e-13  max K=53.8412 at s=1.581 (certificate K<=99.6)
+a in [3.89119,4.20001] centre 4.045599: found amplitude 4.045594  u(oo)=2.5e-06  Z(oo)-1=-2.3e-13  constraints 1e-13  max K=54.5734 at s=1.637 (certificate K<=100.2)
+a in [4.09999,4.39999] centre 4.249991: found amplitude 4.249985  u(oo)=2.8e-06  Z(oo)-1=-2.4e-13  constraints 1e-13  max K=55.0217 at s=1.688 (certificate K<=98.0)
+a in [4.39999,4.76121] centre 4.580599: found amplitude 4.580593  u(oo)=3.2e-06  Z(oo)-1=-2.0e-13  constraints 1e-13  max K=55.6567 at s=1.782 (certificate K<=104.9)
+a in [4.76121,5.12251] centre 4.941857: found amplitude 4.941849  u(oo)=3.8e-06  Z(oo)-1=-2.2e-13  constraints 1e-13  max K=56.2100 at s=1.866 (certificate K<=101.9)
+a in [5.12251,5.51725] centre 5.319876: found amplitude 5.319867  u(oo)=4.4e-06  Z(oo)-1=-1.9e-13  constraints 1e-13  max K=56.6981 at s=1.906 (certificate K<=104.0)
+a in [5.51725,5.91597] centre 5.716609: found amplitude 5.716598  u(oo)=5.0e-06  Z(oo)-1=-2.2e-13  constraints 9e-14  max K=57.1423 at s=1.980 (certificate K<=101.1)
+a in [5.91597,6.34341] centre 6.129690: found amplitude 6.129678  u(oo)=5.8e-06  Z(oo)-1=-1.7e-13  constraints 9e-14  max K=57.5293 at s=2.081 (certificate K<=102.5)
+a in [6.34341,6.80278] centre 6.573095: found amplitude 6.573081  u(oo)=6.7e-06  Z(oo)-1=-1.3e-13  constraints 9e-14  max K=57.8914 at s=2.133 (certificate K<=102.3)
+a in [6.80278,7.26431] centre 7.033545: found amplitude 7.033530  u(oo)=7.6e-06  Z(oo)-1=-7.7e-14  constraints 1e-13  max K=58.1529 at s=2.224 (certificate K<=101.0)
+a in [7.26431,7.75323] centre 7.508770: found amplitude 7.508753  u(oo)=8.7e-06  Z(oo)-1=-5.3e-14  constraints 8e-14  max K=58.4495 at s=2.272 (certificate K<=99.9)
+a in [7.75323,8.26956] centre 8.011395: found amplitude 8.011375  u(oo)=9.9e-06  Z(oo)-1=-1.7e-14  constraints 8e-14  max K=58.6523 at s=2.317 (certificate K<=101.1)
+a in [8.26956,8.80762] centre 8.538591: found amplitude 8.538568  u(oo)=1.1e-05  Z(oo)-1=1.1e-13  constraints 9e-14  max K=58.8848 at s=2.400 (certificate K<=99.3)
+a in [8.80762,9.00002] centre 8.903819: found amplitude 8.903794  u(oo)=1.2e-05  Z(oo)-1=2.1e-13  constraints 2e-13  max K=58.9923 at s=2.453 (certificate K<=76.8)
+a in [8.89999,9.29999] centre 9.099994: found amplitude 9.099967  u(oo)=1.3e-05  Z(oo)-1=2.5e-13  constraints 9e-14  max K=59.0431 at s=2.479 (certificate K<=88.6)
+a in [9.29999,9.81999] centre 9.559993: found amplitude 9.559964  u(oo)=1.4e-05  Z(oo)-1=4.6e-13  constraints 2e-13  max K=59.1849 at s=2.523 (certificate K<=94.4)
+a in [9.81999,10.38488] centre 10.102436: found amplitude 10.102404  u(oo)=1.6e-05  Z(oo)-1=7.3e-13  constraints 9e-14  max K=59.3210 at s=2.559 (certificate K<=96.7)
+a in [10.38488,10.95356] centre 10.669220: found amplitude 10.669184  u(oo)=1.8e-05  Z(oo)-1=1.2e-12  constraints 9e-14  max K=59.4371 at s=2.632 (certificate K<=94.2)
+a in [10.95356,11.53789] centre 11.245727: found amplitude 11.245686  u(oo)=1.9e-05  Z(oo)-1=1.8e-12  constraints 1e-13  max K=59.5379 at s=2.664 (certificate K<=94.2)
+a in [11.53789,12.14596] centre 11.841925: found amplitude 11.841880  u(oo)=2.2e-05  Z(oo)-1=2.9e-12  constraints 9e-14  max K=59.6316 at s=2.737 (certificate K<=92.9)
+a in [12.14596,12.74185] centre 12.443902: found amplitude 12.443853  u(oo)=2.4e-05  Z(oo)-1=4.3e-12  constraints 1e-13  max K=59.7192 at s=2.770 (certificate K<=91.7)
+a in [12.74185,13.31196] centre 13.026905: found amplitude 13.026850  u(oo)=2.6e-05  Z(oo)-1=6.2e-12  constraints 1e-13  max K=59.7763 at s=2.810 (certificate K<=89.0)
+a in [13.31196,13.87304] centre 13.592503: found amplitude 13.592443  u(oo)=2.8e-05  Z(oo)-1=9.0e-12  constraints 1e-13  max K=59.8369 at s=2.853 (certificate K<=88.3)
+a in [13.87304,14.42539] centre 14.149217: found amplitude 14.149153  u(oo)=3.1e-05  Z(oo)-1=1.3e-11  constraints 1e-13  max K=59.8991 at s=2.900 (certificate K<=86.1)
+a in [14.39999,14.79999] centre 14.599994: found amplitude 14.599925  u(oo)=3.3e-05  Z(oo)-1=1.8e-11  constraints 8e-14  max K=59.9063 at s=2.956 (certificate K<=80.3)
+a in [14.42539,14.50002] centre 14.462704: found amplitude 14.462637  u(oo)=3.2e-05  Z(oo)-1=1.6e-11  constraints 2e-13  max K=59.9260 at s=2.922 (certificate K<=70.1)
+a in [14.79999,15.31999] centre 15.059993: found amplitude 15.059921  u(oo)=3.5e-05  Z(oo)-1=2.4e-11  constraints 1e-13  max K=59.9738 at s=2.971 (certificate K<=84.3)
+a in [15.31999,15.86217] centre 15.591080: found amplitude 15.591002  u(oo)=3.7e-05  Z(oo)-1=3.6e-11  constraints 1e-13  max K=59.9845 at s=2.986 (certificate K<=83.5)
+a in [15.86217,16.39617] centre 16.129170: found amplitude 16.129087  u(oo)=4.0e-05  Z(oo)-1=5.3e-11  constraints 9e-14  max K=60.0414 at s=3.044 (certificate K<=83.5)
+a in [16.39617,16.92828] centre 16.662226: found amplitude 16.662137  u(oo)=4.3e-05  Z(oo)-1=7.8e-11  constraints 2e-13  max K=60.0725 at s=3.063 (certificate K<=82.3)
+a in [16.92828,17.45654] centre 17.192409: found amplitude 17.192314  u(oo)=4.5e-05  Z(oo)-1=1.2e-10  constraints 1e-13  max K=60.0791 at s=3.084 (certificate K<=82.4)
+a in [17.45654,17.98303] centre 17.719787: found amplitude 17.719686  u(oo)=4.8e-05  Z(oo)-1=1.7e-10  constraints 9e-14  max K=60.0988 at s=3.149 (certificate K<=81.3)
+a in [17.98303,18.50648] centre 18.244755: found amplitude 18.244648  u(oo)=5.1e-05  Z(oo)-1=2.5e-10  constraints 8e-14  max K=60.1370 at s=3.173 (certificate K<=81.4)
+a in [18.50648,19.02862] centre 18.767547: found amplitude 18.767434  u(oo)=5.4e-05  Z(oo)-1=3.6e-10  constraints 9e-14  max K=60.1656 at s=3.198 (certificate K<=80.3)
+a in [19.02862,19.54843] centre 19.288523: found amplitude 19.288403  u(oo)=5.7e-05  Z(oo)-1=5.1e-10  constraints 9e-14  max K=60.1884 at s=3.223 (certificate K<=80.8)
+a in [19.54843,20.00002] centre 19.774221: found amplitude 19.774095  u(oo)=6.0e-05  Z(oo)-1=6.8e-10  constraints 9e-14  max K=60.2022 at s=3.250 (certificate K<=78.0)
+a in [19.89999,20.29999] centre 20.099994: found amplitude 20.099864  u(oo)=6.2e-05  Z(oo)-1=8.3e-10  constraints 1e-13  max K=60.1945 at s=3.240 (certificate K<=76.9)
+a in [20.29999,20.81639] centre 20.558193: found amplitude 20.558057  u(oo)=6.5e-05  Z(oo)-1=1.1e-09  constraints 1e-13  max K=60.2244 at s=3.269 (certificate K<=79.0)
+a in [20.81639,21.33124] centre 21.073815: found amplitude 21.073672  u(oo)=6.8e-05  Z(oo)-1=1.4e-09  constraints 2e-13  max K=60.2448 at s=3.297 (certificate K<=79.0)
+a in [21.33124,21.84405] centre 21.587645: found amplitude 21.587495  u(oo)=7.2e-05  Z(oo)-1=1.9e-09  constraints 2e-13  max K=60.2631 at s=3.326 (certificate K<=78.7)
+a in [21.84405,22.35625] centre 22.100149: found amplitude 22.099992  u(oo)=7.5e-05  Z(oo)-1=2.5e-09  constraints 9e-14  max K=60.2745 at s=3.357 (certificate K<=78.4)
+a in [22.35625,22.86662] centre 22.611434: found amplitude 22.611270  u(oo)=7.9e-05  Z(oo)-1=3.3e-09  constraints 9e-14  max K=60.2721 at s=3.388 (certificate K<=78.6)
+a in [22.86662,23.37638] centre 23.121501: found amplitude 23.121329  u(oo)=8.2e-05  Z(oo)-1=4.3e-09  constraints 1e-13  max K=60.2679 at s=3.379 (certificate K<=77.9)
+a in [23.37638,23.88498] centre 23.630681: found amplitude 23.630501  u(oo)=8.6e-05  Z(oo)-1=5.6e-09  constraints 2e-13  max K=60.3058 at s=3.413 (certificate K<=78.4)
+a in [23.88498,24.39236] centre 24.138671: found amplitude 24.138483  u(oo)=9.0e-05  Z(oo)-1=7.3e-09  constraints 9e-14  max K=60.3161 at s=3.447 (certificate K<=77.8)
+a in [24.39236,24.89264] centre 24.642498: found amplitude 24.642302  u(oo)=9.3e-05  Z(oo)-1=9.4e-09  constraints 1e-13  max K=60.2891 at s=3.441 (certificate K<=76.8)
+a in [24.89264,25.00002] centre 24.946325: found amplitude 24.946125  u(oo)=9.6e-05  Z(oo)-1=1.1e-08  constraints 9e-14  max K=60.3317 at s=3.479 (certificate K<=70.2)
+a in [24.89999,25.29999] centre 25.099994: found amplitude 25.099791  u(oo)=9.7e-05  Z(oo)-1=1.2e-08  constraints 2e-13  max K=60.3363 at s=3.477 (certificate K<=75.3)
+a in [25.29999,25.76511] centre 25.532550: found amplitude 25.532340  u(oo)=1.0e-04  Z(oo)-1=1.5e-08  constraints 1e-13  max K=60.3139 at s=3.515 (certificate K<=76.5)
+a in [25.76511,26.26057] centre 26.012837: found amplitude 26.012619  u(oo)=1.0e-04  Z(oo)-1=1.8e-08  constraints 1e-13  max K=60.3417 at s=3.505 (certificate K<=76.5)
+a in [26.26057,26.75774] centre 26.509154: found amplitude 26.508927  u(oo)=1.1e-04  Z(oo)-1=2.3e-08  constraints 9e-14  max K=60.3513 at s=3.543 (certificate K<=76.8)
+a in [26.75774,27.25391] centre 27.005827: found amplitude 27.005592  u(oo)=1.1e-04  Z(oo)-1=3.0e-08  constraints 1e-13  max K=60.3498 at s=3.540 (certificate K<=75.7)
+a in [27.25391,27.74978] centre 27.501848: found amplitude 27.501604  u(oo)=1.2e-04  Z(oo)-1=3.8e-08  constraints 9e-14  max K=60.3670 at s=3.579 (certificate K<=76.3)
+a in [27.74978,28.24447] centre 27.997127: found amplitude 27.996874  u(oo)=1.2e-04  Z(oo)-1=4.8e-08  constraints 1e-13  max K=60.3624 at s=3.576 (certificate K<=76.3)
+a in [28.24447,28.73833] centre 28.491400: found amplitude 28.491138  u(oo)=1.2e-04  Z(oo)-1=5.9e-08  constraints 9e-14  max K=60.3755 at s=3.616 (certificate K<=75.3)
+a in [28.73833,29.23179] centre 28.985058: found amplitude 28.984787  u(oo)=1.3e-04  Z(oo)-1=7.2e-08  constraints 1e-13  max K=60.3716 at s=3.610 (certificate K<=75.8)
+a in [29.23179,29.72403] centre 29.477908: found amplitude 29.477627  u(oo)=1.3e-04  Z(oo)-1=9.4e-08  constraints 9e-14  max K=60.3758 at s=3.655 (certificate K<=75.9)
+a in [29.72403,30.00002] centre 29.862021: found amplitude 29.861733  u(oo)=1.4e-04  Z(oo)-1=1.1e-07  constraints 2e-13  max K=60.3988 at s=3.654 (certificate K<=72.5)
+a in [29.89999,30.29999] centre 30.099994: found amplitude 30.099701  u(oo)=1.4e-04  Z(oo)-1=1.2e-07  constraints 2e-13  max K=60.3957 at s=3.654 (certificate K<=74.2)
+a in [30.29999,30.75768] centre 30.528836: found amplitude 30.528535  u(oo)=1.4e-04  Z(oo)-1=1.4e-07  constraints 9e-14  max K=60.3852 at s=3.690 (certificate K<=74.5)
+a in [30.75768,31.24376] centre 31.000720: found amplitude 31.000409  u(oo)=1.5e-04  Z(oo)-1=1.7e-07  constraints 2e-13  max K=60.4096 at s=3.690 (certificate K<=75.3)
+a in [31.24376,31.73263] centre 31.488196: found amplitude 31.487875  u(oo)=1.5e-04  Z(oo)-1=2.2e-07  constraints 1e-13  max K=60.4014 at s=3.695 (certificate K<=75.4)
+a in [31.73263,32.22090] centre 31.976768: found amplitude 31.976436  u(oo)=1.6e-04  Z(oo)-1=2.7e-07  constraints 9e-14  max K=60.4085 at s=3.732 (certificate K<=74.8)
+a in [32.22090,32.70847] centre 32.464688: found amplitude 32.464346  u(oo)=1.6e-04  Z(oo)-1=3.2e-07  constraints 2e-13  max K=60.4198 at s=3.732 (certificate K<=74.6)
+a in [32.70847,33.19531] centre 32.951892: found amplitude 32.951539  u(oo)=1.7e-04  Z(oo)-1=3.8e-07  constraints 1e-13  max K=60.3929 at s=3.733 (certificate K<=74.9)
+a in [33.19531,33.68060] centre 33.437955: found amplitude 33.437591  u(oo)=1.7e-04  Z(oo)-1=4.5e-07  constraints 9e-14  max K=60.4198 at s=3.777 (certificate K<=74.9)
+a in [33.68060,34.16524] centre 33.922920: found amplitude 33.922544  u(oo)=1.8e-04  Z(oo)-1=5.6e-07  constraints 2e-13  max K=60.4314 at s=3.777 (certificate K<=75.0)
+a in [34.16524,34.64874] centre 34.406989: found amplitude 34.406601  u(oo)=1.8e-04  Z(oo)-1=6.6e-07  constraints 1e-13  max K=60.4090 at s=3.778 (certificate K<=73.9)
+a in [34.64874,35.00002] centre 34.824376: found amplitude 34.823978  u(oo)=1.9e-04  Z(oo)-1=7.6e-07  constraints 9e-14  max K=60.4199 at s=3.822 (certificate K<=72.7)
+a in [34.89999,35.29999] centre 35.099994: found amplitude 35.099589  u(oo)=1.9e-04  Z(oo)-1=8.3e-07  constraints 9e-14  max K=60.4354 at s=3.823 (certificate K<=73.4)
+a in [35.29999,35.74456] centre 35.522277: found amplitude 35.521862  u(oo)=2.0e-04  Z(oo)-1=9.5e-07  constraints 2e-13  max K=60.4371 at s=3.819 (certificate K<=74.1)
+a in [35.74456,36.21536] centre 35.979959: found amplitude 35.979531  u(oo)=2.0e-04  Z(oo)-1=1.1e-06  constraints 1e-13  max K=60.4131 at s=3.822 (certificate K<=74.3)
+a in [36.21536,36.69296] centre 36.454159: found amplitude 36.453718  u(oo)=2.1e-04  Z(oo)-1=1.4e-06  constraints 9e-14  max K=60.4228 at s=3.870 (certificate K<=73.6)
+a in [36.69296,37.17174] centre 36.932349: found amplitude 36.931894  u(oo)=2.2e-04  Z(oo)-1=1.6e-06  constraints 1e-13  max K=60.4484 at s=3.872 (certificate K<=74.0)
+a in [37.17174,37.64933] centre 37.410532: found amplitude 37.410062  u(oo)=2.2e-04  Z(oo)-1=1.8e-06  constraints 2e-13  max K=60.4509 at s=3.874 (certificate K<=74.1)
+a in [37.64933,38.12612] centre 37.887723: found amplitude 37.887239  u(oo)=2.3e-04  Z(oo)-1=2.1e-06  constraints 1e-13  max K=60.4157 at s=3.871 (certificate K<=74.2)
+a in [38.12612,38.60190] centre 38.364007: found amplitude 38.363508  u(oo)=2.4e-04  Z(oo)-1=2.4e-06  constraints 9e-14  max K=60.4461 at s=3.916 (certificate K<=73.2)
+a in [38.60190,39.07718] centre 38.839538: found amplitude 38.839022  u(oo)=2.4e-04  Z(oo)-1=2.9e-06  constraints 9e-14  max K=60.4564 at s=3.923 (certificate K<=73.7)
+a in [39.07718,39.55107] centre 39.314124: found amplitude 39.313591  u(oo)=2.5e-04  Z(oo)-1=3.3e-06  constraints 2e-13  max K=60.4615 at s=3.925 (certificate K<=73.8)
+a in [39.55107,40.00002] centre 39.775541: found amplitude 39.774991  u(oo)=2.6e-04  Z(oo)-1=3.8e-06  constraints 1e-13  max K=60.4351 at s=3.923 (certificate K<=73.5)
+a in [39.89999,40.29999] centre 40.099994: found amplitude 40.099432  u(oo)=2.6e-04  Z(oo)-1=4.1e-06  constraints 9e-14  max K=60.4362 at s=3.966 (certificate K<=72.9)
+a in [40.29999,40.73110] centre 40.515547: found amplitude 40.514969  u(oo)=2.7e-04  Z(oo)-1=4.6e-06  constraints 9e-14  max K=60.4586 at s=3.969 (certificate K<=72.5)
+a in [40.73110,41.18373] centre 40.957416: found amplitude 40.956819  u(oo)=2.8e-04  Z(oo)-1=5.1e-06  constraints 2e-13  max K=60.4691 at s=3.971 (certificate K<=73.2)
+a in [41.18373,41.64608] centre 41.414906: found amplitude 41.414290  u(oo)=2.9e-04  Z(oo)-1=5.8e-06  constraints 2e-13  max K=60.4676 at s=3.975 (certificate K<=73.3)
+a in [41.64608,42.11146] centre 41.878773: found amplitude 41.878130  u(oo)=3.0e-04  Z(oo)-1=6.9e-06  constraints 1e-13  max K=60.4643 at s=3.983 (certificate K<=73.6)
+a in [42.11146,42.57719] centre 42.344327: found amplitude 42.343662  u(oo)=3.1e-04  Z(oo)-1=7.8e-06  constraints 1e-13  max K=60.4410 at s=4.022 (certificate K<=72.6)
+a in [42.57719,43.04245] centre 42.809819: found amplitude 42.809130  u(oo)=3.2e-04  Z(oo)-1=8.7e-06  constraints 1e-13  max K=60.4660 at s=4.024 (certificate K<=72.9)
+a in [43.04245,43.50635] centre 43.274401: found amplitude 43.273686  u(oo)=3.3e-04  Z(oo)-1=9.7e-06  constraints 2e-13  max K=60.4770 at s=4.027 (certificate K<=73.2)
+a in [43.50635,43.96852] centre 43.737434: found amplitude 43.736692  u(oo)=3.4e-04  Z(oo)-1=1.1e-05  constraints 2e-13  max K=60.4764 at s=4.030 (certificate K<=73.2)
+a in [43.96852,44.42984] centre 44.199177: found amplitude 44.198406  u(oo)=3.6e-04  Z(oo)-1=1.2e-05  constraints 1e-13  max K=60.4661 at s=4.034 (certificate K<=73.2)
+a in [44.42984,44.88880] centre 44.659317: found amplitude 44.658516  u(oo)=3.7e-04  Z(oo)-1=1.3e-05  constraints 1e-13  max K=60.4478 at s=4.037 (certificate K<=72.2)
+a in [44.88880,45.00002] centre 44.944406: found amplitude 44.943584  u(oo)=3.8e-04  Z(oo)-1=1.4e-05  constraints 1e-13  max K=60.4652 at s=4.076 (certificate K<=69.4)
+a in [44.89999,45.29999] centre 45.099994: found amplitude 45.099148  u(oo)=3.9e-04  Z(oo)-1=1.6e-05  constraints 1e-13  max K=60.4592 at s=4.082 (certificate K<=72.1)
+a in [45.29999,45.71587] centre 45.507931: found amplitude 45.507054  u(oo)=4.0e-04  Z(oo)-1=1.7e-05  constraints 1e-13  max K=60.4765 at s=4.084 (certificate K<=72.5)
+a in [45.71587,46.14479] centre 45.930328: found amplitude 45.929417  u(oo)=4.2e-04  Z(oo)-1=1.9e-05  constraints 2e-13  max K=60.4847 at s=4.086 (certificate K<=72.7)
+a in [46.14479,46.58200] centre 46.363393: found amplitude 46.362443  u(oo)=4.3e-04  Z(oo)-1=2.1e-05  constraints 2e-13  max K=60.4840 at s=4.089 (certificate K<=72.8)
+a in [46.58200,47.02345] centre 46.802724: found amplitude 46.801734  u(oo)=4.5e-04  Z(oo)-1=2.3e-05  constraints 1e-13  max K=60.4753 at s=4.092 (certificate K<=72.0)
+a in [47.02345,47.46730] centre 47.245377: found amplitude 47.244342  u(oo)=4.7e-04  Z(oo)-1=2.5e-05  constraints 1e-13  max K=60.4596 at s=4.095 (certificate K<=72.4)
+a in [47.46730,47.90980] centre 47.688551: found amplitude 47.687470  u(oo)=4.9e-04  Z(oo)-1=2.8e-05  constraints 1e-13  max K=60.4714 at s=4.136 (certificate K<=72.6)
+a in [47.90980,48.35142] centre 48.130610: found amplitude 48.129477  u(oo)=5.1e-04  Z(oo)-1=3.0e-05  constraints 1e-13  max K=60.4848 at s=4.139 (certificate K<=72.6)
+a in [48.35142,48.79089] centre 48.571155: found amplitude 48.569967  u(oo)=5.3e-04  Z(oo)-1=3.3e-05  constraints 2e-13  max K=60.4906 at s=4.142 (certificate K<=72.7)
+a in [48.79089,49.22783] centre 49.009362: found amplitude 49.008088  u(oo)=5.7e-04  Z(oo)-1=3.8e-05  constraints 2e-13  max K=60.4915 at s=4.149 (certificate K<=71.7)
+a in [49.22783,49.66149] centre 49.444658: found amplitude 49.443322  u(oo)=6.0e-04  Z(oo)-1=4.2e-05  constraints 2e-13  max K=60.4885 at s=4.152 (certificate K<=72.1)
+a in [49.66149,50.00002] centre 49.830750: found amplitude 49.829355  u(oo)=6.2e-04  Z(oo)-1=4.5e-05  constraints 2e-13  max K=60.4799 at s=4.154 (certificate K<=71.5)
+a in [49.89999,50.29999] centre 50.099994: found amplitude 50.098555  u(oo)=6.4e-04  Z(oo)-1=4.7e-05  constraints 2e-13  max K=60.4709 at s=4.156 (certificate K<=72.1)
+a in [50.29999,50.69962] centre 50.499806: found amplitude 50.498299  u(oo)=6.7e-04  Z(oo)-1=5.1e-05  constraints 2e-13  max K=60.4686 at s=4.196 (certificate K<=72.1)
+a in [50.69962,51.09647] centre 50.898044: found amplitude 50.896465  u(oo)=7.0e-04  Z(oo)-1=5.5e-05  constraints 2e-13  max K=60.4826 at s=4.198 (certificate K<=72.1)
+a in [51.09647,51.48941] centre 51.292938: found amplitude 51.291283  u(oo)=7.3e-04  Z(oo)-1=5.9e-05  constraints 2e-13  max K=60.4912 at s=4.201 (certificate K<=71.3)
+a in [51.48941,51.87631] centre 51.682859: found amplitude 51.681123  u(oo)=7.6e-04  Z(oo)-1=6.4e-05  constraints 2e-13  max K=60.4953 at s=4.204 (certificate K<=71.5)
+a in [51.87631,52.25364] centre 52.064974: found amplitude 52.063154  u(oo)=8.0e-04  Z(oo)-1=6.9e-05  constraints 2e-13  max K=60.4949 at s=4.207 (certificate K<=71.7)
+a in [52.25364,52.62039] centre 52.437011: found amplitude 52.435102  u(oo)=8.3e-04  Z(oo)-1=7.4e-05  constraints 2e-13  max K=60.4908 at s=4.209 (certificate K<=71.6)
+a in [52.62039,52.97300] centre 52.796691: found amplitude 52.794640  u(oo)=8.9e-04  Z(oo)-1=8.2e-05  constraints 2e-13  max K=60.4918 at s=4.217 (certificate K<=71.5)
+a in [52.97300,53.30911] centre 53.141056: found amplitude 53.138912  u(oo)=9.3e-04  Z(oo)-1=8.8e-05  constraints 2e-13  max K=60.4838 at s=4.219 (certificate K<=71.4)
+a in [53.30911,53.62777] centre 53.468444: found amplitude 53.466209  u(oo)=9.7e-04  Z(oo)-1=9.3e-05  constraints 2e-13  max K=60.4727 at s=4.220 (certificate K<=71.1)
+a in [53.62777,53.92610] centre 53.776937: found amplitude 53.774612  u(oo)=1.0e-03  Z(oo)-1=9.8e-05  constraints 2e-13  max K=60.4594 at s=4.222 (certificate K<=70.3)
+a in [53.92610,54.20403] centre 54.065066: found amplitude 54.062652  u(oo)=1.0e-03  Z(oo)-1=1.0e-04  constraints 2e-13  max K=60.4802 at s=4.261 (certificate K<=70.4)
+a in [54.20403,54.45994] centre 54.331987: found amplitude 54.329488  u(oo)=1.1e-03  Z(oo)-1=1.1e-04  constraints 2e-13  max K=60.4878 at s=4.263 (certificate K<=70.5)
+a in [54.45994,54.69433] centre 54.577134: found amplitude 54.574554  u(oo)=1.1e-03  Z(oo)-1=1.1e-04  constraints 2e-13  max K=60.4927 at s=4.264 (certificate K<=70.4)
+a in [54.69433,54.90585] centre 54.800090: found amplitude 54.797433  u(oo)=1.1e-03  Z(oo)-1=1.2e-04  constraints 2e-13  max K=60.4956 at s=4.265 (certificate K<=70.3)
+a in [54.90585,55.00002] centre 54.952935: found amplitude 54.950223  u(oo)=1.2e-03  Z(oo)-1=1.2e-04  constraints 2e-13  max K=60.4969 at s=4.266 (certificate K<=69.4)
+(20 s)
+
+$ python3 cap_check.py 8/5 ../data/cap_q1.6_finite.json
+a in [0.67699,0.67799] centre 0.677487: found amplitude 0.677487  u(oo)=1.4e-08  Z(oo)-1=-6.9e-14  constraints 5e-13  max K=44.1621 at s=0.000 (certificate K<=44.6)
+a in [0.67799,0.67916] centre 0.678573: found amplitude 0.678573  u(oo)=1.7e-08  Z(oo)-1=-8.2e-14  constraints 5e-13  max K=44.3311 at s=0.000 (certificate K<=44.9)
+a in [0.67916,0.68068] centre 0.679921: found amplitude 0.679921  u(oo)=1.9e-08  Z(oo)-1=-7.9e-14  constraints 5e-13  max K=44.5409 at s=0.000 (certificate K<=45.2)
+a in [0.68068,0.68266] centre 0.681672: found amplitude 0.681672  u(oo)=2.2e-08  Z(oo)-1=-5.5e-14  constraints 5e-13  max K=44.8140 at s=0.000 (certificate K<=45.6)
+a in [0.68266,0.68524] centre 0.683949: found amplitude 0.683948  u(oo)=2.5e-08  Z(oo)-1=-8.0e-14  constraints 5e-13  max K=45.1695 at s=0.000 (certificate K<=46.2)
+a in [0.68524,0.68858] centre 0.686907: found amplitude 0.686907  u(oo)=2.9e-08  Z(oo)-1=-7.5e-14  constraints 6e-13  max K=45.6323 at s=0.000 (certificate K<=47.0)
+a in [0.68858,0.69289] centre 0.690736: found amplitude 0.690736  u(oo)=3.3e-08  Z(oo)-1=-6.8e-14  constraints 6e-13  max K=46.2323 at s=0.000 (certificate K<=48.0)
+a in [0.69289,0.69841] centre 0.695651: found amplitude 0.695651  u(oo)=3.7e-08  Z(oo)-1=-6.1e-14  constraints 6e-13  max K=47.0035 at s=0.000 (certificate K<=49.2)
+a in [0.69841,0.70544] centre 0.701924: found amplitude 0.701924  u(oo)=4.2e-08  Z(oo)-1=-6.0e-14  constraints 6e-13  max K=47.9882 at s=0.000 (certificate K<=50.8)
+a in [0.70544,0.71435] centre 0.709896: found amplitude 0.709896  u(oo)=4.8e-08  Z(oo)-1=-6.9e-14  constraints 6e-13  max K=49.2378 at s=0.000 (certificate K<=52.9)
+a in [0.71435,0.72561] centre 0.719979: found amplitude 0.719979  u(oo)=5.5e-08  Z(oo)-1=-6.7e-14  constraints 6e-13  max K=50.8099 at s=0.000 (certificate K<=55.5)
+a in [0.72561,0.73973] centre 0.732669: found amplitude 0.732669  u(oo)=6.2e-08  Z(oo)-1=-7.0e-14  constraints 6e-13  max K=52.7644 at s=0.000 (certificate K<=58.8)
+a in [0.73973,0.75738] centre 0.748556: found amplitude 0.748556  u(oo)=7.0e-08  Z(oo)-1=-7.8e-14  constraints 7e-13  max K=55.1538 at s=0.000 (certificate K<=62.8)
+a in [0.75738,0.77928] centre 0.768328: found amplitude 0.768328  u(oo)=7.9e-08  Z(oo)-1=-8.8e-14  constraints 7e-13  max K=58.0020 at s=0.000 (certificate K<=67.8)
+a in [0.77928,0.80630] centre 0.792792: found amplitude 0.792792  u(oo)=8.9e-08  Z(oo)-1=-7.3e-14  constraints 7e-13  max K=61.2710 at s=0.000 (certificate K<=73.6)
+a in [0.80630,0.83943] centre 0.822867: found amplitude 0.822867  u(oo)=1.0e-07  Z(oo)-1=-8.4e-14  constraints 7e-13  max K=64.8067 at s=0.000 (certificate K<=80.3)
+a in [0.83943,0.87973] centre 0.859580: found amplitude 0.859579  u(oo)=1.1e-07  Z(oo)-1=-8.7e-14  constraints 7e-13  max K=68.2722 at s=0.000 (certificate K<=87.4)
+a in [0.87973,0.92841] centre 0.904068: found amplitude 0.904068  u(oo)=1.3e-07  Z(oo)-1=-9.5e-14  constraints 7e-13  max K=71.0974 at s=0.000 (certificate K<=93.9)
+a in [0.92841,0.98673] centre 0.957566: found amplitude 0.957566  u(oo)=1.5e-07  Z(oo)-1=-1.1e-13  constraints 6e-13  max K=72.5012 at s=0.000 (certificate K<=98.5)
+a in [0.98673,1.05618] centre 1.021454: found amplitude 1.021454  u(oo)=1.7e-07  Z(oo)-1=-1.0e-13  constraints 6e-13  max K=71.6600 at s=0.000 (certificate K<=100.6)
+a in [1.05618,1.13820] centre 1.097193: found amplitude 1.097193  u(oo)=2.0e-07  Z(oo)-1=-1.2e-13  constraints 4e-13  max K=68.0416 at s=0.000 (certificate K<=98.2)
+a in [1.13820,1.23444] centre 1.186320: found amplitude 1.186320  u(oo)=2.3e-07  Z(oo)-1=-1.2e-13  constraints 3e-13  max K=61.7878 at s=0.000 (certificate K<=91.1)
+a in [1.23444,1.34655] centre 1.290492: found amplitude 1.290492  u(oo)=2.7e-07  Z(oo)-1=-1.3e-13  constraints 2e-13  max K=53.8545 at s=0.000 (certificate K<=83.4)
+a in [1.34655,1.47438] centre 1.410464: found amplitude 1.410463  u(oo)=3.2e-07  Z(oo)-1=-1.4e-13  constraints 2e-13  max K=45.7767 at s=0.000 (certificate K<=74.6)
+a in [1.47438,1.61897] centre 1.546676: found amplitude 1.546675  u(oo)=3.9e-07  Z(oo)-1=-1.5e-13  constraints 3e-13  max K=40.1341 at s=0.489 (certificate K<=70.4)
+a in [1.61897,1.77396] centre 1.696465: found amplitude 1.696464  u(oo)=4.6e-07  Z(oo)-1=-1.4e-13  constraints 1e-12  max K=38.7447 at s=0.712 (certificate K<=69.4)
+a in [1.77396,1.94412] centre 1.859036: found amplitude 1.859036  u(oo)=5.6e-07  Z(oo)-1=-1.6e-13  constraints 3e-13  max K=38.6959 at s=0.845 (certificate K<=72.0)
+a in [1.94412,2.13277] centre 2.038445: found amplitude 2.038444  u(oo)=6.7e-07  Z(oo)-1=-1.6e-13  constraints 3e-13  max K=39.1479 at s=0.937 (certificate K<=73.9)
+a in [2.13277,2.33046] centre 2.231616: found amplitude 2.231615  u(oo)=7.9e-07  Z(oo)-1=-1.7e-13  constraints 4e-13  max K=39.7910 at s=1.050 (certificate K<=73.6)
+a in [2.33046,2.54868] centre 2.439569: found amplitude 2.439567  u(oo)=9.4e-07  Z(oo)-1=-1.6e-13  constraints 3e-13  max K=40.4835 at s=1.144 (certificate K<=76.5)
+a in [2.54868,2.79296] centre 2.670818: found amplitude 2.670817  u(oo)=1.1e-06  Z(oo)-1=-1.6e-13  constraints 2e-13  max K=41.2234 at s=1.219 (certificate K<=77.9)
+a in [2.79296,3.05712] centre 2.925038: found amplitude 2.925036  u(oo)=1.3e-06  Z(oo)-1=-1.6e-13  constraints 2e-13  max K=41.9085 at s=1.285 (certificate K<=80.4)
+a in [3.05712,3.33940] centre 3.198256: found amplitude 3.198254  u(oo)=1.6e-06  Z(oo)-1=-1.6e-13  constraints 2e-13  max K=42.5479 at s=1.389 (certificate K<=79.5)
+a in [3.33940,3.64468] centre 3.492039: found amplitude 3.492036  u(oo)=1.9e-06  Z(oo)-1=-1.6e-13  constraints 2e-13  max K=43.1012 at s=1.448 (certificate K<=82.5)
+a in [3.64468,3.97584] centre 3.810260: found amplitude 3.810257  u(oo)=2.3e-06  Z(oo)-1=-1.7e-13  constraints 2e-13  max K=43.6267 at s=1.548 (certificate K<=82.8)
+a in [3.97584,4.20001] centre 4.087926: found amplitude 4.087922  u(oo)=2.6e-06  Z(oo)-1=-1.7e-13  constraints 1e-13  max K=43.9863 at s=1.602 (certificate K<=68.6)
+a in [4.09999,4.49999] centre 4.299991: found amplitude 4.299986  u(oo)=2.9e-06  Z(oo)-1=-1.7e-13  constraints 1e-13  max K=44.2355 at s=1.654 (certificate K<=87.6)
+a in [4.49999,4.87978] centre 4.689883: found amplitude 4.689877  u(oo)=3.4e-06  Z(oo)-1=-1.1e-13  constraints 1e-13  max K=44.6198 at s=1.749 (certificate K<=83.8)
+a in [4.87978,5.29874] centre 5.089257: found amplitude 5.089250  u(oo)=4.0e-06  Z(oo)-1=-1.2e-13  constraints 1e-13  max K=44.9334 at s=1.831 (certificate K<=83.8)
+a in [5.29874,5.72831] centre 5.513525: found amplitude 5.513518  u(oo)=4.7e-06  Z(oo)-1=-1.1e-13  constraints 1e-13  max K=45.2077 at s=1.901 (certificate K<=83.8)
+a in [5.72831,6.18851] centre 5.958414: found amplitude 5.958404  u(oo)=5.5e-06  Z(oo)-1=-1.1e-13  constraints 1e-13  max K=45.4205 at s=1.997 (certificate K<=82.7)
+a in [6.18851,6.68591] centre 6.437211: found amplitude 6.437200  u(oo)=6.4e-06  Z(oo)-1=-6.9e-14  constraints 1e-13  max K=45.6408 at s=2.048 (certificate K<=84.3)
+a in [6.68591,7.18702] centre 6.936463: found amplitude 6.936450  u(oo)=7.4e-06  Z(oo)-1=-2.6e-14  constraints 1e-13  max K=45.8196 at s=2.133 (certificate K<=81.1)
+a in [7.18702,7.72587] centre 7.456444: found amplitude 7.456429  u(oo)=8.5e-06  Z(oo)-1=9.8e-15  constraints 1e-13  max K=45.9545 at s=2.216 (certificate K<=82.4)
+a in [7.72587,8.30130] centre 8.013587: found amplitude 8.013570  u(oo)=9.8e-06  Z(oo)-1=9.6e-14  constraints 1e-13  max K=46.0711 at s=2.254 (certificate K<=81.8)
+a in [8.30130,8.88644] centre 8.593874: found amplitude 8.593854  u(oo)=1.1e-05  Z(oo)-1=2.0e-13  constraints 1e-13  max K=46.1999 at s=2.331 (certificate K<=80.1)
+a in [8.88644,9.47695] centre 9.181696: found amplitude 9.181674  u(oo)=1.3e-05  Z(oo)-1=3.6e-13  constraints 1e-13  max K=46.3041 at s=2.406 (certificate K<=78.6)
+a in [9.47695,10.08003] centre 9.778490: found amplitude 9.778465  u(oo)=1.5e-05  Z(oo)-1=6.1e-13  constraints 1e-13  max K=46.3808 at s=2.478 (certificate K<=76.4)
+a in [10.08003,10.20001] centre 10.140021: found amplitude 10.139994  u(oo)=1.6e-05  Z(oo)-1=9.1e-13  constraints 1e-13  max K=46.3965 at s=2.488 (certificate K<=56.7)
+a in [10.09999,10.49999] centre 10.299991: found amplitude 10.299963  u(oo)=1.6e-05  Z(oo)-1=1.0e-12  constraints 1e-13  max K=46.4379 at s=2.515 (certificate K<=67.0)
+a in [10.49999,11.01999] centre 10.759990: found amplitude 10.759960  u(oo)=1.8e-05  Z(oo)-1=1.4e-12  constraints 1e-13  max K=46.4806 at s=2.557 (certificate K<=70.8)
+a in [11.01999,11.69097] centre 11.355479: found amplitude 11.355445  u(oo)=2.0e-05  Z(oo)-1=2.3e-12  constraints 1e-13  max K=46.5340 at s=2.629 (certificate K<=76.2)
+a in [11.69097,12.33980] centre 12.015387: found amplitude 12.015349  u(oo)=2.2e-05  Z(oo)-1=3.6e-12  constraints 1e-13  max K=46.5590 at s=2.658 (certificate K<=74.1)
+a in [12.33980,12.95609] centre 12.647946: found amplitude 12.647904  u(oo)=2.4e-05  Z(oo)-1=5.4e-12  constraints 1e-13  max K=46.6268 at s=2.732 (certificate K<=71.3)
+a in [12.95609,13.56191] centre 13.259001: found amplitude 13.258955  u(oo)=2.7e-05  Z(oo)-1=8.0e-12  constraints 1e-13  max K=46.6603 at s=2.772 (certificate K<=70.2)
+a in [13.56191,14.15773] centre 13.859820: found amplitude 13.859770  u(oo)=2.9e-05  Z(oo)-1=1.2e-11  constraints 1e-13  max K=46.6890 at s=2.816 (certificate K<=69.1)
+a in [14.15773,14.74769] centre 14.452707: found amplitude 14.452652  u(oo)=3.2e-05  Z(oo)-1=1.8e-11  constraints 1e-13  max K=46.7141 at s=2.864 (certificate K<=67.7)
+a in [14.74769,15.33101] centre 15.039347: found amplitude 15.039287  u(oo)=3.5e-05  Z(oo)-1=2.8e-11  constraints 1e-13  max K=46.7195 at s=2.916 (certificate K<=67.3)
+a in [15.33101,15.91069] centre 15.620846: found amplitude 15.620782  u(oo)=3.7e-05  Z(oo)-1=4.3e-11  constraints 1e-13  max K=46.7504 at s=2.930 (certificate K<=65.8)
+a in [15.91069,16.10001] centre 16.005347: found amplitude 16.005279  u(oo)=3.9e-05  Z(oo)-1=5.7e-11  constraints 1e-13  max K=46.7628 at s=2.955 (certificate K<=56.9)
+a in [16.00000,16.40000] centre 16.200000: found amplitude 16.199931  u(oo)=4.0e-05  Z(oo)-1=6.6e-11  constraints 1e-13  max K=46.7608 at s=2.988 (certificate K<=61.5)
+a in [16.40000,16.92000] centre 16.659999: found amplitude 16.659926  u(oo)=4.2e-05  Z(oo)-1=9.3e-11  constraints 1e-13  max K=46.7799 at s=3.012 (certificate K<=63.5)
+a in [16.92000,17.49823] centre 17.209115: found amplitude 17.209036  u(oo)=4.5e-05  Z(oo)-1=1.4e-10  constraints 1e-13  max K=46.7999 at s=3.036 (certificate K<=65.1)
+a in [17.49823,18.06435] centre 17.781289: found amplitude 17.781205  u(oo)=4.8e-05  Z(oo)-1=2.2e-10  constraints 1e-13  max K=46.8074 at s=3.060 (certificate K<=63.7)
+a in [18.06435,18.62909] centre 18.346719: found amplitude 18.346630  u(oo)=5.1e-05  Z(oo)-1=3.3e-10  constraints 1e-13  max K=46.8109 at s=3.087 (certificate K<=63.9)
+a in [18.62909,19.19210] centre 18.910596: found amplitude 18.910502  u(oo)=5.5e-05  Z(oo)-1=4.9e-10  constraints 1e-13  max K=46.8154 at s=3.114 (certificate K<=63.2)
+a in [19.19210,19.75250] centre 19.472301: found amplitude 19.472201  u(oo)=5.8e-05  Z(oo)-1=7.3e-10  constraints 1e-13  max K=46.8221 at s=3.142 (certificate K<=63.2)
+a in [19.75250,20.31174] centre 20.032121: found amplitude 20.032015  u(oo)=6.1e-05  Z(oo)-1=1.0e-09  constraints 1e-13  max K=46.8301 at s=3.170 (certificate K<=62.6)
+a in [20.31174,20.86871] centre 20.590229: found amplitude 20.590117  u(oo)=6.5e-05  Z(oo)-1=1.5e-09  constraints 1e-13  max K=46.8396 at s=3.198 (certificate K<=62.4)
+a in [20.86871,21.42486] centre 21.146787: found amplitude 21.146669  u(oo)=6.8e-05  Z(oo)-1=2.0e-09  constraints 1e-13  max K=46.8515 at s=3.227 (certificate K<=62.1)
+a in [21.42486,21.97875] centre 21.701807: found amplitude 21.701682  u(oo)=7.2e-05  Z(oo)-1=2.7e-09  constraints 1e-13  max K=46.8659 at s=3.256 (certificate K<=61.8)
+a in [21.89999,22.29999] centre 22.099994: found amplitude 22.099865  u(oo)=7.5e-05  Z(oo)-1=3.3e-09  constraints 1e-13  max K=46.8807 at s=3.289 (certificate K<=58.9)
+a in [21.97875,22.00002] centre 21.989384: found amplitude 21.989257  u(oo)=7.4e-05  Z(oo)-1=3.2e-09  constraints 1e-13  max K=46.8722 at s=3.291 (certificate K<=52.9)
+a in [22.29999,22.81999] centre 22.559993: found amplitude 22.559859  u(oo)=7.8e-05  Z(oo)-1=4.2e-09  constraints 1e-13  max K=46.8695 at s=3.321 (certificate K<=60.8)
+a in [22.81999,23.37656] centre 23.098278: found amplitude 23.098137  u(oo)=8.2e-05  Z(oo)-1=5.5e-09  constraints 1e-13  max K=46.8680 at s=3.313 (certificate K<=60.7)
+a in [23.37656,23.92578] centre 23.651170: found amplitude 23.651023  u(oo)=8.5e-05  Z(oo)-1=7.1e-09  constraints 1e-13  max K=46.8916 at s=3.345 (certificate K<=60.8)
+a in [23.92578,24.47539] centre 24.200583: found amplitude 24.200428  u(oo)=9.0e-05  Z(oo)-1=9.2e-09  constraints 1e-13  max K=46.9022 at s=3.379 (certificate K<=60.9)
+a in [24.47539,25.01959] centre 24.747488: found amplitude 24.747326  u(oo)=9.4e-05  Z(oo)-1=1.2e-08  constraints 1e-13  max K=46.8917 at s=3.413 (certificate K<=60.0)
+a in [25.01959,25.56301] centre 25.291298: found amplitude 25.291129  u(oo)=9.8e-05  Z(oo)-1=1.5e-08  constraints 1e-13  max K=46.8986 at s=3.408 (certificate K<=60.5)
+a in [25.56301,26.10588] centre 25.834445: found amplitude 25.834268  u(oo)=1.0e-04  Z(oo)-1=2.0e-08  constraints 1e-13  max K=46.9151 at s=3.444 (certificate K<=59.7)
+a in [26.10588,26.64756] centre 26.376721: found amplitude 26.376537  u(oo)=1.1e-04  Z(oo)-1=2.5e-08  constraints 1e-13  max K=46.9056 at s=3.476 (certificate K<=60.1)
+a in [26.64756,27.18773] centre 26.917644: found amplitude 26.917452  u(oo)=1.1e-04  Z(oo)-1=3.1e-08  constraints 1e-13  max K=46.9146 at s=3.473 (certificate K<=59.6)
+a in [27.18773,27.72791] centre 27.457818: found amplitude 27.457618  u(oo)=1.2e-04  Z(oo)-1=3.9e-08  constraints 1e-13  max K=46.9209 at s=3.511 (certificate K<=59.1)
+a in [27.72791,28.00002] centre 27.863962: found amplitude 27.863756  u(oo)=1.2e-04  Z(oo)-1=4.8e-08  constraints 1e-13  max K=46.9235 at s=3.510 (certificate K<=56.3)
+a in [27.89999,28.29999] centre 28.099994: found amplitude 28.099785  u(oo)=1.2e-04  Z(oo)-1=5.3e-08  constraints 1e-13  max K=46.9063 at s=3.509 (certificate K<=57.9)
+a in [28.29999,28.81887] centre 28.559434: found amplitude 28.559218  u(oo)=1.2e-04  Z(oo)-1=6.4e-08  constraints 1e-13  max K=46.9300 at s=3.548 (certificate K<=58.7)
+a in [28.81887,29.35856] centre 29.088718: found amplitude 29.088494  u(oo)=1.3e-04  Z(oo)-1=8.0e-08  constraints 1e-13  max K=46.9210 at s=3.547 (certificate K<=58.6)
+a in [29.35856,29.89476] centre 29.626660: found amplitude 29.626428  u(oo)=1.3e-04  Z(oo)-1=9.7e-08  constraints 1e-13  max K=46.9369 at s=3.582 (certificate K<=59.2)
+a in [29.89476,30.43001] centre 30.162383: found amplitude 30.162141  u(oo)=1.4e-04  Z(oo)-1=1.3e-07  constraints 1e-13  max K=46.9327 at s=3.587 (certificate K<=58.7)
+a in [30.43001,30.96531] centre 30.697659: found amplitude 30.697409  u(oo)=1.4e-04  Z(oo)-1=1.6e-07  constraints 1e-13  max K=46.9291 at s=3.628 (certificate K<=58.2)
+a in [30.96531,31.49955] centre 31.232430: found amplitude 31.232171  u(oo)=1.5e-04  Z(oo)-1=1.9e-07  constraints 1e-13  max K=46.9394 at s=3.623 (certificate K<=58.6)
+a in [31.49955,32.03290] centre 31.766226: found amplitude 31.765958  u(oo)=1.6e-04  Z(oo)-1=2.3e-07  constraints 1e-13  max K=46.9269 at s=3.665 (certificate K<=58.7)
+a in [32.03290,32.56610] centre 32.299503: found amplitude 32.299225  u(oo)=1.6e-04  Z(oo)-1=2.8e-07  constraints 1e-13  max K=46.9491 at s=3.666 (certificate K<=58.2)
+a in [32.56610,33.09815] centre 32.832127: found amplitude 32.831839  u(oo)=1.7e-04  Z(oo)-1=3.5e-07  constraints 1e-13  max K=46.9346 at s=3.667 (certificate K<=57.7)
+a in [33.09815,33.62936] centre 33.363756: found amplitude 33.363457  u(oo)=1.7e-04  Z(oo)-1=4.2e-07  constraints 1e-13  max K=46.9431 at s=3.709 (certificate K<=58.5)
+a in [33.62936,34.00002] centre 33.814687: found amplitude 33.814380  u(oo)=1.8e-04  Z(oo)-1=4.9e-07  constraints 1e-13  max K=46.9545 at s=3.711 (certificate K<=56.6)
+a in [33.89999,34.29999] centre 34.099994: found amplitude 34.099681  u(oo)=1.8e-04  Z(oo)-1=5.4e-07  constraints 1e-13  max K=46.9508 at s=3.712 (certificate K<=56.6)
+a in [34.29999,34.80114] centre 34.550566: found amplitude 34.550244  u(oo)=1.9e-04  Z(oo)-1=6.2e-07  constraints 1e-13  max K=46.9343 at s=3.750 (certificate K<=57.1)
+a in [34.80114,35.33181] centre 35.066475: found amplitude 35.066142  u(oo)=1.9e-04  Z(oo)-1=7.8e-07  constraints 1e-13  max K=46.9524 at s=3.756 (certificate K<=57.5)
+a in [35.33181,35.85979] centre 35.595800: found amplitude 35.595455  u(oo)=2.0e-04  Z(oo)-1=9.2e-07  constraints 1e-13  max K=46.9584 at s=3.758 (certificate K<=58.1)
+a in [35.85979,36.38760] centre 36.123692: found amplitude 36.123336  u(oo)=2.1e-04  Z(oo)-1=1.1e-06  constraints 1e-13  max K=46.9403 at s=3.761 (certificate K<=57.5)
+a in [36.38760,36.91482] centre 36.651207: found amplitude 36.650839  u(oo)=2.1e-04  Z(oo)-1=1.3e-06  constraints 1e-13  max K=46.9582 at s=3.799 (certificate K<=57.1)
+a in [36.91482,37.44120] centre 37.178011: found amplitude 37.177629  u(oo)=2.2e-04  Z(oo)-1=1.5e-06  constraints 1e-13  max K=46.9629 at s=3.802 (certificate K<=57.3)
+a in [37.44120,37.96655] centre 37.703876: found amplitude 37.703480  u(oo)=2.3e-04  Z(oo)-1=1.8e-06  constraints 1e-13  max K=46.9570 at s=3.810 (certificate K<=57.8)
+a in [37.96655,38.49141] centre 38.228979: found amplitude 38.228568  u(oo)=2.4e-04  Z(oo)-1=2.1e-06  constraints 1e-13  max K=46.9371 at s=3.853 (certificate K<=57.1)
+a in [38.49141,39.01608] centre 38.753744: found amplitude 38.753318  u(oo)=2.5e-04  Z(oo)-1=2.5e-06  constraints 1e-13  max K=46.9665 at s=3.851 (certificate K<=56.9)
+a in [39.01608,39.53980] centre 39.277940: found amplitude 39.277499  u(oo)=2.6e-04  Z(oo)-1=2.8e-06  constraints 1e-13  max K=46.9584 at s=3.849 (certificate K<=57.0)
+a in [39.53980,40.00002] centre 39.769909: found amplitude 39.769453  u(oo)=2.6e-04  Z(oo)-1=3.2e-06  constraints 1e-13  max K=46.9381 at s=3.894 (certificate K<=56.8)
+a in [39.89999,40.29999] centre 40.099994: found amplitude 40.099527  u(oo)=2.7e-04  Z(oo)-1=3.5e-06  constraints 1e-13  max K=46.9418 at s=3.901 (certificate K<=55.9)
+a in [40.29999,40.78176] centre 40.540876: found amplitude 40.540391  u(oo)=2.8e-04  Z(oo)-1=4.2e-06  constraints 1e-13  max K=46.9522 at s=3.908 (certificate K<=56.3)
+a in [40.78176,41.30185] centre 41.041805: found amplitude 41.041301  u(oo)=2.9e-04  Z(oo)-1=4.8e-06  constraints 1e-13  max K=46.9719 at s=3.906 (certificate K<=56.7)
+a in [41.30185,41.82271] centre 41.562278: found amplitude 41.561754  u(oo)=3.0e-04  Z(oo)-1=5.4e-06  constraints 1e-13  max K=46.9591 at s=3.904 (certificate K<=57.3)
+a in [41.82271,42.34257] centre 42.082638: found amplitude 42.082092  u(oo)=3.2e-04  Z(oo)-1=6.2e-06  constraints 1e-13  max K=46.9477 at s=3.948 (certificate K<=56.9)
+a in [42.34257,42.86250] centre 42.602537: found amplitude 42.601968  u(oo)=3.3e-04  Z(oo)-1=7.0e-06  constraints 1e-13  max K=46.9672 at s=3.952 (certificate K<=56.4)
+a in [42.86250,43.38158] centre 43.122042: found amplitude 43.121448  u(oo)=3.5e-04  Z(oo)-1=8.0e-06  constraints 1e-13  max K=46.9720 at s=3.961 (certificate K<=56.5)
+a in [43.38158,43.89958] centre 43.640582: found amplitude 43.639954  u(oo)=3.7e-04  Z(oo)-1=9.6e-06  constraints 1e-13  max K=46.9753 at s=3.969 (certificate K<=57.0)
+a in [43.89958,44.41675] centre 44.158164: found amplitude 44.157506  u(oo)=3.8e-04  Z(oo)-1=1.1e-05  constraints 1e-13  max K=46.9578 at s=3.963 (certificate K<=56.5)
+a in [44.41675,44.93401] centre 44.675379: found amplitude 44.674690  u(oo)=4.0e-04  Z(oo)-1=1.2e-05  constraints 1e-13  max K=46.9564 at s=4.006 (certificate K<=56.3)
+a in [44.93401,45.45031] centre 45.192160: found amplitude 45.191437  u(oo)=4.2e-04  Z(oo)-1=1.4e-05  constraints 1e-13  max K=46.9728 at s=4.009 (certificate K<=56.3)
+a in [45.45031,45.96563] centre 45.707969: found amplitude 45.707210  u(oo)=4.4e-04  Z(oo)-1=1.5e-05  constraints 1e-13  max K=46.9787 at s=4.013 (certificate K<=56.9)
+a in [45.96563,46.48000] centre 46.222814: found amplitude 46.222014  u(oo)=4.7e-04  Z(oo)-1=1.7e-05  constraints 1e-13  max K=46.9791 at s=4.022 (certificate K<=56.4)
+a in [46.48000,46.99436] centre 46.737180: found amplitude 46.736338  u(oo)=4.9e-04  Z(oo)-1=1.9e-05  constraints 1e-13  max K=46.9538 at s=4.017 (certificate K<=56.0)
+a in [46.99436,47.50721] centre 47.250788: found amplitude 47.249882  u(oo)=5.3e-04  Z(oo)-1=2.2e-05  constraints 1e-13  max K=46.9497 at s=4.066 (certificate K<=56.2)
+a in [47.50721,47.70001] centre 47.603612: found amplitude 47.602671  u(oo)=5.5e-04  Z(oo)-1=2.4e-05  constraints 1e-13  max K=46.9650 at s=4.067 (certificate K<=54.1)
+(14 s)
+
+$ python3 cap_check.py 2 ../data/cap_q2_finite.json
+a in [0.64999,0.66199] centre 0.655994: found amplitude 0.655994  u(oo)=5.0e-08  Z(oo)-1=-4.6e-14  constraints 4e-13  max K=30.9512 at s=0.000 (certificate K<=33.2)
+a in [0.66199,0.67733] centre 0.669663: found amplitude 0.669663  u(oo)=5.8e-08  Z(oo)-1=-6.4e-14  constraints 4e-13  max K=31.5259 at s=0.000 (certificate K<=34.4)
+a in [0.67733,0.69675] centre 0.687041: found amplitude 0.687041  u(oo)=6.6e-08  Z(oo)-1=-5.2e-14  constraints 4e-13  max K=32.2438 at s=0.000 (certificate K<=35.9)
+a in [0.69675,0.72123] centre 0.708989: found amplitude 0.708989  u(oo)=7.6e-08  Z(oo)-1=-6.2e-14  constraints 4e-13  max K=33.1174 at s=0.000 (certificate K<=37.8)
+a in [0.72123,0.75190] centre 0.736566: found amplitude 0.736566  u(oo)=8.7e-08  Z(oo)-1=-6.8e-14  constraints 4e-13  max K=34.1406 at s=0.000 (certificate K<=40.2)
+a in [0.75190,0.79014] centre 0.771020: found amplitude 0.771020  u(oo)=1.0e-07  Z(oo)-1=-6.0e-14  constraints 4e-13  max K=35.2655 at s=0.000 (certificate K<=42.9)
+a in [0.79014,0.83749] centre 0.813813: found amplitude 0.813813  u(oo)=1.2e-07  Z(oo)-1=-5.7e-14  constraints 4e-13  max K=36.3728 at s=0.000 (certificate K<=45.8)
+a in [0.83749,0.89574] centre 0.866616: found amplitude 0.866616  u(oo)=1.3e-07  Z(oo)-1=-5.9e-14  constraints 4e-13  max K=37.2438 at s=0.000 (certificate K<=48.5)
+a in [0.89574,0.96690] centre 0.931320: found amplitude 0.931320  u(oo)=1.6e-07  Z(oo)-1=-6.4e-14  constraints 4e-13  max K=37.5657 at s=0.000 (certificate K<=50.8)
+a in [0.96690,1.05327] centre 1.010086: found amplitude 1.010086  u(oo)=1.9e-07  Z(oo)-1=-7.9e-14  constraints 3e-13  max K=37.0133 at s=0.000 (certificate K<=51.9)
+a in [1.05327,1.15733] centre 1.105304: found amplitude 1.105304  u(oo)=2.2e-07  Z(oo)-1=-7.8e-14  constraints 3e-13  max K=35.4253 at s=0.000 (certificate K<=50.9)
+a in [1.15733,1.28190] centre 1.219616: found amplitude 1.219616  u(oo)=2.7e-07  Z(oo)-1=-7.3e-14  constraints 2e-13  max K=32.9915 at s=0.000 (certificate K<=47.9)
+a in [1.28190,1.42970] centre 1.355801: found amplitude 1.355800  u(oo)=3.3e-07  Z(oo)-1=-8.0e-14  constraints 2e-13  max K=30.2733 at s=0.146 (certificate K<=45.9)
+a in [1.42970,1.59940] centre 1.514551: found amplitude 1.514550  u(oo)=4.1e-07  Z(oo)-1=-8.3e-14  constraints 2e-13  max K=29.0189 at s=0.595 (certificate K<=46.6)
+a in [1.59940,1.79111] centre 1.695255: found amplitude 1.695254  u(oo)=5.1e-07  Z(oo)-1=-9.3e-14  constraints 4e-13  max K=28.7719 at s=0.789 (certificate K<=48.4)
+a in [1.79111,2.00194] centre 1.896524: found amplitude 1.896524  u(oo)=6.3e-07  Z(oo)-1=-8.8e-14  constraints 3e-13  max K=28.8503 at s=0.905 (certificate K<=49.6)
+a in [2.00194,2.24124] centre 2.121590: found amplitude 2.121589  u(oo)=7.8e-07  Z(oo)-1=-8.3e-14  constraints 1e-13  max K=29.0354 at s=1.027 (certificate K<=50.7)
+a in [2.24124,2.49939] centre 2.370314: found amplitude 2.370313  u(oo)=9.7e-07  Z(oo)-1=-8.7e-14  constraints 4e-14  max K=29.2532 at s=1.109 (certificate K<=51.3)
+a in [2.49939,2.79151] centre 2.645449: found amplitude 2.645448  u(oo)=1.2e-06  Z(oo)-1=-7.2e-14  constraints 1e-13  max K=29.4670 at s=1.208 (certificate K<=51.7)
+a in [2.79151,3.11997] centre 2.955740: found amplitude 2.955739  u(oo)=1.5e-06  Z(oo)-1=-8.2e-14  constraints 2e-13  max K=29.6685 at s=1.314 (certificate K<=53.4)
+a in [3.11997,3.47754] centre 3.298752: found amplitude 3.298750  u(oo)=1.8e-06  Z(oo)-1=-7.1e-14  constraints 7e-14  max K=29.8456 at s=1.431 (certificate K<=52.8)
+a in [3.47754,3.87032] centre 3.673929: found amplitude 3.673926  u(oo)=2.3e-06  Z(oo)-1=-8.5e-14  constraints 1e-13  max K=29.9813 at s=1.549 (certificate K<=53.6)
+a in [3.87032,4.20001] centre 4.035168: found amplitude 4.035164  u(oo)=2.7e-06  Z(oo)-1=-6.4e-14  constraints 2e-13  max K=30.0960 at s=1.603 (certificate K<=47.8)
+a in [4.09999,4.49999] centre 4.299991: found amplitude 4.299987  u(oo)=3.1e-06  Z(oo)-1=-4.6e-14  constraints 2e-13  max K=30.1657 at s=1.686 (certificate K<=50.8)
+a in [4.49999,4.96925] centre 4.734622: found amplitude 4.734617  u(oo)=3.8e-06  Z(oo)-1=-5.8e-14  constraints 1e-13  max K=30.2421 at s=1.752 (certificate K<=52.7)
+a in [4.96925,5.45331] centre 5.211282: found amplitude 5.211276  u(oo)=4.6e-06  Z(oo)-1=-4.5e-14  constraints 9e-14  max K=30.3195 at s=1.880 (certificate K<=51.6)
+a in [5.45331,5.98479] centre 5.719050: found amplitude 5.719043  u(oo)=5.5e-06  Z(oo)-1=-1.3e-14  constraints 9e-14  max K=30.3860 at s=1.956 (certificate K<=51.4)
+a in [5.98479,6.52773] centre 6.256259: found amplitude 6.256251  u(oo)=6.5e-06  Z(oo)-1=3.0e-14  constraints 9e-14  max K=30.4254 at s=2.026 (certificate K<=50.7)
+a in [6.52773,7.13092] centre 6.829322: found amplitude 6.829312  u(oo)=7.8e-06  Z(oo)-1=8.2e-14  constraints 9e-14  max K=30.4739 at s=2.134 (certificate K<=51.0)
+a in [7.13092,7.75646] centre 7.443689: found amplitude 7.443677  u(oo)=9.3e-06  Z(oo)-1=1.6e-13  constraints 9e-14  max K=30.5015 at s=2.200 (certificate K<=49.7)
+a in [7.75646,8.38028] centre 8.068372: found amplitude 8.068358  u(oo)=1.1e-05  Z(oo)-1=2.6e-13  constraints 1e-13  max K=30.5280 at s=2.309 (certificate K<=48.9)
+a in [8.38028,9.02176] centre 8.701023: found amplitude 8.701006  u(oo)=1.3e-05  Z(oo)-1=4.9e-13  constraints 9e-14  max K=30.5535 at s=2.378 (certificate K<=47.8)
+a in [9.02176,9.68313] centre 9.352446: found amplitude 9.352427  u(oo)=1.5e-05  Z(oo)-1=9.3e-13  constraints 1e-13  max K=30.5731 at s=2.444 (certificate K<=47.0)
+a in [9.68313,10.20001] centre 9.941569: found amplitude 9.941548  u(oo)=1.6e-05  Z(oo)-1=1.6e-12  constraints 1e-13  max K=30.5810 at s=2.515 (certificate K<=43.2)
+a in [10.09999,10.49999] centre 10.299991: found amplitude 10.299968  u(oo)=1.8e-05  Z(oo)-1=2.1e-12  constraints 1e-13  max K=30.5892 at s=2.526 (certificate K<=40.3)
+a in [10.49999,11.01999] centre 10.759990: found amplitude 10.759965  u(oo)=1.9e-05  Z(oo)-1=3.0e-12  constraints 1e-13  max K=30.5975 at s=2.570 (certificate K<=42.4)
+a in [11.01999,11.69599] centre 11.357989: found amplitude 11.357961  u(oo)=2.2e-05  Z(oo)-1=4.6e-12  constraints 1e-13  max K=30.6056 at s=2.646 (certificate K<=44.6)
+a in [11.69599,12.33209] centre 12.014041: found amplitude 12.014010  u(oo)=2.4e-05  Z(oo)-1=7.4e-12  constraints 1e-13  max K=30.6163 at s=2.682 (certificate K<=43.3)
+a in [12.33209,12.95743] centre 12.644763: found amplitude 12.644728  u(oo)=2.7e-05  Z(oo)-1=1.2e-11  constraints 1e-13  max K=30.6169 at s=2.725 (certificate K<=42.6)
+a in [12.95743,13.57583] centre 13.266632: found amplitude 13.266593  u(oo)=2.9e-05  Z(oo)-1=1.9e-11  constraints 1e-13  max K=30.6221 at s=2.773 (certificate K<=42.1)
+a in [13.57583,14.18832] centre 13.882078: found amplitude 13.882036  u(oo)=3.2e-05  Z(oo)-1=3.2e-11  constraints 1e-13  max K=30.6323 at s=2.824 (certificate K<=41.4)
+a in [14.18832,14.79565] centre 14.491988: found amplitude 14.491942  u(oo)=3.5e-05  Z(oo)-1=5.2e-11  constraints 1e-13  max K=30.6395 at s=2.880 (certificate K<=41.1)
+a in [14.79565,15.39977] centre 15.097713: found amplitude 15.097663  u(oo)=3.8e-05  Z(oo)-1=8.6e-11  constraints 1e-13  max K=30.6310 at s=2.898 (certificate K<=40.8)
+a in [15.39977,16.00059] centre 15.700182: found amplitude 15.700128  u(oo)=4.1e-05  Z(oo)-1=1.4e-10  constraints 1e-13  max K=30.6464 at s=2.960 (certificate K<=40.1)
+a in [16.00000,16.40000] centre 16.200000: found amplitude 16.199943  u(oo)=4.4e-05  Z(oo)-1=2.1e-10  constraints 1e-13  max K=30.6491 at s=2.987 (certificate K<=37.8)
+a in [16.00059,16.10001] centre 16.050299: found amplitude 16.050243  u(oo)=4.3e-05  Z(oo)-1=1.9e-10  constraints 1e-13  max K=30.6439 at s=2.991 (certificate K<=34.7)
+a in [16.40000,16.92000] centre 16.659999: found amplitude 16.659939  u(oo)=4.6e-05  Z(oo)-1=3.1e-10  constraints 1e-13  max K=30.6512 at s=3.017 (certificate K<=38.8)
+a in [16.92000,17.52846] centre 17.224229: found amplitude 17.224165  u(oo)=4.9e-05  Z(oo)-1=4.8e-10  constraints 1e-13  max K=30.6530 at s=3.046 (certificate K<=39.8)
+a in [17.52846,18.11773] centre 17.823096: found amplitude 17.823027  u(oo)=5.3e-05  Z(oo)-1=7.6e-10  constraints 1e-13  max K=30.6539 at s=3.076 (certificate K<=39.4)
+a in [18.11773,18.70820] centre 18.412968: found amplitude 18.412894  u(oo)=5.6e-05  Z(oo)-1=1.2e-09  constraints 1e-13  max K=30.6559 at s=3.109 (certificate K<=38.9)
+a in [18.70820,19.29622] centre 19.002211: found amplitude 19.002132  u(oo)=6.0e-05  Z(oo)-1=1.8e-09  constraints 1e-13  max K=30.6587 at s=3.143 (certificate K<=39.0)
+a in [19.29622,19.88256] centre 19.589389: found amplitude 19.589306  u(oo)=6.4e-05  Z(oo)-1=2.6e-09  constraints 1e-13  max K=30.6610 at s=3.180 (certificate K<=38.6)
+a in [19.88256,20.46695] centre 20.174756: found amplitude 20.174667  u(oo)=6.8e-05  Z(oo)-1=3.9e-09  constraints 1e-13  max K=30.6597 at s=3.217 (certificate K<=38.4)
+a in [20.46695,21.05048] centre 20.758712: found amplitude 20.758618  u(oo)=7.2e-05  Z(oo)-1=5.6e-09  constraints 1e-13  max K=30.6527 at s=3.255 (certificate K<=38.4)
+a in [21.05048,21.63261] centre 21.341544: found amplitude 21.341444  u(oo)=7.6e-05  Z(oo)-1=7.9e-09  constraints 1e-13  max K=30.6616 at s=3.253 (certificate K<=37.9)
+a in [21.63261,22.00002] centre 21.816314: found amplitude 21.816210  u(oo)=7.9e-05  Z(oo)-1=1.0e-08  constraints 1e-13  max K=30.6649 at s=3.292 (certificate K<=36.4)
+a in [21.89999,22.29999] centre 22.099994: found amplitude 22.099887  u(oo)=8.1e-05  Z(oo)-1=1.2e-08  constraints 1e-13  max K=30.6644 at s=3.290 (certificate K<=36.5)
+a in [22.29999,22.81999] centre 22.559993: found amplitude 22.559882  u(oo)=8.5e-05  Z(oo)-1=1.5e-08  constraints 1e-13  max K=30.6669 at s=3.323 (certificate K<=37.2)
+a in [22.81999,23.40865] centre 23.114322: found amplitude 23.114205  u(oo)=8.9e-05  Z(oo)-1=2.0e-08  constraints 1e-13  max K=30.6598 at s=3.360 (certificate K<=37.9)
+a in [23.40865,23.98386] centre 23.696257: found amplitude 23.696134  u(oo)=9.4e-05  Z(oo)-1=2.7e-08  constraints 1e-13  max K=30.6642 at s=3.356 (certificate K<=37.4)
+a in [23.98386,24.56004] centre 24.271950: found amplitude 24.271821  u(oo)=9.8e-05  Z(oo)-1=3.5e-08  constraints 1e-13  max K=30.6695 at s=3.396 (certificate K<=37.3)
+a in [24.56004,25.13152] centre 24.845777: found amplitude 24.845642  u(oo)=1.0e-04  Z(oo)-1=4.5e-08  constraints 1e-13  max K=30.6668 at s=3.427 (certificate K<=37.5)
+a in [25.13152,25.70251] centre 25.417011: found amplitude 25.416869  u(oo)=1.1e-04  Z(oo)-1=5.6e-08  constraints 1e-13  max K=30.6595 at s=3.458 (certificate K<=37.2)
+a in [25.70251,26.27254] centre 25.987525: found amplitude 25.987377  u(oo)=1.1e-04  Z(oo)-1=7.0e-08  constraints 1e-13  max K=30.6721 at s=3.459 (certificate K<=37.0)
+a in [26.27254,26.84144] centre 26.556991: found amplitude 26.556836  u(oo)=1.2e-04  Z(oo)-1=8.7e-08  constraints 1e-13  max K=30.6720 at s=3.487 (certificate K<=37.2)
+a in [26.84144,27.40974] centre 27.125589: found amplitude 27.125427  u(oo)=1.2e-04  Z(oo)-1=1.1e-07  constraints 1e-13  max K=30.6706 at s=3.494 (certificate K<=36.9)
+a in [27.40974,27.97719] centre 27.693466: found amplitude 27.693297  u(oo)=1.3e-04  Z(oo)-1=1.3e-07  constraints 1e-13  max K=30.6735 at s=3.527 (certificate K<=36.8)
+a in [27.89999,28.29999] centre 28.099994: found amplitude 28.099819  u(oo)=1.3e-04  Z(oo)-1=1.5e-07  constraints 1e-13  max K=30.6700 at s=3.527 (certificate K<=36.0)
+a in [27.97719,28.00002] centre 27.988603: found amplitude 27.988430  u(oo)=1.3e-04  Z(oo)-1=1.5e-07  constraints 1e-13  max K=30.6723 at s=3.527 (certificate K<=33.7)
+a in [28.29999,28.81999] centre 28.559993: found amplitude 28.559813  u(oo)=1.4e-04  Z(oo)-1=1.8e-07  constraints 1e-13  max K=30.6732 at s=3.562 (certificate K<=36.5)
+a in [28.81999,29.39271] centre 29.106350: found amplitude 29.106163  u(oo)=1.4e-04  Z(oo)-1=2.2e-07  constraints 1e-13  max K=30.6704 at s=3.561 (certificate K<=36.5)
+a in [29.39271,29.95601] centre 29.674358: found amplitude 29.674162  u(oo)=1.5e-04  Z(oo)-1=2.7e-07  constraints 1e-13  max K=30.6696 at s=3.607 (certificate K<=36.8)
+a in [29.95601,30.51938] centre 30.237696: found amplitude 30.237492  u(oo)=1.6e-04  Z(oo)-1=3.2e-07  constraints 1e-13  max K=30.6728 at s=3.602 (certificate K<=36.7)
+a in [30.51938,31.08237] centre 30.800875: found amplitude 30.800662  u(oo)=1.6e-04  Z(oo)-1=3.9e-07  constraints 1e-13  max K=30.6708 at s=3.644 (certificate K<=36.3)
+a in [31.08237,31.64477] centre 31.363569: found amplitude 31.363347  u(oo)=1.7e-04  Z(oo)-1=4.7e-07  constraints 1e-13  max K=30.6762 at s=3.645 (certificate K<=36.5)
+a in [31.64477,32.20590] centre 31.925336: found amplitude 31.925105  u(oo)=1.8e-04  Z(oo)-1=5.6e-07  constraints 1e-13  max K=30.6686 at s=3.683 (certificate K<=36.4)
+a in [32.20590,32.76689] centre 32.486397: found amplitude 32.486156  u(oo)=1.9e-04  Z(oo)-1=6.8e-07  constraints 1e-13  max K=30.6766 at s=3.689 (certificate K<=36.2)
+a in [32.76689,33.32722] centre 33.047059: found amplitude 33.046807  u(oo)=1.9e-04  Z(oo)-1=8.1e-07  constraints 1e-13  max K=30.6741 at s=3.690 (certificate K<=36.2)
+a in [33.32722,33.88653] centre 33.606874: found amplitude 33.606612  u(oo)=2.0e-04  Z(oo)-1=9.5e-07  constraints 1e-13  max K=30.6704 at s=3.733 (certificate K<=36.3)
+a in [33.88653,34.00002] centre 33.943270: found amplitude 33.943001  u(oo)=2.1e-04  Z(oo)-1=1.1e-06  constraints 1e-13  max K=30.6779 at s=3.730 (certificate K<=34.0)
+a in [33.89999,34.29999] centre 34.099994: found amplitude 34.099721  u(oo)=2.1e-04  Z(oo)-1=1.1e-06  constraints 1e-13  max K=30.6781 at s=3.731 (certificate K<=35.3)
+a in [34.29999,34.81999] centre 34.559993: found amplitude 34.559711  u(oo)=2.2e-04  Z(oo)-1=1.3e-06  constraints 1e-13  max K=30.6735 at s=3.733 (certificate K<=35.7)
+a in [34.81999,35.38377] centre 35.101884: found amplitude 35.101588  u(oo)=2.3e-04  Z(oo)-1=1.5e-06  constraints 1e-13  max K=30.6671 at s=3.780 (certificate K<=36.3)
+a in [35.38377,35.93957] centre 35.661672: found amplitude 35.661362  u(oo)=2.4e-04  Z(oo)-1=1.8e-06  constraints 1e-13  max K=30.6776 at s=3.783 (certificate K<=36.0)
+a in [35.93957,36.49646] centre 36.218016: found amplitude 36.217692  u(oo)=2.5e-04  Z(oo)-1=2.1e-06  constraints 1e-13  max K=30.6753 at s=3.781 (certificate K<=35.7)
+a in [36.49646,37.05271] centre 36.774586: found amplitude 36.774246  u(oo)=2.6e-04  Z(oo)-1=2.4e-06  constraints 1e-13  max K=30.6701 at s=3.825 (certificate K<=36.1)
+a in [37.05271,37.60771] centre 37.330211: found amplitude 37.329855  u(oo)=2.8e-04  Z(oo)-1=2.8e-06  constraints 1e-13  max K=30.6783 at s=3.829 (certificate K<=36.0)
+a in [37.60771,38.16282] centre 37.885266: found amplitude 37.884889  u(oo)=2.9e-04  Z(oo)-1=3.3e-06  constraints 1e-13  max K=30.6797 at s=3.837 (certificate K<=35.6)
+a in [38.16282,38.71733] centre 38.440073: found amplitude 38.439676  u(oo)=3.1e-04  Z(oo)-1=3.8e-06  constraints 1e-13  max K=30.6709 at s=3.835 (certificate K<=35.9)
+a in [38.71733,39.27077] centre 38.994046: found amplitude 38.993628  u(oo)=3.3e-04  Z(oo)-1=4.4e-06  constraints 1e-13  max K=30.6755 at s=3.878 (certificate K<=35.9)
+a in [39.27077,39.82421] centre 39.547489: found amplitude 39.547047  u(oo)=3.5e-04  Z(oo)-1=5.0e-06  constraints 1e-13  max K=30.6801 at s=3.882 (certificate K<=35.6)
+a in [39.82421,40.00002] centre 39.912114: found amplitude 39.911655  u(oo)=3.6e-04  Z(oo)-1=5.5e-06  constraints 1e-13  max K=30.6797 at s=3.885 (certificate K<=34.0)
+a in [39.89999,40.29999] centre 40.099994: found amplitude 40.099526  u(oo)=3.7e-04  Z(oo)-1=5.8e-06  constraints 1e-13  max K=30.6786 at s=3.887 (certificate K<=35.0)
+a in [40.29999,40.81999] centre 40.559993: found amplitude 40.559502  u(oo)=3.9e-04  Z(oo)-1=6.5e-06  constraints 1e-13  max K=30.6730 at s=3.890 (certificate K<=35.8)
+a in [40.81999,41.37542] centre 41.097709: found amplitude 41.097183  u(oo)=4.2e-04  Z(oo)-1=7.6e-06  constraints 1e-13  max K=30.6689 at s=3.938 (certificate K<=35.7)
+a in [41.37542,41.92605] centre 41.650739: found amplitude 41.650179  u(oo)=4.5e-04  Z(oo)-1=8.6e-06  constraints 1e-13  max K=30.6803 at s=3.936 (certificate K<=35.4)
+a in [41.92605,42.47686] centre 42.201456: found amplitude 42.200860  u(oo)=4.8e-04  Z(oo)-1=9.8e-06  constraints 1e-13  max K=30.6799 at s=3.940 (certificate K<=35.6)
+a in [42.47686,43.02624] centre 42.751548: found amplitude 42.750911  u(oo)=5.1e-04  Z(oo)-1=1.1e-05  constraints 1e-13  max K=30.6746 at s=3.944 (certificate K<=35.7)
+a in [43.02624,43.57447] centre 43.300355: found amplitude 43.299674  u(oo)=5.5e-04  Z(oo)-1=1.2e-05  constraints 1e-13  max K=30.6716 at s=3.988 (certificate K<=35.5)
+a in [43.57447,44.12186] centre 43.848165: found amplitude 43.847434  u(oo)=5.9e-04  Z(oo)-1=1.4e-05  constraints 1e-13  max K=30.6786 at s=3.993 (certificate K<=35.3)
+a in [44.12186,44.66826] centre 44.395057: found amplitude 44.394262  u(oo)=6.4e-04  Z(oo)-1=1.6e-05  constraints 1e-13  max K=30.6812 at s=3.995 (certificate K<=35.6)
+a in [44.66826,45.21278] centre 44.940521: found amplitude 44.939666  u(oo)=6.9e-04  Z(oo)-1=1.8e-05  constraints 1e-13  max K=30.6787 at s=3.999 (certificate K<=35.5)
+a in [45.21278,45.75667] centre 45.484727: found amplitude 45.483808  u(oo)=7.5e-04  Z(oo)-1=2.0e-05  constraints 1e-13  max K=30.6704 at s=4.039 (certificate K<=35.3)
+a in [45.75667,46.29901] centre 46.027842: found amplitude 46.026851  u(oo)=8.1e-04  Z(oo)-1=2.3e-05  constraints 1e-13  max K=30.6747 at s=4.047 (certificate K<=35.2)
+a in [46.29901,46.83982] centre 46.569417: found amplitude 46.568347  u(oo)=8.8e-04  Z(oo)-1=2.5e-05  constraints 1e-13  max K=30.6800 at s=4.050 (certificate K<=35.4)
+a in [46.83982,47.37816] centre 47.108990: found amplitude 47.107834  u(oo)=9.5e-04  Z(oo)-1=2.8e-05  constraints 1e-13  max K=30.6814 at s=4.055 (certificate K<=35.4)
+a in [47.37816,47.70001] centre 47.539086: found amplitude 47.537855  u(oo)=1.0e-03  Z(oo)-1=3.1e-05  constraints 1e-13  max K=30.6777 at s=4.053 (certificate K<=34.6)
+(13 s)
+
+$ python3 cap_check.py 12/5 ../data/cap_q2.4_finite.json
+a in [0.59999,0.61999] centre 0.609991: found amplitude 0.609991  u(oo)=6.0e-08  Z(oo)-1=-4.9e-14  constraints 3e-13  max K=27.3146 at s=0.000 (certificate K<=30.0)
+a in [0.61999,0.64433] centre 0.632159: found amplitude 0.632159  u(oo)=6.9e-08  Z(oo)-1=-5.3e-14  constraints 3e-13  max K=27.6941 at s=0.000 (certificate K<=30.9)
+a in [0.64433,0.67540] centre 0.659865: found amplitude 0.659865  u(oo)=8.0e-08  Z(oo)-1=-7.6e-14  constraints 3e-13  max K=28.1324 at s=0.000 (certificate K<=32.1)
+a in [0.67540,0.71438] centre 0.694892: found amplitude 0.694892  u(oo)=9.3e-08  Z(oo)-1=-6.5e-14  constraints 3e-13  max K=28.6121 at s=0.000 (certificate K<=33.4)
+a in [0.71438,0.76314] centre 0.738759: found amplitude 0.738758  u(oo)=1.1e-07  Z(oo)-1=-5.6e-14  constraints 3e-13  max K=29.0722 at s=0.000 (certificate K<=34.8)
+a in [0.76314,0.82372] centre 0.793428: found amplitude 0.793428  u(oo)=1.3e-07  Z(oo)-1=-6.6e-14  constraints 3e-13  max K=29.4059 at s=0.000 (certificate K<=36.1)
+a in [0.82372,0.89853] centre 0.861123: found amplitude 0.861123  u(oo)=1.5e-07  Z(oo)-1=-5.8e-14  constraints 3e-13  max K=29.4636 at s=0.000 (certificate K<=37.3)
+a in [0.89853,0.99028] centre 0.944401: found amplitude 0.944401  u(oo)=1.8e-07  Z(oo)-1=-6.8e-14  constraints 3e-13  max K=29.1006 at s=0.000 (certificate K<=38.0)
+a in [0.99028,1.10225] centre 1.046262: found amplitude 1.046262  u(oo)=2.2e-07  Z(oo)-1=-6.7e-14  constraints 2e-13  max K=28.2730 at s=0.000 (certificate K<=38.0)
+a in [1.10225,1.23787] centre 1.170056: found amplitude 1.170056  u(oo)=2.8e-07  Z(oo)-1=-6.5e-14  constraints 2e-13  max K=27.1267 at s=0.000 (certificate K<=37.8)
+a in [1.23787,1.40072] centre 1.319291: found amplitude 1.319291  u(oo)=3.5e-07  Z(oo)-1=-7.4e-14  constraints 1e-13  max K=26.2752 at s=0.518 (certificate K<=38.6)
+a in [1.40072,1.59118] centre 1.495947: found amplitude 1.495946  u(oo)=4.4e-07  Z(oo)-1=-6.3e-14  constraints 2e-13  max K=26.0781 at s=0.723 (certificate K<=39.8)
+a in [1.59118,1.80593] centre 1.698551: found amplitude 1.698551  u(oo)=5.7e-07  Z(oo)-1=-5.3e-14  constraints 2e-13  max K=26.0890 at s=0.873 (certificate K<=40.9)
+a in [1.80593,2.04994] centre 1.927931: found amplitude 1.927930  u(oo)=7.2e-07  Z(oo)-1=-6.0e-14  constraints 1e-13  max K=26.1692 at s=0.999 (certificate K<=41.9)
+a in [2.04994,2.32120] centre 2.185567: found amplitude 2.185566  u(oo)=9.2e-07  Z(oo)-1=-5.9e-14  constraints 7e-14  max K=26.2697 at s=1.130 (certificate K<=42.5)
+a in [2.32120,2.62347] centre 2.472335: found amplitude 2.472334  u(oo)=1.2e-06  Z(oo)-1=-6.4e-14  constraints 8e-14  max K=26.3606 at s=1.261 (certificate K<=42.1)
+a in [2.62347,2.96957] centre 2.796521: found amplitude 2.796519  u(oo)=1.5e-06  Z(oo)-1=-5.4e-14  constraints 9e-14  max K=26.4464 at s=1.353 (certificate K<=43.4)
+a in [2.96957,3.35078] centre 3.160174: found amplitude 3.160172  u(oo)=1.9e-06  Z(oo)-1=-5.6e-14  constraints 1e-13  max K=26.5138 at s=1.458 (certificate K<=43.1)
+a in [3.35078,3.75505] centre 3.552916: found amplitude 3.552913  u(oo)=2.4e-06  Z(oo)-1=-5.4e-14  constraints 2e-13  max K=26.5694 at s=1.569 (certificate K<=42.1)
+a in [3.75505,4.20001] centre 3.977532: found amplitude 3.977529  u(oo)=3.0e-06  Z(oo)-1=-5.2e-14  constraints 2e-13  max K=26.6164 at s=1.687 (certificate K<=42.6)
+a in [4.09999,4.49999] centre 4.299991: found amplitude 4.299987  u(oo)=3.5e-06  Z(oo)-1=-4.0e-14  constraints 1e-13  max K=26.6397 at s=1.784 (certificate K<=39.9)
+a in [4.49999,5.01443] centre 4.757210: found amplitude 4.757205  u(oo)=4.3e-06  Z(oo)-1=-1.1e-14  constraints 1e-13  max K=26.6699 at s=1.859 (certificate K<=42.1)
+a in [5.01443,5.51930] centre 5.266865: found amplitude 5.266859  u(oo)=5.2e-06  Z(oo)-1=2.3e-14  constraints 1e-13  max K=26.6941 at s=1.962 (certificate K<=40.1)
+a in [5.51930,6.07930] centre 5.799300: found amplitude 5.799292  u(oo)=6.3e-06  Z(oo)-1=3.1e-14  constraints 1e-13  max K=26.7127 at s=2.063 (certificate K<=40.8)
+a in [6.07930,6.69089] centre 6.385094: found amplitude 6.385085  u(oo)=7.7e-06  Z(oo)-1=8.2e-14  constraints 1e-13  max K=26.7275 at s=2.162 (certificate K<=40.7)
+a in [6.69089,7.28362] centre 6.987252: found amplitude 6.987241  u(oo)=9.2e-06  Z(oo)-1=1.8e-13  constraints 1e-13  max K=26.7349 at s=2.265 (certificate K<=38.9)
+a in [7.28362,7.89670] centre 7.590157: found amplitude 7.590144  u(oo)=1.1e-05  Z(oo)-1=3.2e-13  constraints 1e-13  max K=26.7486 at s=2.331 (certificate K<=38.5)
+a in [7.89670,8.52890] centre 8.212802: found amplitude 8.212787  u(oo)=1.3e-05  Z(oo)-1=6.6e-13  constraints 1e-13  max K=26.7549 at s=2.397 (certificate K<=38.1)
+a in [8.52890,9.20375] centre 8.866329: found amplitude 8.866311  u(oo)=1.5e-05  Z(oo)-1=1.3e-12  constraints 1e-13  max K=26.7566 at s=2.502 (certificate K<=37.9)
+a in [9.20375,9.85103] centre 9.527391: found amplitude 9.527371  u(oo)=1.7e-05  Z(oo)-1=2.5e-12  constraints 1e-13  max K=26.7641 at s=2.568 (certificate K<=36.5)
+a in [9.85103,10.20001] centre 10.025521: found amplitude 10.025499  u(oo)=1.9e-05  Z(oo)-1=3.7e-12  constraints 1e-13  max K=26.7696 at s=2.610 (certificate K<=32.6)
+a in [10.09999,10.49999] centre 10.299991: found amplitude 10.299967  u(oo)=2.0e-05  Z(oo)-1=4.7e-12  constraints 1e-13  max K=26.7715 at s=2.630 (certificate K<=32.8)
+a in [10.49999,11.01999] centre 10.759990: found amplitude 10.759965  u(oo)=2.2e-05  Z(oo)-1=6.9e-12  constraints 1e-13  max K=26.7736 at s=2.679 (certificate K<=34.3)
+a in [11.01999,11.63742] centre 11.328704: found amplitude 11.328675  u(oo)=2.4e-05  Z(oo)-1=1.1e-11  constraints 1e-13  max K=26.7761 at s=2.724 (certificate K<=34.9)
+a in [11.63742,12.22676] centre 11.932086: found amplitude 11.932055  u(oo)=2.7e-05  Z(oo)-1=1.9e-11  constraints 1e-13  max K=26.7779 at s=2.772 (certificate K<=34.1)
+a in [12.22676,12.81397] centre 12.520364: found amplitude 12.520329  u(oo)=2.9e-05  Z(oo)-1=3.2e-11  constraints 1e-13  max K=26.7802 at s=2.825 (certificate K<=33.9)
+a in [12.81397,13.39157] centre 13.102769: found amplitude 13.102731  u(oo)=3.2e-05  Z(oo)-1=5.5e-11  constraints 1e-13  max K=26.7801 at s=2.882 (certificate K<=33.5)
+a in [13.39157,13.96636] centre 13.678965: found amplitude 13.678924  u(oo)=3.5e-05  Z(oo)-1=9.3e-11  constraints 1e-13  max K=26.7812 at s=2.902 (certificate K<=33.5)
+a in [13.96636,14.53775] centre 14.252056: found amplitude 14.252011  u(oo)=3.8e-05  Z(oo)-1=1.6e-10  constraints 1e-13  max K=26.7826 at s=2.966 (certificate K<=33.1)
+a in [14.53775,15.10666] centre 14.822206: found amplitude 14.822157  u(oo)=4.1e-05  Z(oo)-1=2.6e-10  constraints 1e-13  max K=26.7852 at s=2.992 (certificate K<=32.8)
+a in [15.10666,15.67295] centre 15.389807: found amplitude 15.389754  u(oo)=4.4e-05  Z(oo)-1=4.3e-10  constraints 1e-13  max K=26.7843 at s=3.020 (certificate K<=32.8)
+a in [15.67295,16.10001] centre 15.886478: found amplitude 15.886422  u(oo)=4.7e-05  Z(oo)-1=6.5e-10  constraints 1e-13  max K=26.7849 at s=3.051 (certificate K<=31.4)
+a in [16.00000,16.40000] centre 16.200000: found amplitude 16.199942  u(oo)=4.9e-05  Z(oo)-1=8.4e-10  constraints 1e-13  max K=26.7871 at s=3.087 (certificate K<=31.5)
+a in [16.40000,16.92000] centre 16.659999: found amplitude 16.659938  u(oo)=5.2e-05  Z(oo)-1=1.2e-09  constraints 1e-13  max K=26.7864 at s=3.121 (certificate K<=31.9)
+a in [16.92000,17.48818] centre 17.204088: found amplitude 17.204022  u(oo)=5.5e-05  Z(oo)-1=1.8e-09  constraints 1e-13  max K=26.7862 at s=3.156 (certificate K<=32.3)
+a in [17.48818,18.04522] centre 17.766700: found amplitude 17.766630  u(oo)=5.9e-05  Z(oo)-1=2.8e-09  constraints 1e-13  max K=26.7852 at s=3.192 (certificate K<=32.2)
+a in [18.04522,18.60218] centre 18.323702: found amplitude 18.323628  u(oo)=6.3e-05  Z(oo)-1=4.2e-09  constraints 1e-13  max K=26.7847 at s=3.225 (certificate K<=31.8)
+a in [18.60218,19.00002] centre 18.801098: found amplitude 18.801019  u(oo)=6.6e-05  Z(oo)-1=5.8e-09  constraints 1e-13  max K=26.7900 at s=3.229 (certificate K<=31.0)
+a in [18.89999,19.29999] centre 19.099994: found amplitude 19.099913  u(oo)=6.8e-05  Z(oo)-1=7.0e-09  constraints 1e-13  max K=26.7867 at s=3.264 (certificate K<=30.7)
+a in [19.29999,19.81999] centre 19.559993: found amplitude 19.559908  u(oo)=7.2e-05  Z(oo)-1=9.4e-09  constraints 1e-13  max K=26.7906 at s=3.269 (certificate K<=31.6)
+a in [19.81999,20.37881] centre 20.099400: found amplitude 20.099310  u(oo)=7.6e-05  Z(oo)-1=1.3e-08  constraints 1e-13  max K=26.7901 at s=3.307 (certificate K<=31.5)
+a in [20.37881,20.92902] centre 20.653911: found amplitude 20.653816  u(oo)=8.0e-05  Z(oo)-1=1.8e-08  constraints 1e-13  max K=26.7875 at s=3.309 (certificate K<=31.6)
+a in [20.92902,21.47921] centre 21.204115: found amplitude 21.204015  u(oo)=8.5e-05  Z(oo)-1=2.5e-08  constraints 1e-13  max K=26.7917 at s=3.352 (certificate K<=31.2)
+a in [21.47921,22.00002] centre 21.739615: found amplitude 21.739510  u(oo)=8.9e-05  Z(oo)-1=3.3e-08  constraints 1e-13  max K=26.7888 at s=3.392 (certificate K<=31.3)
+a in [21.89999,22.29999] centre 22.099994: found amplitude 22.099885  u(oo)=9.2e-05  Z(oo)-1=4.0e-08  constraints 1e-13  max K=26.7919 at s=3.398 (certificate K<=30.6)
+a in [22.29999,22.81999] centre 22.559993: found amplitude 22.559879  u(oo)=9.6e-05  Z(oo)-1=5.1e-08  constraints 1e-13  max K=26.7896 at s=3.399 (certificate K<=30.9)
+a in [22.81999,23.37139] centre 23.095691: found amplitude 23.095572  u(oo)=1.0e-04  Z(oo)-1=6.6e-08  constraints 1e-13  max K=26.7923 at s=3.443 (certificate K<=31.3)
+a in [23.37139,23.91548] centre 23.643433: found amplitude 23.643307  u(oo)=1.1e-04  Z(oo)-1=8.6e-08  constraints 1e-13  max K=26.7887 at s=3.478 (certificate K<=31.0)
+a in [23.91548,24.45988] centre 24.187680: found amplitude 24.187548  u(oo)=1.1e-04  Z(oo)-1=1.1e-07  constraints 1e-13  max K=26.7928 at s=3.478 (certificate K<=31.2)
+a in [24.45988,25.00002] centre 24.729949: found amplitude 24.729811  u(oo)=1.2e-04  Z(oo)-1=1.4e-07  constraints 1e-13  max K=26.7912 at s=3.518 (certificate K<=30.8)
+a in [24.89999,25.29999] centre 25.099994: found amplitude 25.099851  u(oo)=1.2e-04  Z(oo)-1=1.6e-07  constraints 1e-13  max K=26.7926 at s=3.513 (certificate K<=30.2)
+a in [25.29999,25.81999] centre 25.559993: found amplitude 25.559844  u(oo)=1.3e-04  Z(oo)-1=1.9e-07  constraints 1e-13  max K=26.7912 at s=3.552 (certificate K<=30.9)
+a in [25.81999,26.36234] centre 26.091165: found amplitude 26.091009  u(oo)=1.3e-04  Z(oo)-1=2.4e-07  constraints 1e-13  max K=26.7936 at s=3.555 (certificate K<=30.8)
+a in [26.36234,26.90019] centre 26.631263: found amplitude 26.631099  u(oo)=1.4e-04  Z(oo)-1=2.9e-07  constraints 1e-13  max K=26.7914 at s=3.593 (certificate K<=30.7)
+a in [26.90019,27.43812] centre 27.169157: found amplitude 27.168986  u(oo)=1.5e-04  Z(oo)-1=3.5e-07  constraints 1e-13  max K=26.7934 at s=3.593 (certificate K<=30.9)
+a in [27.43812,27.97457] centre 27.706347: found amplitude 27.706168  u(oo)=1.5e-04  Z(oo)-1=4.2e-07  constraints 1e-13  max K=26.7935 at s=3.626 (certificate K<=30.6)
+a in [27.89999,28.29999] centre 28.099994: found amplitude 28.099808  u(oo)=1.6e-04  Z(oo)-1=4.8e-07  constraints 1e-13  max K=26.7937 at s=3.626 (certificate K<=30.0)
+a in [27.97457,28.00002] centre 27.987292: found amplitude 27.987108  u(oo)=1.6e-04  Z(oo)-1=4.7e-07  constraints 1e-13  max K=26.7942 at s=3.626 (certificate K<=28.6)
+a in [28.29999,28.81999] centre 28.559993: found amplitude 28.559800  u(oo)=1.6e-04  Z(oo)-1=5.6e-07  constraints 1e-13  max K=26.7901 at s=3.667 (certificate K<=30.6)
+a in [28.81999,29.35578] centre 29.087886: found amplitude 29.087683  u(oo)=1.7e-04  Z(oo)-1=6.8e-07  constraints 1e-13  max K=26.7943 at s=3.672 (certificate K<=30.6)
+a in [29.35578,29.88756] centre 29.621669: found amplitude 29.621456  u(oo)=1.8e-04  Z(oo)-1=8.0e-07  constraints 1e-13  max K=26.7899 at s=3.667 (certificate K<=30.3)
+a in [29.88756,30.41849] centre 30.153023: found amplitude 30.152799  u(oo)=1.9e-04  Z(oo)-1=9.5e-07  constraints 1e-13  max K=26.7945 at s=3.708 (certificate K<=30.5)
+a in [30.41849,30.94808] centre 30.683284: found amplitude 30.683048  u(oo)=2.0e-04  Z(oo)-1=1.1e-06  constraints 1e-13  max K=26.7931 at s=3.710 (certificate K<=30.4)
+a in [30.94808,31.47663] centre 31.212356: found amplitude 31.212108  u(oo)=2.1e-04  Z(oo)-1=1.3e-06  constraints 1e-13  max K=26.7938 at s=3.747 (certificate K<=30.2)
+a in [31.47663,32.00403] centre 31.740331: found amplitude 31.740069  u(oo)=2.2e-04  Z(oo)-1=1.6e-06  constraints 1e-13  max K=26.7950 at s=3.754 (certificate K<=30.4)
+a in [32.00403,32.53024] centre 32.267136: found amplitude 32.266859  u(oo)=2.4e-04  Z(oo)-1=1.8e-06  constraints 1e-13  max K=26.7918 at s=3.756 (certificate K<=30.3)
+a in [32.53024,33.05534] centre 32.792793: found amplitude 32.792501  u(oo)=2.5e-04  Z(oo)-1=2.1e-06  constraints 1e-13  max K=26.7935 at s=3.799 (certificate K<=30.1)
+a in [33.05534,33.57929] centre 33.317319: found amplitude 33.317010  u(oo)=2.7e-04  Z(oo)-1=2.4e-06  constraints 1e-13  max K=26.7945 at s=3.796 (certificate K<=30.3)
+a in [33.57929,34.00002] centre 33.789655: found amplitude 33.789328  u(oo)=2.8e-04  Z(oo)-1=2.8e-06  constraints 1e-13  max K=26.7904 at s=3.799 (certificate K<=30.0)
+a in [33.89999,34.29999] centre 34.099994: found amplitude 34.099655  u(oo)=2.9e-04  Z(oo)-1=3.0e-06  constraints 1e-13  max K=26.7940 at s=3.837 (certificate K<=29.7)
+a in [34.29999,34.81999] centre 34.559993: found amplitude 34.559635  u(oo)=3.1e-04  Z(oo)-1=3.5e-06  constraints 1e-13  max K=26.7944 at s=3.849 (certificate K<=30.1)
+a in [34.81999,35.34087] centre 35.080433: found amplitude 35.080051  u(oo)=3.3e-04  Z(oo)-1=4.0e-06  constraints 1e-13  max K=26.7952 at s=3.851 (certificate K<=30.3)
+a in [35.34087,35.86010] centre 35.600484: found amplitude 35.600076  u(oo)=3.6e-04  Z(oo)-1=4.6e-06  constraints 1e-13  max K=26.7901 at s=3.890 (certificate K<=30.1)
+a in [35.86010,36.37872] centre 36.119410: found amplitude 36.118973  u(oo)=3.8e-04  Z(oo)-1=5.3e-06  constraints 1e-13  max K=26.7946 at s=3.893 (certificate K<=30.0)
+a in [36.37872,36.89616] centre 36.637443: found amplitude 36.636974  u(oo)=4.1e-04  Z(oo)-1=6.0e-06  constraints 1e-13  max K=26.7955 at s=3.896 (certificate K<=30.1)
+a in [36.89616,37.41270] centre 37.154431: found amplitude 37.153928  u(oo)=4.4e-04  Z(oo)-1=6.8e-06  constraints 1e-13  max K=26.7934 at s=3.899 (certificate K<=30.1)
+a in [37.41270,37.92814] centre 37.670420: found amplitude 37.669875  u(oo)=4.8e-04  Z(oo)-1=7.9e-06  constraints 1e-13  max K=26.7910 at s=3.908 (certificate K<=29.8)
+a in [37.92814,38.44238] centre 38.185260: found amplitude 38.184672  u(oo)=5.2e-04  Z(oo)-1=8.9e-06  constraints 1e-13  max K=26.7956 at s=3.943 (certificate K<=30.0)
+a in [38.44238,38.95586] centre 38.699122: found amplitude 38.698487  u(oo)=5.6e-04  Z(oo)-1=1.0e-05  constraints 1e-13  max K=26.7956 at s=3.950 (certificate K<=30.1)
+a in [38.95586,39.46770] centre 39.211781: found amplitude 39.211094  u(oo)=6.1e-04  Z(oo)-1=1.1e-05  constraints 1e-13  max K=26.7933 at s=3.953 (certificate K<=29.9)
+a in [39.46770,39.97885] centre 39.723277: found amplitude 39.722532  u(oo)=6.6e-04  Z(oo)-1=1.3e-05  constraints 1e-13  max K=26.7913 at s=3.997 (certificate K<=29.9)
+a in [39.89999,40.29999] centre 40.099994: found amplitude 40.099203  u(oo)=7.1e-04  Z(oo)-1=1.4e-05  constraints 1e-13  max K=26.7938 at s=4.001 (certificate K<=29.6)
+a in [39.97885,40.00002] centre 39.989434: found amplitude 39.988658  u(oo)=6.9e-04  Z(oo)-1=1.4e-05  constraints 1e-13  max K=26.7932 at s=4.000 (certificate K<=28.6)
+a in [40.29999,40.80001] centre 40.550000: found amplitude 40.549149  u(oo)=7.6e-04  Z(oo)-1=1.5e-05  constraints 1e-13  max K=26.7958 at s=4.000 (certificate K<=30.0)
+a in [40.80001,41.30871] centre 41.054356: found amplitude 41.053424  u(oo)=8.4e-04  Z(oo)-1=1.8e-05  constraints 1e-13  max K=26.7958 at s=4.013 (certificate K<=29.9)
+a in [41.30871,41.81481] centre 41.561759: found amplitude 41.560744  u(oo)=9.1e-04  Z(oo)-1=2.0e-05  constraints 1e-13  max K=26.7931 at s=4.010 (certificate K<=29.7)
+a in [41.81481,42.31920] centre 42.067006: found amplitude 42.065900  u(oo)=1.0e-03  Z(oo)-1=2.2e-05  constraints 1e-13  max K=26.7916 at s=4.054 (certificate K<=29.8)
+a in [42.31920,42.82112] centre 42.570158: found amplitude 42.568953  u(oo)=1.1e-03  Z(oo)-1=2.4e-05  constraints 1e-13  max K=26.7945 at s=4.058 (certificate K<=29.9)
+a in [42.82112,43.31758] centre 43.069349: found amplitude 43.068036  u(oo)=1.2e-03  Z(oo)-1=2.7e-05  constraints 1e-13  max K=26.7958 at s=4.058 (certificate K<=29.9)
+a in [43.31758,43.80443] centre 43.561005: found amplitude 43.559574  u(oo)=1.3e-03  Z(oo)-1=3.0e-05  constraints 1e-13  max K=26.7955 at s=4.066 (certificate K<=29.6)
+a in [43.80443,44.27303] centre 44.038729: found amplitude 44.037172  u(oo)=1.4e-03  Z(oo)-1=3.3e-05  constraints 1e-13  max K=26.7917 at s=4.065 (certificate K<=29.6)
+a in [44.27303,44.70709] centre 44.490059: found amplitude 44.488357  u(oo)=1.6e-03  Z(oo)-1=3.7e-05  constraints 1e-13  max K=26.7904 at s=4.073 (certificate K<=29.6)
+a in [44.70709,45.08838] centre 44.897736: found amplitude 44.895906  u(oo)=1.7e-03  Z(oo)-1=4.0e-05  constraints 1e-13  max K=26.7930 at s=4.116 (certificate K<=29.5)
+a in [45.08838,45.27909] centre 45.183739: found amplitude 45.181815  u(oo)=1.8e-03  Z(oo)-1=4.2e-05  constraints 1e-13  max K=26.7944 at s=4.118 (certificate K<=29.1)
+(12 s)
+
+$ python3 cap_destroy.py
+original: (True, {'dev': 0.0009852635679468854, 'rel': 8.574706491536952e-16, 'defect': 8.924795431150637e-17, 'steps': 13, 'K': 45.64278009407068, 'u_c': 0.09146120520378616})
+last step missing                        rejected: assertion
+one step missing                         rejected: assertion
+one step doubled                         rejected: assertion
+grid point moved                         rejected: tube left at step 2
+coefficient changed by 1e-9              rejected: {'dev': 211100.65498245298, 'rel': 4.1693636187927426e-07, 'defect': 3.8400632801182434e-0
+axis coefficient changed by 1e-9         rejected: {'dev': 50741.51211633165, 'rel': 3.0989268247548575e-08, 'defect': 8.924795431150637e-17,
+u -> -u                                  rejected: u_c > 0 (W is not zero), Y_c > 0
+u_c=0                                    rejected: IndexError('list index out of range')
+xi-derivative removed                    rejected: {'dev': 3.9923447964068517, 'rel': 1.9679697938656018e-11, 'defect': 3.345307128992528e-11
+component missing                        rejected: assertion
+other charge (1.6001)                    rejected: axis: M norm 2.26
+other amplitude (+1e-6)                  rejected: {'dev': 13308954.017222561, 'rel': 8.574706491536952e-16, 'defect': 8.924795431150637e-17,
+interval 1.5 times wider                 rejected: {'dev': 6909865689.684083, 'rel': 8.574706491536952e-16, 'defect': 8.924795431150637e-17, 
+(61 s)
+
+$ python3 cap_test.py finite q=8/5 a=2 ah=.05 n=2
+verify: (True, {'dev': 1.3831681351353329e-06, 'rel': 3.2274724518616865e-19, 'defect': 6.32874290640124e-23, 'steps': 17, 'K': 58.25121690624853, 'u_c': 1.0843437067998667})
+sample 0 (corner): largest |true-polynomial|/bound so far, per component: 6.0e-02 2.5e-02 6.5e-02 6.8e-02 6.4e-02 3.2e-02 3.1e-02 5.8e-02 6.1e-03 1.1e-02 | violations 0 of 160
+sample 1 (interior): largest |true-polynomial|/bound so far, per component: 6.2e-02 7.6e-02 6.5e-02 6.8e-02 6.4e-02 8.1e-02 7.7e-02 6.2e-02 7.1e-03 1.4e-02 | violations 0 of 320
+(27 s)
+
+$ python3 cap_test.py large q=3/2 cell=70,73 n=2 x1=.96 xM=36 r=1e-10
+verify: (True, {'dev': 0.7738560506535715, 'rel': 2.365144406179005e-11, 'defect': 9.749956165063175e-17, 'steps': 43, 'ew': 2.00563526484727e-15, 'pert': 4.22282970355313e-18, 'K': 76.32727428252171, 'Kcore': 30.420992923952753})
+sample 0 (corner): largest |true-polynomial|/bound so far, per component: 4.0e-03 7.7e-03 2.3e-03 7.7e-03 2.4e-03 5.0e-01 5.3e-01 3.1e-01 6.9e-04 5.4e-03 | violations 0 of 290
+sample 1 (interior): largest |true-polynomial|/bound so far, per component: 4.0e-03 7.7e-03 2.3e-03 7.7e-03 2.4e-03 5.0e-01 5.3e-01 3.1e-01 6.9e-04 5.4e-03 | violations 0 of 580
+(58 s)
+
+$ python3 scale_invariant_identities.py
+Part 1. Einstein equations (frame components) minus combinations of the constraints:
+  tt, rr, phiphi: 0 0 0   ss - 2 C1: 0   rs - y C2 + 2 h C3: 0   others: [0, 0, 0, 0, 0]
+  vector equations; [a=1: s-component]+C3: 0   others: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  constraint propagation: C3'+K C3 = 0   C2'+K C2 = 0   C1'+2K C1-Y C2 (with C3=0) = 0
+Part 2. identities (derivatives with the first-order system; S=al be ep, S'/S=K):
+  A1: 0   A2a (S f.e)': 0   A2b (S h H)': 0   A3 (difference of A1, A2): 0
+  A4 (S lam)'=S Y(1-2N): 0   k3-k2-lam-2hH-C2: 0
+  A5 N': 0   A5' N'-[k1(1-2N)-(k3-lam)]: 0   A5'' N'-[k1(1-2N)-k2-2hH]-(-C2): 0
+  A6 (k2+k3)'-k1(k2+k3) - rhs + 2 C1: 0
+  A7 (S(hH+v e2))'/S - Q: 0   A8 (be p)'/be - [e1(1-2p^2)-q n v-2 p v e2-2 p h H] + p C2: 0   (be ep e1)': 0
+  limit system: G(1+h^2)-[(h^2)'/2+th h^2] with k2=th-G, G=hH: 0
+  Riemann tensor, frame: tr,tr: 0  ts,ts: 0  tphi,tphi: 0  rs,rs: 0  rphi,rphi: 0  sphi,sphi: 0  tr,ts: 0  others: {}
+Part 3. fluid: Einstein tt, rr, phiphi: 0 0 0  ss-2C1: 0  rs-y C2: 0  others: [0, 0, 0, 0, 0]
+  Maxwell: [0, 0, 0, 0]  C2'+K C2: 0  C1'+2K C1-Y C2: 0
+  A1: 0  A3: 0  A4: 0  A5 N'-[k1(1-2N)-(k3-lam)]: 0  A6: 0  A8 (be p)'/be: 0  (be ep e)': 0
+Part 4. scalar field: Einstein tt, rr, phiphi: 0 0 0  ss-2C1: 0  rs-y C2: 0
+  Maxwell: [0, 0, 0, 0]  scalar: 0
+  A1: 0  A3: 0  A4: 0  A5 N'-[k1(1-2N)-(k3-lam)]: 0  A6: 0  A7 (S f w)'/S: 0  A8 (be p)'/be: 0
+  A9 (S(k1+f f'))'/S-[3-Y+N Y+e^2+q^2 N f^2+f'^2]: 0  A10 (N exp(-f^2))' exp(f^2)-[k1-k2-2(k1+f f')N]: 0  A11 (al^2(N-1/2))'/al^2+k2: 0  (be ep e)': 0  k3-equation, difference of the k1- and k2-equation: 0 0
+(5 s)
+
+$ python3 scale_invariant_onset.py
+q=3 Delta=3: onset a = ['0.659636031']   (DeTurck code 0.6596360)
+q=4 Delta=4: onset a = ['0.672739933']   (DeTurck code 0.6727399)
+q=5 Delta=5: onset a = ['0.676589876']   (DeTurck code 0.6765899)
+q=5.5 Delta=5.5: onset a = ['0.677235730']   (DeTurck code 0.6772357)
+q=6.2 Delta=5.5: onset a = ['0.655143303']   (DeTurck code 0.6551433)
+q=5.7 Delta=5.5: onset a = ['0.673886216']   (DeTurck code 0.6738862)
+(9 s)
+
+$ python3 scale_invariant_horizon.py
+Einstein equations modulo the constraints (all must be 0): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Maxwell equation ((beta eps e)'=0): 0   constraints preserved: 0 0
+(S lambda)'-S Y(1-2N): 0   (beta p)'-beta e(1-2p^2): 0   k2'-k2 lambda-2pe k3: 0
+R_abcd^2-4T: 0
+T in the new variables: 0
+4(a1+a2+a3+X+z)^2-T(w=X): all coefficients >= 0: True   coefficients of a1^2, X^2, z^2, Xz: [2, 0, 0, 0]
+linearised about the throat: k2': d3*kappa0   k3': -2*sqrt(2)*Y0*dp + d2*kappa0   p': -sqrt(2)*d2/2 - 2*dp*kappa0   (throat: kappa0^2=6-Y0; residual of the constraint: 0 )
+(5.29) is a first integral of (5.30): dC/ds = 0
+(l^2-1)(l+2)-2 Y0/kappa0^2 at l=1/u, u=kappa0^2/6, minus (1-u)(1+3u)/u^3: 0
+
+    Y0      beta0          a     a/beta0      eps0   max R_abcd^2   max chi   max E^2  constraint  k_i at the boundary   k2 rises, chi falls
+  5.99990   0.4083    0.289056  0.708034   0.002016    143.9999   0.707107   3.00000    2e-13    1.00000000 1.00000000 1.00000000  True
+  5.99000   0.4086    0.296890  0.726624   0.019407    143.9999   0.707107   3.00000    1e-13    1.00000000 1.00000000 1.00000000  True
+  5.90000   0.4117    0.326640  0.793406   0.059149    144.0000   0.707107   3.00000    1e-13    1.00000000 1.00000000 1.00000000  True
+  5.50000   0.4264    0.402105  0.943019   0.131398    144.0000   0.707107   3.00000    1e-13    1.00000000 1.00000000 1.00000000  True
+  5.00000   0.4472    0.476980  1.066560   0.191203    144.0000   0.707107   3.00000    1e-13    1.00000000 1.00000000 1.00000000  True
+  4.00000   0.5000    0.625085  1.250170   0.296686    144.0000   0.707107   3.00000    9e-14    1.00000000 1.00000000 1.00000000  True
+  3.67999   0.5213    0.677487  1.299645   0.331845    144.0000   0.707107   3.00000    1e-13    1.00000000 1.00000000 1.00000000  True
+  3.00000   0.5774    0.805710  1.395531   0.415175    144.0000   0.707107   3.00000    1e-13    1.00000000 1.00000000 1.00000000  True
+  2.00000   0.7071    1.074883  1.520114   0.582939    144.0000   0.707107   3.00000    1e-13    1.00000000 1.00000000 1.00000000  True
+  1.00000   1.0000    1.631034  1.631034   0.916764    144.0000   0.707107   3.00000    2e-13    1.00000000 1.00000000 1.00000000  True
+  0.50000   1.4142    2.379575  1.682614   1.356737    144.0000   0.707107   3.00000    4e-13    1.00000000 1.00000000 1.00000000  True
+  0.20000   2.2361    3.829302  1.712516   2.200203    144.0000   0.707107   3.00000    8e-13    1.00000000 1.00000000 1.00000000  True
+  0.10000   3.1623    5.446461  1.722322   3.137028    144.0000   0.707107   3.00000    1e-12    1.00000000 1.00000000 1.00000000  True
+  0.05000   4.4721    7.724255  1.727196   4.454320    144.0000   0.707107   3.00000    1e-12    1.00000000 1.00000000 1.00000000  True
+  0.01000  10.0000   17.310814  1.731081   9.992047    144.0000   0.707107   3.00000    1e-12    1.00000000 1.00000000 1.00000000  True
+  0.00100  31.6228   54.769191  1.731954  31.620264    144.0000   0.707107   3.00000    1e-12    1.00000000 1.00000000 1.00000000  True
+  0.00010 100.0000  173.204111  1.732041  99.999209    144.0000   0.707107   3.00000    1e-12    1.00000000 1.00000000 1.00000000  True
+a = 0.677490746943573 (end of the horizonless branch) at Y0 = 3.6799723;  1/(2 sqrt 3) = 0.2886751, sqrt 3 = 1.7320508
+accuracy: a(Y0=2) for perturbation 1e-6, 1e-7, 1e-8: 1.07488320 1.07488320 1.07488320
+
+tidal force for an infalling observer at V=e^-150:
+    Y0     gamma=l kappa0^2/6   V^2 R/(kappa0 k3)   1-gamma    d ln R/d ln V   gamma-2   error of the normalisation
+  5.90       0.073444           0.926545       0.926556      -1.92656    -1.92656    6e-15
+  5.50       0.203352           0.796648       0.796648      -1.79665    -1.79665    6e-10
+  5.00       0.314947           0.685053       0.685053      -1.68505    -1.68505    4e-10
+  4.00       0.489168           0.510832       0.510832      -1.51083    -1.51083    3e-10
+  2.00       0.765266           0.234734       0.234734      -1.23473    -1.23473    3e-10
+  1.00       0.886072           0.113928       0.113928      -1.11393    -1.11393    1e-10
+  0.50       0.943773           0.056227       0.056227      -1.05623    -1.05623    3e-10
+  0.10       0.988863           0.011137       0.011137      -1.01114    -1.01114    4e-10
+(4 s)
+
+$ python3 horizon_bound.py
+    Y0      a(Y0): proved enclosure           length of the integration (steps)   k2, k3/k2 at the end
+   5.99   0.2968903 < a < 0.2968905      39.75 (636)   1.0000000 1.0000000
+    5.9   0.3266400 < a < 0.3266402      33.94 (543)   1.0000000 1.0000000
+    5.5   0.4021044 < a < 0.4021046      31.31 (501)   1.0000000 1.0000000
+      5   0.4769799 < a < 0.4769801      30.50 (488)   1.0000000 1.0000000
+      4   0.6250848 < a < 0.6250850      29.75 (476)   1.0000000 1.0000000
+   3.68   0.6774859 < a < 0.6774861      29.62 (474)   1.0000000 1.0000000
+      3   0.8057099 < a < 0.8057101      29.44 (471)   1.0000000 1.0000000
+      2   1.0748831 < a < 1.0748833      29.25 (468)   1.0000000 1.0000000
+      1   1.6310335 < a < 1.6310337      29.38 (470)   1.0000000 1.0000000
+    0.5   2.3795748 < a < 2.3795750      29.56 (473)   1.0000000 1.0000000
+    0.1   5.4464604 < a < 5.4464606      30.31 (485)   1.0000000 1.0000000
+   0.01   17.3108135 < a < 17.3108137      31.44 (503)   1.0000000 1.0000000
+(73 s)
+
+== stage 2: Theorem 8, 38 of the 551 certified intervals proved again from the stored centre data
+   (for each charge: first and last interval, largest |F-r xi|/r and largest curvature bound, first and last
+    large-amplitude interval, and three intervals drawn at random with seed 1697; indices as in cap_recheck.py)
+$ python3 cap_recheck.py q=3/2 n=6 only=0,13,25,96,125,162,163,164,176,177 out=../out/recheck_q1.5.json ../data/cap_q1.5_finite.json ../data/cap_q1.5_large.json
+PROVED   0  q=3/2 a in [0.677399, 0.677599]  Y_c=1.95663923 f_c=9.461450e-01 u_c=0.0277893  |F-r xi|/r<=1.2e-02  K<=56.6  defect 9e-15 error 8e-14 steps 13  9+8s  17s
+PROVED  13  q=3/2 a in [0.693919, 0.698867]  Y_c=2.02425378 f_c=9.365597e-01 u_c=0.1622433  |F-r xi|/r<=1.8e-03  K<=64.2  defect 4e-17 error 6e-16 steps 13  9+8s  17s
+PROVED  25  q=3/2 a in [0.948360, 1.007301]  Y_c=2.72042728 f_c=7.753177e-01 u_c=0.5541430  |F-r xi|/r<=5.2e-03  K<=132.4  defect 8e-19 error 6e-16 steps 14  11+9s  20s
+PROVED 176  q=3/2 delta=1/a in [70,73]/4096 (a>=56.110)  b0=0.75996360 U=0.47253772 ln c0=-26.7220  |F-r xi|/r<=7.7e-01  K<=76.4 (core 30.421)  contraction 2e-15 deviation 4e-18 steps 43  29+22s  51s
+PROVED 164  q=3/2 delta=1/a in [0,12]/4096 (a>=341.333)  b0=0.76009702 U=0.47236409 ln c0=-27.9729  |F-r xi|/r<=2.6e-02  K<=72.5 (core 30.411)  contraction 6e-18 deviation 4e-19 steps 54  37+30s  66s
+PROVED  96  q=3/2 a in [27.253915, 27.749781]  Y_c=1.73345066 f_c=1.367347e-17 u_c=13.0110043  |F-r xi|/r<=5.2e-02  K<=76.4  defect 5e-21 error 8e-13 steps 55  76+32s  108s
+PROVED 125  q=3/2 a in [40.299994, 40.731100]  Y_c=1.73206795 f_c=1.168538e-26 u_c=19.1520148  |F-r xi|/r<=2.5e-02  K<=72.5  defect 1e-21 error 8e-13 steps 62  82+35s  118s
+PROVED 177  q=3/2 delta=1/a in [73,75]/4096 (a>=54.613)  b0=0.75995416 U=0.47254995 ln c0=-25.9880  |F-r xi|/r<=3.4e-01  K<=73.6 (core 30.422)  contraction 1e-15 deviation 2e-17 steps 43  29+22s  50s
+PROVED 162  q=3/2 a in [54.694325, 54.905854]  Y_c=1.73152389 f_c=1.058393e-36 u_c=25.8959836  |F-r xi|/r<=2.2e-01  K<=70.3  defect 1e-19 error 1e-11 steps 68  91+34s  124s
+PROVED 163  q=3/2 a in [54.905854, 55.000015]  Y_c=1.73152023 f_c=8.257898e-37 u_c=25.9681537  |F-r xi|/r<=2.0e-01  K<=69.4  defect 2e-19 error 1e-11 steps 69  92+36s  127s
+DONE q=3/2: 10 of 10 intervals proved, 0.19 CPU hours, 145 s
+(145 s)
+
+$ python3 cap_recheck.py q=8/5 n=6 only=0,15,17,19,36,51,123,124,135 out=../out/recheck_q1.6.json ../data/cap_q1.6_finite.json ../data/cap_q1.6_large.json
+PROVED   0  q=8/5 a in [0.676987, 0.677987]  Y_c=1.74009096 f_c=8.859341e-01 u_c=0.0645965  |F-r xi|/r<=5.4e-03  K<=44.7  defect 1e-15 error 1e-14 steps 13  8+8s  16s
+PROVED  15  q=8/5 a in [0.806305, 0.839429]  Y_c=2.08555528 f_c=8.121445e-01 u_c=0.4132744  |F-r xi|/r<=3.2e-03  K<=80.3  defect 5e-18 error 6e-16 steps 13  9+8s  17s
+PROVED  17  q=8/5 a in [0.879730, 0.928406]  Y_c=2.23146026 f_c=7.672798e-01 u_c=0.4986310  |F-r xi|/r<=4.0e-03  K<=94.0  defect 2e-18 error 6e-16 steps 13  11+8s  19s
+PROVED  19  q=8/5 a in [0.986727, 1.056182]  Y_c=2.37073329 f_c=7.008262e-01 u_c=0.5929441  |F-r xi|/r<=4.9e-03  K<=100.6  defect 1e-18 error 7e-16 steps 14  11+9s  20s
+PROVED  36  q=8/5 a in [4.099991, 4.499990]  Y_c=1.69672355 f_c=2.033185e-02 u_c=2.1711422  |F-r xi|/r<=1.0e-01  K<=87.7  defect 2e-19 error 8e-14 steps 26  20+17s  37s
+PROVED  51  q=8/5 a in [11.019990, 11.690969]  Y_c=1.61972567 f_c=6.390352e-07 u_c=5.5595881  |F-r xi|/r<=8.0e-02  K<=76.2  defect 9e-20 error 4e-13 steps 33  42+21s  63s
+PROVED 135  q=8/5 delta=1/a in [83,86]/4096 (a>=47.628)  b0=0.78839393 U=0.48666554 ln c0=-23.4685  |F-r xi|/r<=3.7e-01  K<=57.1 (core 28.449)  contraction 3e-15 deviation 1e-15 steps 39  25+19s  45s
+PROVED 124  q=8/5 delta=1/a in [0,21]/4096 (a>=195.048)  b0=0.78855429 U=0.48647925 ln c0=-22.2057  |F-r xi|/r<=3.5e-01  K<=58.3 (core 28.440)  contraction 2e-14 deviation 2e-14 steps 48  31+24s  55s
+PROVED 123  q=8/5 a in [47.507212, 47.700012]  Y_c=1.60886645 f_c=8.327026e-33 u_c=23.1673643  |F-r xi|/r<=5.8e-03  K<=54.2  defect 5e-21 error 4e-13 steps 64  83+32s  115s
+DONE q=8/5: 9 of 9 intervals proved, 0.11 CPU hours, 131 s
+(131 s)
+
+$ python3 cap_recheck.py q=2 n=6 only=0,10,19,20,21,36,106,107,114,118 out=../out/recheck_q2.json ../data/cap_q2_finite.json ../data/cap_q2_large.json
+PROVED   0  q=2 a in [0.649994, 0.661994]  Y_c=1.40837770 f_c=6.900809e-01 u_c=0.2191977  |F-r xi|/r<=1.6e-03  K<=33.2  defect 5e-17 error 6e-16 steps 13  10+8s  17s
+PROVED  10  q=2 a in [1.053274, 1.157333]  Y_c=1.71332623 f_c=4.815035e-01 u_c=0.6641926  |F-r xi|/r<=4.0e-03  K<=51.0  defect 3e-18 error 9e-16 steps 14  11+10s  21s
+PROVED  20  q=2 a in [3.119969, 3.477535]  Y_c=1.42434575 f_c=3.452887e-02 u_c=1.7314915  |F-r xi|/r<=1.3e-02  K<=52.8  defect 5e-19 error 2e-14 steps 19  15+12s  27s
+PROVED  19  q=2 a in [2.791512, 3.119969]  Y_c=1.44776097 f_c=5.557020e-02 u_c=1.5657107  |F-r xi|/r<=1.5e-02  K<=53.4  defect 6e-19 error 1e-14 steps 19  15+12s  27s
+PROVED  21  q=2 a in [3.477535, 3.870323]  Y_c=1.40724456 f_c=2.006553e-02 u_c=1.9145481  |F-r xi|/r<=2.0e-02  K<=53.7  defect 7e-19 error 3e-14 steps 20  16+13s  29s
+PROVED  36  q=2 a in [11.019990, 11.695989]  Y_c=1.35901856 f_c=4.186989e-08 u_c=5.7593986  |F-r xi|/r<=1.2e-01  K<=44.6  defect 2e-18 error 1e-12 steps 32  24+21s  45s
+PROVED 118  q=2 delta=1/a in [83,86]/4096 (a>=47.628)  b0=0.85920922 U=0.50537710 ln c0=-30.7033  |F-r xi|/r<=3.3e-02  K<=35.6 (core 25.509)  contraction 6e-21 deviation 8e-22 steps 41  25+19s  44s
+PROVED 114  q=2 delta=1/a in [67,72]/4096 (a>=56.889)  b0=0.85923625 U=0.50534337 ln c0=-30.0930  |F-r xi|/r<=1.5e-01  K<=36.4 (core 25.509)  contraction 8e-21 deviation 3e-21 steps 49  27+21s  48s
+PROVED 107  q=2 delta=1/a in [0,21]/4096 (a>=195.048)  b0=0.85929185 U=0.50527373 ln c0=-28.9671  |F-r xi|/r<=1.8e-02  K<=35.9 (core 25.507)  contraction 8e-20 deviation 3e-20 steps 50  33+26s  60s
+PROVED 106  q=2 a in [47.378160, 47.700012]  Y_c=1.35458258 f_c=1.001761e-37 u_c=24.0253618  |F-r xi|/r<=7.8e-03  K<=34.7  defect 1e-18 error 1e-12 steps 65  83+32s  115s
+DONE q=2: 10 of 10 intervals proved, 0.12 CPU hours, 132 s
+(132 s)
+
+$ python3 cap_recheck.py q=12/5 n=6 only=0,16,26,43,68,103,104,110,117 out=../out/recheck_q2.4.json ../data/cap_q2.4_finite.json ../data/cap_q2.4_large.json
+PROVED   0  q=12/5 a in [0.599991, 0.619991]  Y_c=1.27314956 f_c=5.611485e-01 u_c=0.2527096  |F-r xi|/r<=3.2e-03  K<=30.1  defect 8e-17 error 1e-15 steps 13  9+8s  17s
+PROVED  16  q=12/5 a in [2.623473, 2.969568]  Y_c=1.28531635 f_c=3.496676e-02 u_c=1.4840151  |F-r xi|/r<=1.3e-02  K<=43.5  defect 2e-18 error 2e-14 steps 19  16+14s  29s
+PROVED  26  q=12/5 a in [7.283615, 7.896699]  Y_c=1.24105130 f_c=4.473036e-06 u_c=3.8987076  |F-r xi|/r<=3.3e-02  K<=38.5  defect 3e-18 error 3e-13 steps 29  21+17s  38s
+PROVED  43  q=12/5 a in [16.400000, 16.919999]  Y_c=1.23705494 f_c=2.904393e-14 u_c=8.5222061  |F-r xi|/r<=1.4e-02  K<=31.9  defect 9e-19 error 5e-13 steps 43  51+25s  76s
+PROVED 104  q=12/5 delta=1/a in [0,21]/4096 (a>=195.048)  b0=0.89947308 U=0.51096178 ln c0=-35.2487  |F-r xi|/r<=9.6e-03  K<=30.3 (core 24.669)  contraction 6e-25 deviation 1e-25 steps 53  35+30s  65s
+PROVED 117  q=12/5 delta=1/a in [89,92]/4096 (a>=44.522)  b0=0.89942193 U=0.51104040 ln c0=-37.8238  |F-r xi|/r<=2.2e-02  K<=30.0 (core 24.670)  contraction 3e-17 deviation 8e-28 steps 40  27+21s  48s
+PROVED 110  q=12/5 delta=1/a in [62,67]/4096 (a>=61.134)  b0=0.89944738 U=0.51100133 ln c0=-36.4458  |F-r xi|/r<=5.6e-02  K<=30.2 (core 24.669)  contraction 6e-26 deviation 1e-26 steps 51  31+27s  58s
+PROVED  68  q=12/5 a in [28.299994, 28.819993]  Y_c=1.23636930 f_c=2.366354e-25 u_c=14.5987092  |F-r xi|/r<=3.3e-02  K<=30.7  defect 9e-19 error 3e-12 steps 56  68+30s  98s
+PROVED 103  q=12/5 a in [45.088384, 45.279095]  Y_c=1.23615582 f_c=4.810943e-41 u_c=23.0907282  |F-r xi|/r<=8.8e-01  K<=29.1  defect 2e-15 error 1e-10 steps 65  81+32s  113s
+DONE q=12/5: 9 of 9 intervals proved, 0.15 CPU hours, 113 s
+(114 s)
+
+$ python3 cap_det.py n=6
+q=3/2   1/a in [0/4096, 12/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.951
+q=3/2   1/a in [12/4096, 22/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.914
+q=3/2   1/a in [22/4096, 31/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.888
+q=3/2   1/a in [31/4096, 39/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.872
+q=3/2   1/a in [39/4096, 43/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.924
+q=3/2   1/a in [43/4096, 46/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.938
+q=3/2   1/a in [46/4096, 51/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.887
+q=3/2   1/a in [51/4096, 54/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.925
+q=3/2   1/a in [54/4096, 58/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.893
+q=3/2   1/a in [58/4096, 62/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.884
+q=3/2   1/a in [62/4096, 66/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.893
+q=3/2   1/a in [66/4096, 70/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.902
+q=3/2   1/a in [70/4096, 73/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.921
+q=3/2   1/a in [73/4096, 75/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.949
+q=8/5   1/a in [0/4096, 21/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.937
+q=8/5   1/a in [21/4096, 32/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.939
+q=8/5   1/a in [32/4096, 42/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.925
+q=8/5   1/a in [42/4096, 50/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.927
+q=8/5   1/a in [50/4096, 56/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.937
+q=8/5   1/a in [56/4096, 62/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.929
+q=8/5   1/a in [62/4096, 67/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.935
+q=8/5   1/a in [67/4096, 72/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.929
+q=8/5   1/a in [72/4096, 76/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.938
+q=8/5   1/a in [76/4096, 80/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.934
+q=8/5   1/a in [80/4096, 83/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.948
+q=8/5   1/a in [83/4096, 86/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.945
+q=2     1/a in [0/4096, 21/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.919
+q=2     1/a in [21/4096, 32/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.921
+q=2     1/a in [32/4096, 42/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.903
+q=2     1/a in [42/4096, 50/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.904
+q=2     1/a in [50/4096, 56/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.917
+q=2     1/a in [56/4096, 62/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.906
+q=2     1/a in [62/4096, 67/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.913
+q=2     1/a in [67/4096, 72/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.905
+q=2     1/a in [72/4096, 76/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.917
+q=2     1/a in [76/4096, 80/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.911
+q=2     1/a in [80/4096, 83/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.929
+q=2     1/a in [83/4096, 86/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.925
+q=12/5  1/a in [0/4096, 21/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.903
+q=12/5  1/a in [21/4096, 32/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.905
+q=12/5  1/a in [32/4096, 42/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.883
+q=12/5  1/a in [42/4096, 50/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.884
+q=12/5  1/a in [50/4096, 56/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.898
+q=12/5  1/a in [56/4096, 62/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.885
+q=12/5  1/a in [62/4096, 67/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.893
+q=12/5  1/a in [67/4096, 72/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.883
+q=12/5  1/a in [72/4096, 76/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.897
+q=12/5  1/a in [76/4096, 80/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.889
+q=12/5  1/a in [80/4096, 83/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.911
+q=12/5  1/a in [83/4096, 86/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.906
+q=12/5  1/a in [86/4096, 89/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.900
+q=12/5  1/a in [89/4096, 92/4096]:  det T never 0,  min|det T|/|det T(p=0)| >= 0.895
+DONE: 52 intervals, 0 without proof, smallest ratio 0.872
+(256 s)
+
+== checks of the outputs (check.py)
+PASS derive: output equals expected/derive.txt (all residuals 0)
+PASS sys: output equals expected/sys.txt (all residuals 0)
+PASS identities: output equals expected/identities.txt (all residuals 0)
+PASS pointcharge: output equals expected/pointcharge.txt (all residuals 0)
+PASS si_identities: output equals expected/si_identities.txt (all residuals 0)
+PASS si_horizon, part 1 (identities and the inequality R_abcd^2 <= 144 of Theorem 10(ii)): equals expected/si_horizon.txt
+PASS Theorem 8(a), arXiv:1412.1830 (II.10)-(II.11): a_max = 0.677490746943573 at lambda = (sqrt33 - 3)/2
+PASS Theorem 8, q = 3/2: intervals cover all a >= 0.6774 (164 finite + 14 large-amplitude), K_q = 132.4 (large a: 79.7), largest |F-r xi|/r <= 0.223 (finite, limit 1) and 0.774 (large, limit 0.9)
+PASS Theorem 8, q = 8/5: intervals cover all a >= 0.677 (124 finite + 12 large-amplitude), K_q = 100.6 (large a: 59.2), largest |F-r xi|/r <= 0.104 (finite, limit 1) and 0.367 (large, limit 0.9)
+PASS Theorem 8, q = 2: intervals cover all a >= 0.65 (107 finite + 12 large-amplitude), K_q = 53.7 (large a: 36.4), largest |F-r xi|/r <= 0.118 (finite, limit 1) and 0.152 (large, limit 0.9)
+PASS Theorem 8, q = 12/5: intervals cover all a >= 0.6 (104 finite + 14 large-amplitude), K_q = 43.5 (large a: 30.6), largest |F-r xi|/r <= 0.883 (finite, limit 1) and 0.056 (large, limit 0.9)
+PASS Theorem 8: 551 certified intervals in total
+PASS Theorem 8, q = 3/2: all 164 finite intervals: an ordinary integration from the centre data finds an amplitude inside the interval, |u(oo)| and |Z(oo)-1| < 2e-3 (largest |u(oo)| 1.2e-03), constraints < 1e-10, largest K below the certified bound
+PASS Theorem 8, q = 8/5: all 124 finite intervals: an ordinary integration from the centre data finds an amplitude inside the interval, |u(oo)| and |Z(oo)-1| < 2e-3 (largest |u(oo)| 5.5e-04), constraints < 1e-10, largest K below the certified bound
+PASS Theorem 8, q = 2: all 107 finite intervals: an ordinary integration from the centre data finds an amplitude inside the interval, |u(oo)| and |Z(oo)-1| < 2e-3 (largest |u(oo)| 1.0e-03), constraints < 1e-10, largest K below the certified bound
+PASS Theorem 8, q = 12/5: all 104 finite intervals: an ordinary integration from the centre data finds an amplitude inside the interval, |u(oo)| and |Z(oo)-1| < 2e-3 (largest |u(oo)| 1.8e-03), constraints < 1e-10, largest K below the certified bound
+PASS cap_tm.py: 200 random expressions, 0 violations, error/bound < 1
+PASS cap_destroy.py: the original candidate is accepted, all 13 manipulated inputs are rejected
+PASS cap_test.py (finite): 60-digit integrations of (5.11) lie inside the enclosures, 320 comparisons, 0 violations
+PASS cap_test.py (large): 60-digit integrations of (5.11) lie inside the enclosures, 580 comparisons, 0 violations
+PASS Theorem 9 check: 6 onset amplitudes of (5.17) agree with the DeTurck code to 1e-7: 0.6596360, 0.6727399, 0.6765899, 0.6772357, 0.6551433, 0.6738862
+PASS Corollary 7: q = Delta < sqrt2 m exactly for Delta > 5.2361 (vector), 5.1213 (fluid), 6.0000 (scalar)
+PASS Theorem 10(iii): 12 proved enclosures of a(Y0), each of width <= 1e-6, contain the values of the table of section 5‴ to 5e-7
+PASS Theorem 10(iii): a(5.99) < 0.29690, and a(3.68) < a_max = 0.677490746943573
+PASS Theorem 10, numerical family (17 values of Y0): max R_abcd^2 <= 144 (to the 4 printed decimals), max chi = 0.707107, max E^2 = 3, k_i -> 1 at the boundary, monotone; its a(Y0) agree with the proved enclosures to 1e-6
+PASS Theorem 10(v): along an infalling geodesic d ln R(T,phi,T,phi)/d ln V = gamma0 - 2 to 1e-4, 0 < gamma0 < 1, for 8 values of Y0
+PASS Theorem 8, q = 3/2: 10 of 10 intervals PROVED again; interval, centre data, dev and K as in the stored certificate (largest relative difference of dev, K: 2.5e-06)
+PASS Theorem 8, q = 8/5: 9 of 9 intervals PROVED again; interval, centre data, dev and K as in the stored certificate (largest relative difference of dev, K: 0.0e+00)
+PASS Theorem 8, q = 2: 10 of 10 intervals PROVED again; interval, centre data, dev and K as in the stored certificate (largest relative difference of dev, K: 0.0e+00)
+PASS Theorem 8, q = 12/5: 9 of 9 intervals PROVED again; interval, centre data, dev and K as in the stored certificate (largest relative difference of dev, K: 0.0e+00)
+PASS Lemma 8.2, separate check (cap_det.py): det T(p) != 0 on all 52 large-amplitude intervals, smallest ratio 0.872
+ALL 31 CHECKS PASSED
+
+ALL CHECKS PASSED (quick mode)

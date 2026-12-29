@@ -1,0 +1,4 @@
+Einstein residuals: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Maxwell residual: 0
+chi^2 = (lambda - 1)*(lambda + 3)*(xi - 1)**2*(xi + 1)**2/lambda**2 ; at axis: (lambda - 1)*(lambda + 3)/lambda**2
+a_max: lam*= 1.37228132326901  a= 0.677490746943573  d(a^2)/dlam= 0  chi_axis(lam*)= 0.929707898718  1/chi= 1.07560665170

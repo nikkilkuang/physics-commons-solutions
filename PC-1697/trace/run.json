@@ -1,0 +1,44 @@
+{
+  "problem": "PC-1697",
+  "problem_title": "Can charged fields of nonzero spin restore weak cosmic censorship in driven AdS gravity?",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-1697",
+  "run": "round-2 autonomous run on PC-1697 (charged fields of spin 1 and 1/2 and weak cosmic censorship in driven Einstein-Maxwell-AdS4)",
+  "model": "Claude Opus 5.6",
+  "harness": "Claude Code 2.1.358",
+  "effort": "max",
+  "mode": "autonomous, single agent with its own subagents of the same model, no human input during the run, in a container",
+  "budget_h": 48,
+  "start_utc": "2026-12-26T20:55:06Z",
+  "end_utc": "2026-12-28T20:51:38Z",
+  "end_note": "the agent ended its work with a final message at 20:51:29Z, a few minutes before the deadline",
+  "wall_clock_h": 47.9,
+  "resumes": 1,
+  "resume_note": "the session was resumed at 02:29:26Z on 2026-12-28 (seq 4648), after it was cut off at about 02:28Z by an infrastructure error (an API call failed)",
+  "api_cost_usd": 404,
+  "api_cost_note": "Claude Code's own total for the run",
+  "subagents": {
+    "started": 8,
+    "role": "fresh-context referees of the same model, briefed by the run (seven for proofs, one for the descriptions of cited sources); not independent of it",
+    "events_in_trace": false
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "fca813148a3c243d2c173ca7c50a6c8fcb3a29d160d72070a9d61bd0b7eee564",
+    "bytes_gz": 2657268,
+    "sha256_uncompressed": "8f7b3c452b6b9effb5e5c520914638d3aa3cc97195a702efb3b1e023f2f04522",
+    "bytes_uncompressed": 8765173,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": false,
+    "events": 9092,
+    "t_first_utc": "2026-12-26T20:55:08Z",
+    "t_last_utc": "2026-12-28T20:51:29Z",
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

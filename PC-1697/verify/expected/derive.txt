@@ -1,0 +1,9 @@
+Einstein equations with the first-order system inserted (should be combinations of H, M, G):
+(1, 2) ['rs: M/r']
+(2, 2) ['ss: 2H']
+Yang-Mills:
+(1, 2) ratio to G: -1
+constraint propagation:
+H' = [coef of H, M, G] [-2*(k1 + k2 + k3), Y, 0]
+M' = [coef of H, M, G] [0, -k1 - k2 - k3, -2*w]
+G' = [coef of H, M, G] [0, 0, -k1 - k2 - k3]

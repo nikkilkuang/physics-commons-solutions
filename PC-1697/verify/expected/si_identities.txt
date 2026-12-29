@@ -1,0 +1,19 @@
+Part 1. Einstein equations (frame components) minus combinations of the constraints:
+  tt, rr, phiphi: 0 0 0   ss - 2 C1: 0   rs - y C2 + 2 h C3: 0   others: [0, 0, 0, 0, 0]
+  vector equations; [a=1: s-component]+C3: 0   others: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  constraint propagation: C3'+K C3 = 0   C2'+K C2 = 0   C1'+2K C1-Y C2 (with C3=0) = 0
+Part 2. identities (derivatives with the first-order system; S=al be ep, S'/S=K):
+  A1: 0   A2a (S f.e)': 0   A2b (S h H)': 0   A3 (difference of A1, A2): 0
+  A4 (S lam)'=S Y(1-2N): 0   k3-k2-lam-2hH-C2: 0
+  A5 N': 0   A5' N'-[k1(1-2N)-(k3-lam)]: 0   A5'' N'-[k1(1-2N)-k2-2hH]-(-C2): 0
+  A6 (k2+k3)'-k1(k2+k3) - rhs + 2 C1: 0
+  A7 (S(hH+v e2))'/S - Q: 0   A8 (be p)'/be - [e1(1-2p^2)-q n v-2 p v e2-2 p h H] + p C2: 0   (be ep e1)': 0
+  limit system: G(1+h^2)-[(h^2)'/2+th h^2] with k2=th-G, G=hH: 0
+  Riemann tensor, frame: tr,tr: 0  ts,ts: 0  tphi,tphi: 0  rs,rs: 0  rphi,rphi: 0  sphi,sphi: 0  tr,ts: 0  others: {}
+Part 3. fluid: Einstein tt, rr, phiphi: 0 0 0  ss-2C1: 0  rs-y C2: 0  others: [0, 0, 0, 0, 0]
+  Maxwell: [0, 0, 0, 0]  C2'+K C2: 0  C1'+2K C1-Y C2: 0
+  A1: 0  A3: 0  A4: 0  A5 N'-[k1(1-2N)-(k3-lam)]: 0  A6: 0  A8 (be p)'/be: 0  (be ep e)': 0
+Part 4. scalar field: Einstein tt, rr, phiphi: 0 0 0  ss-2C1: 0  rs-y C2: 0
+  Maxwell: [0, 0, 0, 0]  scalar: 0
+  A1: 0  A3: 0  A4: 0  A5 N'-[k1(1-2N)-(k3-lam)]: 0  A6: 0  A7 (S f w)'/S: 0  A8 (be p)'/be: 0
+  A9 (S(k1+f f'))'/S-[3-Y+N Y+e^2+q^2 N f^2+f'^2]: 0  A10 (N exp(-f^2))' exp(f^2)-[k1-k2-2(k1+f f')N]: 0  A11 (al^2(N-1/2))'/al^2+k2: 0  (be ep e)': 0  k3-equation, difference of the k1- and k2-equation: 0 0

@@ -1,0 +1,5 @@
+region A: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+region C: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+scaled system: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Kretschmann: 0 0 0
+core: 0 0

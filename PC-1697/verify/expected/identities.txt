@@ -1,0 +1,13 @@
+G, M vanish: 0 0
+k2' = z^2... : 0
+k3 (2k2+mu) =: 0
+C' = 2 z^-3 k2 Sig2: 0
+k2'+k2k3 = 3-z^2-2k2^2-mu k2+E1-E2-B: 0
+(ln E)' = (2B-mu k3)/k2, E=eps z/k2: 0
+k2k3-k2^2-k2' = 2B-mu k3: 0
+rho', I': 0 0
+A' = 2A(rho-k1): 0
+J': 0
+|R|' <= : R.R'-part 0
+w equation: 0
+Kretschmann: 0
