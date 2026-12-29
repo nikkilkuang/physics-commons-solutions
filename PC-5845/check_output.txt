@@ -1,0 +1,235 @@
+== environment
+Python 3.12.16 | numpy 2.2.6 | sympy 1.14.0 | mpmath 1.3.0
+== running 9 scripts, 6 at a time
+== all scripts finished in 112 s
+
+==== verify_reduction: python3 -I code/verify_reduction.py   [exit 0, 14 s]
+Ricci tensor computed (3 s)
+Einstein and Maxwell tensors computed (9 s)
+4D equations solved for the highest derivatives (10 s)
+
+(R) modulo the 4D Einstein-Maxwell equations (must all be 0):
+   R1         -> 0
+   R2 curl    -> 0
+   R2 div     -> 0
+   R3 chi     -> 0
+   R3 psi     -> 0
+   R3 closed  -> 0
+   R4 rho     -> 0
+   R4 z       -> 0
+
+negative control (opposite orientation; must be non-zero):
+   R2 curl    -> non-zero
+   R3 chi     -> non-zero
+
+remaining 4D equations modulo the six used for the elimination (must be 0):
+   E_phiphi   -> 0
+   E_rr+E_zz  -> 0
+   d_z(al_rho) - d_rho(al_z) -> 0
+
+W = g(K,eta)^2 - g(K,K)g(eta,eta) - rho^2 = 0
+Lemma 1 residual: 0
+
+total time 14 s
+ALL REDUCTION CHECKS PASSED
+
+==== verify_identity: python3 -I code/verify_identity.py   [exit 0, 5 s]
+(a) integrability d_z(alpha_rho) - d_rho(alpha_z) modulo field eqs = 0
+(b) Laplace_{rho,z} alpha - (-A + 3T + E) modulo field eqs       = 0
+(c) min over 20000 random jets of normalised (|grad alpha|/rho - (A - T - E)) = 2.452975027262218e-05 (must be >= 0 up to rounding)
+ALL IDENTITY CHECKS PASSED
+
+==== verify_barrier: python3 -I code/verify_barrier.py   [exit 0, 2 s]
+(1) M[rho^k] - k(k-2) rho^(k-2) = 0
+(2) Lap h - eps(2g+4rho-2A rho^2) = 0
+    |grad h|^2 - eps^2 rho^2((2g+rho)^2+(2A rho z)^2) = 0
+(3) min over D of M[h]/(eps*rho) = 2.654873  (must be > 0)
+    min over D of M[h]/(eps*rho) - (3-2A rho-2A|z|) = -1.332e-15  (must be >= 0 up to rounding)
+    analytic lower bound on D: 3 - 2*delta - 2*sqrt((delta+c0)/A) = 2.167893
+(4) scaling invariance residuals: [0.e-171, 0.e-173, 0.e-170]
+ALL BARRIER CHECKS PASSED
+
+==== verify_gnc: python3 -I code/verify_gnc.py   [exit 0, 15 s]
+PART 1: inverse-metric components g^rr - r*Gt, g^{r theta} + r beta^theta, g^{theta theta} - mu^{theta theta}, g^vv, g^{v theta}, g^{vr}-1: [0, 0, 0, 0, 0, 0]
+        exact decomposition residual: 0
+        20 random regular data sets near a pole (r in [1e-9,2e-2], theta in [1e-6,0.15]):
+        max |Rem|/X = 0.9139   (bounded => Rem = O(X))
+        min (e^{-2alpha} - 1)/X = 7.7346   (bounded below => e^{-2alpha} >= 1 - C X => limsup alpha <= 0 at the pole)
+        max |e^{-2alpha} - X*Gt/(4r) - 1|/X = 0.7339   (bounded: the non-negative term X*Gt/(4r) is the only large one)
+PART 2: W - r^2 F hpp = 0
+        orbit-space inverse metric: q^rr - r^2 F/psi^2, q^{r theta}, q^{theta theta} - hpp/det h: [0, 0, 0]
+        exact formula residual: 0
+        e^{-2 alpha}|_{r=0} with extreme-KN near-horizon data = (a0**2 + m0**2)**2/(a0**2*cos(theta)**2 + m0**2)**2
+        => e^{alpha}|_H = (m0^2 + a0^2 cos^2 theta)/(m0^2 + a0^2) <= 1, with equality exactly at the poles (or everywhere if a0=0)
+PART 3: ODE[alpha0] - closed form (extreme-KN near-horizon data, 0<theta<pi/2): 0
+        max |ODE - closed form| on a grid = 1.58e-30;  ODE[alpha0] >= 0 for a0^2 <= 3 m0^2 (tested up to a0 = 1.7 m0): OK
+        (for a0^2 > 3 m0^2 the closed form becomes negative near the pole: the inequality is not vacuous)
+        exact extreme KN: max |R^2 (Lap alpha + |grad alpha|/rho) - (alpha0'' + |alpha0'|/sin)| at R=1e-8: 9.54e-9
+ALL GNC CHECKS PASSED
+
+==== verify_kn: python3 -I code/verify_kn.py   [exit 0, 112 s]
+parameters m=1 a=3/5 q=1/2  (m^2-a^2-q^2=39/100)
+   K1 geometric alpha                 max rel. residual = 3.6504e-39
+   K1 W = Delta sin^2                 max rel. residual = 1.8178e-39
+   K2 alpha_rho quadrature            max rel. residual = 5.7176e-38
+   K2 alpha_z quadrature              max rel. residual = 3.129e-37
+   K3 Lap alpha = -A+3T+E             max rel. residual = 2.642e-37
+   K5 Lap3 U = 2T+E                   max rel. residual = 1.284e-37
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 1.2979e-37
+   K5 chi equation                    max rel. residual = 2.0076e-38
+   K5 psi equation                    max rel. residual = 1.6603e-37
+   K5 d(i_eta *F) = 0                 max rel. residual = 2.0752e-35
+parameters m=1 a=1/5 q=9/10  (m^2-a^2-q^2=3/20)
+   K1 geometric alpha                 max rel. residual = 6.3385e-39
+   K1 W = Delta sin^2                 max rel. residual = 3.2274e-39
+   K2 alpha_rho quadrature            max rel. residual = 1.7714e-37
+   K2 alpha_z quadrature              max rel. residual = 2.8351e-37
+   K3 Lap alpha = -A+3T+E             max rel. residual = 2.6672e-37
+   K5 Lap3 U = 2T+E                   max rel. residual = 6.0389e-37
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 1.4835e-36
+   K5 chi equation                    max rel. residual = 2.9442e-38
+   K5 psi equation                    max rel. residual = 2.2985e-35
+   K5 d(i_eta *F) = 0                 max rel. residual = 7.4406e-36
+parameters m=2 a=3/2 q=1/3  (m^2-a^2-q^2=59/36)
+   K1 geometric alpha                 max rel. residual = 7.8202e-39
+   K1 W = Delta sin^2                 max rel. residual = 3.939e-39
+   K2 alpha_rho quadrature            max rel. residual = 8.2648e-39
+   K2 alpha_z quadrature              max rel. residual = 8.1275e-39
+   K3 Lap alpha = -A+3T+E             max rel. residual = 3.6619e-38
+   K5 Lap3 U = 2T+E                   max rel. residual = 7.3471e-38
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 2.0354e-36
+   K5 chi equation                    max rel. residual = 3.333e-38
+   K5 psi equation                    max rel. residual = 4.4198e-38
+   K5 d(i_eta *F) = 0                 max rel. residual = 1.5603e-35
+parameters m=1 a=4/5 q=3/5  (m^2-a^2-q^2=0)
+   K1 geometric alpha                 max rel. residual = 2.9468e-35
+   K1 W = Delta sin^2                 max rel. residual = 1.3583e-35
+   K2 alpha_rho quadrature            max rel. residual = 1.074e-32
+   K2 alpha_z quadrature              max rel. residual = 1.1852e-32
+   K3 Lap alpha = -A+3T+E             max rel. residual = 1.7932e-36
+   K5 Lap3 U = 2T+E                   max rel. residual = 1.7932e-36
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 8.9963e-30
+   K5 chi equation                    max rel. residual = 4.6309e-36
+   K5 psi equation                    max rel. residual = 2.1278e-32
+   K5 d(i_eta *F) = 0                 max rel. residual = 1.1955e-29
+parameters m=1 a=9/10 q=0  (m^2-a^2-q^2=19/100)
+   K1 geometric alpha                 max rel. residual = 5.8633e-38
+   K1 W = Delta sin^2                 max rel. residual = 2.9345e-38
+   K2 alpha_rho quadrature            max rel. residual = 7.1698e-38
+   K2 alpha_z quadrature              max rel. residual = 4.191e-38
+   K3 Lap alpha = -A+3T+E             max rel. residual = 7.5544e-37
+   K5 Lap3 U = 2T+E                   max rel. residual = 4.1803e-37
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 5.6421e-29
+   K5 chi equation                    max rel. residual = 0.0
+   K5 psi equation                    max rel. residual = 0.0
+   K5 d(i_eta *F) = 0                 max rel. residual = 0
+parameters m=1 a=0 q=4/5  (m^2-a^2-q^2=9/25)
+   K1 geometric alpha                 max rel. residual = 1.102e-41
+   K1 W = Delta sin^2                 max rel. residual = 0.0
+   K2 alpha_rho quadrature            max rel. residual = 2.8682e-38
+   K2 alpha_z quadrature              max rel. residual = 1.4935e-37
+   K3 Lap alpha = -A+3T+E             max rel. residual = 2.0048e-38
+   K5 Lap3 U = 2T+E                   max rel. residual = 1.518e-38
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 0.0
+   K5 chi equation                    max rel. residual = 0.0
+   K5 psi equation                    max rel. residual = 3.5265e-28
+   K5 d(i_eta *F) = 0                 max rel. residual = 0
+
+(K4) min over all samples of [Lap alpha + |grad alpha|/rho - 2T]/(A+T+E) = -2.1667481e-38  (must be >= 0)
+(K6) max over all samples of alpha = -1.147822e-6  (must be <= 0)
+(K6) pole asymptotics (non-extreme): e^{-2alpha} * x^2/(x^2+y^2), with rho=kappa*x*y, z-z_pole=kappa*(x^2-y^2)/2 (must -> 1):
+    R=0.001 : ['0.9999814173', '0.9997346011', '0.9993384288', '0.9991710023']
+    R=1.0e-5 : ['0.9999998141', '0.9999973461', '0.9999933885', '0.9999917175']
+    R=1.0e-7 : ['0.9999999981', '0.9999999735', '0.9999999339', '0.9999999172']
+(K6) alpha at theta=1e-2,1e-4,1e-6 (r=r_+ + 0.7): ['-1.9799e-5', '-1.98e-9', '-1.98e-13']  (must -> 0)
+(K6) extreme KN (m=1,a=4/5,q=3/5): e^{alpha} at r=m+1e-12 vs (m^2+a^2cos^2)/(m^2+a^2):
+    theta=0.05 : 0.999025202981  vs  0.999025202981
+    theta=0.60 : 0.875582000874  vs  0.875582000873
+    theta=1.30 : 0.637680243246  vs  0.637680243245
+    theta=2.00 : 0.677337830076  vs  0.677337830075
+    theta=3.00 : 0.992228348615  vs  0.992228348615
+ALL KERR-NEWMAN CHECKS PASSED
+
+==== verify_weyl: python3 -I code/verify_weyl.py   [exit 0, 29 s]
+closed form gamma satisfies the vacuum quadratures:      max rel residuals 1.2319e-44, 4.2825e-50
+same gamma satisfies the charged quadratures (c=3/5):     max rel residuals 1.2319e-44, 4.2825e-50
+charged solution: 3D-Laplace U = |grad Phi|^2/f (R1):     max rel residual  1.2902e-43
+(T4) Lap alpha + |grad alpha|/rho = 0 (equality case):    max rel residual  4.9278e-44
+(T1) max alpha over 400 random points = -1.2797685e-11 (must be <= 0)
+(T1) alpha on the middle rod: ['-0.336472236621', '-0.336472236621', '-0.336472236621', '-0.336472236621', '-0.336472236621'] ; formula b = -0.336472236621
+     alpha on the outer axis: ['-1.3927e-27', '-3.4785e-25', '-3.2156e-25', '-1.2482e-27']
+(T3) critical point of f on the middle rod: z0 = -0.224972160322, f'(z0) = 0.0
+     rho=0.01 : (alpha(rho,z0)-b)/rho^2 = 1.6354751e-5
+     rho=0.001 : (alpha(rho,z0)-b)/rho^2 = 1.635794e-7
+     rho=0.0001 : (alpha(rho,z0)-b)/rho^2 = 1.6357971e-9
+     outer axis z=3.0 : alpha/rho^2 = -0.05836805556  vs  -f'(z)^2/2 = -0.05836805556
+     outer axis z=-5.0 : alpha/rho^2 = -0.01043731025  vs  -f'(z)^2/2 = -0.01043731025
+(T2) Lemma 4 around (0,4): min_K0 V = 7.10313e-6 ; min over D of (V - h)/(eps rho^2) = 0.0309454 (must be >= 0)
+ALL WEYL CHECKS PASSED
+
+==== verify_maxwell_invariance: python3 -I code/verify_maxwell_invariance.py   [exit 0, 10 s]
+(M1) T_00 - tr(H)/2 = 0 ; T_ij + Re H_ij - delta_ij T_00 = {0} ; T_0i - (1/2) eps_ijk Im H_jk = {0}
+     H reconstructed from T minus H: {0}
+(M2) ** F + F = {0}
+     bold F(rotated) - e^{+i theta} bold F = {0} ;   bold F(rotated) - e^{-i theta} bold F = [-2*B1*sin(theta) + 2*I*E1*sin(theta), -2*B2*sin(theta) + 2*I*E2*sin(theta), -2*B3*sin(theta) + 2*I*E3*sin(theta)]
+     (with these conventions the duality rotation by theta multiplies bold F by e^{+i theta})
+     T(rotated F) - T(F) = {0}
+(M3) det(A^T A) = (B1**2 + B2**2 + B3**2 + E1**2 + E2**2 + E3**2)**2*(B1**4 + 2*B1**2*B2**2 + 2*B1**2*B3**2 + 2*B1**2*E1**2 - 2*B1**2*E2**2 - 2*B1**2*E3**2 + 8*B1*B2*E1*E2 + 8*B1*B3*E1*E3 + B2**4 + 2*B2**2*B3**2 - 2*B2**2*E1**2 + 2*B2**2*E2**2 - 2*B2**2*E3**2 + 8*B2*B3*E2*E3 + B3**4 - 2*B3**2*E1**2 - 2*B3**2*E2**2 + 2*B3**2*E3**2 + E1**4 + 2*E1**2*E2**2 + 2*E1**2*E3**2 + E2**4 + 2*E2**2*E3**2 + E3**4)
+     det(A^T A) - (E^2 + B^2)^2 (I1^2 + 4 I2^2) = 0   (I1 = B^2 - E^2, I2 = E.B; F is null iff I1 = I2 = 0)
+     null F = l^p: rank = 3 ; kernel = [[-1, 1, 0, 0]]  (l_flat = [-1, 1, 0, 0])
+(M4) F(u,v), *F(u,v) for u, v orthogonal to the null direction: {0}
+ALL MAXWELL-INVARIANCE CHECKS PASSED
+
+==== verify_mp: python3 -I code/verify_mp.py   [exit 0, 4 s]
+sig = +1:  4D Einstein-Maxwell equations hold identically: True
+   (chi_rho, chi_z) = cos(gam) rho (H_z, -H_rho);  (Psi_rho, Psi_z) = (+1) sin(gam) rho (H_z, -H_rho)
+   S = 0, calU = calE, chi_rho psi_z - chi_z psi_rho = 0:  True
+sig = -1:  4D Einstein-Maxwell equations hold identically: True
+   (chi_rho, chi_z) = cos(gam) rho (H_z, -H_rho);  (Psi_rho, Psi_z) = (-1) sin(gam) rho (H_z, -H_rho)
+   S = 0, calU = calE, chi_rho psi_z - chi_z psi_rho = 0:  True
+two-centre H = 1 + m1/r1 + m2/r2: Lap3 H = 0, H_rho = -rho (m1/r1^3 + m2/r2^3) < 0,
+   C = m1 (z-z1)/r1 + m2 (z-z2)/r2 satisfies dC = rho (H_z drho - H_rho dz):  True
+ALL MP CHECKS PASSED
+
+==== verify_appendix_d: python3 -I code/verify_appendix_d.py   [exit 0, 15 s]
+(D1) arbitrary metric invariant under K = d/dt and eta = d/dphi (no orthogonal integrability)
+  i_eta om - (gKe ef - X Kf), all components                                 0  (exact)
+  i_eta d om + d(gKe ef - X Kf), all components                              0  (exact)
+  i_eta d om - (-d gKe^ef - gKe d ef + dX^Kf + X dKf), all components        0  (exact)
+  dW(eta) and dX(eta)                                                        0  (exact)
+  d om(u, v, eta) - (i_eta d om)(u, v) for arbitrary u, v                    0  (exact)
+  constrained u, v at 20 random rational points: d om(u,v,eta) - (dX(u) +    
+     X dKf(u,v) - gKe d ef(u,v))  and  (dW^om)(u,v,eta) - X dW(u)            0  (exact)
+     non-vacuity: the two left-hand sides are non-zero at 20 and 20 of the 20 points; 
+     control: with the term gKe d ef(u,v) dropped the first difference is non-zero 
+     at 18 points, the 18 points at which that term is non-zero              as it should be
+(D2) orthogonally integrable metric
+  om + W dt^dphi, all components                                             0  (exact)
+  dW^om - W d om, all components                                             0  (exact)
+  control: the same with g_t1 != 0 (not orthogonally integrable)             nonzero, as it should be
+(D3) the differential equation for W/X
+  (W/X)' - (A - (gKe/X) B)(W/X)  given  X W' = W (X' + X A - gKe B)          0  (exact)
+(L8) the paragraph "Algebra" of the proof of Lemma 8
+  g(K,K) + V                                                                 0  (exact)
+  -g(K,eta)/V - (dt + theta)(eta)                                            0  (exact)
+  g(eta,eta) - (gamma(eta^,eta^) - V mu^2)                                   0  (exact)
+  W - V gamma(eta^,eta^)                                                     0  (exact)
+  X/W - (1/V - mu^2/gamma(eta^,eta^))                                        0  (exact)
+  d(i_eta beta) + i_eta d beta - L_eta beta,  beta = dt + theta              0  (exact)
+  d beta - d theta (the 2-form has no t-components)                          0  (exact)
+
+ALL CHECKS PASSED
+
+== comparison with the run's stored outputs (expected/)
+MATCH     verify_reduction  (identical apart from printed running times)
+MATCH     verify_identity  (identical)
+MATCH     verify_barrier  (identical)
+MATCH     verify_gnc  (identical)
+MATCH     verify_kn  (identical)
+MATCH     verify_weyl  (identical)
+MATCH     verify_maxwell_invariance  (identical)
+MATCH     verify_mp  (identical)
+MATCH     verify_appendix_d  (identical)
+9 of 9 outputs agree with the run's stored outputs
+
+ALL SCRIPTS EXITED WITH 0 AND ALL OUTPUTS AGREE

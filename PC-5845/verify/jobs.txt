@@ -1,0 +1,11 @@
+# The run's checks behind the claimed results (name of the script in code/; each is run as: python3 -I code/<name>.py).
+# The comment after each name says what it checks (see the run's write-up, Part II of proof.md).
+verify_reduction           # (R1)-(R4) from the 4D Einstein-Maxwell equations for the metric (WP); W = rho^2; Lemma 1 (sympy, exact)
+verify_identity            # Lemma 2: the identity for Laplace(alpha) and the integrability of (R4) (exact); the inequality on random jets
+verify_barrier             # Lemma 4: the barrier algebra (3) and its sign on D; scaling of the operator P
+verify_gnc                 # identities (4) and (6) of Lemmas 6 and 7 (exact), the bound |Rem| <= CX on random data, the limit at r^ = 0
+verify_kn                  # formula (1), (R1)-(R4), (2), alpha <= 0, axis, pole and extreme-horizon limits on Kerr-Newman (40 digits)
+verify_weyl                # Lemma 4 tested on the Bach-Weyl two-black-hole solution with a strut and its charged version
+verify_maxwell_invariance  # Lemma 11, step (a): pointwise algebra of T_F and of duality rotations (sympy, exact)
+verify_mp                  # Appendix C, Step 6: the Majumdar-Papapetrou pair solves the 4D equations, with the stated potentials (exact)
+verify_appendix_d          # Appendix D, Step 2, and the "Algebra" paragraph of the proof of Lemma 8 (sympy, exact)

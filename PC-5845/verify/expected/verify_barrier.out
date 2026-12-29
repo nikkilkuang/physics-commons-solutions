@@ -1,0 +1,8 @@
+(1) M[rho^k] - k(k-2) rho^(k-2) = 0
+(2) Lap h - eps(2g+4rho-2A rho^2) = 0
+    |grad h|^2 - eps^2 rho^2((2g+rho)^2+(2A rho z)^2) = 0
+(3) min over D of M[h]/(eps*rho) = 2.654873  (must be > 0)
+    min over D of M[h]/(eps*rho) - (3-2A rho-2A|z|) = -1.332e-15  (must be >= 0 up to rounding)
+    analytic lower bound on D: 3 - 2*delta - 2*sqrt((delta+c0)/A) = 2.167893
+(4) scaling invariance residuals: [0.e-171, 0.e-173, 0.e-170]
+ALL BARRIER CHECKS PASSED

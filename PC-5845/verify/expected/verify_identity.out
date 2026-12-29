@@ -1,0 +1,4 @@
+(a) integrability d_z(alpha_rho) - d_rho(alpha_z) modulo field eqs = 0
+(b) Laplace_{rho,z} alpha - (-A + 3T + E) modulo field eqs       = 0
+(c) min over 20000 random jets of normalised (|grad alpha|/rho - (A - T - E)) = 2.452975027262218e-05 (must be >= 0 up to rounding)
+ALL IDENTITY CHECKS PASSED

@@ -1,0 +1,27 @@
+(D1) arbitrary metric invariant under K = d/dt and eta = d/dphi (no orthogonal integrability)
+  i_eta om - (gKe ef - X Kf), all components                                 0  (exact)
+  i_eta d om + d(gKe ef - X Kf), all components                              0  (exact)
+  i_eta d om - (-d gKe^ef - gKe d ef + dX^Kf + X dKf), all components        0  (exact)
+  dW(eta) and dX(eta)                                                        0  (exact)
+  d om(u, v, eta) - (i_eta d om)(u, v) for arbitrary u, v                    0  (exact)
+  constrained u, v at 20 random rational points: d om(u,v,eta) - (dX(u) +    
+     X dKf(u,v) - gKe d ef(u,v))  and  (dW^om)(u,v,eta) - X dW(u)            0  (exact)
+     non-vacuity: the two left-hand sides are non-zero at 20 and 20 of the 20 points; 
+     control: with the term gKe d ef(u,v) dropped the first difference is non-zero 
+     at 18 points, the 18 points at which that term is non-zero              as it should be
+(D2) orthogonally integrable metric
+  om + W dt^dphi, all components                                             0  (exact)
+  dW^om - W d om, all components                                             0  (exact)
+  control: the same with g_t1 != 0 (not orthogonally integrable)             nonzero, as it should be
+(D3) the differential equation for W/X
+  (W/X)' - (A - (gKe/X) B)(W/X)  given  X W' = W (X' + X A - gKe B)          0  (exact)
+(L8) the paragraph "Algebra" of the proof of Lemma 8
+  g(K,K) + V                                                                 0  (exact)
+  -g(K,eta)/V - (dt + theta)(eta)                                            0  (exact)
+  g(eta,eta) - (gamma(eta^,eta^) - V mu^2)                                   0  (exact)
+  W - V gamma(eta^,eta^)                                                     0  (exact)
+  X/W - (1/V - mu^2/gamma(eta^,eta^))                                        0  (exact)
+  d(i_eta beta) + i_eta d beta - L_eta beta,  beta = dt + theta              0  (exact)
+  d beta - d theta (the 2-form has no t-components)                          0  (exact)
+
+ALL CHECKS PASSED

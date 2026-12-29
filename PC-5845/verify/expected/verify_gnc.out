@@ -1,0 +1,16 @@
+PART 1: inverse-metric components g^rr - r*Gt, g^{r theta} + r beta^theta, g^{theta theta} - mu^{theta theta}, g^vv, g^{v theta}, g^{vr}-1: [0, 0, 0, 0, 0, 0]
+        exact decomposition residual: 0
+        20 random regular data sets near a pole (r in [1e-9,2e-2], theta in [1e-6,0.15]):
+        max |Rem|/X = 0.9139   (bounded => Rem = O(X))
+        min (e^{-2alpha} - 1)/X = 7.7346   (bounded below => e^{-2alpha} >= 1 - C X => limsup alpha <= 0 at the pole)
+        max |e^{-2alpha} - X*Gt/(4r) - 1|/X = 0.7339   (bounded: the non-negative term X*Gt/(4r) is the only large one)
+PART 2: W - r^2 F hpp = 0
+        orbit-space inverse metric: q^rr - r^2 F/psi^2, q^{r theta}, q^{theta theta} - hpp/det h: [0, 0, 0]
+        exact formula residual: 0
+        e^{-2 alpha}|_{r=0} with extreme-KN near-horizon data = (a0**2 + m0**2)**2/(a0**2*cos(theta)**2 + m0**2)**2
+        => e^{alpha}|_H = (m0^2 + a0^2 cos^2 theta)/(m0^2 + a0^2) <= 1, with equality exactly at the poles (or everywhere if a0=0)
+PART 3: ODE[alpha0] - closed form (extreme-KN near-horizon data, 0<theta<pi/2): 0
+        max |ODE - closed form| on a grid = 1.58e-30;  ODE[alpha0] >= 0 for a0^2 <= 3 m0^2 (tested up to a0 = 1.7 m0): OK
+        (for a0^2 > 3 m0^2 the closed form becomes negative near the pole: the inequality is not vacuous)
+        exact extreme KN: max |R^2 (Lap alpha + |grad alpha|/rho) - (alpha0'' + |alpha0'|/sin)| at R=1e-8: 9.54e-9
+ALL GNC CHECKS PASSED

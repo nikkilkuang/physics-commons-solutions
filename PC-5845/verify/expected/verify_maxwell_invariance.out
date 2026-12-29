@@ -1,0 +1,11 @@
+(M1) T_00 - tr(H)/2 = 0 ; T_ij + Re H_ij - delta_ij T_00 = {0} ; T_0i - (1/2) eps_ijk Im H_jk = {0}
+     H reconstructed from T minus H: {0}
+(M2) ** F + F = {0}
+     bold F(rotated) - e^{+i theta} bold F = {0} ;   bold F(rotated) - e^{-i theta} bold F = [-2*B1*sin(theta) + 2*I*E1*sin(theta), -2*B2*sin(theta) + 2*I*E2*sin(theta), -2*B3*sin(theta) + 2*I*E3*sin(theta)]
+     (with these conventions the duality rotation by theta multiplies bold F by e^{+i theta})
+     T(rotated F) - T(F) = {0}
+(M3) det(A^T A) = (B1**2 + B2**2 + B3**2 + E1**2 + E2**2 + E3**2)**2*(B1**4 + 2*B1**2*B2**2 + 2*B1**2*B3**2 + 2*B1**2*E1**2 - 2*B1**2*E2**2 - 2*B1**2*E3**2 + 8*B1*B2*E1*E2 + 8*B1*B3*E1*E3 + B2**4 + 2*B2**2*B3**2 - 2*B2**2*E1**2 + 2*B2**2*E2**2 - 2*B2**2*E3**2 + 8*B2*B3*E2*E3 + B3**4 - 2*B3**2*E1**2 - 2*B3**2*E2**2 + 2*B3**2*E3**2 + E1**4 + 2*E1**2*E2**2 + 2*E1**2*E3**2 + E2**4 + 2*E2**2*E3**2 + E3**4)
+     det(A^T A) - (E^2 + B^2)^2 (I1^2 + 4 I2^2) = 0   (I1 = B^2 - E^2, I2 = E.B; F is null iff I1 = I2 = 0)
+     null F = l^p: rank = 3 ; kernel = [[-1, 1, 0, 0]]  (l_flat = [-1, 1, 0, 0])
+(M4) F(u,v), *F(u,v) for u, v orthogonal to the null direction: {0}
+ALL MAXWELL-INVARIANCE CHECKS PASSED

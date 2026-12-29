@@ -1,0 +1,81 @@
+parameters m=1 a=3/5 q=1/2  (m^2-a^2-q^2=39/100)
+   K1 geometric alpha                 max rel. residual = 3.6504e-39
+   K1 W = Delta sin^2                 max rel. residual = 1.8178e-39
+   K2 alpha_rho quadrature            max rel. residual = 5.7176e-38
+   K2 alpha_z quadrature              max rel. residual = 3.129e-37
+   K3 Lap alpha = -A+3T+E             max rel. residual = 2.642e-37
+   K5 Lap3 U = 2T+E                   max rel. residual = 1.284e-37
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 1.2979e-37
+   K5 chi equation                    max rel. residual = 2.0076e-38
+   K5 psi equation                    max rel. residual = 1.6603e-37
+   K5 d(i_eta *F) = 0                 max rel. residual = 2.0752e-35
+parameters m=1 a=1/5 q=9/10  (m^2-a^2-q^2=3/20)
+   K1 geometric alpha                 max rel. residual = 6.3385e-39
+   K1 W = Delta sin^2                 max rel. residual = 3.2274e-39
+   K2 alpha_rho quadrature            max rel. residual = 1.7714e-37
+   K2 alpha_z quadrature              max rel. residual = 2.8351e-37
+   K3 Lap alpha = -A+3T+E             max rel. residual = 2.6672e-37
+   K5 Lap3 U = 2T+E                   max rel. residual = 6.0389e-37
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 1.4835e-36
+   K5 chi equation                    max rel. residual = 2.9442e-38
+   K5 psi equation                    max rel. residual = 2.2985e-35
+   K5 d(i_eta *F) = 0                 max rel. residual = 7.4406e-36
+parameters m=2 a=3/2 q=1/3  (m^2-a^2-q^2=59/36)
+   K1 geometric alpha                 max rel. residual = 7.8202e-39
+   K1 W = Delta sin^2                 max rel. residual = 3.939e-39
+   K2 alpha_rho quadrature            max rel. residual = 8.2648e-39
+   K2 alpha_z quadrature              max rel. residual = 8.1275e-39
+   K3 Lap alpha = -A+3T+E             max rel. residual = 3.6619e-38
+   K5 Lap3 U = 2T+E                   max rel. residual = 7.3471e-38
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 2.0354e-36
+   K5 chi equation                    max rel. residual = 3.333e-38
+   K5 psi equation                    max rel. residual = 4.4198e-38
+   K5 d(i_eta *F) = 0                 max rel. residual = 1.5603e-35
+parameters m=1 a=4/5 q=3/5  (m^2-a^2-q^2=0)
+   K1 geometric alpha                 max rel. residual = 2.9468e-35
+   K1 W = Delta sin^2                 max rel. residual = 1.3583e-35
+   K2 alpha_rho quadrature            max rel. residual = 1.074e-32
+   K2 alpha_z quadrature              max rel. residual = 1.1852e-32
+   K3 Lap alpha = -A+3T+E             max rel. residual = 1.7932e-36
+   K5 Lap3 U = 2T+E                   max rel. residual = 1.7932e-36
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 8.9963e-30
+   K5 chi equation                    max rel. residual = 4.6309e-36
+   K5 psi equation                    max rel. residual = 2.1278e-32
+   K5 d(i_eta *F) = 0                 max rel. residual = 1.1955e-29
+parameters m=1 a=9/10 q=0  (m^2-a^2-q^2=19/100)
+   K1 geometric alpha                 max rel. residual = 5.8633e-38
+   K1 W = Delta sin^2                 max rel. residual = 2.9345e-38
+   K2 alpha_rho quadrature            max rel. residual = 7.1698e-38
+   K2 alpha_z quadrature              max rel. residual = 4.191e-38
+   K3 Lap alpha = -A+3T+E             max rel. residual = 7.5544e-37
+   K5 Lap3 U = 2T+E                   max rel. residual = 4.1803e-37
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 5.6421e-29
+   K5 chi equation                    max rel. residual = 0.0
+   K5 psi equation                    max rel. residual = 0.0
+   K5 d(i_eta *F) = 0                 max rel. residual = 0
+parameters m=1 a=0 q=4/5  (m^2-a^2-q^2=9/25)
+   K1 geometric alpha                 max rel. residual = 1.102e-41
+   K1 W = Delta sin^2                 max rel. residual = 0.0
+   K2 alpha_rho quadrature            max rel. residual = 2.8682e-38
+   K2 alpha_z quadrature              max rel. residual = 1.4935e-37
+   K3 Lap alpha = -A+3T+E             max rel. residual = 2.0048e-38
+   K5 Lap3 U = 2T+E                   max rel. residual = 1.518e-38
+   K5 dTheta = 2 dchi^dpsi            max rel. residual = 0.0
+   K5 chi equation                    max rel. residual = 0.0
+   K5 psi equation                    max rel. residual = 3.5265e-28
+   K5 d(i_eta *F) = 0                 max rel. residual = 0
+
+(K4) min over all samples of [Lap alpha + |grad alpha|/rho - 2T]/(A+T+E) = -2.1667481e-38  (must be >= 0)
+(K6) max over all samples of alpha = -1.147822e-6  (must be <= 0)
+(K6) pole asymptotics (non-extreme): e^{-2alpha} * x^2/(x^2+y^2), with rho=kappa*x*y, z-z_pole=kappa*(x^2-y^2)/2 (must -> 1):
+    R=0.001 : ['0.9999814173', '0.9997346011', '0.9993384288', '0.9991710023']
+    R=1.0e-5 : ['0.9999998141', '0.9999973461', '0.9999933885', '0.9999917175']
+    R=1.0e-7 : ['0.9999999981', '0.9999999735', '0.9999999339', '0.9999999172']
+(K6) alpha at theta=1e-2,1e-4,1e-6 (r=r_+ + 0.7): ['-1.9799e-5', '-1.98e-9', '-1.98e-13']  (must -> 0)
+(K6) extreme KN (m=1,a=4/5,q=3/5): e^{alpha} at r=m+1e-12 vs (m^2+a^2cos^2)/(m^2+a^2):
+    theta=0.05 : 0.999025202981  vs  0.999025202981
+    theta=0.60 : 0.875582000874  vs  0.875582000873
+    theta=1.30 : 0.637680243246  vs  0.637680243245
+    theta=2.00 : 0.677337830076  vs  0.677337830075
+    theta=3.00 : 0.992228348615  vs  0.992228348615
+ALL KERR-NEWMAN CHECKS PASSED

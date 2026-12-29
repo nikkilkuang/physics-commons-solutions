@@ -1,0 +1,28 @@
+Ricci tensor computed (4 s)
+Einstein and Maxwell tensors computed (11 s)
+4D equations solved for the highest derivatives (14 s)
+
+(R) modulo the 4D Einstein-Maxwell equations (must all be 0):
+   R1         -> 0
+   R2 curl    -> 0
+   R2 div     -> 0
+   R3 chi     -> 0
+   R3 psi     -> 0
+   R3 closed  -> 0
+   R4 rho     -> 0
+   R4 z       -> 0
+
+negative control (opposite orientation; must be non-zero):
+   R2 curl    -> non-zero
+   R3 chi     -> non-zero
+
+remaining 4D equations modulo the six used for the elimination (must be 0):
+   E_phiphi   -> 0
+   E_rr+E_zz  -> 0
+   d_z(al_rho) - d_rho(al_z) -> 0
+
+W = g(K,eta)^2 - g(K,K)g(eta,eta) - rho^2 = 0
+Lemma 1 residual: 0
+
+total time 19 s
+ALL REDUCTION CHECKS PASSED

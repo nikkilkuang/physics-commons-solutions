@@ -1,0 +1,9 @@
+sig = +1:  4D Einstein-Maxwell equations hold identically: True
+   (chi_rho, chi_z) = cos(gam) rho (H_z, -H_rho);  (Psi_rho, Psi_z) = (+1) sin(gam) rho (H_z, -H_rho)
+   S = 0, calU = calE, chi_rho psi_z - chi_z psi_rho = 0:  True
+sig = -1:  4D Einstein-Maxwell equations hold identically: True
+   (chi_rho, chi_z) = cos(gam) rho (H_z, -H_rho);  (Psi_rho, Psi_z) = (-1) sin(gam) rho (H_z, -H_rho)
+   S = 0, calU = calE, chi_rho psi_z - chi_z psi_rho = 0:  True
+two-centre H = 1 + m1/r1 + m2/r2: Lap3 H = 0, H_rho = -rho (m1/r1^3 + m2/r2^3) < 0,
+   C = m1 (z-z1)/r1 + m2 (z-z2)/r2 satisfies dC = rho (H_z drho - H_rho dz):  True
+ALL MP CHECKS PASSED

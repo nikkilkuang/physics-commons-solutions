@@ -1,0 +1,15 @@
+closed form gamma satisfies the vacuum quadratures:      max rel residuals 1.2319e-44, 4.2825e-50
+same gamma satisfies the charged quadratures (c=3/5):     max rel residuals 1.2319e-44, 4.2825e-50
+charged solution: 3D-Laplace U = |grad Phi|^2/f (R1):     max rel residual  1.2902e-43
+(T4) Lap alpha + |grad alpha|/rho = 0 (equality case):    max rel residual  4.9278e-44
+(T1) max alpha over 400 random points = -1.2797685e-11 (must be <= 0)
+(T1) alpha on the middle rod: ['-0.336472236621', '-0.336472236621', '-0.336472236621', '-0.336472236621', '-0.336472236621'] ; formula b = -0.336472236621
+     alpha on the outer axis: ['-1.3927e-27', '-3.4785e-25', '-3.2156e-25', '-1.2482e-27']
+(T3) critical point of f on the middle rod: z0 = -0.224972160322, f'(z0) = 0.0
+     rho=0.01 : (alpha(rho,z0)-b)/rho^2 = 1.6354751e-5
+     rho=0.001 : (alpha(rho,z0)-b)/rho^2 = 1.635794e-7
+     rho=0.0001 : (alpha(rho,z0)-b)/rho^2 = 1.6357971e-9
+     outer axis z=3.0 : alpha/rho^2 = -0.05836805556  vs  -f'(z)^2/2 = -0.05836805556
+     outer axis z=-5.0 : alpha/rho^2 = -0.01043731025  vs  -f'(z)^2/2 = -0.01043731025
+(T2) Lemma 4 around (0,4): min_K0 V = 7.10313e-6 ; min over D of (V - h)/(eps rho^2) = 0.0309454 (must be >= 0)
+ALL WEYL CHECKS PASSED

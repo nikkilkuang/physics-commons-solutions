@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-5845",
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-26T21:06:25Z",
+  "ended": "2026-12-28T20:54:36Z",
+  "events": 7944,
+  "events_with_time": 7944,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "main agent only: the events of the 42 subagents that the main agent started (Agent tool calls) are not included",
+    "tool outputs longer than 1000 characters cut to their first and last 500 characters: 2225 outputs, 10160493 characters removed",
+    "tool outputs that are mostly numbers (tables) cut to 400 characters: 127 outputs, 175599 characters removed",
+    "string fields of tool inputs longer than 2000 characters cut to their first and last 1000 characters: 515 inputs, 2904204 characters removed",
+    "15777 internal records of the Claude Code session file dropped before conversion (API request copies, call-started copies, routing, queue, cost and mode records, attachments other than queued notifications); selection by trace_filter.py"
+  ],
+  "removed": {
+    "home directory": 107
+  },
+  "sources": [
+    {
+      "file": "filtered.jsonl",
+      "sha256": "c414f0c35def898cb8906493fb6db8167cb91482a5a887d077cf07f45eafbcac",
+      "records": 10889
+    }
+  ]
+}
