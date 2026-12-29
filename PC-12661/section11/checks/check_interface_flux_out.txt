@@ -1,0 +1,21 @@
+T = 0.3, orders 24 x 15: the critical point lies on the interface for p1 = p1* = 3.2755563215
+   p1 = p1* -0.10: phi(x_1) - p1 = +0.051588 (in the core);  I1 = -20.896349, I2 = 33.466248, J = -1.630977, 2P = 4.140722;  I1 + I2 + J + 2P - 16 pi m = -1.3e-07
+   p1 = p1* +0.00: phi(x_1) - p1 = -0.000000 (ON THE INTERFACE);  I1 = -20.811096, I2 = 33.489457, J = -1.732985, 2P = 4.134269;  I1 + I2 + J + 2P - 16 pi m = -4.3e-08; from outside and from inside: distance 2e-06, difference of rho_bar 9e-13
+   p1 = p1* +0.10: phi(x_1) - p1 = -0.097468 (outside);  I1 = -20.718211, I2 = 33.518164, J = -1.849097, 2P = 4.128789;  I1 + I2 + J + 2P - 16 pi m = -9.9e-08
+T = 0.7, orders 24 x 15: the critical point lies on the interface for p1 = p1* = 3.6046269329
+   p1 = p1* -0.10: phi(x_1) - p1 = +0.024144 (in the core);  I1 = -17.362944, I2 = 35.927650, J = -6.012083, 2P = 2.527022;  I1 + I2 + J + 2P - 16 pi m = -2.1e-08
+   p1 = p1* +0.00: phi(x_1) - p1 = +0.000000 (ON THE INTERFACE);  I1 = -17.193302, I2 = 36.100162, J = -6.353189, 2P = 2.525974;  I1 + I2 + J + 2P - 16 pi m = -3.7e-08; from outside and from inside: distance 6e-07, difference of rho_bar 1e-13
+   p1 = p1* +0.10: phi(x_1) - p1 = -0.095357 (outside);  I1 = -17.021760, I2 = 36.301215, J = -6.725573, 2P = 2.525762;  I1 + I2 + J + 2P - 16 pi m = +3.4e-10
+T = 1.5, orders 24 x 15: the critical point lies on the interface for p1 = p1* = 4.2501260603
+   p1 = p1* -0.10: phi(x_1) - p1 = +0.011965 (in the core);  I1 = -15.548653, I2 = 43.831999, J = -14.166442, 2P = 0.963025;  I1 + I2 + J + 2P - 16 pi m = +2.8e-04
+   p1 = p1* +0.00: phi(x_1) - p1 = -0.000000 (ON THE INTERFACE);  I1 = -15.620447, I2 = 44.448726, J = -14.725915, 2P = 0.977613;  I1 + I2 + J + 2P - 16 pi m = +3.3e-04; from outside and from inside: distance 6e-05, difference of rho_bar 3e-10
+   p1 = p1* +0.10: phi(x_1) - p1 = -0.102882 (outside);  I1 = -15.723793, I2 = 45.120401, J = -15.308900, 2P = 0.992317;  I1 + I2 + J + 2P - 16 pi m = +3.8e-04
+T = 1.5, orders 36 x 22: the critical point lies on the interface for p1 = p1* = 4.2501201496
+   p1 = p1* -0.10: phi(x_1) - p1 = +0.011963 (in the core);  I1 = -15.548836, I2 = 43.831867, J = -14.166412, 2P = 0.963031;  I1 + I2 + J + 2P - 16 pi m = +5.0e-06
+   p1 = p1* +0.00: phi(x_1) - p1 = +0.000000 (ON THE INTERFACE);  I1 = -15.620684, I2 = 44.448603, J = -14.725884, 2P = 0.977615;  I1 + I2 + J + 2P - 16 pi m = +6.3e-06; from outside and from inside: distance 2e-07, difference of rho_bar 4e-15
+   p1 = p1* +0.10: phi(x_1) - p1 = -0.102879 (outside);  I1 = -15.724097, I2 = 45.120297, J = -15.308867, 2P = 0.992320;  I1 + I2 + J + 2P - 16 pi m = +8.1e-06
+ALL PASS (16 pi m = 15.079645; 105 s)
+
+real	1m51.918s
+user	2m35.776s
+sys	0m11.371s

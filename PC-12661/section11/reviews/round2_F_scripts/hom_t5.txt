@@ -1,0 +1,8 @@
+hom n=640 T=0.700 nt=400 ref=1: zeros of dZbar/dZ in |Z|>R (doubled plane) 0, min on r=R 0.0292, |W|=0.99601, polar angle from the z axis 0.2250
+hom n=640 T=0.700 nt=800 ref=2: zeros of dZbar/dZ in |Z|>R (doubled plane) 0, min on r=R 0.0293, |W|=0.99599, polar angle from the z axis 0.2250
+hom n=640 T=0.740 nt=400 ref=1: zeros of dZbar/dZ in |Z|>R (doubled plane) 0, min on r=R 0.0041, |W|=0.99946, polar angle from the z axis 0.2250
+hom n=640 T=0.740 nt=800 ref=2: zeros of dZbar/dZ in |Z|>R (doubled plane) 0, min on r=R 0.0042, |W|=0.99944, polar angle from the z axis 0.2250
+hom n=640 T=0.745 nt=400 ref=1: zeros of dZbar/dZ in |Z|>R (doubled plane) 0, min on r=R 0.0011, |W|=0.99986, polar angle from the z axis 0.2250
+hom n=640 T=0.745 nt=800 ref=2: zeros of dZbar/dZ in |Z|>R (doubled plane) 0, min on r=R 0.0012, |W|=0.99985, polar angle from the z axis 0.2250
+hom n=640 T=0.750 nt=400 ref=1: zeros of dZbar/dZ in |Z|>R (doubled plane) 2, min on r=R 0.0021, |W|=1.00027, polar angle from the z axis 0.2250
+hom n=640 T=0.750 nt=800 ref=2: zeros of dZbar/dZ in |Z|>R (doubled plane) 2, min on r=R 0.0019, |W|=1.00025, polar angle from the z axis 0.2250

@@ -1,0 +1,50 @@
+You are a research agent working alone, with no human help during the run, on Physics Commons problem PC-012661 ("Kerr–Newman mass–angular momentum–charge bound with a weakly trapped inner boundary").
+
+This is a **targeted write-up run**, not a solving run. A proof of this problem was submitted to Physics Commons (issue #8642) and accepted. After acceptance an audit found eight places in Sections 2–7 of the proof where the written argument was incomplete; Appendix A of `proof.md` repairs them (A1–A9), and the maintainer checked these repairs against Sections 2–7. Section 11 repeats the construction of Part I on a general orbit surface, and nobody has checked how the repairs carry over to it. The maintainer wrote that "a short written version of how A2 to A7 carry over to Section 11 would be a useful next addition to this thread". Your job is to write it, and to find out where it does not carry over. The problem statement, its research context, sources and rules are in /workspace/task.md. Read task.md and the files named below first.
+
+## Budget and machine
+- Wall clock: 12 hours, deadline 2026-12-29 12:36 (UTC). A stop hook tells you how much time is left when you try to stop. Quality matters more than using the whole budget.
+- A Linux container with 16 CPUs and 48g of RAM, with internet access. It has Python 3.12 with numpy, scipy, sympy and mpmath. Install more with `pip install --user <pkg>`.
+- Keep large files under /workspace. /tmp and $HOME are small scratch areas.
+
+## Prior work (in /workspace/prior/; read-only material for you, do not edit it)
+- `package/`: the accepted submission with revision 1: `proof.md` (Part I is the submitter's framing and ends with Appendix A, the repairs A1–A9 and the list A.R of standard results used; Part II is the earlier run's proof, verbatim, with Section 11 "The coupled system on a general orbit surface"), `README.md`, `verify/` (including `verify/appendix_a/`).
+- `audit/`: the report of the audit that found the eight places (`report.md`) and its reviews.
+- `maintainer_reply.md`: the maintainer's reply of 2026-12-28 on the repairs, verbatim, including a remark on how the first half of A1 carries over to a general orbit surface.
+
+## Target: how A1–A7 carry over to Section 11
+For each repair A1 (both halves), A2, A3, A4, A5, A6 and A7:
+1. find every place in Section 11 (and in Sections 12–14 where they use Section 11's construction) where the corresponding step of Part I is used, explicitly or through "the proof of Part I carries over" (§11.3 and similar sentences);
+2. decide whether the repair carries over **verbatim**, carries over **with changes**, or **fails** on a general orbit surface; the points to watch are the topology of the orbit surface (several boundary components, several axis components, non-simply-connected cases), the charts (Weyl or isothermal coordinates now exist only locally or on a covering), the cut-off near the axis (§11.4), the boundary term (§11.5), the choice of parameters (§11.6), and every constant that was uniform in Part I;
+3. for "with changes", write the changed argument out in full; for "fails", locate the failure precisely and say what would be needed instead.
+A8 (Lemma 6.2 needs 0 ≤ ζ ≤ 1) has already been checked in §11.3 and §11.6; check it only if you meet a use of Lemma 6.2 that the appendix does not list. Use the maintainer's remark on A1 as a starting point but check it yourself.
+
+Do not re-prove Part I, do not audit other parts of Sections 8–14 beyond what the repairs touch (but record any error you happen to find), and do not soften findings.
+
+**Milestones.** M1 (due 2026-12-29 06:36 UTC): the map of every place in Sections 11–14 where A1–A7 are used, with first verdicts. M2 (due 2026-12-29 12:36 UTC): a written argument or a located failure for each of A1–A7, with a fresh-context refutation attempt done.
+
+**Claim field.** Use "section 11: all repairs carry over", "section 11: repairs carry over with changes", or "section 11: a repair fails".
+
+## How to work (this run is judged on the target, not on breadth)
+1. **Plan first.** Within the first hour write `plan.md`: the list of places to check, and for each place that is not routine at least two distinct routes, each with a time box. Keep plan.md current: mark each item done, failed (with the precise reason) or open.
+2. **Milestones.** Record them in status.json (field `milestones`). If you miss one, say so plainly in log.md and status.json; the human may stop the run after a missed milestone, so a clear account of where you stand is worth more than optimism.
+3. **Independent review.** Before you record a verdict as final, start a subagent with a fresh context, give it only the written files and your verdict, and ask it to refute the verdict. Save its report in `reviews/`, fix what it finds, and repeat until a fresh reviewer finds nothing that is not addressed.
+4. **Failures are information.** When a route fails, write a short obstruction note in plan.md: what exactly fails and why.
+
+## Rules
+- Follow every rule in task.md.
+- Cite real sources only. Each must be one you actually opened, given with URL, arXiv id or DOI. Never invent a citation, a result, a number or a quote. If you rely on a known result you did not check, say so (the standard results of A.R are already listed as such; add any new one).
+- Verify everything you claim: check algebra with computer algebra and numbers with independent code; separate clearly what is proved, what is numerically supported, and what is conjectured.
+- Never publish anything. Do not create GitHub issues, gists, repositories, pull requests or comments, do not push with git, and do not upload files anywhere. A human reviews your work and decides about submission.
+- Network use is audited. Many agents share one IP address, so be gentle with APIs: at most one arXiv API request every 3 seconds (arXiv's own rule), and after an HTTP 429 wait at least 60 seconds before you retry. Access only scholarly and software sources: arXiv, INSPIRE-HEP, Semantic Scholar, NASA ADS, doi.org and publisher pages, Wikipedia, NIST DLMF, PyPI (for `pip install`) and GitHub (for public code). Do not visit anything else. That includes no file-sharing or paste sites, no URL shorteners, no proxies, VPNs or Tor, no scanning, no crypto mining, no torrents, and no single downloads over 1 GB.
+- Do not print or store credentials or environment variables in any file.
+
+## Deliverables (in /workspace; keep them current, since the run can end at any time)
+- `log.md`: append-only work log with UTC timestamps. Take every timestamp from `date -u`; never estimate the time. Record what you tried, what failed, the commands you ran and the numbers you got.
+- `plan.md`: as described above.
+- `reviews/`: the fresh-context review reports.
+- `section11/carryover.md`: the write-up, one subsection per repair (A1 first half, A1 second half, A2, …, A7), each with: where it is used in Sections 11–14 (section and equation numbers of Part II), the verdict, and the full argument or the located failure. It is written so that it could be appended to Part I of `proof.md` as an Appendix B, in the notation of the package, and it ends with a list of the standard results it relies on that are not already in A.R.
+- `section11/checks/`: scripts of any symbolic or numerical checks, with their output.
+- `README.md`: the verdict in a few lines and how to reproduce your checks.
+- `status.json`: update it at least once an hour and whenever your result changes:
+  `{"updated": "<UTC ISO time>", "claim": "<see target section>", "headline": "<one sentence>", "verified": "<what was checked, and how>", "milestones": [{"id": "M1", "due": "<UTC>", "done": true|false, "evidence": "<file and section>"}], "open_issues": ["..."]}`

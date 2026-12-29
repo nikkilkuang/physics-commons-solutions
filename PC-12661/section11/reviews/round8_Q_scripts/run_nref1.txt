@@ -1,0 +1,16 @@
+divergence form of (3.5), symbolic check at 3 points: largest difference 0e+00
+H0 = 0.17, seed 5, T = 2
+boundary vertices 194 not on a boundary curve: 2
+   vertex [2.5394 0.011 ] nearest curve Gamma_c distance 0.0162
+   vertex [2.3251 0.8998] nearest curve Gamma_c distance 0.0152
+min quality 0.1124533190596729 dropped 0
+nodes 3031 min area 0.001519411435547856
+gamma >= gamma_0: True  R = 21.104  kappa R^2 = 22.3
+nodes   3031:   1 steps, last increment 7e-10 | max S = 2.054 | max rho_bar/R on B_R = 0.9892 (B1a: <= pi) | f in [0.0e+00, 2.000] | N in [0.250, 3.528] (N1: [0.25, 9]) | at e: Y = 0.6390, N = 0.6390, w = 1.00 | E' = 434.57 | C_R in (B6.1) = 125.93   (14 s)
+   own code: N from (4.3) at 400 nodes, largest relative difference 4.4e-16
+   flux of rho_bar (relative to the gross flux): 40 discs median 1.5e-03, max 7.9e-03 | around e max 3.2e-03 | half discs at sigma (8) max 2.7e-02
+   balance of (3.5) (relative): discs median 1.1e-02, max 5.2e-02 | around e max 2.3e-02
+nodes  11930:  69 steps, last increment 8e-10 | max S = 1.991 | max rho_bar/R on B_R = 0.9894 (B1a: <= pi) | f in [0.0e+00, 2.000] | N in [0.250, 3.632] (N1: [0.25, 9]) | at e: Y = 0.6396, N = 0.6396, w = 1.00 | E' = 511.61 | C_R in (B6.1) = 126.00   (34 s)
+   own code: N from (4.3) at 400 nodes, largest relative difference 6.7e-16
+   flux of rho_bar (relative to the gross flux): 40 discs median 3.6e-04, max 6.2e-03 | around e max 1.3e-03 | half discs at sigma (8) max 9.4e-03
+   balance of (3.5) (relative): discs median 3.4e-03, max 3.2e-02 | around e max 1.1e-02

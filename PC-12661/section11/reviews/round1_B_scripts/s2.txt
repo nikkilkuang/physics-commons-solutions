@@ -1,0 +1,3 @@
+C^inf profile m=960 T=0.5 nper=12 nr=60 unknowns 1647503: critical points in r>R: -0.000, |Z|/R=0.9295, min|dZbar/dZ| on r=R 0.3963 (45s)
+C^inf profile m=960 T=1.0 nper=12 nr=60 unknowns 1647503: critical points in r>R: -0.000, |Z|/R=0.9753, min|dZbar/dZ| on r=R 0.1676 (51s)
+C^inf profile m=960 T=2.0 nper=12 nr=60 unknowns 1647503: critical points in r>R: 1.000, |Z|/R=1.0044, min|dZbar/dZ| on r=R 0.0341 (46s)

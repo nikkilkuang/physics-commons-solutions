@@ -1,0 +1,1 @@
+40 discs: largest excess of an interior value of zbar over its extrema on r=R: -8.30e-04 R;  smallest distance of a value zbar(sigma_i) from these extrema: 0.033 R;  largest |zbar|/R: 1.955

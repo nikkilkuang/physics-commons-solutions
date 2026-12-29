@@ -1,0 +1,13 @@
+PASS tan maps {|Re w| < pi/4} into the unit disc (40 random points)
+PASS |cos w|^2 - |sin w|^2 = cos(2 Re w)
+PASS so (1 - |tan w|^2) |cos w|^2 = cos(2 Re w) <= 1
+PASS |G'(W)| (1-|W|^2)/(4R) <= 1 for 200 random G; largest value 0.9544
+PASS 4/(t^2-1) = 1 at t = sqrt 5; 4/(t^2-1) = 2/pi at t = sqrt(1+2 pi) = 2.6987 < 2.7
+PASS arc/chord <= pi/2 for arcs up to half a circle
+PASS Lemma B.4: kernel integral at t = 1/2 is (2/pi) log 3, and 2 + 2 log 3 = 4.1972 < 4.2
+PASS (B2.3): int rho_bar d_r rho_bar r dtheta = (pi/2) [r^2 - sum n b_n^2 r^(-2n)] (six coefficients)
+PASS sum n x^n = x/(1-x)^2 and sum x^n/n = -log(1-x) (first 11 terms)
+PASS (R/r) (x/(1-x)^2)^(1/2) = R^2/(r^2-R^2) for x = R^2/r^2, and this is 1 at r = sqrt(2) R
+PASS constants: 2 + (log 4/3)^(1/2) = 2.5364 < 2.54 and 7/5 + (log 49/24)^(1/2) = 2.2448 < 2.25
+PASS 560 random cases: max rho_bar/R = 1.512 < 2.25, max |zbar^e|/R on r = 2R = 2.291 < 2.54, max |dZbar/dZ - 1| (r^2-R^2)/R^2 = 0.575 <= 1
+ALL PASS

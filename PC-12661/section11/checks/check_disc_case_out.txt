@@ -1,0 +1,5 @@
+seeds 0-95
+rough: 48 cases with 1-4 components of sigma; resolved: 48, unresolved: 0
+   resolved: (a) largest |zbar - zbar^e - const|/R on r=R: order 4 2.1e-02, order 6 1.7e-02;  (b) largest |zbar|/R on B_R 1.434 (bound 8);  (c) cases with a zero of dZbar/dZ in |Z| >= 1.05 R: 0, smallest |dZbar/dZ| on that circle 0.282
+q+df^2: 48 cases with 1-4 components of sigma; resolved: 48, unresolved: 0
+   resolved: (a) largest |zbar - zbar^e - const|/R on r=R: order 4 7.9e-03, order 6 1.8e-03;  (b) largest |zbar|/R on B_R 1.495 (bound 8);  (c) cases with a zero of dZbar/dZ in |Z| >= R: 0, smallest |dZbar/dZ| on that circle 0.039

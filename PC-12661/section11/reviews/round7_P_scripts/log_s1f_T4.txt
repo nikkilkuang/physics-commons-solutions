@@ -1,0 +1,12 @@
+nodes 4510 gamma 55.0 c 1.018181818181818 gamma>=gamma_0: True Ymax 1247.487381576036 lambda1 4.178053830347945 R 21.103632264961643
+sigma=0.25 it=32 df=5.2e-10 drho=1.2e-10  max S=0.7077  max rho on B_R/R=0.9892  E'=299.953
+sigma=0.50 it=59 df=6.8e-10 drho=3.4e-11  max S=1.3296  max rho on B_R/R=0.9890  E'=295.702
+sigma=0.60 it=1 df=4.2e-10 drho=2.1e-11  max S=1.3296  max rho on B_R/R=0.9890  E'=295.702
+sigma=0.70 it=1 df=3.4e-10 drho=1.2e-11  max S=1.3296  max rho on B_R/R=0.9890  E'=295.702
+sigma=0.80 it=42 df=7.4e-10 drho=4.9e-11  max S=1.3304  max rho on B_R/R=0.9890  E'=295.279
+sigma=0.90 it=74 df=8.3e-10 drho=2.8e-11  max S=1.5802  max rho on B_R/R=0.9890  E'=294.893
+sigma=1.00 it=189 df=9.0e-10 drho=7.9e-11  max S=3.9128  max rho on B_R/R=0.9890  E'=296.546
+f in [0.000e+00, 4.000000]  rho>=0: 0.0  N in [0.2500, 2.8494]
+at e: b=1.6000 Y=0.6253 N=0.6253 w=1.0000 f=1.5617
+max S=3.9128 at [ 0.40423619 -2.33740994]
+coupled nodes (w>0): 1552  time 33.978379011154175

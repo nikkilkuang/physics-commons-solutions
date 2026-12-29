@@ -1,0 +1,9 @@
+seeds 280-291, amplitude of f up to 10^1.5
+rough: 6 surfaces;  resolved: 6 (order 6: 4, order 8: 0, order 10: 2), unresolved: 0
+   resolved: excess > 1e-3 in 0 cases, largest (seed: value) 281: 0.0e+00, 283: 0.0e+00, 285: 0.0e+00, 287: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 291: -3.4e-04, 283: -9.0e-05, 287: -2.2e-06, 281: 0.0e+00
+      largest values: max/(pi R) 0.3392,  |zbar^e|/R 2.1006,  flux/R 2.3702,  (B2.2) 0.193;  critical points outside: none
+q+df^2: 6 surfaces;  resolved: 6 (order 6: 6, order 8: 0, order 10: 0), unresolved: 0
+   resolved: excess > 1e-3 in 0 cases, largest (seed: value) 280: 0.0e+00, 282: 0.0e+00, 284: 0.0e+00, 286: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 288: -5.3e-04, 290: -2.3e-04, 282: -1.5e-04, 286: -4.7e-08
+      largest values: max/(pi R) 0.3402,  |zbar^e|/R 2.2291,  flux/R 2.9534,  (B2.2) 0.433;  critical points outside: none

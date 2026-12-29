@@ -1,0 +1,4 @@
+n=160 T=1.0: |Upsilon_n|/R_0 on r=R in [1.1958, 1.2260], integral (B3.2) 1.067
+n=160 T=2.0: |Upsilon_n|/R_0 on r=R in [1.1268, 1.1434], integral (B3.2) 1.085
+n=160 T=4.0: |Upsilon_n|/R_0 on r=R in [1.0898, 1.0997], integral (B3.2) 1.514
+n=160 T=0.5: |Upsilon_n|/R_0 on r=R in [1.3180, 1.3729], integral (B3.2) 1.326

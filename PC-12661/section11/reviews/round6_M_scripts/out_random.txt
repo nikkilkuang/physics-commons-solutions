@@ -1,0 +1,61 @@
+check_random_surfaces_large_000.csv
+rough: 70 cases;  resolved: 57 (order 6: 38, order 8: 9, order 10: 10), unresolved: 13
+   resolved: excess > 1e-3 in 0 cases, largest (seed: value) 1: 0.0e+00, 3: 0.0e+00, 5: 0.0e+00, 7: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 93: -8.6e-04, 131: -4.7e-04, 25: -4.0e-04, 83: -3.5e-04
+      largest values: max/(pi R) 0.3755,  |zbar^e|/R 2.0840,  flux/R 2.4235,  (B2.2) 0.166;  critical points outside: none
+   unresolved: excess > 1e-3 in 0 cases, largest (seed: value) 19: 0.0e+00, 21: 0.0e+00, 27: 0.0e+00, 31: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 31: -2.8e-03, 123: -1.0e-03, 49: -6.3e-04, 21: -5.6e-04
+      largest values: max/(pi R) 0.3769,  |zbar^e|/R 2.0902,  flux/R 2.4411,  (B2.2) 0.181;  critical points outside: none
+      change on r = R in the last step (seed: value): 31: 1.3e-02, 27: 9.6e-03, 37: 8.8e-03, 107: 8.5e-03, 129: 7.6e-03, 75: 7.3e-03, 19: 7.0e-03, 21: 6.5e-03, 123: 5.8e-03, 91: 5.5e-03, 135: 5.4e-03, 51: 5.3e-03, 49: 5.0e-03
+q+df^2: 70 cases;  resolved: 65 (order 6: 53, order 8: 7, order 10: 5), unresolved: 5
+   resolved: excess > 1e-3 in 0 cases, largest (seed: value) 0: 0.0e+00, 2: 0.0e+00, 4: 0.0e+00, 6: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 44: -1.6e-03, 12: -9.3e-04, 64: -8.9e-04, 68: -7.1e-04
+      largest values: max/(pi R) 0.4812,  |zbar^e|/R 2.2368,  flux/R 3.0873,  (B2.2) 0.485;  critical points outside: none
+   unresolved: excess > 1e-3 in 0 cases, largest (seed: value) 62: 0.0e+00, 86: 0.0e+00, 112: 0.0e+00, 118: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 118: -1.4e-03, 62: -1.3e-03, 112: -1.0e-03, 86: -9.6e-04
+      largest values: max/(pi R) 0.4152,  |zbar^e|/R 2.2914,  flux/R 3.2421,  (B2.2) 0.575;  critical points outside: none
+      change on r = R in the last step (seed: value): 118: 1.9e-02, 134: 1.3e-02, 112: 1.2e-02, 86: 9.2e-03, 62: 7.3e-03
+check_random_surfaces_large_140.csv
+rough: 70 cases;  resolved: 64 (order 6: 47, order 8: 11, order 10: 6), unresolved: 6
+   resolved: excess > 1e-3 in 0 cases, largest (seed: value) 143: 9.2e-07, 141: 0.0e+00, 145: 0.0e+00, 147: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 203: -4.4e-04, 273: -3.2e-04, 143: -3.0e-04, 217: -2.7e-04
+      largest values: max/(pi R) 0.3663,  |zbar^e|/R 2.0975,  flux/R 2.4830,  (B2.2) 0.196;  critical points outside: none
+   unresolved: excess > 1e-3 in 0 cases, largest (seed: value) 157: 0.0e+00, 159: 0.0e+00, 179: 0.0e+00, 199: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 157: -6.5e-04, 207: -3.7e-04, 179: -3.4e-04, 201: -1.8e-04
+      largest values: max/(pi R) 0.3450,  |zbar^e|/R 2.1212,  flux/R 2.5032,  (B2.2) 0.231;  critical points outside: none
+      change on r = R in the last step (seed: value): 199: 1.2e-02, 159: 9.1e-03, 201: 8.5e-03, 207: 8.0e-03, 157: 7.2e-03, 179: 6.8e-03
+q+df^2: 70 cases;  resolved: 66 (order 6: 56, order 8: 7, order 10: 3), unresolved: 4
+   resolved: excess > 1e-3 in 0 cases, largest (seed: value) 140: 0.0e+00, 144: 0.0e+00, 146: 0.0e+00, 148: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 188: -2.5e-03, 144: -1.7e-03, 252: -1.6e-03, 224: -1.4e-03
+      largest values: max/(pi R) 0.4780,  |zbar^e|/R 2.1938,  flux/R 2.8571,  (B2.2) 0.420;  critical points outside: none
+   unresolved: excess > 1e-3 in 0 cases, largest (seed: value) 142: 0.0e+00, 170: 0.0e+00, 194: 0.0e+00, 248: 0.0e+00
+      min/max < -1 percent in 1 cases, smallest (seed: value) 170: -1.1e-02, 194: -1.7e-03, 248: -1.7e-03, 142: -1.3e-03
+      largest values: max/(pi R) 0.3423,  |zbar^e|/R 2.2493,  flux/R 2.9564,  (B2.2) 0.480;  critical points outside: none
+      change on r = R in the last step (seed: value): 170: 1.4e-02, 248: 6.5e-03, 142: 6.4e-03, 194: 5.0e-03
+check_random_surfaces_large_280.csv
+rough: 70 cases;  resolved: 59 (order 6: 43, order 8: 11, order 10: 5), unresolved: 11
+   resolved: excess > 1e-3 in 0 cases, largest (seed: value) 363: 3.6e-07, 281: 0.0e+00, 283: 0.0e+00, 285: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 337: -7.2e-04, 291: -3.6e-04, 283: -2.7e-04, 307: -2.4e-04
+      largest values: max/(pi R) 0.3765,  |zbar^e|/R 2.1067,  flux/R 2.3702,  (B2.2) 0.201;  critical points outside: none
+   unresolved: excess > 1e-3 in 0 cases, largest (seed: value) 303: 8.4e-07, 295: 0.0e+00, 327: 0.0e+00, 331: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 303: -4.4e-03, 415: -3.3e-03, 389: -1.4e-03, 295: -8.7e-04
+      largest values: max/(pi R) 0.3449,  |zbar^e|/R 2.0795,  flux/R 2.4486,  (B2.2) 0.156;  critical points outside: none
+      change on r = R in the last step (seed: value): 415: 2.1e-02, 407: 1.1e-02, 417: 8.9e-03, 351: 8.0e-03, 403: 7.8e-03, 331: 7.4e-03, 375: 6.7e-03, 303: 6.0e-03, 327: 5.8e-03, 389: 5.6e-03, 295: 5.2e-03
+q+df^2: 70 cases;  resolved: 65 (order 6: 54, order 8: 6, order 10: 5), unresolved: 5
+   resolved: excess > 1e-3 in 0 cases, largest (seed: value) 280: 0.0e+00, 282: 0.0e+00, 284: 0.0e+00, 286: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 410: -4.0e-03, 414: -2.3e-03, 346: -2.2e-03, 316: -2.0e-03
+      largest values: max/(pi R) 0.4307,  |zbar^e|/R 2.2488,  flux/R 2.9534,  (B2.2) 0.472;  critical points outside: none
+   unresolved: excess > 1e-3 in 0 cases, largest (seed: value) 304: 0.0e+00, 338: 0.0e+00, 376: 0.0e+00, 402: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 338: -6.9e-03, 402: -6.3e-03, 418: -2.4e-03, 304: -1.2e-03
+      largest values: max/(pi R) 0.4063,  |zbar^e|/R 2.2346,  flux/R 3.1884,  (B2.2) 0.434;  critical points outside: none
+      change on r = R in the last step (seed: value): 338: 3.4e-02, 402: 1.1e-02, 418: 6.8e-03, 304: 6.0e-03, 376: 5.8e-03
+check_random_surfaces_medium.csv
+q+df^2: 70 cases;  resolved: 70 (order 6: 70, order 8: 0, order 10: 0), unresolved: 0
+   resolved: excess > 1e-3 in 0 cases, largest (seed: value) 0: 0.0e+00, 2: 0.0e+00, 4: 0.0e+00, 6: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 62: -1.3e-03, 86: -4.0e-04, 134: -2.8e-04, 120: -2.7e-04
+      largest values: max/(pi R) 0.4003,  |zbar^e|/R 2.2036,  flux/R 2.7719,  (B2.2) 0.404;  critical points outside: none
+check_random_surfaces_small.csv
+q+df^2: 70 cases;  resolved: 70 (order 6: 70, order 8: 0, order 10: 0), unresolved: 0
+   resolved: excess > 1e-3 in 0 cases, largest (seed: value) 0: 0.0e+00, 2: 0.0e+00, 4: 0.0e+00, 6: 0.0e+00
+      min/max < -1 percent in 0 cases, smallest (seed: value) 118: -3.7e-05, 86: -3.5e-05, 32: -1.7e-05, 64: -1.7e-05
+      largest values: max/(pi R) 0.3703,  |zbar^e|/R 2.1402,  flux/R 2.5420,  (B2.2) 0.271;  critical points outside: none

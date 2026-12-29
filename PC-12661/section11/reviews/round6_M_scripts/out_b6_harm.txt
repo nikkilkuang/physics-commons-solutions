@@ -1,0 +1,14 @@
+f = 0: critical point at |Z(x_1)| = 1.19832, |Z(x_1)|/R_0 = 1.1865
+n=180 K=8 steps=800 R0=1.01 R=4.1410 blocks 181 x 16, largest mode 5760
+T=0.95    zeros of dZbar/dZ in r>R (doubled plane): 0;  zero at r/R=0.99671, angle 57.375 (residual 6e-17);  max rhobar on core/(pi R)=0.2814  asym 7e-16  (10 s)
+T=1       zeros of dZbar/dZ in r>R (doubled plane): 2;  zero at r/R=1.00074, angle 57.375 (residual 8e-16);  max rhobar on core/(pi R)=0.2825  asym 8e-16  (21 s)
+T=2       zeros of dZbar/dZ in r>R (doubled plane): 2;  zero at r/R=1.04011, angle 57.375 (residual 1e-15);  max rhobar on core/(pi R)=0.2936  asym 9e-16  (30 s)
+n=180 K=12 steps=800 R0=1.01 R=4.1410 blocks 181 x 24, largest mode 8640
+T=1       zeros of dZbar/dZ in r>R (doubled plane): 2;  zero at r/R=1.00084, angle 57.375 (residual 2e-16);  max rhobar on core/(pi R)=0.2825  asym 9e-16  (21 s)
+n=360 K=5 steps=900 R0=1.01 R=4.1410 blocks 361 x 10, largest mode 7200
+T=0.4     zeros of dZbar/dZ in r>R (doubled plane): 0;  zero at r/R=0.99325, angle 57.375 (residual 7e-16);  max rhobar on core/(pi R)=0.2804  asym 1e-15  (8 s)
+T=1       zeros of dZbar/dZ in r>R (doubled plane): 2;  zero at r/R=1.06225, angle 57.375 (residual 1e-15);  max rhobar on core/(pi R)=0.2999  asym 1e-15  (18 s)
+PASS n = 180: no critical point in r > R for T = 0.95, one for T = 1 and T = 2
+PASS n = 360: no critical point in r > R for T = 0.4, one for T = 1
+PASS n = 180, T = 1: same position with 12 instead of 8 pairs of harmonics to 2e-4
+ALL PASS

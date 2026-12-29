@@ -1,0 +1,3 @@
+seed 170 graded levels 5 factor 0.15 rows 220 p 4: max/(pi R) 0.32665 excess 3.8e-06; min nodes/max -2.45e-02 fine -2.45e-02 in element x in [-1.203973,-1.187629], theta 1.0636; elements below -1e-3: 12036;  293400 unknowns 15s 1.3 GB
+seed 170 graded levels 5 factor 0.15 rows 220 p 6: max/(pi R) 0.33798 excess 1.9e-07; min nodes/max -1.21e-02 fine -1.22e-02 in element x in [-0.664270,-0.662186], theta 1.4890; elements below -1e-3: 895; change on r=R 6.76e-02 461058 unknowns 43s 3.0 GB
+seed 170 graded levels 5 factor 0.15 rows 220 p 8: max/(pi R) 0.34202 excess 2.2e-06; min nodes/max -1.32e-02 fine -1.33e-02 in element x in [-0.662186,-0.648294], theta 1.4890; elements below -1e-3: 567; change on r=R 2.49e-02 628716 unknowns 102s 5.4 GB

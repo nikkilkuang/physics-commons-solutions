@@ -1,0 +1,22 @@
+PASS 1. Delta_h u = u/4 for u = (cosh(mu+a) - cos nu)^(-1/2) 
+PASS 1. Delta_h u = u/4 for u = (cosh(mu+a) + cos nu)^(-1/2) 
+PASS 1. R(P^4 h) = P^-5 (2P - 8 Delta_h P) for every P(mu,nu) 
+PASS 2. first end: psi - sqrt 2 = O(1/|X|) psi - sqrt 2 = 0.00578, 0.00289, 0.00144
+PASS 2. second end: spheres |X| = 20, 100 have H > 0 for the normal pointing to this end, so theta_+ = H < 0 for the normal into M min H |X| = 3.057, 3.794
+PASS 3. rho_bar_0 = 0 on nu = 0 and nu = pi, 2 mu0-periodic, even in mu, > 0 inside 
+PASS 3. critical point x_1 = mu0 + i nu_1 of order 1 nu_1 = 1.4715469, |h''| = 0.2021
+PASS 3. order 1 by the argument principle; F' != 0 at i pi (regular boundary point: one critical point on the small arc sigma), total 2*1+1 = 3 = N_Sigma + 2(1-chi) with chi = 0 
+PASS 4. x_1 lies in the chart: |Z(x_1)| > R_0 > RHO RHO = 1.0507, R_0 = 1.0822, |Z(x_1)| = 1.1831, R = 4.4372
+4. ring for f = f_n (T = 1): |Upsilon_n|/R_0 on r = R (limit 1);  sup | |Upsilon_n|/|Z| - 1 | for RHO <= |Z| <= 1.015 RHO;  integral in (B3.2) (limit 0)
+     n =   3: |Upsilon_n|/R_0 in [4.0714, 4.0813];  4.32e-03;  4.545   (15660 unknowns, 0 s)
+     n =  10: |Upsilon_n|/R_0 in [2.7061, 2.8517];  2.70e-03;  3.575   (49543 unknowns, 1 s)
+     n =  40: |Upsilon_n|/R_0 in [1.5815, 1.6684];  8.36e-04;  2.120   (124257 unknowns, 3 s)
+     n = 160: |Upsilon_n|/R_0 in [1.1958, 1.2260];  3.57e-04;  1.067   (434033 unknowns, 11 s)
+     n = 160: |Upsilon_n|/R_0 in [1.1979, 1.2267];  3.77e-04;  1.067   (664493 unknowns, 19 s)
+     n = 640: |Upsilon_n|/R_0 in [1.0664, 1.0766];  1.44e-04;  0.458   (2035359 unknowns, 54 s)
+     |Z(x_1)|/R_0 = 1.0931.  In the coordinate Upsilon_n the critical point of rho_bar_n tends to Z(x_1), so it lies outside r = R as soon as max |Upsilon_n|/R_0 on r = R is smaller.
+PASS 4. n = 160: |Upsilon_n| on r = R is larger than |Z(x_1)|; n = 640: smaller, and the gap is > 100 times the deviation of Upsilon_n from Z 
+PASS 4. all three quantities decrease as n grows; two grids for n = 160 agree to 1 % 
+ALL PASS (54 s)
+exit 0
+Tue Dec 29 03:27:09 UTC 2026

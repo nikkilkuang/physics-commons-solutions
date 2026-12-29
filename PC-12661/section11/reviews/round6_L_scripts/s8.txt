@@ -1,0 +1,3 @@
+f=0: residual 8.4e-09, rc 1.09000, critical points [(0.460055+0.64013j), (0.706176+0.950273j)] |x1| 1.18394
+R0 1.10308 R 4.52263 |Z(x1)|/R0 1.07330
+n 300 t 0.690 L 7 N 1000: ring modulus 0.07157 (f=0: 1.41099), averaged prediction r/R 0.99917 | zeros in r>R (doubled plane) 2, min|D| on r=R 0.0021, zeros at r/R ['1.00013 (angle 0.932)'] res 3e-08 (19 s)

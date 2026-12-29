@@ -1,0 +1,6 @@
+48653 random cases (20000 of them with Y > 2 Y_max; 4097 in the transition region of varpi)
+for every Y:       N >= delta: PASS;   0 <= w <= 2, 0 < g <= 1, |1 - w g| <= 1: PASS;   Y > delta where w > 0: PASS
+                   (4.4), d log N/d log Y = w g and d log N/d lambda = -w: largest error of the difference quotients 5.2e-08: PASS
+lambda = 0, 2 delta <= Y <= M:  largest (w - 1) 2^gamma = 0.466; (N5), <= 1: PASS
+for Y <= 2 Y_max:  largest N/M = 1.830, N <= 3M: PASS;   N = delta where lambda >= lambda_1: PASS
+for Y > 2 Y_max (log Y larger by 0.5 gamma to 4 gamma): N > 3M in 6502 cases, N > delta although lambda >= lambda_1 in 4618 cases; so these two need the bound: PASS

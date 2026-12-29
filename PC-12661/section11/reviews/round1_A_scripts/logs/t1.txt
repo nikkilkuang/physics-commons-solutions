@@ -1,0 +1,7 @@
+part I (one sigma)                 elements       2  invariance/Neumann residual 2.2e-16  rho>0 True
+disc, 2 sigma                      elements      19  invariance/Neumann residual 2.7e-09  rho>0 True
+disc, 3 sigma                      elements     382  invariance/Neumann residual 1.4e-04  rho>0 True
+annulus: sigma between pair        elements     766  invariance/Neumann residual 2.8e-07  rho>0 True
+annulus: circle of axis+sigma      elements     766  invariance/Neumann residual 2.4e-07  rho>0 True
+one-holed torus + sigma            elements   27306  invariance/Neumann residual 2.2e-05  rho>0 True
+genus 1 + axis circle + 2 sig      elements  156683  invariance/Neumann residual 2.4e-04  rho>0 True

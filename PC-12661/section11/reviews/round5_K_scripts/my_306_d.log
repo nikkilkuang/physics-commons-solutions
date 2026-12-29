@@ -1,0 +1,12 @@
+Not enough memory to perform factorization.
+Traceback (most recent call last):
+  File "/tmp/refK_round5/own/myfe.py", line 116, in <module>
+    k,m=map(int,km.split('x')); d=solve(seed,AMP,k,m); tr=d.pop('trace')
+                                  ^^^^^^^^^^^^^^^^^^^
+  File "/tmp/refK_round5/own/myfe.py", line 87, in solve
+    lu=spla.splu(M2[fr][:,fr].tocsc(),permc_spec='MMD_AT_PLUS_A',diag_pivot_thresh=0.,options=dict(SymmetricMode=True)); u=np.zeros(extra); v=lu.solve(rhs[fr]); v+=lu.solve(rhs[fr]-M2[fr][:,fr]@v); u[fr]=v
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/sparse/linalg/_dsolve/linsolve.py", line 428, in splu
+    return _superlu.gstrf(N, A.nnz, A.data, indices, indptr,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+MemoryError

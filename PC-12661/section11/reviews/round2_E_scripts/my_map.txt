@@ -1,0 +1,44 @@
+MY OWN MAP OF USES OF A1-A7 IN [A 11]-[A 14.3] (written BEFORE opening map.md / carryover.md)
+time: see line below
+
+Line numbers = proof.md.
+
+A1 first half (rho_bar <= pi R (4R) on B_R)
+ a1 L11.1(ii) itself (1262, 1282 "(ii) is the proof of the first part of Lemma 2.2(ii)"); incl. rho_bar<=rho+4R for r>=R
+ a2 11.3 item "Section 4 and Thm 4.1" ("The definition of the coupling uses only rho_bar<=4R on B_R"): Y<=Y_max on D_a, for solutions AND for the fixed points of T_sigma [5.1 end of definition; 5.2]
+ a3 11.3 item Prop 3.1: step (d): err_R <= C R^{3-2theta}  (needs rho_bar<=4R on dB_R)
+ a4 11.3 item Lemma 6.2/(6.4)/6.3: boundary term CTM oint rho_bar dl <= CTMR; int_{B_2r1} Y dV <= CR; int_{R3/2..R3} Y dV <= C R R3^2
+ a5 11.4 L11.3: rho_bar<=8R for r<=4R (Caccioppoli)
+ a6 11.6: crude bound oint rho_bar H^+ <= C max_sigma rho_bar <= CR; 11.6 (11.13): "as in the proof of Lemma 11.3" on dB_R''
+ a7 through A5 (sup bound for inputs) : 11.3 item Thm 4.1
+A1 second half (|z_bar|<8R)
+ b1 Part I uses it in Lemma 6.1 only (and through |Zbar|<=L in 6.5); in Section 11 Lemma 11.3 replaces it by m(Gamma')<=CR. No further use expected. (z_bar multivalued.)
+A2
+ c1 L11.2: "including the fluxes at infinity" -> 16 pi m
+ c2 (2.9) finiteness of E -> (S3)/(4.5) for solutions, (11.5), (11.6), P11.4 (E<=C'Lambda), 12.2(b), 12.4
+ c3 needs the expansion of Zbar at infinity: L11.1(i) (rho_bar-rho=O(1/r)), holomorphic Zbar on {r>R}; 10.3 fall-off of (rho,z) for r>R_0
+ c4 14.1: (14.1) contains m (only through 11.5(b)); 14.3
+A3
+ d1 L11.1(iii) bracket (points of Gamma cap dB_R), "dw != 0"
+ d2 L11.1(iii) def. of order of zero for critical points ON dB_R; finiteness of number of zeros (zeros isolated in coordinate w)
+ d3 L11.1(iv) bracket ("Zbar is a local coordinate on {rho_bar>Lambda}, also at dB_R")
+ d4 L11.2: flux at dB_R (dB_R smooth curve in Zbar plane; needs dZbar != 0 off critical points)
+ d5 L11.2 last paragraph: x_i in dB_R; w smooth up to dB_R from both sides, dw != 0
+ d6 11.4: gradient lines cross dB_R; coarea with dm; divergence theorem across dB_R (weak form)
+ d7 12.1/12.2: conformal structure of qbar on O_d at the interface; |grad rho_bar| = |Zbar'|, order k_x same as in (11.4)
+A4(i)
+ e1 11.3 item Prop 3.1 (11.5); incl. exceptional orbits (grad f = 0 there), critical points of rho_bar (dx=0)
+A4(ii)
+ f1 11.3 item Prop 3.1: divergence theorem for X: all axis arcs AND circles, all poles, Gamma cap dB_R, exceptional orbits, critical points of rho_bar on sigma / dB_R / interior
+ f2 L11.2: fluxes at axis (alpha=O(rho_bar)), poles
+ f3 11.3 item Lemma 6.2: the identity (6.3) is an integration by parts with the factor Y -> same (Y1),(Y2) needed; also (11.13) (Lemma 6.2(i) with zeta(rho_bar))
+ f4 (11.5)->(11.6), 11.5(b)
+A5
+ g1 11.3 item Thm 4.1 ("regularity at Sigma, where local conformal coordinates of q that make sigma straight replace (log r,theta)"); incl. cone points in D_a
+A6
+ h1 11.3 item Thm 4.1 ("with the continuity in the energy norm given in 5.1"); Leray-Schauder degree
+A7
+ i1 11.3 item Thm 4.1 -> 5.5 first paragraph: several components, circles of the axis; and 2-dim part of 5.5 (cone points in {b>=e^{-2ja}/4})
+A8/A9 (not in the task list but same kind): A8 at 11.3, 11.6 (11.13) [already in A8's table]; A9 at 14.2 ("As in 7.2: on compact subsets K") and 13.6(b) ("As in 7.2")
+Sections 12-14: only through Section 11's statements (L11.1, L11.2 (P), P11.5), and the conformal structure at the interface/poles.
+Tue Dec 29 03:11:59 UTC 2026

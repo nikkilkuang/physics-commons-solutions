@@ -1,0 +1,10 @@
+k=1: bulk 2.379024295   flux - 4 pi k rho(0) - 2 I = 2.379024295   (terms: flux 25.317856, 4 pi k rho 25.132741, 2 I -2.193909)
+     flux out of |w|<eps over 4 pi k rho(0): ['0.998693', '0.999865', '0.999986', '0.999999']
+k=2: bulk 1.978777425   flux - 4 pi k rho(0) - 2 I = 1.978777425   (terms: flux 50.111530, 4 pi k rho 50.265482, 2 I -2.132729)
+     flux out of |w|<eps over 4 pi k rho(0): ['0.999347', '0.999932', '0.999993', '0.999999']
+k=3: bulk 1.575537968   flux - 4 pi k rho(0) - 2 I = 1.575537968   (terms: flux 74.893960, 4 pi k rho 75.398224, 2 I -2.079801)
+     flux out of |w|<eps over 4 pi k rho(0): ['0.999564', '0.999955', '0.999995', '1.000000']
+
+real	0m1.953s
+user	0m6.407s
+sys	0m0.150s

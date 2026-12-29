@@ -1,0 +1,1 @@
+full T=1.00 n=   40 nt=12 ref=1 N=  100905: zeros in |Z|>R (pairs) 1;  min|dZbar/dZ| on r=R 0.6300;  Newton |W|=1.77538 (res 2e-16)  (4 s)

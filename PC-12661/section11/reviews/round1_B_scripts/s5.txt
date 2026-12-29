@@ -1,0 +1,1 @@
+C^inf profile m=1600 T=6.0 nper=12 nr=60 unknowns 2803346: critical points in r>R: 1.000, |Z|/R=1.0398, min|dZbar/dZ| on r=R 0.3477 (81s)

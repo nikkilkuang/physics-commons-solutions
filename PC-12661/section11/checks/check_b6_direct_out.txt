@@ -1,0 +1,16 @@
+x_1 = 3.000000+1.471547j, |Z(x_1)|/R_0 = 1.0931, R_0 = 1.0822, R = 4.4372
+PASS 1. T = 0: Laurent coefficients agree with the exact ones largest error 1.3e-05
+     full T = 0.5   n =     640: critical points in r > R: 0;  zero of dZbar/dZ at r/R = 0.9715 (residual 3e-16);  min |dZbar/dZ| on r = R 0.1888   (1525909 unknowns, 72 s)
+     full T = 0.8   n =     640: critical points in r > R: 1;  zero of dZbar/dZ at r/R = 1.0038 (residual 2e-16);  min |dZbar/dZ| on r = R 0.0290   (1525909 unknowns, 66 s)
+     full T = 1     n =     640: critical points in r > R: 1;  zero of dZbar/dZ at r/R = 1.0158 (residual 2e-16);  min |dZbar/dZ| on r = R 0.1247   (1525909 unknowns, 65 s)
+     hom  T = 0.745 n =     640: critical points in r > R: 0;  zero of dZbar/dZ at r/R = 0.9999 (residual 2e-17);  min |dZbar/dZ| on r = R 0.0011   (56140 unknowns, 4 s)
+     hom  T = 0.75  n =     640: critical points in r > R: 1;  zero of dZbar/dZ at r/R = 1.0003 (residual 2e-16);  min |dZbar/dZ| on r = R 0.0021   (56140 unknowns, 3 s)
+     hom  T = 1     n =     640: critical points in r > R: 1;  zero of dZbar/dZ at r/R = 1.0159 (residual 2e-16);  min |dZbar/dZ| on r = R 0.1256   (56140 unknowns, 4 s)
+     hom  T = 1     n =    2560: critical points in r > R: 1;  zero of dZbar/dZ at r/R = 1.0646 (residual 6e-16);  min |dZbar/dZ| on r = R 0.6017   (56140 unknowns, 4 s)
+     hom  T = 1     n =   10240: critical points in r > R: 1;  zero of dZbar/dZ at r/R = 1.0815 (residual 9e-17);  min |dZbar/dZ| on r = R 0.7944   (56140 unknowns, 4 s)
+     hom  T = 1     n = 1000000: critical points in r > R: 1;  zero of dZbar/dZ at r/R = 1.0902 (residual 8e-16);  min |dZbar/dZ| on r = R 0.8947   (56140 unknowns, 3 s)
+PASS 2. n = 640: no critical point in r > R for T = 0.5, one for T = 0.8 and T = 1 
+PASS    real f_n and averaged coefficients agree for T = 1 to 1e-3 
+PASS 3. crossing between T = 0.745 and T = 0.75 (averaged coefficients) 
+PASS    T = 1: r/R grows with n and stays below the limit limit - value at n = 10^6: 0.0029
+ALL PASS

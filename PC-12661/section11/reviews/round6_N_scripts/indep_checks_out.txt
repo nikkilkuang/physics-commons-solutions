@@ -1,0 +1,14 @@
+PASS det A = 1
+PASS (1.6) gives back mu
+PASS A = sqrt(det q) q^{-1}, q = F^*(euclidean)
+PASS Dirichlet integrals agree: 14.0092921326 14.0092921326
+PASS int Jac F = area of the image: 3.3404464132 3.3404464132
+PASS <A grad Re F, grad Re F> = Jac F pointwise
+PASS F is not conformal for the metric a_ij dx^i dx^j of the introduction (it is for A^{-1})
+PASS Lemma 2.3 of the paper (A^{-1} for the inverse) is not true for this F (B.R does not use it): max|mu_inv+mu| = 0.207
+PASS invariant 1-form = k1 t dt + k2 t^2 dphi
+PASS (b12) ratio 1.0807 <= 2^(1/6)=1.1225 <= 2
+PASS (b11) Koebe, rotation 0.3: 0 is omitted, max|k| on the circle = 4.0000 <= 4
+PASS (b11) Koebe, rotation 1.1: 0 is omitted, max|k| on the circle = 4.0000 <= 4
+PASS (b13) kernel of Lemma B.4 reproduces Im G: err 3.3e-16
+PASS norm of the kernel = (2/pi) log 3 for t=1/2: 0.69939831 0.69939831

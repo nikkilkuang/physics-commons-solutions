@@ -1,0 +1,14 @@
+PASS L1 k=1: flux / (8 pi^2 k rho_bar) -> 1  relative errors 2.4e-03, 2.4e-04, 2.4e-05, 2.5e-06
+PASS L1 k=1: jump of the normal component of X at distance eps from x_i stays bounded  values 1.540, 1.540, 1.540, 1.540
+PASS L1 k=2: flux / (8 pi^2 k rho_bar) -> 1  relative errors 2.6e-03, 2.7e-04, 2.7e-05, 2.7e-06
+PASS L1 k=2: jump of the normal component of X at distance eps from x_i stays bounded  values 3.380, 3.380, 3.380, 3.380
+PASS L1 k=3: flux / (8 pi^2 k rho_bar) -> 1  relative errors 1.1e-03, 1.1e-04, 1.1e-05, 1.1e-06
+PASS L1 k=3: jump of the normal component of X at distance eps from x_i stays bounded  values 2.160, 2.160, 2.160, 2.160
+PASS L2 A is symmetric and det A = 1 in every chart
+PASS L3 (P A P)(P a).(P b) = (A a).b for a general symmetric A
+PASS L4 odd reflection: sum (PAP)^{ij} D_ij f~ (x) = - sum A^{ij} (D_ij f)(-x1,x2)
+PASS L5 components of the general rotation invariant tensor
+PASS L5 pole: Q = h_tt - h_tphi^2/h_phiphi = a + b t^2 - c^2 t^4/a (even, smooth, > 0 near t = 0)
+PASS L5 axis: G = E - (t^2 H)^2/(t^2 P) = E - t^2 H^2/P (even, smooth, > 0 near t = 0)
+PASS L6 pairing of an invariant field with a test function = pairing with its Z_p average
+summary: 13 of 13 checks passed

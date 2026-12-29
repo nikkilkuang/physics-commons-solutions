@@ -1,0 +1,10 @@
+annulus: sigma between pair            R=2.550 pieces 6, starting inside a pairing-crossing line: 2;  largest overlap of image intervals -0.000, largest gap 0.015 (grid resolution about 0.075)
+      sup |zhat|/R on Gamma cap B_2R = 1.769 (<4.2);  max_B_R rho/(pi R) = 0.4284, on r=R 0.4284;  total period-like jumps per piece: [-6.624, -0.578, -1.013, -6.34]
+annulus: circle of axis+sigma          R=3.400 pieces 6, starting inside a pairing-crossing line: 2;  largest overlap of image intervals -0.000, largest gap 0.054 (grid resolution about 0.100)
+      sup |zhat|/R on Gamma cap B_2R = 1.843 (<4.2);  max_B_R rho/(pi R) = 0.3983, on r=R 0.3983;  total period-like jumps per piece: [-8.177, -0.567, -0.978, -9.997]
+one-holed torus + sigma                R=3.800 pieces 11, starting inside a pairing-crossing line: 5;  largest overlap of image intervals -0.000, largest gap 0.040 (grid resolution about 0.112)
+      sup |zhat|/R on Gamma cap B_2R = 1.887 (<4.2);  max_B_R rho/(pi R) = 0.3705, on r=R 0.3705;  total period-like jumps per piece: [-9.774, -0.832, -0.822, -0.951, -1.046, -8.815]
+one-holed torus, sigma in the middle   R=3.000 pieces 10, starting inside a pairing-crossing line: 4;  largest overlap of image intervals -0.000, largest gap 0.028 (grid resolution about 0.088)
+      sup |zhat|/R on Gamma cap B_2R = 1.879 (<4.2);  max_B_R rho/(pi R) = 0.3700, on r=R 0.3700;  total period-like jumps per piece: [-7.259, -0.67, -0.766, -1.02, -0.695, -7.149]
+genus 1 + axis circle + 2 sig          R=5.501 pieces 21, starting inside a pairing-crossing line: 12;  largest overlap of image intervals -0.000, largest gap 0.008 (grid resolution about 0.162)
+      sup |zhat|/R on Gamma cap B_2R = 1.941 (<4.2);  max_B_R rho/(pi R) = 0.3433, on r=R 0.3433;  total period-like jumps per piece: [-13.009, -1.157, -1.046, -1.078, -0.764, -1.317, -1.144, -0.958, -12.094]

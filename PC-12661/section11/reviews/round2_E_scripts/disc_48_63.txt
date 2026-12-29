@@ -1,0 +1,11 @@
+seeds 48-63
+rough: 8 surfaces with 1-4 components of sigma; resolved: 6, unresolved: 2
+   resolved  : (a) largest |zbar - zbar^e - const|/R on r=R: grid 2 2.5e-02, grid 3 1.8e-02;  (b) largest |zbar|/R on B_R 1.189 (bound 8);  (c) cases with a zero of dZbar/dZ in |Z| >= 1.05 R: 0, smallest |dZbar/dZ| on that circle 0.502
+   all       : (a) largest |zbar - zbar^e - const|/R on r=R: grid 2 4.8e-02, grid 3 3.2e-02;  (b) largest |zbar|/R on B_R 1.422 (bound 8);  (c) cases with a zero of dZbar/dZ in |Z| >= 1.05 R: 0, smallest |dZbar/dZ| on that circle 0.501
+q+df^2: 8 surfaces with 1-4 components of sigma; resolved: 4, unresolved: 4
+   resolved  : (a) largest |zbar - zbar^e - const|/R on r=R: grid 2 4.5e-03, grid 3 2.4e-03;  (b) largest |zbar|/R on B_R 1.094 (bound 8);  (c) cases with a zero of dZbar/dZ in |Z| >= R: 0, smallest |dZbar/dZ| on that circle 0.598
+   all       : (a) largest |zbar - zbar^e - const|/R on r=R: grid 2 2.0e-01, grid 3 1.4e-01;  (b) largest |zbar|/R on B_R 1.352 (bound 8);  (c) cases with a zero of dZbar/dZ in |Z| >= R: 0, smallest |dZbar/dZ| on that circle 0.075
+
+real	0m18.863s
+user	1m3.564s
+sys	0m6.912s

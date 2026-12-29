@@ -1,0 +1,3 @@
+T=0.5 nodes/period=8 radial refinement 2 (Nx=174): zeros outside (pairs) 2, min|dZbar/dZ| 0.0445; Newton |W| 1.00738  (37 s)
+T=0.35 nodes/period=8 radial refinement 2 (Nx=174): zeros outside (pairs) 0, min|dZbar/dZ| 0.0171; Newton |W| 0.99707  (37 s)
+T=0.35 nodes/period=8 radial refinement 3 (Nx=261): zeros outside (pairs) 0, min|dZbar/dZ| 0.0179; Newton |W| 0.99693  (53 s)

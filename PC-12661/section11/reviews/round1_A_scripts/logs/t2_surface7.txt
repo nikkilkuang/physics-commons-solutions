@@ -1,0 +1,1 @@
+genus 1 + axis circle + 2 sig      R=5.201 max_(r=R) rho/(pi R)=0.3344  max inside/max on r=R=0.9992  sup|zhat|/R on B_2R=1.961  area test: 78.063 +- 1.234 exact 77.350  lines crossing a pairing 1 of 9667, stopped at crit. pts 0

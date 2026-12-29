@@ -1,0 +1,9 @@
+R0 = 1.0822 R = 4.4372 |Z(x1)|/R0 = 1.0931
+hom  T=1.00 n=   40 N=   56140: zeros of dZbar/dZ in |Z|>R (doubled plane, pairs) 0;  min|dZbar/dZ| on r=R 0.8443;  Newton |W|=0.65429 (res 6e-17)  max rho_bar on r=R /(pi R) 0.2909  (3 s)
+hom  T=1.00 n=  160 N=   56140: zeros of dZbar/dZ in |Z|>R (doubled plane, pairs) 0;  min|dZbar/dZ| on r=R 0.5248;  Newton |W|=0.89261 (res 4e-16)  max rho_bar on r=R /(pi R) 0.2734  (3 s)
+hom  T=1.00 n=  640 N=   56140: zeros of dZbar/dZ in |Z|>R (doubled plane, pairs) 2;  min|dZbar/dZ| on r=R 0.1256;  Newton |W|=1.01588 (res 2e-16)  max rho_bar on r=R /(pi R) 0.2649  (3 s)
+hom  T=1.00 n= 2560 N=   56140: zeros of dZbar/dZ in |Z|>R (doubled plane, pairs) 2;  min|dZbar/dZ| on r=R 0.6017;  Newton |W|=1.06456 (res 6e-16)  max rho_bar on r=R /(pi R) 0.2617  (3 s)
+hom  T=0.50 n=  640 N=   56140: zeros of dZbar/dZ in |Z|>R (doubled plane, pairs) 0;  min|dZbar/dZ| on r=R 0.1860;  Newton |W|=0.97202 (res 4e-16)  max rho_bar on r=R /(pi R) 0.2677  (3 s)
+hom  T=0.50 n=  320 N=   56140: zeros of dZbar/dZ in |Z|>R (doubled plane, pairs) 0;  min|dZbar/dZ| on r=R 0.5036;  Newton |W|=0.89959 (res 3e-16)  max rho_bar on r=R /(pi R) 0.2728  (3 s)
+hom  T=2.00 n=  960 N=   56140: zeros of dZbar/dZ in |Z|>R (doubled plane, pairs) 2;  min|dZbar/dZ| on r=R 0.4949;  Newton |W|=1.05472 (res 3e-16)  max rho_bar on r=R /(pi R) 0.2623  (3 s)
+hom  T=1.00 n=  960 N=   56140: zeros of dZbar/dZ in |Z|>R (doubled plane, pairs) 2;  min|dZbar/dZ| on r=R 0.3017;  Newton |W|=1.03548 (res 2e-16)  max rho_bar on r=R /(pi R) 0.2636  (3 s)

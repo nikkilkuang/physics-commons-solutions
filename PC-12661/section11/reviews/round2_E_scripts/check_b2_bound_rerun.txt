@@ -1,0 +1,9 @@
+PASS |cos z|^2 - |sin z|^2 = cos(2 Re z)
+PASS 4/(t^2-1) = 1 at t = sqrt 5; 4/(t^2-1) = 2/pi at t = sqrt(1+2 pi) = 2.6987 < 2.7
+PASS arc/chord <= pi/2
+64 random surfaces: largest |dZbar/dZ - 1| (|Z|^2-R^2)/R^2 = 0.552 (bound 4);  surfaces with a critical point in r > 1.06 R: 0 (bound sqrt 5 = 2.236);  zeros beyond sqrt(5) R: 0
+PASS bound holds on all 64 surfaces
+PASS Lemma B.4: kernel integral at t = 1/2 is (2/pi) log 3
+PASS Lemma B.4: largest |zbar^e|/R on r = 2R is 2.289 <= 2 + 2 log 3 = 4.197
+ALL PASS
+exit 0

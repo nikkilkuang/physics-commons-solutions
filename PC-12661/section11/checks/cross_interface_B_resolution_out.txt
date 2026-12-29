@@ -1,0 +1,4 @@
+Part B, m = 320, 8 nodes per period of cos(2 m theta)
+  T = 0.50: f/T in [0.000, 1.000], max |f|/T on r=R 0e+00, 226344 unknowns;  critical points in r > R: 1;  min |dZbar/dZ| on r=R 0.0515;  max rho_bar/(pi R) on B_R 0.2576, on r=R 0.2576;  r/R = 1.0085, theta = 0.595  (24 s)
+Part B, m = 320, 16 nodes per period of cos(2 m theta)
+  T = 0.50: f/T in [0.000, 1.000], max |f|/T on r=R 0e+00, 452602 unknowns;  critical points in r > R: 1;  min |dZbar/dZ| on r=R 0.0658;  max rho_bar/(pi R) on B_R 0.2583, on r=R 0.2583;  r/R = 1.0108, theta = 0.595  (155 s)

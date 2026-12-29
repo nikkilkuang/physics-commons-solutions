@@ -1,0 +1,1 @@
+full R/R_0 = 8  T = 1 n = 640: critical points in r > R: 0; position r/R = 0.9765 (residual 4e-16); unknowns 1751211; 52 s

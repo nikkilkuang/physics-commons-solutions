@@ -1,0 +1,4 @@
+280 q+df^2 p 6 raw [0, 0, 0, 0, 0, 0] min|D| 0.6059 excess nodes 0.0e+00 fine 0.0e+00 min nodes -2.8e-16 fine -3.4e-16 saved-row: same 36s
+283 rough p 4 raw [0, 0, 0, 0, 0, 0] min|D| 0.0387 excess nodes 0.0e+00 fine 0.0e+00 min nodes -1.6e-03 fine -2.7e-03 saved-row: - 14s
+286 q+df^2 p 6 raw [0, 0, 0, 0, 0, 0] min|D| 0.4103 excess nodes 0.0e+00 fine 0.0e+00 min nodes -4.7e-08 fine -5.1e-08 saved-row: same 36s
+289 rough p 6 raw [0, 0, 0, 0, 0, 0] min|D| 0.5326 excess nodes 0.0e+00 fine 0.0e+00 min nodes 0.0e+00 fine -4.1e-19 saved-row: same 33s

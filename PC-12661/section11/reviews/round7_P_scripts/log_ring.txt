@@ -1,0 +1,7 @@
+nodes 4510 t=0
+nodes 17795 t=1
+nodes 70690 t=2
+nodes 281780 t=10
+  4510 ->  17795: ring max 0.5323 | near e (d<=0.3, slice metric) max 0.0706 | D_a without ring and core: max 0.0402 | on sigma max 0.0402
+ 17795 ->  70690: ring max 0.3270 | near e (d<=0.3, slice metric) max 0.0305 | D_a without ring and core: max 0.0262 | on sigma max 0.0192
+ 70690 -> 281780: ring max 0.1018 | near e (d<=0.3, slice metric) max 0.0126 | D_a without ring and core: max 0.0142 | on sigma max 0.0095

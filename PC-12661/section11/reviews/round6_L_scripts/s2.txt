@@ -1,0 +1,2 @@
+n 300 t 1.000 L 10 N 1200 Mc 60: averaged pred 1.00706, critical points with r>R: 1 (half plane), positions/R ['1.00803'], sum m b_m^2/R^2 0.0168 (<=1), (B2.3) 0.088 (<=1), |z^e|/R on 2R 2.025
+n 1000 t 1.000 L 7 N 1200 Mc 60: averaged pred 1.04296, critical points with r>R: 1 (half plane), positions/R ['1.04340'], sum m b_m^2/R^2 0.0307 (<=1), (B2.3) 0.120 (<=1), |z^e|/R on 2R 2.027

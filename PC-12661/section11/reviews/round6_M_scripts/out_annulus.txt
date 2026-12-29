@@ -1,0 +1,8 @@
+T = 0.7: modes 24 x 61: critical points 1, 2P = 1.77179, I1 + I2 + 2P - 16 pi m = 8.3e-05 (16 pi m = 15.0796);  |c2-c1| = 2.925857, flux into the circle = 2.925858
+T = 0.7: modes 30 x 81: critical points 1, 2P = 1.77178, I1 + I2 + 2P - 16 pi m = 7.7e-07 (16 pi m = 15.0796);  |c2-c1| = 2.925856, flux into the circle = 2.925856
+T = 0.7: modes 36 x 105: critical points 1, 2P = 1.77179, I1 + I2 + 2P - 16 pi m = 1.1e-06 (16 pi m = 15.0796);  |c2-c1| = 2.925856, flux into the circle = 2.925856
+T = 1.5: modes 30 x 81: critical points 1, 2P = 0.31192, I1 + I2 + 2P - 16 pi m = 4.5e-04 (16 pi m = 15.0796);  |c2-c1| = 2.963467, flux into the circle = 2.963478
+T = 1.5: modes 36 x 105: critical points 1, 2P = 0.31192, I1 + I2 + 2P - 16 pi m = 1.0e-04 (16 pi m = 15.0796);  |c2-c1| = 2.963478, flux into the circle = 2.963478
+T = 1.5: modes 42 x 129: critical points 1, 2P = 0.31194, I1 + I2 + 2P - 16 pi m = 1.3e-05 (16 pi m = 15.0796);  |c2-c1| = 2.963483, flux into the circle = 2.963478
+PASS one critical point in every case, and |c2-c1| = flux to 1e-3
+PASS mass formula with the largest number of modes: 1.1e-06 (T = 0.7), 1.3e-05 (T = 1.5)    (14 s)

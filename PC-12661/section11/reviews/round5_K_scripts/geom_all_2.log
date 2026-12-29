@@ -1,0 +1,85 @@
+OK  {'seed': 1, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 1, 'handles': ['cross']}
+OK  {'seed': 6, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (46, 46)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 1, 'handles': ['tube']}
+OK  {'seed': 11, 'chi': 1, 'expected': 1, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 0, 'nc': 0, 'ns': 1, 'handles': []}
+OK  {'seed': 16, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 1, 'handles': ['tube']}
+OK  {'seed': 21, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (78, 78), (54, 54)], 'comp': 1, 'nh': 0, 'nc': 2, 'ns': 1, 'handles': []}
+OK  {'seed': 26, 'chi': -4, 'expected': -4, 'bad': 0, 'mult': 0, 'circles': [(750, 313), (32, 32)], 'comp': 1, 'nh': 2, 'nc': 1, 'ns': 2, 'handles': ['cross', 'tube']}
+OK  {'seed': 31, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (64, 64)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 1, 'handles': ['tube']}
+OK  {'seed': 36, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (26, 26), (50, 50)], 'comp': 1, 'nh': 1, 'nc': 2, 'ns': 1, 'handles': ['tube']}
+OK  {'seed': 41, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(750, 307), (44, 44)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 2, 'handles': ['cross']}
+OK  {'seed': 46, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 1, 'handles': ['cross']}
+OK  {'seed': 51, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(736, 312), (54, 54), (60, 60)], 'comp': 1, 'nh': 1, 'nc': 2, 'ns': 2, 'handles': ['tube']}
+OK  {'seed': 56, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 1, 'handles': ['cross']}
+OK  {'seed': 61, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(748, 312)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 2, 'handles': ['cross']}
+OK  {'seed': 66, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 2, 'nc': 0, 'ns': 1, 'handles': ['cross', 'tube']}
+OK  {'seed': 71, 'chi': -4, 'expected': -4, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (70, 70)], 'comp': 1, 'nh': 2, 'nc': 1, 'ns': 1, 'handles': ['cross', 'tube']}
+OK  {'seed': 76, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (20, 20), (42, 42)], 'comp': 1, 'nh': 1, 'nc': 2, 'ns': 1, 'handles': ['cross']}
+OK  {'seed': 81, 'chi': 0, 'expected': 0, 'bad': 0, 'mult': 0, 'circles': [(736, 315), (30, 30)], 'comp': 1, 'nh': 0, 'nc': 1, 'ns': 2, 'handles': []}
+OK  {'seed': 86, 'chi': -5, 'expected': -5, 'bad': 0, 'mult': 0, 'circles': [(744, 316), (38, 38), (54, 54)], 'comp': 1, 'nh': 2, 'nc': 2, 'ns': 2, 'handles': ['tube', 'tube']}
+OK  {'seed': 91, 'chi': -5, 'expected': -5, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (46, 46), (42, 42)], 'comp': 1, 'nh': 2, 'nc': 2, 'ns': 1, 'handles': ['tube', 'cross']}
+OK  {'seed': 96, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(736, 310)], 'comp': 1, 'nh': 2, 'nc': 0, 'ns': 2, 'handles': ['tube', 'cross']}
+OK  {'seed': 101, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(756, 309), (48, 48), (54, 54)], 'comp': 1, 'nh': 0, 'nc': 2, 'ns': 2, 'handles': []}
+OK  {'seed': 106, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 1, 'handles': ['tube']}
+OK  {'seed': 111, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (68, 68), (56, 56)], 'comp': 1, 'nh': 1, 'nc': 2, 'ns': 1, 'handles': ['cross']}
+OK  {'seed': 116, 'chi': 1, 'expected': 1, 'bad': 0, 'mult': 0, 'circles': [(760, 314)], 'comp': 1, 'nh': 0, 'nc': 0, 'ns': 2, 'handles': []}
+OK  {'seed': 121, 'chi': 0, 'expected': 0, 'bad': 0, 'mult': 0, 'circles': [(744, 312), (40, 40)], 'comp': 1, 'nh': 0, 'nc': 1, 'ns': 2, 'handles': []}
+OK  {'seed': 126, 'chi': 1, 'expected': 1, 'bad': 0, 'mult': 0, 'circles': [(718, 310)], 'comp': 1, 'nh': 0, 'nc': 0, 'ns': 2, 'handles': []}
+OK  {'seed': 131, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(724, 308), (64, 64)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 2, 'handles': ['tube']}
+OK  {'seed': 136, 'chi': -5, 'expected': -5, 'bad': 0, 'mult': 0, 'circles': [(746, 307), (44, 44), (34, 34)], 'comp': 1, 'nh': 2, 'nc': 2, 'ns': 2, 'handles': ['tube', 'tube']}
+OK  {'seed': 141, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(720, 311)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 2, 'handles': ['tube']}
+OK  {'seed': 146, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 2, 'nc': 0, 'ns': 1, 'handles': ['tube', 'cross']}
+OK  {'seed': 151, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 2, 'nc': 0, 'ns': 1, 'handles': ['cross', 'cross']}
+OK  {'seed': 156, 'chi': -5, 'expected': -5, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (70, 70), (48, 48)], 'comp': 1, 'nh': 2, 'nc': 2, 'ns': 1, 'handles': ['tube', 'cross']}
+OK  {'seed': 161, 'chi': -5, 'expected': -5, 'bad': 0, 'mult': 0, 'circles': [(718, 313), (40, 40), (72, 72)], 'comp': 1, 'nh': 2, 'nc': 2, 'ns': 2, 'handles': ['tube', 'tube']}
+OK  {'seed': 166, 'chi': -4, 'expected': -4, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (54, 54)], 'comp': 1, 'nh': 2, 'nc': 1, 'ns': 1, 'handles': ['tube', 'tube']}
+OK  {'seed': 171, 'chi': -5, 'expected': -5, 'bad': 0, 'mult': 0, 'circles': [(742, 314), (30, 30), (38, 38)], 'comp': 1, 'nh': 2, 'nc': 2, 'ns': 2, 'handles': ['tube', 'cross']}
+OK  {'seed': 176, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (78, 78), (38, 38)], 'comp': 1, 'nh': 0, 'nc': 2, 'ns': 1, 'handles': []}
+OK  {'seed': 181, 'chi': -5, 'expected': -5, 'bad': 0, 'mult': 0, 'circles': [(762, 314), (46, 46), (48, 48)], 'comp': 1, 'nh': 2, 'nc': 2, 'ns': 2, 'handles': ['cross', 'tube']}
+OK  {'seed': 186, 'chi': 0, 'expected': 0, 'bad': 0, 'mult': 0, 'circles': [(744, 315), (50, 50)], 'comp': 1, 'nh': 0, 'nc': 1, 'ns': 2, 'handles': []}
+OK  {'seed': 191, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(728, 316), (46, 46), (60, 60)], 'comp': 1, 'nh': 0, 'nc': 2, 'ns': 2, 'handles': []}
+OK  {'seed': 196, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (46, 46), (66, 66)], 'comp': 1, 'nh': 0, 'nc': 2, 'ns': 1, 'handles': []}
+OK  {'seed': 201, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(722, 311), (62, 62), (46, 46)], 'comp': 1, 'nh': 0, 'nc': 2, 'ns': 2, 'handles': []}
+OK  {'seed': 206, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(742, 313), (68, 68), (40, 40)], 'comp': 1, 'nh': 1, 'nc': 2, 'ns': 2, 'handles': ['tube']}
+OK  {'seed': 211, 'chi': 0, 'expected': 0, 'bad': 0, 'mult': 0, 'circles': [(730, 311), (38, 38)], 'comp': 1, 'nh': 0, 'nc': 1, 'ns': 2, 'handles': []}
+OK  {'seed': 216, 'chi': -4, 'expected': -4, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (26, 26)], 'comp': 1, 'nh': 2, 'nc': 1, 'ns': 1, 'handles': ['cross', 'tube']}
+OK  {'seed': 221, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(750, 313)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 2, 'handles': ['cross']}
+OK  {'seed': 226, 'chi': -4, 'expected': -4, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (68, 68)], 'comp': 1, 'nh': 2, 'nc': 1, 'ns': 1, 'handles': ['cross', 'tube']}
+OK  {'seed': 231, 'chi': 0, 'expected': 0, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (62, 62)], 'comp': 1, 'nh': 0, 'nc': 1, 'ns': 1, 'handles': []}
+OK  {'seed': 236, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(724, 313)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 2, 'handles': ['cross']}
+OK  {'seed': 241, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (30, 30), (52, 52)], 'comp': 1, 'nh': 1, 'nc': 2, 'ns': 1, 'handles': ['tube']}
+OK  {'seed': 246, 'chi': -5, 'expected': -5, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (76, 76), (44, 44)], 'comp': 1, 'nh': 2, 'nc': 2, 'ns': 1, 'handles': ['cross', 'cross']}
+OK  {'seed': 251, 'chi': 0, 'expected': 0, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (80, 80)], 'comp': 1, 'nh': 0, 'nc': 1, 'ns': 1, 'handles': []}
+OK  {'seed': 256, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 1, 'handles': ['tube']}
+OK  {'seed': 261, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(734, 315), (52, 52), (26, 26)], 'comp': 1, 'nh': 1, 'nc': 2, 'ns': 2, 'handles': ['tube']}
+OK  {'seed': 266, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(730, 313), (72, 72)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 2, 'handles': ['tube']}
+OK  {'seed': 271, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 2, 'nc': 0, 'ns': 1, 'handles': ['tube', 'tube']}
+OK  {'seed': 276, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 1, 'handles': ['cross']}
+OK  {'seed': 281, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(730, 313)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 2, 'handles': ['tube']}
+OK  {'seed': 286, 'chi': 0, 'expected': 0, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (60, 60)], 'comp': 1, 'nh': 0, 'nc': 1, 'ns': 1, 'handles': []}
+OK  {'seed': 291, 'chi': 1, 'expected': 1, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 0, 'nc': 0, 'ns': 1, 'handles': []}
+OK  {'seed': 296, 'chi': 0, 'expected': 0, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (46, 46)], 'comp': 1, 'nh': 0, 'nc': 1, 'ns': 1, 'handles': []}
+OK  {'seed': 301, 'chi': 0, 'expected': 0, 'bad': 0, 'mult': 0, 'circles': [(758, 310), (30, 30)], 'comp': 1, 'nh': 0, 'nc': 1, 'ns': 2, 'handles': []}
+OK  {'seed': 306, 'chi': -5, 'expected': -5, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (36, 36), (38, 38)], 'comp': 1, 'nh': 2, 'nc': 2, 'ns': 1, 'handles': ['cross', 'tube']}
+OK  {'seed': 311, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (24, 24)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 1, 'handles': ['cross']}
+OK  {'seed': 316, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(734, 316), (56, 56), (30, 30)], 'comp': 1, 'nh': 0, 'nc': 2, 'ns': 2, 'handles': []}
+OK  {'seed': 321, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (54, 54)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 1, 'handles': ['cross']}
+OK  {'seed': 326, 'chi': 1, 'expected': 1, 'bad': 0, 'mult': 0, 'circles': [(756, 312)], 'comp': 1, 'nh': 0, 'nc': 0, 'ns': 2, 'handles': []}
+OK  {'seed': 331, 'chi': 0, 'expected': 0, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (50, 50)], 'comp': 1, 'nh': 0, 'nc': 1, 'ns': 1, 'handles': []}
+OK  {'seed': 336, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (58, 58)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 1, 'handles': ['tube']}
+OK  {'seed': 341, 'chi': -4, 'expected': -4, 'bad': 0, 'mult': 0, 'circles': [(738, 308), (72, 72)], 'comp': 1, 'nh': 2, 'nc': 1, 'ns': 2, 'handles': ['cross', 'cross']}
+OK  {'seed': 346, 'chi': -1, 'expected': -1, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 1, 'nc': 0, 'ns': 1, 'handles': ['tube']}
+OK  {'seed': 351, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(754, 315), (62, 62)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 2, 'handles': ['cross']}
+OK  {'seed': 356, 'chi': 1, 'expected': 1, 'bad': 0, 'mult': 0, 'circles': [(704, 320)], 'comp': 1, 'nh': 0, 'nc': 0, 'ns': 1, 'handles': []}
+OK  {'seed': 361, 'chi': -4, 'expected': -4, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (36, 36)], 'comp': 1, 'nh': 2, 'nc': 1, 'ns': 1, 'handles': ['tube', 'tube']}
+OK  {'seed': 366, 'chi': 1, 'expected': 1, 'bad': 0, 'mult': 0, 'circles': [(716, 312)], 'comp': 1, 'nh': 0, 'nc': 0, 'ns': 2, 'handles': []}
+OK  {'seed': 371, 'chi': -4, 'expected': -4, 'bad': 0, 'mult': 0, 'circles': [(762, 307), (26, 26)], 'comp': 1, 'nh': 2, 'nc': 1, 'ns': 2, 'handles': ['tube', 'cross']}
+OK  {'seed': 376, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (44, 44)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 1, 'handles': ['tube']}
+OK  {'seed': 381, 'chi': -4, 'expected': -4, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (28, 28)], 'comp': 1, 'nh': 2, 'nc': 1, 'ns': 1, 'handles': ['cross', 'cross']}
+OK  {'seed': 386, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(704, 320), (60, 60)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 1, 'handles': ['cross']}
+OK  {'seed': 391, 'chi': 1, 'expected': 1, 'bad': 0, 'mult': 0, 'circles': [(742, 312)], 'comp': 1, 'nh': 0, 'nc': 0, 'ns': 2, 'handles': []}
+OK  {'seed': 396, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(730, 307), (58, 58), (32, 32)], 'comp': 1, 'nh': 1, 'nc': 2, 'ns': 2, 'handles': ['tube']}
+OK  {'seed': 401, 'chi': -2, 'expected': -2, 'bad': 0, 'mult': 0, 'circles': [(734, 307), (46, 46)], 'comp': 1, 'nh': 1, 'nc': 1, 'ns': 2, 'handles': ['cross']}
+OK  {'seed': 406, 'chi': -5, 'expected': -5, 'bad': 0, 'mult': 0, 'circles': [(738, 312), (58, 58), (56, 56)], 'comp': 1, 'nh': 2, 'nc': 2, 'ns': 2, 'handles': ['tube', 'cross']}
+OK  {'seed': 411, 'chi': 1, 'expected': 1, 'bad': 0, 'mult': 0, 'circles': [(762, 309)], 'comp': 1, 'nh': 0, 'nc': 0, 'ns': 2, 'handles': []}
+OK  {'seed': 416, 'chi': -3, 'expected': -3, 'bad': 0, 'mult': 0, 'circles': [(738, 311), (34, 34), (64, 64)], 'comp': 1, 'nh': 1, 'nc': 2, 'ns': 2, 'handles': ['cross']}
+84 of 84

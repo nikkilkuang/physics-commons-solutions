@@ -1,0 +1,5 @@
+170 q+df^2 21.281111700198352 holes [(48, 53, 170, 192, 'N')] handles [(54, 49, 70, 133, 33, 'cross'), (33, 164, 60, 103, 19, 'tube')]
+p 4: min nodes/max -2.37e-02 fine -2.37e-02 in element with corner (x,theta)=(-1.2040,1.0636) [r/R=0.073], elements below -1e-3: 7315 of 30610;  8s
+p 6: min nodes/max -9.59e-03 fine -9.73e-03 in element with corner (x,theta)=(-0.3214,1.3254) [r/R=0.177], elements below -1e-3: 578 of 30610; change on r=R 6.88e-02 24s
+p 8: min nodes/max -1.07e-02 fine -1.13e-02 in element with corner (x,theta)=(-0.3214,1.3090) [r/R=0.177], elements below -1e-3: 429 of 30610; change on r=R 2.41e-02 60s
+p 10: min nodes/max -1.05e-02 fine -1.11e-02 in element with corner (x,theta)=(-0.3214,1.3254) [r/R=0.177], elements below -1e-3: 276 of 30610; change on r=R 1.43e-02 120s

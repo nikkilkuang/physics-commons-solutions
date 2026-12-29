@@ -1,0 +1,6 @@
+part I (one sigma)                 R=1.000 max_(r=R) rho/(pi R)=0.6366  max inside/max on r=R=0.0000  sup|zhat|/R on B_2R=1.495  area test: 2.810 +- 0.059 exact 2.861  lines crossing a pairing 0 of 7275, stopped at crit. pts 0
+disc, 2 sigma                      R=2.400 max_(r=R) rho/(pi R)=0.3779  max inside/max on r=R=0.9990  sup|zhat|/R on B_2R=1.867  area test: 16.585 +- 0.334 exact 16.477  lines crossing a pairing 0 of 9223, stopped at crit. pts 0
+disc, 3 sigma                      R=3.300 max_(r=R) rho/(pi R)=0.3726  max inside/max on r=R=0.9990  sup|zhat|/R on B_2R=1.877  area test: 31.522 +- 0.538 exact 31.152  lines crossing a pairing 0 of 9332, stopped at crit. pts 0
+annulus: sigma between pair        R=2.700 max_(r=R) rho/(pi R)=0.3619  max inside/max on r=R=0.9993  sup|zhat|/R on B_2R=1.903  area test: 21.174 +- 0.343 exact 20.854  lines crossing a pairing 15 of 9405, stopped at crit. pts 0
+annulus: circle of axis+sigma      R=2.800 max_(r=R) rho/(pi R)=0.3596  max inside/max on r=R=0.9990  sup|zhat|/R on B_2R=1.907  area test: 22.764 +- 0.375 exact 22.427  lines crossing a pairing 11 of 9417, stopped at crit. pts 0
+one-holed torus + sigma            R=3.700 max_(r=R) rho/(pi R)=0.3455  max inside/max on r=R=0.9992  sup|zhat|/R on B_2R=1.939  area test: 39.088 +- 0.701 exact 39.161  lines crossing a pairing 9 of 9551, stopped at crit. pts 0

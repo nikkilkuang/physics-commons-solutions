@@ -1,0 +1,1 @@
+T=0.35 nodes/period=6: zeros outside (pairs) 0, min|dZbar/dZ| 0.0251; Newton |W| for 40, 80, 160 modes: 0.99572(2e-16), 0.99566(1e-16), 0.99567(2e-16)  (11 s)

@@ -1,0 +1,34 @@
+nodes   4510: max C_S=5.41  osc f on Sigma=0.68  0<=rho<=0.9863 R  sup_Da|grad rho|_q=3.1428  Hoelder-1/2 quotient=2.907  on sigma: max|d_nu rho|=0.221, max|d_tau rho|=1.305  |grad rho|_q at e=0.0000
+     f_n=f+pert/4: sup_Da|rho_n-rho|=2.038e-01  sup_Da|grad(rho_n-rho)|=1.099e+00   times n: 4.394
+     f_n=f+pert/8: sup_Da|rho_n-rho|=9.690e-02  sup_Da|grad(rho_n-rho)|=5.387e-01   times n: 4.309
+     f_n=f+pert/16: sup_Da|rho_n-rho|=4.448e-02  sup_Da|grad(rho_n-rho)|=2.728e-01   times n: 4.364
+     f_n=f+pert/32: sup_Da|rho_n-rho|=2.102e-02  sup_Da|grad(rho_n-rho)|=1.353e-01   times n: 4.329
+     f_n=f+pert/64: sup_Da|rho_n-rho|=1.039e-02  sup_Da|grad(rho_n-rho)|=6.721e-02   times n: 4.302
+nodes  17795: max C_S=5.68  osc f on Sigma=0.68  0<=rho<=0.9846 R  sup_Da|grad rho|_q=3.2261  Hoelder-1/2 quotient=3.938  on sigma: max|d_nu rho|=0.247, max|d_tau rho|=1.331  |grad rho|_q at e=0.0000
+     f_n=f+pert/4: sup_Da|rho_n-rho|=2.280e-01  sup_Da|grad(rho_n-rho)|=1.434e+00   times n: 5.737
+     f_n=f+pert/8: sup_Da|rho_n-rho|=1.064e-01  sup_Da|grad(rho_n-rho)|=7.646e-01   times n: 6.117
+     f_n=f+pert/16: sup_Da|rho_n-rho|=5.100e-02  sup_Da|grad(rho_n-rho)|=3.607e-01   times n: 5.771
+     f_n=f+pert/32: sup_Da|rho_n-rho|=2.464e-02  sup_Da|grad(rho_n-rho)|=1.750e-01   times n: 5.599
+     f_n=f+pert/64: sup_Da|rho_n-rho|=1.207e-02  sup_Da|grad(rho_n-rho)|=8.696e-02   times n: 5.565
+nodes  70690: max C_S=5.66  osc f on Sigma=0.68  0<=rho<=0.9839 R  sup_Da|grad rho|_q=3.2272  Hoelder-1/2 quotient=4.029  on sigma: max|d_nu rho|=0.251, max|d_tau rho|=1.340  |grad rho|_q at e=0.0000
+     f_n=f+pert/4: sup_Da|rho_n-rho|=2.349e-01  sup_Da|grad(rho_n-rho)|=1.542e+00   times n: 6.170
+     f_n=f+pert/8: sup_Da|rho_n-rho|=1.137e-01  sup_Da|grad(rho_n-rho)|=8.631e-01   times n: 6.905
+     f_n=f+pert/16: sup_Da|rho_n-rho|=5.362e-02  sup_Da|grad(rho_n-rho)|=4.194e-01   times n: 6.710
+     f_n=f+pert/32: sup_Da|rho_n-rho|=2.585e-02  sup_Da|grad(rho_n-rho)|=2.041e-01   times n: 6.533
+     f_n=f+pert/64: sup_Da|rho_n-rho|=1.265e-02  sup_Da|grad(rho_n-rho)|=1.004e-01   times n: 6.427
+gradient difference between meshes at the common nodes of D_a: max 0.5323, on sigma max 0.0402, median 0.00356
+   quantiles 90/99/99.9%: 0.0136 0.0923 0.4239
+   worst: (2.181,-2.115) diff 0.5323  dist to e 0.619, to Gamma_c 2.015, to Sigma 1.641, b=2.181, r=3.04, local h=0.099
+   worst: (2.087,-2.283) diff 0.4459  dist to e 0.619, to Gamma_c 2.185, to Sigma 1.596, b=2.087, r=3.09, local h=0.094
+   worst: (1.996,-2.372) diff 0.4377  dist to e 0.616, to Gamma_c 2.279, to Sigma 1.540, b=1.996, r=3.10, local h=0.096
+   worst: (2.191,-1.822) diff 0.4142  dist to e 0.596, to Gamma_c 1.722, to Sigma 1.602, b=2.191, r=2.85, local h=0.095
+   worst: (1.992,-2.013) diff 0.3571  dist to e 0.408, to Gamma_c 1.922, to Sigma 1.434, b=1.992, r=2.83, local h=0.083
+   worst: (2.165,-1.982) diff 0.3100  dist to e 0.571, to Gamma_c 1.882, to Sigma 1.599, b=2.165, r=2.94, local h=0.098
+gradient difference between meshes at the common nodes of D_a: max 0.3296, on sigma max 0.0201, median 0.00135
+   quantiles 90/99/99.9%: 0.0052 0.0374 0.2122
+   worst: (2.202,-2.182) diff 0.3296  dist to e 0.665, to Gamma_c 2.082, to Sigma 1.678, b=2.202, r=3.10, local h=0.050
+   worst: (2.181,-2.115) diff 0.3270  dist to e 0.619, to Gamma_c 2.015, to Sigma 1.641, b=2.181, r=3.04, local h=0.050
+   worst: (2.155,-2.266) diff 0.3057  dist to e 0.665, to Gamma_c 2.166, to Sigma 1.655, b=2.155, r=3.13, local h=0.049
+   worst: (2.240,-2.008) diff 0.3023  dist to e 0.649, to Gamma_c 1.908, to Sigma 1.676, b=2.240, r=3.01, local h=0.050
+   worst: (2.141,-2.203) diff 0.2953  dist to e 0.621, to Gamma_c 2.104, to Sigma 1.625, b=2.141, r=3.07, local h=0.047
+   worst: (2.247,-2.074) diff 0.2692  dist to e 0.670, to Gamma_c 1.975, to Sigma 1.697, b=2.247, r=3.06, local h=0.051

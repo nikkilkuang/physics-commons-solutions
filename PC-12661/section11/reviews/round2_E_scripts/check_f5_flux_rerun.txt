@@ -1,0 +1,8 @@
+PASS U = -m/r + O(r^-2)
+PASS alpha = -a^2 sin^2/(2 r^2) + O(r^-3)
+PASS flux through |x| = r tends to 16*pi*m = 16 pi m
+ALL PASS
+
+real	0m3.067s
+user	0m2.766s
+sys	0m0.068s

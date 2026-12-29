@@ -1,0 +1,19 @@
+no interior: max g/R = 2.0220493773726065 (exact 2)
+p at theta=2.2: g_p/R=1.0023, max g/R=1.0070, bound pi sin^2=0.0048, active weights 52
+p at theta=11.2: g_p/R=1.4038, max g/R=1.4065, bound pi sin^2=0.1196, active weights 43
+p at theta=11.2: g_p/R=1.4051, max g/R=1.4071, bound pi sin^2=0.1196, active weights 33
+p at theta=20.2: g_p/R=1.4426, max g/R=1.5022, bound pi sin^2=0.3764, active weights 55
+p at theta=20.2: g_p/R=1.5581, max g/R=1.5624, bound pi sin^2=0.3764, active weights 18
+p at theta=29.2: g_p/R=1.6763, max g/R=1.7244, bound pi sin^2=0.7501, active weights 17
+p at theta=38.2: g_p/R=1.7676, max g/R=1.8113, bound pi sin^2=1.2041, active weights 15
+p at theta=38.2: g_p/R=1.7724, max g/R=1.7743, bound pi sin^2=1.2041, active weights 15
+p at theta=47.2: g_p/R=1.8481, max g/R=1.8497, bound pi sin^2=1.6940, active weights 24
+p at theta=47.2: g_p/R=1.8497, max g/R=1.8517, bound pi sin^2=1.6940, active weights 19
+p at theta=56.2: g_p/R=1.9129, max g/R=1.9141, bound pi sin^2=2.1719, active weights 15
+p at theta=65.2: g_p/R=1.9559, max g/R=1.9571, bound pi sin^2=2.5909, active weights 13
+p at theta=65.2: g_p/R=1.9585, max g/R=1.9783, bound pi sin^2=2.5909, active weights 10
+p at theta=74.2: g_p/R=1.9895, max g/R=2.0087, bound pi sin^2=2.9101, active weights 7
+p at theta=83.2: g_p/R=2.0129, max g/R=2.0216, bound pi sin^2=3.0982, active weights 2
+p at theta=83.2: g_p/R=2.0144, max g/R=2.0194, bound pi sin^2=3.0982, active weights 4
+p at theta=83.2: g_p/R=2.0179, max g/R=2.0181, bound pi sin^2=3.0982, active weights 6
+largest value found 2.0179189063671443  proved bound pi

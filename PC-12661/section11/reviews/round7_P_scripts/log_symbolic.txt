@@ -1,0 +1,8 @@
+det A = 1 in every chart: True
+Fermi: A^12 = -N**2*f1*f2/sqrt(G**2*N**2*f1**2 + G**2 + N**2*f2**2)  -> 0 if f2=0: True ; A^11, A^22 at f2=0: G/sqrt(N**2*f1**2 + 1) , sqrt(N**2*f1**2 + 1)/G
+chart with q12!=0, f2=0: A^12*sqrt(det)= -q12
+(PMP)(Pa).(Pb) = Ma.b for every M (symmetry not needed): True
+5.5 bracket: True
+(b15): du^2+dv^2 proportional to qb: [0, 0] ; Jacobian = A grad u . grad u: True
+(b15): A grad v = -(u_2,-u_1): True True
+(b5): Dirichlet integral = -2*pi/log(e)

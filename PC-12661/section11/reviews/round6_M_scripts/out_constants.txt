@@ -1,0 +1,10 @@
+PASS C1 (1/pi) int |t sin/(1-2t cos+t^2)| = (2/pi) log((1+t)/(1-t)), t=0.5  0.699398305132
+PASS C1 (1/pi) int |t sin/(1-2t cos+t^2)| = (2/pi) log((1+t)/(1-t)), t=0.3333  0.441271200305
+PASS C1 (1/pi) int |t sin/(1-2t cos+t^2)| = (2/pi) log((1+t)/(1-t)), t=0.9  1.87448807267
+PASS C2 2 log 3 = 2.1972..., 2 + 2 log 3 < 4.2  4.1972246
+PASS C3 sup |z_bar - z| on r=2R over 300 random boundary values is below 2 log 3 R  1.6971 < 2.1972
+PASS C3 sup |z_bar| on r=2R is below 4.2 R  2.4993
+PASS C4 d_r w_2 at r=R equals -2m/(pi R sin theta)
+PASS C4 d_r (rho(1-R^2/r^2)) at r=R equals 2 sin theta
+PASS C5 gamma_n = a_n (sin(n pi/2) - i cos(n pi/2)) gives u', and Z+gamma_n Z^-n commutes with Z -> -conj(Z)  max residual 7.89e-31
+summary: 9 of 9 checks passed

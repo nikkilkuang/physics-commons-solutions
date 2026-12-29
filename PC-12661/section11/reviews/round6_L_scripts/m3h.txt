@@ -1,0 +1,3 @@
+R 1.1870 n 100 t 0.022363 L 5 N 400 Mc 30 nphi 8000 k 80: modulus 0.0524; core critical points [(0.4601+0.6401j)]; other one at r/R=1.0000000 angle 0.9345 (|D|=1e-15) rho_bar 0.73398; |f_r(R)|<=0.97
+   curvature without interface -507.99319, interface terms (K and mean curvature jump) -6.86881, grad U 430.32368, 2P 84.58732 [part of the critical point at dB_R: 57.9526], SUM 4.90e-02
+   17 s

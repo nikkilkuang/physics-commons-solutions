@@ -1,0 +1,14 @@
+seed 170 k 2 p 4: max/(pi R) 0.33625 excess 1.3e-06; min nodes/max -8.66e-03 fine -8.68e-03 at (x,theta)=(-0.6973,1.4726) r/R=0.121;  857546 unknowns 58s 4.1 GB
+seed 170 k 2 p 6: max/(pi R) 0.34168 excess 2.2e-16; min nodes/max -9.91e-03 fine -1.04e-02 at (x,theta)=(-0.3214,1.3172) r/R=0.177; change on r=R 3.41e-02 1347542 unknowns 153s 9.1 GB
+Not enough memory to perform factorization.
+Traceback (most recent call last):
+  File "/tmp/refI_round4/mine/seed_h.py", line 11, in <module>
+    t0 = time.time(); o = OrbitHP(c.r0, c.R, Nx*k, Nt*k, holes, handles, p); u = o.solve(A); q = o.used; mx = u[q].max(); mR = u[o.top].max()
+                                                                                 ^^^^^^^^^^
+  File "/tmp/refI_round4/checks/orbit_hp.py", line 61, in solve
+    lu = spla.splu(L, permc_spec='MMD_AT_PLUS_A', diag_pivot_thresh=0., options=dict(SymmetricMode=True)); v = lu.solve(rhs[fr]); v += lu.solve(rhs[fr]-L@v)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/sparse/linalg/_dsolve/linsolve.py", line 428, in splu
+    return _superlu.gstrf(N, A.nnz, A.data, indices, indptr,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+MemoryError

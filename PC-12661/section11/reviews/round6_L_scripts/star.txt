@@ -1,0 +1,1 @@
+t* = 0.724365: r/R-1 = -8.3e-08, angle 0.9329, min |dZbar^e/dZ| on r=R: 3.8e-04

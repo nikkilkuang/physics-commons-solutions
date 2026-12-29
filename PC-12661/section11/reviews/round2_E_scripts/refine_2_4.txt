@@ -1,0 +1,8 @@
+seed  38: k=2: max/(pi R) 0.3785, excess 5.3e-02, min -1.0e-01 (2 s) | k=4: max/(pi R) 0.3721, excess 9.1e-03, min -4.3e-02 (16 s)
+seed  54: k=2: max/(pi R) 0.3489, excess 1.4e-02, min -2.9e-01 (2 s) | k=4: max/(pi R) 0.4084, excess 4.4e-03, min -4.6e-01 (19 s)
+seed  62: k=2: max/(pi R) 0.2524, excess 6.3e-02, min -4.9e-01 (2 s) | k=4: max/(pi R) 0.2879, excess 2.1e-02, min -6.5e-01 (18 s)
+seed 112: k=2: max/(pi R) 0.1569, excess 1.5e-01, min -3.8e-02 (2 s) | k=4: max/(pi R) 0.1719, excess 8.7e-02, min -1.8e-02 (16 s)
+seed 170: k=2: max/(pi R) 0.2536, excess 2.1e-01, min -2.7e-01 (3 s) | k=4: max/(pi R) 0.2651, excess 8.5e-02, min -5.2e-01 (19 s)
+seed 304: k=2: max/(pi R) 0.2168, excess 4.3e-01, min -2.7e-01 (3 s) | k=4: max/(pi R) 0.2328, excess 2.9e-01, min -3.3e-01 (19 s)
+seed 306: k=2: max/(pi R) 0.3207, excess 3.0e-01, min -3.6e-01 (3 s) | k=4: max/(pi R) 0.3425, excess 1.3e-01, min -4.1e-01 (22 s)
+real	0m40.656s

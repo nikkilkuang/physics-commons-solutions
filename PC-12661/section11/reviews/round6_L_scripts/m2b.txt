@@ -1,0 +1,3 @@
+residual 1.0e-14; critical points [(0.66185-0.85717j), (1.18481+0.89815j)] 2P = 155.536382
+n 40 t 0.150 L 10 N 1600 Mc 30: max|df| in the ring 2.29; core_R -259.55365 core_U 79.43947 ring_K 1.21502 ring_b -15.60795 ring_U 14.95468 ext_U 0.08766 twoP 179.47426 | critical points 2 | SUM (=16 pi m=0): 9.50e-03
+   29 s

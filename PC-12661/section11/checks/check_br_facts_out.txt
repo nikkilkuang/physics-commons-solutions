@@ -1,0 +1,16 @@
+PASS (b3) Re(k y^2 dybar^2) = k1 (t^2 dt^2 - t^4 dphi^2) + 2 k2 t^3 dt dphi
+PASS (b3) this is a delta + b y.y + c (y.yperp + yperp.y) with a=-k1 t^2, b=2 k1, c=k2
+PASS (b3) Re(k y dybar) = k1 t dt + k2 t^2 dphi (invariant 1-form)
+PASS (b3) u'(t)/2t = (1/2) int_0^1 u''(tau t) dtau, for an example
+PASS (b5) Dirichlet integral of the cut-off function = 2 pi/log(1/eps)
+PASS (b5) the cut-off function is 0 at r=eps^2 and 1 at r=eps
+PASS (b11) 1/(k(1/zeta)-w0) = zeta + O(zeta^2)
+PASS (b11) complement of the image of Z+lam R^2/Z: diameter/R = 4.0000 <= 4, equality for the segment
+PASS (b12) Laplacian of the odd Kelvin reflection
+PASS (b12) value and gradient agree on |y|=1
+PASS (b13) Im F/(2 pi) = -(1/pi) t sin/(1-2t cos+t^2), Re F = Poisson kernel
+PASS (b14) the averaged chart: g acts as multiplication by lambda
+PASS Theorem 2.2 of arXiv:1903.11301 for affine maps: <A grad(u o F), grad(u o F)> = |grad u|^2 Jac F, det A = 1
+PASS (b15) A grad Re F = (d2 Im F, -d1 Im F), A grad Im F = (-d2 Re F, d1 Re F) for affine F
+PASS its complex dilatation (1.6) is that of F
+ALL PASS
