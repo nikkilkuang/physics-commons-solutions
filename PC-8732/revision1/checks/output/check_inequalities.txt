@@ -1,0 +1,83 @@
+ok   A(i) S(F|C) <= S(N), 500 random non-Gaussian states of three oscillators: smallest slack 1.18e-02
+ok   A(i) S(F|C) <= S(N), 500 random non-Gaussian states of three oscillators: smallest slack 6.57e-03
+ok   A(i) S(F|C) <= S(N), 500 random non-Gaussian states of three oscillators: smallest slack 1.22e-02
+ok   A(ii) monotone, 6000 cases: smallest slack 1.77e-05
+ok   A(ii) concave, 6000 cases: smallest slack 4.81e-05
+ok   A(ii) S(lN) <= l S(N), 6000 cases: smallest slack 3.75e-06
+ok   A(iii) S(N+N') <= S(N) + Tr g(N'), 6000 cases: smallest slack 5.85e-05
+ok   A(iii) Tr g(N') <= d g(Tr N'/d), 6000 cases: smallest slack 1.48e-04
+ok   section 5: Tr g(N) <= sum g(N_mumu), 6000 cases: smallest slack 2.87e-06
+ok   (9.1) subadditivity, 6000 cases: smallest slack 2.87e-06
+ok   (7.3) <delta^5, G delta^5> <= (sum theta)(sum theta <phi_i, G phi_i>), relative to Tr G, 6000 cases: smallest slack 3.78e-04
+ok   A(ii) monotone, 6000 cases: smallest slack 1.09e-04
+ok   A(ii) concave, 6000 cases: smallest slack 2.62e-05
+ok   A(ii) S(lN) <= l S(N), 6000 cases: smallest slack 2.43e-06
+ok   A(iii) S(N+N') <= S(N) + Tr g(N'), 6000 cases: smallest slack 8.57e-05
+ok   A(iii) Tr g(N') <= d g(Tr N'/d), 6000 cases: smallest slack 8.50e-05
+ok   section 5: Tr g(N) <= sum g(N_mumu), 6000 cases: smallest slack 2.10e-05
+ok   (9.1) subadditivity, 6000 cases: smallest slack 1.43e-05
+ok   (7.3) <delta^5, G delta^5> <= (sum theta)(sum theta <phi_i, G phi_i>), relative to Tr G, 6000 cases: smallest slack 1.09e-03
+ok   (8.2) lower bound, relative to g: smallest slack 8.41e-12
+ok   (8.2) upper bound, relative: smallest slack 8.41e-12
+ok   (8.3) g(a+b)-g(b) <= g(a): smallest slack 1.43e-09
+ok   (9.2) D g(N/D) <= D(1+ln(1+N/D)): smallest slack 5.00e-04
+ok   section 11: g(N) <= N(1+ln(1+1/N)): smallest slack 5.00e-19
+ok   (8.1) one period of a stationary state, 15 symbols x 84 pairs (eps, b): smallest slack 1.27e-01
+ok   (8.1) lower bound for the c: smallest slack 3.11e-03
+ok   (8.1) one period of a stationary state, 15 symbols x 84 pairs (eps, b): smallest slack 5.67e-01
+ok   (8.1) lower bound for the c: smallest slack 1.44e-02
+ok   (8.1) one period of a stationary state, 15 symbols x 84 pairs (eps, b): smallest slack 4.11e-01
+ok   (8.1) lower bound for the c: smallest slack 4.72e-03
+ok   (8.1) one period of a stationary state, 15 symbols x 84 pairs (eps, b): smallest slack 1.50e-01
+ok   (8.1) lower bound for the c: smallest slack 5.35e-03
+ok   (4.5) largest eigenvalue of [e_k, e_k'^*] <= 1+eps', 20 random reflection laws with errors: smallest slack 2.25e-02
+ok         C computed directly from (4.1), (4.3), and [e_k, f_i^*] = 0: minus largest difference: smallest slack -1.55e-15
+ok   section 7: |Z~_(m'+k)|^2 <= (1+eps_5)^2/q: smallest slack 8.16e+00
+ok   (4.5) largest eigenvalue of [e_k, e_k'^*] <= 1+eps', 20 random reflection laws with errors: smallest slack 8.61e-03
+ok         C computed directly from (4.1), (4.3), and [e_k, f_i^*] = 0: minus largest difference: smallest slack -2.33e-15
+ok   section 7: |Z~_(m'+k)|^2 <= (1+eps_5)^2/q: smallest slack 3.27e+00
+ok   (9.3) Tr g(X) <= Tr_Q N + (number added to N) dim Q + Tr X h, number added 0e+00, 3000 cases: smallest slack 3.67e-06
+ok   (2.7) L - 2 lam - 2P <= n_P P <= L - 2 lam: smallest slack 2.11e-05
+ok   section 2: all packets of the periods lie between lam and L - lam: smallest slack 2.28e-02
+ok   (9.2) packets between -lam and L+lam that are in no period <= (4 lam + 2P)/T + 1: smallest slack 5.36e-02
+ok   (7.3) sum_k <delta_k^4, G delta_k^4> <= |Theta|^2 Tr G, up to three channels, 3000 cases, relative: smallest slack 2.58e-03
+ok   Lemma D: Tr P N <= (|I|+lambda)/(2 pi) int N, functions of one channel that lie in an interval, |I| = 400: smallest slack 2.75e-02
+      Tr P N divided by |I|/(2 pi) int N: 0.820, 0.973, 0.989
+ok   Lemma D: Tr P N <= (|I|+lambda)/(2 pi) int N, functions of one channel that lie in an interval, |I| = 700: smallest slack 3.74e-02
+      Tr P N divided by |I|/(2 pi) int N: 0.882, 0.982, 0.993
+ok   Lemma D: logarithmic term, |I|/lambda = 1 ... 5000: smallest slack 1.28e+00
+ok   Lemma D: pointwise bounds for the Fourier transform of chi: smallest slack 2.24e-08
+ok   (9.3), (9.4): average over the offsets of Tr g on the functions orthogonal to the lattice, cuts tilted by 0.39 lambda, relative: smallest slack 6.14e-01
+ok   Lemma D for the functions of all channels together and the packets (orthonormal up to 4e-12), relative: smallest slack 3.00e-01
+ok   section 9: Tr_Q N_H <= (L+5 lambda)/(2 pi) int N_H - [(L+2 lambda)/T - 1] N_alpha in every channel, relative: smallest slack 3.18e-01
+ok   (9.3), (9.4): average over the offsets of Tr g on the functions orthogonal to the lattice, cuts tilted by 0.43 lambda, relative: smallest slack 5.04e-01
+ok   Lemma D for the functions of all channels together and the packets (orthonormal up to 3e-12), relative: smallest slack 3.02e-01
+ok   section 9: Tr_Q N_H <= (L+5 lambda)/(2 pi) int N_H - [(L+2 lambda)/T - 1] N_alpha in every channel, relative: smallest slack 3.20e-01
+ok   (10.2) S(R_1) - S(R_2) <= sum_x p_x [S_x(R_1) - S_x(R_2)], label read off from what is left, 400 states (largest difference 0.73): smallest slack 1.87e-06
+ok   (10.5) S(R(u_P)) - S(R(u)) <= sum over the slots + S(Q): smallest slack 1.86e-08
+ok   section 10: S_x(R_1) - S_x(R_2) <= S_x(F) (labels that are left out): smallest slack 6.95e-07
+ok   (10.2) S(R_1) - S(R_2) <= sum_x p_x [S_x(R_1) - S_x(R_2)], label read off from what is left, 400 states (largest difference 0.73): smallest slack 7.03e-07
+ok   (10.5) S(R(u_P)) - S(R(u)) <= sum over the slots + S(Q): smallest slack 3.91e-07
+ok   section 10: S_x(R_1) - S_x(R_2) <= S_x(F) (labels that are left out): smallest slack 3.13e-07
+ok   (10.3) label read off from the earlier radiation: S(R_1) - S(R_2) <= sum_x p_x [...]_x + entropy of p_x, 400 states (largest cost 0.40): smallest slack 0.00e+00
+ok   (10.3) label read off from the earlier radiation: S(R_1) - S(R_2) <= sum_x p_x [...]_x + entropy of p_x, 400 states (largest cost 0.36): smallest slack 0.00e+00
+ok   section 10: 535 functions of N(u), 479 of them before u_P and in the slots (orthonormal up to 1e-06), 56 in Q; part of the functions of Q with 2 w_0 < w < w_3/2 that is farther than rho from all cuts, w_0 rho = 6, 12, 24, 48: 3e-01, 5e-02, 4e-03, 2e-04: smallest slack 8.47e-04
+ok   section 10: quanta in Q <= 2 N_w + 2 N_cut, random second moments, relative: smallest slack 8.70e-01
+ok   section 10: 535 functions of N(u), 457 of them before u_P and in the slots (orthonormal up to 1e-06), 78 in Q; part of the functions of Q with 2 w_0 < w < w_3/2 that is farther than rho from all cuts, w_0 rho = 6, 12, 24, 48: 3e-01, 5e-02, 4e-03, 1e-04: smallest slack 9.01e-04
+ok   section 10: quanta in Q <= 2 N_w + 2 N_cut, random second moments, relative: smallest slack 8.91e-01
+ok   section 1, remark to (5): an ideal hole with B_lin and any given second moments, 60 random cases (error 8e-15); smallest eigenvalue of 1-BB* and of N_b: smallest slack 1.00e-12
+ok   section 10, algebra for a single cut around the slots: commutators of the added functions with the modes of the slots for delta = 1e-10, 1e-12, 1e-14 of the slots: 5e-06, 4e-07, 4e-08: smallest slack 3.59e-07
+ok   (9.3) Tr g(X) <= Tr_Q N + (number added to N) dim Q + Tr X h, number added 1e-09, 3000 cases: smallest slack 7.12e-08
+ok   (3.2) continuity of S(F|E), 1500 pairs of states of an oscillator and a finite system, relative to the bound: smallest slack 8.70e-01
+ok   (3.2) S(F|R) of pure Gaussian states and disturbed ones, 1500 pairs, relative to the bound: smallest slack 9.77e-01
+ok         S(F|R) = -S(F|E) in a pure state: minus largest difference: smallest slack -5.10e-13
+ok   (3.2) continuity of S(F|E), 1500 pairs of states of an oscillator and a finite system, relative to the bound: smallest slack 8.69e-01
+ok   (3.2) S(F|R) of pure Gaussian states and disturbed ones, 1500 pairs, relative to the bound: smallest slack 9.69e-01
+ok         S(F|R) = -S(F|E) in a pure state: minus largest difference: smallest slack -2.42e-13
+ok   (7.4) from (7.2), (3.3), (3.2), 5000 random cases, relative: smallest slack 1.00e-12
+ok   (7.4), the part with delta_5 alone, relative: smallest slack 4.07e-02
+ok   (7.4), the other part is the same on both sides: smallest slack 9.99e-01
+ok   (8.4) from (7.4), (8.1), (8.3), relative: smallest slack 1.45e-08
+ok   (9.5) from Lemma D and (9.4), relative: smallest slack 1.03e-10
+ok   (11.1) from (0.1) and (3c), relative: smallest slack 1.02e-06
+ALL CHECKS PASSED

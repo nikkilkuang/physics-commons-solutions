@@ -1,0 +1,32 @@
+329 modes, T = 4.19, P = 134, 3 periods of 32 packets, k1 = 8, k2 = 16, q = 0.05; 37 offsets
+size of the disturbance 3e-06: delta_5 = 1.12e-06; largest commutator of a c of the ideal hole with what has gone out of the true hole: 7.0e-07
+  ok         the same for the ideal hole: 2.17343e-10 <= 1e-09
+  ok   (3.2) S_x(F|R) - S0(F|R0), largest: 5.79096e-08 <= 0.00255655
+  ok         largest part of the bound that is used: 2.25928e-05 <= 1
+  ok   (3.3) S0(F|R0) - bound in the ideal state, largest: -0.164807 <= 0
+  ok   section 7: N0 <= N_x + delta_5 M, minus smallest eigenvalue: -5.0795e-16 <= 1e-10
+  ok   section 7: Tr M: 16.675 <= 640
+  ok   (7.2) S(N0) - S(N_x), largest: 4.70447e-08 <= 0.00836307
+  ok   (7.4) mean over the offsets of the fall in the periods: 0.355684 <= 4.81309
+       without err_5 the bound is 4.7096; (L/T) err_5 = 0.1035
+size of the disturbance 0.0003: delta_5 = 1.12e-04; largest commutator of a c of the ideal hole with what has gone out of the true hole: 7.0e-05
+  ok         the same for the ideal hole: 2.17343e-10 <= 1e-09
+  ok   (3.2) S_x(F|R) - S0(F|R0), largest: 5.79369e-06 <= 0.125297
+  ok         largest part of the bound that is used: 4.60189e-05 <= 1
+  ok   (3.3) S0(F|R0) - bound in the ideal state, largest: -0.164807 <= 0
+  ok   section 7: N0 <= N_x + delta_5 M, minus smallest eigenvalue: -5.0939e-14 <= 1e-10
+  ok   section 7: Tr M: 16.675 <= 640
+  ok   (7.2) S(N0) - S(N_x), largest: 4.70262e-06 <= 0.508716
+  ok   (7.4) mean over the offsets of the fall in the periods: 0.355687 <= 10.8414
+       without err_5 the bound is 4.7097; (L/T) err_5 = 6.1317
+size of the disturbance 0.03: delta_5 = 1.12e-02; largest commutator of a c of the ideal hole with what has gone out of the true hole: 7.0e-03
+  ok         the same for the ideal hole: 2.17343e-10 <= 1e-09
+  ok   (3.2) S_x(F|R) - S0(F|R0), largest: 0.000606728 <= 5.96494
+  ok         largest part of the bound that is used: 0.000101595 <= 1
+  ok   (3.3) S0(F|R0) - bound in the ideal state, largest: -0.164807 <= 0
+  ok   section 7: N0 <= N_x + delta_5 M, minus smallest eigenvalue: -5.09359e-12 <= 1e-10
+  ok   section 7: Tr M: 16.675 <= 640
+  ok   (7.2) S(N0) - S(N_x), largest: 0.000451696 <= 18.6297
+  ok   (7.4) mean over the offsets of the fall in the periods: 0.355975 <= 236.843
+       without err_5 the bound is 4.7199; (L/T) err_5 = 232.1228
+ALL CHECKS PASSED

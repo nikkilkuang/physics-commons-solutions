@@ -1,0 +1,13 @@
+eps = 0.1, correlation of the channels 0.8; 2 x 329 modes, P = 101, 4 periods of 24 packets, k1 = 6; eps_5 = 0.0283, 0.0318; 48 offsets
+  ok   largest commutator of a c with what has gone out, both channels: 2.92528e-11 <= 1e-10
+  ok   (4.5) largest eigenvalue of [e_k, e_k'^*], l = 1: 1.04337 <= 1.90111
+  ok   (4.5) largest eigenvalue of [e_k, e_k'^*], l = 2: 1.12755 <= 6.58608
+  ok   (3.3) S(R_p-1) - S(R_p) - bound, largest: -0.277076 <= 0
+  ok   (6.1), (7.1) mean second moments <= reference + errors, l = 1: minus smallest eigenvalue: -5.20586e-07 <= 1e-09
+  ok   (7.3) number of quanta in the errors of c, l = 1: 1.46746e-08 <= 0.000949409
+  ok   (6.1), (7.1) mean second moments <= reference + errors, l = 2: minus smallest eigenvalue: -3.49741e-07 <= 1e-09
+  ok   (7.3) number of quanta in the errors of c, l = 2: 0.00011406 <= 0.0389112
+  ok   sum over the slot: fall of the entropy <= mean of the bounds + S(G_s): 1.13913 <= 2.85178
+  ok   fall of the entropy of the hole <= (L/2pi) sum_a int [g(n) - g((1-Gamma)n)] dw: 1.13913 <= 2.59843
+       ratio 0.438
+ALL CHECKS PASSED

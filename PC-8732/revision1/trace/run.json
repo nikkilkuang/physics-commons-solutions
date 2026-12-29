@@ -1,0 +1,45 @@
+{
+  "problem": "PC-8732",
+  "problem_title": "Hawking-radiation entropy at a finite radius with dynamical gravity",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-8732",
+  "run": "revision run on issue #11439 (the stationarity step of Step 4 / Theorem 9), 24-hour budget",
+  "model": "Claude Opus 5.6",
+  "harness": "Claude Code 2.1.358",
+  "effort": "max",
+  "mode": "autonomous, single agent with its own referee subagents, no human input during the run, in a container",
+  "budget_h": 24,
+  "start_utc": "2026-12-29T00:36:31Z",
+  "end_utc": "2026-12-29T12:41:05Z",
+  "end_note": "ended with the agent's own final message, about 11.9 hours before the deadline",
+  "wall_clock_h": 12.1,
+  "resumes": 1,
+  "resume_note": "the first session ended after about 70 minutes in an infrastructure error (a failed API call); the same session was resumed",
+  "api_cost_usd": 324,
+  "api_cost_note": "Claude Code's own total: the sum of the cost totals of the two parts of the session (before and after the resume)",
+  "subagents": {
+    "started": 16,
+    "role": "fresh-context referees of the same model (the last one started with the setting 'sonnet', but it ran on Claude Opus 5.6); their final answers are in this record as the results of the Agent calls (cut to 1000 characters), their reports in ../reviews/",
+    "events_in_trace": false
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "c2c0c34e7e3e31d28cc702159102ecb716e6b0cc80238e34fcc8daa8180dad76",
+    "bytes_gz": 790980,
+    "sha256_uncompressed": "e3c9acb09a994252ed20cf99b47ea092a413768bf90c37c5f94d3f28375e9398",
+    "bytes_uncompressed": 2745058,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": false,
+    "complete_note": "the whole main-agent session is included; the subagents' own events are not",
+    "events": 2647,
+    "t_first_utc": "2026-12-29T00:36:33Z",
+    "t_last_utc": "2026-12-29T12:41:04Z",
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

@@ -1,0 +1,30 @@
+eps = 0.02, depth of the modulation = 0.6, l = 2; band 0.45 to 1.95, 687 modes, T = 4.19, P = 201, 5 periods of 48 packets, k1 = 10, k2 = 20; eps_5 = |B-B_lin| = 0.0128; 62 offsets
+section 4: the packets c
+  ok   largest commutator of a c with what has gone out: 3.18104e-11 <= 1e-10
+  ok   (4.5) largest eigenvalue of [e_k, e_k'^*]: 1.17339 <= 4.21026
+  ok   (1.3) commutators of the a_j with packets more than D_0 earlier, largest ratio to theta_d: 0.00118949 <= 1
+       largest of them 2.2e-04, sum over all distances tau_1 = 5.8e-04
+section 3: one offset
+  ok   (3.3) S(R_p-1) - S(R_p) - bound, largest: -0.274334 <= 0
+  ok   (3.1) spread of the total fall between offsets: 0 <= 1e-08
+  ok   (3.1) total fall minus direct value: 0 <= 1e-08
+section 6: the average over all offsets
+  ok   (7.2) mean of S(F'|C) <= its value in the mean state: 0.239805 <= 0.239813
+  ok   (6.1), (7.1) mean second moments <= reference + errors: minus smallest eigenvalue: -6.64385e-08 <= 1e-09
+  ok   (7.3) number of quanta in the errors of c: 3.24764e-07 <= 0.00833024
+  ok   (7.2) mean of S(F'|C), with the measured number of quanta in the errors: 0.239805 <= 0.455307
+       for long periods with the packets c: 0.226149, without them: 0.226185; the c hold 0.00 times as many quanta as the f
+section 8: finite period
+  ok   (8.1) reference for one period: 0.229712 <= 0.286395
+  ok         not below the limit of long periods: 0.226149 <= 0.229712
+section 9: what is in no packet
+  ok   (9.1) S(G) - [packets at the ends + orthogonal to the lattice], largest: -0.00157838 <= 0
+  ok   (9.3) entropy orthogonal to the lattice - bound, largest: -0.0699108 <= 0
+  ok   (9.4) average over the offsets of Tr G Pi h Pi, relative difference to the integral with h~: 5.66816e-08 <= 0.0001
+  ok   (9.2) entropy of the packets at the ends: 0.660996 <= 3.0086
+  ok   sum: fall of the entropy <= average of all bounds: 1.21688 <= 2.98096
+  ok   Lemma D: Tr_Q N_H: 0.0689269 <= 0.0946914
+result
+  ok   fall of the entropy of the hole <= (L/2pi) int [g(n) - g((1-Gamma)n)] dw: 1.21688 <= 2.75288
+       ratio 0.442
+ALL CHECKS PASSED

@@ -1,0 +1,12 @@
+ok   1. average over one lattice: elements off the comb w-w' = 2 pi k/P vanish: 3.0e-12
+ok      elements on the comb keep their absolute value (they are not fixed by the diagonal): 9198 such elements beside the diagonal, up to 0.41 of it
+ok      average over positions and offsets: only the diagonal is left, (6.3): 8.5e-14
+ok   2. emission modulated with period 12 T, depth 0.8: S(F|C) from ONE lattice of period 12 T, divided by the stationary value, for different offsets: 0.9560 ... 0.9894
+ok      second moments averaged over positions and offsets = stationary ones: 5.3e-16
+ok      mean over the offsets <= stationary value: 0.9716
+ok   2. emission modulated with period 1 T, depth 0.8: S(F|C) from ONE lattice of period 12 T, divided by the stationary value, for different offsets: 0.9717 ... 1.0266
+ok      second moments averaged over positions and offsets = stationary ones: 5.6e-16
+ok      mean over the offsets <= stationary value: 0.9996
+ok   3. sharp band of width 2 pi/T, average over one lattice of spacing T: stationary: 9.8e-13
+ok      smooth packets (2.1), one per T: not stationary at the band edges: largest element beside the diagonal 0.16 of the largest one
+ALL CHECKS PASSED
