@@ -1,0 +1,36 @@
+Git metadata of submission/code/ (the agent's local repository; the .git folder itself is not included).
+
+Commit used for every run: d55b8349c1d4a2939936e9042452a1cd3a29d780
+Its tree: 2813f413ccf567981763d012c6c8d9c2d6682bb0
+The files in code/ are byte-identical to that commit (working tree clean). To check them against the tree:
+  cd code && git init -q && git add -A && git write-tree     # prints the tree hash above
+
+History (8 commits, newest first; author "agent", the container user; 6 of the commit messages
+end with a "Co-Authored-By: Claude Opus 5.6" trailer of the harness, whose address is not reproduced here):
+d55b8349c1d4a2939936e9042452a1cd3a29d780  2026-12-29T06:20:25+00:00  Key-figure tool: legend clear of the title, one shared axis label, leakage rounded up like the task
+41efc4a1c774676c2ca86483ca4f20038b74efc1  2026-12-29T06:06:53+00:00  README for the code
+9c093337153d13bc8583d024adff8c03478d86f5  2026-12-29T05:53:39+00:00  Review fixes: k-photon spectra without half-bin shift, solver stops with an error instead of silently, non-finite inputs handled per event, evaluation tool follows the task's rounding; key-figure tool
+0601c686e5c4e8e5125bb706635d8f9f3236f587  2026-12-29T04:26:01+00:00  tools: resource measurement; model file description corrected
+20b2457c402fcec1593610724736c5c5afc1de3c  2026-12-29T04:01:44+00:00  tools: proxy evaluation with the task's metric functions, mock prediction file, determinism test
+6163c393cfcddb6a141aad26182c71ca6f876eca  2026-12-29T03:51:25+00:00  v3: readable rewrite; density fit well-posed (two bounded Gaussians) and run to full convergence with a damped Newton method
+5681086856985b4da66fda3f8314509bead3dffd  2026-12-29T02:58:56+00:00  S2 charge correction: late tail and diffuse share, coefficients from regression on the S1-side expectation
+3e00ea56e2018acb4504004ce70519ec97eefd33  2026-12-29T02:14:54+00:00  Structured likelihood-ratio ER/NR score: top/bottom light response, photon counting, class densities, prior; train, predict, cv
+
+git ls-tree -r d55b8349c1d4a2939936e9042452a1cd3a29d780:
+100644 blob 7a60b85e148f80966a550e5ab6a762a907c69ca6	.gitignore
+100644 blob 8e24b5ea102a6fa6f41480cebf30c2bdc6714084	README.md
+100644 blob 61039ba9b618f18c89f7379a006fe98348485ee8	cv.py
+100644 blob 142fc96b8957a296d677e1eac555bc03b7008029	erllr/__init__.py
+100644 blob eb55363800a9fb859a968aa174879d91011b8413	erllr/density.py
+100644 blob 5a7354c2d0fb8b190e38b46ccb3f3b5a549e1ff8	erllr/io.py
+100644 blob f3745b7f6846956e74efafeb377d933c803523a1	erllr/model.py
+100644 blob 376efc3d2be578a908cad7e39af49aee756c96d1	erllr/photon.py
+100644 blob 4a3547eba78638f5b49f9677ed82aaf6839dc93b	erllr/s2charge.py
+100644 blob 99dfa7243ab2af185d52523dd371865babe5c4fb	erllr/toplrf.py
+100644 blob 4958d98398d26f1d6a08fdb7dd8593393339af38	predict.py
+100644 blob 8fbe8eae226f731a0f948344907e7a61280ad90e	tools/check_predictions.py
+100644 blob b0c2b611dc02d743cb4ec30056057818943f4ece	tools/evaluate_oof.py
+100644 blob ba9223d101534de2351baefe03fb6274abc7f6e7	tools/figure.py
+100644 blob eee657d0b96b31669eced87e65f73b442bac3dbb	tools/make_mock.py
+100644 blob 7f6bd86e1b0514e087c24723ee5d8471b974c1e2	tools/measure.py
+100644 blob 2902953fd6c425bbca46739267db6f5c7db64024	train.py

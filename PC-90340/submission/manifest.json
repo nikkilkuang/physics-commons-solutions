@@ -1,0 +1,421 @@
+{
+ "task": "xenon1t-er-nr",
+ "problem": "PC-90340",
+ "version": "1.1",
+ "task_commit": "6ead2e77bf24cb6387fe4d20d0eb94dc3b5576e3",
+ "written": "2026-12-29T08:39:56Z",
+ "title": "Structured likelihood ratio: photon counting, self-calibrated position and light maps, S2 charge correction, class-conditional densities",
+ "described_as": "results on the released simulated XENON1T-like events of Lopez-Fogliani, Perez and Ruiz de Austri (Zenodo 12103135), generated with the public XENON1T PaX simulator",
+ "code": {
+  "path": "code/",
+  "commit": "d55b8349c1d4a2939936e9042452a1cd3a29d780",
+  "entry_points": {
+   "train": "train.py",
+   "predict": "predict.py",
+   "validation_proxy": "cv.py"
+  }
+ },
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "seed_to_use_if_one_file_is_needed": 1,
+ "commands": {
+  "train": "python train.py --data /data/public --manifest ../training_manifest.txt --seed K --out ../model/seed_K",
+  "predict": "python predict.py --data FILE.npz --model ../model/seed_K --out predictions.csv",
+  "validation_proxy": "python cv.py --data /data/public --manifest ../training_manifest.txt --seed K --out ../val/oof_seed_K.csv",
+  "note": "run from code/",
+  "evaluate_proxy": "python tools/evaluate_oof.py --data /data/public --task /task --scores ../val/oof_seed_K.csv --reference ../val/oof_reference_pilot_C_seed_0.csv"
+ },
+ "models": {
+  "seed_1": {
+   "file": "model/seed_1/model.npz",
+   "bytes": 213162,
+   "sha256": "2984c7d2b7d3ada0038a42b8d5f468ce504730fe9d8b02d42e9d762d2fcb5a43"
+  },
+  "seed_2": {
+   "file": "model/seed_2/model.npz",
+   "bytes": 213162,
+   "sha256": "2f912ccc0a555110beed602101ddc127fa0205da32aa7a2adf788801eaedadd2"
+  },
+  "seed_3": {
+   "file": "model/seed_3/model.npz",
+   "bytes": 213162,
+   "sha256": "2ce0e086f157d23605d48e065d270f5e62f388147f17f24e0f2019809c89eb25"
+  }
+ },
+ "model_file_contents": {
+  "note": "all arrays of model.npz with their shapes (the same for the three seeds): network weights of the bottom-array response, photon area spectra, top-array response, coefficients. No per-event data, no table keyed on event content.",
+  "arrays": {
+   "seed": [],
+   "bottom_live": [
+    121
+   ],
+   "bottom_G": [
+    12,
+    240
+   ],
+   "bottom_m1": [],
+   "bottom_nnets": [],
+   "bottom_net0_0": [
+    3,
+    64
+   ],
+   "bottom_net0_1": [
+    64
+   ],
+   "bottom_net0_2": [
+    64,
+    64
+   ],
+   "bottom_net0_3": [
+    64
+   ],
+   "bottom_net0_4": [
+    64,
+    100
+   ],
+   "bottom_net0_5": [
+    100
+   ],
+   "bottom_net1_0": [
+    3,
+    64
+   ],
+   "bottom_net1_1": [
+    64
+   ],
+   "bottom_net1_2": [
+    64,
+    64
+   ],
+   "bottom_net1_3": [
+    64
+   ],
+   "bottom_net1_4": [
+    64,
+    100
+   ],
+   "bottom_net1_5": [
+    100
+   ],
+   "top_live": [
+    127
+   ],
+   "top_R": [
+    7
+   ],
+   "top_lg": [
+    127
+   ],
+   "top_F": [
+    15
+   ],
+   "charge_diffuse": [
+    112
+   ],
+   "charge_width": [
+    2
+   ],
+   "charge_lo": [
+    6
+   ],
+   "charge_hi": [
+    6
+   ],
+   "charge_mean": [
+    6
+   ],
+   "charge_coef": [
+    6
+   ],
+   "charge_z": [
+    6
+   ],
+   "charge_r2": [],
+   "density_knots": [
+    9
+   ],
+   "density_centre": [],
+   "density_light_m": [],
+   "density_light_s": [],
+   "density_loss": [],
+   "density_n_iter": [],
+   "density_decrement": [],
+   "density_shared": [
+    180
+   ],
+   "density_yield": [
+    2,
+    15
+   ],
+   "density_shape": [
+    2,
+    4,
+    6
+   ],
+   "prior_knots": [
+    8
+   ],
+   "prior_coef": [
+    16
+   ]
+  },
+  "numbers_in_total": 25554
+ },
+ "training_manifest": {
+  "file": "training_manifest.txt",
+  "events": 40538,
+  "sha256": "73d33745b6dcfada38cfe1707c424cbd7accfbb0096ac62b50ca00009d2c46ed",
+  "content": "all train and validation events of the official split; no test or test_aux event"
+ },
+ "environment": {
+  "lock": "environment/freeze.txt",
+  "python": "3.12.16",
+  "note": "PyTorch (CPU build) is needed for training and prediction"
+ },
+ "resources": {
+  "declared": {
+   "cores": 4,
+   "gpu": "none",
+   "network": "none",
+   "ram_gb": 2,
+   "wall_h_per_training": 0.1,
+   "wall_h_three_trainings": 0.2
+  },
+  "measured_on": "Intel(R) Xeon(R) Platinum 8275CL CPU @ 3.00GHz, 4 pinned cores, 4 threads",
+  "training_per_seed": {
+   "1": {
+    "wall_s": 159.5,
+    "cpu_s": 374.1,
+    "peak_ram_gb": 1.22,
+    "cores": 4
+   },
+   "2": {
+    "wall_s": 234.8,
+    "cpu_s": 544.3,
+    "peak_ram_gb": 1.15,
+    "cores": 4
+   },
+   "3": {
+    "wall_s": 160.9,
+    "cpu_s": 375.0,
+    "peak_ram_gb": 1.13,
+    "cores": 4
+   }
+  },
+  "prediction_6757_mock_events": {
+   "1": {
+    "wall_s": 11.0,
+    "cpu_s": 13.0,
+    "peak_ram_gb": 0.38,
+    "cores": 4
+   },
+   "2": {
+    "wall_s": 11.2,
+    "cpu_s": 13.0,
+    "peak_ram_gb": 0.38,
+    "cores": 4
+   },
+   "3": {
+    "wall_s": 13.5,
+    "cpu_s": 15.6,
+    "peak_ram_gb": 0.39,
+    "cores": 4
+   }
+  },
+  "prediction_21329_events": {
+   "wall_s": 26.0,
+   "cpu_s": 29.9,
+   "peak_ram_gb": 0.54,
+   "cores": 4
+  }
+ },
+ "notes_for_the_evaluator": [
+  "Retraining: train.py opens the complete ER.npz and NR500.npz of the data folder and then keeps only the events of the training manifest. Please use the public files, which hold no test or test_aux event. Additional events in the files would not change the model: trained with the same manifest on files with and without additional events, all 41 model arrays are bit-identical.",
+  "PyTorch is needed for training and prediction. The lock names the CPU build torch 2.16.0+cpu, which comes from PyTorch's own package index, not from PyPI.",
+  "The three official seeds leak the same 48 out-of-fold ER events: almost no run-to-run scatter, so they are not independent confirmations.",
+  "The code is frozen at the commit of the official runs. Three inexact comments in it are listed in README.md, section 'Problems found on the way'."
+ ],
+ "citations": [
+  "Data: A. D. Perez, Zenodo record 12103135, DOI 10.5281/zenodo.12103135, licence CC-BY-4.0",
+  "Paper: D. E. Lopez-Fogliani, A. D. Perez, R. Ruiz de Austri, Insights into Dark Matter Direct Detection Experiments: Decision Trees versus Deep Learning, arXiv:2406.10372",
+  "Simulator: PaX, https://github.com/XENON1T/pax"
+ ],
+ "inputs_used": [
+  "HITS_bot",
+  "HITS_top",
+  "ppeakS1: pT0, pA",
+  "ppeakS2: pT0, pA",
+  "pbot",
+  "ptop",
+  "peakS2_onlyhits (s2_hits)"
+ ],
+ "proxy_results": {
+  "what": "VALIDATION PROXY (out-of-fold scores on train + validation, folds of the task authors: StratifiedKFold(5, shuffle, random_state=1)); no test event was available or evaluated. Leakage rounded up to 5 decimals like the task. delta = reference - method, paired bootstrap with the same resamples (1000, seed 12103135).",
+  "per_seed": {
+   "1": {
+    "leakage": 0.00321,
+    "sigma": 0.00045,
+    "leaking_ER": 48.0,
+    "vs_pilot_C": {
+     "0": {
+      "ratio": 0.762,
+      "delta": 0.001,
+      "sigma_delta": 0.0004,
+      "n_sigma": 2.53
+     },
+     "1000": {
+      "ratio": 0.696,
+      "delta": 0.0014,
+      "sigma_delta": 0.0004,
+      "n_sigma": 3.51
+     },
+     "1001": {
+      "ratio": 0.75,
+      "delta": 0.00107,
+      "sigma_delta": 0.00039,
+      "n_sigma": 2.77
+     }
+    },
+    "vs_band": {
+     "ratio": 0.6,
+     "delta": 0.00214,
+     "sigma_delta": 0.00054,
+     "n_sigma": 3.95
+    }
+   },
+   "2": {
+    "leakage": 0.00321,
+    "sigma": 0.00045,
+    "leaking_ER": 48.0,
+    "vs_pilot_C": {
+     "0": {
+      "ratio": 0.762,
+      "delta": 0.001,
+      "sigma_delta": 0.0004,
+      "n_sigma": 2.53
+     },
+     "1000": {
+      "ratio": 0.696,
+      "delta": 0.0014,
+      "sigma_delta": 0.0004,
+      "n_sigma": 3.52
+     },
+     "1001": {
+      "ratio": 0.75,
+      "delta": 0.00107,
+      "sigma_delta": 0.00038,
+      "n_sigma": 2.77
+     }
+    },
+    "vs_band": {
+     "ratio": 0.6,
+     "delta": 0.00214,
+     "sigma_delta": 0.00054,
+     "n_sigma": 3.95
+    }
+   },
+   "3": {
+    "leakage": 0.00321,
+    "sigma": 0.00045,
+    "leaking_ER": 48.0,
+    "vs_pilot_C": {
+     "0": {
+      "ratio": 0.762,
+      "delta": 0.001,
+      "sigma_delta": 0.0004,
+      "n_sigma": 2.53
+     },
+     "1000": {
+      "ratio": 0.696,
+      "delta": 0.0014,
+      "sigma_delta": 0.0004,
+      "n_sigma": 3.52
+     },
+     "1001": {
+      "ratio": 0.75,
+      "delta": 0.00107,
+      "sigma_delta": 0.00038,
+      "n_sigma": 2.78
+     }
+    },
+    "vs_band": {
+     "ratio": 0.6,
+     "delta": 0.00214,
+     "sigma_delta": 0.00054,
+     "n_sigma": 3.95
+    }
+   }
+  },
+  "mean_of_seeds": {
+   "leakage": 0.00321,
+   "seed_sd": 0.0,
+   "pilot_C_mean": 0.00437,
+   "pilot_C_seed_sd": 0.00021,
+   "ratio": 0.735
+  },
+  "pilot_C": {
+   "0": {
+    "leakage": 0.00421,
+    "sigma": 0.00054,
+    "leaking_ER": 63.0
+   },
+   "1000": {
+    "leakage": 0.00461,
+    "sigma": 0.00056,
+    "leaking_ER": 69.0
+   },
+   "1001": {
+    "leakage": 0.00428,
+    "sigma": 0.00054,
+    "leaking_ER": 64.0
+   }
+  },
+  "band": {
+   "leakage": 0.00535,
+   "sigma": 0.00064,
+   "leaking_ER": 80.0
+  },
+  "scored_ER": 14980,
+  "scored_NR": 17372
+ },
+ "expected_outcome": {
+  "claim": "below-scoring-line",
+  "test_leakage_expected": 0.00274,
+  "percentiles_2.5_16_50_84_97.5": [
+   0.00187,
+   0.00227,
+   0.00276,
+   0.00325,
+   0.00375
+  ],
+  "probability_below_scoring_line": 0.972,
+  "probability_record": 0.485,
+  "probability_strong_target": 0.317,
+  "basis": "two-level resampling of the out-of-fold scores, given a pilot-C test leakage of 0.00365 +- 0.00025"
+ },
+ "milestones_of_the_run": {
+  "M1": "met",
+  "M2": "not met (needs a ratio to pilot C of at most 0.67)"
+ },
+ "attempt_log": {
+  "file": "attempt_log.csv",
+  "entries": 446,
+  "test_events_evaluated": 0
+ },
+ "key_figure": [
+  "figures/key_figure_seed_1.png",
+  "figures/key_figure_seed_2.png",
+  "figures/key_figure_seed_3.png"
+ ],
+ "test_dependent_fields": {
+  "predictions_test_and_test_aux": "left to the coordinator (test events were never available here)",
+  "er_leakage_50nr_test": "left to the coordinator (test events were never available here)",
+  "bootstrap_sigma_test": "left to the coordinator (test events were never available here)",
+  "paired_delta_to_record": "left to the coordinator (test events were never available here)",
+  "radiogenic_neutron_acceptance": "left to the coordinator (test events were never available here)",
+  "verification_level": "left to the coordinator (test events were never available here)"
+ }
+}

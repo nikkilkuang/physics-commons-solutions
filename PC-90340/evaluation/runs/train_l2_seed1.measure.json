@@ -1,0 +1,22 @@
+{
+ "cmd": [
+  "/opt/venv/bin/python",
+  "train.py",
+  "--data",
+  "/data/public",
+  "--manifest",
+  "/sub/training_manifest.txt",
+  "--seed",
+  "1",
+  "--out",
+  "/sub/model/seed_1"
+ ],
+ "rc": 0,
+ "wall_s": 128.9,
+ "cpu_user_s": 271.8,
+ "cpu_sys_s": 35.3,
+ "peak_rss_children_gb": 1.132,
+ "cgroup_memory_peak_gb": 1.225,
+ "cpu_affinity": 96,
+ "cpu_max": "400000 100000"
+}

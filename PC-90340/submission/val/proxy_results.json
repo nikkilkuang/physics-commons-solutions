@@ -1,0 +1,316 @@
+{
+ "what": "VALIDATION PROXY (out-of-fold scores on train + validation, folds of the task authors: StratifiedKFold(5, shuffle, random_state=1)); no test event was available or evaluated. Leakage rounded up to 5 decimals like the task. delta = reference - method, paired bootstrap with the same resamples (1000, seed 12103135).",
+ "final_seeds": {
+  "1": {
+   "leakage": 0.00321,
+   "sigma": 0.00045,
+   "leaking_ER": 48.0,
+   "per_fold": [
+    0.00333,
+    0.0037,
+    0.00329,
+    0.00236,
+    0.00266
+   ],
+   "leaks_per_S1_bin": [
+    1.0,
+    0.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    12.0,
+    21.0
+   ],
+   "vs_pilot_C": {
+    "0": {
+     "ratio": 0.762,
+     "delta": 0.001,
+     "sigma_delta": 0.0004,
+     "n_sigma": 2.53
+    },
+    "1000": {
+     "ratio": 0.696,
+     "delta": 0.0014,
+     "sigma_delta": 0.0004,
+     "n_sigma": 3.51
+    },
+    "1001": {
+     "ratio": 0.75,
+     "delta": 0.00107,
+     "sigma_delta": 0.00039,
+     "n_sigma": 2.77
+    }
+   },
+   "vs_band": {
+    "ratio": 0.6,
+    "delta": 0.00214,
+    "sigma_delta": 0.00054,
+    "n_sigma": 3.95
+   },
+   "class_log_loss": 0.15494,
+   "one_minus_auc_x1e3": 16.43
+  },
+  "2": {
+   "leakage": 0.00321,
+   "sigma": 0.00045,
+   "leaking_ER": 48.0,
+   "per_fold": [
+    0.00333,
+    0.0037,
+    0.00329,
+    0.00236,
+    0.00266
+   ],
+   "leaks_per_S1_bin": [
+    1.0,
+    0.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    12.0,
+    21.0
+   ],
+   "vs_pilot_C": {
+    "0": {
+     "ratio": 0.762,
+     "delta": 0.001,
+     "sigma_delta": 0.0004,
+     "n_sigma": 2.53
+    },
+    "1000": {
+     "ratio": 0.696,
+     "delta": 0.0014,
+     "sigma_delta": 0.0004,
+     "n_sigma": 3.52
+    },
+    "1001": {
+     "ratio": 0.75,
+     "delta": 0.00107,
+     "sigma_delta": 0.00038,
+     "n_sigma": 2.77
+    }
+   },
+   "vs_band": {
+    "ratio": 0.6,
+    "delta": 0.00214,
+    "sigma_delta": 0.00054,
+    "n_sigma": 3.95
+   },
+   "class_log_loss": 0.15493,
+   "one_minus_auc_x1e3": 16.43
+  },
+  "3": {
+   "leakage": 0.00321,
+   "sigma": 0.00045,
+   "leaking_ER": 48.0,
+   "per_fold": [
+    0.00333,
+    0.0037,
+    0.00329,
+    0.00236,
+    0.00266
+   ],
+   "leaks_per_S1_bin": [
+    1.0,
+    0.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    12.0,
+    21.0
+   ],
+   "vs_pilot_C": {
+    "0": {
+     "ratio": 0.762,
+     "delta": 0.001,
+     "sigma_delta": 0.0004,
+     "n_sigma": 2.53
+    },
+    "1000": {
+     "ratio": 0.696,
+     "delta": 0.0014,
+     "sigma_delta": 0.0004,
+     "n_sigma": 3.52
+    },
+    "1001": {
+     "ratio": 0.75,
+     "delta": 0.00107,
+     "sigma_delta": 0.00038,
+     "n_sigma": 2.78
+    }
+   },
+   "vs_band": {
+    "ratio": 0.6,
+    "delta": 0.00214,
+    "sigma_delta": 0.00054,
+    "n_sigma": 3.95
+   },
+   "class_log_loss": 0.15494,
+   "one_minus_auc_x1e3": 16.43
+  }
+ },
+ "pilot_C": {
+  "0": {
+   "leakage": 0.00421,
+   "sigma": 0.00054,
+   "leaking_ER": 63.0,
+   "per_fold": [
+    0.00333,
+    0.00404,
+    0.00362,
+    0.00608,
+    0.005
+   ],
+   "leaks_per_S1_bin": [
+    3.0,
+    2.0,
+    2.0,
+    4.0,
+    4.0,
+    4.0,
+    2.0,
+    5.0,
+    15.0,
+    22.0
+   ]
+  },
+  "1000": {
+   "leakage": 0.00461,
+   "sigma": 0.00056,
+   "leaking_ER": 69.0,
+   "per_fold": [
+    0.00366,
+    0.00336,
+    0.00428,
+    0.0054,
+    0.00566
+   ],
+   "leaks_per_S1_bin": [
+    3.0,
+    3.0,
+    2.0,
+    4.0,
+    4.0,
+    4.0,
+    3.0,
+    5.0,
+    18.0,
+    23.0
+   ]
+  },
+  "1001": {
+   "leakage": 0.00428,
+   "sigma": 0.00054,
+   "leaking_ER": 64.0,
+   "per_fold": [
+    0.00333,
+    0.00336,
+    0.00395,
+    0.0054,
+    0.005
+   ],
+   "leaks_per_S1_bin": [
+    3.0,
+    2.0,
+    1.0,
+    2.0,
+    4.0,
+    5.0,
+    3.0,
+    5.0,
+    18.0,
+    21.0
+   ]
+  }
+ },
+ "band": {
+  "leakage": 0.00535,
+  "sigma": 0.00064,
+  "leaking_ER": 80.0,
+  "per_fold": [
+   0.00366,
+   0.00538,
+   0.00461,
+   0.00642,
+   0.00666
+  ],
+  "leaks_per_S1_bin": [
+   7.0,
+   5.0,
+   1.0,
+   3.0,
+   4.0,
+   3.0,
+   6.0,
+   5.0,
+   18.0,
+   28.0
+  ]
+ },
+ "scored_ER": 14980,
+ "scored_NR": 17372,
+ "mean_of_seeds": {
+  "leakage": 0.00321,
+  "seed_sd": 0.0,
+  "pilot_C_mean": 0.00437,
+  "pilot_C_seed_sd": 0.00021,
+  "ratio": 0.735
+ },
+ "seed_to_seed_change_of_the_log_likelihood_ratio": {
+  "median": 0.0031,
+  "99_percent": 0.0256,
+  "largest": 0.335
+ },
+ "one_minus_auc_ours": 16.43,
+ "one_minus_auc_pilot_C": 19.34,
+ "one_minus_auc_band": 23.81,
+ "smoothed_ratio": "0.73 ± 0.06",
+ "smoothed_ratio_definition": "geometric mean of the leakage ratio method / pilot C (means over the seeds) at NR acceptances of 40, 45, 50, 55 and 60 %; error from 400 paired bootstrap resamples",
+ "leakage_against_NR_acceptance": {
+  "acceptance": [
+   0.35,
+   0.4,
+   0.45,
+   0.5,
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8
+  ],
+  "ours": [
+   0.00113,
+   0.0018,
+   0.00254,
+   0.0032,
+   0.00381,
+   0.00525,
+   0.0069,
+   0.00948,
+   0.01348,
+   0.01985
+  ],
+  "pilot_C": [
+   0.0018,
+   0.00245,
+   0.0032,
+   0.00436,
+   0.00565,
+   0.00725,
+   0.00948,
+   0.01275,
+   0.01633,
+   0.02234
+  ]
+ }
+}

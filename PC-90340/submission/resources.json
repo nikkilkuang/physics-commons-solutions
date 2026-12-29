@@ -1,0 +1,64 @@
+{
+ "declared": {
+  "cores": 4,
+  "gpu": "none",
+  "network": "none",
+  "ram_gb": 2,
+  "wall_h_per_training": 0.1,
+  "wall_h_three_trainings": 0.2
+ },
+ "measured_on": "Intel(R) Xeon(R) Platinum 8275CL CPU @ 3.00GHz, 4 pinned cores, 4 threads",
+ "training_per_seed": {
+  "1": {
+   "wall_s": 159.5,
+   "cpu_s": 374.1,
+   "peak_ram_gb": 1.22,
+   "cores": 4
+  },
+  "2": {
+   "wall_s": 234.8,
+   "cpu_s": 544.3,
+   "peak_ram_gb": 1.15,
+   "cores": 4
+  },
+  "3": {
+   "wall_s": 160.9,
+   "cpu_s": 375.0,
+   "peak_ram_gb": 1.13,
+   "cores": 4
+  }
+ },
+ "prediction_6757_mock_events": {
+  "1": {
+   "wall_s": 11.0,
+   "cpu_s": 13.0,
+   "peak_ram_gb": 0.38,
+   "cores": 4
+  },
+  "2": {
+   "wall_s": 11.2,
+   "cpu_s": 13.0,
+   "peak_ram_gb": 0.38,
+   "cores": 4
+  },
+  "3": {
+   "wall_s": 13.5,
+   "cpu_s": 15.6,
+   "peak_ram_gb": 0.39,
+   "cores": 4
+  }
+ },
+ "prediction_21329_events": {
+  "wall_s": 26.0,
+  "cpu_s": 29.9,
+  "peak_ram_gb": 0.54,
+  "cores": 4
+ },
+ "python": "3.12.16",
+ "train_wall_s": "235",
+ "train_peak_ram_gb": "1.22",
+ "predict_wall_s": "14",
+ "predict_peak_ram_gb": "0.39",
+ "predict_large_wall_s": "26",
+ "predict_large_peak_ram_gb": "0.54"
+}

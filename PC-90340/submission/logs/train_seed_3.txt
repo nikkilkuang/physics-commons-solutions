@@ -1,0 +1,19 @@
+read 40538 training events: 21329 ER, 19209 NR
+  top-array response, round 0 loss 3.185209 ring radii [45.32 41.   32.32 24.21 16.18  8.13  0.  ]
+  top-array response, round 1 loss 3.184002 ring radii [45.28 41.   32.32 24.22 16.2   8.12  0.  ]
+  top-array response, round 2 loss 3.183953 ring radii [45.33 41.   32.32 24.23 16.21  8.12  0.  ]
+  top-array response, round 3 loss 3.183946 ring radii [45.34 41.   32.33 24.24 16.22  8.11  0.  ]
+  top-array response, round 4 loss 3.183944 ring radii [45.35 41.   32.34 24.25 16.22  8.11  0.  ]
+  top-array response, round 5 loss 3.183943 ring radii [45.35 41.   32.35 24.25 16.23  8.12  0.  ]
+  top-array response, round 6 loss 3.183942 ring radii [45.36 41.   32.35 24.26 16.23  8.12  0.  ]
+  top-array response, round 7 loss 3.183941 ring radii [45.37 41.   32.36 24.27 16.23  8.12  0.  ]
+  top-array response, round 8 loss 3.183941 ring radii [45.37 41.   32.37 24.27 16.24  8.12  0.  ]
+  top-array response, round 9 loss 3.183940 ring radii [45.38 41.   32.38 24.28 16.24  8.12  0.  ]
+  top-array response, round 10 loss 3.183940 ring radii [45.39 41.   32.39 24.28 16.25  8.13  0.  ]
+  top-array response, round 11 loss 3.183939 ring radii [45.39 41.   32.39 24.29 16.25  8.13  0.  ]
+top-array response and positions done
+bottom-array response done, mean area per photon 1.1775 PE
+S2 charge correction: coefficients [-0.12 -0.4  -0.37 -0.51 -1.07 -0.35] significance [-1.3 -2.8 -3.  -4.  -4.8 -9.4] R2 0.0052
+densities and prior fitted on 38581 of 40538 events: penalised -lnL -3800.288186 after 35 Newton steps, decrement 9.7e-13
+model written to /workspace/submission/model/seed_3  wall 157.2 s
+measured: wall 160.9 s, CPU 375.0 s, peak RAM 1.13 GB, cores available 4, exit code 0

@@ -1,0 +1,2 @@
+written /workspace/submission/val/oof_seed_2.csv
+seed 2: out-of-fold run 277 s (16 cores)

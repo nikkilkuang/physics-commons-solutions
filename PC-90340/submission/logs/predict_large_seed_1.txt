@@ -1,0 +1,2 @@
+21329 events scored -> /workspace/runs/dry/large.csv
+measured: wall 26.0 s, CPU 29.9 s, peak RAM 0.54 GB, cores available 4, exit code 0

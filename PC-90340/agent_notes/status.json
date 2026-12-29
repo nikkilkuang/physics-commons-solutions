@@ -1,0 +1,93 @@
+{
+ "updated": "2026-12-29T08:41:42Z",
+ "task": "xenon1t-er-nr",
+ "version": "1.1",
+ "task_commit": "6ead2e77bf24cb6387fe4d20d0eb94dc3b5576e3",
+ "code_commit": "d55b8349c1d4a2939936e9042452a1cd3a29d780",
+ "state": "final",
+ "claim": "below-scoring-line",
+ "headline": "Structured likelihood-ratio score, three official seeds: proxy leakage 0.00321 +- 0.00045 each (the same 48 of 14,980 ER), 0.73 times pilot C on the same folds (2.5-3.5 sigma). Below the scoring line but not a record on the proxy (M2 not met). Validation proxy only; no test event was available or evaluated.",
+ "val_proxy": {
+  "what": "VALIDATION PROXY (out-of-fold scores on train + validation, folds of the task authors: StratifiedKFold(5, shuffle, random_state=1)); no test event was available or evaluated. Leakage rounded up to 5 decimals like the task. delta = reference - method, paired bootstrap with the same resamples (1000, seed 12103135).",
+  "best": {
+   "method": "structured likelihood ratio, final code",
+   "per_official_seed": {
+    "1": {
+     "leakage": 0.00321,
+     "sigma": 0.00045,
+     "leaking_ER": 48.0
+    },
+    "2": {
+     "leakage": 0.00321,
+     "sigma": 0.00045,
+     "leaking_ER": 48.0
+    },
+    "3": {
+     "leakage": 0.00321,
+     "sigma": 0.00045,
+     "leaking_ER": 48.0
+    }
+   },
+   "seed_sd": 0.0,
+   "trial_seeds_1000_1001": "0.00321 each",
+   "other_fold_assignments_1001_1002": "49 and 49 leaking ER (0.00328)",
+   "ratio_to_pilot_C": [
+    0.696,
+    0.762
+   ],
+   "ratio_averaged_over_acceptances_40_60": "0.73 ± 0.06",
+   "paired_n_sigma": [
+    2.53,
+    3.52
+   ]
+  },
+  "band_reproduction": {
+   "leakage": 0.00535,
+   "sigma": 0.00064,
+   "authors": 0.00534
+  },
+  "pilot_C_reproduction": {
+   "per_seed": {
+    "0": 0.00421,
+    "1000": 0.00461,
+    "1001": 0.00428
+   },
+   "sigma": 0.00054,
+   "seed_sd": 0.00021,
+   "authors": 0.00441
+  }
+ },
+ "expected_on_test": {
+  "given": "pilot C near its published 0.00365",
+  "leakage": 0.00274,
+  "68_percent_range": [
+   0.00227,
+   0.00325
+  ],
+  "probability_percent": {
+   "below-simple-reference": ">99",
+   "below scoring line": "about 97",
+   "record": "about 50",
+   "strong target": "about 30"
+  }
+ },
+ "milestones": [
+  {
+   "id": "M1",
+   "done": true,
+   "evidence": "lifetime fit on /data/public train ER: slope -1.0093e-3/us = 430 us (authors 430 us); band out-of-fold 0.00535 +- 0.00064 (authors 0.00534); pilot C 0.00421/0.00461/0.00428 for seeds 0/1000/1001, each +- 0.00055 (authors 0.00441); leakages rounded up like the task; explore/calib.py, explore/m1_baselines.py"
+  },
+  {
+   "id": "M2",
+   "done": false,
+   "evidence": "not met: proxy leakage 0.70-0.76 times pilot C on the authors' folds (needs <= 0.67) with paired 2.5-3.5 sigma, for all three official seeds and both trial seeds; training takes 3-4 min on 4 cores with 1.2 GB"
+  }
+ ],
+ "open_issues": [
+  "M2 not met. Learning curve, photon number learned from raw data, a neural network on all raw data (with positive control), free widths at high S1 and long drift time, and corrections near the thresholds show no way to the ratio 0.67 with the released data (README, 'Why it stops here')",
+  "highest S1 bin (50.8-70 PE, 21 of the 48 leaks): leakage not lower than for pilot C (21 against 22/23/21)",
+  "retraining: please use the public files; train.py opens the complete files and then selects the manifest events",
+  "for the coordinator: predictions for test and test_aux, test leakage, neutron acceptance, verification",
+  "PyTorch (CPU build) must be present in the evaluator's environment, for training and for prediction"
+ ]
+}

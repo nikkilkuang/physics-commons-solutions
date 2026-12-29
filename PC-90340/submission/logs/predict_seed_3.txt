@@ -1,0 +1,2 @@
+6757 events scored -> /workspace/submission/val/mock_predictions_seed_3.csv
+measured: wall 13.5 s, CPU 15.6 s, peak RAM 0.39 GB, cores available 4, exit code 0

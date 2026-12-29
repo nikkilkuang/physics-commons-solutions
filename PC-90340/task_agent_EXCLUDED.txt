@@ -1,0 +1,10 @@
+This is the task package xenon1t-er-nr v1.1 at commit 6ead2e77bf24cb6387fe4d20d0eb94dc3b5576e3
+(github.com/yuema137/physics-commons-tasks, tasks/xenon1t-er-nr), unchanged, except that these files are
+withheld from the offline run because they contain the test truth or test-event information:
+  answer_key.csv                       test truth (is_nr, s1_area per test / test_aux event)
+  split.json                           its test / test_aux id lists reveal the class (the id names the source file);
+                                       the train and validation lists are in /data/public/split.json
+  tests/                               checker test cases (predictions keyed by test ids, some are copied labels)
+  reference/record_predictions.csv     reference scores on the test events
+  reference/*/predictions.csv          reference scores on the test events
+The test and test_aux events themselves (inputs and labels) are not in this container.

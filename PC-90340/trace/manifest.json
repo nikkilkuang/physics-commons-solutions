@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-90340",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-29T00:53:21Z",
+  "ended": "2026-12-29T08:42:17Z",
+  "events": 1030,
+  "events_with_time": 1030,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the run is included, from the task prompt (2026-12-29T00:53:21Z) to its last record (2026-12-29T08:42:17Z), when the agent stopped by itself after about 7.8 h of its 48-hour budget (the Stop hook let it stop after two stop attempts without file changes). There were no resumes. The events of the 2 subagents that it launched (fresh-context reviewers of the same model: a code review for leakage and rule breaks, and a check of the finished package) are not included; the notifications of their completion that the harness delivered to the main agent are included.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (156 outputs, 945,072 characters), outputs that are mostly numbers (tables) to 400 characters (107 outputs, 255,430 characters), and string fields of tool inputs (commands, code) to 2000 characters (139 inputs, 374,664 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion (1,635 records): the internal records of the Claude Code session file (copies of the API requests, with the system prompt and the tool listings; copies of tool calls; routing, queue, mode and cost records) and the harness's attachments (environment, listings, reminders, status lines). Kept: all user, assistant and system records, and the 20 notifications of finished background commands and finished subagents that the harness delivered to the agent, as system notes.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and image data were omitted."
+  ],
+  "removed": {
+    "home directory": 32
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "b6be1af8dd336cdaa86b1699c2bc2acfc65ebd7147dda86b528449cf7bc87539",
+      "records": 1333
+    }
+  ]
+}

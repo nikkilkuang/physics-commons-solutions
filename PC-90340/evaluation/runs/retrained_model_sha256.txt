@@ -1,0 +1,2 @@
+2984c7d2b7d3ada0038a42b8d5f468ce504730fe9d8b02d42e9d762d2fcb5a43  model/seed_1/model.npz (retrained in the sandbox from code d55b834, seed 1, training_manifest.txt, public train + validation files only)
+2984c7d2b7d3ada0038a42b8d5f468ce504730fe9d8b02d42e9d762d2fcb5a43  submission/model/seed_1/model.npz (as submitted by the agent)

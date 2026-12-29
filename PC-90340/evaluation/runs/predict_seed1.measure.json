@@ -1,0 +1,20 @@
+{
+ "cmd": [
+  "/opt/venv/bin/python",
+  "predict.py",
+  "--data",
+  "/data/predict/test_inputs.npz",
+  "--model",
+  "/sub/model/seed_1",
+  "--out",
+  "/out/pred_submitted_seed1.opaque.csv"
+ ],
+ "rc": 0,
+ "wall_s": 25.6,
+ "cpu_user_s": 30.5,
+ "cpu_sys_s": 0.8,
+ "peak_rss_children_gb": 0.624,
+ "cgroup_memory_peak_gb": 0.678,
+ "cpu_affinity": 96,
+ "cpu_max": "400000 100000"
+}
