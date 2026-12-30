@@ -1,0 +1,12 @@
+hole radius 0.02 p=2 ne=872 nodes=1593 faces [22, 24, 26] vol err -6.0e-04 areas -3.9e-04 -1.1e-03 -9.3e-04
+hole radius 0.02 p=2 ne=1448 nodes=2466 faces [54, 24, 26] vol err -8.4e-05 areas -5.5e-05 -1.1e-03 -9.3e-04
+hole radius 0.02 p=3 ne=872 nodes=4860 faces [22, 24, 26] vol err +2.4e-04 areas +1.7e-04 +4.5e-04 +4.2e-04
+hole radius 0.02 p=3 ne=1448 nodes=7683 faces [54, 24, 26] vol err +3.2e-05 areas +2.2e-05 +4.5e-04 +4.2e-04
+hole radius 0.02 p=4 ne=872 nodes=10937 faces [22, 24, 26] vol err +5.1e-06 areas +3.4e-06 +1.6e-05 +1.2e-05
+hole radius 0.02 p=4 ne=1448 nodes=17487 faces [54, 24, 26] vol err +2.5e-07 areas +1.7e-07 +1.6e-05 +1.2e-05
+hole radius 5e-06 p=2 ne=3272 nodes=5625 faces [22, 24, 26] vol err -6.0e-04 areas -3.9e-04 -1.1e-03 -9.3e-04
+hole radius 5e-06 p=2 ne=3848 nodes=6498 faces [54, 24, 26] vol err -8.4e-05 areas -5.5e-05 -1.1e-03 -9.3e-04
+hole radius 5e-06 p=3 ne=3272 nodes=17484 faces [22, 24, 26] vol err +2.4e-04 areas +1.7e-04 +4.5e-04 +4.2e-04
+hole radius 5e-06 p=3 ne=3848 nodes=20307 faces [54, 24, 26] vol err +3.2e-05 areas +2.2e-05 +4.5e-04 +4.2e-04
+hole radius 5e-06 p=4 ne=3272 nodes=39737 faces [22, 24, 26] vol err +5.1e-06 areas +3.4e-06 +1.6e-05 +1.2e-05
+hole radius 5e-06 p=4 ne=3848 nodes=46287 faces [54, 24, 26] vol err +2.5e-07 areas +1.7e-07 +1.6e-05 +1.2e-05

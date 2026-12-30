@@ -1,0 +1,7 @@
+symbol symmetric: True  eigenvalues (4d): [-1.   0.5  0.5  0.5  0.5  0.5  0.5  0.5  0.5  1. ]
+static tensors, static covector: [-1.   0.5  0.5  0.5  0.5  0.5  1. ]
+without the 3k term, l=0 even, nu=-0.1: 1.89e+07 5.84e+06 1.38e+08 1.61e+09
+without the 3k term, l=1 odd, nu=-0.1: 0.643 0.641 0.641 0.641
+without the 3k term, l=2 odd, nu=-0.1: 648 5.21e+03 5.14e+04 5.14e+05
+without the 3k term, l=2 even, nu=-0.1: 9.97 15.9 21 25.4
+without the 3k term, l=3 even, nu=-0.1: 2.86 3.09 3.23 3.27

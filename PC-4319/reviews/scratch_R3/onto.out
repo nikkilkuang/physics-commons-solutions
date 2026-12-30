@@ -1,0 +1,5 @@
+l=0  N=20: regular rhs 4.0e-12 / irregular rhs 7.0e-03 | N=30: regular rhs 4.7e-15 / irregular rhs 2.9e-03 | N=40: regular rhs 5.6e-15 / irregular rhs 1.5e-03
+l=1  N=20: regular rhs 3.8e-12 / irregular rhs 7.9e-03 | N=30: regular rhs 1.4e-13 / irregular rhs 3.3e-03 | N=40: regular rhs 1.6e-13 / irregular rhs 1.7e-03
+l=2  N=20: regular rhs 3.0e-11 / irregular rhs 2.3e-02 | N=30: regular rhs 8.4e-15 / irregular rhs 9.5e-03 | N=40: regular rhs 1.1e-14 / irregular rhs 5.0e-03
+l=3  N=20: regular rhs 1.7e-11 / irregular rhs 8.3e-03 | N=30: regular rhs 1.7e-14 / irregular rhs 3.5e-03 | N=40: regular rhs 2.6e-14 / irregular rhs 1.9e-03
+l=4  N=20: regular rhs 1.2e-10 / irregular rhs 1.4e-02 | N=30: regular rhs 1.5e-14 / irregular rhs 5.9e-03 | N=40: regular rhs 1.9e-14 / irregular rhs 3.1e-03

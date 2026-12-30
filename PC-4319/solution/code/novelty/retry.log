@@ -1,0 +1,11 @@
+1 :: abs:"axial symmetry" AND abs:"black holes"
+0 :: abs:"continuous symmetry" AND abs:"black holes"
+0 :: abs:static AND abs:"Einstein equations" AND abs:symmetry AND cat:gr-qc
+20 :: ti:static AND (cat:math.DG OR cat:math.AP OR cat:gr-qc)
+12 :: abs:"de Sitter" AND cat:math.DG
+14 :: abs:"static black holes"
+0 :: au:McCormick_S
+5 :: au:LeFloch
+1 :: au:Ozuch
+0 :: au:Hintz AND abs:"black holes"
+DONE

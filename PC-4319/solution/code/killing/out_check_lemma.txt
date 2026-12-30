@@ -1,0 +1,3 @@
+de Sitter : static equations True , R_h = 6, Ric(n,n)-(3-K_G) on the horizon = 0, K Killing True , Hess(KN) identity True , Delta_S f - (K_G-3) f = 0 , f on horizon = -cos(theta)
+Nariai    : static equations True , R_h = 6, Ric(n,n)-(3-K_G) on the horizon = 0, K Killing True , Hess(KN) identity True , Delta_S f - (K_G-3) f = 0 , f on horizon = sqrt(3)
+SdS       : static equations True , R_h = 6, Ric(n,n)-(3-K_G) on the horizon = 0

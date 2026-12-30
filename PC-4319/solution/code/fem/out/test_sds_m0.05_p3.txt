@@ -1,0 +1,7 @@
+m=0.05 order=3 ne=316 ndof=13286 quadrature points=39500 setup 4.1s
+   it 0: max|du| = 2.005e-01  lambda =   [new matrix, 13.9s]
+   it 1: max|du| = 1.791e-02  lambda =   [new matrix, 7.1s]
+   it 2: max|du| = 1.494e-04  lambda =   [new matrix, 5.9s]
+   it 3: max|du| = 7.774e-09  lambda =   [new matrix, 5.8s]
+   it 4: max|du| = 2.252e-15  lambda =   [new matrix, 5.9s]
+   exact SdS mass 0.054144; hole area 0.15093419, exact 0.15095976, rel.err -1.7e-04; cosm. area 11.116248, exact 11.119787, rel.err -3.2e-04; |W| 5.71e-02; identity defect +1.8e-04; |u| 2.96e-01; time 43.3s

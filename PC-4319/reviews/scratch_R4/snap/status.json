@@ -1,0 +1,25 @@
+{
+ "updated": "2026-12-30T09:56:49Z",
+ "claim": "full solution",
+ "headline": "Proof that static vacuum de Sitter triples with n>=3 equal small nondegenerate black holes at the vertices of a regular n-gon or a Platonic solid exist and have no Killing field (finite isometry group): this answers the existence question named in PC-004319; the full classification stays open.",
+ "verified": "Three fresh-context AI reviews: R1 (linear theory) and R3 (whole revised proof) found it proved as written, R2 (nonlinear part) found one gap (Killing fields transverse to the boundary), closed by Lemma 10.1 and confirmed by R3. Computer algebra for the mode equations and all identities (all quick checks pass, 84 s). Numerics, support only: finite elements for the full nonlinear projected problem of the square reproduce the balancing formula (deviation about 0.05, 0.012, 0.003 at m=1e-3, 1e-4, 1e-5) and give balanced solutions for the square and the octahedron at m=1e-3. No human expert has read the proof yet.",
+ "novelty": "arXiv (submissions to 2026-12-30) and INSPIRE citations searched: all known multi-horizon static solutions with Lambda>0 are axisymmetric. Existence for polygons was expected (remark in McCormick 2612.13691; Dias et al. 2303.07361 give the Newton-Hooke balance for N holes), but no proof or construction was found.",
+ "milestones": [
+  {
+   "id": "M1",
+   "due": "2026-12-30T13:36:00Z",
+   "done": true,
+   "evidence": "solution/novelty.md; solution/solution.md Sections 5 and 8; code/balance/"
+  },
+  {
+   "id": "M2",
+   "due": "2026-12-30T19:36:00Z",
+   "done": true,
+   "evidence": "solution/solution.md Sections 2-6; reviews/R1_linear_theory.md (2026-12-30 09:03 UTC)"
+  }
+ ],
+ "open_issues": [
+  "last check of the wording changes made after review R3 and of the consistency of the deliverables",
+  "m_0 is not explicit; classification beyond the named existence question is not addressed"
+ ]
+}

@@ -1,0 +1,14 @@
+f''=-2f'/r: True
+l=1 gauge family: I 0  J 0  A-(r-2)^-2: 0
+(b/b0)'=-J/2: True  a=2b/r-b' consistent with b=rfa-r^2J/2: True
+l=0 residue of A: a_m/4 - c1  residue of B: -a_m/2 + 2*c1
+2A(2)-B(2) with a_-1=4c1: -2*c1 + 2*c2
+phi_v harmonic: True
+r-1=|y|+1/(4|y|): True
+|dN0| at |x|=2: 1
+P_fl G=0 away from 0: True
+flux: 1 1 0 0
+A mu=m B <=> (5.1): True
+(5.3): True True
+d_R log N0: True
+Ric(n,n)-(3-1/r^2) at V=0: 0

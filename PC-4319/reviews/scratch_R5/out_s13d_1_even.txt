@@ -1,0 +1,6 @@
+l=1 even m=1e-03 nu=-0.5  [dim 324: 5.342e-05, with lambda 0.7295] [dim 572: 3.110e-05, with lambda 0.7295] [dim 908: 3.095e-05, with lambda 0.7295]
+l=1 even m=1e-03 nu=-0.1  [dim 324: 3.280e-05, with lambda 0.6983] [dim 572: 3.037e-05, with lambda 0.6983] [dim 908: 3.036e-05, with lambda 0.6983]
+l=1 even m=1e-05 nu=-0.5  [dim 416: 1.644e-06, with lambda 0.7297] [dim 684: 6.518e-08, with lambda 0.7297] [dim 1056: 3.684e-09, with lambda 0.7297]
+l=1 even m=1e-05 nu=-0.1  [dim 416: 1.695e-06, with lambda 0.6987] [dim 684: 6.818e-08, with lambda 0.6987] [dim 1056: 3.632e-09, with lambda 0.6987]
+l=1 even m=1e-07 nu=-0.5  [dim 508: 1.647e-06, with lambda 0.7297] [dim 792: 6.514e-08, with lambda 0.7297] [dim 1204: 9.403e-10, with lambda 0.7297]
+l=1 even m=1e-07 nu=-0.1  [dim 508: 1.696e-06, with lambda 0.6987] [dim 792: 6.811e-08, with lambda 0.6987] [dim 1204: 9.907e-10, with lambda 0.6987]

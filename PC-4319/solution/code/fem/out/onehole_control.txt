@@ -1,0 +1,9 @@
+nu=-0.5 m=1e-02  without lambda: 1.620e-03 (dim 112) 1.620e-03 (dim 160) 1.620e-03 (dim 224)  /m^2 = 16.2   with lambda: 0.5549 0.5549 0.5549
+nu=-0.5 m=1e-03  without lambda: 1.457e-05 (dim 140) 1.457e-05 (dim 204) 1.457e-05 (dim 288)  /m^2 = 14.6   with lambda: 0.5731 0.5731 0.5731
+nu=-0.5 m=1e-04  without lambda: 1.506e-07 (dim 168) 1.442e-07 (dim 252) 1.442e-07 (dim 356)  /m^2 = 14.4   with lambda: 0.5732 0.5732 0.5732
+nu=-0.5 m=1e-05  without lambda: 4.397e-08 (dim 196) 1.463e-09 (dim 296) 1.440e-09 (dim 420)  /m^2 = 14.4   with lambda: 0.5732 0.5732 0.5732
+nu=-0.1 m=1e-02  without lambda: 1.544e-03 (dim 112) 1.544e-03 (dim 160) 1.544e-03 (dim 224)  /m^2 = 15.4   with lambda: 0.5036 0.5036 0.5036
+nu=-0.1 m=1e-03  without lambda: 1.393e-05 (dim 140) 1.393e-05 (dim 204) 1.393e-05 (dim 288)  /m^2 = 13.9   with lambda: 0.5186 0.5186 0.5186
+nu=-0.1 m=1e-04  without lambda: 1.425e-07 (dim 168) 1.379e-07 (dim 252) 1.379e-07 (dim 356)  /m^2 = 13.8   with lambda: 0.5188 0.5188 0.5188
+nu=-0.1 m=1e-05  without lambda: 3.580e-08 (dim 196) 1.396e-09 (dim 296) 1.378e-09 (dim 420)  /m^2 = 13.8   with lambda: 0.5188 0.5188 0.5188
+without lambda ~ m^2, with lambda bounded below: OK

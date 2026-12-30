@@ -1,0 +1,5 @@
+(1, 1) all 10 components agree exactly: {'DEin': True, 'L': True} time 7
+(2, 1) all 10 components agree exactly: {'DEin': True, 'L': True} time 19
+(2, 2) all 10 components agree exactly: {'DEin': True, 'L': True} time 33
+(3, 2) all 10 components agree exactly: {'DEin': True, 'L': True} time 46
+(4, 3) all 10 components agree exactly: {'DEin': True, 'L': True} time 65

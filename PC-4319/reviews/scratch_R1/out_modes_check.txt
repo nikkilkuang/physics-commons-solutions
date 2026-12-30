@@ -1,0 +1,19 @@
+--- (4.5): gauge action
+even gauge residual: Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+odd gauge residual : Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+--- (4.6): even sector 0.7012844085693359
+components that must vanish: [0, 0, 0, 0, 0]
+Y-dependence left in quotients: [False, False, False, False]
+tt residual E - claim : 0
+    I,G terms: ell*(-2*M*(ell + 1)*I(r) - r**4*(ell + 1)*Derivative(G(r), (r, 2)) + r**3*(2*M*ell*Derivative(G(r), (r, 2)) + 2*M*Derivative(G(r), (r, 2)) - 3*ell*Derivative(G(r), r) - 3*Derivative(G(r), r)) + r**2*(5*M*ell*Derivative(G(r), r) + 5*M*Derivative(G(r), r) + 2*ell*Derivative(I(r), r) + 2*Derivative(I(r), r)) + 2*r*(-2*M*ell*Derivative(I(r), r) - 2*M*Derivative(I(r), r) + ell*I(r) + I(r)))/(2*r**4)
+rr residual E - claim : 0
+    I,G terms: ell*(ell + 1)*(M*r**2*Derivative(G(r), r) - 2*M*I(r) - r**3*Derivative(G(r), r) + 2*r*I(r))/(2*r**4)
+rtheta residual E - claim : 0
+    I,G terms: Derivative(G(r), r)/2 - I(r)/r**2
+tf residual E - claim : 0
+    I,G terms: M*Derivative(G(r), (r, 2))/r + M*Derivative(G(r), r)/r**2 - 2*M*Derivative(I(r), r)/r**3 + 2*M*I(r)/r**4 - Derivative(G(r), (r, 2))/2 - Derivative(G(r), r)/r + Derivative(I(r), r)/r**2
+--- (4.6): odd sector 258.9472599029541
+E_r* = -(ell - 1)*(ell + 2)*(r**2*Derivative(Q(r), r) - P(r))/(2*r**2)  residual: 0
+E_odd,ang = M*r*Derivative(Q(r), (r, 2)) + M*Derivative(Q(r), r) - M*Derivative(P(r), r)/r + M*P(r)/r**2 - r**2*Derivative(Q(r), (r, 2))/2 - r*Derivative(Q(r), r) + Derivative(P(r), r)/2
+remaining odd comps [0, 0, 0, 0, 0, 0, 0, 0]
+time 261.6539704799652

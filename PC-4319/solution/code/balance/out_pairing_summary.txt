@@ -1,0 +1,4 @@
+m=1e-06: worst relative deviation 4.0e-03 (ico s=0.5); at s=1 worst |J/(mD)| = 0.053 (ico)
+m=1e-09: worst relative deviation 5.2e-05 (ico s=0.8); at s=1 worst |J/(mD)| = 0.001 (ico)
+m=1e-12: worst relative deviation 0.0e+00 (tri s=2.0); at s=1 worst |J/(mD)| = 0.000 (tri)
+m=1e-15: worst relative deviation 0.0e+00 (tri s=2.0); at s=1 worst |J/(mD)| = 0.000 (tri)

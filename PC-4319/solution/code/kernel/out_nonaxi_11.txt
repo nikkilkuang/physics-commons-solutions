@@ -1,0 +1,1 @@
+l=1 m=1 (cos m phi), general M, Lambda, all of A,B,I,J,G,P,Q at once: OK

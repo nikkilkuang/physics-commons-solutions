@@ -1,0 +1,2 @@
+odd-parity equations: E_r* = (L-2)/(2r^2) Phat, E_tf = (f Phat)'/2, Phat = P - r^2 Q' : OK
+odd gauge action P->P+r^2 p', Q->Q+p : OK

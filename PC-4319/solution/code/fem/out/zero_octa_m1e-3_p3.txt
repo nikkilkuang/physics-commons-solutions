@@ -1,0 +1,8 @@
+octa m=0.001 order=3 hhole=1.0 grading=0.5 maxh=0.7
+   s=0.955000  ne=2365  c_* lambda/(16 pi D) = [-0.01357, -0.013894, -0.020852]  gamma formula -0.07685  iterations 5  identity defect +2.1e-04  time 130s
+   s=0.970000  ne=2385  c_* lambda/(16 pi D) = [0.032148, 0.03163, 0.025469]  gamma formula -0.03199  iterations 5  identity defect +2.1e-04  time 254s
+   mesh attempt 1 rejected: inverted element
+   mesh attempt 2 rejected: inverted element
+   mesh attempt 3 rejected: inverted element
+   s=0.960268  ne=2403  c_* lambda/(16 pi D) = [0.002978, 0.002226, -0.005063]  gamma formula -0.06094  iterations 5  identity defect +5.4e-05  time 360s
+   RESULT {"config": "octa", "m": 0.001, "order": 3, "ne": 2403, "ndof": 92638, "s_m": 0.960268, "L": [0.002978, 0.002226, -0.005063], "W_L2": 0.006302790756017799, "u_max": 0.03503325532817599, "N_volume": 4.164415864786087, "identity_defect": 5.4046385635997396e-05, "hole_areas_over_16pi_m2": [0.952789, 0.953038, 0.952734], "cosm_area_over_4pi": 0.988518, "R": 0.11379651931291053, "D": 0.11850491205220867, "time": 360}

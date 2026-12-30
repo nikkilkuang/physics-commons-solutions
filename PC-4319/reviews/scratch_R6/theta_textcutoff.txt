@@ -1,0 +1,8 @@
+nu=-0.5 m=1e-03 dim=488: without 6.8654e+04; with lambda (cut-off of the text) 1/s1=1.6623; incl. |lambda|: 1.6623
+nu=-0.5 m=1e-03 dim=996: without 6.8654e+04; with lambda (cut-off of the text) 1/s1=1.6623; incl. |lambda|: 1.6623
+nu=-0.5 m=1e-05 dim=788: without 6.9412e+08; with lambda (cut-off of the text) 1/s1=1.6549; incl. |lambda|: 1.6549
+nu=-0.5 m=1e-05 dim=1452: without 6.9408e+08; with lambda (cut-off of the text) 1/s1=1.6549; incl. |lambda|: 1.6549
+nu=-0.1 m=1e-03 dim=488: without 7.1769e+04; with lambda (cut-off of the text) 1/s1=1.7294; incl. |lambda|: 1.7294
+nu=-0.1 m=1e-03 dim=996: without 7.1769e+04; with lambda (cut-off of the text) 1/s1=1.7294; incl. |lambda|: 1.7294
+nu=-0.1 m=1e-05 dim=788: without 7.2575e+08; with lambda (cut-off of the text) 1/s1=1.7218; incl. |lambda|: 1.7218
+nu=-0.1 m=1e-05 dim=1452: without 7.2553e+08; with lambda (cut-off of the text) 1/s1=1.7218; incl. |lambda|: 1.7218

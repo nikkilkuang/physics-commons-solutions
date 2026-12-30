@@ -1,0 +1,4 @@
+octa order=4 hhole=1.0 grading=0.5 maxh=0.7 nu=-0.5
+   m=1e-02 ne=1944 unknowns=156307:  C(m) with the parameters lambda_a:    5.834  (Lanczos steps 8);  without them: 4.778e+02  (steps 8);  time 198s
+   m=3e-03 ne=2477 unknowns=198383:  C(m) with the parameters lambda_a:    7.033  (Lanczos steps 8);  without them: 5.020e+03  (steps 8);  time 235s
+   m=1e-03 ne=2731 unknowns=218371:  C(m) with the parameters lambda_a:    8.133  (Lanczos steps 8);  without them: 9.419e+04  (steps 8);  time 258s

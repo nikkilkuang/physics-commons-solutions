@@ -1,0 +1,14 @@
+(i) trace T_a at a random rational point: 0.e-166
+    div T_a at the same point: [0.e-141, 0.e-140, 0.e-140]
+    first order in M of T_a minus (M d_par hhat + L_Psi g_fl): 0 [[0, 0, 0], [0, 0, 0], [0, 0, 0]] ; zeroth order: 0 True
+(ii) c_* = 32.45264784525879
+    M_*=1e-03 B=0.9: int<Theta,T>dv/(B M_* c_*)=1.0000000000;  int w^(nu-2)|T|dv / m^nu = 13.031
+    M_*=1e-06 B=0.99: int<Theta,T>dv/(B M_* c_*)=1.0000000000;  int w^(nu-2)|T|dv / m^nu = 15.598
+(iii) 3-gon rank of (U,t)->(t+U p_a): 6 of 6
+(iii) 4-gon rank of (U,t)->(t+U p_a): 6 of 6
+(iii) 5-gon rank of (U,t)->(t+U p_a): 6 of 6
+(iii) 6-gon rank of (U,t)->(t+U p_a): 6 of 6
+(iii) 17-gon rank of (U,t)->(t+U p_a): 6 of 6
+(iii) tetra rank of (U,t)->(t+U p_a): 6 of 6
+(iii) cube rank of (U,t)->(t+U p_a): 6 of 6
+(iii) two antipodal points (n=2, must fail) rank of (U,t)->(t+U p_a): 5 of 6

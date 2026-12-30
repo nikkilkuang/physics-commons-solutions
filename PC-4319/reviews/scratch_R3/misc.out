@@ -1,0 +1,9 @@
+l=0: [0, 0, 0, 0, 0, 0, 0]
+symbol: symmetric True  eigenvalues [-1.   0.5  0.5  0.5  0.5  0.5  0.5  0.5  0.5  1. ]
+eps_m exponent 53/60 = 5/6+|nu|/2: 53/60
+E inside r1: r1^(2-nu): 21/20 >=eps True ; outside ~m: 1>=eps True
+contraction m^-|nu| eps: 47/60  eps/m^|nu|: 47/60
+main 4/3  J3 47/30  J2(Z) 47/30  J2 terms 131/60 13/6 91/60 =3/2+|nu|/6: 91/60  J1 outer 11/6  J1 annulus O(1) terms 3/2  mD*(m/r1): 11/6  mD*D*r1: 13/6
+all errors >= 3/2: True   3/2 > main: True  relative error exponent 1/6
+Dr1*m/r1=mD <= r1^2: True ; m^3D^-2/r1 vs r1^2: True
+step2: m^(1-nu) r1^(nu-1): 11/20  m^(1-nu) r1^(1+nu): 31/20

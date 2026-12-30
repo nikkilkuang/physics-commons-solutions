@@ -1,0 +1,20 @@
+40-gon             n=  40 sigma=24.283395 minW=1.592144 #global=2 #other_local=0 |y|=0.628302 evmin=0.8491 bound=2.678876 mean_sphere=2.3678 ok=True conv=660/660 axis_formula|z|=0.628302 onaxis=True
+60-gon             n=  60 sigma=40.297453 minW=1.455872 #global=2 #other_local=0 |y|=0.551284 evmin=0.6992 bound=2.627616 mean_sphere=2.2564 ok=True conv=660/660 axis_formula|z|=0.551284 onaxis=True
+80-gon             n=  80 sigma=57.393032 minW=1.371738 #global=2 #other_local=0 |y|=0.497821 evmin=0.5958 bound=2.600813 mean_sphere=2.1899 ok=True conv=660/660 axis_formula|z|=0.497821 onaxis=True
+100-gon            n= 100 sigma=75.292852 minW=1.312406 #global=2 #other_local=0 |y|=0.456367 evmin=0.5171 bound=2.584124 mean_sphere=2.1451 ok=True conv=310/310 axis_formula|z|=0.456367 onaxis=True
+150-gon            n= 150 sigma=122.619227 minW=1.215720 #global=2 #other_local=0 |y|=0.379227 evmin=0.3772 bound=2.560774 mean_sphere=2.0734 ok=True conv=310/310 axis_formula|z|=0.379227 onaxis=True
+200-gon            n= 200 sigma=172.649592 minW=1.154503 #global=2 #other_local=0 |y|=0.320939 evmin=0.2801 bound=2.548378 mean_sphere=2.0287 ok=True conv=310/310 axis_formula|z|=0.320939 onaxis=True
+300-gon            n= 300 sigma=278.334012 minW=1.076865 #global=2 #other_local=0 |y|=0.226370 evmin=0.1462 bound=2.535187 mean_sphere=1.9738 ok=True conv=310/310 axis_formula|z|=0.226370 onaxis=True
+400-gon            n= 400 sigma=389.426468 minW=1.027030 #global=2 #other_local=0 |y|=0.134239 evmin=0.0531 bound=2.528128 mean_sphere=1.9394 ok=True conv=310/310 axis_formula|z|=0.134239 onaxis=True
+470-gon            n= 470 sigma=469.639430 minW=1.000768 #global=2 #other_local=0 |y|=0.022622 evmin=0.0015 bound=2.524826 mean_sphere=1.9215 ok=True conv=310/310 axis_formula|z|=0.022622 onaxis=True
+472-gon            n= 472 sigma=471.956882 minW=1.000091 #global=4 #other_local=0 |y|=0.007805 evmin=0.0002 bound=2.524745 mean_sphere=1.9210 ok=True conv=307/310 axis_formula|z|=0.007804 onaxis=True
+473-gon            n= 473 sigma=473.116114 minW=0.999755 #global=1 #other_local=0 |y|=0.000001 evmin=0.0002 bound=2.524705 mean_sphere=1.9208 ok=True conv=310/310 axis_formula|z|=0.000000 onaxis=True
+474-gon            n= 474 sigma=474.275683 minW=0.999419 #global=1 #other_local=0 |y|=0.000000 evmin=0.0006 bound=2.524664 mean_sphere=1.9206 ok=True conv=310/310 axis_formula|z|=0.000000 onaxis=True
+475-gon            n= 475 sigma=475.435588 minW=0.999084 #global=1 #other_local=0 |y|=0.000000 evmin=0.0009 bound=2.524624 mean_sphere=1.9203 ok=True conv=310/310 axis_formula|z|=0.000000 onaxis=True
+500-gon            n= 500 sigma=504.540309 minW=0.991001 #global=1 #other_local=0 |y|=0.000000 evmin=0.0090 bound=2.523668 mean_sphere=1.9150 ok=True conv=310/310 axis_formula|z|=0.000000 onaxis=True
+700-gon            n= 700 sigma=743.842316 minW=0.941060 #global=1 #other_local=0 |y|=0.000000 evmin=0.0589 bound=2.518271 mean_sphere=1.8810 ok=True conv=310/310 axis_formula|z|=0.000000 onaxis=True
+1000-gon           n=1000 sigma=1119.398483 minW=0.893337 #global=1 #other_local=0 |y|=0.000000 evmin=0.1067 bound=2.513913 mean_sphere=1.8485 ok=True conv=310/310 axis_formula|z|=0.000000 onaxis=True
+
+real	1m0.456s
+user	0m59.938s
+sys	0m0.755s

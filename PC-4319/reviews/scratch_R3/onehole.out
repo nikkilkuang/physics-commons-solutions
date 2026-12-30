@@ -1,0 +1,9 @@
+c_* = 32.45264784525881
+m=1e-03 deg=14 elements=24 c_*(quad on glued metric)=32.46387723  c_* lambda_R/(16pi)=1.00278284   rel.resid=4.6e-04  sup w^-nu|u_R|=2.785e-02  /eps(=r1^(1-nu))=1.244
+m=1e-03 deg=20 elements=24 c_*(quad on glued metric)=32.45878209  c_* lambda_R/(16pi)=1.00278272   rel.resid=2.4e-05  sup w^-nu|u_R|=2.785e-02  /eps(=r1^(1-nu))=1.244
+m=1e-04 deg=14 elements=28 c_*(quad on glued metric)=32.46387723  c_* lambda_R/(16pi)=1.00028701   rel.resid=4.8e-04  sup w^-nu|u_R|=7.646e-03  /eps(=r1^(1-nu))=1.212
+m=1e-04 deg=20 elements=28 c_*(quad on glued metric)=32.45878209  c_* lambda_R/(16pi)=1.00028680   rel.resid=2.6e-05  sup w^-nu|u_R|=7.646e-03  /eps(=r1^(1-nu))=1.212
+m=1e-05 deg=14 elements=30 c_*(quad on glued metric)=32.46387723  c_* lambda_R/(16pi)=1.00002912   rel.resid=4.9e-04  sup w^-nu|u_R|=2.139e-03  /eps(=r1^(1-nu))=1.203
+m=1e-05 deg=20 elements=30 c_*(quad on glued metric)=32.45878209  c_* lambda_R/(16pi)=1.00002891   rel.resid=2.6e-05  sup w^-nu|u_R|=2.139e-03  /eps(=r1^(1-nu))=1.203
+m=1e-06 deg=14 elements=33 c_*(quad on glued metric)=32.46387723  c_* lambda_R/(16pi)=1.00000312   rel.resid=4.9e-04  sup w^-nu|u_R|=6.015e-04  /eps(=r1^(1-nu))=1.200
+m=1e-06 deg=20 elements=33 c_*(quad on glued metric)=32.45878209  c_* lambda_R/(16pi)=1.00000290   rel.resid=2.6e-05  sup w^-nu|u_R|=6.015e-04  /eps(=r1^(1-nu))=1.200

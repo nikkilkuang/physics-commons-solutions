@@ -1,0 +1,12 @@
+seed 1 M,La,L= 1 0 13/7 max defect 8.28e-171 typical size 1.16e+02
+   gauge (4.5) max defect 0.00e+00  time 27.6
+seed 2 M,La,L= 1 0 15/7 max defect 8.28e-171 typical size 8.31e+01
+   gauge (4.5) max defect 0.00e+00  time 25.8
+seed 3 M,La,L= 1 0 74/7 max defect 4.14e-171 typical size 2.17e+02
+   gauge (4.5) max defect 0.00e+00  time 26.7
+seed 4 M,La,L= 1 0 18/7 max defect 8.28e-171 typical size 6.24e+01
+   gauge (4.5) max defect 0.00e+00  time 26.1
+seed 5 M,La,L= 6/5 -1/7 50/7 max defect 4.14e-171 typical size 3.28e+02
+   gauge (4.5) max defect 0.00e+00  time 32.4
+seed 6 M,La,L= 3/2 9/7 15/7 max defect 1.32e-169 typical size 9.33e+02
+   gauge (4.5) max defect 0.00e+00  time 37.0

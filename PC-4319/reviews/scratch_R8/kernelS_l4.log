@@ -1,0 +1,4 @@
+l=4 even unknowns 5, regular solutions found 5 (sv 3.1e-15 | next 2.3e-04); size at r=40 of the most decaying regular solution (normalised on [2,6]): 1.92e+01, next [9026.1]
+l=4 even unknowns 5, regular solutions found 5 (sv 7.0e-15 | next 6.6e-04); size at r=160 of the most decaying regular solution (normalised on [2,6]): 3.41e+02, next [2473722.28]
+l=4 odd  unknowns 2, regular solutions found 2 (sv 1.2e-15 | next 9.4e-03); size at r=40 of the most decaying regular solution (normalised on [2,6]): 1.14e+03, next [302484.14]
+l=4 odd  unknowns 2, regular solutions found 2 (sv 3.3e-15 | next 7.9e-03); size at r=160 of the most decaying regular solution (normalised on [2,6]): 7.61e+04, next [3.21e+08]

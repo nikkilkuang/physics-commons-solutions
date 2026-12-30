@@ -1,0 +1,27 @@
+harmonic of degree 3 order 1 : True
+(4.6) tt : True
+(4.6) rr : True
+(4.6) rth: True True
+(4.6) tf : True
+mixed t-components vanish: True
+(4.7) r. : True True  tt,rr: True True
+(4.5)    : True
+
+harmonic of degree 3 order 2 : True
+(4.6) tt : True
+(4.6) rr : True
+(4.6) rth: True True
+(4.6) tf : True
+mixed t-components vanish: True
+(4.7) r. : True True  tt,rr: True True
+(4.5)    : True
+
+harmonic of degree 3 order 3 : True
+(4.6) tt : True
+(4.6) rr : True
+(4.6) rth: True True
+(4.6) tf : True
+mixed t-components vanish: True
+(4.7) r. : True True  tt,rr: True True
+(4.5)    : True
+

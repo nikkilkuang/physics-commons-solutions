@@ -1,0 +1,8 @@
+equation refs without tag: []
+tags never cited: ['4.1', '4.2', 'A.1']
+statements: ['1.1', '1.2', '1.3', '3.1', '3.2', '3.3', '3.4', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '5.1', '5.2', '6.1', '7.1', '7.2', '8.1', '8.2', '10.1']
+cited but not stated here: ['3.7', '5.10', '5.11', '5.12', '5.13', '5.14', '5.15', '5.4', '5.8', '5.9']
+to check, line 164 ['*Step 1: $D\\mathrm{Ein}(k)=0$.* As in Proposition 4.3, $\\omega=\\mathrm{div}k$ satisfies $\\mathrm{div}(', 'aying Killing form, and $\\omega=0$ by the maximum principle as above.']
+to check, line 245 ['t m/r_1=mD\\le r_1^2$, the claim for $e_{\\tau\\tau}$ follows. In the same way $\\big[\\frac{\\Phi(q_a)}{\\Phi(x)}\\big]^2(1+X_+)^4=1-\\big(\\fra', '}{R^2}\\big)z_\\parallel+O(r_1^2)$. Derivatives are estimated in the same way. The expansion of $\\gamma$ uses $\\mu=m(1+O(D^2))$ and $m\\si']
+to check, line 268 ['silon_m$, since $\\frac56+\\frac{|\\nu|}2<1$. Hölder quotients follow from the derivative bounds. $\\square$']
+to check, line 395 ['f n\\mathsf f)$, so $\\mathsf n\\mathsf f$ is constant on $S$. In the same way $\\mathsf nN$ is constant on $S$, and it is not zero. Put $c']

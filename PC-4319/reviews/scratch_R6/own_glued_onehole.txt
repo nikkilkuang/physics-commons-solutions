@@ -1,0 +1,28 @@
+norm=w nu=-0.5 m=1e-03 dim=580: s0=4.6585e-05 (1/s0=2.147e+04, s0/m^2=46.59) ; with lambda s1=0.7351 (1/s1=1.360); sup w^(2-nu)|E comp|=9.495e-02
+norm=w nu=-0.5 m=1e-03 dim=1148: s0=3.1226e-05 (1/s0=3.202e+04, s0/m^2=31.23) ; with lambda s1=0.7350 (1/s1=1.361); sup w^(2-nu)|E comp|=9.726e-02
+norm=w nu=-0.5 m=1e-04 dim=712: s0=7.1448e-07 (1/s0=1.400e+06, s0/m^2=71.45) ; with lambda s1=0.7352 (1/s1=1.360); sup w^(2-nu)|E comp|=9.487e-03
+norm=w nu=-0.5 m=1e-04 dim=1388: s0=3.4795e-07 (1/s0=2.874e+06, s0/m^2=34.79) ; with lambda s1=0.7352 (1/s1=1.360); sup w^(2-nu)|E comp|=9.701e-03
+norm=w nu=-0.5 m=1e-05 dim=800: s0=1.1758e-08 (1/s0=8.505e+07, s0/m^2=117.58) ; with lambda s1=0.7352 (1/s1=1.360); sup w^(2-nu)|E comp|=9.486e-04
+norm=w nu=-0.5 m=1e-05 dim=1628: s0=3.6091e-09 (1/s0=2.771e+08, s0/m^2=36.09) ; with lambda s1=0.7352 (1/s1=1.360); sup w^(2-nu)|E comp|=9.698e-04
+norm=w nu=-0.1 m=1e-03 dim=580: s0=3.1055e-05 (1/s0=3.220e+04, s0/m^2=31.05) ; with lambda s1=0.6759 (1/s1=1.480); sup w^(2-nu)|E comp|=9.888e-02
+norm=w nu=-0.1 m=1e-03 dim=1148: s0=2.9567e-05 (1/s0=3.382e+04, s0/m^2=29.57) ; with lambda s1=0.6758 (1/s1=1.480); sup w^(2-nu)|E comp|=1.017e-01
+norm=w nu=-0.1 m=1e-04 dim=712: s0=3.4687e-07 (1/s0=2.883e+06, s0/m^2=34.69) ; with lambda s1=0.6762 (1/s1=1.479); sup w^(2-nu)|E comp|=9.884e-03
+norm=w nu=-0.1 m=1e-04 dim=1388: s0=3.2912e-07 (1/s0=3.038e+06, s0/m^2=32.91) ; with lambda s1=0.6761 (1/s1=1.479); sup w^(2-nu)|E comp|=1.015e-02
+norm=w nu=-0.1 m=1e-05 dim=800: s0=3.6219e-09 (1/s0=2.761e+08, s0/m^2=36.22) ; with lambda s1=0.6762 (1/s1=1.479); sup w^(2-nu)|E comp|=9.884e-04
+norm=w nu=-0.1 m=1e-05 dim=1628: s0=3.4022e-09 (1/s0=2.939e+08, s0/m^2=34.02) ; with lambda s1=0.6761 (1/s1=1.479); sup w^(2-nu)|E comp|=1.015e-03
+norm=r nu=-0.5 m=1e-03 dim=580: s0=5.2652e-05 (1/s0=1.899e+04, s0/m^2=52.65) ; with lambda s1=0.6046 (1/s1=1.654); sup w^(2-nu)|E comp|=9.495e-02
+norm=r nu=-0.5 m=1e-03 dim=1148: s0=3.6993e-05 (1/s0=2.703e+04, s0/m^2=36.99) ; with lambda s1=0.6046 (1/s1=1.654); sup w^(2-nu)|E comp|=9.726e-02
+norm=r nu=-0.5 m=1e-04 dim=712: s0=7.9440e-07 (1/s0=1.259e+06, s0/m^2=79.44) ; with lambda s1=0.6043 (1/s1=1.655); sup w^(2-nu)|E comp|=9.487e-03
+norm=r nu=-0.5 m=1e-04 dim=1388: s0=4.1215e-07 (1/s0=2.426e+06, s0/m^2=41.21) ; with lambda s1=0.6043 (1/s1=1.655); sup w^(2-nu)|E comp|=9.701e-03
+norm=r nu=-0.5 m=1e-05 dim=800: s0=1.2908e-08 (1/s0=7.747e+07, s0/m^2=129.08) ; with lambda s1=0.6043 (1/s1=1.655); sup w^(2-nu)|E comp|=9.486e-04
+norm=r nu=-0.5 m=1e-05 dim=1628: s0=4.2758e-09 (1/s0=2.339e+08, s0/m^2=42.76) ; with lambda s1=0.6043 (1/s1=1.655); sup w^(2-nu)|E comp|=9.698e-04
+norm=r nu=-0.1 m=1e-03 dim=580: s0=3.7007e-05 (1/s0=2.702e+04, s0/m^2=37.01) ; with lambda s1=0.5813 (1/s1=1.720); sup w^(2-nu)|E comp|=9.888e-02
+norm=r nu=-0.1 m=1e-03 dim=1148: s0=3.5368e-05 (1/s0=2.827e+04, s0/m^2=35.37) ; with lambda s1=0.5813 (1/s1=1.720); sup w^(2-nu)|E comp|=1.017e-01
+norm=r nu=-0.1 m=1e-04 dim=712: s0=4.1328e-07 (1/s0=2.420e+06, s0/m^2=41.33) ; with lambda s1=0.5809 (1/s1=1.722); sup w^(2-nu)|E comp|=9.884e-03
+norm=r nu=-0.1 m=1e-04 dim=1388: s0=3.9369e-07 (1/s0=2.540e+06, s0/m^2=39.37) ; with lambda s1=0.5809 (1/s1=1.722); sup w^(2-nu)|E comp|=1.015e-02
+norm=r nu=-0.1 m=1e-05 dim=800: s0=4.3123e-09 (1/s0=2.319e+08, s0/m^2=43.12) ; with lambda s1=0.5808 (1/s1=1.722); sup w^(2-nu)|E comp|=9.884e-04
+norm=r nu=-0.1 m=1e-05 dim=1628: s0=4.0689e-09 (1/s0=2.458e+08, s0/m^2=40.69) ; with lambda s1=0.5808 (1/s1=1.722); sup w^(2-nu)|E comp|=1.015e-03
+
+real	0m43.124s
+user	1m20.778s
+sys	0m1.886s

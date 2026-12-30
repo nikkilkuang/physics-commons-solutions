@@ -1,0 +1,4 @@
+div_tau 0
+a = L*G(r)/r - L*I(r)/r**2 - A(r)*Derivative(f(r), r)/f(r) + B(r)*Derivative(f(r), r)/(2*f(r)) + Derivative(B(r), r) + 2*B(r)/r - 2*J(r)/r
+b = -L*G(r) + G(r) + I(r)*Derivative(f(r), r) + J(r) + f(r)*Derivative(I(r), r) + 2*I(r)*f(r)/r
+p = -L*Q(r)/r**2 + P(r)*Derivative(f(r), r)/r**2 + 2*Q(r)/r**2 + f(r)*Derivative(P(r), r)/r**2 + 2*P(r)*f(r)/r**3

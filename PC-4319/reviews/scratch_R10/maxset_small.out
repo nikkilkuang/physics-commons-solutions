@@ -1,0 +1,39 @@
+3-gon              n=   3 sigma=0.577350 minW=4.000000 #global=2 #other_local=0 |y|=1.414214 evmin=0.5000 bound=4.663374 mean_sphere=4.6634 ok=True conv=660/660 axis_formula|z|=1.414214 onaxis=True
+4-gon              n=   4 sigma=0.957107 minW=3.391864 #global=2 #other_local=0 |y|=1.262765 evmin=0.5781 bound=4.044487 mean_sphere=4.0445 ok=True conv=660/660 axis_formula|z|=1.262765 onaxis=True
+5-gon              n=   5 sigma=1.376382 minW=3.044693 #global=2 #other_local=0 |y|=1.167531 evmin=0.6348 bound=3.712268 mean_sphere=3.7123 ok=True conv=660/660 axis_formula|z|=1.167531 onaxis=True
+6-gon              n=   6 sigma=1.827350 minW=2.813682 #global=2 #other_local=0 |y|=1.099601 evmin=0.6790 bound=3.503560 mean_sphere=3.5036 ok=True conv=660/660 axis_formula|z|=1.099601 onaxis=True
+7-gon              n=   7 sigma=2.304765 minW=2.645856 #global=2 #other_local=0 |y|=1.047491 evmin=0.7152 bound=3.359687 mean_sphere=3.3597 ok=True conv=660/660 axis_formula|z|=1.047491 onaxis=True
+8-gon              n=   8 sigma=2.804866 minW=2.516777 #global=2 #other_local=0 |y|=1.005577 evmin=0.7458 bound=3.254194 mean_sphere=3.2542 ok=True conv=660/660 axis_formula|z|=1.005577 onaxis=True
+9-gon              n=   9 sigma=3.324828 minW=2.413445 #global=2 #other_local=0 |y|=0.970720 evmin=0.7723 bound=3.173357 mean_sphere=3.1729 ok=True conv=660/660 axis_formula|z|=0.970720 onaxis=True
+10-gon             n=  10 sigma=3.862450 minW=2.328238 #global=2 #other_local=0 |y|=0.941006 evmin=0.7955 bound=3.109325 mean_sphere=3.0836 ok=True conv=660/660 axis_formula|z|=0.941006 onaxis=True
+11-gon             n=  11 sigma=4.415970 minW=2.256358 #global=2 #other_local=0 |y|=0.915190 evmin=0.8163 bound=3.057280 mean_sphere=2.9965 ok=True conv=660/660 axis_formula|z|=0.915190 onaxis=True
+12-gon             n=  12 sigma=4.983947 minW=2.194614 #global=2 #other_local=0 |y|=0.892418 evmin=0.8350 bound=3.014094 mean_sphere=2.9243 ok=True conv=660/660 axis_formula|z|=0.892418 onaxis=True
+13-gon             n=  13 sigma=5.565176 minW=2.140792 #global=2 #other_local=0 |y|=0.872083 evmin=0.8520 bound=2.977645 mean_sphere=2.8637 ok=True conv=660/660 axis_formula|z|=0.872083 onaxis=True
+14-gon             n=  14 sigma=6.158640 minW=2.093304 #global=2 #other_local=0 |y|=0.853738 evmin=0.8676 bound=2.946445 mean_sphere=2.8120 ok=True conv=660/660 axis_formula|z|=0.853738 onaxis=True
+15-gon             n=  15 sigma=6.763467 minW=2.050973 #global=2 #other_local=0 |y|=0.837048 evmin=0.8820 bound=2.919416 mean_sphere=2.7675 ok=True conv=660/660 axis_formula|z|=0.837048 onaxis=True
+16-gon             n=  16 sigma=7.378898 minW=2.012910 #global=2 #other_local=0 |y|=0.821750 evmin=0.8954 bound=2.895759 mean_sphere=2.7288 ok=True conv=660/660 axis_formula|z|=0.821750 onaxis=True
+17-gon             n=  17 sigma=8.004272 minW=1.978426 #global=2 #other_local=0 |y|=0.807641 evmin=0.9078 bound=2.874867 mean_sphere=2.6948 ok=True conv=660/660 axis_formula|z|=0.807641 onaxis=True
+18-gon             n=  18 sigma=8.639005 minW=1.946980 #global=2 #other_local=0 |y|=0.794557 evmin=0.9195 bound=2.856272 mean_sphere=2.6647 ok=True conv=660/660 axis_formula|z|=0.794557 onaxis=True
+19-gon             n=  19 sigma=9.282577 minW=1.918139 #global=2 #other_local=0 |y|=0.782364 evmin=0.9305 bound=2.839609 mean_sphere=2.6379 ok=True conv=660/660 axis_formula|z|=0.782364 onaxis=True
+20-gon             n=  20 sigma=9.934524 minW=1.891552 #global=2 #other_local=0 |y|=0.770953 evmin=0.9408 bound=2.824584 mean_sphere=2.6139 ok=True conv=660/660 axis_formula|z|=0.770953 onaxis=True
+21-gon             n=  21 sigma=10.594425 minW=1.866932 #global=2 #other_local=0 |y|=0.760233 evmin=0.9506 bound=2.810961 mean_sphere=2.5923 ok=True conv=660/660 axis_formula|z|=0.760233 onaxis=True
+22-gon             n=  22 sigma=11.261904 minW=1.844041 #global=2 #other_local=0 |y|=0.750129 evmin=0.9599 bound=2.798550 mean_sphere=2.5727 ok=True conv=660/660 axis_formula|z|=0.750129 onaxis=True
+23-gon             n=  23 sigma=11.936615 minW=1.822678 #global=2 #other_local=0 |y|=0.740575 evmin=0.9687 bound=2.787191 mean_sphere=2.5549 ok=True conv=660/660 axis_formula|z|=0.740575 onaxis=True
+24-gon             n=  24 sigma=12.618245 minW=1.802676 #global=2 #other_local=0 |y|=0.731517 evmin=0.9771 bound=2.776753 mean_sphere=2.5386 ok=True conv=660/660 axis_formula|z|=0.731517 onaxis=True
+25-gon             n=  25 sigma=13.306505 minW=1.783890 #global=2 #other_local=0 |y|=0.722906 evmin=0.9852 bound=2.767125 mean_sphere=2.5237 ok=True conv=660/660 axis_formula|z|=0.722906 onaxis=True
+26-gon             n=  26 sigma=14.001130 minW=1.766199 #global=2 #other_local=0 |y|=0.714702 evmin=0.9929 bound=2.758216 mean_sphere=2.5100 ok=True conv=660/660 axis_formula|z|=0.714702 onaxis=True
+27-gon             n=  27 sigma=14.701876 minW=1.749496 #global=2 #other_local=0 |y|=0.706869 evmin=0.9996 bound=2.749944 mean_sphere=2.4973 ok=True conv=660/660 axis_formula|z|=0.706869 onaxis=True
+28-gon             n=  28 sigma=15.408515 minW=1.733689 #global=2 #other_local=0 |y|=0.699376 evmin=0.9854 bound=2.742243 mean_sphere=2.4856 ok=True conv=660/660 axis_formula|z|=0.699376 onaxis=True
+29-gon             n=  29 sigma=16.120837 minW=1.718698 #global=2 #other_local=0 |y|=0.692194 evmin=0.9718 bound=2.735053 mean_sphere=2.4747 ok=True conv=660/660 axis_formula|z|=0.692194 onaxis=True
+30-gon             n=  30 sigma=16.838647 minW=1.704452 #global=2 #other_local=0 |y|=0.685299 evmin=0.9587 bound=2.728325 mean_sphere=2.4646 ok=True conv=660/660 axis_formula|z|=0.685299 onaxis=True
+tetrahedron        n=   4 sigma=0.918559 minW=3.727763 #global=4 #other_local=1 |y|=1.398165 evmin=0.5341 bound=4.087401 mean_sphere=4.0874 ok=True conv=660/660
+octahedron         n=   6 sigma=1.664214 minW=3.376042 #global=8 #other_local=1 |y|=1.355096 evmin=0.5806 bound=3.568116 mean_sphere=3.5681 ok=True conv=660/660
+cube               n=   8 sigma=2.467597 minW=3.122963 #global=6 #other_local=1 |y|=1.274972 evmin=0.6783 bound=3.321439 mean_sphere=3.3214 ok=True conv=660/660
+icosahedron        n=  12 sigma=4.097104 minW=2.928898 #global=1 #other_local=20 |y|=0.000000 evmin=1.0000 bound=3.085832 mean_sphere=3.0858 ok=True conv=660/660
+dodecahedron       n=  20 sigma=7.589931 minW=2.635070 #global=1 #other_local=12 |y|=0.000000 evmin=1.0000 bound=2.888388 mean_sphere=2.8884 ok=True conv=660/660
+cuboctahedron      n=  12 sigma=4.111807 minW=2.918425 #global=1 #other_local=14 |y|=0.000000 evmin=1.0000 bound=3.084435 mean_sphere=3.0844 ok=True conv=660/660
+icosidodecahedron  n=  30 sigma=12.043814 minW=2.490905 #global=1 #other_local=30 |y|=0.000000 evmin=1.0000 bound=2.785484 mean_sphere=2.7855 ok=True conv=660/660
+
+real	0m4.222s
+user	0m4.207s
+sys	0m0.092s

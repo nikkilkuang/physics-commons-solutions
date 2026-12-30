@@ -1,0 +1,11 @@
+l>=2: J' = B' + (f'/f) B : True
+l>=2: J formula : True
+l>=2: E_tt = q*[ (f/r^2)(r^2 f B')' - (L f/r^2 + f'^2) B ], q = r/(r - 2)
+l=1: E_rr = k*[(r-2)A' + 2A], k = -2/(r**2*(r - 1))
+l=1: residual gauge b=r f a, a=2b/r-b' for a = 4C r^2/(r-2)^2/..: 0 ; A=f'a/2 = 4*C/(r - 2)**2
+l=0: family solves E_tt,E_rr,E_O : True
+l=0: E_tt ~ (r f B)' : True ; E_rr = (2f/r)A' - B/r^2 : True
+l=0: pole of A cancels iff p = 4*c1 ; pole of B then: 0
+l=0: 2A-B at horizon = -2*c1 + 2*c2
+phi=(r-1)cos harmonic: True
+isotropic: phi = (rho+1/(4 rho)) cos : True

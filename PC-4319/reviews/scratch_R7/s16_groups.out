@@ -1,0 +1,13 @@
+3-gon   n= 3 |rotation group|=  6 transitive=True dim Fix(G_p)={1} sigma=0.577350 (spread 1e-16) |grad+sigma/2 p|=1e-16  m-bound=8.38e-09
+4-gon   n= 4 |rotation group|=  8 transitive=True dim Fix(G_p)={1} sigma=0.957107 (spread 1e-16) |grad+sigma/2 p|=8e-17  m-bound=6.83e-09
+5-gon   n= 5 |rotation group|= 10 transitive=True dim Fix(G_p)={1} sigma=1.376382 (spread 0e+00) |grad+sigma/2 p|=2e-16  m-bound=4.66e-09
+6-gon   n= 6 |rotation group|= 12 transitive=True dim Fix(G_p)={1} sigma=1.827350 (spread 4e-16) |grad+sigma/2 p|=1e-15  m-bound=3.11e-09
+7-gon   n= 7 |rotation group|= 14 transitive=True dim Fix(G_p)={1} sigma=2.304765 (spread 0e+00) |grad+sigma/2 p|=6e-16  m-bound=2.11e-09
+tetra   n= 4 |rotation group|= 12 transitive=True dim Fix(G_p)={1} sigma=0.918559 (spread 0e+00) |grad+sigma/2 p|=2e-16  m-bound=1.49e-08
+octa    n= 6 |rotation group|= 24 transitive=True dim Fix(G_p)={1} sigma=1.664214 (spread 0e+00) |grad+sigma/2 p|=1e-16  m-bound=2.06e-08
+cube    n= 8 |rotation group|= 24 transitive=True dim Fix(G_p)={1} sigma=2.467597 (spread 4e-16) |grad+sigma/2 p|=6e-16  m-bound=1.34e-08
+icosa   n=12 |rotation group|= 60 transitive=True dim Fix(G_p)={1} sigma=4.097104 (spread 9e-16) |grad+sigma/2 p|=5e-16  m-bound=2.11e-08
+dodeca  n=20 |rotation group|= 60 transitive=True dim Fix(G_p)={1} sigma=7.589931 (spread 2e-15) |grad+sigma/2 p|=3e-15  m-bound=7.09e-09
+8-gon   n= 8 |rotation group|= 16 transitive=True dim Fix(G_p)={1} sigma=2.804866 (spread 4e-16) |grad+sigma/2 p|=9e-16  m-bound=1.47e-09
+9-gon   n= 9 |rotation group|= 18 transitive=True dim Fix(G_p)={1} sigma=3.324828 (spread 1e-15) |grad+sigma/2 p|=2e-15  m-bound=1.05e-09
+12-gon  n=12 |rotation group|= 24 transitive=True dim Fix(G_p)={1} sigma=4.983947 (spread 3e-15) |grad+sigma/2 p|=9e-15  m-bound=4.45e-10

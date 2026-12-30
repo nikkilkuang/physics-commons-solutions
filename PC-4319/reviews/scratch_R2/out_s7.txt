@@ -1,0 +1,7 @@
+hemisphere: (1.1): True  L_K h=0: True  K(N)= -sin(chi)*cos(theta)  (1.1) for K(N): True
+   on S: K_G=1, Delta_S f-(K_G-3) f = 0
+Nariai: (1.1): True  L_K h=0: True  K(N)= sqrt(3)*cos(sqrt(3)*r)  (1.1) for K(N): True  on S: K_G=3, Delta_S f-(K_G-3)f = 0
+SdS M=0.001: K_G(black hole)=2.5e+05 >3, K_G(cosmological)=1.002 <3
+SdS M=0.05: K_G(black hole)=97.97 >3, K_G(cosmological)=1.118 <3
+SdS M=0.15: K_G(black hole)=8.705 >3, K_G(cosmological)=1.617 <3
+SdS M=0.19: K_G(black hole)=3.652 >3, K_G(cosmological)=2.522 <3

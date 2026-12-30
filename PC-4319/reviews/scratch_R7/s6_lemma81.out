@@ -1,0 +1,4 @@
+general affine k, all components at once:
+  LHS -31.989478080030995   RHS -31.9894780800336
+only k_tautau: LHS 27.252370007042792  RHS 27.25237000704399
+only spatial k (RHS=0): LHS 8.554738394955614e-13

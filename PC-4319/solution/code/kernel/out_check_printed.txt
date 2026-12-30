@@ -1,0 +1,3 @@
+(4.5) as printed: OK
+(4.6), (4.7) as printed, symbolic l, M, Lambda: OK
+Appendix A and the equations in the proof of Proposition 4.6 as printed: OK

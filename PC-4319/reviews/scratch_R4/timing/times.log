@@ -1,0 +1,25 @@
+ rc=0 pairing_numeric.py tetra
+ rc=0 pairing_numeric.py tri
+ rc=0 pairing_numeric.py square
+ rc=0 pairing_numeric.py octa
+ rc=0 pairing_numeric.py cube
+ rc=0 even_general.py
+ rc=0 odd_general.py
+ rc=0 nonaxisym.py 1 1
+ rc=0 deductions.py
+ rc=0 nonaxisym.py 2 1
+ rc=0 pairing_numeric.py ico
+ rc=0 check_conformal.py 1
+ rc=0 flat_force.py tt
+ rc=0 nonaxisym.py 2 2
+ rc=0 check_conformal.py 2
+ rc=0 check_conformal.py 3
+ rc=0 check_conformal.py 5
+ rc=0 sigma_table.py
+ rc=0 check_conformal.py 4
+ rc=0 outer_error.py
+ rc=0 flat_force.py sp
+ rc=0 check_printed.py
+ rc=0 check_lemma.py
+ rc=0 nonaxisym.py 3 2
+DONE

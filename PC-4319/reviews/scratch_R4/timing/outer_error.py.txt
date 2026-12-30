@@ -1,0 +1,11 @@
+(1) m=1e-03: max relative deviation from the exact outer formula 6.0e-19
+(1) m=1e-06: max relative deviation from the exact outer formula 6.2e-19
+(1) m=1e-09: max relative deviation from the exact outer formula 5.5e-19
+(2) m=1e-06: |e_tt-2B^2 gamma z3|/(rho^2+mD) <= 2.025, spatial remainder/(rho^2+mD) <= 1.044, l0/D = -3.379; kappa*4m = 1.000000000000000
+(2) m=1e-09: |e_tt-2B^2 gamma z3|/(rho^2+mD) <= 2.029, spatial remainder/(rho^2+mD) <= 1.024, l0/D = -3.368; kappa*4m = 1.000000000000000
+(2) m=1e-12: |e_tt-2B^2 gamma z3|/(rho^2+mD) <= 2.031, spatial remainder/(rho^2+mD) <= 1.017, l0/D = -3.368; kappa*4m = 1.000000000000000
+(3) m=1e-06: sup w^(2-nu)|E|/eps = 137.749  (inner 0.616, annulus 137.749, outer 2.5557)
+(3) m=1e-09: sup w^(2-nu)|E|/eps = 133.938  (inner 0.194, annulus 133.938, outer 1.1549)
+(3) m=1e-12: sup w^(2-nu)|E|/eps = 141.525  (inner 0.061, annulus 141.525, outer 0.5117)
+(3) m=1e-15: sup w^(2-nu)|E|/eps = 134.380  (inner 0.019, annulus 134.380, outer 0.2335)
+exact outer formula: OK

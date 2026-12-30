@@ -1,0 +1,3 @@
+m=1e-07 s=0.50 p=6 nu=-0.10  constant with lambda = 13.9349   without lambda = 1.1170e+07  (times m^2: 1.117e-07)  lin.res=2e-14 t=38s
+m=1e-07 s=1.00 p=6 nu=-0.10  constant with lambda = 13.7704   without lambda = 1.1170e+07  (times m^2: 1.117e-07)  lin.res=4e-14 t=31s
+m=1e-07 s=2.00 p=6 nu=-0.10  constant with lambda = 13.5388   without lambda = 1.1169e+07  (times m^2: 1.117e-07)  lin.res=3e-14 t=38s

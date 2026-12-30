@@ -1,0 +1,5 @@
+m=1e-04 s=0.50 p=6 r1/D=0.100 textcut=False  c*lam/(16piD)=-3.434177  s-s^-2=-3.500000  diff=+6.58e-02  diff*D/m^.5=+0.192  c*=32.452648 max|u|=1.36e-03  |u|_{L2,nu}/eps_m=36.364 step=8e-12 t=15s
+m=1e-04 s=0.80 p=6 r1/D=0.160 textcut=False  c*lam/(16piD)=-0.744532  s-s^-2=-0.762500  diff=+1.80e-02  diff*D/m^.5=+0.053  c*=32.452648 max|u|=9.17e-04  |u|_{L2,nu}/eps_m=21.627 step=1e-12 t=17s
+m=1e-04 s=1.00 p=6 r1/D=0.200 textcut=False  c*lam/(16piD)=+0.010709  s-s^-2=+0.000000  diff=+1.07e-02  diff*D/m^.5=+0.031  c*=32.452648 max|u|=8.08e-04  |u|_{L2,nu}/eps_m=16.995 step=2e-12 t=18s
+m=1e-04 s=1.25 p=6 r1/D=0.200 textcut=False  c*lam/(16piD)=+0.617291  s-s^-2=+0.610000  diff=+7.29e-03  diff*D/m^.5=+0.021  c*=32.452648 max|u|=9.35e-04  |u|_{L2,nu}/eps_m=17.072 step=6e-12 t=15s
+m=1e-04 s=2.00 p=6 r1/D=0.200 textcut=False  c*lam/(16piD)=+1.756075  s-s^-2=+1.750000  diff=+6.07e-03  diff*D/m^.5=+0.018  c*=32.452648 max|u|=1.41e-03  |u|_{L2,nu}/eps_m=17.446 step=2e-11 t=15s

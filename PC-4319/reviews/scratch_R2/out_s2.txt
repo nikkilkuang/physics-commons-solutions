@@ -1,0 +1,4 @@
+B=0.7 seed=1 : lhs=+12.5154829080  predicted=+12.5154829066  diff=1.4e-09
+B=1.6 seed=2 : lhs=+2.4959401519  predicted=+2.4959401511  diff=8.5e-10
+B=0.7 seed=5 (k_tautau=0, spatial affine part only): lhs=+0.0000000004  predicted=-0.0000000000  diff=4.1e-10
+B=1.0 seed=11 : lhs=+17.4208393848  predicted=+17.4208393828  diff=2.0e-09

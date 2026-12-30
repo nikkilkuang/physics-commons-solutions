@@ -1,0 +1,45 @@
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+ SYSTEM ERROR: more elements on face
+square m=0.0001 s=1.5 order=3 ne=2201 ndof=82299 D=0.0457 R=0.0686 mu/2=4.97e-05 rho0=3.61e-03 half distance=0.049 setup 18.5s
+   it 0: max|du| = 1.629e-03  lambda = +1.719997e-01 +1.723954e-01  [new matrix, 58.2s]
+   it 1: max|du| = 1.365e-06  lambda = +1.718189e-01 +1.722212e-01  [3.3s]
+   it 2: max|du| = 1.627e-09  lambda = +1.718188e-01 +1.722210e-01  [3.2s]
+   RESULT {"config": "square", "m": 0.0001, "s": 1.5, "order": 3, "ne": 2201, "ndof": 82299, "L": [1.068194, 1.070696], "leading": 1.055556, "gamma_form": 1.056846, "cstar": [14.294517, 14.294529], "u_max": 0.002589, "area": [1.002206, 1.002474], "W": 0.00043595566430033254, "its": 3, "last": 1.6265414280740506e-09, "time": 85.019011}

@@ -1,0 +1,3 @@
+m=1e-10 s=0.5 r1=m^.5: True  sup w^-nu|u|/eps_m = 15.255 at w/r1=1.23, w/D=0.042;  lambda c*/(16 pi D)-(s-s^-2) = -1.1e-05
+m=1e-10 s=1.0 r1=m^.5: True  sup w^-nu|u|/eps_m = 4.302 at w/r1=1.23, w/D=0.042;  lambda c*/(16 pi D)-(s-s^-2) = -1.8e-06
+m=1e-10 s=2.0 r1=m^.5: True  sup w^-nu|u|/eps_m = 5.654 at w/r1=1.23, w/D=0.042;  lambda c*/(16 pi D)-(s-s^-2) = +6.4e-06

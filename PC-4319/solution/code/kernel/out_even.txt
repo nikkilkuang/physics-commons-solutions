@@ -1,0 +1,2 @@
+even-parity mode equations for symbolic l, M, Lambda: OK
+gauge action (A,B,I,J,G): OK

@@ -1,0 +1,12 @@
+DEin done 0.6461246013641357
+gauge term done 0.8593909740447998
+L point done 32.23470377922058
+L point done 54.97572994232178
+L theta-independence of the reduced operator confirmed 54.98036003112793
+parity decoupling confirmed
+DEin point done 80.79704236984253
+DEin point done 99.114511013031
+DEin theta-independence of the reduced operator confirmed 99.11797213554382
+principal part M2 (N0=V0=S0=1):
+Matrix([[0, 0, 0, 1, -L/2, 0, 0], [0, -1, 0, 0, 0, 0, 0], [0, 0, -1/2, 0, 0, 0, 0], [1/2, 0, 0, 1/2, -L/2, 0, 0], [0, 0, 0, 0, -1/2, 0, 0], [0, 0, 0, 0, 0, -1/2, 0], [0, 0, 0, 0, 0, 0, -1/2]])
+time 99.1277961730957

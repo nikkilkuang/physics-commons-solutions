@@ -1,0 +1,13 @@
+Test 1  (l=4 even, nu=-0.5)
+  m=1e-05: max row at rho=2, row sum 20.7, share coming from data at rho<100m: 0.946, sign changes between neighbouring grid data: 1.00
+  m=1e-06: max row at rho=2, row sum 49.8, share coming from data at rho<100m: 0.976, sign changes between neighbouring grid data: 1.00
+  m=1e-07: max row at rho=2, row sum 129.8, share coming from data at rho<100m: 0.989, sign changes between neighbouring grid data: 1.00
+Test 2  smooth data
+  l=0 even nu=-0.5: ||u||/||f|| (m=1e-3,1e-5,1e-7) = 3.68 2.80 2.24 ;  relative difference of the two codes 1e-04 2e-04 1e-04
+  l=0 even nu=-0.9: ||u||/||f|| (m=1e-3,1e-5,1e-7) = 1.86 3.70 2.77 ;  relative difference of the two codes 2e-04 1e-04 1e-04
+  l=2 even nu=-0.5: ||u||/||f|| (m=1e-3,1e-5,1e-7) = 3.69 3.11 3.01 ;  relative difference of the two codes 1e-04 1e-04 2e-04
+  l=2 even nu=-0.9: ||u||/||f|| (m=1e-3,1e-5,1e-7) = 4.88 5.90 4.29 ;  relative difference of the two codes 2e-04 2e-04 1e-04
+  l=4 even nu=-0.5: ||u||/||f|| (m=1e-3,1e-5,1e-7) = 0.76 0.79 0.81 ;  relative difference of the two codes 3e-04 2e-04 3e-04
+  l=4 even nu=-0.9: ||u||/||f|| (m=1e-3,1e-5,1e-7) = 0.71 0.78 0.65 ;  relative difference of the two codes 2e-04 3e-04 2e-04
+  l=2 odd  nu=-0.5: ||u||/||f|| (m=1e-3,1e-5,1e-7) = 0.58 0.55 0.57 ;  relative difference of the two codes 1e-04 2e-04 1e-04
+  l=2 odd  nu=-0.9: ||u||/||f|| (m=1e-3,1e-5,1e-7) = 0.62 0.56 0.60 ;  relative difference of the two codes 2e-04 1e-04 2e-04

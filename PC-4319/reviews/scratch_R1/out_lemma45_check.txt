@@ -1,0 +1,4 @@
+(a) P_fl G at a rational point: [0, 0, 0, 0, 0, 0, 0, 0, 0]
+    flux matrix through |y|=1: [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, -0.0, 1.0]]
+(c) tau component of P_S(xi): 0
+(b) decay exponents of the coefficients of P_S-P_fl at orders 2,1,0 (slowest): [-1.0, -2.0, -4.0] (claimed -1,-2,-3)

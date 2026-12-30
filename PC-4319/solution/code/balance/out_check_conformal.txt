@@ -1,0 +1,5 @@
+(1) conformal formulas for arbitrary jets of u, P: OK
+(2) de Sitter solves both equations: OK
+(3) formula for F, arbitrary harmonic jet: OK
+(4) formula for E_tautau at an arbitrary point: OK
+(5) one-centre bracket vanishes: OK

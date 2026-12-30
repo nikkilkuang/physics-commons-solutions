@@ -1,0 +1,191 @@
+== appendix_steps.py
+Ein_tautau = -(1/2) N^2 R_h: OK
+R_h = R_S - 6 k1^2 - 4 k1_r/u - 2 Lap_S u/u: OK
+Ein(nu,nu) = 2 k0 k1 + k1^2 - R_S/2 + Lap_S N/N: OK
+Ric(nu,X) = -X(k0+k1) - (k0-k1) X(log N): OK
+trace-free part of Ric on TS^2 = that of -Hess_S N/N - Hess_S u/u: OK
+delta k0: OK
+delta k1: OK
+delta R_S: OK
+delta(Lap_S N/N): OK
+delta(Lap_S u/u): OK
+-(1/2) delta R_h = E_tautau Y: OK
+delta Ein(nu,nu) = E_rr Y: OK
+delta Ric(nu,.)/sqrt f = E_rtheta dY: OK
+nu is a unit normal of r = const (exact): OK
+nu orthogonal to phi: OK
+delta A_(theta phi) = -(1/2) sqrt f P (Lie_{*dY} Omega)_(theta phi): OK
+delta A: other components on T(r = const) vanish: OK
+div_Omega Lie_{*dY} Omega = (2-L) *dY: OK
+D Ric(k)_(r phi) = (L-2)/(2 r^2) P *dY for f = 1 - 2/r: OK
+eliminations, l>=2: E_rtheta = 0: OK
+eliminations, l>=2: E_rr = 0: OK
+eliminations, l>=2: E_tautau = (r^2 f B')'/r^2 - (L/r^2 + f'^2/f) B: OK
+eliminations, l=1: E_rtheta = 0: OK
+eliminations, l=1: E_rr: OK
+eliminations, l=0: E_tautau: OK
+eliminations, l=0: E_rr: OK
+Appendix B: Ric_h, component 00: OK
+Appendix B: Hess_h N/N, component 00: OK
+Appendix B: Ric_h, component 01: OK
+Appendix B: Hess_h N/N, component 01: OK
+Appendix B: R_h: OK
+Appendix B: Lap_h N/N: OK
+Appendix B: 3 + 4 Phi^(5/2) Lap Phi^(-1/2) = 0: OK
+ALL STEPS OF APPENDICES A AND B: OK
+== check_conformal.py_1
+(1) conformal formulas for arbitrary jets of u, P: OK
+== check_conformal.py_2
+(2) de Sitter solves both equations: OK
+== check_conformal.py_3
+(3) formula for F, arbitrary harmonic jet: OK
+== check_conformal.py_4
+(4) formula for E_tautau at an arbitrary point: OK
+== check_conformal.py_5
+(5) one-centre bracket vanishes: OK
+== check_lemma.py
+de Sitter : static equations True , R_h = 6, Ric(n,n)-(3-K_G) on the horizon = 0, K Killing True , Hess(KN) identity True , Delta_S f - (K_G-3) f = 0 , f on horizon = -cos(theta)
+Nariai    : static equations True , R_h = 6, Ric(n,n)-(3-K_G) on the horizon = 0, K Killing True , Hess(KN) identity True , Delta_S f - (K_G-3) f = 0 , f on horizon = sqrt(3)
+SdS       : static equations True , R_h = 6, Ric(n,n)-(3-K_G) on the horizon = 0
+== check_printed.py
+(4.5) as printed: OK
+(4.6), (4.7) as printed, symbolic l, M, Lambda: OK
+Appendix A and the equations in the proof of Proposition 4.6 as printed: OK
+== deductions.py
+l>=2: J' = B' + (f'/f) B : True
+l>=2: J formula : True
+l>=2: E_tt = q*[ (f/r^2)(r^2 f B')' - (L f/r^2 + f'^2) B ], q = r/(r - 2)
+l=1: E_rr = k*[(r-2)A' + 2A], k = -2/(r**2*(r - 1))
+l=1: residual gauge b=r f a, a=2b/r-b' for a = 4C r^2/(r-2)^2/..: 0 ; A=f'a/2 = 4*C/(r - 2)**2
+l=0: family solves E_tt,E_rr,E_O : True
+l=0: E_tt ~ (r f B)' : True ; E_rr = (2f/r)A' - B/r^2 : True
+l=0: pole of A cancels iff p = 4*c1 ; pole of B then: 0
+l=0: 2A-B at horizon = -2*c1 + 2*c2
+phi=(r-1)cos harmonic: True
+isotropic: phi = (rho+1/(4 rho)) cos : True
+== even_general.py
+even-parity mode equations for symbolic l, M, Lambda: OK
+gauge action (A,B,I,J,G): OK
+== flat_force.py_sp
+h11  * 1  : I = 0   expected 0   OK
+h12  * 1  : I = 0   expected 0   OK
+h13  * 1  : I = 0   expected 0   OK
+h22  * 1  : I = 0   expected 0   OK
+h23  * 1  : I = 0   expected 0   OK
+h33  * 1  : I = 0   expected 0   OK
+h11  * x1 : I = 0   expected 0   OK
+h12  * x1 : I = 0   expected 0   OK
+h13  * x1 : I = 0   expected 0   OK
+h22  * x1 : I = 0   expected 0   OK
+h23  * x1 : I = 0   expected 0   OK
+h33  * x1 : I = 0   expected 0   OK
+h11  * x2 : I = 0   expected 0   OK
+h12  * x2 : I = 0   expected 0   OK
+h13  * x2 : I = 0   expected 0   OK
+h22  * x2 : I = 0   expected 0   OK
+h23  * x2 : I = 0   expected 0   OK
+h33  * x2 : I = 0   expected 0   OK
+h11  * x3 : I = 0   expected 0   OK
+h12  * x3 : I = 0   expected 0   OK
+h13  * x3 : I = 0   expected 0   OK
+h22  * x3 : I = 0   expected 0   OK
+h23  * x3 : I = 0   expected 0   OK
+h33  * x3 : I = 0   expected 0   OK
+ALL OK
+== flat_force.py_tt
+tt   * 1  : I = 0   expected 0   OK
+tt   * x1 : I = 0   expected 0   OK
+tt   * x2 : I = 0   expected 0   OK
+tt   * x3 : I = -8*pi/V   expected -8*pi/V   OK
+ALL OK
+== nonaxisym.py_1_1
+l=1 m=1 (cos m phi), general M, Lambda, all of A,B,I,J,G,P,Q at once: OK
+== nonaxisym.py_2_1
+l=2 m=1 (cos m phi), general M, Lambda, all of A,B,I,J,G,P,Q at once: OK
+== nonaxisym.py_2_2
+l=2 m=2 (cos m phi), general M, Lambda, all of A,B,I,J,G,P,Q at once: OK
+== nonaxisym.py_3_2
+l=3 m=2 (cos m phi), general M, Lambda, all of A,B,I,J,G,P,Q at once: OK
+== odd_general.py
+odd-parity equations: E_r* = (L-2)/(2r^2) Phat, E_tf = (f Phat)'/2, Phat = P - r^2 Q' : OK
+odd gauge action P->P+r^2 p', Q->Q+p : OK
+== onehole_control.py
+nu=-0.5 m=1e-02  without lambda: 1.620e-03 (dim 112) 1.620e-03 (dim 160) 1.620e-03 (dim 224)  /m^2 = 16.2   with lambda: 0.5549 0.5549 0.5549
+nu=-0.5 m=1e-03  without lambda: 1.457e-05 (dim 140) 1.457e-05 (dim 204) 1.457e-05 (dim 288)  /m^2 = 14.6   with lambda: 0.5731 0.5731 0.5731
+nu=-0.5 m=1e-04  without lambda: 1.506e-07 (dim 168) 1.442e-07 (dim 252) 1.442e-07 (dim 356)  /m^2 = 14.4   with lambda: 0.5732 0.5732 0.5732
+nu=-0.5 m=1e-05  without lambda: 4.397e-08 (dim 196) 1.463e-09 (dim 296) 1.440e-09 (dim 420)  /m^2 = 14.4   with lambda: 0.5732 0.5732 0.5732
+nu=-0.1 m=1e-02  without lambda: 1.544e-03 (dim 112) 1.544e-03 (dim 160) 1.544e-03 (dim 224)  /m^2 = 15.4   with lambda: 0.5036 0.5036 0.5036
+nu=-0.1 m=1e-03  without lambda: 1.393e-05 (dim 140) 1.393e-05 (dim 204) 1.393e-05 (dim 288)  /m^2 = 13.9   with lambda: 0.5186 0.5186 0.5186
+nu=-0.1 m=1e-04  without lambda: 1.425e-07 (dim 168) 1.379e-07 (dim 252) 1.379e-07 (dim 356)  /m^2 = 13.8   with lambda: 0.5188 0.5188 0.5188
+nu=-0.1 m=1e-05  without lambda: 3.580e-08 (dim 196) 1.396e-09 (dim 296) 1.378e-09 (dim 420)  /m^2 = 13.8   with lambda: 0.5188 0.5188 0.5188
+without lambda ~ m^2, with lambda bounded below: OK
+== outer_error.py
+(1) m=1e-03: max relative deviation from the exact outer formula 6.0e-19
+(1) m=1e-06: max relative deviation from the exact outer formula 6.2e-19
+(1) m=1e-09: max relative deviation from the exact outer formula 5.5e-19
+(2) m=1e-06: |e_tt-2B^2 gamma z3|/(rho^2+mD) <= 2.025, spatial remainder/(rho^2+mD) <= 1.044, l0/D = -3.379; kappa*4m = 1.000000000000000
+(2) m=1e-09: |e_tt-2B^2 gamma z3|/(rho^2+mD) <= 2.029, spatial remainder/(rho^2+mD) <= 1.024, l0/D = -3.368; kappa*4m = 1.000000000000000
+(2) m=1e-12: |e_tt-2B^2 gamma z3|/(rho^2+mD) <= 2.031, spatial remainder/(rho^2+mD) <= 1.017, l0/D = -3.368; kappa*4m = 1.000000000000000
+(3) m=1e-06: sup w^(2-nu)|E|/eps = 137.749  (inner 0.616, annulus 137.749, outer 2.5557)
+(3) m=1e-09: sup w^(2-nu)|E|/eps = 133.938  (inner 0.194, annulus 133.938, outer 1.1549)
+(3) m=1e-12: sup w^(2-nu)|E|/eps = 141.525  (inner 0.061, annulus 141.525, outer 0.5117)
+(3) m=1e-15: sup w^(2-nu)|E|/eps = 134.380  (inner 0.019, annulus 134.380, outer 0.2335)
+exact outer formula: OK
+first-order expansion at a hole (Lemma 5.1(b)), ratios bounded by 5, l0/D by 10: OK
+weighted norm of E over eps_m bounded by 300 (Lemma 5.2(d)): OK
+== pairing_numeric.py_cube
+# cube: n=8
+m=1e-06 r1/D=0.074 | J/(mD) vs predicted:  -175.123/ -175.665    -38.183/  -38.288     +0.037/   -0.000    +30.639/  +30.635    +87.858/  +87.868
+m=1e-09 r1/D=0.023 | J/(mD) vs predicted:  -175.921/ -175.927    -38.326/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.964/  +87.964
+m=1e-12 r1/D=0.007 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+m=1e-15 r1/D=0.002 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     -0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+deviation at most 0.5 m^(1/3) of the predicted value (of 16 pi for s = 1): OK
+== pairing_numeric.py_ico
+# ico: n=12
+m=1e-06 r1/D=0.062 | J/(mD) vs predicted:  -174.858/ -175.559    -38.132/  -38.272     +0.053/   -0.000    +30.635/  +30.625    +87.824/  +87.830
+m=1e-09 r1/D=0.020 | J/(mD) vs predicted:  -175.918/ -175.925    -38.325/  -38.327     +0.001/   -0.000    +30.662/  +30.662    +87.963/  +87.963
+m=1e-12 r1/D=0.006 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+m=1e-15 r1/D=0.002 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     -0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+deviation at most 0.5 m^(1/3) of the predicted value (of 16 pi for s = 1): OK
+== pairing_numeric.py_octa
+# octa: n=6
+m=1e-06 r1/D=0.084 | J/(mD) vs predicted:  -175.288/ -175.726    -38.214/  -38.297     +0.028/   -0.000    +30.643/  +30.641    +87.880/  +87.891
+m=1e-09 r1/D=0.027 | J/(mD) vs predicted:  -175.923/ -175.927    -38.326/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.964/  +87.964
+m=1e-12 r1/D=0.008 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+m=1e-15 r1/D=0.003 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+deviation at most 0.5 m^(1/3) of the predicted value (of 16 pi for s = 1): OK
+== pairing_numeric.py_square
+# square: n=4
+m=1e-06 r1/D=0.101 | J/(mD) vs predicted:  -175.440/ -175.788    -38.243/  -38.306     +0.018/   -0.000    +30.643/  +30.648    +87.897/  +87.913
+m=1e-09 r1/D=0.032 | J/(mD) vs predicted:  -175.924/ -175.928    -38.327/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.964/  +87.964
+m=1e-12 r1/D=0.010 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+m=1e-15 r1/D=0.003 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     -0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+deviation at most 0.5 m^(1/3) of the predicted value (of 16 pi for s = 1): OK
+== pairing_numeric.py_tetra
+# tetra: n=4
+m=1e-06 r1/D=0.103 | J/(mD) vs predicted:  -175.454/ -175.792    -38.246/  -38.307     +0.018/   -0.000    +30.645/  +30.648    +87.901/  +87.915
+m=1e-09 r1/D=0.033 | J/(mD) vs predicted:  -175.924/ -175.928    -38.327/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.964/  +87.964
+m=1e-12 r1/D=0.010 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+m=1e-15 r1/D=0.003 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     -0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+deviation at most 0.5 m^(1/3) of the predicted value (of 16 pi for s = 1): OK
+== pairing_numeric.py_tri
+# tri: n=3
+m=1e-06 r1/D=0.120 | J/(mD) vs predicted:  -175.529/ -175.829    -38.263/  -38.312     +0.012/   -0.000    +30.645/  +30.652    +87.911/  +87.928
+m=1e-09 r1/D=0.038 | J/(mD) vs predicted:  -175.925/ -175.928    -38.327/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.964/  +87.964
+m=1e-12 r1/D=0.012 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     +0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+m=1e-15 r1/D=0.004 | J/(mD) vs predicted:  -175.929/ -175.929    -38.327/  -38.327     -0.000/   -0.000    +30.662/  +30.662    +87.965/  +87.965
+deviation at most 0.5 m^(1/3) of the predicted value (of 16 pi for s = 1): OK
+== sigma_table.py
+P             n  |G|  sigma_P      dim Fix(G_p)  transitive
+3-gon          3   6  0.57735027   1             True
+4-gon          4   8  0.95710678   1             True
+5-gon          5  10  1.37638192   1             True
+6-gon          6  12  1.82735027   1             True
+7-gon          7  14  2.30476487   1             True
+tetrahedron    4  12  0.91855865   1             True
+octahedron     6  24  1.66421356   1             True
+cube           8  24  2.46759676   1             True
+icosahedron   12  60  4.09710442   1             True
+dodecahedron  20  60  7.58993103   1             True
+
+ALL CHECKS PASSED (26 scripts)

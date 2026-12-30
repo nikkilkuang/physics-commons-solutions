@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "code/fem/lambda_test.py", line 8, in <module>
+    bg = Background(name, m, s); P = Problem(bg, order=order, hhole=hh, grading=gr, maxh=mh)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "code/fem/static_fem.py", line 123, in __init__
+    self.bg, self.log = bg, log; self.S = S = Space([bg.q[a] for a in bg.cfg.oct], bg.mu/2, order, **mk); self.ne, self.nq = S.wq.shape; self.nn = S.conn.shape[1]
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "code/fem/fe3d.py", line 68, in __init__
+    J = np.einsum('qan,eni->eqia', self.dphi, X); self.det = np.linalg.det(J); assert self.det.min() > 0, 'inverted element'
+                                                                                      ^^^^^^^^^^^^^^^^^^
+AssertionError: inverted element

@@ -1,0 +1,20 @@
+control, two holes: sigma = 0.250000, minimisers found: 299, all at height |z| < 6.6e-14 and at radius 1.732051 to 1.732051 (a circle)
+3-gon         sigma = 0.577350  min W = 4.000000000  number of minimisers: 2, |y| = 1.414214, Hessian eigenvalues [0.5 0.5 2. ], other local minima: 0
+              positions: [[0.0, -0.0, 1.414214], [0.0, -0.0, -1.414214]]
+4-gon         sigma = 0.957107  min W = 3.391864020  number of minimisers: 2, |y| = 1.262765, Hessian eigenvalues [0.5781 0.5781 1.8437], other local minima: 0
+              positions: [[-0.0, 0.0, 1.262765], [-0.0, -0.0, -1.262765]]
+5-gon         sigma = 1.376382  min W = 3.044692958  number of minimisers: 2, |y| = 1.167531, Hessian eigenvalues [0.6348 0.6348 1.7305], other local minima: 0
+              positions: [[-0.0, -0.0, -1.167531], [-0.0, -0.0, 1.167531]]
+6-gon         sigma = 1.827350  min W = 2.813682480  number of minimisers: 2, |y| = 1.099601, Hessian eigenvalues [0.679 0.679 1.642], other local minima: 0
+              positions: [[0.0, -0.0, 1.099601], [0.0, -0.0, -1.099601]]
+7-gon         sigma = 2.304765  min W = 2.645856213  number of minimisers: 2, |y| = 1.047491, Hessian eigenvalues [0.7152 0.7152 1.5695], other local minima: 0
+              positions: [[0.0, 0.0, 1.047491], [-0.0, -0.0, -1.047491]]
+8-gon         sigma = 2.804866  min W = 2.516776856  number of minimisers: 2, |y| = 1.005577, Hessian eigenvalues [0.7458 0.7458 1.5083], other local minima: 0
+              positions: [[0.0, -0.0, 1.005577], [0.0, 0.0, -1.005577]]
+tetrahedron   sigma = 0.918559  min W = 3.727763298  number of minimisers: 4, |y| = 1.398165, Hessian eigenvalues [0.5341 0.5341 1.9317], other local minima: 1
+octahedron    sigma = 1.664214  min W = 3.376042342  number of minimisers: 8, |y| = 1.355096, Hessian eigenvalues [0.5806 0.5806 1.8388], other local minima: 1
+cube          sigma = 2.467597  min W = 3.122962972  number of minimisers: 6, |y| = 1.274972, Hessian eigenvalues [0.6783 0.6783 1.6435], other local minima: 1
+icosahedron   sigma = 4.097104  min W = 2.928897769  number of minimisers: 1, |y| = 0.000000, Hessian eigenvalues [1. 1. 1.], other local minima: 20
+              positions: [[0.0, -0.0, 0.0]]
+dodecahedron  sigma = 7.589931  min W = 2.635070059  number of minimisers: 1, |y| = 0.000000, Hessian eigenvalues [1. 1. 1.], other local minima: 12
+              positions: [[0.0, 0.0, -0.0]]

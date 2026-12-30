@@ -1,0 +1,22 @@
+l=1 odd  op=L: unknowns 1, order 2, smooth at r=2: 1, decaying at infinity: 1 (log powers present [0]);
+    smallest singular values at r=3.3: ['0.881', '1.11']   at r=3.1: ['0.921', '1.07']   time 1.0
+l=3 odd  op=L: unknowns 2, order 4, smooth at r=2: 2, decaying at infinity: 2 (log powers present [0, 1]);
+    smallest singular values at r=3.3: ['0.265', '0.608', '1.28', '1.39']   at r=3.1: ['0.249', '0.689', '1.23', '1.39']   time 2.3
+l=4 odd  op=L: unknowns 2, order 4, smooth at r=2: 2, decaying at infinity: 2 (log powers present [0, 1]);
+    smallest singular values at r=3.3: ['0.196', '0.734', '1.21', '1.4']   at r=3.1: ['0.184', '0.821', '1.15', '1.4']   time 2.3
+l=5 odd  op=L: unknowns 2, order 4, smooth at r=2: 2, decaying at infinity: 2 (log powers present [0, 1]);
+    smallest singular values at r=3.3: ['0.156', '0.841', '1.14', '1.41']   at r=3.1: ['0.147', '0.929', '1.07', '1.41']   time 3.0
+l=2 odd  op=L: unknowns 2, order 4, smooth at r=2: 2, decaying at infinity: 2 (log powers present [0, 1]);
+    smallest singular values at r=3.3: ['0.407', '0.494', '1.32', '1.35']   at r=3.1: ['0.396', '0.548', '1.3', '1.36']   time 3.7
+l=0 even op=L: unknowns 3, order 6, smooth at r=2: 3, decaying at infinity: 3 (log powers present [0, 1]);
+    smallest singular values at r=3.3: ['0.363', '0.587', '0.923', '1.07']   at r=3.1: ['0.356', '0.528', '0.977', '1.02']   time 12.6
+l=1 even op=L: unknowns 4, order 8, smooth at r=2: 4, decaying at infinity: 4 (log powers present [0, 1]);
+    smallest singular values at r=3.3: ['5.5e-13', '0.398', '0.64', '0.936']   at r=3.1: ['7.02e-19', '0.386', '0.622', '0.984']   time 60.3
+l=5 even op=L: unknowns 5, order 10, smooth at r=2: 5, decaying at infinity: 5 (log powers present [0, 1, 2]);
+    smallest singular values at r=3.3: ['0.0284', '0.093', '0.435', '0.607']   at r=3.1: ['0.0254', '0.0949', '0.392', '0.555']   time 224.0
+l=3 even op=L: unknowns 5, order 10, smooth at r=2: 5, decaying at infinity: 5 (log powers present [0, 1, 2]);
+    smallest singular values at r=3.3: ['0.0946', '0.154', '0.584', '0.759']   at r=3.1: ['0.0877', '0.157', '0.546', '0.748']   time 234.3
+l=2 even op=L: unknowns 5, order 10, smooth at r=2: 5, decaying at infinity: 5 (log powers present [0, 1, 2]);
+    smallest singular values at r=3.3: ['0.141', '0.212', '0.486', '0.8']   at r=3.1: ['0.144', '0.218', '0.487', '0.734']   time 235.5
+l=4 even op=L: unknowns 5, order 10, smooth at r=2: 5, decaying at infinity: 5 (log powers present [0, 1, 2]);
+    smallest singular values at r=3.3: ['0.0502', '0.115', '0.511', '0.717']   at r=3.1: ['0.0453', '0.118', '0.463', '0.664']   time 237.0

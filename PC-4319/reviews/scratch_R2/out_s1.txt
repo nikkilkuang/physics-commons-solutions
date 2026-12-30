@@ -1,0 +1,8 @@
+general formula for (Ein+3g)_ij, (Ein+3g)_tautau, mixed=0: True
+5.2(c): E_ij=F+K+3Phi^-2(psi^4-1)delta with the stated F and K bilinear: True ; E_tautau: True ; Ein(g0)+3g0=0: True ; mu_+-mu_-=2c mu_+mu_-: True
+one-centre identity: True
+(5.1) <=> A mu = m B: True
+(5.3): True True  X_+ + X_-: True
+d_R log N0(R) = -R/(1-R^4/16): True
+exact e_tautau: True  exact e_ij: True
+time 6.0s

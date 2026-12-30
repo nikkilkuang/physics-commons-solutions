@@ -1,0 +1,7 @@
+square m=0.001 order=3 hhole=1.0 grading=0.5 maxh=0.7
+   s=0.900000  ne=1726  c_* lambda/(16 pi D) = [np.float64(-0.225238), np.float64(-0.23061)]  gamma formula -0.27686  iterations 5  identity defect +1.7e-04  time 90s
+   s=1.000000  ne=1772  c_* lambda/(16 pi D) = [np.float64(0.092909), np.float64(0.087706)]  gamma formula +0.03844  iterations 5  identity defect +1.7e-04  time 156s
+   s=0.971622  ne=1758  c_* lambda/(16 pi D) = [np.float64(0.009709), np.float64(0.003797)]  gamma formula -0.04455  iterations 5  identity defect +1.5e-04  time 224s
+   s=0.969328  ne=1766  c_* lambda/(16 pi D) = [np.float64(0.002699), np.float64(-0.003143)]  gamma formula -0.05147  iterations 5  identity defect +1.7e-04  time 312s
+   s=0.969401  ne=1771  c_* lambda/(16 pi D) = [np.float64(0.002918), np.float64(-0.002914)]  gamma formula -0.05125  iterations 5  identity defect +1.7e-04  time 373s
+   RESULT {"config": "square", "m": 0.001, "order": 3, "ne": 1771, "ndof": 66962, "s_m": 0.969401, "L": [0.002918, -0.002914], "W_L2": 0.0039246735644546905, "u_max": 0.024150338553576248, "N_volume": 4.172327998651666, "identity_defect": 0.00017373168208578704, "hole_areas_over_16pi_m2": [0.966927, 0.966898], "cosm_area_over_4pi": 0.992375, "R": 0.09553381064938689, "D": 0.09854928198379725, "time": 373}

@@ -1,0 +1,4 @@
+entries with a pole at r=2: []
+Schwarzschild, l=1 even, nu=-0.5, with Theta: smooth cut-off [1.7446, 1.7446, 1.7446, 1.7446]  C^4 polynomial cut-off [1.7464, 1.7464]
+Schwarzschild, l=1 even, nu=-0.1, with Theta: smooth cut-off [1.9274, 1.9274, 1.9274, 1.9274]  C^4 polynomial cut-off [1.9287, 1.9287]
+without lambda (exact kernel, so the inverse is unbounded): ['6.7e+12', '3.4e+12']

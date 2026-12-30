@@ -1,0 +1,11 @@
+P             n  |G|  sigma_P      dim Fix(G_p)  transitive
+3-gon          3   6  0.57735027   1             True
+4-gon          4   8  0.95710678   1             True
+5-gon          5  10  1.37638192   1             True
+6-gon          6  12  1.82735027   1             True
+7-gon          7  14  2.30476487   1             True
+tetrahedron    4  12  0.91855865   1             True
+octahedron     6  24  1.66421356   1             True
+cube           8  24  2.46759676   1             True
+icosahedron   12  60  4.09710442   1             True
+dodecahedron  20  60  7.58993103   1             True

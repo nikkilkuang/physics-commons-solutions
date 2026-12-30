@@ -1,0 +1,9 @@
+(8 Lap - R) u on R x S^2, R=2: 0
+expansion of the k=0 term at the pole: 1/epsilon (no constant term)
+M=0.01: rb=0.02001 rc=0.98985 L=11.98548  constant term of G at the pole A=0.005006 > 0, mass of G^4 g: 2A=0.010012 (G=1/d+A+...)
+M=0.05: rb=0.10103 rc=0.94565 L=8.79859  constant term of G at the pole A=0.024881 > 0, mass of G^4 g: 2A=0.049763 (G=1/d+A+...)
+M=0.1: rb=0.20915 rc=0.87889 L=7.47106  constant term of G at the pole A=0.048915 > 0, mass of G^4 g: 2A=0.097829 (G=1/d+A+...)
+M=0.15: rb=0.33894 rc=0.78648 L=6.72529  constant term of G at the pole A=0.071857 > 0, mass of G^4 g: 2A=0.143714 (G=1/d+A+...)
+M=0.19: rb=0.52331 rc=0.62975 L=6.30557  constant term of G at the pole A=0.089438 > 0, mass of G^4 g: 2A=0.178875 (G=1/d+A+...)
+limit M->3^(-3/2): r0=1/sqrt3, f~3(h^2-x^2), so L->2*pi/(sqrt3*r0)=2*pi and A->0.090493; limit M->0: L->infinity, A->0+.
+A>0 for every L<infinity, so the mass 2A of the double of Schwarzschild-de Sitter space is never 0.

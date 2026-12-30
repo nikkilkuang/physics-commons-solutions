@@ -1,0 +1,21 @@
+eps_m exponent 53/60 = 0.8833333333333333  (claimed 5/6+|nu|/2 = 53/60 )
+eps_m m^-|nu| ->0 : True 0.7833333333333333
+5.2(d): inner r1^(2-nu)<=eps: True ; annulus D r1^(1-nu) = eps: True ; outer m<=eps: True
+leading term B M_* gamma ~ m D : exponent 4/3 1.3333333333333333
+J3  = m^-|nu| eps^2 * int w^(nu-2)|T|                      exponent 47/30    = 1.5667   after division by m: 0.5667   o(m^(4/3)): True   <= m^(3/2): True
+J2 Z-term = eps^2 * m * m^(2nu-1)                          exponent 47/30    = 1.5667   after division by m: 0.5667   o(m^(4/3)): True   <= m^(3/2): True
+J2 a: eps*m*int_0^D (m+rho)^nu                             exponent 131/60   = 2.1833   after division by m: 1.1833   o(m^(4/3)): True   <= m^(3/2): True
+J2 b: eps*m*D*int_r1^D rho^(nu-1)                          exponent 13/6     = 2.1667   after division by m: 1.1667   o(m^(4/3)): True   <= m^(3/2): True
+J2 c: eps*D^nu * m D^-4 * D^3                              exponent 91/60    = 1.5167   after division by m: 0.5167   o(m^(4/3)): True   <= m^(3/2): True
+   claimed final J2 exponent 3/2+|nu|/6 = 91/60  equals term c: True
+J1 outer: m*D * m * int rho^-2                             exponent 11/6     = 1.8333   after division by m: 0.8333   o(m^(4/3)): True   <= m^(3/2): True
+J1 outer: m*m*log                                          exponent 2        = 2.0000   after division by m: 1.0000   o(m^(4/3)): True   <= m^(3/2): True
+J1 annulus, O(1) error in E: m r1^-2 r1^3                  exponent 3/2      = 1.5000   after division by m: 0.5000   o(m^(4/3)): True   <= m^(3/2): True
+J1 annulus, quadratic terms O(D^2)                         exponent 13/6     = 2.1667   after division by m: 1.1667   o(m^(4/3)): True   <= m^(3/2): True
+J1 annulus, DEin_in->DEin_fl on k: (m/r1)(D/r1)            exponent 11/6     = 1.8333   after division by m: 0.8333   o(m^(4/3)): True   <= m^(3/2): True
+J1 annulus, T_a remainder: (D/r1) m^2 r1^-3 r1^3           exponent 11/6     = 1.8333   after division by m: 0.8333   o(m^(4/3)): True   <= m^(3/2): True
+J1 annulus, metric/volume: (m/r1) m D                      exponent 11/6     = 1.8333   after division by m: 0.8333   o(m^(4/3)): True   <= m^(3/2): True
+J1 annulus, metric/volume: D r1 m D                        exponent 13/6     = 2.1667   after division by m: 1.1667   o(m^(4/3)): True   <= m^(3/2): True
+A=1+O(D^2), gamma=..+O(D^3): m D^3                         exponent 2        = 2.0000   after division by m: 1.0000   o(m^(4/3)): True   <= m^(3/2): True
+Step 2: (m/r1)^(1-nu) 0.55  m^(1-nu) r1^(1+nu) 1.55
+admissible (theta,|nu|) on a 1/60 grid: 170 ; contains (1/2,1/10): True ; theta range 0.35 0.65

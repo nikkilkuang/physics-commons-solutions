@@ -1,0 +1,5 @@
+tt   * 1  : I = 0   expected 0   OK
+tt   * x1 : I = 0   expected 0   OK
+tt   * x2 : I = 0   expected 0   OK
+tt   * x3 : I = -8*pi/V   expected -8*pi/V   OK
+ALL OK

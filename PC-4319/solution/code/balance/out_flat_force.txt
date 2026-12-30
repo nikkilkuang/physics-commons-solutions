@@ -1,0 +1,30 @@
+tt   * 1  : I = 0   expected 0   OK
+tt   * x1 : I = 0   expected 0   OK
+tt   * x2 : I = 0   expected 0   OK
+tt   * x3 : I = -8*pi/V   expected -8*pi/V   OK
+ALL OK
+h11  * 1  : I = 0   expected 0   OK
+h12  * 1  : I = 0   expected 0   OK
+h13  * 1  : I = 0   expected 0   OK
+h22  * 1  : I = 0   expected 0   OK
+h23  * 1  : I = 0   expected 0   OK
+h33  * 1  : I = 0   expected 0   OK
+h11  * x1 : I = 0   expected 0   OK
+h12  * x1 : I = 0   expected 0   OK
+h13  * x1 : I = 0   expected 0   OK
+h22  * x1 : I = 0   expected 0   OK
+h23  * x1 : I = 0   expected 0   OK
+h33  * x1 : I = 0   expected 0   OK
+h11  * x2 : I = 0   expected 0   OK
+h12  * x2 : I = 0   expected 0   OK
+h13  * x2 : I = 0   expected 0   OK
+h22  * x2 : I = 0   expected 0   OK
+h23  * x2 : I = 0   expected 0   OK
+h33  * x2 : I = 0   expected 0   OK
+h11  * x3 : I = 0   expected 0   OK
+h12  * x3 : I = 0   expected 0   OK
+h13  * x3 : I = 0   expected 0   OK
+h22  * x3 : I = 0   expected 0   OK
+h23  * x3 : I = 0   expected 0   OK
+h33  * x3 : I = 0   expected 0   OK
+ALL OK

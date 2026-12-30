@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "reviews/scratch_R7/s14b.py", line 5, in <module>
+    t0=time.time(); P=Par(m,sp); pr=Prob(P,p,nu=nu); c1=pr.constant(True,it=60); c0=pr.constant(False,it=60)
+                                    ^^^^^^^^^^^^^^^
+  File "reviews/scratch_R7/sem2.py", line 134, in __init__
+    s.P=P; s.M=M=Mesh(P,p,**kw); s.nu=nu; nb=(p+1)**2; I,Jj,V=[],[],[]; n5=5*M.nn
+                 ^^^^^^^^^^^^^^
+  File "reviews/scratch_R7/sem2.py", line 53, in __init__
+    assert P.r1>=8*mu*0.999
+           ^^^^^^^^^^^^^^^^
+AssertionError

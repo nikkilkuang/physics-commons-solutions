@@ -1,0 +1,2 @@
+Appendix A as printed, all components, symbolic l, M, Lambda: OK
+(4.6) as printed: OK

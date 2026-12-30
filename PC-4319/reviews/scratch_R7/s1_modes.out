@@ -1,0 +1,13 @@
+Hess symmetric: True  trace Hess=-LY: False  trace LieS=0: True
+(4.5) exact: True
+two ways of DRic agree (even): True
+E_tautau: True  E_rr: True  E_rtheta: [False, True]
+E_tf: True  tau-mixed zero: [True, True, True]
+two ways of DRic agree (odd): True
+(4.7): [True, True]
+(A.7): [True, True] [True, True]
+l>=2: 2E_rtheta=B'+f'/f B-J': True
+l>=2: 2r^2E_rr: True
+l>=2: E_tautau: True
+l=1: True True True
+l=0: True True

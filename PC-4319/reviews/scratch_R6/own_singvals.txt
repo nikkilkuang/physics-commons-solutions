@@ -1,0 +1,28 @@
+nu=-0.5 m=1e-02 nel=1 p=14 dim=372: s0=1.6198e-03 (1/s0=6.1735e+02, s0/m^2=16.20), second=0.5730; with lambda s1=0.55494 (1/s1=1.8020); incl. m^(1-nu)|lambda|: 1/s2=1.8027; |Theta|/m^(1-nu)=15.491
+nu=-0.5 m=1e-02 nel=1 p=20 dim=540: s0=1.6198e-03 (1/s0=6.1735e+02, s0/m^2=16.20), second=0.5730; with lambda s1=0.55494 (1/s1=1.8020); incl. m^(1-nu)|lambda|: 1/s2=1.8027; |Theta|/m^(1-nu)=15.491
+nu=-0.5 m=1e-02 nel=2 p=18 dim=824: s0=1.6198e-03 (1/s0=6.1735e+02, s0/m^2=16.20), second=0.5730; with lambda s1=0.55494 (1/s1=1.8020); incl. m^(1-nu)|lambda|: 1/s2=1.8027; |Theta|/m^(1-nu)=15.491
+nu=-0.5 m=1e-03 nel=1 p=14 dim=528: s0=1.4566e-05 (1/s0=6.8654e+04, s0/m^2=14.57), second=0.6016; with lambda s1=0.57305 (1/s1=1.7450); incl. m^(1-nu)|lambda|: 1/s2=1.7463; |Theta|/m^(1-nu)=15.516
+nu=-0.5 m=1e-03 nel=1 p=20 dim=768: s0=1.4566e-05 (1/s0=6.8654e+04, s0/m^2=14.57), second=0.6016; with lambda s1=0.57305 (1/s1=1.7450); incl. m^(1-nu)|lambda|: 1/s2=1.7463; |Theta|/m^(1-nu)=15.516
+nu=-0.5 m=1e-03 nel=2 p=18 dim=1164: s0=1.4566e-05 (1/s0=6.8654e+04, s0/m^2=14.57), second=0.6016; with lambda s1=0.57305 (1/s1=1.7450); incl. m^(1-nu)|lambda|: 1/s2=1.7463; |Theta|/m^(1-nu)=15.516
+nu=-0.5 m=1e-04 nel=1 p=14 dim=632: s0=1.4416e-07 (1/s0=6.9365e+06, s0/m^2=14.42), second=0.6040; with lambda s1=0.57319 (1/s1=1.7446); incl. m^(1-nu)|lambda|: 1/s2=1.7459; |Theta|/m^(1-nu)=15.516
+nu=-0.5 m=1e-04 nel=1 p=20 dim=920: s0=1.4416e-07 (1/s0=6.9365e+06, s0/m^2=14.42), second=0.6040; with lambda s1=0.57319 (1/s1=1.7446); incl. m^(1-nu)|lambda|: 1/s2=1.7459; |Theta|/m^(1-nu)=15.516
+nu=-0.5 m=1e-04 nel=2 p=18 dim=1436: s0=1.4416e-07 (1/s0=6.9365e+06, s0/m^2=14.42), second=0.6040; with lambda s1=0.57319 (1/s1=1.7446); incl. m^(1-nu)|lambda|: 1/s2=1.7459; |Theta|/m^(1-nu)=15.516
+nu=-0.5 m=1e-05 nel=1 p=14 dim=736: s0=1.4402e-09 (1/s0=6.9433e+08, s0/m^2=14.40), second=0.6043; with lambda s1=0.57319 (1/s1=1.7446); incl. m^(1-nu)|lambda|: 1/s2=1.7459; |Theta|/m^(1-nu)=15.516
+nu=-0.5 m=1e-05 nel=1 p=20 dim=1072: s0=1.4395e-09 (1/s0=6.9467e+08, s0/m^2=14.40), second=0.6043; with lambda s1=0.57319 (1/s1=1.7446); incl. m^(1-nu)|lambda|: 1/s2=1.7459; |Theta|/m^(1-nu)=15.516
+nu=-0.5 m=1e-05 nel=2 p=18 dim=1776: s0=1.4420e-09 (1/s0=6.9346e+08, s0/m^2=14.42), second=0.6043; with lambda s1=0.57319 (1/s1=1.7446); incl. m^(1-nu)|lambda|: 1/s2=1.7459; |Theta|/m^(1-nu)=15.516
+nu=-0.1 m=1e-02 nel=1 p=14 dim=372: s0=1.5440e-03 (1/s0=6.4765e+02, s0/m^2=15.44), second=0.5528; with lambda s1=0.50359 (1/s1=1.9858); incl. m^(1-nu)|lambda|: 1/s2=1.9863; |Theta|/m^(1-nu)=7.636
+nu=-0.1 m=1e-02 nel=1 p=20 dim=540: s0=1.5440e-03 (1/s0=6.4765e+02, s0/m^2=15.44), second=0.5528; with lambda s1=0.50359 (1/s1=1.9858); incl. m^(1-nu)|lambda|: 1/s2=1.9863; |Theta|/m^(1-nu)=7.636
+nu=-0.1 m=1e-02 nel=2 p=18 dim=824: s0=1.5440e-03 (1/s0=6.4765e+02, s0/m^2=15.44), second=0.5528; with lambda s1=0.50359 (1/s1=1.9858); incl. m^(1-nu)|lambda|: 1/s2=1.9863; |Theta|/m^(1-nu)=7.636
+nu=-0.1 m=1e-03 nel=1 p=14 dim=528: s0=1.3934e-05 (1/s0=7.1769e+04, s0/m^2=13.93), second=0.5782; with lambda s1=0.51858 (1/s1=1.9283); incl. m^(1-nu)|lambda|: 1/s2=1.9292; |Theta|/m^(1-nu)=7.646
+nu=-0.1 m=1e-03 nel=1 p=20 dim=768: s0=1.3934e-05 (1/s0=7.1769e+04, s0/m^2=13.93), second=0.5782; with lambda s1=0.51858 (1/s1=1.9283); incl. m^(1-nu)|lambda|: 1/s2=1.9292; |Theta|/m^(1-nu)=7.646
+nu=-0.1 m=1e-03 nel=2 p=18 dim=1164: s0=1.3934e-05 (1/s0=7.1769e+04, s0/m^2=13.93), second=0.5782; with lambda s1=0.51858 (1/s1=1.9283); incl. m^(1-nu)|lambda|: 1/s2=1.9292; |Theta|/m^(1-nu)=7.646
+nu=-0.1 m=1e-04 nel=1 p=14 dim=632: s0=1.3791e-07 (1/s0=7.2509e+06, s0/m^2=13.79), second=0.5806; with lambda s1=0.51882 (1/s1=1.9274); incl. m^(1-nu)|lambda|: 1/s2=1.9284; |Theta|/m^(1-nu)=7.646
+nu=-0.1 m=1e-04 nel=1 p=20 dim=920: s0=1.3791e-07 (1/s0=7.2510e+06, s0/m^2=13.79), second=0.5806; with lambda s1=0.51882 (1/s1=1.9274); incl. m^(1-nu)|lambda|: 1/s2=1.9284; |Theta|/m^(1-nu)=7.646
+nu=-0.1 m=1e-04 nel=2 p=18 dim=1436: s0=1.3791e-07 (1/s0=7.2509e+06, s0/m^2=13.79), second=0.5806; with lambda s1=0.51882 (1/s1=1.9274); incl. m^(1-nu)|lambda|: 1/s2=1.9284; |Theta|/m^(1-nu)=7.646
+nu=-0.1 m=1e-05 nel=1 p=14 dim=736: s0=1.3780e-09 (1/s0=7.2567e+08, s0/m^2=13.78), second=0.5808; with lambda s1=0.51883 (1/s1=1.9274); incl. m^(1-nu)|lambda|: 1/s2=1.9283; |Theta|/m^(1-nu)=7.646
+nu=-0.1 m=1e-05 nel=1 p=20 dim=1072: s0=1.3774e-09 (1/s0=7.2600e+08, s0/m^2=13.77), second=0.5808; with lambda s1=0.51883 (1/s1=1.9274); incl. m^(1-nu)|lambda|: 1/s2=1.9283; |Theta|/m^(1-nu)=7.646
+nu=-0.1 m=1e-05 nel=2 p=18 dim=1776: s0=1.3777e-09 (1/s0=7.2587e+08, s0/m^2=13.78), second=0.5808; with lambda s1=0.51883 (1/s1=1.9274); incl. m^(1-nu)|lambda|: 1/s2=1.9283; |Theta|/m^(1-nu)=7.646
+
+real	0m47.353s
+user	0m45.566s
+sys	0m1.782s

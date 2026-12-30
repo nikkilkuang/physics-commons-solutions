@@ -1,0 +1,11 @@
+trial 0 conformal ij, tautau: False True
+trial 1 conformal ij, tautau: True True
+trial 2 conformal ij, tautau: False True
+trial 3 conformal ij, tautau: False False
+mu+-mu- = 2c mu+mu-: True  lap h=0: True
+F_ij formula: True
+E_tautau outer: True
+E_ij=F+K+3Phi^-2(psi^4-1)delta: True
+g_0: Ric=3g: True
+g_in Ricci flat: True
+one-centre identity: True

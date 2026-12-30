@@ -1,0 +1,190 @@
+==== block old lines 5-5 -> new lines 5-5 (replace), 1 groups
+--- D1  old L5  new L5
+   ctx: ...is self-contained up to the textbook 
+   OLD: facts
+   NEW: facts, and one computation done by computer algebra, that are
+   ctx:  listed in Section 12. What is...
+==== block old lines 36-36 -> new lines 36-36 (replace), 1 groups
+--- D2  old L36  new L36
+   ctx: ...By part 5,
+   OLD: 
+   NEW:  after decreasing $m_0$ if necessary,
+   ctx:  $S_c$ is a cosmological horizon and...
+==== block old lines 117-117 -> new lines 117-117 (replace), 2 groups
+--- D3  old L117  new L117
+   ctx: ...elliptic estimates give $\|u\|_{C^{2,\alpha}}\le C(\|\mathcal Pu\|_{C^{0,\alpha}}+\|u\|_{C^0})$ 
+   OLD: 
+   NEW: for regular $C^{2,\alpha}$ tensors 
+   ctx: and $\|u\|_{H^2}\le C(\|\mathcal Pu\|_{L^2}+\|u\|_{L^2})$ for regular ...
+--- D4  old L117  new L117
+   ctx: ...Pu\|_{C^{0,\alpha}}+\|u\|_{C^0})$ and $\|u\|_{H^2}\le C(\|\mathcal Pu\|_{L^2}+\|u\|_{L^2})$ for 
+   OLD: regular tensors.
+   NEW: $u\in H^2_G$.
+   ctx:  So $\ker\mathcal P$ is finite-dimensional and...
+==== block old lines 150-150 -> new lines 150-150 (replace), 2 groups
+--- D5  old L150  new L150
+   ctx: ...$X_S$ with $\mathrm{div}(\mathrm{Lie}_{\xi}\mathbf g_S)=0$ and $|\xi|\le 
+   OLD: C|y|^{\beta}$
+   NEW: C|y|^{1-\epsilon}$
+   ctx:  for $|y|\geq1$, with some $\beta\in(0,1)$. Then...
+--- D6  old L150  new L150
+   ctx: ...$|\xi|\le C|y|^{\beta}$ for $|y|\geq1$, with some 
+   OLD: $\beta\in(0,1)$.
+   NEW: $\epsilon\in(0,1)$.
+   ctx:  Then $\xi=d\varphi_v$ for some $v\in\mathbb R^3$....
+==== block old lines 152-152 -> new lines 152-152 (replace), 2 groups
+--- D7  old L152  new L152
+   ctx: ...interior estimates on annuli give $|\nabla^j\xi|\le 
+   OLD: C_j|y|^{\beta-j}$.
+   NEW: C_j|y|^{1-\epsilon-j}$.
+   ctx:  In the coordinates $y$ the coefficients...
+--- D8  old L152  new L152
+   ctx: ...at orders $2,1,0$. So $\mathcal P_{\rm 
+   OLD: fl}\xi=O(|y|^{\beta-3})$.
+   NEW: fl}\xi=O(|y|^{-2-\epsilon})$.
+   ctx: ...
+==== block old lines 154-154 -> new lines 154-154 (replace), 3 groups
+--- D9  old L154  new L154
+   ctx: ...*Claim: if $|\xi|\le 
+   OLD: C|y|^{\beta'}$ with $\beta'<1$
+   NEW: C|y|^{1-\epsilon'}$ with $\epsilon'>0$
+   ctx:  and $\mathcal P_{\rm fl}\xi=O(|y|^{-2-\delta})$ near infinity...
+--- D10  old L154  new L154
+   ctx: ...fl}$ on $\mathbb R^3$ and is 
+   OLD: $O((1+|y|)^{\max(\beta',0)})$,
+   NEW: $O((1+|y|)^{\max(1-\epsilon',0)})$,
+   ctx:  so it is a polynomial by...
+--- D11  old L154  new L154
+   ctx: ...4.2, and it is constant because 
+   OLD: $\max(\beta',0)<1$.
+   NEW: $\max(1-\epsilon',0)<1$.
+   ctx:  This proves the claim....
+==== block old lines 156-156 -> new lines 156-156 (replace), 4 groups
+--- D12  old L156  new L156
+   ctx: ...Apply the claim with 
+   OLD: $\beta'=\beta$, $\delta=1-\beta$,
+   NEW: $\epsilon'=\delta=\epsilon$,
+   ctx:  and let $v$ be the vector...
+--- D13  old L156  new L156
+   ctx: ...the vector with $\xi_\infty=v\cdot dy$. Then 
+   OLD: $\eta:=\xi-d\varphi_v=O(|y|^{\beta-1})$
+   NEW: $\eta:=\xi-d\varphi_v=O(|y|^{-\epsilon})$
+   ctx:  and $\mathcal P_S\eta=\mathcal P_S\xi-\mathrm{div}\,T^{(v)}=0$ by Lemma...
+--- D14  old L156  new L156
+   ctx: ...P_S\xi-\mathrm{div}\,T^{(v)}=0$ by Lemma 4.4, so $|\nabla^j\eta|\le 
+   OLD: C_j|y|^{\beta-1-j}$
+   NEW: C_j|y|^{-\epsilon-j}$
+   ctx:  by the rescaled estimates. Now $\mathcal...
+--- D15  old L156  new L156
+   ctx: ...the rescaled estimates. Now $\mathcal P_{\rm 
+   OLD: fl}\eta=O(|y|^{\beta-4})=O(|y|^{-2-3/4})$,
+   NEW: fl}\eta=O(|y|^{-3-\epsilon})=O(|y|^{-2-3/4})$,
+   ctx:  and the claim gives $\eta=\eta_\infty+O(|y|^{-3/4})$ with...
+==== block old lines 206-207 -> new lines 206-207 (replace), 2 groups
+--- D16  old L206  new L206
+   ctx: ...$$16\mu\le r_1,\qquad 4r_1\le\beta D,\qquad R+\beta 
+   OLD: D\le\tfrac12
+   NEW: D\le\tfrac14
+   ctx:  .$$\nSo the balls $\{\rho_a\le\beta D\}$,...
+--- D17  old L207  new L207
+   ctx: ...$\rho_a:=|x-q_a|$, are disjoint and lie in 
+   OLD: $\{|x|\le\frac12\}$.
+   NEW: $\{|x|\le\frac14\}$, and $|x|\le R+2\beta D\le\frac12$ where $\rho_a\le2\beta D$ for some $a$.
+   ctx:  (The second condition means $m\le(\beta/4)^6\sigma^2$, which...
+==== block old lines 254-254 -> new lines 254-254 (replace), 3 groups
+--- D18  old L254  new L254
+   ctx: ...(c) For 
+   OLD: $\frac12\le|x|\le1$,
+   NEW: $\frac12\le|x|\le1$ the centres have distance at least $\frac14$ from $x$, so
+   ctx:  $\mathbf g_{\rm out}-\mathbf g_0=O(m)$ in every...
+--- D19  old L254  new L254
+   ctx: ...$\mathbf g_{\rm out}-\mathbf g_0=O(m)$ in every 
+   OLD: $C^j$
+   NEW: $C^j$,
+   ctx:  and $\mathbf g_0$ is Einstein, so...
+--- D20  old L254  new L254
+   ctx: ...and $\mathbf g_0$ is Einstein, so 
+   OLD: $E=O(m)$.
+   NEW: $E=O(m)$ in every $C^j$.
+   ctx:  For $|x|\ge1$, $\tilde{\mathbf g}=\mathbf g_0$. Let...
+==== block old lines 280-280 -> new lines 280-280 (replace), 3 groups
+--- D21  old L280  new L280
+   ctx: ...$x$ when $\min_a\rho_a\ge6\mu$ and $|x|\le\frac32$ (then 
+   OLD: $B(x)\subset\{\min_a\rho_a\ge4\mu\}$,
+   NEW: $2B(x)\subset\{\min_a\rho_a\ge4\mu\}$,
+   ctx:  where Lemma 5.1(c) applies), the fixed...
+--- D22  old L280  new L280
+   ctx: ...fixed manifold $X_S$ when $\min_a\rho_a\leq8\mu$ (then 
+   OLD: $B(x)\subset\{\min_a\rho_a\le
+   NEW: $2B(x)\subset\{\min_a\rho_a\le
+   ctx:  r_1\}$), and $S^4$ when $|x|\ge\frac54$. So...
+--- D23  old L280  new L280
+   ctx: ...3.1, and the interior Schauder estimate 
+   OLD: applies.
+   NEW: on $B(x)\subset2B(x)$ applies; here $2B(x)$ is the ball of twice the radius, on which $w$ is comparable with $w(x)$.
+   ctx:  Multiply by $w(x)^{-\nu}$ and take the...
+==== block old lines 317-319 -> new lines 317-319 (replace), 2 groups
+--- D24  old L317  new L317
+   ctx: ...I$. For $s$ near $s_0$ let 
+   OLD: $\kappa_s=\mu(m,s)/\mu(m,s_0)$ and
+$$F_s(x)=x+\sum_a\chi\Big(\frac{|x-q_a(s_0)|}{\beta D/2}\Big)\Big[q_a(s)-q_a(s_0)+(\kappa_s-1)(x-q_a(s_0))\Big].$$
+   NEW: $\mathsf c_s=\mu(m,s)/\mu(m,s_0)$ and
+$$F_s(x)=x+\sum_a\chi\Big(\frac{|x-q_a(s_0)|}{\beta D/2}\Big)\Big[q_a(s)-q_a(s_0)+(\mathsf c_s-1)(x-q_a(s_0))\Big].$$
+   ctx: \nFor $s$ close to $s_0$ this...
+--- D25  old L319  new L319
+   ctx: ...near $|x|=2$, and equal to $x\mapsto 
+   OLD: q_a(s)+\kappa_s(x-q_a(s_0))$
+   NEW: q_a(s)+\mathsf c_s(x-q_a(s_0))$
+   ctx:  for $|x-q_a(s_0)|\le\beta D/2$. In the coordinates...
+==== block old lines 406-406 -> new lines 406-406 (replace), 2 groups
+--- D26  old L406  new L406
+   ctx: ...can also be done by hand. 
+   OLD: All run
+   NEW: Each script of the table runs
+   ctx:  in at most about 80 s....
+--- D27  old L406  new L406
+   ctx: ...run in at most about 80 
+   OLD: s.
+   NEW: s; `run_all.sh` runs all of them in parallel in about 90 s.
+   ctx: ...
+==== block old lines 422-421 -> new lines 422-434 (insert), 1 groups
+--- D28  old L422  new L422
+   ctx: ...
+   OLD: 
+   NEW: **Finite-element test of the whole scheme (numerical support, no error bounds).** The scripts in `fem/` solve the full nonlinear problem (7.1) on one octant, with elements of order 3 and 4 and with the iteration from the proof of Proposition 7.2 (one linear operator, taken at $u=0$). They use (5.4) with a smooth cut-off at a different radius, so that values of $m$ between $10^{-3}$ and $10^{-5}$ can be reached; these $m$ do not satisfy the smallness conditions of Section 5.1. As a test, one central hole gives Schwarzschild–de Sitter space (relative error of the horizon area $1.7\cdot10^{-4}$ for $m=0.05$ with 316 cubic elements). The table shows $c_*\lambda(m,s)/(16\pi D)$ for the square, elements of order 4, mean of the two holes in the octant, which differ by at most $0.0008$.
+
+| $m$ | $s=0.7$ | $s=0.85$ | $s=1$ | $s=1.2$ | $s=1.5$ |
+|---|---|---|---|---|---|
+| $10^{-3}$ | $-1.1625$ | $-0.4180$ | $+0.0881$ | $+0.5780$ | $+1.1231$ |
+| $10^{-4}$ | $-1.2957$ | $-0.5056$ | $+0.0208$ | $+0.5216$ | $+1.0693$ |
+| $10^{-5}$ | $-1.3303$ | $-0.5275$ | $+0.0046$ | $+0.5092$ | $+1.0588$ |
+| $s-s^{-2}$ | $-1.3408$ | $-0.5341$ | $+0.0000$ | $+0.5056$ | $+1.0556$ |
+
+The deviation from the leading term decreases roughly like $m^{2/3}$; Section 9 needs, and Proposition 8.2 proves, only $O(m^{1/6})$. For $m=10^{-3}$ the zero of $\lambda$ is at $s=0.969$ for the square and at $s=0.960$ for the octahedron (`fem/find_zero.py`, cubic elements). There the identity $A_c+\sum_aA_a/(4m)=3\int_MN\,d\mu_h$, which is the integral of $\Delta_hN=-3N$ and is not imposed in the computation, holds up to $1.7\cdot10^{-4}$ and $5\cdot10^{-5}$.
+
+`fem/uniform_inverse.py` computes the constant of the estimate of Proposition 6.1, in weighted $L^2$ instead of Hölder norms, for the discretised operator with several holes. For $m=10^{-2},10^{-3},\dots,10^{-6}$ and quadratic elements it is $4.6,6.7,8.2,9.1,9.7$ for the square with $\nu=-\frac12$ (and $10.1$ at $m=10^{-8}$), $5.4,8.4,11.5,14.2,16.3$ with $\nu=-\frac1{10}$ (and $19.4$ at $m=10^{-8}$; the approach to the limit is slow because $\nu$ is close to the exceptional weight $0$), and $5.8,8.1,10.0,11.1,11.7$ for the octahedron with $\nu=-\frac12$. Cubic elements give $5.4$ and $11.6$ for the square, $\nu=-\frac1{10}$, $m=10^{-2},10^{-4}$. Without the parameter $\lambda$ the constant is about $10^2$ for quadratic and $10^3$ for cubic elements: there it is limited only by how well the elements resolve the translation tensors.
+
+   ctx: ...
+==== block old lines 431-431 -> new lines 444-447 (replace), 2 groups
+--- D29  old L431  new L444
+   ctx: ...4.
+   OLD: 
+   NEW:  Standard facts of functional analysis (compact embeddings, stability of the Fredholm index under compact perturbations, the contraction principle), and the description of smooth rotation-invariant functions and tensors in polar coordinates (for instance, a smooth even function of $\mathsf s$ is a smooth function of $\mathsf s^2$, hence of $r$ near $r=2$).
+5.
+   ctx:  First variation formulas for Ricci and...
+--- D30  old L431  new L445
+   ctx: ... Lemma 4.5, Lemma 10.1 and (10.4).
+   OLD: 
+   NEW: 
+
+The mode equations (4.5), (4.6) and Appendix A are a direct but long computation. It is not written out here; it was done and checked by computer algebra (Section 11), and confirmed by separate programs written during the internal reviews (`reviews/`).
+   ctx: ...
+==== block old lines 440-440 -> new lines 456-458 (replace), 1 groups
+--- D31  old L440  new L456
+   ctx: ...not apply to static solutions with 
+   OLD: $\Lambda>0$; see `novelty.md`.
+   NEW: $\Lambda>0$. (The file `novelty.md` next to this one records the literature search; it is not part of the proof.)
+
+**What is proved and what is numerical.** Theorem 1.2, Corollary 1.3 and all lemmas and propositions are proved here, given the textbook facts 1–5 and the computation named above. The finite-element results at the end of Section 11 are numerical evidence only: they carry no error bounds, they concern values of $m$ larger than those admitted by the smallness conditions of Section 5.1, and the observed rate $m^{2/3}$ is not proved. Nothing in this file is stated as a conjecture.
+   ctx: ...
+total 31

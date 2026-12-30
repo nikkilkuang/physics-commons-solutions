@@ -1,0 +1,3 @@
+poles at r=1: []
+de Sitter, l=1 even, nu=-0.5: constant [np.float64(1.6548), np.float64(1.6548), np.float64(1.6548), np.float64(1.6548)]
+de Sitter, l=1 even, nu=-0.1: constant [np.float64(1.7217), np.float64(1.7217), np.float64(1.7217), np.float64(1.7217)]

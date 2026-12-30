@@ -1,0 +1,21 @@
+== l>=2 even
+E_rtheta with A=-B/2, J'=..: 0
+E_rr -> J formula residual: 0
+E_tt - claim*factor : [2*(-L*r**2*B(r) + 2*L*r*B(r) + r**4*Derivative(B(r), (r, 2)) + 2*r**3*Derivative(B(r), r) - 4*r**3*Derivative(B(r), (r, 2)) - 6*r**2*Derivative(B(r), r) + 4*r**2*Derivative(B(r), (r, 2)) + 4*r*Derivative(B(r), r) - 4*B(r))/(r**4*(r - 2)), 0, (-L*r**3*B(r) + 4*L*r*B(r) + r**5*Derivative(B(r), (r, 2)) + 2*r**4*Derivative(B(r), r) - 2*r**4*Derivative(B(r), (r, 2)) - 2*r**3*Derivative(B(r), r) - 4*r**3*Derivative(B(r), (r, 2)) - 8*r**2*Derivative(B(r), r) + 8*r**2*Derivative(B(r), (r, 2)) - 4*r*B(r) + 8*r*Derivative(B(r), r) - 8*B(r))/(r**4*(r - 2)), -L*B(r)/r**2 + 2*L*B(r)/r**3 + Derivative(B(r), (r, 2)) + 2*Derivative(B(r), r)/r - 4*Derivative(B(r), (r, 2))/r - 6*Derivative(B(r), r)/r**2 + 4*Derivative(B(r), (r, 2))/r**2 + 4*Derivative(B(r), r)/r**3 - 4*B(r)/r**4]
+compatibility (Bianchi) d/dr J - J' mod ODE: 0
+== l=1 even
+coefficient of B in E_rtheta: (r - 1)/(2*r*(r - 2))
+E_rr (J=0,L=2) = -2*(r*Derivative(A(r), r) + 2*A(r) - 2*Derivative(A(r), r))/(r**2*(r - 1))
+  Ett(J=0) on A=C/(r-2)^2: 0   B there: -6/(r - 2)**2
+  gauge (a0,b0): I: 0  J: 0  A-(r-2)^-2: 0  B-Bsol: 0
+  r f b' - ((2f-1)b - r^2J/2) = 0
+  (b/b0)' + J/2 = 0
+== l=0
+Ett(J=0,L=0) * (-r^2) - ((r-2)B)' = 0
+Err(J=0,L=0) =  0
+  E_rr on A=c2-c1/(r-2),B=2c1/(r-2): 0
+  A pole: -c1 + j0/2  B pole: 2*c1 - j0
+  (2A-B)(2) with J(2)=2c1: -2*c1 + 2*c2    p=4c1 <=> J(2)= 2c1 (a ~ 2J(2)/(r-2))
+== phi_v
+  Delta: 0
+  T: A,B,I,J = [r**(-2), 2/r**2, 2/r, -2/r**2]

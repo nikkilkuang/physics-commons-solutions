@@ -1,0 +1,9 @@
+Pi^{ik}Gamma^m_{ik}   = m R^-3 X^m * -5*m/(2*M) + 1 + O(m**2)
+delta^{ik}Gamma^m_{ik}= m R^-3 X^m * -m/(2*M) + 1 + O(m**2)
+  (paper, p. 381: Pi^{ik}Gamma^m_{ik} = m R^-3 X^m - (1/2) m^2 R^-4 X^m + ..., i.e. factor 1 - m/(2R))
+Lap_E V, directly           = -2*X3*c/(X1**2 + X2**2 + X3**2)**2
+Lap_Pi V two ways, difference: 0
+coefficients of c Z R^-k (e=1/R):
+  Lap_Pi V                                     -15*e**6*m**2/2 + 5*e**5*m - 2*e**4    [paper (8): -2 e^4+5 m e^5-(15/2) m^2 e^6]
+  sum with the correct Christoffel contraction -2*e**4
+  sum with the contraction printed in the paper -2*e**6*m**2 - 2*e**4    [paper (9): -2 e^4 - 2 m^2 e^6]
