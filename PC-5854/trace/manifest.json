@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-5854",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-30T08:04:21Z",
+  "ended": "2026-12-30T14:43:58Z",
+  "events": 3168,
+  "events_with_time": 3153,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the run is included, from its first record (the session start, 2026-12-30T08:04:19Z) to its final message (14:43:58Z). The task prompt is not part of the Claude Code stream-json export and is not included; the agent reads task.md at the start. The events of the 9 subagents that it launched (the reviewers A-I, whose reports are in ../reviews/) are not included (2,153 records).",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (580 outputs, 3,371,901 characters), outputs that are mostly numbers (tables) to 400 characters (165 outputs, 361,778 characters), and string fields of tool inputs (commands, code) to 2000 characters (135 inputs, 317,418 characters). Messages and reasoning are not cut.",
+    "Dropped before or during conversion: 36 heartbeat records (tool_progress); the 2 final result records of the export (a cost and usage summary, each with a copy of the last message of its turn); and 2,096 status records of type system that pc_trace.py does not convert (background task started, progress, finished and updated, task lists, compaction status, two hook-error notices and one permission denial). The 2 session-start records and the 13 compaction markers of type system are kept as notes.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures were omitted."
+  ],
+  "removed": {
+    "home directory": 72
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "e9c80faaf9938051a0ceb633c310956a0e6de400bd1976c38638b31029e81036",
+      "records": 6158
+    }
+  ]
+}
