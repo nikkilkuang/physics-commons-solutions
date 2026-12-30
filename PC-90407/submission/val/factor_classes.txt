@@ -1,0 +1,17 @@
+751207 held-out pairs of the 35 train runs; factor - 1 in % (error), classes of the partner-predicted pt from [0, 30, 35, 38, 41, 44, 47, 50, 54, 58, 65, 80]
+c6     all +0.39 (0.78) |  +0.4(1.8)  -1.1(2.3)  -0.9(2.7)  +0.2(2.4)  +3.4(2.2)  +3.2(2.3)  -3.1(2.9)  -2.5(3.3)  +5.0(4.2)  -1.6(4.1)  +1.8(3.8)  -2.0(3.4) | chi2 8.3 / 12 | amplitude of the c4 pattern +0.17 +- 0.20
+c5     all +0.04 (0.78) |  +4.0(1.9)  +1.1(2.4)  +1.5(2.7)  -0.3(2.4)  +1.8(2.2)  +0.8(2.3)  -5.8(2.9)  -5.7(3.2)  +3.6(4.1)  -4.5(4.0)  -1.1(3.7)  -5.2(3.3) | chi2 17.5 / 12 | amplitude of the c4 pattern +0.12 +- 0.20
+c4     all +0.60 (0.78) |  -4.4(1.8)  -4.9(2.3)  +0.5(2.7)  +3.9(2.5) +10.9(2.3) +13.9(2.4)  +3.2(3.0)  -5.2(3.3)  -2.2(4.1) -10.3(3.9)  -4.3(3.6)  -4.5(3.3) | chi2 81.5 / 12 | amplitude of the c4 pattern +1.57 +- 0.21
+
+## The same test on simulated pairs: how large is its own bias? (work/c6/class_test_check.py)
+
+simulation (8 samples): amplitude of the c4 pattern wanted by the class test
+  fit at true       +0.32 +- 0.07   factors - 1 (%) -0.4 +2.2 +1.1 +0.5 +3.6 +4.3 +2.5 -0.1 +2.1 -1.2 -0.5 +2.0
+  fit at corrected  +0.39 +- 0.07   factors - 1 (%) -0.5 +2.3 +1.3 +1.0 +4.1 +4.7 +2.8 -0.2 +1.9 -1.6 -0.7 +2.0
+  fit at predicted  +0.35 +- 0.07   factors - 1 (%) +4.6 +5.9 +2.7 +1.1 +2.9 +2.3 -0.1 -2.8 -0.8 -3.9 -2.8 +0.6
+  fit at measured   +1.07 +- 0.07   factors - 1 (%) -4.4 +1.7 +3.4 +4.7 +8.9 +9.9 +6.6 +1.2 +1.3 -3.1 -2.9 -0.6
+data (held-out train blocks) against 1 and against the factors of the simulation
+  c6: chi2 against 1: 8.6, against the simulation 9.6 for 12 classes; mean difference -1.27 +- 0.77 %; amplitude in data minus simulation -0.25 +- 0.22
+  c5: chi2 against 1: 17.5, against the simulation 12.8 for 12 classes; mean difference -1.84 +- 0.78 %; amplitude in data minus simulation -0.22 +- 0.21
+  c4: chi2 against 1: 83.2
+c6 - c5: data -3.6 -2.2 -2.4 +0.5 +1.6 +2.4 +2.7 +3.2 +1.4 +2.9 +2.9 +3.2 | simulation -5.1 -3.6 -1.4 -0.1 +1.2 +2.4 +2.9 +2.6 +2.7 +2.3 +2.1 +1.5

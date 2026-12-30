@@ -1,0 +1,3 @@
+submitted              S on the 35 train runs 1.199077   change +0.000000
+rows in random order   S on the 35 train runs 1.198968   change -0.000109
+other CPU kernels      S on the 35 train runs 1.199073   change -0.000004

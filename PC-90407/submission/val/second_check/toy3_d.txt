@@ -1,0 +1,10 @@
+projection of the fitted c on the true c, sample by sample: +0.001 -0.006 +0.009 -0.031 +0.005 +0.004 -0.003 -0.023 -0.004 -0.013 +0.016 -0.015 +0.026 -0.006 | mean square of the fitted c relative to the true one: 0.0062 0.0077 0.0091 0.0139 0.0089 0.0073 0.0062 0.0126 0.0074 0.0057 0.0054 0.0071 0.0099 0.0065
+random sign of dxybs; truth smooth; 14 simulated samples of 656394 pairs; effective parameters 124; 83 s
+  measured pt         12     25     30     35     38     41     44     47     50     54     58     63     70     85
+  fitted/true-1 % -100.6 -100.7 -100.5 -100.3 -100.1 -100.0 -100.1 -100.1 -100.1 -100.0 -100.2 -100.2 -100.1 -100.4
+  error              1.2    0.8    0.6    0.5    0.4    0.3    0.3    0.3    0.3    0.4    0.4    0.6    0.7    1.0
+  all muons -100.3 %; weighted mean square error 10138.1e-4 of c^2
+
+real	1m27.036s
+user	6m42.497s
+sys	0m30.121s

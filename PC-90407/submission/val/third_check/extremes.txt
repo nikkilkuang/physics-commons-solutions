@@ -1,0 +1,8 @@
+skim: largest |dxybs| 0.219 cm, dxyErr 0.5312 cm, relPtErr 0.555, pt 860 GeV
+all muons of the skim: k'/k min 0.619 max 1.424
+own random mix: dxybs, dxyErr, relPtErr of three different muons, pt as measured: k'/k min 0.616 max 1.529
+the same, dxybs uniform in +-1 cm: k'/k min 0.539 max 1.597
+the same, dxybs uniform in +-5 cm (outside the range): k'/k min 0.624 max 1.510
+the same, dxyErr up to 3 cm (outside the range): k'/k min 0.573 max 1.511
+the same, relPtErr up to 3 (outside the range): k'/k min 0.404 max 1.676
+pt 200 to 1200 GeV, uniform in ln pt: k'/k min 0.395 max 1.541

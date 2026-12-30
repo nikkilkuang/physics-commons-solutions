@@ -1,0 +1,95 @@
+diff -ru '--exclude=__pycache__' '--exclude=.git' base/bsc/model.py centre_r/bsc/model.py
+--- base/bsc/model.py
++++ centre_r/bsc/model.py
+@@ -186,6 +186,7 @@
+         z, coef, q = self.z, self.coef, self.q
+         pt = z["rpt"] if th is None else self.corrected(th)
+         s, i, n = coef.d_error(z["dxyErr"]), bins(np.abs(z["eta"]), coef.ref.edges), len(coef.ref.edges) - 1
++        rr = coef.ref.r(np.abs(z["eta"]), z["rpt"], z["relPtErr"]); i, n = i + n * bins(rr, np.array([-9, -.06, 0, .06, .16, .4, 9.])), 6 * n
+         v = coef.scale(z["rpt"], z["relPtErr"], z["dxyErr"]) * pt
+         self.odd = np.bincount(i.ravel(), (v * q * z["dxybs"]).ravel(), minlength=n) / np.bincount(i.ravel(), (v * s).ravel(), minlength=n)
+         self.nodes = [(j, w * (z["dxybs"] - q * s * self.odd[i])) for j, w in coef.design(z["eta"], z["rpt"], z["relPtErr"], z["dxyErr"], pt)]
+diff -ru '--exclude=__pycache__' '--exclude=.git' base/bsc/model.py centre_r_dxe/bsc/model.py
+--- base/bsc/model.py
++++ centre_r_dxe/bsc/model.py
+@@ -186,6 +186,8 @@
+         z, coef, q = self.z, self.coef, self.q
+         pt = z["rpt"] if th is None else self.corrected(th)
+         s, i, n = coef.d_error(z["dxyErr"]), bins(np.abs(z["eta"]), coef.ref.edges), len(coef.ref.edges) - 1
++        rr = coef.ref.r(np.abs(z["eta"]), z["rpt"], z["relPtErr"]); i, n = i + n * bins(rr, np.array([-9, -.06, 0, .06, .16, .4, 9.])), 6 * n
++        i, n = i + n * bins(z["dxyErr"], np.array([0, 13, 14.5, 16, 18, 21, 26, 1e5]) * 1e-4), 7 * n
+         v = coef.scale(z["rpt"], z["relPtErr"], z["dxyErr"]) * pt
+         self.odd = np.bincount(i.ravel(), (v * q * z["dxybs"]).ravel(), minlength=n) / np.bincount(i.ravel(), (v * s).ravel(), minlength=n)
+         self.nodes = [(j, w * (z["dxybs"] - q * s * self.odd[i])) for j, w in coef.design(z["eta"], z["rpt"], z["relPtErr"], z["dxyErr"], pt)]
+diff -ru '--exclude=__pycache__' '--exclude=.git' base/bsc/lineshape.py peak_9104/bsc/lineshape.py
+--- base/bsc/lineshape.py
++++ peak_9104/bsc/lineshape.py
+@@ -8,7 +8,7 @@
+ 
+ 
+ class Shape:
+-    def __init__(self, gamma, peak=91.09, alpha=1.7, n=1.2, fbkg=0.03, slope=-0.03, lo=70.0, hi=110.0):
++    def __init__(self, gamma, peak=91.04, alpha=1.7, n=1.2, fbkg=0.03, slope=-0.03, lo=70.0, hi=110.0):
+         self.ms = np.arange(40.0, 145.0, 0.05)
+         self.ls = np.linspace(np.log(0.25), np.log(9.0), 90)
+         g, dx = self.ms, self.ms[1] - self.ms[0]
+diff -ru '--exclude=__pycache__' '--exclude=.git' base/bsc/lineshape.py peak_9114/bsc/lineshape.py
+--- base/bsc/lineshape.py
++++ peak_9114/bsc/lineshape.py
+@@ -8,7 +8,7 @@
+ 
+ 
+ class Shape:
+-    def __init__(self, gamma, peak=91.09, alpha=1.7, n=1.2, fbkg=0.03, slope=-0.03, lo=70.0, hi=110.0):
++    def __init__(self, gamma, peak=91.14, alpha=1.7, n=1.2, fbkg=0.03, slope=-0.03, lo=70.0, hi=110.0):
+         self.ms = np.arange(40.0, 145.0, 0.05)
+         self.ls = np.linspace(np.log(0.25), np.log(9.0), 90)
+         g, dx = self.ms, self.ms[1] - self.ms[0]
+diff -ru '--exclude=__pycache__' '--exclude=.git' base/bsc/lineshape.py tail_short/bsc/lineshape.py
+--- base/bsc/lineshape.py
++++ tail_short/bsc/lineshape.py
+@@ -8,7 +8,7 @@
+ 
+ 
+ class Shape:
+-    def __init__(self, gamma, peak=91.09, alpha=1.7, n=1.2, fbkg=0.03, slope=-0.03, lo=70.0, hi=110.0):
++    def __init__(self, gamma, peak=91.09, alpha=1.8, n=1.45, fbkg=0.03, slope=-0.03, lo=70.0, hi=110.0):
+         self.ms = np.arange(40.0, 145.0, 0.05)
+         self.ls = np.linspace(np.log(0.25), np.log(9.0), 90)
+         g, dx = self.ms, self.ms[1] - self.ms[0]
+diff -ru '--exclude=__pycache__' '--exclude=.git' base/bsc/lineshape.py tail_long/bsc/lineshape.py
+--- base/bsc/lineshape.py
++++ tail_long/bsc/lineshape.py
+@@ -8,7 +8,7 @@
+ 
+ 
+ class Shape:
+-    def __init__(self, gamma, peak=91.09, alpha=1.7, n=1.2, fbkg=0.03, slope=-0.03, lo=70.0, hi=110.0):
++    def __init__(self, gamma, peak=91.09, alpha=1.6, n=1.05, fbkg=0.03, slope=-0.03, lo=70.0, hi=110.0):
+         self.ms = np.arange(40.0, 145.0, 0.05)
+         self.ls = np.linspace(np.log(0.25), np.log(9.0), 90)
+         g, dx = self.ms, self.ms[1] - self.ms[0]
+diff -ru '--exclude=__pycache__' '--exclude=.git' base/bsc/lineshape.py bkg_flat/bsc/lineshape.py
+--- base/bsc/lineshape.py
++++ bkg_flat/bsc/lineshape.py
+@@ -8,7 +8,7 @@
+ 
+ 
+ class Shape:
+-    def __init__(self, gamma, peak=91.09, alpha=1.7, n=1.2, fbkg=0.03, slope=-0.03, lo=70.0, hi=110.0):
++    def __init__(self, gamma, peak=91.09, alpha=1.7, n=1.2, fbkg=0.05, slope=0.0, lo=70.0, hi=110.0):
+         self.ms = np.arange(40.0, 145.0, 0.05)
+         self.ls = np.linspace(np.log(0.25), np.log(9.0), 90)
+         g, dx = self.ms, self.ms[1] - self.ms[0]
+diff -ru '--exclude=__pycache__' '--exclude=.git' base/bsc/lineshape.py bkg_steep/bsc/lineshape.py
+--- base/bsc/lineshape.py
++++ bkg_steep/bsc/lineshape.py
+@@ -8,7 +8,7 @@
+ 
+ 
+ class Shape:
+-    def __init__(self, gamma, peak=91.09, alpha=1.7, n=1.2, fbkg=0.03, slope=-0.03, lo=70.0, hi=110.0):
++    def __init__(self, gamma, peak=91.09, alpha=1.7, n=1.2, fbkg=0.02, slope=-0.06, lo=70.0, hi=110.0):
+         self.ms = np.arange(40.0, 145.0, 0.05)
+         self.ls = np.linspace(np.log(0.25), np.log(9.0), 90)
+         g, dx = self.ms, self.ms[1] - self.ms[0]

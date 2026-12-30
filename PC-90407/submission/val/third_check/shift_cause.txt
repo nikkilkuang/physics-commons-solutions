@@ -1,0 +1,12 @@
+toy1.npz
+  submitted table          window 70-110: (a) as it is -0.73 +- 0.30;  (b) c at the predicted pt -0.19 +- 0.30;  (c) and relPtErr scaled +0.65 +- 0.34;  (d) part from the mean of dxybs in the class +0.07
+  submitted table          window 81-101: (a) as it is -1.08 +- 0.32;  (b) c at the predicted pt -0.61 +- 0.32;  (c) and relPtErr scaled -0.19 +- 0.33;  (d) part from the mean of dxybs in the class -0.29
+  submitted table          window 85-97: (a) as it is -1.38 +- 0.32;  (b) c at the predicted pt -1.01 +- 0.33;  (c) and relPtErr scaled -0.70 +- 0.33;  (d) part from the mean of dxybs in the class -0.71
+toy2.npz
+  submitted table          window 70-110: (a) as it is -0.65 +- 0.30;  (b) c at the predicted pt -0.01 +- 0.31;  (c) and relPtErr scaled +0.63 +- 0.34;  (d) part from the mean of dxybs in the class +0.15
+  submitted table          window 81-101: (a) as it is -1.05 +- 0.32;  (b) c at the predicted pt -0.48 +- 0.32;  (c) and relPtErr scaled -0.08 +- 0.33;  (d) part from the mean of dxybs in the class -0.26
+  submitted table          window 85-97: (a) as it is -1.49 +- 0.33;  (b) c at the predicted pt -1.02 +- 0.33;  (c) and relPtErr scaled -0.77 +- 0.33;  (d) part from the mean of dxybs in the class -0.85
+data, held-out tables of W, all 46 runs
+  tables of this work      window 70-110: (a) as it is -1.73 +- 0.35;  (b) c at the predicted pt -1.18 +- 0.35;  (c) and relPtErr scaled -0.89 +- 0.41;  (d) part from the mean of dxybs in the class -0.35
+  tables of this work      window 81-101: (a) as it is -2.01 +- 0.35;  (b) c at the predicted pt -1.50 +- 0.35;  (c) and relPtErr scaled -1.30 +- 0.37;  (d) part from the mean of dxybs in the class -0.69
+  tables of this work      window 85-97: (a) as it is -2.24 +- 0.35;  (b) c at the predicted pt -1.85 +- 0.35;  (c) and relPtErr scaled -1.64 +- 0.36;  (d) part from the mean of dxybs in the class -1.34

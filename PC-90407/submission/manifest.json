@@ -1,0 +1,360 @@
+{
+ "task": "cms-dimuon-resolution",
+ "task_version": "1.2.1",
+ "problem": "PC-90407",
+ "task_repository": "github.com/yuema137/physics-commons-tasks",
+ "task_commit": "5e38497c8a28576f394c44dcdbb4ba37875c02a6",
+ "created": "2026-12-30T16:25:49Z",
+ "code_commit": "54a9b50bb96d94eb192c2d6b1739c139ed06ac2f",
+ "seeds": {
+  "train_py": [
+   1
+  ],
+  "train_py_checked": [
+   1,
+   2,
+   3
+  ],
+  "note": "train.py is deterministic; seeds 1, 2 and 3 give identical files. make_layout.py (bin edges, a stored setting): seeds 1401-1409, best 1404"
+ },
+ "corrections_sha256": "20d946b20d53a06e313a69cde0a4f4732948a65b6feadc67141a58f677734ee0",
+ "bins_per_table": [
+  224,
+  5145,
+  6600,
+  7776
+ ],
+ "train_runs": "46 runs (all train and validation runs), see training_manifest.json",
+ "selection_runs": "the same 46 runs",
+ "deterministic": true,
+ "commands": {
+  "train": "python submission/code/train.py --skim /data/public/skim_trainval.npz --task /task --manifest submission/training_manifest.json --out <dir> --seed 1",
+  "train_note": "the full pinned skim can be given instead of skim_trainval.npz: only the rows of the declared runs are read. A complete training with an imitation of the full skim gave the byte-identical table (submission/val/full_skim_test). The file is identical with the same type of CPU, the packages in submission/environment and the rows in the order of the skim",
+  "score_on_validation_proxy": "python submission/val/proxy_check.py <dir> --line submission/val/tables/pilot_retrained_on_35_train_runs/corrections.json --json-out <file>",
+  "bin_edges_once": "python submission/code/make_layout.py --skim /data/public/skim_trainval.npz --task /task --manifest submission/code/layout_manifest.json --out layout.json --seeds 1401,1402,1403,1404,1405,1406,1407,1408,1409 --rounds 12 --jobs 9"
+ },
+ "resources": {
+  "training": {
+   "hardware": "4 threads of an Intel Xeon Platinum 8275CL (3.0 GHz), no GPU",
+   "wall_time_h": 0.104,
+   "wall_s": 375.7,
+   "peak_memory_gb": 2.9,
+   "disk_gb": 0.003,
+   "network": "no"
+  },
+  "inference_full_test_set": {
+   "hardware": "1 core of the same CPU",
+   "wall_time_h": 0.001,
+   "peak_memory_gb": 0.6,
+   "disk_gb": 0,
+   "network": "no",
+   "note": "loading the skim and applying the table to all 1135055 train+validation pairs (3.2 times the test set): 3.5 s, of which 1.3 s for the table; a complete proxy run with 100 bootstrap resamples takes about 43 s and 0.4 GB on one core"
+  }
+ },
+ "proxy_results": {
+  "note": "S in GeV; the scored runs are never in the fit (final_table_in_sample_V is the exception and is not evidence for the score)",
+  "V": {
+   "rochester": {
+    "S": 1.2932527797615174,
+    "S_err": 0.011257058746600223,
+    "line_minus_S": -0.08344597688499644,
+    "line_minus_S_err": 0.0038019224556424484,
+    "guards_pass": true,
+    "problems": []
+   },
+   "published": {
+    "S": 1.2111487735707596,
+    "S_err": 0.01024353118558849,
+    "line_minus_S": -0.0013419706942385812,
+    "line_minus_S_err": 0.00141328007281627,
+    "guards_pass": true,
+    "problems": []
+   },
+   "pilot_shipped": {
+    "S": 1.2102110570630746,
+    "S_err": 0.010193902594550757,
+    "line_minus_S": -0.0004042541865536542,
+    "line_minus_S_err": 0.0004178922633347978,
+    "guards_pass": true,
+    "problems": []
+   },
+   "pilot_retrained": {
+    "S": 1.209806802876521,
+    "S_err": 0.01027633497809651,
+    "line_minus_S": 0.0,
+    "line_minus_S_err": 0.0,
+    "guards_pass": true,
+    "problems": []
+   },
+   "candidate_c1": {
+    "S": 1.2054733116056982,
+    "S_err": 0.009972297412638546,
+    "line_minus_S": 0.004333491270822831,
+    "line_minus_S_err": 0.001985200727445302,
+    "guards_pass": true,
+    "problems": []
+   },
+   "candidate_c2": {
+    "S": 1.2050107046764449,
+    "S_err": 0.010067120774695995,
+    "line_minus_S": 0.004796098200076093,
+    "line_minus_S_err": 0.0020720017553255326,
+    "guards_pass": true,
+    "problems": []
+   },
+   "candidate_c3": {
+    "S": 1.2045500006166487,
+    "S_err": 0.009990336155272726,
+    "line_minus_S": 0.00525680225987224,
+    "line_minus_S_err": 0.0021009418723042734,
+    "guards_pass": true,
+    "problems": []
+   },
+   "candidate_c4": {
+    "S": 1.2029379573532053,
+    "S_err": 0.009935062719773251,
+    "line_minus_S": 0.006868845523315681,
+    "line_minus_S_err": 0.002214990213690973,
+    "guards_pass": true,
+    "problems": []
+   },
+   "candidate_c5": {
+    "S": 1.203248737639502,
+    "S_err": 0.010017837127004731,
+    "line_minus_S": 0.006558065237018962,
+    "line_minus_S_err": 0.0022025624813966586,
+    "guards_pass": true,
+    "problems": []
+   },
+   "this_work": {
+    "S": 1.20269757440694,
+    "S_err": 0.010062451294786326,
+    "line_minus_S": 0.007109228469581064,
+    "line_minus_S_err": 0.00221238070350262,
+    "guards_pass": true,
+    "problems": []
+   }
+  },
+  "T": {
+   "rochester": {
+    "S": 1.2858337477475692,
+    "S_err": 0.009452840937616702,
+    "line_minus_S": -0.08041882112647514,
+    "line_minus_S_err": 0.0037849195948041828,
+    "guards_pass": true,
+    "problems": []
+   },
+   "published": {
+    "S": 1.2083851345833465,
+    "S_err": 0.008809047608693011,
+    "line_minus_S": -0.002970207962252447,
+    "line_minus_S_err": 0.001400526761749563,
+    "guards_pass": true,
+    "problems": []
+   },
+   "pilot_retrained": {
+    "S": 1.205414926621094,
+    "S_err": 0.008835831554204624,
+    "line_minus_S": 0.0,
+    "line_minus_S_err": 0.0,
+    "guards_pass": true,
+    "problems": []
+   },
+   "candidate_c1": {
+    "S": 1.197460215962427,
+    "S_err": 0.008864584170722585,
+    "line_minus_S": 0.007954710658667041,
+    "line_minus_S_err": 0.0018652107998730035,
+    "guards_pass": true,
+    "problems": []
+   },
+   "candidate_c2": {
+    "S": 1.1977161983854894,
+    "S_err": 0.008964657781226324,
+    "line_minus_S": 0.0076987282356046904,
+    "line_minus_S_err": 0.0019076886065975463,
+    "guards_pass": true,
+    "problems": []
+   },
+   "candidate_c3": {
+    "S": 1.198593135416218,
+    "S_err": 0.008816803018157487,
+    "line_minus_S": 0.0068217912048760265,
+    "line_minus_S_err": 0.0018779580437345172,
+    "guards_pass": true,
+    "problems": []
+   },
+   "candidate_c4": {
+    "S": 1.1973915493441736,
+    "S_err": 0.008824613341978349,
+    "line_minus_S": 0.008023377276920485,
+    "line_minus_S_err": 0.002042823319396319,
+    "guards_pass": true,
+    "problems": []
+   },
+   "candidate_c5": {
+    "S": 1.1960432167571022,
+    "S_err": 0.008846693110510633,
+    "line_minus_S": 0.009371709863991828,
+    "line_minus_S_err": 0.0020318105182732383,
+    "guards_pass": true,
+    "problems": []
+   },
+   "this_work": {
+    "S": 1.1969191836156527,
+    "S_err": 0.00882254525135987,
+    "line_minus_S": 0.008495743005441314,
+    "line_minus_S_err": 0.0021056167578517495,
+    "guards_pass": true,
+    "problems": []
+   }
+  },
+  "W": {
+   "this_work": {
+    "S": 1.2007691888556107,
+    "S_err": 0.004453576890333301,
+    "minus_this_work": [
+     0.0,
+     0.0
+    ]
+   },
+   "pilot_retrained": {
+    "S": 1.2094940435903279,
+    "S_err": 0.004497896875214166,
+    "minus_this_work": [
+     0.00872485473471718,
+     0.0009138040824804418
+    ]
+   },
+   "published": {
+    "S": 1.2127505429666185,
+    "S_err": 0.004382751217629773,
+    "minus_this_work": [
+     0.01198135411100787,
+     0.001065913263990481
+    ]
+   },
+   "rochester": {
+    "S": 1.291096081564434,
+    "S_err": 0.00454216913464206,
+    "minus_this_work": [
+     0.09032689270882321,
+     0.001865170895701459
+    ]
+   },
+   "per_block": [
+    {
+     "table": 1.2067558313887892,
+     "pilot": 1.2172281012616941,
+     "published": 1.2202975204142978,
+     "rochester": 1.294135199745117
+    },
+    {
+     "table": 1.1967427260155041,
+     "pilot": 1.2043902283466554,
+     "published": 1.2089908271330443,
+     "rochester": 1.2869591713315467
+    },
+    {
+     "table": 1.2037269281814664,
+     "pilot": 1.2149421296409808,
+     "published": 1.2188310277967298,
+     "rochester": 1.298480018424464
+    },
+    {
+     "table": 1.196911743078584,
+     "pilot": 1.205008720596487,
+     "published": 1.2083851345833465,
+     "rochester": 1.2858337477475692
+    },
+    {
+     "table": 1.20269757440694,
+     "pilot": 1.209806802876521,
+     "published": 1.2111487735707596,
+     "rochester": 1.2932527797615174
+    }
+   ],
+   "blocks": [
+    [
+     278820,
+     278822,
+     278873,
+     278874,
+     278875,
+     278923,
+     278957,
+     278962,
+     278963
+    ],
+    [
+     278969,
+     278975,
+     278986,
+     279024,
+     279115,
+     279116,
+     279479,
+     279588,
+     279653,
+     279654,
+     279658,
+     279667,
+     279681,
+     279682,
+     279683,
+     279684
+    ],
+    [
+     279685,
+     279694,
+     279715,
+     279716
+    ],
+    [
+     279760,
+     279766,
+     279767,
+     279794,
+     279823,
+     279841
+    ],
+    [
+     279844,
+     279887,
+     279931,
+     279966,
+     279975,
+     279993,
+     280013,
+     280015,
+     280016,
+     280017,
+     280018
+    ]
+   ]
+  },
+  "final_table_in_sample_V": {
+   "S": 1.2031283497002507,
+   "S_err": 0.010002569890235841,
+   "guards_pass": true
+  }
+ },
+ "number_of_recorded_trials": 901,
+ "tables_scored_on_V": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c5",
+  "c6 (this work)"
+ ],
+ "other_values_of_S_on_V": "diagnostics only (placebo tests, variants of c4 computed by the first code check, retrainings of the same table), see README section 8 and attempt_log.jsonl",
+ "test_runs": "never available to me, never evaluated",
+ "to_be_filled_by_the_coordinator": {
+  "test_score": null,
+  "test_line_minus_S": null,
+  "test_guards": null,
+  "verification_level": null,
+  "milestone": null
+ }
+}

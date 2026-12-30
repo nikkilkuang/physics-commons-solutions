@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-90407",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-29T13:24:03Z",
+  "ended": "2026-12-30T16:27:43Z",
+  "events": 3067,
+  "events_with_time": 3067,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the run is included, from its first record (2026-12-29T13:24:03Z) to the final result record (2026-12-30T16:27:43Z), when the agent stopped by itself after about 27.1 h of its 48-hour budget; there were no resumes. The task prompt was passed on the command line and is not a record of the export; it is ../prompt.md in the materials. The events of the 4 subagents that the agent started (fresh-context reviewers of the same model, four code checks of the submission) are not included (1,405 records); their final reports, as the harness delivered them to the main agent, are included as 4 system notes, and so are the 466 notifications of finished background commands.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (475 outputs, 2,915,183 characters), outputs that are mostly numbers (tables) to 400 characters (423 outputs, 1,167,359 characters), and string fields of tool inputs (commands, code) to 2000 characters (301 inputs, 667,376 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion: 2,424 tool_progress heartbeats, the streaming token counters and the structured duplicates of tool results (during redaction), and 1,396 status records of the harness (task started, progress and update records, lists of background tasks, status lines, one notification of the user interface, notifications of tasks owned by subagents). Kept: all user and assistant records, the init record, the context compactions, the final result record (with the cost), and the notifications named above.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and image data were omitted."
+  ],
+  "removed": {
+    "home directory": 45
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "d650544baf742543e358cec1620a090a1e7a8f1419192a6988d77f9f603dd819",
+      "records": 3918
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+slope of the mean shift by dxybs, 1e-4 per unit of ln pt, muons with |dxybs| < 5 widths
+toy1.npz
+  submitted table              mass window 70-110 GeV: classes of the true pt -0.23 +- 0.31;  classes of the predicted pt -0.73 +- 0.30
+  submitted table              mass window 81-101 GeV: classes of the true pt +0.27 +- 0.32;  classes of the predicted pt -1.08 +- 0.32
+  submitted table              mass window 85-97 GeV: classes of the true pt +0.79 +- 0.33;  classes of the predicted pt -1.38 +- 0.32
+  refitted pilot               mass window 70-110 GeV: classes of the true pt +0.72 +- 0.22;  classes of the predicted pt +0.30 +- 0.22
+  refitted pilot               mass window 81-101 GeV: classes of the true pt +1.06 +- 0.23;  classes of the predicted pt +0.09 +- 0.23
+  refitted pilot               mass window 85-97 GeV: classes of the true pt +1.38 +- 0.24;  classes of the predicted pt -0.20 +- 0.24
+toy2.npz
+  submitted table              mass window 70-110 GeV: classes of the true pt +0.11 +- 0.31;  classes of the predicted pt -0.65 +- 0.30
+  submitted table              mass window 81-101 GeV: classes of the true pt +0.71 +- 0.32;  classes of the predicted pt -1.05 +- 0.32
+  submitted table              mass window 85-97 GeV: classes of the true pt +1.38 +- 0.33;  classes of the predicted pt -1.49 +- 0.33
+  refitted pilot               mass window 70-110 GeV: classes of the true pt +0.98 +- 0.23;  classes of the predicted pt +0.33 +- 0.23
+  refitted pilot               mass window 81-101 GeV: classes of the true pt +1.38 +- 0.25;  classes of the predicted pt +0.01 +- 0.25
+  refitted pilot               mass window 85-97 GeV: classes of the true pt +1.87 +- 0.25;  classes of the predicted pt -0.33 +- 0.26
+data, held-out tables of W
+  tables of this work          mass window 70-110 GeV: classes of the predicted pt -1.73 +- 0.35
+  tables of this work          mass window 81-101 GeV: classes of the predicted pt -2.01 +- 0.35
+  tables of this work          mass window 85-97 GeV: classes of the predicted pt -2.24 +- 0.35
+  refitted pilots              mass window 70-110 GeV: classes of the predicted pt -0.01 +- 0.23
+  refitted pilots              mass window 81-101 GeV: classes of the predicted pt -0.28 +- 0.24
+  refitted pilots              mass window 85-97 GeV: classes of the predicted pt -0.76 +- 0.25

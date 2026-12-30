@@ -1,0 +1,43 @@
+keys {'format': 'cms-dimuon-resolution/correction-table/v1', 'description': 'Rochester UL2016 + beam-spot constraint with a per-track coefficient c(eta, pt, relPtErr, dxyErr) of dxybs (sum of tables; constant for |dxybs| above 5 times its expected spread, zero above 18 times) + one global scale factor', 'tables': 'list of 4'}
+table 0: keys ['a', 'b', 'features']
+   feature {'name': 'eta'} bins 14 range -2.4 2.4
+   feature {'name': 'phi'} bins 16 range -3.141592653589793 3.141592653589793
+   bins 224  a: min 0.995123568 max 0.999199795  b: |max| 8.450675983633874e-05
+table 1: keys ['a', 'b', 'features', 'linear']
+   feature {'name': 'pt'} bins 5 range 0.0 10000.0
+   feature {'name': 'relPtErr'} bins 7 range 0.0 1.0
+   feature {'name': 'dxyErr'} bins 7 range 0.0 1.0
+   feature {'name': 'dxybs'} bins 21 range -1.0 1.0
+   bins 5145  a: min 1.0 max 1.0  b: |max| 0.0099
+   linear dxybs size 5145 max |coef| 1.1618550921967439
+   linear pt size 5145 max |coef| 0.00023014477325901885
+   linear relPtErr size 5145 max |coef| 0.2736495386271496
+   linear dxyErr size 5145 max |coef| 2.780123686991466
+table 2: keys ['a', 'b', 'features', 'linear']
+   feature {'name': 'eta'} bins 44 range -2.4 2.4
+   feature {'name': 'pt'} bins 3 range 0.0 10000.0
+   feature {'name': 'relPtErr'} bins 10 range 0.0 1.0
+   feature {'name': 'dxybs'} bins 5 range -1.0 1.0
+   bins 6600  a: min 1.0 max 1.0  b: |max| 0.0099
+   linear dxybs size 6600 max |coef| 1.1153950803950865
+   linear pt size 6600 max |coef| 0.0002828326466861558
+   linear relPtErr size 6600 max |coef| 0.22028550565208546
+   linear eta size 6600 max |coef| 0.00640484775935844
+table 3: keys ['a', 'b', 'features', 'linear']
+   feature {'name': 'eta'} bins 8 range -2.4 2.4
+   feature {'name': 'pt'} bins 12 range 0.0 10000.0
+   feature {'name': 'relPtErr'} bins 9 range 0.0 1.0
+   feature {'name': 'dxybs'} bins 9 range -1.0 1.0
+   bins 7776  a: min 1.0001714257029455 max 1.0001714257029455  b: |max| 0.0099
+   linear dxybs size 7776 max |coef| 1.905933502535582
+   linear pt size 7776 max |coef| 0.000191451157549168
+   linear relPtErr size 7776 max |coef| 0.7215253722360084
+   linear eta size 7776 max |coef| 0.01156192393022232
+same edges as Rochester True
+a / a_Rochester - 1: min, max 0.0 0.0
+train_info keys ['seed', 'train_runs', 'a0', 'peaks', 'max_dk_over_k', 'min_k_ratio_corners', 'oddness', 'bins', 'peak_rss_gb', 'representation_rms', 'representation_loss_2lnL_per_1e6_pairs', 'wall_s', 'nodes', 'eta_factor', 'b_eta', 'ln_widening', 'ln_background', 'effective_parameters']
+b(eta) from train_info: max |b| 3.149688712328865e-05 values [-3.15 -1.81 -1.14 -0.77 -0.02  0.65 -0.02  0.72  0.23 -0.11 -0.29 -0.34
+ -1.77 -2.34]
+total bins 19745
+c6_thr2 against c6_V: largest change of the corrected pT, all 46 runs 1.28e-05, validation runs 6.22e-06, rms 3.2e-08; largest change of a constant 2.58e-06/GeV
+c6_thr8 against c6_V: largest change of the corrected pT, all 46 runs 1.28e-05, validation runs 6.22e-06, rms 3.2e-08; largest change of a constant 2.58e-06/GeV

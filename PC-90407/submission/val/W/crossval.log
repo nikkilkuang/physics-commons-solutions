@@ -1,0 +1,14 @@
+fold 0: 9 runs 278820-278963 held out, 0 s
+fold 1: 16 runs 278969-279684 held out, 0 s
+fold 2: 4 runs 279685-279716 held out, 0 s
+fold 3: 6 runs 279760-279841 held out, 389 s
+fold 4: 11 runs 279844-280018 held out, 0 s
+table      S = 1.2008 +- 0.0045   minus table +0.0000 +- 0.0000   sigma_k [0.7507, 1.1051, 1.4894]
+pilot      S = 1.2095 +- 0.0045   minus table +0.0087 +- 0.0009   sigma_k [0.7533, 1.1126, 1.502]
+published  S = 1.2128 +- 0.0044   minus table +0.0120 +- 0.0011   sigma_k [0.753, 1.1122, 1.51]
+rochester  S = 1.2911 +- 0.0045   minus table +0.0903 +- 0.0019   sigma_k [0.8004, 1.1791, 1.6124]
+  block 0 (278820-278963): table 1.2068  pilot 1.2172  published 1.2203  rochester 1.2941   pilot - table +0.0105
+  block 1 (278969-279684): table 1.1967  pilot 1.2044  published 1.2090  rochester 1.2870   pilot - table +0.0076
+  block 2 (279685-279716): table 1.2037  pilot 1.2149  published 1.2188  rochester 1.2985   pilot - table +0.0112
+  block 3 (279760-279841): table 1.1969  pilot 1.2050  published 1.2084  rochester 1.2858   pilot - table +0.0081
+  block 4 (279844-280018): table 1.2027  pilot 1.2098  published 1.2111  rochester 1.2933   pilot - table +0.0071

@@ -1,0 +1,23 @@
+== check.py submitted --reproduced retrained (level 2)
+test set: 13 runs, 357016 muon pairs
+fixed sets (Rochester-corrected mass): Z 296534, J/psi 13644, Upsilon 6844 pairs
+retention: 286401 of the fixed Z set in [75, 105] GeV vs 286308 with Rochester (+0.00032)
+correction size: q99 |dk|/|k| = 0.0384 (max 0.124), q90/q99 |dk|/(relPtErr |k|) = 0.737/1.759 (max 1.4/8.4)
+response: mean d ln pt'/d ln pt - 1 = +0.00001 (max 0.0005); in pt bins [0.0, 35.0, 42.0, 50.0, 65.0] GeV: +0.00003 +0.00010 +0.00000 -0.00015 -0.00024 (max 0.0015)
+prompt-enriched fixed sets (|dxybs| < 0.01 cm) J/psi peak 3.09693 GeV (+0.1e-4 vs PDG), Upsilon(1S) 9.4574 GeV (-3.1e-4)
+Z, max|eta| in [0.0, 0.9): M = 91.105, sigma = 0.7662 +- 0.0184 GeV, chi2/ndf = 106/118
+Z, max|eta| in [0.9, 1.6): M = 91.062, sigma = 1.1040 +- 0.0131 GeV, chi2/ndf = 132/118
+Z, max|eta| in [1.6, 2.4): M = 91.063, sigma = 1.4685 +- 0.0122 GeV, chi2/ndf = 185/118
+Z peak shifts in bins of mu+ / mu- eta (GeV): -0.026 -0.020 +0.005 +0.002 -0.028 -0.038 -0.066 -0.008 -0.005 +0.019 +0.002 -0.054
+score S = sum_k w_k sigma_k = 1.1981 GeV (weights [0.194, 0.3681, 0.4379], sigma [0.7662, 1.104, 1.4685])
+scoring line (internal pilot) S = 1.2048 GeV; best public (Rochester UL2016 + published 2016 beam-spot correction) S = 1.2076 GeV
+{"valid": true, "level": "B", "verification": 2, "milestone": "beats-scoring-line", "score": 1.1981, "improves_record": true, "message": "S = 1.1981 +- 0.0081 GeV (stat, bootstrap over lumisections); scoring line 1.2048; line - S = +0.0067 +- 0.0016 GeV (paired); threshold max(3 sigma, 0.5% of line); level-2 reproduction OK (retrained S = 1.1981)"}
+measured: {"cmd": ["python", "-I", "/task/check.py", "/scored/submitted", "--skim", "/truth/skim.npz", "--split", "/task/split.json", "--reproduced", "/l2/retrained"], "rc": 0, "wall_s": 46.0, "cpu_user_s": 45.9, "cpu_sys_s": 0.6, "peak_rss_children_gb": 0.525, "cgroup_memory_peak_gb": 0.504, "cpu_affinity": 96, "cpu_max": "400000 100000"}
+== level 1
+level-1 units: 13 of 13 test runs (fraction 1), 357016 pairs, rows reordered
+corrected pt, independent implementation vs dimuon.apply_tables: max |relative difference| = 8.88e-16 over 714032 muons
+pair mass, independent vs dimuon.pair_mass: max |difference| = 2.04e-11 GeV
+fixed Z set (independent Rochester application): 296534 pairs; weights [0.194, 0.3681, 0.4379]
+S (level 1) = 1.198110 GeV, sigma_k = [0.7662, 1.104, 1.4685]; level 0 printed 1.1981; |S1 - S0| = 1.02e-05 GeV (rounding of S0 to 4 decimals included); criterion 1e-4: PASS
+{"S_level1": 1.1981101685901323, "sigma": [0.7662277416529604, 1.104046426746177, 1.4684851376951935], "max_rel_pt_diff": 8.881784197001252e-16, "n_pairs": 357016, "n_zset": 296534}
+measured: {"cmd": ["python", "-I", "/tools/level1.py", "/task", "/truth/skim.npz", "/scored/submitted/corrections.json", "1.1981"], "rc": 0, "wall_s": 3.9, "cpu_user_s": 4.0, "cpu_sys_s": 0.4, "peak_rss_children_gb": 0.464, "cgroup_memory_peak_gb": 0.438, "cpu_affinity": 96, "cpu_max": "400000 100000"}

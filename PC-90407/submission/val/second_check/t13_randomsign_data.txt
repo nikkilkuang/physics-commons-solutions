@@ -1,0 +1,16 @@
+925764 pairs; placebo training of run.sh (coin seed 99, complete training): projection +0.0355, mean square 0.0177
+seed 0 (true signs): projection +1.0000  mean square 1.0001  effective parameters 156
+seed 1: projection -0.0182  mean square 0.0112  effective parameters 144
+seed 2: projection -0.0217  mean square 0.0201  effective parameters 144
+seed 3: projection +0.0097  mean square 0.0066  effective parameters 142
+seed 4: projection +0.0233  mean square 0.0156  effective parameters 143
+seed 5: projection +0.0553  mean square 0.0310  effective parameters 143
+seed 6: projection +0.0385  mean square 0.0194  effective parameters 143
+seed 7: projection -0.0348  mean square 0.0212  effective parameters 143
+seed 8: projection +0.0388  mean square 0.0203  effective parameters 143
+seed 9: projection -0.0285  mean square 0.0257  effective parameters 143
+seed 10: projection +0.0209  mean square 0.0172  effective parameters 143
+seed 11: projection -0.0399  mean square 0.0231  effective parameters 143
+seed 12: projection +0.0118  mean square 0.0119  effective parameters 143
+seed 13: projection +0.0385  mean square 0.0250  effective parameters 144
+random signs: mean projection +0.0072 +- 0.0089, spread 0.0322; mean square 0.0191; 256 s

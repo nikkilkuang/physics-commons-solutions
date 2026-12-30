@@ -1,0 +1,18 @@
+all pairs 941245: +0.00883 +- 0.00083
+  larger |dxybs| / expected width       0 - 1         0.410 of the pairs   +0.00148 +- 0.00024
+  larger |dxybs| / expected width       1 - 2         0.424 of the pairs   +0.00414 +- 0.00048
+  larger |dxybs| / expected width       2 - 3         0.118 of the pairs   +0.00346 +- 0.00041
+  larger |dxybs| / expected width       3 - 4         0.025 of the pairs   +0.00051 +- 0.00026
+  larger |dxybs| / expected width       4 - 6         0.010 of the pairs   -0.00029 +- 0.00021
+  larger |dxybs| / expected width       6 - 1e+09     0.013 of the pairs   -0.00047 +- 0.00035
+  larger relPtErr                       0 - 0.012     0.134 of the pairs   +0.00008 +- 0.00011
+  larger relPtErr                   0.012 - 0.015     0.105 of the pairs   +0.00073 +- 0.00017
+  larger relPtErr                   0.015 - 0.02      0.367 of the pairs   +0.00183 +- 0.00037
+  larger relPtErr                    0.02 - 0.025     0.166 of the pairs   +0.00156 +- 0.00031
+  larger relPtErr                   0.025 - 0.03      0.103 of the pairs   +0.00140 +- 0.00029
+  larger relPtErr                    0.03 - 0.04      0.082 of the pairs   +0.00109 +- 0.00034
+  larger relPtErr                    0.04 - 1         0.043 of the pairs   +0.00215 +- 0.00047
+  larger |eta|                          0 - 0.9       0.197 of the pairs   +0.00063 +- 0.00020
+  larger |eta|                        0.9 - 1.6       0.372 of the pairs   +0.00286 +- 0.00047
+  larger |eta|                        1.6 - 2         0.221 of the pairs   +0.00134 +- 0.00032
+  larger |eta|                          2 - 2.4       0.210 of the pairs   +0.00400 +- 0.00057

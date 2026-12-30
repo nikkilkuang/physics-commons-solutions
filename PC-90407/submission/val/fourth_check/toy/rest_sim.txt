@@ -1,0 +1,27 @@
+  seed 7001 a -1.08 b -0.61 c -0.19 d: |eta| -0.29 (c)-(d), |eta| +0.10
+  seed 8001 a -0.71 b -0.25 c +0.16 d: |eta| -0.14 (c)-(d), |eta| +0.30
+  seed 8002 a -1.00 b -0.50 c +0.00 d: |eta| -0.16 (c)-(d), |eta| +0.17
+  seed 8003 a -0.89 b -0.42 c +0.01 d: |eta| -0.37 (c)-(d), |eta| +0.38
+  seed 8004 a -0.48 b -0.01 c +0.44 d: |eta| -0.08 (c)-(d), |eta| +0.52
+  seed 8005 a -0.78 b -0.30 c +0.09 d: |eta| -0.32 (c)-(d), |eta| +0.42
+  seed 8006 a -0.23 b +0.27 c +0.70 d: |eta| +0.21 (c)-(d), |eta| +0.49
+  seed 8007 a -0.25 b +0.25 c +0.76 d: |eta| +0.29 (c)-(d), |eta| +0.47
+simulation (third check's toy_make.py), 8 samples, 81-101 GeV: mean +- error of the mean (scatter of one sample)
+  a                                -0.68 +- 0.11 (0.33)
+  b                                -0.20 +- 0.12 (0.33)
+  c                                +0.25 +- 0.12 (0.35)
+  d: |eta|                         -0.11 +- 0.09 (0.24)
+  d: signed eta                    -0.12 +- 0.09 (0.25)
+  d: |eta|, dxyErr                 -0.13 +- 0.09 (0.25)
+  d: signed eta, dxyErr            -0.14 +- 0.09 (0.25)
+  d: |eta|, layers                 -0.13 +- 0.09 (0.25)
+  (c)-(d), |eta|                   +0.36 +- 0.05 (0.15)
+  (b)-(d), |eta|                   -0.09 +- 0.06 (0.16)
+  (c)-(d), signed eta              +0.36 +- 0.05 (0.15)
+  (b)-(d), signed eta              -0.08 +- 0.06 (0.16)
+  (c)-(d), |eta|, dxyErr           +0.38 +- 0.05 (0.15)
+  (b)-(d), |eta|, dxyErr           -0.07 +- 0.05 (0.15)
+  (c)-(d), signed eta, dxyErr      +0.39 +- 0.05 (0.14)
+  (b)-(d), signed eta, dxyErr      -0.06 +- 0.05 (0.14)
+  (c)-(d), |eta|, layers           +0.37 +- 0.05 (0.15)
+  (b)-(d), |eta|, layers           -0.07 +- 0.05 (0.15)

@@ -1,0 +1,13 @@
+PROXY evaluation set (/workspace/proxy/evalruns_T.json): 6 runs, 263688 muon pairs
+fixed sets (Rochester-corrected mass): Z 218668, J/psi 10254, Upsilon 5208 pairs
+retention: 211114 of the fixed Z set in [75, 105] GeV vs 211114 with Rochester (+0.00000)
+correction size: q99 |dk|/|k| = 0.0063 (max 0.124), q90/q99 |dk|/(relPtErr |k|) = 0.175/0.226 (max 1.4/8.4)
+response: mean d ln pt'/d ln pt - 1 = +0.00000 (max 0.0005); in pt bins [0.0, 35.0, 42.0, 50.0, 65.0] GeV: +0.00000 +0.00001 +0.00000 -0.00000 +0.00001 (max 0.0015)
+prompt-enriched fixed sets (|dxybs| < 0.01 cm) J/psi peak 3.09785 GeV (+3.1e-4 vs PDG), Upsilon(1S) 9.4633 GeV (+3.1e-4)
+Z, max|eta| in [0.0, 0.9): M = 91.106, sigma = 0.8231 +- 0.0214 GeV, chi2/ndf = 125/118
+Z, max|eta| in [0.9, 1.6): M = 91.075, sigma = 1.1596 +- 0.0152 GeV, chi2/ndf = 151/118
+Z, max|eta| in [1.6, 2.4): M = 91.047, sigma = 1.6052 +- 0.0147 GeV, chi2/ndf = 179/118
+Z peak shifts in bins of mu+ / mu- eta (GeV): -0.041 -0.022 +0.011 +0.005 +0.030 -0.048 -0.084 +0.029 -0.009 +0.042 -0.019 +0.025
+score S = sum_k w_k sigma_k = 1.2858 GeV (weights [0.1965, 0.3719, 0.4317], sigma [0.8231, 1.1596, 1.6052])
+scoring line (internal pilot) S = 1.2054 GeV; best public (Rochester UL2016 + published 2016 beam-spot correction) S = 1.2084 GeV
+{"valid": true, "level": "B", "verification": 0, "milestone": null, "score": 1.2858, "improves_record": false, "message": "S = 1.2858 +- 0.0095 GeV (stat, bootstrap over lumisections); scoring line 1.2054; line - S = -0.0804 +- 0.0038 GeV (paired); threshold max(3 sigma, 0.5% of line)"}

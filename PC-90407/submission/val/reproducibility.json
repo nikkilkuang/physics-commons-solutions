@@ -1,0 +1,214 @@
+{
+ "retrainings_of_the_validation_table": [
+  {
+   "dir": "runs/c6_V",
+   "code_commit": "before the commit",
+   "seed": 1,
+   "threads": 4,
+   "wall_s": 438.5,
+   "peak_rss_gb": 2.827492,
+   "sha256": "cbc35da834bb1d48e99ad4dadb40f5386bde8a668a8d146fe498d0fd66e0288a",
+   "S_on_V": 1.20269757440694,
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/c6_commit2_rep1",
+   "code_commit": "54a9b50bb96d94eb192c2d6b1739c139ed06ac2f",
+   "seed": 1,
+   "threads": 4,
+   "wall_s": 341.3,
+   "peak_rss_gb": 2.817064,
+   "sha256": "cbc35da834bb1d48e99ad4dadb40f5386bde8a668a8d146fe498d0fd66e0288a",
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/c6_commit2_rep2",
+   "code_commit": "54a9b50bb96d94eb192c2d6b1739c139ed06ac2f",
+   "seed": 2,
+   "threads": 4,
+   "wall_s": 296.4,
+   "peak_rss_gb": 2.804404,
+   "sha256": "cbc35da834bb1d48e99ad4dadb40f5386bde8a668a8d146fe498d0fd66e0288a",
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/c6_commit2_rep3",
+   "code_commit": "54a9b50bb96d94eb192c2d6b1739c139ed06ac2f",
+   "seed": 3,
+   "threads": 4,
+   "wall_s": 322.7,
+   "peak_rss_gb": 2.812092,
+   "sha256": "cbc35da834bb1d48e99ad4dadb40f5386bde8a668a8d146fe498d0fd66e0288a",
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/c6_rep1",
+   "code_commit": "644305a6091ab35c266734239e5dbd9784dbe2db",
+   "seed": 1,
+   "threads": 4,
+   "wall_s": 389.2,
+   "peak_rss_gb": 2.81698,
+   "sha256": "cbc35da834bb1d48e99ad4dadb40f5386bde8a668a8d146fe498d0fd66e0288a",
+   "S_on_V": 1.20269757440694,
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/c6_rep2",
+   "code_commit": "644305a6091ab35c266734239e5dbd9784dbe2db",
+   "seed": 2,
+   "threads": 4,
+   "wall_s": 411.5,
+   "peak_rss_gb": 2.81096,
+   "sha256": "cbc35da834bb1d48e99ad4dadb40f5386bde8a668a8d146fe498d0fd66e0288a",
+   "S_on_V": 1.20269757440694,
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/c6_rep3",
+   "code_commit": "644305a6091ab35c266734239e5dbd9784dbe2db",
+   "seed": 3,
+   "threads": 4,
+   "wall_s": 419.8,
+   "peak_rss_gb": 2.829364,
+   "sha256": "cbc35da834bb1d48e99ad4dadb40f5386bde8a668a8d146fe498d0fd66e0288a",
+   "S_on_V": 1.20269757440694,
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/c6_thr2",
+   "code_commit": "644305a6091ab35c266734239e5dbd9784dbe2db",
+   "seed": 1,
+   "threads": 2,
+   "wall_s": 356.2,
+   "peak_rss_gb": 2.821672,
+   "sha256": "3158457651df61685eea3b1a30bd8cfc57d668e3257f15ca3ff1bad73925eea3",
+   "S_on_V": 1.20269757440694,
+   "largest_relative_change_of_corrected_pt": 1.447332105497523e-05
+  },
+  {
+   "dir": "runs/c6_thr8",
+   "code_commit": "644305a6091ab35c266734239e5dbd9784dbe2db",
+   "seed": 1,
+   "threads": 8,
+   "wall_s": 346.7,
+   "peak_rss_gb": 2.80444,
+   "sha256": "d3d067c0e800063783247d01426b5b274f9ff5bb2115746e97e12eb4981e3008",
+   "S_on_V": 1.20269757440694,
+   "largest_relative_change_of_corrected_pt": 1.4473321052199672e-05
+  }
+ ],
+ "retrainings_of_the_final_table": [
+  {
+   "dir": "runs/final_c6_doc_seed1",
+   "code_commit": "54a9b50bb96d94eb192c2d6b1739c139ed06ac2f",
+   "seed": 1,
+   "threads": 4,
+   "wall_s": 375.7,
+   "peak_rss_gb": 2.895248,
+   "sha256": "20d946b20d53a06e313a69cde0a4f4732948a65b6feadc67141a58f677734ee0",
+   "S_on_V": 1.2031283497002507,
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/final_c6_doc_seed2",
+   "code_commit": "54a9b50bb96d94eb192c2d6b1739c139ed06ac2f",
+   "seed": 2,
+   "threads": 4,
+   "wall_s": 316.7,
+   "peak_rss_gb": 2.897052,
+   "sha256": "20d946b20d53a06e313a69cde0a4f4732948a65b6feadc67141a58f677734ee0",
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/final_c6_doc_seed3",
+   "code_commit": "54a9b50bb96d94eb192c2d6b1739c139ed06ac2f",
+   "seed": 3,
+   "threads": 4,
+   "wall_s": 367.9,
+   "peak_rss_gb": 2.877544,
+   "sha256": "20d946b20d53a06e313a69cde0a4f4732948a65b6feadc67141a58f677734ee0",
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/final_c6_seed1",
+   "code_commit": "644305a6091ab35c266734239e5dbd9784dbe2db",
+   "seed": 1,
+   "threads": 4,
+   "wall_s": 433.2,
+   "peak_rss_gb": 2.88746,
+   "sha256": "20d946b20d53a06e313a69cde0a4f4732948a65b6feadc67141a58f677734ee0",
+   "S_on_V": 1.2031283497002507,
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/final_c6_seed2",
+   "code_commit": "644305a6091ab35c266734239e5dbd9784dbe2db",
+   "seed": 2,
+   "threads": 4,
+   "wall_s": 450.0,
+   "peak_rss_gb": 2.894592,
+   "sha256": "20d946b20d53a06e313a69cde0a4f4732948a65b6feadc67141a58f677734ee0",
+   "largest_relative_change_of_corrected_pt": 0.0
+  },
+  {
+   "dir": "runs/final_c6_seed3",
+   "code_commit": "644305a6091ab35c266734239e5dbd9784dbe2db",
+   "seed": 3,
+   "threads": 4,
+   "wall_s": 471.2,
+   "peak_rss_gb": 2.897384,
+   "sha256": "20d946b20d53a06e313a69cde0a4f4732948a65b6feadc67141a58f677734ee0",
+   "largest_relative_change_of_corrected_pt": 0.0
+  }
+ ],
+ "search_for_the_bin_edges": {
+  "stored": {
+   "file": "code/layout.json",
+   "sha256": "ee921bcbc4eed26f3ec7995910a887f332bfad07b8faca196d2d78ecd004952f",
+   "TRAIN_THREADS": 5,
+   "seed": 1404,
+   "loss": 154.4558700587837
+  },
+  "repeated": [
+   {
+    "what": "the command of manifest.json as written (9 seeds, 9 processes)",
+    "code_commit": "54a9b50bb96d94eb192c2d6b1739c139ed06ac2f",
+    "TRAIN_THREADS": 4,
+    "sha256": "c10ab8fc573abaf46f5ef3e25a2a4c9833e7d2b5c82f17ce878ebd5e3a9e91b8",
+    "file_identical": false,
+    "largest_difference_of_an_edge": 0.0,
+    "seed": 1404,
+    "loss": 154.45587005821818,
+    "loss_of_every_seed": {
+     "1404": 154.5,
+     "1401": 157.4,
+     "1409": 157.5,
+     "1406": 158.5,
+     "1408": 159.3,
+     "1402": 160.6,
+     "1403": 160.8,
+     "1405": 162.6,
+     "1407": 166.0
+    },
+    "wall_s": 2425.3,
+    "peak_memory_gb_all_processes": 7.78
+   },
+   {
+    "what": "the best seed alone, with the number of threads of the first run",
+    "code_commit": "54a9b50bb96d94eb192c2d6b1739c139ed06ac2f",
+    "TRAIN_THREADS": 5,
+    "sha256": "ee921bcbc4eed26f3ec7995910a887f332bfad07b8faca196d2d78ecd004952f",
+    "file_identical": true,
+    "largest_difference_of_an_edge": 0.0,
+    "seed": 1404,
+    "loss": 154.4558700587837,
+    "loss_of_every_seed": {
+     "1404": 154.5
+    },
+    "wall_s": 2276.8,
+    "peak_memory_gb_all_processes": 2.01
+   }
+  ]
+ },
+ "note": "largest_relative_change_of_corrected_pt: against the first table of the same list, all 2,270,110 muons of the skim. Commits 644305a and 54a9b50 differ only in documentation."
+}

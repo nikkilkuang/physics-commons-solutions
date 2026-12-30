@@ -1,0 +1,163 @@
+--- /task/check.py	2026-12-29 02:05:25.000000000 +0000
++++ /workspace/proxy/proxy_check.py	2026-12-29 13:28:14.000000000 +0000
+@@ -1,4 +1,16 @@
+-"""Scorer for the task cms-dimuon-resolution.
++"""VALIDATION PROXY of the scorer of cms-dimuon-resolution (v1.2.1). NOT the official checker.
++
++A copy of /task/check.py (commit 5e38497c8a28576f394c44dcdbb4ba37875c02a6) with these changes only:
++  1. the scored pairs are those of the runs given by --eval-runs (default: split.json["validation"]) instead of the
++     test runs, and the digest test compares with the digest of the train+validation skim;
++  2. the training manifest is refused if it lists a test run, and train_runs may not contain a scored run
++     (unless --allow-in-sample is given; used for diagnostics only);
++  3. --line replaces the scoring line by another table (the pilot refitted without the scored runs);
++  4. the task package is read from the directory in CMS_TASK_DIR (default /task) and a JSON record with every guard value is written with
++     --json-out. Fits, fixed sets, guards, tolerances, bootstrap and scoring line are the task's own code.
++The original documentation follows.
++
++Scorer for the task cms-dimuon-resolution.
+ 
+ Usage:
+     python -I check.py <submission_dir> [--skim work/skim.npz] [--split split.json] [--n-boot 100] [--no-boot]
+@@ -23,11 +35,11 @@
+ 
+ import numpy as np
+ 
+-HERE = os.path.dirname(os.path.abspath(__file__))
++HERE = os.environ.get("CMS_TASK_DIR", "/task")          # PROXY: the pinned, read-only task package
+ sys.path.insert(0, HERE)
+ import dimuon as D  # noqa: E402
+ 
+-SKIM_DIGEST = "591913983a1ed383ff539d5635bd6dbdba77d4c7fda327d6d304fa3b9e77f8e3"
++SKIM_DIGEST = "396f8b22ae263f89cea68a118d6a507d3a70fef7f3d7ba285342fa961d47cc47"   # PROXY: train+validation skim
+ CATEGORIES = [(0.0, 0.9), (0.9, 1.6), (1.6, 2.4)]          # max |eta| of the two muons
+ CAT_WEIGHTS = None                                           # fixed below from the test set
+ ETA_DIFF_EDGES = [-2.4, -1.6, -0.8, 0.0, 0.8, 1.6, 2.4]
+@@ -77,7 +89,15 @@
+ REPRO_TOL_ABS = 0.002    # GeV
+ 
+ 
++REC = {}                 # PROXY: every number of the run, for trials.jsonl
++JSON_OUT = None
++
++
+ def verdict(valid, score=None, milestone=None, improves=False, message=""):
++    REC.update(valid=bool(valid), score=score, message=message)
++    if JSON_OUT:
++        with open(JSON_OUT, "w") as fo:
++            json.dump(REC, fo)
+     print(json.dumps({"valid": bool(valid), "level": GRADE if valid else None, "verification": VERIFICATION,
+                       "milestone": milestone, "score": score, "improves_record": bool(improves),
+                       "message": message}))
+@@ -101,13 +121,22 @@
+ def main():
+     ap = argparse.ArgumentParser()
+     ap.add_argument("submission")
+-    ap.add_argument("--skim", default=os.path.join(HERE, "work", "skim.npz"))
++    ap.add_argument("--skim", default="/data/public/skim_trainval.npz")
+     ap.add_argument("--split", default=os.path.join(HERE, "split.json"))
+     ap.add_argument("--n-boot", type=int, default=100)
+     ap.add_argument("--no-boot", action="store_true", help="skip the bootstrap (no improvement claim possible)")
+     ap.add_argument("--reproduced", default=None,
+                     help="directory with the corrections.json produced by the evaluator's level-2 retraining")
++    ap.add_argument("--eval-runs", default="validation",
++                    help="PROXY: 'validation' or a JSON file with a list of runs (never test runs)")
++    ap.add_argument("--allow-in-sample", action="store_true", help="PROXY: diagnostics only")
++    ap.add_argument("--line", default=None,
++                    help="PROXY: corrections.json used as the scoring line instead of reference/pilot_table.json "
++                         "(needed when the scored runs are among the runs the shipped pilot was fitted on)")
++    ap.add_argument("--json-out", default=None)
+     args = ap.parse_args()
++    global JSON_OUT
++    JSON_OUT = args.json_out
+ 
+     # ---- task data
+     try:
+@@ -118,8 +147,12 @@
+     if D.skim_digest(d) != SKIM_DIGEST:
+         verdict(False, message="skim content does not match the pinned digest; rebuild with skim.py from the files in data_manifest.json")
+     test_runs = set(split["test"]["runs"])
+-    dt = D.subset(d, np.isin(d["run"], sorted(test_runs)))
+-    print(f"test set: {len(test_runs)} runs, {len(dt['run'])} muon pairs")
++    eval_runs = set(split["validation"]["runs"]) if args.eval_runs == "validation" else set(D.load_json(args.eval_runs))
++    if eval_runs & test_runs:
++        verdict(False, message="PROXY: the scored runs may not contain test runs")
++    dt = D.subset(d, np.isin(d["run"], sorted(eval_runs)))
++    REC.update(proxy=args.eval_runs, n_eval_runs=len(eval_runs), n_pairs=int(len(dt["run"])))
++    print(f"PROXY evaluation set ({args.eval_runs}): {len(eval_runs)} runs, {len(dt['run'])} muon pairs")
+ 
+     # ---- submission files
+     sub = args.submission
+@@ -145,6 +178,10 @@
+     leak = sorted(used & test_runs)
+     if leak:
+         verdict(False, message=f"training manifest lists test runs {leak[:5]}{'...' if len(leak) > 5 else ''}")
++    insample = sorted(set(int(r) for r in man["train_runs"]) & eval_runs)
++    REC["in_sample_runs"] = len(insample)
++    if insample and not args.allow_in_sample:
++        verdict(False, message=f"PROXY: train_runs contains scored runs {insample[:5]}")
+ 
+     # ---- apply
+     try:
+@@ -176,6 +213,8 @@
+     inwin = lambda x: int(((x[zset] > D.Z_HIST[0]) & (x[zset] < D.Z_HIST[1])).sum())  # noqa: E731
+     n_sub, n_ref = inwin(m), inwin(m_set)
+     ret = n_sub / n_ref - 1
++    REC.update(n_zset=int(zset.sum()), n_jpsi=int(jset.sum()), n_ups=int(uset.sum()), retention=ret,
++               sigma_k=sig, weights=weights.tolist(), chi2=[f.chi2 for f in zf], ndf=[f.ndf for f in zf])
+     print(f"retention: {n_sub} of the fixed Z set in [75, 105] GeV vs {n_ref} with Rochester ({ret:+.5f})")
+     if ret < -TOL_RETENTION:
+         problems.append(f"Z candidates in the fit window dropped by {-ret:.5f} relative to the reference (tolerance {TOL_RETENTION})")
+@@ -187,6 +226,7 @@
+     rr, zz = np.concatenate([r1, r2]), np.concatenate([z1, z2])
+     rq99, zq90, zq99 = float(np.quantile(rr, 0.99)), float(np.quantile(zz, 0.90)), float(np.quantile(zz, 0.99))
+     print(f"correction size: q99 |dk|/|k| = {rq99:.4f} (max {MAX_R_Q99}), q90/q99 |dk|/(relPtErr |k|) = {zq90:.3f}/{zq99:.3f} (max {MAX_Z_Q90}/{MAX_Z_Q99})")
++    REC.update(r_q99=rq99, z_q90=zq90, z_q99=zq99)
+     if rq99 > MAX_R_Q99 or zq90 > MAX_Z_Q90 or zq99 > MAX_Z_Q99:
+         problems.append(f"per-muon corrections too large: q99 |dk|/|k| = {rq99:.4f} (max {MAX_R_Q99}), "
+                         f"q90/q99 in relPtErr units = {zq90:.2f}/{zq99:.2f} (max {MAX_Z_Q90}/{MAX_Z_Q99})")
+@@ -200,6 +240,7 @@
+         dev_bins.append(float(np.mean(sl[sel]) - 1) if sel.any() else 0.0)
+     print(f"response: mean d ln pt'/d ln pt - 1 = {dev_all:+.5f} (max {MAX_RESPONSE_DEV}); in pt bins "
+           f"{RESPONSE_PT_EDGES[:-1]} GeV: " + " ".join(f"{x:+.5f}" for x in dev_bins) + f" (max {MAX_RESPONSE_DEV_BIN})")
++    REC.update(response_all=dev_all, response_bins=dev_bins)
+     if abs(dev_all) > MAX_RESPONSE_DEV or max(abs(x) for x in dev_bins) > MAX_RESPONSE_DEV_BIN:
+         worst = int(np.argmax(np.abs(dev_bins)))
+         problems.append(f"correction does not keep unit momentum response: mean d ln pt'/d ln pt - 1 = {dev_all:+.4f} "
+@@ -208,6 +249,7 @@
+     rj = fj.values["M"] / D.M_JPSI_PDG - 1
+     ru = fu.values["M"] / D.M_UPS1_PDG - 1
+     print(f"prompt-enriched fixed sets (|dxybs| < {PROMPT_DXYBS} cm) J/psi peak {fj.values['M']:.5f} GeV ({rj * 1e4:+.1f}e-4 vs PDG), Upsilon(1S) {fu.values['M']:.4f} GeV ({ru * 1e4:+.1f}e-4)")
++    REC.update(jpsi=rj, ups=ru, zcat=[f.values["M"] - D.M_Z_TARGET for f in zf])
+     if abs(rj) > TOL_JPSI:
+         problems.append(f"J/psi peak off by {rj * 1e4:+.1f}e-4 (tolerance {TOL_JPSI * 1e4:.0f}e-4)")
+     if abs(ru) > TOL_UPS:
+@@ -231,17 +273,20 @@
+                 problems.append(f"Z peak for {lab} eta in [{ETA_DIFF_EDGES[i]},{ETA_DIFF_EDGES[i + 1]}) off by {dm:+.3f} GeV (tolerance {TOL_ZDIFF})")
+     print("Z peak shifts in bins of mu+ / mu- eta (GeV):", " ".join(f"{x:+.3f}" for x in diffs))
+     print(f"score S = sum_k w_k sigma_k = {S:.4f} GeV (weights {np.round(weights, 4).tolist()}, sigma {np.round(sig, 4).tolist()})")
++    REC.update(S=S, zdiff=diffs, problems=problems)
+     if problems:
+         verdict(False, score=None, message="guard failed: " + "; ".join(problems))
+ 
+     # ---- scoring line, public best and bootstrap
+-    line_doc = D.load_json(SCORING_LINE_DOC)
++    line_doc = D.load_json(args.line or SCORING_LINE_DOC)
++    REC.update(line=args.line or "shipped pilot_table.json")
+     m_line, _, _ = D.corrected_mass(dt, line_doc)
+     S_line, _, _ = score_of(m_line, cats, weights)
+     pub_doc = D.load_json(PUBLIC_BEST_DOC)
+     m_pub, _, _ = D.corrected_mass(dt, pub_doc)
+     S_pub, _, _ = score_of(m_pub, cats, weights)
+     print(f"scoring line (internal pilot) S = {S_line:.4f} GeV; best public (Rochester UL2016 + published 2016 beam-spot correction) S = {S_pub:.4f} GeV")
++    REC.update(S_line=S_line, S_pub=S_pub, line_minus_S=S_line - S, pub_minus_S=S_pub - S)
+     if args.no_boot:
+         verdict(True, score=round(S, 4), milestone=None, improves=False,
+                 message=f"S = {S:.4f} GeV (no bootstrap run, no improvement claim); line {S_line:.4f}")
+@@ -264,6 +309,7 @@
+     err = float(np.std(bs, ddof=1))
+     derr = float(np.std(bd, ddof=1))
+     delta = S_line - S
++    REC.update(S_err=err, line_minus_S_err=derr, n_boot=args.n_boot)
+     passes = delta > THRESH_K * derr and delta >= THRESH_REL * S_line
+     beats_pub = (S_pub - S) >= THRESH_REL * S_pub
+     msg = (f"S = {S:.4f} +- {err:.4f} GeV (stat, bootstrap over lumisections); scoring line {S_line:.4f}; "

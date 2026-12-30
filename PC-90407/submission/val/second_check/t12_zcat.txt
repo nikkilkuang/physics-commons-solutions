@@ -1,0 +1,6 @@
+block 0: this work +0.007 -0.007 -0.018   pilot +0.012 -0.002 -0.016   difference -0.0049 -0.0053 -0.0015
+block 1: this work +0.010 -0.008 -0.019   pilot +0.028 +0.006 -0.007   difference -0.0179 -0.0143 -0.0116
+block 2: this work +0.010 -0.009 -0.049   pilot +0.019 -0.003 -0.039   difference -0.0093 -0.0061 -0.0106
+block 3: this work +0.021 -0.001 -0.021   pilot +0.018 -0.008 -0.029   difference +0.0033 +0.0072 +0.0076
+block 4: this work -0.003 -0.013 -0.031   pilot -0.006 -0.018 -0.036   difference +0.0031 +0.0045 +0.0056
+difference, mean of the blocks -0.0051 -0.0028 -0.0021   spread between blocks 0.0089 0.0087 0.0089

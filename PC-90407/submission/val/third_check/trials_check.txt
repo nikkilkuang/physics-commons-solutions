@@ -1,0 +1,3 @@
+records 820  types [('exploration_cv', 275), ('audit', 103), ('probe', 82), ('proxy held-out blocks of the 35 train runs, no tables', 78), ('proxy none (no S, no pair likelihood)', 74), ('ablation', 36), ('proxy none (inputs only)', 33), ('simulation', 26), ('placebo', 21), ('proxy V', 20), ('retraining', 20), ('likelihood comparison', 17), ('proxy T', 9), ('proxy out-of-fold, train runs', 9), ('test', 8), ('proxy W', 5), ('exact function', 3), ('proxy V, IN SAMPLE (guards only)', 1)]
+S values looked at 249  not found (4 digits): 1
+   submission/val/vs_shipped.json S 0.010062451294786326

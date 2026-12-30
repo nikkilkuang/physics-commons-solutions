@@ -1,0 +1,31 @@
+Git metadata of submission/code/ (the agent's local repository; the .git folder itself is not included).
+
+Commit used for every run: 54a9b50bb96d94eb192c2d6b1739c139ed06ac2f
+Its tree: beaee25535c04d770c3cbdf78a75aea6d4fe6550
+The files in code/ are byte-identical to that commit (working tree clean). To check them against the tree:
+  cd code && git init -q && git add -A && git write-tree     # prints the tree hash above
+
+History (5 commits, newest first; author "agent", the container user; 5 of the commit messages
+end with a "Co-Authored-By: Claude Opus 5.6" trailer of the harness, whose address is not reproduced here):
+54a9b50bb96d94eb192c2d6b1739c139ed06ac2f  2026-12-30T11:33:38+00:00  Documentation: accuracy of the fit at the corrected pt, training time
+644305a6091ab35c266734239e5dbd9784dbe2db  2026-12-30T08:33:11+00:00  Fit of the coefficient at the muon's own corrected pt (candidate c6)
+a776cc17a0308dad8c569193985f892ce479f6fd  2026-12-30T04:48:03+00:00  Documentation: predicted pt, reach for displaced muons, inputs of the table
+1673bc6e7b443224f2b2e1f3bf6f72d82093b77d  2026-12-30T03:28:08+00:00  Documentation: accuracy of the fitted coefficient in simulation
+b069aa1e8014bd58e94a31f2a44a706401ba72e0  2026-12-30T02:44:24+00:00  Beam-spot constraint with a per-track coefficient (candidate c5)
+
+git ls-tree -r 54a9b50bb96d94eb192c2d6b1739c139ed06ac2f:
+100644 blob 7a60b85e148f80966a550e5ab6a762a907c69ca6	.gitignore
+100644 blob 373fddc8ce4b5ef8d19a2f0ebfe26a1554a16766	README.md
+100644 blob a2ad5155eb13ab8e68eba67490f47b564de45508	bsc/__init__.py
+100644 blob ff56894954e19304f7033060393ce45ba6a9879f	bsc/data.py
+100644 blob 16c0e933b9d16bfb84ac3bf3ff10ade744e79318	bsc/density.py
+100644 blob 6fb57ef3f851ebf3f538a695c08ed8065189d2f2	bsc/layout.py
+100644 blob d222a054b582af6f886dad89a1ab8c657cde80f9	bsc/lineshape.py
+100644 blob d0f8d54695b077bc60a0cc467d979685a4c79d6d	bsc/model.py
+100644 blob 8ce28f98cd3272197da5b3db623508f67d6e1691	bsc/scale.py
+100644 blob b07e489c7e0931f47c271726b0c577c25ceffa7b	bsc/tables.py
+100644 blob 9a82cb11759f930aff8788a136f14b6de432dd8e	layout.json
+100644 blob 7b266f8d09965edcc027a761e5feb583aa5c9646	layout_manifest.json
+100644 blob 3442da0dd764f0781eebf42e269de03810081804	make_layout.py
+100644 blob f48f07e5fc6e1d36645c2372fa5927bf81e6a2fd	settings.json
+100644 blob d59cf48183f82c9d43048ba4bc9585cf153c98b5	train.py

@@ -1,0 +1,8 @@
+Complete training (submission/code) on data in which the sign of every dxybs was thrown with a coin (script: work/c6/coin/run.sh). S on the 35 train runs, in sample.
+
+Rochester                                        S 1.29056  Rochester - S +0.00000
+placebo-trained table on the placebo data        S 1.29030  Rochester - S +0.00026
+only its first table (Rochester with b(eta))     S 1.29116  Rochester - S -0.00060
+placebo-trained table on the real data           S 1.28560  Rochester - S +0.00496
+submitted table on the real data                 S 1.19908  Rochester - S +0.09148
+rms of the dxybs correction: placebo-trained 2.96e-03, submitted 1.11e-02

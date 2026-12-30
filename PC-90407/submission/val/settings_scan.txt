@@ -1,0 +1,25 @@
+Scan of the settings of c6, one change at a time (tools/modelcv3.py, tools/mcv2cmp.py): held-out blocks of the 35 train runs, 751,207 pairs, smooth function applied exactly.
+2 dlnL against the final settings, coefficient at the own corrected pt and dxybs relative to its mean per charge and |eta| bin (criterion for this confirmation; the settings had been chosen for c5 and c4 before) | per block | S as applied in the table (GeV) | its difference to the final settings (influence function) | 2 dlnL as applied | 2 dlnL with the coefficient at the partner-predicted pt (criterion used for c5)
+
+final settings (c6): smoothing [|eta|, pt, r] = [10, 100, 10], K2 = 0.5, SB = 10 um, sd of h = 0.07, pairs within 5 widths, dxybs constant above 5 widths, zero above 18: +0.0 +- 0.0 | +0 +0 +0 +0 | 1.20038 | +0.00000 +- 0.00000 | +0.0 +- 0.0 | +0.0 +- 0.0
+candidate c5: muons at the pt predicted by the partner, dxybs not centred: -49.4 +- 13.7 | -15 -10 -7 -17 | 1.20034 | +0.00011 +- 0.00015 | -67.1 +- 18.7 | +39.6 +- 14.9
+muons at their measured pt, dxybs not centred (placement of c4): -35.9 +- 10.8 | -4 -13 -6 -13 | 1.20014 | +0.00004 +- 0.00012 | +36.0 +- 13.1 | -31.7 +- 11.8
+pt smoothing 10: -15.7 +- 9.0 | +1 -10 -3 -3 | 1.20041 | +0.00002 +- 0.00008 | -10.9 +- 9.2 | -19.8 +- 9.1
+pt smoothing 30: -4.4 +- 4.8 | +1 -6 -0 +1 | 1.20025 | -0.00002 +- 0.00004 | -1.4 +- 4.9 | -6.8 +- 4.8
+pt smoothing 300: -4.7 +- 4.6 | -3 +4 -2 -4 | 1.20038 | +0.00005 +- 0.00004 | -9.7 +- 4.6 | -3.3 +- 4.6
+pt smoothing 1000: -21.1 +- 9.9 | -7 +4 -5 -12 | 1.20049 | +0.00013 +- 0.00008 | -33.1 +- 9.9 | -18.5 +- 10.0
+|eta| smoothing 3: +0.2 +- 5.5 | +2 -2 -2 +2 | 1.20032 | -0.00002 +- 0.00005 | -2.9 +- 5.7 | -2.1 +- 5.6
+|eta| smoothing 30: -14.4 +- 6.1 | -4 -3 -0 -7 | 1.20064 | +0.00010 +- 0.00005 | -10.8 +- 6.3 | -10.8 +- 6.2
+r smoothing 3: +3.6 +- 7.2 | +7 -4 +2 -2 | 1.20037 | +0.00003 +- 0.00008 | +4.7 +- 8.0 | +6.5 +- 7.6
+r smoothing 30: -27.1 +- 7.7 | -13 -2 -7 -5 | 1.20039 | +0.00006 +- 0.00007 | -29.8 +- 8.3 | -26.0 +- 8.0
+K2 = 0.4: -16.6 +- 9.8 | -7 +0 -6 -4 | 1.19995 | -0.00001 +- 0.00010 | -17.6 +- 10.7 | +1.1 +- 10.1
+K2 = 0.6: -5.9 +- 7.9 | -3 -1 +1 -2 | 1.20031 | -0.00000 +- 0.00007 | -2.5 +- 8.2 | -8.0 +- 8.0
+SB = 8 um: -48.5 +- 11.4 | -8 -16 -13 -12 | 1.20066 | +0.00016 +- 0.00010 | -40.5 +- 11.7 | -67.8 +- 11.5
+SB = 12 um: -7.2 +- 11.4 | -7 +3 +1 -5 | 1.20001 | +0.00005 +- 0.00010 | -12.2 +- 11.6 | +17.6 +- 11.5
+sd of h = 0.05: -7.5 +- 3.0 | -1 -1 -2 -3 | 1.20030 | +0.00005 +- 0.00003 | -6.9 +- 3.1 | -7.4 +- 3.0
+sd of h = 0.10: +4.2 +- 2.7 | +1 -0 +1 +2 | 1.20030 | -0.00003 +- 0.00002 | +3.4 +- 2.8 | +4.1 +- 2.8
+pairs within 4 widths in the fit: -31.6 +- 6.5 | -12 -2 -5 -12 | 1.20030 | +0.00006 +- 0.00006 | -32.5 +- 7.3 | -24.5 +- 6.8
+pairs within 6 widths in the fit: +2.0 +- 4.4 | +0 +1 -0 +1 | 1.20026 | -0.00004 +- 0.00006 | +8.8 +- 5.7 | +9.7 +- 5.0
+dxybs constant above 4 widths: -55.1 +- 15.3 | -10 -11 -22 -12 | 1.20046 | +0.00006 +- 0.00015 | -52.4 +- 16.2 | -55.7 +- 15.7
+dxybs constant above 6 widths: -1.2 +- 11.1 | +1 +0 +0 -3 | 1.20032 | -0.00006 +- 0.00011 | -4.2 +- 11.1 | +2.3 +- 11.3
+no fade to zero: +10.8 +- 24.7 | +9 -15 +12 +6 | 1.20079 | +0.00040 +- 0.00018 | +10.2 +- 24.8 | +13.1 +- 24.8

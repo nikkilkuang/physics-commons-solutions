@@ -1,0 +1,21 @@
+loaded 8 s
+400 samples of 357100 pairs, 172 s
+quantity          limit      mean      spread    most extreme   distance of the mean from the limit in spreads   samples beyond the limit
+retention        0.00060   +0.00020    0.00012     -0.00012        6.7      0
+response         0.00050   +0.00001    0.00001     +0.00004       45.7      0
+response_bin     0.00150   -0.00013    0.00012     -0.00040       11.1      0
+jpsi             0.00080   +0.00006    0.00012     +0.00037        6.0      0
+ups              0.00110   -0.00002    0.00023     +0.00069        4.7      0
+zcat3            0.07000   -0.02601    0.00829     -0.05289        5.3      0
+zcat             0.07000   -0.02197    0.01750     -0.05289        2.7      0
+zdiff            0.17000   -0.05647    0.03163     -0.12780        3.6      0
+chi2_per_ndf     2.90000   +1.71533    0.17798     +2.33675        6.7      0
+r_q99            0.12400   +0.03828    0.00018     +0.03875      471.3      0
+z_q90            1.40000   +0.73370    0.00148     +0.73794      449.9      0
+z_q99            8.40000   +1.75643    0.00469     +1.77045     1417.6      0
+all guards passed in 400 of 400 samples
+line - S (refitted pilot as line): mean +0.00881, spread 0.00167; at least 0.0060 in 0.96 of the samples; at least 0.0032 (0.5 % better than the best public result, 1.2016) in 1.000
+
+real	2m54.352s
+user	21m54.666s
+sys	0m2.557s

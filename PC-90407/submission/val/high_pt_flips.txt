@@ -1,0 +1,29 @@
+# 1. Real muons of the 46 runs moved to higher pt, and the expected number of such muons in the test runs (work/c6/highpt/flip.py)
+all 2270110 muons of the skim: smallest k'/k 0.619; muons above 200 GeV: 1164, above 500: 12, median relPtErr 0.030, 0.051
+134682 muons with pt > 60 GeV; number whose curvature flips (smallest k'/k) when their pt is set to
+  relPtErr as measured               1 TeV: 0 (0.53)  1.19 TeV: 0 (0.44)  1.5 TeV: 0 (0.29)  2 TeV: 0 (0.06)  3 TeV: 19 (-0.41)  5 TeV: 527 (-0.87)  9 TeV: 2711 (-1.70)
+  relPtErr * (pt / old pt)^0.5       1 TeV: 0 (0.40)  1.19 TeV: 0 (0.29)  1.5 TeV: 0 (0.11)  2 TeV: 61 (-0.19)  3 TeV: 1893 (-0.54)  5 TeV: 8254 (-0.98)  9 TeV: 28883 (-1.77)
+  relPtErr * pt / old pt, at most 1  1 TeV: 0 (0.40)  1.19 TeV: 0 (0.29)  1.5 TeV: 0 (0.11)  2 TeV: 61 (-0.19)  3 TeV: 2188 (-0.54)  5 TeV: 9127 (-0.98)  9 TeV: 33511 (-1.77)
+  relPtErr 0.3                       1 TeV: 0 (0.40)  1.19 TeV: 0 (0.29)  1.5 TeV: 0 (0.11)  2 TeV: 61 (-0.19)  3 TeV: 2188 (-0.54)  5 TeV: 9127 (-0.98)  9 TeV: 33511 (-1.77)
+  relPtErr 0.9                       1 TeV: 0 (0.40)  1.19 TeV: 0 (0.29)  1.5 TeV: 0 (0.11)  2 TeV: 61 (-0.19)  3 TeV: 2188 (-0.54)  5 TeV: 9127 (-0.98)  9 TeV: 33511 (-1.77)
+expected number of muons above a pt in the test set (0.3145 times the 46 runs), power law fitted above p0:
+  p0 = 150 GeV: 3956 muons, exponent 4.30 +- 0.07; above 860 GeV in the 46 runs 2.15 (seen: 1); test set above 1.2 TeV 0.161, 1.5 TeV 0.0617, 2 TeV 0.0179, 3 TeV 0.00313, 5 TeV 0.000347
+  p0 = 200 GeV: 1164 muons, exponent 4.52 +- 0.13; above 860 GeV in the 46 runs 1.59 (seen: 1); test set above 1.2 TeV 0.110, 1.5 TeV 0.0403, 2 TeV 0.0110, 3 TeV 0.00175, 5 TeV 0.000174
+  p0 = 300 GeV: 187 muons, exponent 5.36 +- 0.39; above 860 GeV in the 46 runs 0.66 (seen: 1); test set above 1.2 TeV 0.035, 1.5 TeV 0.0105, 2 TeV 0.0023, 3 TeV 0.00026, 5 TeV 0.000017
+expected number of flips in the test set (relPtErr grows with pt, dxybs and dxyErr of the muons above 60 GeV), for the three power laws: 1.8e-04, 9.9e-05, 1.5e-05
+
+# 2. Random muons with inputs far outside the range of the data (work/c6/highpt/extremes.py): no curvature changes its sign below 1.5 TeV. The open last bins have no slope in pt, relPtErr, dxyErr or dxybs, and the first bins end at zero, so nothing is extrapolated
+range in the 46 runs (min, max, not finite):
+  pt               (10.000051498413086, 859.8389282226562, 0)
+  ptErr            (0.06201171875, 82.0, 0)
+  dxybs            (-0.20703125, 0.218505859375, 0)
+  dxyErr           (0.00077056884765625, 0.53125, 0)
+  dzErr            (0.0006561279296875, 5.25, 0)
+  nTrackerLayers   (6.0, 17.0, 0)
+  nStations        (2.0, 5.0, 0)
+  tunepRelPt       (0.265625, 3.78125, 0)
+  relPtErr         (0.005426424089819193, 0.5551578998565674, 0)
+as wide as the skim allows: 4000000 random muons, smallest k'/k 0.284, largest 1.767, flips 0; smallest at pt 1184, eta -2.388, phi 0.7274, charge 1, relPtErr 0.179, dxyErr 0.003799, dxybs -0.008114
+relPtErr up to 10, dxyErr up to 10 cm, |dxybs| up to 10 cm: 4000000 random muons, smallest k'/k 0.344, largest 1.717, flips 0; smallest at pt 1100, eta -2.344, phi -2.156, charge -1, relPtErr 4.449, dxyErr 0.001802, dxybs 0.007427
+relPtErr, dxyErr, |dxybs| down to 1e-9: 4000000 random muons, smallest k'/k 0.391, largest 1.680, flips 0; smallest at pt 241.2, eta -0.612, phi 1.651, charge 1, relPtErr 0.4513, dxyErr 2.892e-08, dxybs -0.02933
+pt up to 1.5 TeV: 4000000 random muons, smallest k'/k 0.125, largest 1.872, flips 0; smallest at pt 1495, eta -2.279, phi 1.218, charge 1, relPtErr 6.819, dxyErr 0.0006558, dxybs -0.008244

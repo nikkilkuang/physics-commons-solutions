@@ -1,0 +1,46 @@
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+c5, pairs with pT(pair) < 8 GeV; truth smooth; 32 simulated samples of 203180 pairs; effective parameters 64; 41 s
+  measured pt         12     25     30     35     38     41     44     47     50     54     58     63     70     85
+  fitted/true-1 %   -5.2   -1.5   -0.5   -0.3   -0.3   -0.3   -0.5   -1.1   -2.2   -3.2   -4.5  -12.0   +nan   +nan
+  error              0.6    0.4    0.4    0.3    0.3    0.4    0.4    0.5    0.6    1.1    1.6    3.8    nan    nan
+  all muons -1.1 %; weighted mean square error 111.3e-4 of c^2
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+/workspace/work/audit2/toy2.py:37: RuntimeWarning: invalid value encountered in scalar divide
+  cl = [(q["rpt"] >= a) & (q["rpt"] < b) for a, b in zip(E[:-1], E[1:])]; r = [(W * c1 * ct)[t].sum() / (W * ct ** 2)[t].sum() - 1 for t in cl]; al_ = (W * c1 * ct).sum() / (W * ct ** 2).sum() - 1; noise = (W * (c1 - ct) ** 2).sum() / (W * ct ** 2).sum(); return r, al_, noise, fit.p_eff, len(su)
+same, fit at the MEASURED pt; truth smooth; 32 simulated samples of 203180 pairs; effective parameters 65; 41 s
+  measured pt         12     25     30     35     38     41     44     47     50     54     58     63     70     85
+  fitted/true-1 %   -1.9   -1.0   -1.6   -2.1   -2.5   -1.7   -1.1   +0.2   +3.3   +6.6  +10.6   +8.0   +nan   +nan
+  error              0.6    0.4    0.4    0.3    0.3    0.4    0.4    0.5    0.6    1.0    1.5    2.3    nan    nan
+  all muons -1.3 %; weighted mean square error 115.4e-4 of c^2
+
+real	1m30.011s
+user	10m20.990s
+sys	0m33.112s

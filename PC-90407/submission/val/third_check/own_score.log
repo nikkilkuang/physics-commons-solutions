@@ -1,0 +1,21 @@
+/workspace/work/audit3/own_score.py:36: RuntimeWarning: overflow encountered in power
+  cb = np.where(t > -al, np.exp(-t * t / 2), A * np.maximum(B - t, 1e-300) ** (-n)); cb /= cb.sum()
+V rochester {'S_task_fit': 1.2932527797615174, 'S_own_fit': 1.2932553303758225}
+V published {'S_task_fit': 1.2111487735707596, 'S_own_fit': 1.211157811317926}
+V pilot_shipped {'S_task_fit': 1.2102110570630746, 'S_own_fit': 1.2102140672897899}
+V pilot_refitted {'S_task_fit': 1.209806802876521, 'S_own_fit': 1.2097792280236754}
+V this_work {'S_task_fit': 1.20269757440694, 'S_own_fit': 1.2026412745655595}
+T rochester {'S_task_fit': 1.2858337477475692, 'S_own_fit': 1.285837672014105}
+T published {'S_task_fit': 1.2083851345833465, 'S_own_fit': 1.2083778721642848}
+T pilot_shipped {'S_task_fit': 1.2041248746140627, 'S_own_fit': 1.20414045147825}
+T pilot_refitted {'S_task_fit': 1.205414926621094, 'S_own_fit': 1.2054025199745486}
+T this_work {'S_task_fit': 1.1969191836156527, 'S_own_fit': 1.196888682665836}
+0 278820 278963 9 {'rochester': 1.294135199745117, 'published': 1.2202975204142978, 'pilot_refitted': 1.2172281012616941, 'this_work': 1.2067558313887892} gain 0.010472269872904949
+1 278969 279684 16 {'rochester': 1.2869591713315467, 'published': 1.2089908271330443, 'pilot_refitted': 1.2043902283466554, 'this_work': 1.1967427260155041} gain 0.007647502331151301
+2 279685 279716 4 {'rochester': 1.298480018424464, 'published': 1.2188310277967298, 'pilot_refitted': 1.2149421296409808, 'this_work': 1.2037269281814664} gain 0.011215201459514379
+3 279760 279841 6 {'rochester': 1.2858337477475692, 'published': 1.2083851345833465, 'pilot_refitted': 1.205008720596487, 'this_work': 1.196911743078584} gain 0.008096977517902948
+4 279844 280018 11 {'rochester': 1.2932527797615174, 'published': 1.2111487735707596, 'pilot_refitted': 1.209806802876521, 'this_work': 1.20269757440694} gain 0.007109228469581064
+W rochester {'S_task_fit': 1.291096081564434, 'S_own_fit': 1.291099418385001, 'n': 941245}
+W published {'S_task_fit': 1.2127505429666185, 'S_own_fit': 1.2127402376034186, 'n': 941245}
+W pilot_refitted {'S_task_fit': 1.2094940435903279, 'S_own_fit': 1.2094849880176082, 'n': 941245}
+W this_work {'S_task_fit': 1.2007691888556107, 'S_own_fit': 1.2007549634697017, 'n': 941245}

@@ -1,0 +1,14 @@
+seed 9001 a -0.64  b -0.15  offset in |eta| +0.63  (b) - that, |eta| -0.78  offset in |eta|, r +0.66  (b) - that, |eta|, r -0.81  offset in |eta|, r, dxyErr +0.83  (b) - that, |eta|, r, dxyErr -0.98
+seed 9002 a -0.36  b +0.10  offset in |eta| +0.63  (b) - that, |eta| -0.53  offset in |eta|, r +0.63  (b) - that, |eta|, r -0.53  offset in |eta|, r, dxyErr +0.59  (b) - that, |eta|, r, dxyErr -0.49
+seed 9003 a -0.39  b +0.10  offset in |eta| +0.61  (b) - that, |eta| -0.51  offset in |eta|, r +0.61  (b) - that, |eta|, r -0.51  offset in |eta|, r, dxyErr +0.46  (b) - that, |eta|, r, dxyErr -0.36
+seed 9004 a -0.67  b -0.18  offset in |eta| +0.62  (b) - that, |eta| -0.80  offset in |eta|, r +0.58  (b) - that, |eta|, r -0.76  offset in |eta|, r, dxyErr +0.62  (b) - that, |eta|, r, dxyErr -0.80
+seed 9005 a -0.43  b +0.04  offset in |eta| +0.61  (b) - that, |eta| -0.57  offset in |eta|, r +0.62  (b) - that, |eta|, r -0.58  offset in |eta|, r, dxyErr +0.56  (b) - that, |eta|, r, dxyErr -0.53
+mean of 5 simulated samples +- error of the mean
+  a                                    -0.50 +- 0.07
+  b                                    -0.02 +- 0.06
+  offset in |eta|                      +0.62 +- 0.00
+  (b) - that, |eta|                    -0.64 +- 0.06
+  offset in |eta|, r                   +0.62 +- 0.01
+  (b) - that, |eta|, r                 -0.64 +- 0.06
+  offset in |eta|, r, dxyErr           +0.61 +- 0.06
+  (b) - that, |eta|, r, dxyErr         -0.63 +- 0.11

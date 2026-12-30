@@ -1,0 +1,3 @@
+submitted table  slope of the mean shift against ln(true pt), 20-100 GeV +0.03e-4   S of the simulated pairs 1.25573, mean shift divided out 1.25573, difference +0.000002 GeV
+refitted pilot   slope of the mean shift against ln(true pt), 20-100 GeV +0.66e-4   S of the simulated pairs 1.26855, mean shift divided out 1.26838, difference -0.000177 GeV
+published        slope of the mean shift against ln(true pt), 20-100 GeV +0.56e-4   S of the simulated pairs 1.27168, mean shift divided out 1.27167, difference -0.000008 GeV

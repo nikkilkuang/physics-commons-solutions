@@ -1,0 +1,32 @@
+venv freeze.txt == submission/environment/freeze.txt
+1c1
+< Python 3.12.16
+---
+> 3.12.16 (main, Dec 19 2026, 03:02:40) [GCC 14.2.0]
+full pinned skim: 1492071 pairs, digest 591913983a1ed383ff539d5635bd6dbdba77d4c7fda327d6d304fa3b9e77f8e3
+  pinned digest in check.py 591913983a1ed383ff539d5635bd6dbdba77d4c7fda327d6d304fa3b9e77f8e3: MATCH
+  train: 35 runs, 906116 pairs (split.json 906116), 35 runs present, 5908 lumisections
+  validation: 11 runs, 228939 pairs (split.json 228939), 11 runs present, 1461 lumisections
+  test: 13 runs, 357016 pairs (split.json 357016), 13 runs present, 2369 lumisections
+  runs in skim = union of split: True
+train+val skim (agent's): 1135055 pairs, keys equal to full skim: True
+  identical (all 33 columns, same row order, same dtypes) to the full skim without the test runs: True
+  test runs in the train+val skim: []
+  digest of the train+val skim 396f8b22ae263f89cea68a118d6a507d3a70fef7f3d7ba285342fa961d47cc47 (differs from the pinned one, as expected)
+training_manifest: 46 train_runs, 46 selection_runs; train_runs == split train+validation: True; selection_runs == train+validation: True; overlap with test: []
+layout.json train_runs: 35 runs; == split train runs: True; overlap with test: []
+data: CERN Open Data Portal record 30522, /DoubleMuon/Run2016G-UL2016_MiniAODv2_NanoAODv9-v2/NANOAOD (10.7483/OPENDATA.CMS.ZQS3.LGLP), 9 files; skim digest 591913983a1ed383; code commit n/a
+  train: 35 runs, 906116 pairs, runs 278820..279841
+  validation: 11 runs, 228939 pairs, runs 279844..280018
+  test: 13 runs, 357016 pairs, runs 280024..280385
+split check passed
+planted leak (test run 280024 copied into train) detected:
+  train: expected 35 distinct runs, found 36 (36 distinct)
+  train and test share runs [280024]
+  time order violated: a train run is not earlier than every test run
+OK
+Cpus_allowed_list:	0-95
+400000 100000
+17179869184
+3.12.16 (main, Dec 19 2026, 03:02:40) [GCC 14.2.0] 2.5.5 1.18.1 2.34.0
+/opt/venv/bin/python

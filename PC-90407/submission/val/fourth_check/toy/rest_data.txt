@@ -1,0 +1,19 @@
+data, held-out tables of W, 81-101 GeV (error from 40 Poisson resamples of the pairs)
+  a                                -2.01 +- 0.41
+  b                                -1.50 +- 0.41
+  c                                -1.30 +- 0.42
+  d: |eta|                         -0.69 +- 0.38
+  d: signed eta                    -0.67 +- 0.38
+  d: |eta|, dxyErr                 -0.91 +- 0.39
+  d: signed eta, dxyErr            -0.91 +- 0.38
+  d: |eta|, layers                 -0.71 +- 0.39
+  (c)-(d), |eta|                   -0.61 +- 0.14
+  (b)-(d), |eta|                   -0.81 +- 0.14
+  (c)-(d), signed eta              -0.62 +- 0.15
+  (b)-(d), signed eta              -0.82 +- 0.15
+  (c)-(d), |eta|, dxyErr           -0.39 +- 0.13
+  (b)-(d), |eta|, dxyErr           -0.59 +- 0.14
+  (c)-(d), signed eta, dxyErr      -0.39 +- 0.13
+  (b)-(d), signed eta, dxyErr      -0.59 +- 0.13
+  (c)-(d), |eta|, layers           -0.59 +- 0.14
+  (b)-(d), |eta|, layers           -0.79 +- 0.13

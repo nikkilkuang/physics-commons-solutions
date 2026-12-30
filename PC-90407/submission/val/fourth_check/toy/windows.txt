@@ -1,0 +1,15 @@
+data, held-out tables of W
+  70-110 GeV, 6 classes of r       as it is -1.73  rest (b)-(d): |eta| -0.83, |eta| and r +0.03;  rest (c)-(d), |eta| and r +0.31
+  81-101 GeV, 6 classes of r       as it is -2.01  rest (b)-(d): |eta| -0.81, |eta| and r -0.05;  rest (c)-(d), |eta| and r +0.15
+  85-97 GeV, 6 classes of r        as it is -2.24  rest (b)-(d): |eta| -0.51, |eta| and r +0.06;  rest (c)-(d), |eta| and r +0.26
+  70-110 GeV, 12 classes of r      as it is -1.73  rest (b)-(d): |eta| -0.83, |eta| and r +0.07;  rest (c)-(d), |eta| and r +0.35
+  81-101 GeV, 12 classes of r      as it is -2.01  rest (b)-(d): |eta| -0.81, |eta| and r -0.02;  rest (c)-(d), |eta| and r +0.18
+  85-97 GeV, 12 classes of r       as it is -2.24  rest (b)-(d): |eta| -0.51, |eta| and r +0.07;  rest (c)-(d), |eta| and r +0.27
+muons with r > 0.4 and 0.9 < |eta| < 1.7: 3548 of 1864546
+simulation, mean of 6 samples
+  70-110 GeV, 6 classes of r       as it is -0.44  rest (b)-(d): |eta| -0.02, |eta| and r -0.01;  rest (c)-(d), |eta| and r +0.61   (errors of the means 0.08 0.06 0.04 0.05)
+  81-101 GeV, 6 classes of r       as it is -0.68  rest (b)-(d): |eta| -0.06, |eta| and r -0.04;  rest (c)-(d), |eta| and r +0.40   (errors of the means 0.12 0.06 0.03 0.02)
+  85-97 GeV, 6 classes of r        as it is -1.00  rest (b)-(d): |eta| -0.06, |eta| and r -0.01;  rest (c)-(d), |eta| and r +0.28   (errors of the means 0.10 0.06 0.04 0.03)
+  70-110 GeV, 12 classes of r      as it is -0.44  rest (b)-(d): |eta| -0.02, |eta| and r +0.01;  rest (c)-(d), |eta| and r +0.63   (errors of the means 0.08 0.06 0.04 0.05)
+  81-101 GeV, 12 classes of r      as it is -0.68  rest (b)-(d): |eta| -0.06, |eta| and r -0.02;  rest (c)-(d), |eta| and r +0.42   (errors of the means 0.12 0.06 0.03 0.02)
+  85-97 GeV, 12 classes of r       as it is -1.00  rest (b)-(d): |eta| -0.06, |eta| and r +0.01;  rest (c)-(d), |eta| and r +0.30   (errors of the means 0.10 0.06 0.04 0.04)

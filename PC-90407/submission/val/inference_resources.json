@@ -1,0 +1,9 @@
+{
+ "pairs": 1135055,
+ "load_s": 2.17,
+ "apply_s": 1.29,
+ "wall_time_h": 0.001,
+ "peak_memory_gb": 0.6,
+ "threads": 1,
+ "note": "loading the skim and applying the table to all 1135055 train+validation pairs (3.2 times the test set): 3.5 s, of which 1.3 s for the table; a complete proxy run with 100 bootstrap resamples takes about 43 s and 0.4 GB on one core"
+}

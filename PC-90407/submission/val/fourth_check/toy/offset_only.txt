@@ -1,0 +1,13 @@
+data, held-out tables of W, pairs 81-101 GeV; mean of charge * dxybs / s_d from the pairs of 70-110 GeV, without classes of pt
+  a                                    -2.01 +- 0.37
+  b                                    -1.50 +- 0.37
+  offset in |eta|                      +0.35 +- 0.02
+  (b) - that, |eta|                    -1.85 +- 0.36
+  offset in |eta|, r                   -0.05 +- 0.07
+  (b) - that, |eta|, r                 -1.45 +- 0.35
+  offset in |eta|, r, dxyErr           -1.41 +- 0.09
+  (b) - that, |eta|, r, dxyErr         -0.09 +- 0.32
+mean of charge * dxybs in % of the expected width, classes of r [-9.0, -0.06, 0.0, 0.06, 0.16, 0.4, 9.0]
+  |eta| < 0.9  -1.1(0.3)  -0.6(0.2)  -0.1(0.2)  +0.3(0.3)  +1.5(0.8)  +0.6(2.4)
+  0.9 - 1.7    -1.5(0.3)  -1.6(0.3)  -2.0(0.3)  -1.2(0.3)  -0.3(0.5)  -54.1(2.7)
+  > 1.7        -3.0(0.4)  -2.4(0.4)  -2.3(0.4)  -0.3(0.5)  +0.1(0.7)  +0.7(2.1)

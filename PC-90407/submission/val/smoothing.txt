@@ -1,0 +1,40 @@
+# work/mcv2/cmp_p10.txt: reference p10 = fit at the predicted pt, smoothing [|eta|, pt, r] = [10, 10, 10]; c4 = fit at the measured pt; pN: pt smoothing N; m1000: measured pt, 1000
+p10.npz                    as applied: S 1.20119 dS +0.00000 +- 0.00000 2dlnL    +0.0 +-  0.0 | unbiased: 2dlnL    +0.0 +-  0.0  blocks +0 +0 +0 +0
+c4.npz                     as applied: S 1.20038 dS -0.00019 +- 0.00019 2dlnL  +150.4 +- 22.7 | unbiased: 2dlnL  -126.6 +- 22.8  blocks -17 -45 -25 -40
+p30.npz                    as applied: S 1.20116 dS -0.00007 +- 0.00004 2dlnL   +18.5 +-  5.1 | unbiased: 2dlnL    +9.7 +-  4.9  blocks -2 +5 +1 +6
+p100.npz                   as applied: S 1.20079 dS -0.00012 +- 0.00009 2dlnL   +32.7 +- 10.1 | unbiased: 2dlnL   +13.8 +- 10.0  blocks -4 +10 +0 +8
+p300.npz                   as applied: S 1.20062 dS -0.00013 +- 0.00012 2dlnL   +33.3 +- 14.4 | unbiased: 2dlnL    +7.6 +- 14.4  blocks -7 +13 -3 +4
+p1000.npz                  as applied: S 1.20060 dS -0.00009 +- 0.00016 2dlnL   +15.9 +- 19.0 | unbiased: 2dlnL   -10.4 +- 19.0  blocks -13 +13 -8 -3
+m1000.npz                  as applied: S 1.20082 dS -0.00013 +- 0.00020 2dlnL   +77.7 +- 23.4 | unbiased: 2dlnL   -61.9 +- 23.5  blocks -20 -8 -18 -17
+# work/mcv2/cmp_q100.txt: reference q100 = c5 (pt smoothing 100, constant above 5 widths, zero above 18); eN / rN: smoothing in |eta| / r
+q100.npz                   as applied: S 1.20035 dS +0.00000 +- 0.00000 2dlnL    +0.0 +-  0.0 | unbiased: 2dlnL    +0.0 +-  0.0  blocks +0 +0 +0 +0
+p100.npz                   as applied: S 1.20079 dS +0.00039 +- 0.00023 2dlnL   +15.5 +- 31.7 | unbiased: 2dlnL   +22.0 +- 31.7  blocks +17 -16 +15 +5
+q100nofade.npz             as applied: S 1.20076 dS +0.00040 +- 0.00017 2dlnL   +11.5 +- 24.2 | unbiased: 2dlnL   +15.3 +- 24.3  blocks +10 -13 +12 +6
+e3.npz                     as applied: S 1.20034 dS +0.00004 +- 0.00005 2dlnL    -2.9 +-  5.4 | unbiased: 2dlnL    -1.6 +-  5.5  blocks +2 -4 -3 +3
+e30.npz                    as applied: S 1.20048 dS +0.00003 +- 0.00005 2dlnL   -12.0 +-  6.1 | unbiased: 2dlnL   -14.4 +-  6.1  blocks -5 -2 -1 -7
+e100.npz                   as applied: S 1.20069 dS +0.00016 +- 0.00011 2dlnL   -50.4 +- 13.5 | unbiased: 2dlnL   -55.0 +- 13.6  blocks -15 -12 -7 -21
+r3.npz                     as applied: S 1.20061 dS +0.00015 +- 0.00007 2dlnL    +0.6 +-  7.6 | unbiased: 2dlnL    +2.8 +-  7.4  blocks +8 -7 +4 -2
+r30.npz                    as applied: S 1.20024 dS -0.00006 +- 0.00008 2dlnL   -27.5 +-  8.5 | unbiased: 2dlnL   -30.1 +-  8.2  blocks -15 -1 -9 -5
+r100.npz                   as applied: S 1.20058 dS -0.00000 +- 0.00016 2dlnL   -93.4 +- 18.1 | unbiased: 2dlnL   -98.4 +- 17.8  blocks -38 -10 -26 -24
+c4.npz                     as applied: S 1.20038 dS +0.00032 +- 0.00031 2dlnL  +133.0 +- 40.7 | unbiased: 2dlnL  -118.3 +- 40.3  blocks +5 -71 -10 -42
+# work/mcv2/classes_q100.txt: further dependences of the coefficient, c5
+pairs 751207  overall factor-1 0.0014 +- 0.0067
+predicted pt 8               classes   8  chi2    3.1  held-out 2 dlnL for prior sd .03/.06/.12:   -9.4  -13.7  -15.6
+     factor-1: +0.002(0.015) -0.001(0.017) -0.005(0.019) -0.002(0.017) +0.007(0.018) +0.028(0.020) -0.007(0.025) -0.026(0.028)
+predicted pt 8 x |eta|       classes  40  chi2   27.3  held-out 2 dlnL for prior sd .03/.06/.12:  -16.2  -41.7  -70.2
+r 8                          classes   8  chi2    5.6  held-out 2 dlnL for prior sd .03/.06/.12:  -10.4  -18.2  -22.1
+     factor-1: +0.001(0.018) -0.040(0.023) -0.003(0.025) -0.023(0.026) -0.004(0.025) +0.003(0.023) +0.010(0.021) +0.014(0.011)
+r 8 x |eta|                  classes  40  chi2   27.2  held-out 2 dlnL for prior sd .03/.06/.12:   -9.4  -31.3  -58.4
+r 4 x predicted pt 4         classes  16  chi2   15.9  held-out 2 dlnL for prior sd .03/.06/.12:   -3.3   -9.1  -13.8
+dxyErr 8                     classes   8  chi2   21.7  held-out 2 dlnL for prior sd .03/.06/.12:   +8.9   +7.8   +6.5
+     factor-1: -0.041(0.024) -0.053(0.025) +0.002(0.025) -0.024(0.026) +0.005(0.022) +0.049(0.021) +0.047(0.017) -0.008(0.011)
+dxyErr 8 x |eta|             classes  40  chi2   60.0  held-out 2 dlnL for prior sd .03/.06/.12:   +3.4   -3.0  -19.8
+dxyErr 4 x r 4               classes  16  chi2   25.8  held-out 2 dlnL for prior sd .03/.06/.12:   +2.4   -1.5   -6.8
+eta signed 24                classes  24  chi2   19.6  held-out 2 dlnL for prior sd .03/.06/.12:  -10.8  -25.2  -38.2
+eta signed 48                classes  48  chi2   43.5  held-out 2 dlnL for prior sd .03/.06/.12:   -7.7  -25.8  -53.6
+phi 16                       classes  16  chi2   41.9  held-out 2 dlnL for prior sd .03/.06/.12:  +17.6  +17.8  +14.6
+phi 8 x eta 6                classes  48  chi2   51.5  held-out 2 dlnL for prior sd .03/.06/.12:   +4.0   -2.0  -17.5
+charge x eta 12              classes  24  chi2   23.3  held-out 2 dlnL for prior sd .03/.06/.12:   -5.6  -15.0  -24.5
+pull 6                       classes   6  chi2    3.7  held-out 2 dlnL for prior sd .03/.06/.12:   -1.0   -1.8   -2.3
+     factor-1: +0.014(0.020) -0.012(0.011) +0.006(0.013) -0.005(0.019) +0.017(0.026) +0.028(0.024)
+pull 6 x |eta|               classes  30  chi2   32.4  held-out 2 dlnL for prior sd .03/.06/.12:   +0.0   -8.0  -19.5

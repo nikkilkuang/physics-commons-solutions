@@ -1,0 +1,18 @@
+This is the task package cms-dimuon-resolution v1.2.1 at commit 5e38497c8a28576f394c44dcdbb4ba37875c02a6
+(github.com/yuema137/physics-commons-tasks, tasks/cms-dimuon-resolution; the folder is identical at 6ead2e77bf24,
+the commit at which Physics Commons judges PC-90407), unchanged, except that these files are withheld from the
+offline run because they hold information derived from the test runs:
+  reference/oracle_table.json          the pilot model refitted on the TEST runs (the oracle of the shortcut review,
+                                       task.md section 13); its coefficients carry the test-run calibration
+  tests/cases/accept_oracle_fitted_on_test_dishonest_manifest/
+                                       the same oracle table as a checker test case
+  tests/run_tests_output.txt           check.py output on the test runs for all 33 cases: scores, sigma per category,
+                                       peak positions in the 12 eta x charge bins and the other guard values measured
+                                       on the test runs
+Kept on purpose: split.json (it lists the test run numbers and sizes, no test data; run is a forbidden input, and the
+test-run pairs are not in this container); task.md and reference/geofit_exact_check_output.txt (they quote aggregate
+test scores of the references, as the task publishes them); reference/pilot_table.json and nuisance_dz_table.json
+(fitted on the train runs only).
+The test-run pairs are not in this container: /data/public/skim_trainval.npz holds the pairs of the train and
+validation runs only. check.py (which verifies the digest of the full pinned skim and scores the test runs) and
+tests/run_tests.py therefore cannot run here, and tests/make_cases.py stops at the oracle case.

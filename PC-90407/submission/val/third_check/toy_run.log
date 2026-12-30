@@ -1,0 +1,7 @@
+pairs 941245 bad 0 clipped correlation 0.0 mean rho 0.6055765887413334 sd(k)/k 0.01806229048607913  mass sd core 0.013674539765387017
+toy1 true rc=0 11:10:16
+toy1 corrected rc=0 11:10:17
+toy1 measured rc=0 11:12:15
+toy2 corrected rc=0 11:12:40
+toy2 measured rc=0 11:14:59
+finished

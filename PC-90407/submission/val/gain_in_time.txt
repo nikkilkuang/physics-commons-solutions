@@ -1,0 +1,22 @@
+941245 pairs, 2 dlnL = 4583 +- 161
+
+five blocks of W
+  278820-278963    150718 pairs   2 dlnL per 1000 pairs  4.76 +- 0.43
+  278969-279684    219764 pairs   2 dlnL per 1000 pairs  4.85 +- 0.37
+  279685-279716    162057 pairs   2 dlnL per 1000 pairs  5.16 +- 0.39
+  279760-279841    218668 pairs   2 dlnL per 1000 pairs  4.97 +- 0.36
+  279844-280018    190038 pairs   2 dlnL per 1000 pairs  4.60 +- 0.37
+  mean 4.87 +- 0.17, chi2 for a constant 1.3 (4 degrees of freedom), slope -0.028 +- 0.124 per group = -0.6 +- 2.5 % of the mean; straight line continued to the next group: 0.98 +- 0.08 times the mean
+
+ten groups of runs
+  278820-278822    116786 pairs   2 dlnL per 1000 pairs  4.59 +- 0.47
+  278873-278969     77659 pairs   2 dlnL per 1000 pairs  5.71 +- 0.66
+  278975-279116     99153 pairs   2 dlnL per 1000 pairs  5.27 +- 0.56
+  279479-279685     84400 pairs   2 dlnL per 1000 pairs  4.02 +- 0.56
+  279694-279715     94535 pairs   2 dlnL per 1000 pairs  5.29 +- 0.53
+  279716-279760     92173 pairs   2 dlnL per 1000 pairs  4.92 +- 0.53
+  279766-279823     92450 pairs   2 dlnL per 1000 pairs  4.97 +- 0.57
+  279841-279841     94051 pairs   2 dlnL per 1000 pairs  4.82 +- 0.53
+  279844-279966     87843 pairs   2 dlnL per 1000 pairs  4.28 +- 0.54
+  279975-280018    102195 pairs   2 dlnL per 1000 pairs  4.87 +- 0.51
+  mean 4.84 +- 0.17, chi2 for a constant 6.6 (9 degrees of freedom), slope -0.027 +- 0.058 per group = -0.6 +- 1.2 % of the mean; straight line continued to the next group: 0.97 +- 0.07 times the mean

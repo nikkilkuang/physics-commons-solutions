@@ -1,0 +1,15 @@
+V (11 validation runs, table fitted on the 35 train runs): 190038 pairs
+  Rochester alone                                      S 1.29325   Rochester - S +0.00000 +- 0.00000   2 dlnL      +0.0 +- 0.0
+  only the first table (Rochester with new constants)  S 1.29330   Rochester - S -0.00005 +- 0.00065   2 dlnL     +11.0 +- 8.3
+  all tables, dxybs = 0                                S 1.29222   Rochester - S +0.00103 +- 0.00075   2 dlnL     -23.0 +- 9.7
+  all tables, dxybs as measured                        S 1.20270   Rochester - S +0.09056 +- 0.00454   2 dlnL   +5356.1 +- 152.8
+W (46 runs, held out): 941245 pairs
+  Rochester alone                                      S 1.29110   Rochester - S +0.00000 +- 0.00000   2 dlnL      +0.0 +- 0.0
+  only the first table (Rochester with new constants)  S 1.29131   Rochester - S -0.00022 +- 0.00027   2 dlnL     +45.4 +- 19.2
+  all tables, dxybs = 0                                S 1.29086   Rochester - S +0.00023 +- 0.00031   2 dlnL    -102.8 +- 21.9
+  all tables, dxybs as measured                        S 1.20077   Rochester - S +0.09033 +- 0.00210   2 dlnL  +27458.3 +- 339.2
+W without the validation runs (35 train runs, held out): 751207 pairs
+  Rochester alone                                      S 1.29056   Rochester - S +0.00000 +- 0.00000   2 dlnL      +0.0 +- 0.0
+  only the first table (Rochester with new constants)  S 1.29082   Rochester - S -0.00026 +- 0.00030   2 dlnL     +34.5 +- 17.3
+  all tables, dxybs = 0                                S 1.29051   Rochester - S +0.00005 +- 0.00035   2 dlnL     -79.9 +- 19.6
+  all tables, dxybs as measured                        S 1.20029   Rochester - S +0.09027 +- 0.00237   2 dlnL  +22103.4 +- 302.8

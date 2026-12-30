@@ -1,0 +1,26 @@
+[   0.6 s] 1135055 pairs in 46 declared runs, 941245 in the Z set
+[   1.4 s] 925764 pairs with |dxybs| below 5 expected widths for both muons are used in the fit of c
+[  76.8 s]   effective number of parameters 141
+[  76.8 s]   Gauss-Newton: 10 iterations, -2 ln L + penalty = -3050343.57, last step 5.7e-01
+[ 109.0 s]   effective number of parameters 131
+[ 109.0 s]   Gauss-Newton: 2 iterations, -2 ln L + penalty = -3055356.20, last step 4.9e-01
+[ 120.7 s] resolution scale k(|eta|): 1.038 1.021 1.028 1.053 1.024 1.009 1.067 1.098 1.062 0.926 0.895 0.972 0.954 0.972 0.911
+[ 120.7 s] widening with |dxybs| / expected width: 0:1.00 1:1.10 2:1.41 3:1.79 4:2.15 5:2.44; background fraction: 0:0.026 1:0.026 2:0.032 3:0.080 4:0.225 5:0.439
+[ 121.6 s] mean dxybs per (eta, phi) cell: rms 0.22 um; its effect through c, removed from b(eta, phi): rms 0.00e-5 / GeV
+[ 157.2 s]   effective number of parameters 130
+[ 157.2 s]   Gauss-Newton: 5 iterations, -2 ln L + penalty = -3055355.67, last step 1.4e-04
+[ 157.3 s] additive constants b(eta) relative to Rochester (1e-5 / GeV): -3.25 -1.71 -1.04 -0.80 -0.03 +0.54 -0.01 +0.70 +0.22 -0.09 -0.21 -0.19 -1.97 -2.23
+[ 157.3 s] factor on c, h(eta): -2.4:+0.027 -2.2:+0.019 -2.0:+0.012 -1.8:+0.015 -1.6:+0.038 -1.4:+0.027 -1.2:+0.025 -1.0:+0.007 -0.8:+0.011 -0.4:+0.003 +0.0:+0.019 +0.4:+0.013 +0.8:+0.011 +1.0:-0.005 +1.2:+0.004 +1.4:+0.021 +1.6:+0.024 +1.8:+0.009 +2.0:+0.006 +2.2:+0.015 +2.4:+0.018
+[ 193.0 s]   tables, pass 0: rms relative error 0.2108 (3000030 points)
+[ 205.1 s]   tables, pass 1: rms relative error 0.2099 (3000030 points)
+[ 217.3 s]   tables, pass 2: rms relative error 0.2099 (3000030 points)
+[ 263.3 s]   sign safety: largest |dk| / |k| after any table 0.776 (bound 0.8); 1 of 11034 bins shrunk in 1 rounds; they carry 0.00000 of the correction
+[ 265.3 s]   slopes reduced in 4 bins to keep |b| < 0.01 / GeV (they carry 0.0319 of the correction)
+[ 267.8 s]   tables as applied: rms relative error 0.3434 below the cap in |d|, 0.2205 above; expected loss in 2 ln L per 1e6 pairs 30 (30 without saturation) of 273
+[ 269.2 s]   scale pass 0: a0 - 1 = +0.000e+00, peaks relative to target (1e-4): J/psi +3.79, Upsilon +2.18, Z -0.03
+[ 270.5 s]   scale pass 1: a0 - 1 = +1.981e-04, peaks relative to target (1e-4): J/psi +1.83, Upsilon +0.26, Z -2.03
+[ 271.7 s]   scale pass 2: a0 - 1 = +2.001e-04, peaks relative to target (1e-4): J/psi +1.80, Upsilon +0.24, Z -2.05
+[ 302.7 s]   written tables on all 140814336 cell corners: smallest k'/k = 0.311
+[ 302.7 s] largest |dk(d) + dk(-d)| / |k| per beam-spot table: 4.9e-16 6.7e-16 8.9e-16
+[ 302.7 s] largest |b| 0.0099, |c| 2.492
+[ 302.8 s] wrote /workspace/work/audit2/placebo_training/out/corrections.json: bins per table [224, 5880, 6840, 6930], total 19874; peak RSS 2.85 GB

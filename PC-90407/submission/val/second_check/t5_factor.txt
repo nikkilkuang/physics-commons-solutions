@@ -1,0 +1,16 @@
+751207 held-out pairs of the 35 train runs; classes of predicted (or measured) pt from [0.0, 30.0, 35.0, 38.0, 41.0, 44.0, 47.0, 50.0, 54.0, 58.0, 65.0, 80.0]
+c5     all muons: factor - 1 = +0.0050 +- 0.0071
+   pred pt:  +2.2(1.7)  +1.9(2.1)  +0.6(2.5)  -1.1(2.2)  +0.2(2.1)  +0.2(2.2)  +0.5(2.6)  +1.3(2.9)  +4.7(3.6)  -2.2(3.5)  -1.3(3.3)  -3.4(2.9) %   chi2 6.7 / 12
+        amplitude of the simulated c4 pattern contained in the table: +0.01 +- 0.18  (0 = none, 1 = as c4 in the simulation)
+   meas pt: +10.1(1.6)  +3.4(2.1) +11.9(2.4)  +0.2(2.3) -13.9(2.2) -24.6(2.3)  +1.5(2.7)  +8.4(2.9)  +8.5(3.7)  +4.6(3.6)  -0.7(3.4)  -2.5(3.0) %   chi2 242.6 / 12
+        amplitude of the simulated c4 pattern contained in the table: -1.60 +- 0.19  (0 = none, 1 = as c4 in the simulation)
+c4     all muons: factor - 1 = +0.0111 +- 0.0070
+   pred pt:  -5.0(1.6)  -3.4(2.1)  +0.3(2.5)  +2.6(2.3)  +9.3(2.2) +12.4(2.3)  +8.9(2.8)  +2.4(2.9)  -0.9(3.6)  -7.7(3.4)  -4.3(3.2)  -2.1(2.9) %   chi2 80.6 / 12
+        amplitude of the simulated c4 pattern contained in the table: +1.33 +- 0.19  (0 = none, 1 = as c4 in the simulation)
+   meas pt:  +3.0(1.4)  -1.0(2.0) +12.5(2.4)  +4.1(2.4)  -6.9(2.3) -16.2(2.5)  +8.4(2.9) +10.6(3.0)  +5.8(3.7)  -0.4(3.5)  -2.7(3.4)  -1.3(3.0) %   chi2 110.2 / 12
+        amplitude of the simulated c4 pattern contained in the table: -0.47 +- 0.19  (0 = none, 1 = as c4 in the simulation)
+pilot  all muons: factor - 1 = +0.3059 +- 0.0100
+   pred pt: +64.3(3.1) +35.3(3.3) +34.0(3.6) +25.9(3.1) +30.6(2.8) +29.3(2.9) +27.2(3.5) +26.7(3.8) +23.6(4.7) +18.4(4.5) +18.9(4.2) +13.6(3.5) %   chi2 1106.3 / 12
+        amplitude of the simulated c4 pattern contained in the table: +1.46 +- 0.24  (0 = none, 1 = as c4 in the simulation)
+   meas pt: +67.5(3.1) +37.5(3.1) +45.7(3.4) +33.6(3.1) +14.2(2.8)  -1.0(3.0) +31.9(3.5) +39.2(3.8) +37.6(4.8) +29.1(4.6) +21.4(4.3) +16.8(3.6) %   chi2 1288.6 / 12
+        amplitude of the simulated c4 pattern contained in the table: -0.42 +- 0.25  (0 = none, 1 = as c4 in the simulation)

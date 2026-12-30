@@ -1,0 +1,88 @@
+## Final simulation (explore/toy_labels.py): how the placement of the muons in the fit changes the fitted coefficient. 'true': fit at the generated pt (reference), 'corrected': own corrected pt, dxybs centred (this work), 'predicted': pt predicted by the partner (c5), 'measured': measured pt
+
+vertex 1, offset 1, tails data, truth smooth, settings settings.json, 8 samples of 730690 pairs, 659 s
+fitted c / true c - 1 in %, classes of the measured pt from
+                              12     25     30     35     38     41     44     47     50     54     58     63     70     85    all  mean square error (1e-4 c^2)
+  true           bias           -0.4   +2.2   +2.2   +2.5   +2.8   +3.7   +4.7   +6.0   +7.5   +9.2  +11.0  +13.2  +16.5  +20.4   +5.5  161.7
+             error           0.9    0.5    0.3    0.2    0.2    0.2    0.2    0.3    0.3    0.4    0.4    0.4    0.6    0.9    0.1
+  corrected      bias           -0.3   +2.4   +2.2   +2.2   +2.4   +3.3   +4.4   +5.8   +7.5   +9.4  +11.2  +13.4  +16.5  +20.0   +5.4  163.1
+             error           0.9    0.5    0.3    0.3    0.2    0.2    0.2    0.3    0.3    0.4    0.4    0.4    0.6    0.8    0.1
+             minus 'true'   +0.2   +0.2   -0.0   -0.2   -0.4   -0.4   -0.3   -0.2   +0.0   +0.2   +0.2   +0.1   +0.0   -0.4   -0.1
+             error           0.1    0.0    0.0    0.0    0.0    0.0    0.0    0.0    0.1    0.1    0.1    0.1    0.1    0.1    0.0
+  corrected:cell bias           +0.1   +2.3   +1.9   +1.8   +1.8   +2.5   +3.4   +4.7   +6.3   +8.2  +10.0  +12.3  +15.6  +19.6   +4.7  155.1
+             error           0.9    0.5    0.3    0.3    0.2    0.2    0.2    0.3    0.4    0.4    0.4    0.4    0.6    0.8    0.1
+             minus 'true'   +0.6   +0.1   -0.3   -0.7   -1.0   -1.2   -1.3   -1.3   -1.2   -1.1   -1.0   -0.9   -0.8   -0.8   -0.8
+             error           0.1    0.1    0.1    0.0    0.0    0.0    0.1    0.1    0.1    0.1    0.1    0.1    0.1    0.1    0.0
+  predicted      bias           -5.2   -1.9   -1.0   +0.6   +2.0   +4.1   +6.3   +8.4  +10.4  +12.7  +14.7  +16.9  +20.0  +23.5   +5.4  187.4
+             error           0.9    0.4    0.3    0.2    0.2    0.2    0.2    0.2    0.3    0.3    0.4    0.4    0.6    0.9    0.1
+             minus 'true'   -4.8   -4.2   -3.2   -1.8   -0.8   +0.4   +1.6   +2.4   +2.9   +3.5   +3.7   +3.7   +3.5   +3.1   -0.1
+             error           0.1    0.1    0.1    0.0    0.1    0.0    0.1    0.1    0.1    0.1    0.1    0.1    0.1    0.1    0.0
+  measured       bias           +4.1   +4.6   +2.6   +0.6   -0.5   -0.1   +0.8   +2.7   +6.0   +9.5  +12.5  +15.7  +20.0  +24.7   +4.9  170.4
+             error           0.9    0.5    0.4    0.3    0.2    0.2    0.2    0.3    0.4    0.4    0.4    0.5    0.6    0.9    0.1
+             minus 'true'   +4.6   +2.4   +0.4   -1.8   -3.4   -3.8   -4.0   -3.3   -1.6   +0.3   +1.5   +2.4   +3.5   +4.3   -0.6
+             error           0.1    0.1    0.1    0.1    0.0    0.0    0.0    0.1    0.1    0.1    0.1    0.1    0.1    0.1    0.0
+2 ln L on an independent sample relative to the fit 'predicted' (c5), mean over the samples (error for one sample): c at the measured pt | at the predicted pt | at the own corrected pt, centred || errors against the generated momenta, c at the generated pt: masses | single muons
+  true c          -106.3 (36) |  -158.9 (35) |  -109.4 (36) |  -399.6 (83) | +1462.6 (121)
+  true             +17.0 (9) |   -18.0 (9) |   +19.3 (9) |  +124.2 (20) |  +469.3 (27)
+  corrected        +17.8 (10) |   -21.0 (10) |   +18.4 (10) |  +120.2 (21) |  +408.8 (27)
+  corrected:cell   +15.0 (11) |   -33.9 (11) |    +9.9 (11) |  +100.3 (24) |   -91.9 (31)
+  predicted         +0.0 (0) |    +0.0 (0) |    +0.0 (0) |    +0.0 (0) |    +0.0 (0)
+  measured         +69.7 (15) |   -51.2 (15) |    +1.7 (15) |   +57.1 (33) |    +0.1 (43)
+
+
+## The same with the weak pt smoothing of candidate c4 (lambda = 10)
+
+vertex 1, offset 1, tails data, truth smooth, settings ['lambda=[10,10,10]'], 8 samples of 730690 pairs, 1956 s
+fitted c / true c - 1 in %, classes of the measured pt from
+                              12     25     30     35     38     41     44     47     50     54     58     63     70     85    all  mean square error (1e-4 c^2)
+  true           bias           +0.3   +2.6   +2.5   +2.5   +2.6   +3.2   +4.0   +5.4   +7.4   +9.5  +11.6  +14.0  +17.5  +22.5   +5.6  190.6
+             error           1.0    0.5    0.4    0.3    0.2    0.1    0.3    0.4    0.5    0.6    0.7    0.6    0.7    1.1    0.1
+  measured       bias           +4.4   +6.5   +5.9   +1.5   -2.1   -3.2   -3.7   -0.5   +7.3  +15.5  +19.8  +21.1  +22.9  +25.2   +5.2  231.2
+             error           0.9    0.5    0.5    0.4    0.3    0.1    0.3    0.5    0.6    0.7    0.7    0.6    0.7    1.1    0.1
+             minus 'true'   +4.1   +3.9   +3.5   -1.0   -4.6   -6.4   -7.6   -5.9   -0.1   +6.0   +8.2   +7.1   +5.4   +2.6   -0.5
+             error           0.1    0.1    0.2    0.1    0.1    0.1    0.1    0.1    0.1    0.2    0.2    0.2    0.3    0.2    0.0
+
+
+## The same with a true coefficient that is 12 % larger between 40 and 47 GeV
+
+vertex 1, offset 1, tails data, truth structure, settings settings.json, 8 samples of 730666 pairs, 1431 s
+fitted c / true c - 1 in %, classes of the measured pt from
+                              12     25     30     35     38     41     44     47     50     54     58     63     70     85    all  mean square error (1e-4 c^2)
+  true           bias           -1.4   +4.4   +6.2   +3.1   +0.7   +1.0   +2.1   +4.4   +8.6  +13.4  +16.2  +17.2  +18.5  +19.7   +5.4  164.9
+             error           0.9    0.5    0.3    0.2    0.2    0.1    0.2    0.2    0.3    0.3    0.4    0.4    0.6    0.9    0.1
+  corrected      bias           -1.2   +4.6   +6.2   +2.8   +0.2   +0.6   +1.8   +4.2   +8.7  +13.7  +16.7  +17.5  +18.7  +19.4   +5.3  167.5
+             error           0.9    0.5    0.3    0.3    0.2    0.1    0.2    0.2    0.3    0.3    0.4    0.4    0.6    0.8    0.1
+             minus 'true'   +0.2   +0.2   -0.0   -0.3   -0.5   -0.4   -0.3   -0.2   +0.1   +0.4   +0.4   +0.3   +0.2   -0.3   -0.1
+             error           0.1    0.1    0.0    0.0    0.0    0.0    0.0    0.0    0.0    0.1    0.1    0.1    0.1    0.1    0.0
+
+
+## Final simulation once more, with the class test of explore/factor_classes.py applied to the simulated pairs
+
+vertex 1, offset 1, tails data, truth smooth, settings settings.json, 8 samples of 730690 pairs, 607 s
+fitted c / true c - 1 in %, classes of the measured pt from
+                              12     25     30     35     38     41     44     47     50     54     58     63     70     85    all  mean square error (1e-4 c^2)
+  true           bias           -0.4   +2.2   +2.2   +2.5   +2.8   +3.7   +4.7   +6.0   +7.5   +9.2  +11.0  +13.2  +16.5  +20.4   +5.5  161.7
+             error           0.9    0.5    0.3    0.2    0.2    0.2    0.2    0.3    0.3    0.4    0.4    0.4    0.6    0.9    0.1
+  corrected      bias           -0.3   +2.4   +2.2   +2.2   +2.4   +3.3   +4.4   +5.8   +7.5   +9.4  +11.2  +13.4  +16.5  +20.0   +5.4  163.1
+             error           0.9    0.5    0.3    0.3    0.2    0.2    0.2    0.3    0.3    0.4    0.4    0.4    0.6    0.8    0.1
+             minus 'true'   +0.2   +0.2   -0.0   -0.2   -0.4   -0.4   -0.3   -0.2   +0.0   +0.2   +0.2   +0.1   +0.0   -0.4   -0.1
+             error           0.1    0.0    0.0    0.0    0.0    0.0    0.0    0.0    0.1    0.1    0.1    0.1    0.1    0.1    0.0
+  predicted      bias           -5.2   -1.9   -1.0   +0.6   +2.0   +4.1   +6.3   +8.4  +10.4  +12.7  +14.7  +16.9  +20.0  +23.5   +5.4  187.4
+             error           0.9    0.4    0.3    0.2    0.2    0.2    0.2    0.2    0.3    0.3    0.4    0.4    0.6    0.9    0.1
+             minus 'true'   -4.8   -4.2   -3.2   -1.8   -0.8   +0.4   +1.6   +2.4   +2.9   +3.5   +3.7   +3.7   +3.5   +3.1   -0.1
+             error           0.1    0.1    0.1    0.0    0.1    0.0    0.1    0.1    0.1    0.1    0.1    0.1    0.1    0.1    0.0
+  measured       bias           +4.1   +4.6   +2.6   +0.6   -0.5   -0.1   +0.8   +2.7   +6.0   +9.5  +12.5  +15.7  +20.0  +24.7   +4.9  170.4
+             error           0.9    0.5    0.4    0.3    0.2    0.2    0.2    0.3    0.4    0.4    0.4    0.5    0.6    0.9    0.1
+             minus 'true'   +4.6   +2.4   +0.4   -1.8   -3.4   -3.8   -4.0   -3.3   -1.6   +0.3   +1.5   +2.4   +3.5   +4.3   -0.6
+             error           0.1    0.1    0.1    0.1    0.0    0.0    0.0    0.1    0.1    0.1    0.1    0.1    0.1    0.1    0.0
+2 ln L on an independent sample relative to the fit 'predicted' (c5), mean over the samples (error for one sample): c at the measured pt | at the predicted pt | at the own corrected pt, centred || errors against the generated momenta, c at the generated pt: masses | single muons
+  true c          -106.3 (36) |  -158.9 (35) |  -109.4 (36) |  -399.6 (83) | +1462.6 (121)
+  true             +17.0 (9) |   -18.0 (9) |   +19.3 (9) |  +124.2 (20) |  +469.3 (27)
+  corrected        +17.8 (10) |   -21.0 (10) |   +18.4 (10) |  +120.2 (21) |  +408.8 (27)
+  predicted         +0.0 (0) |    +0.0 (0) |    +0.0 (0) |    +0.0 (0) |    +0.0 (0)
+  measured         +69.7 (15) |   -51.2 (15) |    +1.7 (15) |   +57.1 (33) |    +0.1 (43)
+wanted factor - 1 (%) in classes of the predicted pt from     0    30    35    38    41    44    47    50    54    58    65    80   (error for one sample)
+  true                                                    -0.4  +2.2  +1.1  +0.5  +3.6  +4.3  +2.5  -0.1  +2.1  -1.2  -0.5  +2.0   (2.2 2.6 2.9 2.6 2.3 2.4 2.9 3.2 4.1 3.8 3.5 2.9)
+  corrected                                               -0.5  +2.3  +1.3  +1.0  +4.1  +4.7  +2.8  -0.2  +1.9  -1.6  -0.7  +2.0   (2.2 2.6 2.9 2.6 2.3 2.4 2.9 3.2 4.1 3.8 3.5 2.9)
+  predicted                                               +4.6  +5.9  +2.7  +1.1  +2.9  +2.3  -0.1  -2.8  -0.8  -3.9  -2.8  +0.6   (2.3 2.7 3.0 2.6 2.3 2.4 2.9 3.2 4.0 3.7 3.4 2.8)
+  measured                                                -4.4  +1.7  +3.4  +4.7  +8.9  +9.9  +6.6  +1.2  +1.3  -3.1  -2.9  -0.6   (2.1 2.6 3.0 2.7 2.4 2.5 3.0 3.3 4.1 3.7 3.4 2.8)

@@ -1,0 +1,34 @@
+[   0.9 s] 1135055 pairs in 46 declared runs, 941245 in the Z set
+[   1.6 s] 925764 pairs with |dxybs| below 5 expected widths for both muons are used in the fit of c
+[  35.5 s]   effective number of parameters 154
+[  35.5 s]   Gauss-Newton: 5 iterations, -2 ln L + penalty = -3076695.82, last step 8.9e-01
+[  69.6 s]   effective number of parameters 152
+[  69.6 s]   Gauss-Newton: 3 iterations, -2 ln L + penalty = -3080275.50, last step 5.5e-01
+[  83.6 s] resolution scale k(|eta|): 1.102 1.071 1.094 1.105 1.059 1.035 1.085 1.121 1.124 1.006 0.958 1.013 0.964 0.964 0.835
+[  83.6 s] widening with |dxybs| / expected width: 0:1.00 1:1.00 2:1.11 3:1.17 4:1.28 5:1.34; background fraction: 0:0.025 1:0.027 2:0.035 3:0.083 4:0.214 5:0.430
+[  84.6 s] mean dxybs per (eta, phi) cell: rms 0.68 um; its effect through c, removed from b(eta, phi): rms 0.90e-5 / GeV
+[ 114.4 s]   effective number of parameters 152
+[ 114.4 s]   Gauss-Newton: 4 iterations, -2 ln L + penalty = -3080319.84, last step 4.5e-04
+[ 152.3 s]   effective number of parameters 152
+[ 152.3 s]   Gauss-Newton: 5 iterations, -2 ln L + penalty = -3080320.18, last step 4.5e-04
+[ 153.6 s] placing the muons once more at their corrected pt changes this pt by 2.2e-05 (rms), 2.0e-02 (largest)
+[ 153.6 s] mean of charge * dxybs per |eta| bin, taken out in the fit (% of the expected width): -0.6 -0.8 -0.6 -1.4 -2.7 -4.3 -3.9 -2.3 -2.5 -2.7 -3.5 -4.1
+[ 153.6 s] additive constants b(eta) relative to Rochester (1e-5 / GeV): -3.15 -1.81 -1.14 -0.77 -0.02 +0.65 -0.02 +0.72 +0.23 -0.11 -0.29 -0.34 -1.77 -2.34
+[ 153.6 s] factor on c, h(eta): -2.4:+0.108 -2.2:-0.032 -2.0:-0.141 -1.8:+0.001 -1.6:+0.093 -1.4:+0.181 -1.2:+0.094 -1.0:-0.019 -0.8:-0.013 -0.4:-0.029 +0.0:+0.031 +0.4:+0.059 +0.8:-0.017 +1.0:-0.013 +1.2:+0.077 +1.4:+0.104 +1.6:-0.011 +1.8:-0.019 +2.0:+0.146 +2.2:+0.056 +2.4:-0.061
+[ 200.9 s]   tables, pass 0: rms relative error 0.0807 (3000025 points)
+[ 221.2 s]   tables, pass 1: rms relative error 0.0800 (3000025 points)
+[ 244.6 s]   tables, pass 2: rms relative error 0.0799 (3000025 points)
+[ 308.1 s]   sign safety: largest |dk| / |k| after any table 0.798 (bound 0.8); 30 of 10975 bins shrunk in 1 rounds; they carry 0.00000 of the correction
+[ 310.0 s]   slopes reduced in 56 bins to keep |b| < 0.01 / GeV (they carry 0.0285 of the correction)
+[ 312.3 s]   tables as applied: rms relative error 0.0650 below the cap in |d|, 0.1304 above; expected loss in 2 ln L per 1e6 pairs 123 (129 without saturation) of 26937
+[ 313.6 s]   scale pass 0: a0 - 1 = +0.000e+00, peaks relative to target (1e-4): J/psi +2.22, Upsilon +1.48, Z +1.47
+[ 315.0 s]   scale pass 1: a0 - 1 = +1.723e-04, peaks relative to target (1e-4): J/psi +0.49, Upsilon -0.25, Z -0.27
+[ 316.3 s]   scale pass 2: a0 - 1 = +1.714e-04, peaks relative to target (1e-4): J/psi +0.50, Upsilon -0.23, Z -0.26
+[ 361.8 s]   written tables on all 186700800 cell corners: smallest k'/k = 0.293
+[ 361.8 s] largest |dk(d) + dk(-d)| / |k| per beam-spot table: 8.9e-16 7.3e-16 8.5e-16
+[ 361.8 s] largest |b| 0.0099, |c| 2.780
+[ 362.0 s] wrote /tmp/audit3/retrain/corrections.json: bins per table [224, 5145, 6600, 7776], total 19745; peak RSS 2.90 GB
+rc=0 wall=
+20d946b20d53a06e313a69cde0a4f4732948a65b6feadc67141a58f677734ee0  /tmp/audit3/retrain/corrections.json
+20d946b20d53a06e313a69cde0a4f4732948a65b6feadc67141a58f677734ee0  /workspace/submission/corrections.json
+byte-identical

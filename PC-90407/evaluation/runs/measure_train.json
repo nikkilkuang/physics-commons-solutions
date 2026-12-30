@@ -1,0 +1,25 @@
+{
+ "cmd": [
+  "python",
+  "-I",
+  "train.py",
+  "--skim",
+  "/data/public/skim_trainval.npz",
+  "--task",
+  "/task",
+  "--manifest",
+  "/manifest/training_manifest.json",
+  "--out",
+  "/out/retrained",
+  "--seed",
+  "1"
+ ],
+ "rc": 0,
+ "wall_s": 399.0,
+ "cpu_user_s": 445.2,
+ "cpu_sys_s": 17.9,
+ "peak_rss_children_gb": 2.76,
+ "cgroup_memory_peak_gb": 2.745,
+ "cpu_affinity": 96,
+ "cpu_max": "400000 100000"
+}

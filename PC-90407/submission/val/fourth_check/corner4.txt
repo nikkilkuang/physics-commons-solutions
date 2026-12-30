@@ -1,0 +1,11 @@
+slope of the mean shift by dxybs in 1e-4 per unit of ln(predicted pt), 25-70 GeV, pairs of 81-101 GeV, held-out tables of W. a: as it is; b: with the predicted pt inside c
+  all muons                                                      muons left out  0.000 %   a -2.01 +- 0.37 (change +0.00 +- 0.00)   b -1.50 +- 0.37
+  without r > 0.4 at 0.9 < |eta| < 1.7                           muons left out  0.165 %   a -1.22 +- 0.37 (change +0.78 +- 0.09)   b -0.73 +- 0.37
+  without r > 0.4 at any |eta|                                   muons left out  0.515 %   a -1.23 +- 0.35 (change +0.78 +- 0.12)   b -0.72 +- 0.35
+  without r > 0.16 at any |eta|                                  muons left out  5.962 %   a -0.92 +- 0.33 (change +1.09 +- 0.20)   b -0.44 +- 0.33
+  without r > 0.4 and 10 or more layers at 0.9 < |eta| < 1.7     muons left out  0.095 %   a -1.21 +- 0.37 (change +0.79 +- 0.10)   b -0.72 +- 0.36
+  mean shift (1e-4) in classes of the predicted pt [25, 32, 38, 43, 48, 55, 70], r > 0.4 at 0.9 < |eta| < 1.7: +386.0 (351)  +277.3 (435)  +209.1 (562)  +132.5 (528)  +33.6 (309)  +45.1 (241)
+  mean shift (1e-4) in classes of the predicted pt [25, 32, 38, 43, 48, 55, 70], all others: +1.0 (224033)  +0.6 (293580)  +0.8 (334637)  +0.4 (321763)  +0.2 (185991)  -0.0 (111743)
+remainder with the third check's definition ((b) minus c times the mean of dxybs in classes of |eta| and predicted pt; errors from 25 Poisson resamples)
+  all muons                                a: -2.01 +- 0.45  b: -1.50 +- 0.45  c: -1.30 +- 0.46  d: |eta|: -0.69 +- 0.40  (b)-(d), |eta|: -0.81 +- 0.12  (c)-(d), |eta|: -0.61 +- 0.13  (b)-(d), |eta|, dxyErr: -0.59 +- 0.13
+  without r > 0.4 at 0.9 < |eta| < 1.7     a: -1.22 +- 0.42  b: -0.73 +- 0.42  c: -0.37 +- 0.43  d: |eta|: -0.57 +- 0.39  (b)-(d), |eta|: -0.16 +- 0.09  (c)-(d), |eta|: +0.20 +- 0.10  (b)-(d), |eta|, dxyErr: -0.01 +- 0.08

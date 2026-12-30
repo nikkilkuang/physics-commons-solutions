@@ -1,0 +1,542 @@
+{
+ "note": "one change at a time from the final model; the smooth function applied exactly (no tables) to held-out blocks, 35 train runs in 4 time-ordered blocks, 751207 pairs; two_dlnL: coefficient evaluated at the own corrected pt of the muon and dxybs relative to its mean per charge and |eta| bin (rewards neither the momentum spectrum nor a shift of the scale), relative to the final model; two_dlnL_as_applied: at the measured pt, as in the table; two_dlnL_at_predicted_pt: at the pt predicted by the partner (criterion used for c5). References: tables on the same pairs, the pilot fitted on these runs (in sample)",
+ "results": {
+  "full": {
+   "model": "final model",
+   "settings": "base=\"full\"",
+   "S": 1.20038,
+   "sigma_k": [
+    0.7523,
+    1.106,
+    1.4871
+   ],
+   "dS_influence": [
+    0.0,
+    0.0
+   ],
+   "two_dlnL": [
+    0.0,
+    0.0
+   ],
+   "two_dlnL_as_applied": [
+    0.0,
+    0.0
+   ],
+   "two_dlnL_at_predicted_pt": [
+    0.0,
+    0.0
+   ],
+   "per_block": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "effective_parameters": [
+    126,
+    119,
+    119,
+    126
+   ]
+  },
+  "noh": {
+   "model": "without h(eta)",
+   "settings": "eta_factor_sd=1e-6",
+   "S": 1.20045,
+   "sigma_k": [
+    0.7523,
+    1.1059,
+    1.4873
+   ],
+   "dS_influence": [
+    0.00035413456623121413,
+    0.00012178785164294526
+   ],
+   "two_dlnL": [
+    -69.64607462239488,
+    14.118787609352323
+   ],
+   "two_dlnL_as_applied": [
+    -67.3562110104169,
+    14.255914396397891
+   ],
+   "two_dlnL_at_predicted_pt": [
+    -69.6843194051848,
+    14.180664692849673
+   ],
+   "per_block": [
+    -12.764653558778564,
+    -16.823695499305224,
+    -18.372845205431346,
+    -21.68488035887974
+   ],
+   "effective_parameters": [
+    116,
+    110,
+    109,
+    116
+   ]
+  },
+  "nooff": {
+   "model": "without the mean offset of dxybs per (eta, phi) cell",
+   "settings": "subtract_offset=0",
+   "S": 1.2003,
+   "sigma_k": [
+    0.7512,
+    1.1059,
+    1.4875
+   ],
+   "dS_influence": [
+    0.00016929996401148905,
+    8.04084788567798e-05
+   ],
+   "two_dlnL": [
+    -33.56739776310273,
+    10.45335728160314
+   ],
+   "two_dlnL_as_applied": [
+    -33.877725382888514,
+    10.462258453606314
+   ],
+   "two_dlnL_at_predicted_pt": [
+    -34.4818370398943,
+    10.464048452467066
+   ],
+   "per_block": [
+    -4.168909850450738,
+    -10.402024760102812,
+    -5.587486110664909,
+    -13.408977041884283
+   ],
+   "effective_parameters": [
+    126,
+    119,
+    119,
+    126
+   ]
+  },
+  "nob": {
+   "model": "without b(eta)",
+   "settings": "b_eta_sd=1e-10",
+   "S": 1.2003,
+   "sigma_k": [
+    0.7521,
+    1.1064,
+    1.4867
+   ],
+   "dS_influence": [
+    1.6210304626901787e-05,
+    8.968994794466721e-05
+   ],
+   "two_dlnL": [
+    -34.93511284460849,
+    12.126987990328974
+   ],
+   "two_dlnL_as_applied": [
+    -35.18062818972378,
+    12.136624097534158
+   ],
+   "two_dlnL_at_predicted_pt": [
+    -35.332067279116046,
+    12.133877252809189
+   ],
+   "per_block": [
+    -9.82253844838576,
+    -9.48120379927468,
+    -1.6566754238848365,
+    -13.974695173063212
+   ],
+   "effective_parameters": [
+    116,
+    109,
+    109,
+    116
+   ]
+  },
+  "nor": {
+   "model": "g without r (relPtErr relative to its median)",
+   "settings": "knots_r=[100,101]",
+   "S": 1.20129,
+   "sigma_k": [
+    0.7522,
+    1.1076,
+    1.4878
+   ],
+   "dS_influence": [
+    0.001368643801848291,
+    0.00039308243369192433
+   ],
+   "two_dlnL": [
+    -1112.9054489818254,
+    67.93647234534252
+   ],
+   "two_dlnL_as_applied": [
+    -1129.520459158212,
+    71.77225292351935
+   ],
+   "two_dlnL_at_predicted_pt": [
+    -1033.2492218410634,
+    68.20704050775588
+   ],
+   "per_block": [
+    -263.88825695569074,
+    -279.11334386076624,
+    -251.4379089379595,
+    -318.4659392274091
+   ],
+   "effective_parameters": [
+    66,
+    65,
+    66,
+    65
+   ]
+  },
+  "nopt": {
+   "model": "g without pt",
+   "settings": "knots_pt=[1e5,1e6]",
+   "S": 1.20127,
+   "sigma_k": [
+    0.7508,
+    1.1066,
+    1.4893
+   ],
+   "dS_influence": [
+    0.0014973847245634308,
+    0.0003618835453531264
+   ],
+   "two_dlnL": [
+    -388.3442228103701,
+    43.52237596730835
+   ],
+   "two_dlnL_as_applied": [
+    -405.1099949126419,
+    45.3848415364183
+   ],
+   "two_dlnL_at_predicted_pt": [
+    -360.8979941574291,
+    43.96938389244585
+   ],
+   "per_block": [
+    -62.580233676411375,
+    -129.66382977656997,
+    -61.43718283608723,
+    -134.66297652130154
+   ],
+   "effective_parameters": [
+    81,
+    83,
+    83,
+    83
+   ]
+  },
+  "noeta": {
+   "model": "g without |eta|, no h(eta)",
+   "settings": "knots_abseta=[10,11] eta_factor_sd=1e-6",
+   "S": 1.20485,
+   "sigma_k": [
+    0.7518,
+    1.1079,
+    1.496
+   ],
+   "dS_influence": [
+    0.0045743393017233375,
+    0.0005332728442360181
+   ],
+   "two_dlnL": [
+    -1195.8710681795965,
+    68.81931322868695
+   ],
+   "two_dlnL_as_applied": [
+    -1139.9976253118916,
+    70.845093591315
+   ],
+   "two_dlnL_at_predicted_pt": [
+    -1185.5409535912208,
+    70.13447878126733
+   ],
+   "per_block": [
+    -244.80262495806883,
+    -333.61487534061854,
+    -260.5847837998293,
+    -356.86878408107987
+   ],
+   "effective_parameters": [
+    44,
+    44,
+    45,
+    46
+   ]
+  },
+  "nodxe": {
+   "model": "dxyErr of the track replaced by 16 um in the coefficient",
+   "settings": "base=\"no_dxyErr\"",
+   "S": 1.2017,
+   "sigma_k": [
+    0.752,
+    1.1066,
+    1.4897
+   ],
+   "dS_influence": [
+    0.0011721823333228076,
+    0.0003652623234327896
+   ],
+   "two_dlnL": [
+    -337.36948036333763,
+    46.125121778518185
+   ],
+   "two_dlnL_as_applied": [
+    -340.9825951402645,
+    46.36927384889323
+   ],
+   "two_dlnL_at_predicted_pt": [
+    -274.37366647945834,
+    46.3882001719198
+   ],
+   "per_block": [
+    -87.53412581019313,
+    -94.87866583055587,
+    -58.8368145445317,
+    -96.11987417805696
+   ],
+   "effective_parameters": [
+    136,
+    144,
+    143,
+    136
+   ]
+  },
+  "average": {
+   "model": "no per-track information: smooth average coefficient in |eta| and pt",
+   "settings": "base=\"average\" knots_r=[100,101] eta_factor_sd=1e-6",
+   "S": 1.20341,
+   "sigma_k": [
+    0.7531,
+    1.1089,
+    1.4912
+   ],
+   "dS_influence": [
+    0.003194642798414431,
+    0.0005569807084240245
+   ],
+   "two_dlnL": [
+    -1743.393788012479,
+    89.23029886609405
+   ],
+   "two_dlnL_as_applied": [
+    -1772.2983671429783,
+    91.90261503708497
+   ],
+   "two_dlnL_at_predicted_pt": [
+    -1612.0146050674205,
+    89.20503569761712
+   ],
+   "per_block": [
+    -413.0650170589779,
+    -459.1898618625685,
+    -374.9767023112705,
+    -496.162206779662
+   ],
+   "effective_parameters": [
+    60,
+    58,
+    60,
+    60
+   ]
+  },
+  "avgeta": {
+   "model": "no per-track information: average coefficient in |eta| (times median relPtErr / pt)",
+   "settings": "base=\"average\" knots_r=[100,101] knots_pt=[1e5,1e6] eta_factor_sd=1e-6",
+   "S": 1.20517,
+   "sigma_k": [
+    0.7522,
+    1.109,
+    1.4956
+   ],
+   "dS_influence": [
+    0.005325962160817706,
+    0.0006718829091668364
+   ],
+   "two_dlnL": [
+    -2225.406946592927,
+    101.2411626893415
+   ],
+   "two_dlnL_as_applied": [
+    -2240.8865313040883,
+    103.84490271954516
+   ],
+   "two_dlnL_at_predicted_pt": [
+    -2196.6745305488757,
+    101.22864370921694
+   ],
+   "per_block": [
+    -484.0907616279533,
+    -613.264085542934,
+    -471.51123966294017,
+    -656.5408597590995
+   ],
+   "effective_parameters": [
+    22,
+    22,
+    22,
+    22
+   ]
+  },
+  "nocentre": {
+   "model": "fit without taking dxybs relative to its mean per charge and |eta| bin",
+   "settings": "centre=0",
+   "S": 1.20028,
+   "sigma_k": [
+    0.7523,
+    1.106,
+    1.4869
+   ],
+   "dS_influence": [
+    4.381113819319027e-05,
+    3.370821660553587e-05
+   ],
+   "two_dlnL": [
+    -6.929447073854154,
+    4.1957855488698055
+   ],
+   "two_dlnL_as_applied": [
+    1.1889853107858697,
+    4.2151514182743295
+   ],
+   "two_dlnL_at_predicted_pt": [
+    -17.82600548402245,
+    4.191494370652277
+   ],
+   "per_block": [
+    -2.0188349549548894,
+    -4.210351095400918,
+    0.9213944773590654,
+    -1.621655500857412
+   ],
+   "effective_parameters": [
+    126,
+    119,
+    126,
+    119
+   ]
+  },
+  "predicted": {
+   "model": "fit with the muons at the pt predicted by the partner, dxybs not centred (candidate c5)",
+   "settings": "place_at=\"predicted\" centre=0",
+   "S": 1.20034,
+   "sigma_k": [
+    0.7522,
+    1.1062,
+    1.4869
+   ],
+   "dS_influence": [
+    0.00010883557748862033,
+    0.00014850258233520624
+   ],
+   "two_dlnL": [
+    -49.35023876547937,
+    13.73716301947535
+   ],
+   "two_dlnL_as_applied": [
+    -67.10209805741543,
+    18.69932182024595
+   ],
+   "two_dlnL_at_predicted_pt": [
+    39.61152675544464,
+    14.89667902343865
+   ],
+   "per_block": [
+    -15.288207586083344,
+    -10.424101307232124,
+    -6.745269386879194,
+    -16.892660485284708
+   ],
+   "effective_parameters": [
+    120,
+    119,
+    125,
+    126
+   ]
+  },
+  "measured": {
+   "model": "fit with the muons at their measured pt, dxybs not centred (placement of candidate c4, smoothing of c6)",
+   "settings": "place_at=\"measured\" centre=0",
+   "S": 1.20013,
+   "sigma_k": [
+    0.7521,
+    1.106,
+    1.4865
+   ],
+   "dS_influence": [
+    4.1837116086576556e-05,
+    0.0001236752840625789
+   ],
+   "two_dlnL": [
+    -35.90804901683386,
+    10.838779875496785
+   ],
+   "two_dlnL_as_applied": [
+    36.04621483947788,
+    13.1021303270463
+   ],
+   "two_dlnL_at_predicted_pt": [
+    -31.740138832261998,
+    11.806426544062278
+   ],
+   "per_block": [
+    -4.405522881600924,
+    -13.04093354570633,
+    -5.69277636961417,
+    -12.768816219912438
+   ],
+   "effective_parameters": [
+    127,
+    127,
+    120,
+    120
+   ]
+  },
+  "nofade": {
+   "model": "correction constant above 5 widths, without the fade to zero",
+   "settings": "base=\"full\" --tables fade_pull=[1e6,2e6]",
+   "S": 1.20079,
+   "sigma_k": [
+    0.7524,
+    1.1062,
+    1.4878
+   ],
+   "dS_influence": [
+    0.00039872401964468403,
+    0.00017677876442763962
+   ],
+   "two_dlnL": [
+    10.81786710032456,
+    24.736451235477777
+   ],
+   "two_dlnL_as_applied": [
+    10.179175501626073,
+    24.77699678503623
+   ],
+   "two_dlnL_at_predicted_pt": [
+    13.083798499978823,
+    24.804348566743638
+   ],
+   "per_block": [
+    8.597359993985961,
+    -15.056334230933906,
+    11.521000272725434,
+    5.755841064547063
+   ],
+   "effective_parameters": [
+    126,
+    119,
+    119,
+    126
+   ]
+  }
+ },
+ "references": {
+  "pilot": 1.20839,
+  "published": 1.21314,
+  "rochester": 1.29056
+ }
+}

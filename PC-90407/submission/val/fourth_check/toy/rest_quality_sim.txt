@@ -1,0 +1,28 @@
+  seed 8001 a -0.71 b -0.25 c +0.16 d: |eta| -0.14 (c)-(d), |eta| +0.30
+  seed 8002 a -1.00 b -0.50 c +0.00 d: |eta| -0.16 (c)-(d), |eta| +0.17
+  seed 8003 a -0.89 b -0.42 c +0.01 d: |eta| -0.37 (c)-(d), |eta| +0.38
+  seed 8004 a -0.48 b -0.01 c +0.44 d: |eta| -0.08 (c)-(d), |eta| +0.52
+  seed 8005 a -0.78 b -0.30 c +0.09 d: |eta| -0.32 (c)-(d), |eta| +0.42
+  seed 8006 a -0.23 b +0.27 c +0.70 d: |eta| +0.21 (c)-(d), |eta| +0.49
+  seed 8007 a -0.25 b +0.25 c +0.76 d: |eta| +0.29 (c)-(d), |eta| +0.47
+  seed 8008 a +0.07 b +0.58 c +1.06 d: |eta| +0.70 (c)-(d), |eta| +0.36
+simulation (third check's toy_make.py), 8 samples, 81-101 GeV: mean +- error of the mean (scatter of one sample)
+  a                                -0.53 +- 0.13 (0.37)
+  b                                -0.05 +- 0.14 (0.39)
+  c                                +0.40 +- 0.14 (0.40)
+  d: |eta|                         +0.02 +- 0.13 (0.36)
+  d: |eta|, dxyErr                 -0.01 +- 0.13 (0.36)
+  d: |eta|, r                      -0.02 +- 0.13 (0.36)
+  d: |eta|, r, dxyErr              -0.03 +- 0.13 (0.36)
+  (c)-(d), |eta|                   +0.39 +- 0.04 (0.12)
+  (b)-(d), |eta|                   -0.06 +- 0.05 (0.13)
+  (c)-(d), |eta|, dxyErr           +0.41 +- 0.03 (0.09)
+  (b)-(d), |eta|, dxyErr           -0.04 +- 0.04 (0.10)
+  (c)-(d), |eta|, r                +0.42 +- 0.02 (0.07)
+  (b)-(d), |eta|, r                -0.03 +- 0.03 (0.07)
+  (c)-(d), |eta|, r, dxyErr        +0.43 +- 0.02 (0.07)
+  (b)-(d), |eta|, r, dxyErr        -0.02 +- 0.03 (0.07)
+
+real	2m11.827s
+user	2m2.335s
+sys	0m11.064s

@@ -1,0 +1,6 @@
+Rochester                                        S 1.29056  Rochester - S +0.00000
+placebo-trained table on the placebo data        S 1.29000  Rochester - S +0.00056
+only its first table (Rochester with b(eta))     S 1.29115  Rochester - S -0.00059
+placebo-trained table on the real data           S 1.28499  Rochester - S +0.00557
+submitted table on the real data                 S 1.19962  Rochester - S +0.09094
+rms of the dxybs correction: placebo-trained 2.29e-03, submitted 1.08e-02

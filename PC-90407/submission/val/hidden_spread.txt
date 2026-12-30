@@ -1,0 +1,108 @@
+# How much does the best coefficient of a single track scatter around the c used in the table, and can an allowed input show it? (held-out pairs of W, tables of the folds; no choice depends on this)
+
+## 1. Scatter v from the width of the peak as a function of the size of the correction (work/c6/hidden/hidden2.py)
+925764 pairs with both muons within 5 widths; rms of x / relPtErr 0.391
+
+added spread v0 = 0 (v0^2 = 0.00, seed 0): 2 lnL - maximum 0.00:-8.2  0.01:-4.6  0.02:-2.2  0.04:0.0  0.07:-1.8  0.12:-13.9  0.20:-49.6
+  best v^2 +0.049 +- 0.019 (parabola), 2 lnL falls by 3.84 at v^2 = 0.078, v = 0.28
+  w: [1.    1.008 1.118 1.199 1.288 1.394] 
+  kappa(r) in three regions of |eta|: [1.003 1.054 1.151 0.981 0.872 0.747] [3.767 1.086 0.852 0.795 0.808 0.789] [1.702 1.071 0.977 0.911 0.761 0.637]
+
+added spread v0 = 0.3 (v0^2 = 0.09, seed 1000): 2 lnL - maximum 0.02:-18.3  0.05:-7.7  0.09:-0.7  0.13:0.0  0.18:-5.6  0.25:-24.2
+  best v^2 +0.121 +- 0.026 (parabola), 2 lnL falls by 3.84 at v^2 = 0.164, v = 0.41
+
+added spread v0 = 0.3 (v0^2 = 0.09, seed 1001): 2 lnL - maximum 0.02:-28.2  0.05:-13.9  0.09:-3.2  0.13:0.0  0.18:-3.7  0.25:-19.0
+  best v^2 +0.141 +- 0.025 (parabola), 2 lnL falls by 3.84 at v^2 = 0.181, v = 0.43
+
+added spread v0 = 0.5 (v0^2 = 0.25, seed 1002): 2 lnL - maximum 0.12:-24.3  0.18:-8.1  0.25:0.0  0.33:-0.6  0.42:-12.7
+  best v^2 +0.291 +- 0.034 (parabola), 2 lnL falls by 3.84 at v^2 = 0.354, v = 0.59
+
+S of the held-out pairs 1.20077
+  a spread of 0.1 costs S +0.00126 +- 0.00011 GeV
+  a spread of 0.2 costs S +0.00409 +- 0.00010 GeV
+  a spread of 0.3 costs S +0.00852 +- 0.00023 GeV
+  a spread of 0.5 costs S +0.02150 +- 0.00010 GeV
+
+## 2. The same in classes of tracks (where.py). Values below zero are not physical: the noise model has errors of the same size as v^2
+v^2 +- error (share of the class in the squared correction)
+one v^2                            2 dlnL    8.4   all: +0.046+-0.017 (100 %)
+|eta|                              2 dlnL   46.7   <0.9: -0.069+-0.000 (8 %)  0.9-1.6: +0.113+-0.030 (32 %)  1.6-2.0: +0.128+-0.066 (9 %)  >2.0: -0.091+-0.000 (51 %)
+r = ln(relPtErr / median)          2 dlnL   17.1   <-0.1: -0.180+-0.088 (10 %)  -0.1-0.1: -0.151+-0.086 (36 %)  0.1-0.3: -0.027+-0.058 (20 %)  >0.3: +0.048+-0.019 (34 %)
+tracker layers                     2 dlnL   10.3   <11: +0.026+-0.031 (27 %)  11-13: +0.023+-0.032 (42 %)  13-15: +0.070+-0.031 (22 %)  >15: +0.045+-0.026 (9 %)
+signed eta                         2 dlnL   39.4   <-1.6: -0.073+-0.025 (30 %)  -1.6--0.9: +0.129+-0.040 (16 %)  -0.9-0: -0.300+-0.000 (4 %)  0-0.9: +0.115+-0.173 (4 %)  0.9-1.6: +0.079+-0.041 (15 %)  >1.6: -0.102+-0.007 (31 %)
+phi                                2 dlnL   17.5   <-2.36: +0.030+-0.034 (12 %)  -2.36--1.57: +0.016+-0.028 (14 %)  -1.57--0.79: +0.073+-0.040 (13 %)  -0.79-0: +0.166+-0.060 (12 %)  0-0.79: +0.066+-0.048 (12 %)  0.79-1.57: +0.051+-0.037 (12 %)  1.57-2.36: +0.008+-0.033 (13 %)  >2.36: +0.037+-0.041 (13 %)
+one v^2, |d| below 4 widths        2 dlnL   10.0   all: +0.059+-0.021 (100 %)
+one v^2, |d| below 3 widths        2 dlnL   16.6   all: +0.102+-0.029 (100 %)
+
+## 3. Factor on the correction wanted by the peak in classes of |dxybs| in expected widths (shape_u.py)
+classes of |dxybs| / s_d:            0.0-0.4      0.4-0.8      0.8-1.2      1.2-1.6      1.6-2.0      2.0-2.5      2.5-3.0      3.0-4.0      4.0-5.0    
+noise model with widening            0.889(0.059)  1.017(0.025)  1.010(0.018)  0.986(0.015)  0.988(0.016)  1.000(0.015)  0.998(0.018)  1.001(0.017)  1.000(0.023)   2 dlnL 6
+without widening                     0.898(0.058)  1.019(0.025)  1.010(0.017)  0.986(0.015)  0.987(0.015)  0.999(0.014)  0.997(0.016)  0.996(0.015)  0.990(0.021)   2 dlnL 6
+no background term                   0.889(0.059)  1.018(0.025)  1.010(0.018)  0.986(0.015)  0.988(0.015)  0.999(0.015)  0.997(0.017)  1.002(0.016)  1.004(0.020)   2 dlnL 6
+block 0                              1.034(0.151)  0.920(0.063)  1.072(0.044)  0.975(0.039)  0.990(0.039)  0.942(0.039)  1.022(0.046)  1.026(0.044)  0.912(0.061)   2 dlnL 9
+block 1                              0.761(0.119)  1.009(0.052)  0.991(0.037)  1.008(0.032)  1.005(0.032)  1.005(0.032)  1.025(0.036)  0.999(0.034)  1.033(0.046)   2 dlnL 5
+block 2                              0.913(0.141)  1.052(0.059)  1.013(0.042)  0.999(0.037)  0.985(0.037)  1.026(0.037)  1.025(0.043)  0.950(0.040)  1.127(0.058)   2 dlnL 7
+block 3                              0.922(0.122)  1.063(0.052)  1.006(0.036)  0.960(0.032)  0.968(0.032)  1.049(0.031)  0.970(0.036)  1.016(0.034)  1.030(0.048)   2 dlnL 8
+block 4                              0.866(0.129)  1.020(0.056)  0.987(0.039)  0.989(0.034)  0.995(0.035)  0.958(0.033)  0.961(0.039)  1.009(0.037)  0.903(0.052)   2 dlnL 8
+larger |eta| 0-0.9                   0.681(0.180)  0.928(0.080)  1.040(0.057)  1.034(0.051)  0.936(0.053)  1.053(0.056)  0.937(0.073)  1.121(0.083)  0.961(0.149)   2 dlnL 11
+larger |eta| 0.9-1.6                 0.824(0.102)  0.975(0.043)  1.000(0.030)  0.984(0.027)  1.006(0.027)  1.018(0.027)  0.992(0.031)  1.007(0.029)  1.041(0.036)   2 dlnL 5
+larger |eta| 1.6-2.4                 0.965(0.078)  1.058(0.033)  1.011(0.023)  0.980(0.020)  0.987(0.020)  0.984(0.020)  1.007(0.023)  0.990(0.021)  0.979(0.031)   2 dlnL 7
+
+## 4. Boosted trees for a factor on the correction, pt not among the inputs (trees.py)
+925764 pairs; overall factor 0.9967 +- 0.0059, 2 dlnL 0.3; perfect knowledge of a spread of 0.2 would be worth about 1131
+|eta|, r, dxyErr                      8 leaves, held-out 2 dlnL after n trees  10: +8+-4 (rms 0.014)  20: +13+-7 (rms 0.021)  40: +12+-10 (rms 0.034)  80: +11+-15 (rms 0.050)  120: +11+-18 (rms 0.060)
+|eta|, r, dxyErr                     24 leaves, held-out 2 dlnL after n trees  10: +18+-7 (rms 0.025)  20: +17+-11 (rms 0.040)  40: +3+-17 (rms 0.059)  80: -51+-23 (rms 0.085)  120: -98+-28 (rms 0.105)
++ layers, stations, dzErr             8 leaves, held-out 2 dlnL after n trees  10: +15+-5 (rms 0.012)  20: +26+-8 (rms 0.020)  40: +36+-11 (rms 0.031)  80: +37+-16 (rms 0.047)  120: +30+-19 (rms 0.060)
++ layers, stations, dzErr            24 leaves, held-out 2 dlnL after n trees  10: +33+-8 (rms 0.028)  20: +44+-12 (rms 0.040)  40: +37+-17 (rms 0.057)  80: +5+-24 (rms 0.085)  120: -43+-29 (rms 0.105)
++ signed eta, phi, charge             8 leaves, held-out 2 dlnL after n trees  10: +15+-5 (rms 0.014)  20: +25+-7 (rms 0.022)  40: +38+-11 (rms 0.032)  80: +45+-16 (rms 0.046)  120: +45+-19 (rms 0.057)
++ signed eta, phi, charge            24 leaves, held-out 2 dlnL after n trees  10: +33+-7 (rms 0.023)  20: +49+-12 (rms 0.036)  40: +46+-17 (rms 0.053)  80: +17+-25 (rms 0.077)  120: -17+-29 (rms 0.095)
++ |d| in widths (everything but pt)   8 leaves, held-out 2 dlnL after n trees  10: +26+-5 (rms 0.048)  20: +48+-7 (rms 0.080)  40: +85+-12 (rms 0.180)  80: +125+-17 (rms 0.291)  120: +138+-21 (rms 0.364)
++ |d| in widths (everything but pt)  24 leaves, held-out 2 dlnL after n trees  10: +68+-8 (rms 0.146)  20: +115+-12 (rms 0.274)  40: +147+-18 (rms 0.431)  80: +149+-26 (rms 0.586)  120: +134+-31 (rms 0.711)
+eta, phi                              8 leaves, held-out 2 dlnL after n trees  10: +13+-5 (rms 0.015)  20: +19+-8 (rms 0.025)  40: +23+-11 (rms 0.036)  80: +14+-15 (rms 0.047)  120: +3+-18 (rms 0.055)
+4a. the factor acts on dxybs relative to its mean (trees_centred.py)
++ |d| in widths (everything but pt)   8 leaves, held-out 2 dlnL after n trees  10: +22+-5 (rms 0.038)  20: +45+-8 (rms 0.072)  40: +78+-11 (rms 0.131)  80: +116+-17 (rms 0.237)  120: +130+-21 (rms 0.312)
+4b. ... and the common factor on all masses fitted first (trees_scale.py)
+common factor on all masses: best +3.78e-04 +- 3.2e-05, 2 dlnL 143
+charge, eta, phi, |d|                 8 leaves, held-out 2 dlnL after n trees  10: +12+-5 (rms 0.019)  20: +16+-7 (rms 0.028)  40: +15+-11 (rms 0.039)  80: +1+-15 (rms 0.061)  120: -13+-17 (rms 0.076)
+charge, eta, phi, |d|                24 leaves, held-out 2 dlnL after n trees  10: +10+-8 (rms 0.036)  20: +4+-12 (rms 0.051)  40: -7+-16 (rms 0.072)  80: -45+-22 (rms 0.117)  120: -96+-27 (rms 0.167)
++ |d| in widths (everything but pt)   8 leaves, held-out 2 dlnL after n trees  10: +22+-5 (rms 0.044)  20: +44+-8 (rms 0.078)  40: +72+-12 (rms 0.126)  80: +105+-17 (rms 0.203)  120: +120+-21 (rms 0.258)
++ |d| in widths (everything but pt)  24 leaves, held-out 2 dlnL after n trees  10: +56+-8 (rms 0.114)  20: +83+-12 (rms 0.162)  40: +98+-18 (rms 0.210)  80: +120+-26 (rms 0.356)  120: +108+-31 (rms 0.459)
+|eta|, r, dxyErr, |d|                 8 leaves, held-out 2 dlnL after n trees  10: +36+-5 (rms 0.107)  20: +54+-8 (rms 0.150)  40: +72+-12 (rms 0.207)  80: +100+-17 (rms 0.308)  120: +114+-22 (rms 0.396)
+|eta|, r, dxyErr, |d|                24 leaves, held-out 2 dlnL after n trees  10: +56+-9 (rms 0.190)  20: +96+-13 (rms 0.288)  40: +123+-19 (rms 0.400)  80: +119+-26 (rms 0.536)  120: +91+-31 (rms 0.671)
+4c. ... and a free momentum-scale map of the same inputs fitted first (trees_nuisance.py). What 4 to 4b seem to gain with |d| is this scale map: it follows the momentum spectrum
++ |d| in widths (everything but pt)  nuisance scale map: held-out 2 dlnL +3804+-128, rms 2.7e-03
++ |d| in widths (everything but pt)   8 leaves, held-out 2 dlnL after n trees  10: +14+-5 (rms 0.014)  20: +23+-7 (rms 0.021)  40: +33+-11 (rms 0.032)  80: +38+-16 (rms 0.051)  120: +30+-19 (rms 0.066)
+|eta|, r, dxyErr, |d|                nuisance scale map: held-out 2 dlnL +3407+-124, rms 2.7e-03
+|eta|, r, dxyErr, |d|                 8 leaves, held-out 2 dlnL after n trees  10: +12+-5 (rms 0.015)  20: +14+-7 (rms 0.023)  40: +14+-11 (rms 0.034)  80: +23+-14 (rms 0.054)  120: +16+-17 (rms 0.070)
+
+## 5. Does the best factor differ between fine cells of the allowed inputs? Variance-component test (cells.py)
+925764 pairs; factor 0.9997 +- 0.0062; var(g) / information 1.050
+
+cells | number | tau^2 +- error | tau (rms scatter of the best factor between the cells), 95 % upper limit
+eta 24 x phi 16                                    384   +0.0023 +- 0.0016 (random cells: mean -0.0004)   tau = 0.048, below 0.070
+eta 48 x phi 32                                   1536   +0.0032 +- 0.0019 (random cells: mean -0.0005)   tau = 0.056, below 0.080
+eta 96 x phi 64                                   6144   +0.0017 +- 0.0049 (random cells: mean -0.0004)   tau = 0.041, below 0.099
+eta 96 x phi 128                                 12288   +0.0024 +- 0.0057 (random cells: mean +0.0002)   tau = 0.049, below 0.108
+eta 24 x phi 512                                 12288   +0.0077 +- 0.0070 (random cells: mean +0.0018)   tau = 0.088, below 0.139
+eta 48 x phi 32 x charge                          3072   +0.0027 +- 0.0031 (random cells: mean -0.0001)   tau = 0.052, below 0.088
+eta 480                                            480   +0.0003 +- 0.0012 (random cells: mean -0.0008)   tau = 0.017, below 0.047
+|eta| 12 x r 20 x dxyErr 20                       4788   +0.0015 +- 0.0054 (random cells: mean +0.0005)   tau = 0.039, below 0.101
+|eta| 24 x dzErr 20 x dxyErr 20                   7661   +0.0024 +- 0.0048 (random cells: mean -0.0008)   tau = 0.049, below 0.102
+|eta| 24 x r 20 x dzErr 20                        8003   -0.0015 +- 0.0044 (random cells: mean -0.0003)   tau = 0.000, below 0.076
+|eta| 24 x layers x stations x r 10               4605   +0.0010 +- 0.0040 (random cells: mean +0.0011)   tau = 0.032, below 0.087
+|eta| 12 x r 8 x dxyErr 8 x dzErr 8 x layers     26578   -0.0054 +- 0.0060 (random cells: mean -0.0013)   tau = 0.000, below 0.067
+
+harmonics in phi at radius R: largest chi2 (2 degrees of freedom) for N = 1 ... 120, amplitude there; regions of |eta|
+  |eta| 1.6-2.4, R 0 cm, N 92: chi2 24.2, amplitude 0.061
+  |eta| 1.6-2.4, R 4.4 cm, N 92: chi2 23.8, amplitude 0.061
+  |eta| 1.6-2.4, R 7.3 cm, N 92: chi2 23.4, amplitude 0.060
+  |eta| 1.6-2.4, R 10.2 cm, N 92: chi2 23.1, amplitude 0.060
+  |eta| 1.6-2.4, R 25.5 cm, N 92: chi2 20.1, amplitude 0.056
+  |eta| 0-0.9, R 0 cm, N 2: chi2 18.8, amplitude 0.105
+  |eta| 0-0.9, R 4.4 cm, N 2: chi2 18.8, amplitude 0.105
+  |eta| 0-0.9, R 7.3 cm, N 2: chi2 18.8, amplitude 0.105
+  |eta| 0-0.9, R 10.2 cm, N 2: chi2 18.8, amplitude 0.105
+  |eta| 0-0.9, R 25.5 cm, N 2: chi2 18.8, amplitude 0.105
+  |eta| 0-0.9, R 34 cm, N 2: chi2 18.8, amplitude 0.105
+  |eta| 0-0.9, R 42 cm, N 2: chi2 18.8, amplitude 0.105
+  (5,040 correlated tests: chi2 of 17 to 19 is expected for the largest one by chance)

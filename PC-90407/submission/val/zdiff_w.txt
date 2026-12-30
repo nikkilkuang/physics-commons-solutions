@@ -1,0 +1,13 @@
+eta edges [-2.4, -1.6, -0.8, 0.0, 0.8, 1.6, 2.4]
+mu+ -2.4..-1.6: Rochester -0.052  pilot -0.055  this work -0.026  (+- 0.017; this work - Rochester +- 0.006)
+mu+ -1.6..-0.8: Rochester -0.011  pilot -0.005  this work -0.005  (+- 0.010; this work - Rochester +- 0.005)
+mu+ -0.8..+0.0: Rochester +0.016  pilot +0.018  this work +0.005  (+- 0.009; this work - Rochester +- 0.004)
+mu+ +0.0..+0.8: Rochester +0.010  pilot +0.018  this work +0.001  (+- 0.007; this work - Rochester +- 0.004)
+mu+ +0.8..+1.6: Rochester +0.001  pilot -0.001  this work -0.005  (+- 0.012; this work - Rochester +- 0.003)
+mu+ +1.6..+2.4: Rochester -0.055  pilot -0.050  this work -0.031  (+- 0.016; this work - Rochester +- 0.010)
+mu- -2.4..-1.6: Rochester -0.038  pilot -0.024  this work -0.052  (+- 0.012; this work - Rochester +- 0.004)
+mu- -1.6..-0.8: Rochester +0.000  pilot +0.004  this work -0.003  (+- 0.008; this work - Rochester +- 0.005)
+mu- -0.8..+0.0: Rochester -0.002  pilot -0.004  this work -0.001  (+- 0.007; this work - Rochester +- 0.002)
+mu- +0.0..+0.8: Rochester +0.007  pilot +0.005  this work +0.010  (+- 0.009; this work - Rochester +- 0.003)
+mu- +0.8..+1.6: Rochester -0.012  pilot -0.009  this work -0.010  (+- 0.009; this work - Rochester +- 0.004)
+mu- +1.6..+2.4: Rochester -0.012  pilot -0.002  this work -0.020  (+- 0.014; this work - Rochester +- 0.009)
