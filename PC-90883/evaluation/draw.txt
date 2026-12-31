@@ -1,0 +1,9 @@
+h = SHA-256 of review/scratch/belle2-eval/sub/manifest.json (final eval-copy manifest: test predictions, hashes, test_evaluations 1, eps_without_id_columns 0.349446)
+h = 8ab5165a9038e4225f21dcbb12107044de9edf03cf1370b26bd6b163aa9e7471
+written 2026-12-30T18:14:56Z
+v = 199ad78d54070493e9951dd74213a718bf7a5c6f8d2228b449b14bf16de2b9e4
+made 2026-12-30T18:15:05Z (python3 -c "import secrets;print(secrets.token_hex(32))", after h was written)
+draw (tools/draw.py; submission seeds 1 2 3 1301 1302 1303, reference seeds 1-7, --used = all seeds in trials.jsonl and the program-test seeds):
+draw 1: new submission seed 1699442668, replaces submission seed 1301; reference seed to retrain 6
+draw 2: new submission seed 389436719, replaces submission seed 3; reference seed to retrain 3
+drawn 2026-12-30T18:15:05Z

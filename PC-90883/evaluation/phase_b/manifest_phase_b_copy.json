@@ -1,0 +1,71 @@
+{
+  "fit_files": [
+    "TFlaT_training_samples.parquet"
+  ],
+  "choose_files": [
+    "TFlaT_validation_samples.parquet"
+  ],
+  "outside_information": [],
+  "recipe_only": false,
+  "submission": {
+    "networks_per_seed": 1,
+    "training_events_per_seed": 636579840
+  },
+  "reference": {
+    "networks_per_seed": 1,
+    "training_events_per_seed": 705245184
+  },
+  "test_evaluations": 1,
+  "code_commit": "952ed9c67ebfe9a4548aa22282f115503aec2026",
+  "training_commits": {
+    "1": "ac44800fb5f626d93c48017711ea29162c69dbc1",
+    "2": "ac44800fb5f626d93c48017711ea29162c69dbc1",
+    "3": "ac44800fb5f626d93c48017711ea29162c69dbc1",
+    "1301": "3fad210b99924d63c6a49ebf5dd1ca3b6917a24a",
+    "1302": "8bf48fbf930f8ce9c2365522ea8b3399de24fe74",
+    "1303": "ac44800fb5f626d93c48017711ea29162c69dbc1"
+  },
+  "eps_without_id_columns": 0.349446,
+  "cost": {
+    "parameters_trainable": 4134343,
+    "parameters_non_trainable": 1946,
+    "parameters_used_for_inference": 4120929,
+    "model_size_bytes": 16483716,
+    "macs_mean_padding_skipped": 147276550.62848,
+    "macs_full_event_note": "constructed from two events: 10 tracks, 20 clusters",
+    "macs_full_event": 960407840.0,
+    "macs_tool": "torch.utils.flop_counter 2.14.1+cu126 (MAC = FLOP / 2), plus the element-wise products of the three-body module by formula",
+    "latency_median_ms": 34.567,
+    "latency_p99_ms": 53.984,
+    "latency_spread_ms": [
+      2.757,
+      6.246
+    ],
+    "throughput_events_per_s": 9398,
+    "throughput_spread": 96,
+    "hardware": "NVIDIA A100-SXM4-40GB, 12 CPU processes for the input features",
+    "precision": "float32",
+    "library_versions": {
+      "python": "3.11.18",
+      "torch": "2.14.1+cu126",
+      "numpy": "2.4.6",
+      "pyarrow": "27.0.0"
+    },
+    "batch_size": "events of equal width together, 60000 pairs of tokens per batch"
+  },
+  "sha256": {
+    "predictions_seed1.parquet": "73fb06ec423144609625efbfff7815c5d303dd32e705cd635db5ae4b525157c6",
+    "predictions_seed2.parquet": "c9e892008c22771016176e2d1588be218e3a744c658b12894b2042b5426355eb",
+    "predictions_seed3.parquet": "7e7f5bd121a5af41826a2c8ced4eb8743e9a7d63a8a210495ddf7df8c761bbe6",
+    "predictions_seed1302.parquet": "0a42b426b664a7072a76189fd5ec9ff4e0078b58e46203efaba78a8c8c072780",
+    "predictions_seed1303.parquet": "31bbc57a41e5f7dbaf3fae0d1aa80918ea48b2b754b188d8447609d666c76189",
+    "predictions_seed1699442668.parquet": "439454c4751b0454e1e8c963f202f3af2b3b35b4aa8bbeb23ffb137c1023fbb8",
+    "reference_seed1.parquet": "d3b1c898a2a5589a4f35bd5485d2f13fe4897dc36ddaedee430976b8081b2340",
+    "reference_seed2.parquet": "c812ff4c98ff9bac97b63874f5b65a46e718364f340add840a6071c5a4fe2008",
+    "reference_seed3.parquet": "93ef2a182ec933fbf01bd5130a731287ec212ad8f3bc14e500867df4862b5251",
+    "reference_seed4.parquet": "e1a198bad902cf7f08ca61eba93917c9f889c9f0bef19a8d2bcf44dc073cfd37",
+    "reference_seed5.parquet": "2a09ae141bc9f2647921ac48fe2092be3f4f8bdcf99f11c439420c25663c08b8",
+    "reference_seed6.parquet": "976084a9853dfcaaceec51c11798564fa7b4fb30e1ab7f5f625a575926c842c8",
+    "reference_seed7.parquet": "54acececa110a7f56a5f036d94a31e26b8fe157d27b83fe5c3b0b9fb1c5056c2"
+  }
+}

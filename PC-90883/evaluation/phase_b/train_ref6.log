@@ -1,0 +1,514 @@
+start 2026-12-30T18:15:29Z seed 6
+TensorFlow sees 1 GPU(s) /physical_device:GPU:0
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798654539.662707     242 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+I0000 00:00:1798654545.742994     242 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 38480 MB memory:  -> device: 0, name: NVIDIA A100-SXM4-40GB, pci bus id: 0000:90:1c.0, compute capability: 8.0
+Model: "functional_1"
+┏━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┓
+┃ Layer (type)        ┃ Output Shape      ┃    Param # ┃ Connected to      ┃
+┡━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━┩
+│ input_layer         │ (None, 394)       │          0 │ -                 │
+│ (InputLayer)        │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ nan_to_num          │ (None, 394)       │          0 │ input_layer[0][0] │
+│ (NanToNum)          │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ clip (Clip)         │ (None, 394)       │          0 │ nan_to_num[0][0]  │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ get_item (GetItem)  │ (None, 270)       │          0 │ clip[0][0]        │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ get_item_1          │ (None, 120)       │          0 │ clip[0][0]        │
+│ (GetItem)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ get_item_2          │ (None, 4)         │          0 │ clip[0][0]        │
+│ (GetItem)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ reshape (Reshape)   │ (None, 10, 27)    │          0 │ get_item[0][0]    │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ reshape_1 (Reshape) │ (None, 20, 6)     │          0 │ get_item_1[0][0]  │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ reshape_2 (Reshape) │ (None, 1, 4)      │          0 │ get_item_2[0][0]  │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ not_equal           │ (None, 10, 27)    │          0 │ reshape[0][0]     │
+│ (NotEqual)          │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ not_equal_1         │ (None, 20, 6)     │          0 │ reshape_1[0][0]   │
+│ (NotEqual)          │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ not_equal_2         │ (None, 1, 4)      │          0 │ reshape_2[0][0]   │
+│ (NotEqual)          │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ masking (Masking)   │ (None, 10, 27)    │          0 │ reshape[0][0]     │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ any (Any)           │ (None, 10)        │          0 │ not_equal[0][0]   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ masking_1 (Masking) │ (None, 20, 6)     │          0 │ reshape_1[0][0]   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ any_1 (Any)         │ (None, 20)        │          0 │ not_equal_1[0][0] │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ masking_2 (Masking) │ (None, 1, 4)      │          0 │ reshape_2[0][0]   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ any_2 (Any)         │ (None, 1)         │          0 │ not_equal_2[0][0] │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ batch_normalization │ (None, 10, 27)    │        108 │ masking[0][0],    │
+│ (BatchNormalizatio… │                   │            │ any[0][0]         │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ batch_normalizatio… │ (None, 20, 6)     │         24 │ masking_1[0][0],  │
+│ (BatchNormalizatio… │                   │            │ any_1[0][0]       │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ batch_normalizatio… │ (None, 1, 4)      │         16 │ masking_2[0][0],  │
+│ (BatchNormalizatio… │                   │            │ any_2[0][0]       │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_trk_dens… │ (None, 10, 128)   │      3,584 │ batch_normalizat… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_ecl_dens… │ (None, 20, 128)   │        896 │ batch_normalizat… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_roe_dens… │ (None, 1, 128)    │        640 │ batch_normalizat… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_trk_drop… │ (None, 10, 128)   │          0 │ Embedding_trk_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_ecl_drop… │ (None, 20, 128)   │          0 │ Embedding_ecl_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_roe_drop… │ (None, 1, 128)    │          0 │ Embedding_roe_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_trk_batc… │ (None, 10, 128)   │        512 │ Embedding_trk_dr… │
+│ (BatchNormalizatio… │                   │            │ any[0][0]         │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_ecl_batc… │ (None, 20, 128)   │        512 │ Embedding_ecl_dr… │
+│ (BatchNormalizatio… │                   │            │ any_1[0][0]       │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_roe_batc… │ (None, 1, 128)    │        512 │ Embedding_roe_dr… │
+│ (BatchNormalizatio… │                   │            │ any_2[0][0]       │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_trk_dens… │ (None, 10, 128)   │     16,512 │ Embedding_trk_ba… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_ecl_dens… │ (None, 20, 128)   │     16,512 │ Embedding_ecl_ba… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_roe_dens… │ (None, 1, 128)    │     16,512 │ Embedding_roe_ba… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_trk_drop… │ (None, 10, 128)   │          0 │ Embedding_trk_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_ecl_drop… │ (None, 20, 128)   │          0 │ Embedding_ecl_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ Embedding_roe_drop… │ (None, 1, 128)    │          0 │ Embedding_roe_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ my_concatenate      │ (None, 31, 128)   │          0 │ Embedding_trk_dr… │
+│ (MyConcatenate)     │                   │            │ Embedding_ecl_dr… │
+│                     │                   │            │ Embedding_roe_dr… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ multihead_attentio… │ (None, 31, 128)   │    263,808 │ my_concatenate[0… │
+│ (MultiHeadAttentio… │                   │            │ my_concatenate[0… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection1_0  │ (None, 31, 128)   │          0 │ multihead_attent… │
+│ (Add)               │                   │            │ my_concatenate[0… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm1_0       │ (None, 31, 128)   │        256 │ skip_connection1… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_0_dens… │ (None, 31, 384)   │     49,536 │ layer_norm1_0[0]… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_0_dens… │ (None, 31, 128)   │     49,280 │ feedforward_0_de… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_0_drop… │ (None, 31, 128)   │          0 │ feedforward_0_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection2_0  │ (None, 31, 128)   │          0 │ feedforward_0_dr… │
+│ (Add)               │                   │            │ layer_norm1_0[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm2_0       │ (None, 31, 128)   │        256 │ skip_connection2… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ multihead_attentio… │ (None, 31, 128)   │    263,808 │ layer_norm2_0[0]… │
+│ (MultiHeadAttentio… │                   │            │ layer_norm2_0[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection1_1  │ (None, 31, 128)   │          0 │ multihead_attent… │
+│ (Add)               │                   │            │ layer_norm2_0[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm1_1       │ (None, 31, 128)   │        256 │ skip_connection1… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_1_dens… │ (None, 31, 384)   │     49,536 │ layer_norm1_1[0]… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_1_dens… │ (None, 31, 128)   │     49,280 │ feedforward_1_de… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_1_drop… │ (None, 31, 128)   │          0 │ feedforward_1_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection2_1  │ (None, 31, 128)   │          0 │ feedforward_1_dr… │
+│ (Add)               │                   │            │ layer_norm1_1[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm2_1       │ (None, 31, 128)   │        256 │ skip_connection2… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ multihead_attentio… │ (None, 31, 128)   │    263,808 │ layer_norm2_1[0]… │
+│ (MultiHeadAttentio… │                   │            │ layer_norm2_1[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection1_2  │ (None, 31, 128)   │          0 │ multihead_attent… │
+│ (Add)               │                   │            │ layer_norm2_1[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm1_2       │ (None, 31, 128)   │        256 │ skip_connection1… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_2_dens… │ (None, 31, 384)   │     49,536 │ layer_norm1_2[0]… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_2_dens… │ (None, 31, 128)   │     49,280 │ feedforward_2_de… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_2_drop… │ (None, 31, 128)   │          0 │ feedforward_2_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection2_2  │ (None, 31, 128)   │          0 │ feedforward_2_dr… │
+│ (Add)               │                   │            │ layer_norm1_2[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm2_2       │ (None, 31, 128)   │        256 │ skip_connection2… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ multihead_attentio… │ (None, 31, 128)   │    263,808 │ layer_norm2_2[0]… │
+│ (MultiHeadAttentio… │                   │            │ layer_norm2_2[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection1_3  │ (None, 31, 128)   │          0 │ multihead_attent… │
+│ (Add)               │                   │            │ layer_norm2_2[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm1_3       │ (None, 31, 128)   │        256 │ skip_connection1… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_3_dens… │ (None, 31, 384)   │     49,536 │ layer_norm1_3[0]… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_3_dens… │ (None, 31, 128)   │     49,280 │ feedforward_3_de… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_3_drop… │ (None, 31, 128)   │          0 │ feedforward_3_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection2_3  │ (None, 31, 128)   │          0 │ feedforward_3_dr… │
+│ (Add)               │                   │            │ layer_norm1_3[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm2_3       │ (None, 31, 128)   │        256 │ skip_connection2… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ multihead_attentio… │ (None, 31, 128)   │    263,808 │ layer_norm2_3[0]… │
+│ (MultiHeadAttentio… │                   │            │ layer_norm2_3[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection1_4  │ (None, 31, 128)   │          0 │ multihead_attent… │
+│ (Add)               │                   │            │ layer_norm2_3[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm1_4       │ (None, 31, 128)   │        256 │ skip_connection1… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_4_dens… │ (None, 31, 384)   │     49,536 │ layer_norm1_4[0]… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ concatenate         │ (None, 31)        │          0 │ any[0][0],        │
+│ (Concatenate)       │                   │            │ any_1[0][0],      │
+│                     │                   │            │ any_2[0][0]       │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_4_dens… │ (None, 31, 128)   │     49,280 │ feedforward_4_de… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or          │ (None, 31)        │          0 │ concatenate[0][0… │
+│ (LogicalOr)         │                   │            │ concatenate[0][0] │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_4_drop… │ (None, 31, 128)   │          0 │ feedforward_4_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or_1        │ (None, 31)        │          0 │ logical_or[0][0], │
+│ (LogicalOr)         │                   │            │ logical_or[0][0]  │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection2_4  │ (None, 31, 128)   │          0 │ feedforward_4_dr… │
+│ (Add)               │                   │            │ layer_norm1_4[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or_2        │ (None, 31)        │          0 │ logical_or_1[0][… │
+│ (LogicalOr)         │                   │            │ logical_or_1[0][… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm2_4       │ (None, 31, 128)   │        256 │ skip_connection2… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or_3        │ (None, 31)        │          0 │ logical_or_2[0][… │
+│ (LogicalOr)         │                   │            │ logical_or_2[0][… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ multihead_attentio… │ (None, 31, 128)   │    263,808 │ layer_norm2_4[0]… │
+│ (MultiHeadAttentio… │                   │            │ layer_norm2_4[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or_4        │ (None, 31)        │          0 │ logical_or_3[0][… │
+│ (LogicalOr)         │                   │            │ logical_or_3[0][… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection1_5  │ (None, 31, 128)   │          0 │ multihead_attent… │
+│ (Add)               │                   │            │ layer_norm2_4[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or_5        │ (None, 31)        │          0 │ logical_or_4[0][… │
+│ (LogicalOr)         │                   │            │ logical_or_4[0][… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm1_5       │ (None, 31, 128)   │        256 │ skip_connection1… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or_6        │ (None, 31)        │          0 │ logical_or_5[0][… │
+│ (LogicalOr)         │                   │            │ logical_or_5[0][… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_5_dens… │ (None, 31, 384)   │     49,536 │ layer_norm1_5[0]… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or_7        │ (None, 31)        │          0 │ logical_or_6[0][… │
+│ (LogicalOr)         │                   │            │ logical_or_6[0][… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_5_dens… │ (None, 31, 128)   │     49,280 │ feedforward_5_de… │
+│ (Dense)             │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or_8        │ (None, 31)        │          0 │ logical_or_7[0][… │
+│ (LogicalOr)         │                   │            │ logical_or_7[0][… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ feedforward_5_drop… │ (None, 31, 128)   │          0 │ feedforward_5_de… │
+│ (Dropout)           │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or_9        │ (None, 31)        │          0 │ logical_or_8[0][… │
+│ (LogicalOr)         │                   │            │ logical_or_8[0][… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ skip_connection2_5  │ (None, 31, 128)   │          0 │ feedforward_5_dr… │
+│ (Add)               │                   │            │ layer_norm1_5[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or_10       │ (None, 31)        │          0 │ logical_or_9[0][… │
+│ (LogicalOr)         │                   │            │ logical_or_9[0][… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ layer_norm2_5       │ (None, 31, 128)   │        256 │ skip_connection2… │
+│ (LayerNormalizatio… │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ logical_or_11       │ (None, 31)        │          0 │ logical_or_10[0]… │
+│ (LogicalOr)         │                   │            │ logical_or_10[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ global_average_poo… │ (None, 128)       │          0 │ layer_norm2_5[0]… │
+│ (GlobalAveragePool… │                   │            │ logical_or_11[0]… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ ClassifierMLP       │ (None, 128)       │     67,456 │ global_average_p… │
+│ (Sequential)        │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ sigmoid (Dense)     │ (None, 1)         │        129 │ ClassifierMLP[0]… │
+└─────────────────────┴───────────────────┴────────────┴───────────────────┘
+ Total params: 2,302,741 (8.78 MB)
+ Trainable params: 2,301,131 (8.78 MB)
+ Non-trainable params: 1,610 (6.29 KB)
+Epoch 1/200
+I0000 00:00:1798654558.211631     242 generator_dataset_op.cc:213] Memory patch applied: M_TRIM_THRESHOLD=128 kb was set.
+I0000 00:00:1798654579.510751     566 service.cc:153] XLA service 0x736008040940 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1798654579.510813     566 service.cc:161]   StreamExecutor [0]: NVIDIA A100-SXM4-40GB, Compute Capability 8.0 (Driver: 13.2.0; Runtime: 12.6.0; Toolkit: 12.5.0; DNN: 9.10.2)
+I0000 00:00:1798654580.785758     566 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1798654585.883038     566 cuda_dnn.cc:461] Loaded cuDNN version 91002
+I0000 00:00:1798654587.477002     566 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_34037__.292
+I0000 00:00:1798654590.480075     912 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_47', 8 bytes spill stores, 8 bytes spill loads
+
+I0000 00:00:1798654593.182238     566 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1798654595.905788     566 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1798654599.655591     566 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1798654600.763428     566 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1798654603.036480     895 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_44', 4 bytes spill stores, 4 bytes spill loads
+
+I0000 00:00:1798654648.809131     566 device_compiler.h:208] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+I0000 00:00:1798655141.376296     565 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+19131/19131 - 609s - 32ms/step - accuracy: 0.7264 - auc: 0.8193 - loss: 0.5096 - mean_squared_error: 0.1726 - val_accuracy: 0.7359 - val_auc: 0.8341 - val_loss: 0.4937 - val_mean_squared_error: 0.1667
+Epoch 2/200
+19131/19131 - 504s - 26ms/step - accuracy: 0.7384 - auc: 0.8330 - loss: 0.4922 - mean_squared_error: 0.1661 - val_accuracy: 0.7431 - val_auc: 0.8396 - val_loss: 0.4845 - val_mean_squared_error: 0.1634
+Epoch 3/200
+19131/19131 - 500s - 26ms/step - accuracy: 0.7423 - auc: 0.8371 - loss: 0.4868 - mean_squared_error: 0.1641 - val_accuracy: 0.7479 - val_auc: 0.8431 - val_loss: 0.4789 - val_mean_squared_error: 0.1612
+Epoch 4/200
+19131/19131 - 512s - 27ms/step - accuracy: 0.7458 - auc: 0.8406 - loss: 0.4823 - mean_squared_error: 0.1624 - val_accuracy: 0.7516 - val_auc: 0.8476 - val_loss: 0.4765 - val_mean_squared_error: 0.1599
+Epoch 5/200
+19131/19131 - 526s - 28ms/step - accuracy: 0.7493 - auc: 0.8442 - loss: 0.4776 - mean_squared_error: 0.1606 - val_accuracy: 0.7560 - val_auc: 0.8514 - val_loss: 0.4681 - val_mean_squared_error: 0.1571
+Epoch 6/200
+19131/19131 - 543s - 28ms/step - accuracy: 0.7522 - auc: 0.8473 - loss: 0.4734 - mean_squared_error: 0.1591 - val_accuracy: 0.7588 - val_auc: 0.8543 - val_loss: 0.4637 - val_mean_squared_error: 0.1555
+Epoch 7/200
+19131/19131 - 564s - 30ms/step - accuracy: 0.7549 - auc: 0.8500 - loss: 0.4696 - mean_squared_error: 0.1577 - val_accuracy: 0.7590 - val_auc: 0.8559 - val_loss: 0.4619 - val_mean_squared_error: 0.1550
+Epoch 8/200
+19131/19131 - 552s - 29ms/step - accuracy: 0.7571 - auc: 0.8525 - loss: 0.4661 - mean_squared_error: 0.1564 - val_accuracy: 0.7622 - val_auc: 0.8589 - val_loss: 0.4567 - val_mean_squared_error: 0.1531
+Epoch 9/200
+19131/19131 - 517s - 27ms/step - accuracy: 0.7590 - auc: 0.8545 - loss: 0.4631 - mean_squared_error: 0.1553 - val_accuracy: 0.7649 - val_auc: 0.8614 - val_loss: 0.4535 - val_mean_squared_error: 0.1518
+Epoch 10/200
+19131/19131 - 508s - 27ms/step - accuracy: 0.7606 - auc: 0.8563 - loss: 0.4605 - mean_squared_error: 0.1544 - val_accuracy: 0.7663 - val_auc: 0.8627 - val_loss: 0.4509 - val_mean_squared_error: 0.1510
+Epoch 11/200
+19131/19131 - 504s - 26ms/step - accuracy: 0.7621 - auc: 0.8579 - loss: 0.4581 - mean_squared_error: 0.1535 - val_accuracy: 0.7674 - val_auc: 0.8642 - val_loss: 0.4495 - val_mean_squared_error: 0.1503
+Epoch 12/200
+19131/19131 - 501s - 26ms/step - accuracy: 0.7632 - auc: 0.8593 - loss: 0.4561 - mean_squared_error: 0.1528 - val_accuracy: 0.7685 - val_auc: 0.8655 - val_loss: 0.4476 - val_mean_squared_error: 0.1497
+Epoch 13/200
+19131/19131 - 479s - 25ms/step - accuracy: 0.7647 - auc: 0.8607 - loss: 0.4540 - mean_squared_error: 0.1520 - val_accuracy: 0.7706 - val_auc: 0.8671 - val_loss: 0.4456 - val_mean_squared_error: 0.1488
+Epoch 14/200
+19131/19131 - 476s - 25ms/step - accuracy: 0.7659 - auc: 0.8620 - loss: 0.4520 - mean_squared_error: 0.1513 - val_accuracy: 0.7709 - val_auc: 0.8677 - val_loss: 0.4445 - val_mean_squared_error: 0.1485
+Epoch 15/200
+19131/19131 - 501s - 26ms/step - accuracy: 0.7672 - auc: 0.8635 - loss: 0.4499 - mean_squared_error: 0.1505 - val_accuracy: 0.7722 - val_auc: 0.8690 - val_loss: 0.4422 - val_mean_squared_error: 0.1476
+Epoch 16/200
+19131/19131 - 465s - 24ms/step - accuracy: 0.7683 - auc: 0.8646 - loss: 0.4481 - mean_squared_error: 0.1499 - val_accuracy: 0.7736 - val_auc: 0.8704 - val_loss: 0.4391 - val_mean_squared_error: 0.1467
+Epoch 17/200
+19131/19131 - 472s - 25ms/step - accuracy: 0.7692 - auc: 0.8656 - loss: 0.4467 - mean_squared_error: 0.1494 - val_accuracy: 0.7751 - val_auc: 0.8717 - val_loss: 0.4375 - val_mean_squared_error: 0.1460
+Epoch 18/200
+19131/19131 - 518s - 27ms/step - accuracy: 0.7702 - auc: 0.8666 - loss: 0.4451 - mean_squared_error: 0.1488 - val_accuracy: 0.7749 - val_auc: 0.8721 - val_loss: 0.4372 - val_mean_squared_error: 0.1460
+Epoch 19/200
+19131/19131 - 545s - 28ms/step - accuracy: 0.7710 - auc: 0.8674 - loss: 0.4439 - mean_squared_error: 0.1484 - val_accuracy: 0.7758 - val_auc: 0.8726 - val_loss: 0.4363 - val_mean_squared_error: 0.1456
+Epoch 20/200
+19131/19131 - 539s - 28ms/step - accuracy: 0.7716 - auc: 0.8681 - loss: 0.4428 - mean_squared_error: 0.1480 - val_accuracy: 0.7767 - val_auc: 0.8734 - val_loss: 0.4350 - val_mean_squared_error: 0.1451
+Epoch 21/200
+19131/19131 - 538s - 28ms/step - accuracy: 0.7722 - auc: 0.8688 - loss: 0.4418 - mean_squared_error: 0.1476 - val_accuracy: 0.7773 - val_auc: 0.8741 - val_loss: 0.4334 - val_mean_squared_error: 0.1446
+Epoch 22/200
+19131/19131 - 520s - 27ms/step - accuracy: 0.7728 - auc: 0.8694 - loss: 0.4408 - mean_squared_error: 0.1473 - val_accuracy: 0.7772 - val_auc: 0.8740 - val_loss: 0.4341 - val_mean_squared_error: 0.1448
+Epoch 23/200
+19131/19131 - 538s - 28ms/step - accuracy: 0.7731 - auc: 0.8699 - loss: 0.4399 - mean_squared_error: 0.1470 - val_accuracy: 0.7779 - val_auc: 0.8749 - val_loss: 0.4323 - val_mean_squared_error: 0.1442
+Epoch 24/200
+19131/19131 - 524s - 27ms/step - accuracy: 0.7738 - auc: 0.8704 - loss: 0.4391 - mean_squared_error: 0.1467 - val_accuracy: 0.7779 - val_auc: 0.8750 - val_loss: 0.4333 - val_mean_squared_error: 0.1444
+Epoch 25/200
+19131/19131 - 516s - 27ms/step - accuracy: 0.7744 - auc: 0.8710 - loss: 0.4383 - mean_squared_error: 0.1464 - val_accuracy: 0.7786 - val_auc: 0.8756 - val_loss: 0.4317 - val_mean_squared_error: 0.1439
+Epoch 26/200
+19131/19131 - 518s - 27ms/step - accuracy: 0.7747 - auc: 0.8714 - loss: 0.4376 - mean_squared_error: 0.1461 - val_accuracy: 0.7782 - val_auc: 0.8753 - val_loss: 0.4316 - val_mean_squared_error: 0.1440
+Epoch 27/200
+19131/19131 - 510s - 27ms/step - accuracy: 0.7751 - auc: 0.8719 - loss: 0.4368 - mean_squared_error: 0.1459 - val_accuracy: 0.7792 - val_auc: 0.8763 - val_loss: 0.4320 - val_mean_squared_error: 0.1438
+Epoch 28/200
+19131/19131 - 530s - 28ms/step - accuracy: 0.7756 - auc: 0.8723 - loss: 0.4362 - mean_squared_error: 0.1456 - val_accuracy: 0.7791 - val_auc: 0.8762 - val_loss: 0.4307 - val_mean_squared_error: 0.1436
+Epoch 29/200
+19131/19131 - 534s - 28ms/step - accuracy: 0.7759 - auc: 0.8727 - loss: 0.4355 - mean_squared_error: 0.1454 - val_accuracy: 0.7796 - val_auc: 0.8766 - val_loss: 0.4312 - val_mean_squared_error: 0.1435
+Epoch 30/200
+19131/19131 - 522s - 27ms/step - accuracy: 0.7764 - auc: 0.8731 - loss: 0.4348 - mean_squared_error: 0.1452 - val_accuracy: 0.7798 - val_auc: 0.8770 - val_loss: 0.4301 - val_mean_squared_error: 0.1432
+Epoch 31/200
+19131/19131 - 529s - 28ms/step - accuracy: 0.7766 - auc: 0.8735 - loss: 0.4343 - mean_squared_error: 0.1449 - val_accuracy: 0.7800 - val_auc: 0.8770 - val_loss: 0.4292 - val_mean_squared_error: 0.1430
+Epoch 32/200
+19131/19131 - 524s - 27ms/step - accuracy: 0.7771 - auc: 0.8739 - loss: 0.4336 - mean_squared_error: 0.1447 - val_accuracy: 0.7798 - val_auc: 0.8772 - val_loss: 0.4293 - val_mean_squared_error: 0.1430
+Epoch 33/200
+19131/19131 - 523s - 27ms/step - accuracy: 0.7774 - auc: 0.8742 - loss: 0.4331 - mean_squared_error: 0.1445 - val_accuracy: 0.7805 - val_auc: 0.8777 - val_loss: 0.4281 - val_mean_squared_error: 0.1426
+Epoch 34/200
+19131/19131 - 538s - 28ms/step - accuracy: 0.7777 - auc: 0.8745 - loss: 0.4326 - mean_squared_error: 0.1443 - val_accuracy: 0.7805 - val_auc: 0.8777 - val_loss: 0.4292 - val_mean_squared_error: 0.1429
+Epoch 35/200
+19131/19131 - 549s - 29ms/step - accuracy: 0.7780 - auc: 0.8748 - loss: 0.4321 - mean_squared_error: 0.1442 - val_accuracy: 0.7808 - val_auc: 0.8776 - val_loss: 0.4308 - val_mean_squared_error: 0.1431
+Epoch 36/200
+19131/19131 - 559s - 29ms/step - accuracy: 0.7783 - auc: 0.8752 - loss: 0.4315 - mean_squared_error: 0.1440 - val_accuracy: 0.7809 - val_auc: 0.8779 - val_loss: 0.4273 - val_mean_squared_error: 0.1424
+Epoch 37/200
+19131/19131 - 530s - 28ms/step - accuracy: 0.7787 - auc: 0.8756 - loss: 0.4310 - mean_squared_error: 0.1438 - val_accuracy: 0.7807 - val_auc: 0.8781 - val_loss: 0.4271 - val_mean_squared_error: 0.1423
+Epoch 38/200
+19131/19131 - 539s - 28ms/step - accuracy: 0.7790 - auc: 0.8758 - loss: 0.4305 - mean_squared_error: 0.1436 - val_accuracy: 0.7807 - val_auc: 0.8782 - val_loss: 0.4276 - val_mean_squared_error: 0.1424
+Epoch 39/200
+19131/19131 - 556s - 29ms/step - accuracy: 0.7792 - auc: 0.8761 - loss: 0.4301 - mean_squared_error: 0.1435 - val_accuracy: 0.7816 - val_auc: 0.8784 - val_loss: 0.4293 - val_mean_squared_error: 0.1426
+Epoch 40/200
+19131/19131 - 562s - 29ms/step - accuracy: 0.7796 - auc: 0.8764 - loss: 0.4296 - mean_squared_error: 0.1433 - val_accuracy: 0.7811 - val_auc: 0.8782 - val_loss: 0.4279 - val_mean_squared_error: 0.1425
+Epoch 41/200
+19131/19131 - 521s - 27ms/step - accuracy: 0.7798 - auc: 0.8766 - loss: 0.4292 - mean_squared_error: 0.1431 - val_accuracy: 0.7814 - val_auc: 0.8785 - val_loss: 0.4275 - val_mean_squared_error: 0.1423
+Epoch 42/200
+19131/19131 - 547s - 29ms/step - accuracy: 0.7802 - auc: 0.8769 - loss: 0.4287 - mean_squared_error: 0.1430 - val_accuracy: 0.7816 - val_auc: 0.8788 - val_loss: 0.4274 - val_mean_squared_error: 0.1423
+Epoch 43/200
+19131/19131 - 534s - 28ms/step - accuracy: 0.7803 - auc: 0.8772 - loss: 0.4283 - mean_squared_error: 0.1428 - val_accuracy: 0.7818 - val_auc: 0.8788 - val_loss: 0.4271 - val_mean_squared_error: 0.1422
+Epoch 44/200
+19131/19131 - 538s - 28ms/step - accuracy: 0.7805 - auc: 0.8774 - loss: 0.4279 - mean_squared_error: 0.1427 - val_accuracy: 0.7819 - val_auc: 0.8792 - val_loss: 0.4261 - val_mean_squared_error: 0.1418
+Epoch 45/200
+19131/19131 - 561s - 29ms/step - accuracy: 0.7809 - auc: 0.8778 - loss: 0.4273 - mean_squared_error: 0.1425 - val_accuracy: 0.7819 - val_auc: 0.8790 - val_loss: 0.4271 - val_mean_squared_error: 0.1421
+Epoch 46/200
+19131/19131 - 534s - 28ms/step - accuracy: 0.7810 - auc: 0.8780 - loss: 0.4270 - mean_squared_error: 0.1424 - val_accuracy: 0.7824 - val_auc: 0.8794 - val_loss: 0.4253 - val_mean_squared_error: 0.1416
+Epoch 47/200
+19131/19131 - 551s - 29ms/step - accuracy: 0.7813 - auc: 0.8782 - loss: 0.4265 - mean_squared_error: 0.1422 - val_accuracy: 0.7821 - val_auc: 0.8793 - val_loss: 0.4261 - val_mean_squared_error: 0.1418
+Epoch 48/200
+19131/19131 - 542s - 28ms/step - accuracy: 0.7815 - auc: 0.8785 - loss: 0.4262 - mean_squared_error: 0.1421 - val_accuracy: 0.7824 - val_auc: 0.8794 - val_loss: 0.4270 - val_mean_squared_error: 0.1419
+Epoch 49/200
+19131/19131 - 544s - 28ms/step - accuracy: 0.7817 - auc: 0.8787 - loss: 0.4257 - mean_squared_error: 0.1419 - val_accuracy: 0.7823 - val_auc: 0.8796 - val_loss: 0.4251 - val_mean_squared_error: 0.1416
+Epoch 50/200
+19131/19131 - 588s - 31ms/step - accuracy: 0.7821 - auc: 0.8789 - loss: 0.4254 - mean_squared_error: 0.1418 - val_accuracy: 0.7827 - val_auc: 0.8795 - val_loss: 0.4261 - val_mean_squared_error: 0.1417
+Epoch 51/200
+19131/19131 - 573s - 30ms/step - accuracy: 0.7822 - auc: 0.8792 - loss: 0.4250 - mean_squared_error: 0.1417 - val_accuracy: 0.7824 - val_auc: 0.8796 - val_loss: 0.4258 - val_mean_squared_error: 0.1417
+Epoch 52/200
+19131/19131 - 606s - 32ms/step - accuracy: 0.7824 - auc: 0.8794 - loss: 0.4246 - mean_squared_error: 0.1415 - val_accuracy: 0.7826 - val_auc: 0.8796 - val_loss: 0.4251 - val_mean_squared_error: 0.1415
+Epoch 53/200
+19131/19131 - 639s - 33ms/step - accuracy: 0.7827 - auc: 0.8796 - loss: 0.4242 - mean_squared_error: 0.1414 - val_accuracy: 0.7820 - val_auc: 0.8794 - val_loss: 0.4256 - val_mean_squared_error: 0.1417
+Epoch 54/200
+19131/19131 - 588s - 31ms/step - accuracy: 0.7830 - auc: 0.8799 - loss: 0.4238 - mean_squared_error: 0.1412 - val_accuracy: 0.7826 - val_auc: 0.8796 - val_loss: 0.4257 - val_mean_squared_error: 0.1416
+Epoch 55/200
+19131/19131 - 618s - 32ms/step - accuracy: 0.7830 - auc: 0.8801 - loss: 0.4234 - mean_squared_error: 0.1411 - val_accuracy: 0.7827 - val_auc: 0.8797 - val_loss: 0.4258 - val_mean_squared_error: 0.1416
+Epoch 56/200
+19131/19131 - 642s - 34ms/step - accuracy: 0.7833 - auc: 0.8803 - loss: 0.4231 - mean_squared_error: 0.1410 - val_accuracy: 0.7828 - val_auc: 0.8798 - val_loss: 0.4263 - val_mean_squared_error: 0.1417
+Epoch 57/200
+19131/19131 - 644s - 34ms/step - accuracy: 0.7835 - auc: 0.8805 - loss: 0.4228 - mean_squared_error: 0.1409 - val_accuracy: 0.7826 - val_auc: 0.8798 - val_loss: 0.4248 - val_mean_squared_error: 0.1414
+Epoch 58/200
+19131/19131 - 630s - 33ms/step - accuracy: 0.7837 - auc: 0.8807 - loss: 0.4224 - mean_squared_error: 0.1408 - val_accuracy: 0.7830 - val_auc: 0.8798 - val_loss: 0.4254 - val_mean_squared_error: 0.1416
+Epoch 59/200
+19131/19131 - 654s - 34ms/step - accuracy: 0.7840 - auc: 0.8810 - loss: 0.4220 - mean_squared_error: 0.1406 - val_accuracy: 0.7825 - val_auc: 0.8797 - val_loss: 0.4259 - val_mean_squared_error: 0.1417
+Epoch 60/200
+19131/19131 - 649s - 34ms/step - accuracy: 0.7843 - auc: 0.8812 - loss: 0.4216 - mean_squared_error: 0.1405 - val_accuracy: 0.7824 - val_auc: 0.8797 - val_loss: 0.4260 - val_mean_squared_error: 0.1416
+Epoch 61/200
+19131/19131 - 663s - 35ms/step - accuracy: 0.7845 - auc: 0.8814 - loss: 0.4214 - mean_squared_error: 0.1404 - val_accuracy: 0.7823 - val_auc: 0.8798 - val_loss: 0.4255 - val_mean_squared_error: 0.1416
+Epoch 62/200
+19131/19131 - 648s - 34ms/step - accuracy: 0.7845 - auc: 0.8815 - loss: 0.4211 - mean_squared_error: 0.1403 - val_accuracy: 0.7827 - val_auc: 0.8799 - val_loss: 0.4255 - val_mean_squared_error: 0.1415
+Epoch 63/200
+19131/19131 - 653s - 34ms/step - accuracy: 0.7849 - auc: 0.8818 - loss: 0.4206 - mean_squared_error: 0.1401 - val_accuracy: 0.7827 - val_auc: 0.8801 - val_loss: 0.4262 - val_mean_squared_error: 0.1417
+Epoch 64/200
+19131/19131 - 644s - 34ms/step - accuracy: 0.7849 - auc: 0.8819 - loss: 0.4204 - mean_squared_error: 0.1400 - val_accuracy: 0.7826 - val_auc: 0.8799 - val_loss: 0.4254 - val_mean_squared_error: 0.1415
+Epoch 65/200
+19131/19131 - 656s - 34ms/step - accuracy: 0.7853 - auc: 0.8822 - loss: 0.4199 - mean_squared_error: 0.1399 - val_accuracy: 0.7828 - val_auc: 0.8798 - val_loss: 0.4256 - val_mean_squared_error: 0.1416
+Epoch 66/200
+19131/19131 - 646s - 34ms/step - accuracy: 0.7854 - auc: 0.8823 - loss: 0.4197 - mean_squared_error: 0.1398 - val_accuracy: 0.7825 - val_auc: 0.8800 - val_loss: 0.4254 - val_mean_squared_error: 0.1415
+Epoch 67/200
+19131/19131 - 630s - 33ms/step - accuracy: 0.7855 - auc: 0.8825 - loss: 0.4194 - mean_squared_error: 0.1397 - val_accuracy: 0.7826 - val_auc: 0.8800 - val_loss: 0.4252 - val_mean_squared_error: 0.1414
+Epoch 68/200
+19131/19131 - 633s - 33ms/step - accuracy: 0.7857 - auc: 0.8826 - loss: 0.4192 - mean_squared_error: 0.1396 - val_accuracy: 0.7829 - val_auc: 0.8799 - val_loss: 0.4262 - val_mean_squared_error: 0.1416
+Epoch 69/200
+19131/19131 - 648s - 34ms/step - accuracy: 0.7858 - auc: 0.8828 - loss: 0.4188 - mean_squared_error: 0.1395 - val_accuracy: 0.7826 - val_auc: 0.8801 - val_loss: 0.4255 - val_mean_squared_error: 0.1415
+Epoch 70/200
+19131/19131 - 650s - 34ms/step - accuracy: 0.7861 - auc: 0.8830 - loss: 0.4185 - mean_squared_error: 0.1394 - val_accuracy: 0.7826 - val_auc: 0.8800 - val_loss: 0.4261 - val_mean_squared_error: 0.1416
+Epoch 71/200
+19131/19131 - 641s - 34ms/step - accuracy: 0.7862 - auc: 0.8832 - loss: 0.4181 - mean_squared_error: 0.1393 - val_accuracy: 0.7825 - val_auc: 0.8800 - val_loss: 0.4257 - val_mean_squared_error: 0.1415
+Epoch 72/200
+19131/19131 - 630s - 33ms/step - accuracy: 0.7863 - auc: 0.8834 - loss: 0.4179 - mean_squared_error: 0.1392 - val_accuracy: 0.7830 - val_auc: 0.8800 - val_loss: 0.4258 - val_mean_squared_error: 0.1415
+Epoch 73/200
+19131/19131 - 625s - 33ms/step - accuracy: 0.7864 - auc: 0.8835 - loss: 0.4177 - mean_squared_error: 0.1391 - val_accuracy: 0.7829 - val_auc: 0.8801 - val_loss: 0.4255 - val_mean_squared_error: 0.1414
+Epoch 74/200
+19131/19131 - 603s - 32ms/step - accuracy: 0.7867 - auc: 0.8837 - loss: 0.4174 - mean_squared_error: 0.1390 - val_accuracy: 0.7830 - val_auc: 0.8801 - val_loss: 0.4255 - val_mean_squared_error: 0.1414
+Epoch 75/200
+19131/19131 - 594s - 31ms/step - accuracy: 0.7869 - auc: 0.8839 - loss: 0.4170 - mean_squared_error: 0.1389 - val_accuracy: 0.7829 - val_auc: 0.8801 - val_loss: 0.4253 - val_mean_squared_error: 0.1414
+Epoch 76/200
+19131/19131 - 624s - 33ms/step - accuracy: 0.7871 - auc: 0.8840 - loss: 0.4169 - mean_squared_error: 0.1388 - val_accuracy: 0.7828 - val_auc: 0.8801 - val_loss: 0.4256 - val_mean_squared_error: 0.1415
+Epoch 77/200
+19131/19131 - 612s - 32ms/step - accuracy: 0.7872 - auc: 0.8842 - loss: 0.4165 - mean_squared_error: 0.1387 - val_accuracy: 0.7828 - val_auc: 0.8800 - val_loss: 0.4252 - val_mean_squared_error: 0.1414
+Epoch 77: early stopping
+Restoring model weights from the end of the best epoch: 57.
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798698060.900278   32134 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+I0000 00:00:1798698066.629806   32134 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 38480 MB memory:  -> device: 0, name: NVIDIA A100-SXM4-40GB, pci bus id: 0000:90:1c.0, compute capability: 8.0
+I0000 00:00:1798698071.928290   32459 service.cc:153] XLA service 0x7e0f700457e0 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1798698071.928314   32459 service.cc:161]   StreamExecutor [0]: NVIDIA A100-SXM4-40GB, Compute Capability 8.0 (Driver: 13.2.0; Runtime: 12.6.0; Toolkit: 12.5.0; DNN: 9.10.2)
+I0000 00:00:1798698071.964132   32459 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1798698072.358971   32459 cuda_dnn.cc:461] Loaded cuDNN version 91002
+I0000 00:00:1798698074.971469   32795 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_1', 9600 bytes spill stores, 9836 bytes spill loads
+
+I0000 00:00:1798698075.937749   32782 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_11', 2320 bytes spill stores, 2172 bytes spill loads
+
+I0000 00:00:1798698076.802246   32780 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_9', 10584 bytes spill stores, 10688 bytes spill loads
+
+I0000 00:00:1798698078.189274   32779 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_7', 9944 bytes spill stores, 10244 bytes spill loads
+
+I0000 00:00:1798698079.267830   32779 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_10', 10692 bytes spill stores, 11040 bytes spill loads
+
+I0000 00:00:1798698081.404609   32723 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'loop_add_fusion_27', 4 bytes spill stores, 12 bytes spill loads
+
+I0000 00:00:1798698087.961315   32459 device_compiler.h:208] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+I0000 00:00:1798698109.557858   32460 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1798698112.577394   34785 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_7', 11844 bytes spill stores, 12492 bytes spill loads
+
+I0000 00:00:1798698113.925015   34783 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_11', 8 bytes spill stores, 8 bytes spill loads
+
+I0000 00:00:1798698114.215495   32460 dot_search_space.cc:240] All configs were filtered out because none of them sufficiently match the hints. Maybe the hints set does not contain a good representative set of valid configs? Working around this by using the full hints set instead.
+I0000 00:00:1798698115.522577   34790 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_9', 20 bytes spill stores, 20 bytes spill loads
+
+I0000 00:00:1798698115.995132   34760 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_9', 11496 bytes spill stores, 12212 bytes spill loads
+
+seed 6: wrote reference_seed6.parquet, 754220544 training events
+no manifest.json in /out/pred; add this entry to yours:
+"reference": {"networks_per_seed": 1, "training_events_per_seed": 754220544}
+exit 0 2026-12-31T06:22:07Z

@@ -1,0 +1,10 @@
+{
+ "commit": "e11fa078193fd9b695d179bbf32685bb31b8bbf9",
+ "seed": 6,
+ "config_changes": {},
+ "rows": {
+  "training": 9795199,
+  "validation": 1000001
+ },
+ "data_folder": "/data"
+}

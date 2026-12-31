@@ -1,0 +1,110 @@
+{
+ "seed": 1302,
+ "reference_seed": 1,
+ "rows": {
+  "unchanged": {
+   "method": 0.48784784704178735,
+   "reference": 0.4316957341373984,
+   "gain": 13.007335598668913,
+   "gain_error": 0.26093916892213626,
+   "gain_change": 0.0,
+   "gain_change_error": 0.0,
+   "method_change": 0.0,
+   "method_change_error": 2.503120018986544e-17,
+   "reference_change": 0.0,
+   "reference_change_error": 1.330679712529522e-18,
+   "events": 204800
+  },
+  "momentum": {
+   "method": 0.4874712369812652,
+   "reference": 0.43171997322678257,
+   "gain": 12.91375595569133,
+   "gain_error": 0.2605933335919738,
+   "gain_change": -0.09357964297758148,
+   "gain_change_error": 0.03310560283706494,
+   "method_change": -0.07719826228727023,
+   "method_change_error": 0.026871510097071175,
+   "reference_change": 0.005614854970148464,
+   "reference_change_error": 0.011783809209696273,
+   "events": 204800
+  },
+  "impact": {
+   "method": 0.4746131477490397,
+   "reference": 0.4235082171382759,
+   "gain": 12.067045819344258,
+   "gain_error": 0.268136671140215,
+   "gain_change": -0.9402897793246545,
+   "gain_change_error": 0.1361230194309543,
+   "method_change": -2.712874387578068,
+   "method_change_error": 0.10642967022234268,
+   "reference_change": -1.8965943723031176,
+   "reference_change_error": 0.10279841622555543,
+   "events": 204800
+  },
+  "calibration": {
+   "method": 0.48748275882670566,
+   "reference": 0.43264871549934336,
+   "gain": 12.674033543373708,
+   "gain_error": 0.25976651233421677,
+   "gain_change": -0.33330205529520374,
+   "gain_change_error": 0.05620306705160449,
+   "method_change": -0.07483649201190934,
+   "method_change_error": 0.037590204141945194,
+   "reference_change": 0.22075301806008252,
+   "reference_change_error": 0.03634871293383202,
+   "events": 204800
+  },
+  "swapped": {
+   "method": 0.475324040116866,
+   "reference": 0.41991146922351624,
+   "gain": 13.196250865882874,
+   "gain_error": 0.2687924385268742,
+   "gain_change": 0.18891526721396268,
+   "gain_change_error": 0.08258425902819828,
+   "method_change": -2.5671542881378295,
+   "method_change_error": 0.09204449517478132,
+   "reference_change": -2.7297617238282723,
+   "reference_change_error": 0.10255884075730083,
+   "events": 204800
+  },
+  "photons": {
+   "method": 0.487409548493942,
+   "reference": 0.43174236163882396,
+   "gain": 12.893612441414003,
+   "gain_error": 0.2605637083024598,
+   "gain_change": -0.113723157254908,
+   "gain_change_error": 0.04312892380854927,
+   "method_change": -0.08984328833325783,
+   "method_change_error": 0.03354898123478371,
+   "reference_change": 0.010801010466021665,
+   "reference_change_error": 0.019263073218464585,
+   "events": 204800
+  },
+  "lost": {
+   "method": 0.4717266110294971,
+   "reference": 0.4201286221553823,
+   "gain": 12.281474327886066,
+   "gain_error": 0.2642943462515357,
+   "gain_change": -0.725861270782846,
+   "gain_change_error": 0.1084937403808167,
+   "method_change": -3.3045622954054665,
+   "method_change_error": 0.1009990578645589,
+   "reference_change": -2.6794594125719495,
+   "reference_change_error": 0.09696962589229857,
+   "events": 204800
+  },
+  "all": {
+   "method": 0.4466038924603633,
+   "reference": 0.40061880812768,
+   "gain": 11.478513589413787,
+   "gain_error": 0.2789143319375059,
+   "gain_change": -1.5288220092551263,
+   "gain_change_error": 0.19028362195481624,
+   "method_change": -8.454265983035326,
+   "method_change_error": 0.1652868469917281,
+   "reference_change": -7.198803127349729,
+   "reference_change_error": 0.16612592015311628,
+   "events": 204800
+  }
+ }
+}

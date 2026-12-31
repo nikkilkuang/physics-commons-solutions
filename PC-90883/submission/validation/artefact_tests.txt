@@ -1,0 +1,63 @@
+== networks/seed1
+2000 events, rms of qr 0.738
+1 alone in the batch and with the smallest padding: largest change of qr 9.8e-07
+2 the charge columns flipped in the file: largest |qr(x) + qr(flipped x)| 0.0e+00
+3 clusters in another order: largest change of qr 1.4e-06; mirror: rms 0.021; rotation by 1 rad: rms 0.120
+4 without the label and index columns: largest change of qr 0.0e+00; events in another order: 3.1e-07
+5 all identifications of 975 events hidden: largest difference to a file without identification: tokens 4.9e-03 (16-bit rounding), geometry 3.6e-07
+  all charges of 975 events hidden: tokens 0.0e+00, geometry 0.0e+00 (without the size of the total charge and the K_S candidates, which need opposite charges)
+all checks passed
+== networks/seed2
+2000 events, rms of qr 0.739
+1 alone in the batch and with the smallest padding: largest change of qr 8.5e-07
+2 the charge columns flipped in the file: largest |qr(x) + qr(flipped x)| 0.0e+00
+3 clusters in another order: largest change of qr 4.7e-06; mirror: rms 0.022; rotation by 1 rad: rms 0.107
+4 without the label and index columns: largest change of qr 0.0e+00; events in another order: 2.1e-07
+5 all identifications of 975 events hidden: largest difference to a file without identification: tokens 4.9e-03 (16-bit rounding), geometry 3.6e-07
+  all charges of 975 events hidden: tokens 0.0e+00, geometry 0.0e+00 (without the size of the total charge and the K_S candidates, which need opposite charges)
+all checks passed
+== networks/seed3
+2000 events, rms of qr 0.738
+1 alone in the batch and with the smallest padding: largest change of qr 9.5e-07
+2 the charge columns flipped in the file: largest |qr(x) + qr(flipped x)| 0.0e+00
+3 clusters in another order: largest change of qr 2.2e-06; mirror: rms 0.022; rotation by 1 rad: rms 0.101
+4 without the label and index columns: largest change of qr 0.0e+00; events in another order: 1.8e-07
+5 all identifications of 975 events hidden: largest difference to a file without identification: tokens 4.9e-03 (16-bit rounding), geometry 3.6e-07
+  all charges of 975 events hidden: tokens 0.0e+00, geometry 0.0e+00 (without the size of the total charge and the K_S candidates, which need opposite charges)
+all checks passed
+== networks/seed1301
+2000 events, rms of qr 0.735
+1 alone in the batch and with the smallest padding: largest change of qr 1.1e-06
+2 the charge columns flipped in the file: largest |qr(x) + qr(flipped x)| 0.0e+00
+3 clusters in another order: largest change of qr 1.7e-06; mirror: rms 0.021; rotation by 1 rad: rms 0.105
+4 without the label and index columns: largest change of qr 0.0e+00; events in another order: 3.1e-07
+5 all identifications of 975 events hidden: largest difference to a file without identification: tokens 4.9e-03 (16-bit rounding), geometry 3.6e-07
+  all charges of 975 events hidden: tokens 0.0e+00, geometry 0.0e+00 (without the size of the total charge and the K_S candidates, which need opposite charges)
+all checks passed
+== networks/seed1302
+2000 events, rms of qr 0.738
+1 alone in the batch and with the smallest padding: largest change of qr 1.1e-06
+2 the charge columns flipped in the file: largest |qr(x) + qr(flipped x)| 0.0e+00
+3 clusters in another order: largest change of qr 2.0e-06; mirror: rms 0.022; rotation by 1 rad: rms 0.115
+4 without the label and index columns: largest change of qr 0.0e+00; events in another order: 2.8e-07
+5 all identifications of 975 events hidden: largest difference to a file without identification: tokens 4.9e-03 (16-bit rounding), geometry 3.6e-07
+  all charges of 975 events hidden: tokens 0.0e+00, geometry 0.0e+00 (without the size of the total charge and the K_S candidates, which need opposite charges)
+all checks passed
+== networks/seed1303
+2000 events, rms of qr 0.741
+1 alone in the batch and with the smallest padding: largest change of qr 1.0e-06
+2 the charge columns flipped in the file: largest |qr(x) + qr(flipped x)| 0.0e+00
+3 clusters in another order: largest change of qr 1.9e-06; mirror: rms 0.020; rotation by 1 rad: rms 0.110
+4 without the label and index columns: largest change of qr 0.0e+00; events in another order: 1.5e-07
+5 all identifications of 975 events hidden: largest difference to a file without identification: tokens 4.9e-03 (16-bit rounding), geometry 3.6e-07
+  all charges of 975 events hidden: tokens 0.0e+00, geometry 0.0e+00 (without the size of the total charge and the K_S candidates, which need opposite charges)
+all checks passed
+== networks_without_identification/seed1
+2000 events, rms of qr 0.642
+1 alone in the batch and with the smallest padding: largest change of qr 1.5e-06
+2 the charge columns flipped in the file: largest |qr(x) + qr(flipped x)| 0.0e+00
+3 clusters in another order: largest change of qr 1.9e-06; mirror: rms 0.025; rotation by 1 rad: rms 0.135
+4 without the label and index columns: largest change of qr 0.0e+00; events in another order: 4.6e-07
+5 all identifications of 975 events hidden: largest difference to a file without identification: tokens 0.0e+00 (16-bit rounding), geometry 0.0e+00
+  all charges of 975 events hidden: tokens 0.0e+00, geometry 0.0e+00 (without the size of the total charge and the K_S candidates, which need opposite charges)
+all checks passed

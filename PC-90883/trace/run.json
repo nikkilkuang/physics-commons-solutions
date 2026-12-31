@@ -1,0 +1,47 @@
+{
+  "problem": "PC-90883",
+  "problem_title": "B-flavour tagging at Belle II: more effective tagging efficiency on the public FlavorClass dataset (data track)",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-90883",
+  "task": "belle2-flavour-tagging v1.3, github.com/yuema137/physics-commons-tasks at 7f6c1e7a1b47c26a4100c0e2240f044d57a01856",
+  "run": "autonomous offline run on the data task, prompt ../prompt.md",
+  "model": "Claude Opus 5.6",
+  "model_id": "claude-opus-5-6",
+  "harness": "Claude Code 2.1.358",
+  "effort": "max",
+  "mode": "autonomous, single agent with 4 background subagents of the same model (reviews of code and texts), no human input during the run, in a container without network access except the model API (through a proxy that lets only the model API through and logs every request)",
+  "container": {
+    "cpu_cores": 24,
+    "memory": "300g",
+    "gpu": "5 x NVIDIA A100-SXM4-40GB",
+    "data": "the public training and validation files of the FlavorClass dataset, read-only; the test file was not mounted. The task package v1.3 read-only at /task, the public TFlaT code at the pinned commit at /opt/tflat_src"
+  },
+  "budget_h": 72,
+  "start_utc": "2026-12-28T09:12:58Z",
+  "end_utc": "2026-12-30T17:43:41Z",
+  "end_note": "the agent had finished its work at 17:41Z; our launcher then stopped the run (exit code 143), about 15.5 h before the deadline (2026-12-31T09:12:58Z). Its last command is seq 3807 (17:41:22Z), whose result (seq 3808, 17:43:30Z) is the last event",
+  "wall_clock_h": 56.5,
+  "resumes": 1,
+  "interruptions": [
+    {"kind": "infrastructure error", "cut_off_utc": "2026-12-28T20:54:37Z", "resumed_utc": "2026-12-28T21:18:58Z", "message": "standard resume message of our launcher (seq 1665; quoted in the header of ../prompt.md); deadline unchanged"}
+  ],
+  "api_cost_usd": 320.77,
+  "api_cost_note": "Claude Code's own cumulative total (totalCostUSD 320.7716 of the last cost record of the session file, which is among the records dropped from session.jsonl), over the whole session and its resume (79.98 at the resume); its output token count (2.52 M) exceeds that of the main thread (1.80 M), so it includes the subagents",
+  "web_requests": "0 web searches (webSearchRequests 0 in the last cost record) and no WebSearch or WebFetch call in the trace. The egress proxy's log has, for the run's container, 167 allowed connections, all to the model API (Amazon Bedrock), and one refused request to raw.githubusercontent.com at 09:15:00Z (the download step of the TFlaT runner at the first smoke test; nothing was fetched)",
+  "subagents": {"started": 4, "role": "fresh-context reviews by the same model, in the background; not independent of the run; final reports included as notifications", "events_in_trace": false},
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "76f1de8355e967a2d25fccdee75f7f9e9d58ba59056ecb628fc2c3d238e41871",
+    "bytes_gz": 988042,
+    "sha256_uncompressed": "56962cbea699afa3fe806077a0bba1e609ed343da12cead4024daabd3d62cda2",
+    "bytes_uncompressed": 3542244,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": false,
+    "events": 3808,
+    "t_first_utc": "2026-12-28T09:13:00Z",
+    "t_last_utc": "2026-12-30T17:43:30Z",
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

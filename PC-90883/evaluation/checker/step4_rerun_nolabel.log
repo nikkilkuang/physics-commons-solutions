@@ -1,0 +1,45 @@
+Wed Dec 30 18:47:48 UTC 2026
+bin
+boot
+dev
+etc
+home
+inputs
+lib
+lib64
+media
+mnt
+opt
+proc
+root
+run
+sbin
+srv
+sub
+sys
+tmp
+tools
+usr
+var
+TFlaT_test_inputs.parquet
+read 1000000 events from TFlaT_test_inputs.parquet in 9 s
+predictions_seed1.parquet: 1000000 events, share with qr > 0: 0.4994
+read 1000000 events from TFlaT_test_inputs.parquet in 9 s
+predictions_seed1301.parquet: 1000000 events, share with qr > 0: 0.4995
+read 1000000 events from TFlaT_test_inputs.parquet in 10 s
+predictions_seed1302.parquet: 1000000 events, share with qr > 0: 0.4992
+read 1000000 events from TFlaT_test_inputs.parquet in 9 s
+predictions_seed1303.parquet: 1000000 events, share with qr > 0: 0.4991
+read 1000000 events from TFlaT_test_inputs.parquet in 10 s
+predictions_seed2.parquet: 1000000 events, share with qr > 0: 0.4994
+read 1000000 events from TFlaT_test_inputs.parquet in 9 s
+predictions_seed3.parquet: 1000000 events, share with qr > 0: 0.4995
+reference_seed1.parquet: 1000000 events, share with qr > 0: 0.4842
+reference_seed2.parquet: 1000000 events, share with qr > 0: 0.4919
+reference_seed3.parquet: 1000000 events, share with qr > 0: 0.5079
+reference_seed4.parquet: 1000000 events, share with qr > 0: 0.5003
+reference_seed5.parquet: 1000000 events, share with qr > 0: 0.5035
+reference_seed6.parquet: 1000000 events, share with qr > 0: 0.4883
+reference_seed7.parquet: 1000000 events, share with qr > 0: 0.5031
+done
+Wed Dec 30 19:06:57 UTC 2026

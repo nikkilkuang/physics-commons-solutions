@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-90883",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-28T09:13:00Z",
+  "ended": "2026-12-30T17:43:30Z",
+  "events": 3808,
+  "events_with_time": 3808,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the run is included, from the task prompt (2026-12-28T09:13:00Z) to the result of its last command (2026-12-30T17:43:30Z). The agent had finished its work at 17:41Z, and the run was stopped at 17:43:41Z, so the record has no final answer turn. The session was resumed once, after an infrastructure error (cut off at 2026-12-28T20:54:37Z, resumed at 21:18:58Z with the standard resume message of the launcher, seq 1665). The events of the 4 subagents that the agent started (fresh-context reviewers of the same model) are not in the session file of the main agent and are not included; their final reports, as the harness delivered them to the main agent, are included as 4 of the notifications below.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (640 outputs, 2,788,676 characters), outputs that are mostly numbers (tables) to 400 characters (474 outputs, 327,581 characters), and string fields of tool inputs (commands, code) to 2000 characters (220 inputs, 436,566 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion (5,850 records): the internal records of the Claude Code session file (copies of the API requests, with the system prompt and the tool listings; copies of tool calls; routing, queue, mode and cost records) and the harness's attachments (environment, listings, reminders, status lines). Kept: all user, assistant and system records, and the 17 notifications that the harness delivered to the agent (13 finished background commands and the 4 finished subagents), as system notes.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures were omitted."
+  ],
+  "removed": {
+    "home directory": 73
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "afe8decd34d6c7b8eaab478e0890594c7e0f0f771ba1dd9e614d041c99a3e0d8",
+      "records": 5001
+    }
+  ]
+}

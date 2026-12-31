@@ -1,0 +1,7 @@
+Code of the submission: commit 952ed9c67ebfe9a4548aa22282f115503aec2026
+seed 1 was trained by commit ac44800fb5f626d93c48017711ea29162c69dbc1
+seed 2 was trained by commit ac44800fb5f626d93c48017711ea29162c69dbc1
+seed 3 was trained by commit ac44800fb5f626d93c48017711ea29162c69dbc1
+seed 1301 was trained by commit 3fad210b99924d63c6a49ebf5dd1ca3b6917a24a
+seed 1302 was trained by commit 8bf48fbf930f8ce9c2365522ea8b3399de24fe74
+seed 1303 was trained by commit ac44800fb5f626d93c48017711ea29162c69dbc1

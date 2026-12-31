@@ -1,0 +1,4 @@
+start 2026-12-31T05:00:13Z sub 1699442668
+read 1000000 events from TFlaT_test_inputs.parquet in 13 s
+predictions_seed1699442668.parquet: 1000000 events, share with qr > 0: 0.4989
+exit 0 2026-12-31T05:02:36Z

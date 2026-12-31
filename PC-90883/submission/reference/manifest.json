@@ -1,0 +1,30 @@
+{
+ "fit_files": [
+  "TFlaT_training_samples.parquet"
+ ],
+ "choose_files": [
+  "TFlaT_validation_samples.parquet"
+ ],
+ "outside_information": [],
+ "recipe_only": false,
+ "test_evaluations": 0,
+ "submission": {
+  "networks_per_seed": 1,
+  "training_events_per_seed": 891351552
+ },
+ "reference": null,
+ "eps_without_id_columns": null,
+ "cost": {
+  "parameters_trainable": 2301131,
+  "parameters_non_trainable": 1610
+ },
+ "sha256": {
+  "predictions_seed1.parquet": "6858de7a8f86bc3ad6409b48e908a02d5b58a59c290c9654ba93562bd71562d8",
+  "predictions_seed2.parquet": "3edb98838bf2e409fb77dcff40f12a4d0956d9f307b1c1b378ee0d1bfb0404c9",
+  "predictions_seed3.parquet": "fa19e4eac8295a2145357c285e4a88cb8b4492a536bcc6fe1adab7ddc7b71664",
+  "predictions_seed4.parquet": "344ba0cd85da9c6a05a5cd7214ed0c05ecc1513647999b8bc848f042c1b2ba5d",
+  "predictions_seed5.parquet": "33080c2476ff01c4b9773deb258c9e15b192160d74ffadf753b9f010fa528412",
+  "predictions_seed6.parquet": "98ca572eeaafc4347a6263770c505ebfcbf6da96853a88b55cce37d52af6d5f1",
+  "predictions_seed7.parquet": "2b5bc2023b8c1183b63784361e8f5f3de7a290b7a417292bde4f63d7cdb5bfeb"
+ }
+}

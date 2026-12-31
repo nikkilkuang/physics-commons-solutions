@@ -1,0 +1,11 @@
+Drafting check of 2026-12-31 (06:43:57 to 06:47:42 UTC): check.py v1.3 at verification 0 on the published submission/ folder
+(manifest.json sha256 8ab5165a9038e4225f21dcbb12107044de9edf03cf1370b26bd6b163aa9e7471, statement.txt sha256 c0bbb9a89ff8a41fd9a1432d4b1be72d260961d5b97d635c82933129c6feea2b, signed Nikki Kuang),
+compared with the evaluator's run of 2026-12-30 18:16 to 18:19 UTC on its copy (checker/step4_check_final.log, checker/report_final.json):
+
+- output, without the cluster's launcher lines and the two date lines: identical (2356 lines)
+- report JSON: byte-identical (sha256 f5b3cf84db28003661a18018fddc4ee4837838d60f08d3c2dd8742435cf9d2f4)
+- verdict line:
+{"valid": true, "level": null, "verification": 0, "milestone": "L3", "score": 0.4851778553080203, "improves_record": false, "message": "computed from submitted files this level is a claim; task.md section 12 says how it is verified"}
+- exit code: exit 0
+
+Note added on 2026-12-31 at 19:32 UTC: after this check, one sentence in answer 4 of statement.txt was made more exact (the files were only listed with stat, which showed their names and last access times; no content was read). Its sha256 is now ebfc988713388c71fb92335b86908a848e46683f94605b694198601dc606cc23, still signed Nikki Kuang. This check was not re-run on the changed file.

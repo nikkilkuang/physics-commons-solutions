@@ -1,0 +1,8 @@
+# SHA-256 of the files of our Phase B (task.md section 12 with our own draw) that are not in these materials
+# (README.md, "Not included"). The two prediction files are listed in manifest_phase_b_copy.json as well.
+
+8c1bc5ed63e7253cd86d306501c2461b899fb627577dbead573bf7d057e92230  new_seed_1699442668/net.pt  (16,593,815 bytes)
+a9ec0a36ac050f98d040194a285ed24edf04c0d800eb1d6b03a9f41aff159dbd  new_seed_1699442668/validation_logit.npy  (8,000,136 bytes)
+6dd0c12df550f74ff1e02f74bb648d0b8d42a12566c63377da639333ca79af59  reference_seed6_retrained/ckpt/checkpoint.model.keras  (28,100,717 bytes)
+439454c4751b0454e1e8c963f202f3af2b3b35b4aa8bbeb23ffb137c1023fbb8  predictions_seed1699442668.parquet (test file)  (12,551,848 bytes)
+976084a9853dfcaaceec51c11798564fa7b4fb30e1ab7f5f625a575926c842c8  reference_seed6.parquet (test file, retrained seed 6)  (10,632,852 bytes)

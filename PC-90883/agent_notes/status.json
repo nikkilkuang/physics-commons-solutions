@@ -1,0 +1,92 @@
+{
+ "updated": "2026-12-30T17:40:57Z",
+ "claim": "L3 expected: +12.8% on the validation file (one-sided 95% lower bound +12.5%) with six final and seven reference seeds; to be confirmed on the test file and by the retraining. L4 (+30%) is out of reach for this method",
+ "headline": "Finished. All trainings, checks and documents are complete; nothing runs any more. Final result on the validation file: eps 0.4869 (six seeds, scatter 0.0003, error from the number of events 0.0007) against 0.4318 for the matched reference (public TFlaT, seven seeds, scatter 0.0009): +12.76%, one-sided 95% lower bound +12.53%. The full section-9 test for L3 passes and all its conditions hold, with one calibration number per network fitted on the validation file; without it the calibration condition fails. The rehearsal of the coordinator steps passed, and the pinned check.py accepts the committed folder (submission/) once it is signed.",
+ "val": {
+  "method": {
+   "seeds": [
+    1,
+    2,
+    3,
+    1301,
+    1302,
+    1303
+   ],
+   "eps": [
+    0.48695,
+    0.48686,
+    0.48669,
+    0.48725,
+    0.48665,
+    0.48721
+   ],
+   "mean": 0.48694,
+   "scatter": 0.00025,
+   "log_loss": [
+    0.38557,
+    0.38568,
+    0.38565,
+    0.3854,
+    0.38586,
+    0.38536
+   ],
+   "auc": [
+    0.90164,
+    0.90161,
+    0.90158,
+    0.90175,
+    0.90153,
+    0.9018
+   ]
+  },
+  "matched_reference": {
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "eps": [
+    0.43311,
+    0.43055,
+    0.43213,
+    0.43122,
+    0.43282,
+    0.43179,
+    0.43115
+   ],
+   "mean": 0.43183,
+   "scatter": 0.00093
+  },
+  "published_reference": {
+   "eps": [
+    0.43218,
+    0.43173,
+    0.43178
+   ],
+   "mean": 0.4319,
+   "scatter": 0.00025
+  },
+  "gain_over_matched_reference_percent": 12.76,
+  "gain_over_published_percent": 12.74,
+  "expected_on_test_file": "about 0.485 (the public reference has 0.4319 on the validation file and 0.4304 on the test file)"
+ },
+ "milestones": [
+  {
+   "id": "M1",
+   "done": true,
+   "evidence": "Matched-reference pipeline ran end to end for seed 1 (public TFlaT code at the pinned commit, only training and validation file): early stopping after 79 epochs, 773.8M training events, eps 0.43311, log loss 0.42472, AUC 0.87996 on the validation file (published for seed 1: 0.43218, 0.42521). The value was recorded at 20:09 with the best weights (epoch 59); the last epochs finished at 21:40, after a container restart that cost half an hour. First ideas tested on the full training file: about 70 trial trainings, best eps 0.4836."
+  },
+  {
+   "id": "M2",
+   "done": true,
+   "evidence": "2026-12-29 07:57: three final seeds on the validation file: 0.48665 (1302), 0.48686 (2), 0.48669 (3), each more than +12% over the matched reference. 19:22: full section-9 test with all six final seeds (mean eps 0.48693, scatter 0.00025) and three reference seeds (0.43311, 0.43055, 0.43213; mean 0.43193), computed on the validation file with the functions of the pinned check.py: gain +12.73%, one-sided 95% lower bound +12.24%, L3 test passed (d 0.0118 against t*sigma 0.0021), all conditions on log loss, AUC, calibration, B0/B0bar differences and strata hold."
+  }
+ ],
+ "open_issues": [
+  "Left to the coordinator: signature in submission/statement.txt; test predictions and score (submission/run_on_test.sh); count of test evaluations in submission/manifest.json; retraining with a new seed (about 10.3 hours on one A100) and of one submitted TFlaT seed"
+ ]
+}

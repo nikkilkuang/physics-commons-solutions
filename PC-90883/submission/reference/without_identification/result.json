@@ -1,0 +1,9 @@
+{
+ "seed": 1601,
+ "epochs": 75,
+ "best_epoch": 55,
+ "events": 734630400,
+ "stopped_early": true,
+ "best_validation_loss": 0.5120096802711487,
+ "eps_validation": 0.29821331622197
+}
