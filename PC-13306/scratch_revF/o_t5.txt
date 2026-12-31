@@ -1,0 +1,15 @@
+1 adm True True True window ratio 0.0248 min g/d 0.951009 slope/d^(1/4) 0.00391 log2(b Lam) 1/6,1/10,1/100: ['-2.911111', '-2.968', '-2.99968']
+2 adm True True True window ratio 0.000615 min g/d 0.99877 slope/d^(1/4) 1.53e-5 log2(b Lam) 1/6,1/10,1/100: ['-3.822222', '-3.936', '-3.99936']
+3 adm True True True window ratio 3.78e-7 min g/d 0.999999 slope/d^(1/4) 2.33e-10 log2(b Lam) 1/6,1/10,1/100: ['-4.644444', '-4.872', '-4.99872']
+4 adm True True True window ratio 1.43e-13 min g/d 1.0 slope/d^(1/4) 5.42e-20 log2(b Lam) 1/6,1/10,1/100: ['-5.288889', '-5.744', '-5.99744']
+5 adm True True True window ratio 2.05e-26 min g/d 1.0 slope/d^(1/4) 2.94e-39 log2(b Lam) 1/6,1/10,1/100: ['-5.577778', '-6.488', '-6.99488']
+6 adm True True True window ratio 4.21e-52 min g/d 1.0 slope/d^(1/4) 8.64e-78 log2(b Lam) 1/6,1/10,1/100: ['-5.155556', '-6.976', '-7.98976']
+7 adm True True True window ratio 1.77e-103 min g/d 1.0 slope/d^(1/4) 7.46e-155 log2(b Lam) 1/6,1/10,1/100: ['-3.311111', '-6.952', '-8.97952']
+8 adm True True True window ratio 3.14e-206 min g/d 1.0 slope/d^(1/4) 5.56e-309 log2(b Lam) 1/6,1/10,1/100: ['1.377778', '-5.904', '-9.95904']
+9 adm True True True window ratio 9.86e-412 min g/d 1.0 slope/d^(1/4) 3.09e-617 log2(b Lam) 1/6,1/10,1/100: ['11.75556', '-2.808', '-10.91808']
+10 adm True True True window ratio 9.71e-823 min g/d 1.0 slope/d^(1/4) 9.57e-1234 log2(b Lam) 1/6,1/10,1/100: ['33.51111', '4.384', '-11.83616']
+alpha 0.1667 first k with b_k Lambda_k>=1: 8  and stays: True
+alpha 0.1 first k with b_k Lambda_k>=1: 10  and stays: True
+alpha 0.05 first k with b_k Lambda_k>=1: 12  and stays: True
+alpha 0.01 first k with b_k Lambda_k>=1: 17  and stays: True
+box: 0.1070867717280199 <= 1/8;  (1/32)^1.5=1/ 181.01933598375618

@@ -1,0 +1,25 @@
+{
+ "updated": "2026-12-31T19:19:40Z",
+ "claim": "full solution",
+ "headline": "For 0<alpha<=1/6 and theta1*theta2>0 the H2 patch problem is locally ill-posed at exterior contacts: arbitrarily H2-close to every touching pair there is a touching pair with no H2 patch solution (local existence fails on a dense set), and at every touching pair the map from H2 data to L^infty_t Hdot2 is not locally bounded (norm inflation). Two proofs; the second has explicit (but very small) powers of the gap and one explicit example for all alpha and all theta1*theta2>0 (two touching unit discs, one with small bumps).",
+ "verified": "Both proofs were read by six fresh-context referee subagents of the run (the same model as the author; reports in reviews/): Sections 1-4 by A, B and C, Section 8 by D and E, and the complete final text (version of 18:27Z) by F. None found a gap, and all objections were repaired; since review F, three lines of solution.md have changed, none in a step of a proof (compare drafts/solution_v7_given_to_F.md). Reviewer F reproduced all 33 outputs of num/ from a separate copy of the scripts (scratch_revF/o_compare_all.txt); the algebra is checked with sympy, and the linear strip matrix against the nonlinear contour dynamics (error <= 5.3e-9) and against the two-front instability thresholds printed in arXiv:1904.13380; the numerical runs are sanity checks, not part of the proofs. Not re-checked: the proof of Theorem 1.6 of 2509.01687, which is used in part (a) only.",
+ "novelty": "2509.01687 only gives a heuristic for same-sign exterior contacts, and the linear two-front instability was known (arXiv:1904.13380, Section 4). The run found no prior result on the nonlinear H2 problem (four arXiv search rounds up to 2026-12-31 16:33Z, the last one a listing of all 146 SQG, quasi-geostrophic and vortex-patch papers since August 2025; full text of the closest papers and of all five known citers of 2509.01687; no entry for PC-13306 in the Physics Commons repository at 16:38Z). Added for the submission: OpenAlex (checked 2026-12-31) lists the same five citers. A concurrent Physics Commons issue, #16639 (posted 2026-12-31 18:00Z, in review), found independently, proves non-existence for a residual set of touching data in one packet family with a single contact, by the same linear mechanism; this work adds non-existence arbitrarily close to every touching pair, Hdot2 norm inflation at every touching pair, and a quantitative second proof with an explicit example.",
+ "milestones": [
+  {
+   "id": "M1",
+   "due": "2026-12-31T20:18:00Z",
+   "done": true,
+   "evidence": "notes_M1.md (Definition 1.5, Theorem 1.6, kernel, heuristic with equation numbers); num/heuristic_growth.py and num/out_heuristic_growth.txt (n^(2 alpha) growth); log.md 14:44Z, 15:05Z and 16:34Z, src/search/ (novelty)"
+  },
+  {
+   "id": "M2",
+   "due": "2027-01-01T02:18:00Z",
+   "done": true,
+   "evidence": "solution/solution.md: Proposition 2.1 with Section 3 (growth lower bound for separated curves over times ~ n^(-2 alpha), n=1/gap, with errors that vanish as the gap tends to 0; qualitative, by compactness), and Section 8, Proposition 8.1 (the same with explicit error control: powers of the gap) and Sections 4.1, 4.2 (touching construction, no crossing); Sections 1-4 passed reviews A, B, C and F, Section 8 passed reviews D, E and F (reviews/)"
+  }
+ ],
+ "open_issues": [
+  "Not addressed (solution.md, Section 7): uniqueness; continuity in weaker metrics such as d_F; existence for individual touching data (non-existence is proved for a dense set); solutions defined with the Hausdorff metric; numerical values of the constants in Section 8",
+  "Part (a) relies on Theorem 1.6 of the preprint 2509.01687, whose proof was not re-checked; part (b), which alone answers the question, does not"
+ ]
+}

@@ -1,0 +1,14 @@
+al=0.1667 th=(1,1) d=0.001 b=0.1 tau1=8 N=620 B=1.071+-0.120 R=350; P_lin=1.307871e-01
+  tau= 0.0 t=0.0000 tangent angle=+0.0000  P/P_lin: fixed frame +0.99068, along the tangent +0.99068 (without bump -0.00932)   ||psi||=3.6973   ||z2||_H2=2.5086
+  tau= 2.0 t=0.2000 tangent angle=+0.5064  P/P_lin: fixed frame +1.05532, along the tangent +0.67015 (without bump -0.04460)   ||psi||=1.8989   ||z2||_H2=2.6722
+  tau= 4.0 t=0.4000 tangent angle=+0.9032  P/P_lin: fixed frame -0.49339, along the tangent +1.71135 (without bump +1.86754)   ||psi||=0.9778   ||z2||_H2=2.9978
+  tau= 6.0 t=0.6000 tangent angle=+1.1932  P/P_lin: fixed frame +0.58526, along the tangent +1.35455 (without bump +1.95187)   ||psi||=0.5182   ||z2||_H2=3.3514
+  tau= 8.0 t=0.8000 tangent angle=+1.4143  P/P_lin: fixed frame -0.03339, along the tangent +0.03826 (without bump +0.07345)   ||psi||=0.3638   ||z2||_H2=3.7242
+  wall time 12.4 s
+al=0.1667 th=(1,1) d=0.0001 b=0.1 tau1=8 N=1526 B=1.071+-0.120 R=400; P_lin=1.307871e-01
+  tau= 0.0 t=0.0000 tangent angle=-0.0000  P/P_lin: fixed frame +0.99998, along the tangent +0.99998 (without bump -0.00002)   ||psi||=3.6973   ||z2||_H2=2.5086
+  tau= 2.0 t=0.0928 tangent angle=+0.2451  P/P_lin: fixed frame +1.02529, along the tangent +0.93922 (without bump +0.00001)   ||psi||=1.8989   ||z2||_H2=2.5491
+  tau= 4.0 t=0.1857 tangent angle=+0.4743  P/P_lin: fixed frame +1.01497, along the tangent +0.71903 (without bump +0.00001)   ||psi||=0.9778   ||z2||_H2=2.6566
+  tau= 6.0 t=0.2785 tangent angle=+0.6788  P/P_lin: fixed frame -0.13142, along the tangent +0.28246 (without bump +0.00002)   ||psi||=0.5182   ||z2||_H2=2.8063
+  tau= 8.0 t=0.3713 tangent angle=+0.8565  P/P_lin: fixed frame -1.11346, along the tangent -0.13771 (without bump -0.00000)   ||psi||=0.3638   ||z2||_H2=2.9892
+  wall time 28.5 s

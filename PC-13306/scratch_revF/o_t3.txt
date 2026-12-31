@@ -1,0 +1,15 @@
+al=0.167 th=(1, 1.5) dl=1e-03  dI1/dtau=-0.098660 lim -0.105865 diff +7.2e-03 | dI2/dtau=-1.671531 lim -1.645083 diff -2.6e-02  dl^(2al)=1.0e-01
+al=0.167 th=(1, 1.5) dl=1e-04  dI1/dtau=-0.105060 lim -0.105865 diff +8.0e-04 | dI2/dtau=-1.662600 lim -1.645083 diff -1.8e-02  dl^(2al)=4.6e-02
+al=0.167 th=(1, 1.5) dl=1e-05  dI1/dtau=-0.106009 lim -0.105865 diff -1.4e-04 | dI2/dtau=-1.654362 lim -1.645083 diff -9.3e-03  dl^(2al)=2.2e-02
+al=0.167 th=(1, 1.5) dl=1e-06  dI1/dtau=-0.106039 lim -0.105865 diff -1.7e-04 | dI2/dtau=-1.649672 lim -1.645083 diff -4.6e-03  dl^(2al)=1.0e-02
+al=0.167 th=(1, 1.5) dl=1e-07  dI1/dtau=-0.105970 lim -0.105865 diff -1.1e-04 | dI2/dtau=-1.647291 lim -1.645083 diff -2.2e-03  dl^(2al)=4.6e-03
+al=0.100 th=(1, 1) dl=1e-03  dI1/dtau=-0.066560 lim -0.070232 diff +3.7e-03 | dI2/dtau=-0.868613 lim -0.836544 diff -3.2e-02  dl^(2al)=2.5e-01
+al=0.100 th=(1, 1) dl=1e-04  dI1/dtau=-0.070401 lim -0.070232 diff -1.7e-04 | dI2/dtau=-0.861698 lim -0.836544 diff -2.5e-02  dl^(2al)=1.6e-01
+al=0.100 th=(1, 1) dl=1e-05  dI1/dtau=-0.070946 lim -0.070232 diff -7.1e-04 | dI2/dtau=-0.853640 lim -0.836544 diff -1.7e-02  dl^(2al)=1.0e-01
+al=0.100 th=(1, 1) dl=1e-06  dI1/dtau=-0.070824 lim -0.070232 diff -5.9e-04 | dI2/dtau=-0.847648 lim -0.836544 diff -1.1e-02  dl^(2al)=6.3e-02
+al=0.100 th=(1, 1) dl=1e-07  dI1/dtau=-0.070640 lim -0.070232 diff -4.1e-04 | dI2/dtau=-0.843637 lim -0.836544 diff -7.1e-03  dl^(2al)=4.0e-02
+al=0.167 th=(1, -1) dl=1e-03  dI1/dtau=-0.411629 lim -0.406938 diff -4.7e-03 | dI2/dtau=-0.901816 lim -0.892668 diff -9.1e-03  dl^(2al)=1.0e-01
+al=0.167 th=(1, -1) dl=1e-04  dI1/dtau=-0.407461 lim -0.406938 diff -5.2e-04 | dI2/dtau=-0.893488 lim -0.892668 diff -8.2e-04  dl^(2al)=4.6e-02
+al=0.167 th=(1, -1) dl=1e-05  dI1/dtau=-0.406840 lim -0.406938 diff +9.7e-05 | dI2/dtau=-0.892353 lim -0.892668 diff +3.2e-04  dl^(2al)=2.2e-02
+al=0.167 th=(1, -1) dl=1e-06  dI1/dtau=-0.406822 lim -0.406938 diff +1.2e-04 | dI2/dtau=-0.892352 lim -0.892668 diff +3.2e-04  dl^(2al)=1.0e-02
+al=0.167 th=(1, -1) dl=1e-07  dI1/dtau=-0.406867 lim -0.406938 diff +7.0e-05 | dI2/dtau=-0.892475 lim -0.892668 diff +1.9e-04  dl^(2al)=4.6e-03

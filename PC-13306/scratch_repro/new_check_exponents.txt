@@ -1,0 +1,23 @@
+violations for alpha = i/3600, i = 1..600: 0 []
+T M^2 -> 0                                    smallest margin   35999/64800000 at alpha = 1/3600
+S: 2a/3-m > a/2                               smallest margin   5999/129600000 at alpha = 1/3600
+S: 1/4 > a/2                                  smallest margin              1/6 at alpha = 1/6
+T << delta^(4a/3)                             smallest margin           1/5400 at alpha = 1/3600
+eps: M^2 delta^(2a) <= delta^(a/2)            smallest margin   26999/64800000 at alpha = 1/3600
+R2 <= delta^(-1/2)                            smallest margin            11/24 at alpha = 1/6
+2R <= delta^(-1/4)                            smallest margin            23/96 at alpha = 1/6
+R delta <= delta^(2/3)                        smallest margin            31/96 at alpha = 1/6
+4R<=R2                                        smallest margin          1/19200 at alpha = 1/3600
+D21: a/2-a/4 = a/4 and a/3 >= a/4             smallest margin          1/43200 at alpha = 1/3600
+delta^a R2^(1-2a) <= delta^(a/4)              smallest margin    3601/25920000 at alpha = 1/3600
+R^-3 <= delta^(a^2/2)                         smallest margin    1349/25920000 at alpha = 1/3600
+delta^(a/4) <= delta^(a^2/2)                  smallest margin    1799/25920000 at alpha = 1/3600
+R2^(-1/2-2a) <= delta^(a^2/2)                 smallest margin          1/28800 at alpha = 1/3600
+R2^(-2a) = delta^(a^2/2)                      smallest margin                1 at alpha = 1/3600
+near Q_ii: 1/2-(a/16)(1-2a) >= 1/6            smallest margin           47/144 at alpha = 1/6
+near Q_ik: 1/2-a/16 >= 1/6                    smallest margin            31/96 at alpha = 1/6
+M^2 delta^a <= M delta^(a^2/2)                smallest margin    5999/21600000 at alpha = 1/3600
+M^3 delta^(2a) <= M delta^(a^2/2)             smallest margin  71993/129600000 at alpha = 1/3600
+M^3 delta^(a^2/2) = delta^(a^2/5)             smallest margin                1 at alpha = 1/3600
+Q1 for bumps: 1/2 >= 1/4                      smallest margin              1/4 at alpha = 1/3600
+bounded curvature: 3/32 > a^2/10              smallest margin         131/1440 at alpha = 1/6

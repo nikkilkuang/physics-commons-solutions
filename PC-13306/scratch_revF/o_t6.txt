@@ -1,0 +1,29 @@
+B2: T M^2 ->0                      diff = -a*(a - 10)/5                > 0 fails on: EmptySet
+B3: M T^(1/3) vs a/2               diff = -a*(3*a - 5)/30              > 0 fails on: EmptySet
+B3: (UT)^(1/2) vs a/2              diff = a/2                          > 0 fails on: EmptySet
+B3: 1/4 vs a/2                     diff = -(2*a - 1)/4                 >= 0 fails on: EmptySet
+B4i: T << d^(4a/3)                 diff = 2*a/3                        > 0 fails on: EmptySet
+B4iii: d^(-a)G                     diff = a/2                          >= 0 fails on: EmptySet
+B4iii: M^2 d^(2a)                  diff = -a*(2*a - 15)/10             >= 0 fails on: EmptySet
+B4iv: a/2 log vs a/3               diff = a/6                          > 0 fails on: EmptySet
+B4: 1/4 vs a/3                     diff = -(4*a - 3)/12                >= 0 fails on: EmptySet
+B5: 4R<=R2                         diff = 3*a/16                       > 0 fails on: EmptySet
+B5: R2<=d^-1/2                     diff = -(a - 2)/4                   >= 0 fails on: EmptySet
+B5: d R2 <= d^(1/2)                diff = -(a - 2)/4                   >= 0 fails on: EmptySet
+B5: 2R<=d^-1/4                     diff = -(a - 4)/16                  > 0 fails on: EmptySet
+B5: 2R d<=d^(2/3)/2                diff = -(3*a - 16)/48               > 0 fails on: EmptySet
+D21: a/2-a/4>=a/4                  diff = 0                            >= 0 fails on: EmptySet
+D21: a/3>=a/4                      diff = a/12                         >= 0 fails on: EmptySet
+C1: d^a R2^(1-2a) vs a/4           diff = a*(a + 1)/2                  >= 0 fails on: EmptySet
+C1: R^-3 vs a^2/2                  diff = -a*(8*a - 3)/16              >= 0 fails on: EmptySet
+C1: a/4 vs a^2/2                   diff = -a*(2*a - 1)/4               >= 0 fails on: EmptySet
+C1: R2^(-1/2-2a) vs a^2/2          diff = a/8                          >= 0 fails on: EmptySet
+C2: R2^(-2a) vs a^2/2              diff = 0                            >= 0 fails on: EmptySet
+C3 near ii vs 1/6                  diff = (6*a**2 - 3*a + 16)/48       >= 0 fails on: EmptySet
+C3 near ik vs 1/6                  diff = -(3*a - 16)/48               >= 0 fails on: EmptySet
+C3 far 1/6 vs a                    diff = -(6*a - 1)/6                 >= 0 fails on: EmptySet
+C3 far 2a vs a                     diff = a                            >= 0 fails on: EmptySet
+C3: M^2 d^a vs M d^(a^2/2)         diff = -a*(3*a - 5)/5               >= 0 fails on: EmptySet
+C4: M^3 d^(2a) vs M d^(a^2/2)      diff = -a*(7*a - 20)/10             >= 0 fails on: EmptySet
+D: M^3 d^(a^2/2) vs a^2/5          diff = 0                            >= 0 fails on: EmptySet
+M>=eps^-(a^2/10): 1/4 vs a^2/10    diff = -(2*a**2 - 5)/20             >= 0 fails on: EmptySet

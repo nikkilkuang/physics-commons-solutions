@@ -1,0 +1,30 @@
+alpha 0.05 a 0.3269409498800862 max err transforms 6.462348535570529e-27 k* 1.0251795778725683 q(k*) 0.10738667044690159 limit p-q at 0 (xi=1e-4) 0.32693490028752187
+   theta (1, 1) max growth 0.11918084238914291 at xi 0.8386310517529216 | max|rate-pred| 8.23126289350995e-16 | unstable set (np.float64(0.02), np.float64(1.3078464106844743))
+      cosh lower bound holds: True
+   theta (1, 2) max growth 0.16663053308536505 at xi 0.8685809682804675 | max|rate-pred| 3.677613769070831e-16 | unstable set (np.float64(0.31949916527545913), np.float64(1.2878797996661102))
+      cosh lower bound holds: True
+   theta (-1, -3) max growth 0.2014496965002315 at xi 0.8985308848080135 | max|rate-pred| 5.585809592645319e-16 | unstable set (np.float64(0.45926544240400674), np.float64(1.2679131886477464))
+      cosh lower bound holds: True
+   theta (1, -1) max growth 0.0 at xi 0.02 | max|rate-pred| 0.0 | unstable set None
+   theta (0.3, 5) max growth 0.13668001897721627 at xi 0.9983639398998331 | max|rate-pred| 1.3183898417423734e-16 | unstable set (np.float64(0.8186644407345577), np.float64(1.1680801335559265))
+      cosh lower bound holds: True
+alpha 0.1 a 0.693625479621014 max err transforms 6.462348535570529e-26 k* 1.0469055474485656 q(k*) 0.20113815763307646 limit p-q at 0 (xi=1e-4) 0.6936207292604627
+   theta (1, 1) max growth 0.22585774097052672 at xi 0.8685809682804675 | max|rate-pred| 1.2750217548429532e-15 | unstable set (np.float64(0.02), np.float64(1.327813021702838))
+      cosh lower bound holds: True
+   theta (1, 2) max growth 0.31629669989074327 at xi 0.8985308848080135 | max|rate-pred| 6.453171330633722e-16 | unstable set (np.float64(0.3294824707846411), np.float64(1.317829716193656))
+      cosh lower bound holds: True
+   theta (-1, -3) max growth 0.3830409580579734 at xi 0.9284808013355593 | max|rate-pred| 6.106226635438361e-16 | unstable set (np.float64(0.4792320534223707), np.float64(1.2978631051752922))
+      cosh lower bound holds: True
+   theta (1, -1) max growth 0.0 at xi 0.02 | max|rate-pred| 0.0 | unstable set None
+   theta (0.3, 5) max growth 0.2611192485395105 at xi 1.018330550918197 | max|rate-pred| 4.996003610813204e-16 | unstable set (np.float64(0.8386310517529216), np.float64(1.1980300500834726))
+      cosh lower bound holds: True
+alpha 0.16666666666666666 a 1.2935547796148952 max err transforms 1.0553015158586673e-22 k* 1.0710444621625637 q(k*) 0.3102564958554373 limit p-q at 0 (xi=1e-4) 1.2935524250682935
+   theta (1, 1) max growth 0.35249348529575386 at xi 0.9085141903171954 | max|rate-pred| 3.1216348950202644e-15 | unstable set (np.float64(0.02), np.float64(1.357762938230384))
+      cosh lower bound holds: True
+   theta (1, 2) max growth 0.4945343686714695 at xi 0.9384641068447414 | max|rate-pred| 7.216449660063518e-16 | unstable set (np.float64(0.3394657762938231), np.float64(1.3477796327212022))
+      cosh lower bound holds: True
+   theta (-1, -3) max growth 0.6001010948450317 at xi 0.9584307178631053 | max|rate-pred| 7.771561172376096e-16 | unstable set (np.float64(0.48921535893155266), np.float64(1.327813021702838))
+      cosh lower bound holds: True
+   theta (1, -1) max growth 0.0 at xi 0.02 | max|rate-pred| 0.0 | unstable set None
+   theta (0.3, 5) max growth 0.4112760520352197 at xi 1.0482804674457429 | max|rate-pred| 5.828670879282072e-16 | unstable set (np.float64(0.8585976627712856), np.float64(1.2179966611018365))
+      cosh lower bound holds: True

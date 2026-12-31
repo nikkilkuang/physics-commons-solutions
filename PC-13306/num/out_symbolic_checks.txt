@@ -1,0 +1,6 @@
+(A) identity (3.6) integrand: True
+(B) S_i formula (generic polynomials, 23 free coefficients): True
+(C) N^2 = -s^2 Id: True
+    n0 - (th1+th2)(p-a)/2 = 0
+    d/dtau exp formula consistent: True
+(D) q/p = G formula: True

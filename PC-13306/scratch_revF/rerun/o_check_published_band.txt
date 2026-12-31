@@ -1,0 +1,17 @@
+  limit                 eps      edge/2       published    argmax/2     published
+  alpha = eps          0.001    0.63955026   0.63923      0.39880596   (not given)
+  alpha = eps          1.0e-6   0.63923259   0.63923      0.39840647   (not given)
+  alpha = eps          1.0e-9   0.63923227   0.63923      0.39840607   (not given)
+  alpha = 1/2 - eps    0.001    0.71128429   0.71129      0.51745858   0.51756
+  alpha = 1/2 - eps    1.0e-6   0.71128455   0.71129      0.51755937   0.51756
+  alpha = 1/2 - eps    1.0e-9   0.71128455   0.71129      0.51755947   0.51756
+  roots of the published formulas: Euler edge 0.63923227, SQG edge 0.71128455, SQG maximum 0.51755947
+  difference to the matrix A at eps = 1e-9: 3.2e-10, -2.6e-19, -1.0e-10
+  range of the Theorem (nothing published to compare with):
+  alpha = 0.01                  0.64237096                0.40236854
+  alpha = 0.05                  0.65404603                0.41743236
+  alpha = 0.1                   0.66680425                0.43459686
+  alpha = 0.1667                0.68095505                0.45483709
+  alpha = 1.0e-9   : s^2 > 0 at all grid points below the edge: True; s^2 < 0 at all grid points above: True
+  alpha = 0.1667   : s^2 > 0 at all grid points below the edge: True; s^2 < 0 at all grid points above: True
+  alpha = 0.5      : s^2 > 0 at all grid points below the edge: True; s^2 < 0 at all grid points above: True

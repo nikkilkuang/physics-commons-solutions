@@ -1,0 +1,24 @@
+alpha 0.1667: target lambda1=0, lambda2=2.587110
+  delta=1e-02 max|int psi' Q_ik|=1.93e-02 sup|Lam1|=2.75e-01 sup|Lam2-l2|=5.50e-01
+  delta=1e-04 max|int psi' Q_ik|=2.69e-03 sup|Lam1|=5.59e-02 sup|Lam2-l2|=1.04e-01
+  delta=1e-06 max|int psi' Q_ik|=4.32e-04 sup|Lam1|=1.21e-02 sup|Lam2-l2|=2.30e-02
+  delta=1e-08 max|int psi' Q_ik|=1.84e-04 sup|Lam1|=2.60e-03 sup|Lam2-l2|=4.95e-03
+  delta=1e-10 max|int psi' Q_ik|=2.27e-05 sup|Lam1|=5.59e-04 sup|Lam2-l2|=1.07e-03
+alpha 0.2500: target lambda1=0, lambda2=4.792561
+  delta=1e-02 max|int psi' Q_ik|=4.35e-02 sup|Lam1|=3.98e-01 sup|Lam2-l2|=8.10e-01
+  delta=1e-04 max|int psi' Q_ik|=5.24e-03 sup|Lam1|=7.82e-02 sup|Lam2-l2|=1.47e-01
+  delta=1e-06 max|int psi' Q_ik|=7.54e-04 sup|Lam1|=1.69e-02 sup|Lam2-l2|=3.13e-02
+  delta=1e-08 max|int psi' Q_ik|=2.42e-04 sup|Lam1|=3.61e-03 sup|Lam2-l2|=6.73e-03
+  delta=1e-10 max|int psi' Q_ik|=2.88e-05 sup|Lam1|=7.76e-04 sup|Lam2-l2|=1.45e-03
+alpha 0.4000: target lambda1=0, lambda2=17.078078
+  delta=1e-02 max|int psi' Q_ik|=1.05e-01 sup|Lam1|=6.15e-01 sup|Lam2-l2|=1.33e+00
+  delta=1e-04 max|int psi' Q_ik|=1.14e-02 sup|Lam1|=1.13e-01 sup|Lam2-l2|=2.18e-01
+  delta=1e-06 max|int psi' Q_ik|=1.48e-03 sup|Lam1|=2.41e-02 sup|Lam2-l2|=4.50e-02
+  delta=1e-08 max|int psi' Q_ik|=3.07e-04 sup|Lam1|=5.14e-03 sup|Lam2-l2|=9.54e-03
+  delta=1e-10 max|int psi' Q_ik|=3.42e-05 sup|Lam1|=1.11e-03 sup|Lam2-l2|=2.06e-03
+alpha 0.4500: target lambda1=0, lambda2=37.156031
+  delta=1e-02 max|int psi' Q_ik|=1.30e-01 sup|Lam1|=6.88e-01 sup|Lam2-l2|=1.64e+00
+  delta=1e-04 max|int psi' Q_ik|=1.39e-02 sup|Lam1|=1.24e-01 sup|Lam2-l2|=2.46e-01
+  delta=1e-06 max|int psi' Q_ik|=1.75e-03 sup|Lam1|=2.63e-02 sup|Lam2-l2|=4.94e-02
+  delta=1e-08 max|int psi' Q_ik|=3.19e-04 sup|Lam1|=5.59e-03 sup|Lam2-l2|=1.04e-02
+  delta=1e-10 max|int psi' Q_ik|=3.49e-05 sup|Lam1|=1.20e-03 sup|Lam2-l2|=2.26e-03

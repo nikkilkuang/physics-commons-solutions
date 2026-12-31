@@ -1,0 +1,26 @@
+Own findings of referee C on Sections 0-4 (and 5, 7, README, status.json), written BEFORE opening reviews/ and drafts/solution_v0_reviewed.md.
+Disclosure: log.md was read (for the README sentence on "the brief") after the reading of Sections 0-4 and all checks below were finished,
+but before this file was written. log.md contains short summaries of reviews A and B.
+
+VERDICT on Sections 1-4: no gap found.
+
+Re-derived line by line: F1-F4; Lemma 3.1 with constants; Lemma 3.2; (3.4)-(3.6); Lemma 3.4; Lemma 3.5 (incl. backward characteristics);
+(3.10)-(3.12) with all powers of delta and the explicit e_i; (3.13a-c), (3.14); compactness; (3.16); matrix; s^2; cosh; (3.17);
+normal form; 4.1 (V, Psi_delta, H0-H3); 4.2 ((4.1),(4.2), claim, induction, final datum).
+Numerics: c1 (transforms, a, s^2, growth, cosh), c2 ((3.6) to 1e-10, (3.12) with e_i to 1e-7..1e-9), c3 (limits 3.13b,c on graphs with 1/2-Hoelder slopes on all scales),
+c4 (dictionary to HSZ), c5 (own nonlinear periodic two-front code in the frame c(t)).
+
+Objections (all minor, none in the logical chain):
+ m1  Sec.3 preamble: "only alpha<1/4 is used ... in the last integral of (3.13c)". Not even that: for alpha>=1/4 the integral is O(log 1/delta) or O(1) and the
+     term is O(delta^{1/2} log 1/delta) -> 0. Section 3 works for all alpha in (0,1/2). Harmless, sentence inaccurate.
+ m2  Prop 2.1, sentence on "how large j has to be": also depends on r_0 and on the limits f_i^0 (modulus of continuity of (f_i^0)' at 0), via r and (3.2).
+ m3  Sec.2, displayed bound for tau_1 is for M>=1 (Section 3 replaces M by max(M,1)).
+ m4  Lemma 3.2: q_h -> (x,f_i(x,t)) uses |f_i(x,t+h)-f_i(x,t)| <= 2U|h|, which is stated only two lines later. Order of presentation.
+ m5  Sec.4: invariance under rigid motions used silently.
+ m6  Sec.6 item 4: for theta=(1,-1) only delta=1e-5 is reported; the stored runs delta=1e-3, 1e-4 show later growth of the response (3.3/3.1 at tau=4; 14.6/9.3 at tau=10),
+     because the base flow itself grows on the O(1) time scale. Explained in log.md, not in solution.md. Should be disclosed there.
+ m7  README: "known only from the brief" - no brief in the repository; reader cannot check.
+ m8  README: "solution/code is a copy of num/": out_tp_a16_11_1e-5_dt01.txt is missing there.
+Remark in Section 0: fair reading of (1.11), Prop 4.7, (5.1), Lemma 5.1, Prop 5.2 (checked).
+Section 5: every formula re-derived; description of the heuristic fair.
+Label "full solution": agree, with the stated limits.

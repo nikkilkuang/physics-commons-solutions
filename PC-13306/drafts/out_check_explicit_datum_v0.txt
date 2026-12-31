@@ -1,0 +1,15 @@
+alpha=1/6  5/alpha^2=180  L=181
+  k=    1 log2 x_k=-181  adm1=2.75e-18  min g/delta=1.0  slope/delta^(1/4)=6.07e-28  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=-1.9944
+  k=    5 log2 x_k=-905  adm1=6.19e-91  min g/delta=1.0  slope/delta^(1/4)=6.1e-137  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=-1.9722
+  k=  200 log2 x_k=-36200  adm1=1.49e-3632  min g/delta=1.0  slope/delta^(1/4)=2.28e-5449  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=-0.88889
+  k= 2000 log2 x_k=-362000  adm1=2.07e-36324  min g/delta=1.0  slope/delta^(1/4)=3.72e-54487  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=9.1111
+alpha=1/6  5/alpha^2=180  L=180   BORDERLINE, not allowed: b Lambda must stay bounded
+  k=    1 log2 x_k=-180  adm1=3.47e-18  min g/delta=1.0  slope/delta^(1/4)=8.58e-28  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=-2.0
+  k=    5 log2 x_k=-900  adm1=1.96e-90  min g/delta=1.0  slope/delta^(1/4)=3.45e-136  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=-2.0
+  k=  200 log2 x_k=-36000  adm1=1.75e-3612  min g/delta=1.0  slope/delta^(1/4)=2.88e-5419  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=-2.0
+  k= 2000 log2 x_k=-360000  adm1=1.01e-36123  min g/delta=1.0  slope/delta^(1/4)=3.99e-54186  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=-2.0
+alpha=1/10  5/alpha^2=500  L=501
+  k=    1 log2 x_k=-501  adm1=2.14e-50  min g/delta=1.0  slope/delta^(1/4)=4.15e-76  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=-1.998
+  k=    5 log2 x_k=-2505  adm1=1.75e-251  min g/delta=1.0  slope/delta^(1/4)=9.15e-378  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=-1.99
+  k=  200 log2 x_k=-100200  adm1=1.59e-10054  min g/delta=1.0  slope/delta^(1/4)=2.5e-15082  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=-1.6
+  k= 2000 log2 x_k=-1002000  adm1=3.83e-100544  min g/delta=1.0  slope/delta^(1/4)=9.38e-150817  min gap/delta=1.0  omega/x^(1/2)=2.828  Lambda=delta^(-a^2/10): True  log2(b Lambda)=2.0

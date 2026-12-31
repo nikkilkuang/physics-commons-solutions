@@ -1,0 +1,18 @@
+(1) theta1 != theta2: sup over ALL t of the 2-norm of the flow, xi=3/n; n=10^2..10^6
+ al=0.050 th=(1,2): unstable xi-band ~[0.3157,1.2951] -> stable iff n > 9.5;  sup-norms 6.184 6.162 6.162 6.162 6.162 ; limit matrix 6.162
+ al=0.050 th=(1,3): unstable xi-band ~[0.4592,1.2773] -> stable iff n > 6.5;  sup-norms 4.242 4.236 4.236 4.236 4.236 ; limit matrix 4.236
+ al=0.050 th=(2,1): unstable xi-band ~[0.3157,1.2951] -> stable iff n > 9.5;  sup-norms 6.184 6.162 6.162 6.162 6.162 ; limit matrix 6.162
+ al=0.050 th=(1,1.1): unstable xi-band ~[0.0490,1.3077] -> stable iff n > 61.3;  sup-norms 52.948 42.100 42.025 42.024 42.024 ; limit matrix 42.024
+ al=0.050 th=(1,1.01): unstable xi-band ~[0.0052,1.3077] -> stable iff n > 576.4;  sup-norms inf 491.723 402.669 402.009 402.002 ; limit matrix 402.002
+ al=0.100 th=(1,2): unstable xi-band ~[0.3247,1.3204] -> stable iff n > 9.2;  sup-norms 6.183 6.162 6.162 6.162 6.162 ; limit matrix 6.162
+ al=0.100 th=(1,3): unstable xi-band ~[0.4715,1.3023] -> stable iff n > 6.4;  sup-norms 4.242 4.236 4.236 4.236 4.236 ; limit matrix 4.236
+ al=0.100 th=(2,1): unstable xi-band ~[0.3247,1.3204] -> stable iff n > 9.2;  sup-norms 6.183 6.162 6.162 6.162 6.162 ; limit matrix 6.162
+ al=0.100 th=(1,1.1): unstable xi-band ~[0.0508,1.3333] -> stable iff n > 59.0;  sup-norms 51.807 42.094 42.024 42.024 42.024 ; limit matrix 42.024
+ al=0.100 th=(1,1.01): unstable xi-band ~[0.0054,1.3333] -> stable iff n > 552.8;  sup-norms inf 482.078 402.613 402.008 402.002 ; limit matrix 402.002
+ al=0.167 th=(1,2): unstable xi-band ~[0.3352,1.3483] -> stable iff n > 8.9;  sup-norms 6.181 6.162 6.162 6.162 6.162 ; limit matrix 6.162
+ al=0.167 th=(1,3): unstable xi-band ~[0.4852,1.3303] -> stable iff n > 6.2;  sup-norms 4.241 4.236 4.236 4.236 4.236 ; limit matrix 4.236
+ al=0.167 th=(2,1): unstable xi-band ~[0.3352,1.3483] -> stable iff n > 8.9;  sup-norms 6.181 6.162 6.162 6.162 6.162 ; limit matrix 6.162
+ al=0.167 th=(1,1.1): unstable xi-band ~[0.0530,1.3614] -> stable iff n > 56.6;  sup-norms 50.679 42.087 42.024 42.024 42.024 ; limit matrix 42.024
+ al=0.167 th=(1,1.01): unstable xi-band ~[0.0057,1.3614] -> stable iff n > 526.3;  sup-norms inf 472.280 402.553 402.008 402.002 ; limit matrix 402.002
+
+(2),(3): see sec5_equal.py (multiprecision)

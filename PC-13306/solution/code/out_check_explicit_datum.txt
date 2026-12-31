@@ -1,0 +1,21 @@
+x_k=2^(-2^(k+3))
+  k=  1 log2 x_k=-16  admissible, (Q1)-(Q3): True  adm1=0.0992  min g/delta=0.95101  slope/delta^(1/4)=0.00415  min gap/delta=0.95101  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -2.9111  1/10: -2.968  1/20: -2.992
+  k=  2 log2 x_k=-32  admissible, (Q1)-(Q3): True  adm1=0.00246  min g/delta=0.99877  slope/delta^(1/4)=1.57e-5  min gap/delta=0.99877  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -3.8222  1/10: -3.936  1/20: -3.984
+  k=  3 log2 x_k=-64  admissible, (Q1)-(Q3): True  adm1=1.51e-6  min g/delta=1.0  slope/delta^(1/4)=2.36e-10  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -4.6444  1/10: -4.872  1/20: -4.968
+  k=  4 log2 x_k=-128  admissible, (Q1)-(Q3): True  adm1=5.73e-13  min g/delta=1.0  slope/delta^(1/4)=5.46e-20  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -5.2889  1/10: -5.744  1/20: -5.936
+  k=  5 log2 x_k=-256  admissible, (Q1)-(Q3): True  adm1=8.21e-26  min g/delta=1.0  slope/delta^(1/4)=2.95e-39  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -5.5778  1/10: -6.488  1/20: -6.872
+  k=  6 log2 x_k=-512  admissible, (Q1)-(Q3): True  adm1=1.68e-51  min g/delta=1.0  slope/delta^(1/4)=8.65e-78  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -5.1556  1/10: -6.976  1/20: -7.744
+  k=  7 log2 x_k=-1024  admissible, (Q1)-(Q3): True  adm1=7.09e-103  min g/delta=1.0  slope/delta^(1/4)=7.47e-155  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -3.3111  1/10: -6.952  1/20: -8.488
+  k=  8 log2 x_k=-2048  admissible, (Q1)-(Q3): True  adm1=1.26e-205  min g/delta=1.0  slope/delta^(1/4)=5.57e-309  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: 1.3778  1/10: -5.904  1/20: -8.976
+  k=  9 log2 x_k=-4096  admissible, (Q1)-(Q3): True  adm1=3.94e-411  min g/delta=1.0  slope/delta^(1/4)=3.1e-617  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: 11.756  1/10: -2.808  1/20: -8.952
+  k= 10 log2 x_k=-8192  admissible, (Q1)-(Q3): True  adm1=3.89e-822  min g/delta=1.0  slope/delta^(1/4)=9.58e-1234  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: 33.511  1/10: 4.384  1/20: -7.904
+control x_k=2^(-180k)
+  k=  1 log2 x_k=-180  admissible, (Q1)-(Q3): True  adm1=3.47e-18  min g/delta=1.0  slope/delta^(1/4)=8.58e-28  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -2.0  1/10: -2.64  1/20: -2.91
+  k=  2 log2 x_k=-360  admissible, (Q1)-(Q3): True  adm1=3.01e-36  min g/delta=1.0  slope/delta^(1/4)=6.73e-55  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -2.0  1/10: -3.28  1/20: -3.82
+  k=  5 log2 x_k=-900  admissible, (Q1)-(Q3): True  adm1=1.96e-90  min g/delta=1.0  slope/delta^(1/4)=3.45e-136  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -2.0  1/10: -5.2  1/20: -6.55
+  k= 10 log2 x_k=-1800  admissible, (Q1)-(Q3): True  adm1=9.64e-181  min g/delta=1.0  slope/delta^(1/4)=1.18e-271  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -2.0  1/10: -8.4  1/20: -11.1
+  k= 40 log2 x_k=-7200  admissible, (Q1)-(Q3): True  adm1=1.35e-722  min g/delta=1.0  slope/delta^(1/4)=1.96e-1084  min gap/delta=1.0  omega/x^(1/2)=2.828  log2(b Lambda), alpha =  1/6: -2.0  1/10: -27.6  1/20: -38.4
+alpha=1/6: b_k Lambda_k>=1 for k>=8 (x_k=2^(-2048)), lower bound increasing from there: True;  control sequence: never for k<5000
+alpha=1/10: b_k Lambda_k>=1 for k>=10 (x_k=2^(-8192)), lower bound increasing from there: True;  control sequence: never for k<5000
+alpha=1/20: b_k Lambda_k>=1 for k>=12 (x_k=2^(-32768)), lower bound increasing from there: True;  control sequence: never for k<5000
+alpha=1/100: b_k Lambda_k>=1 for k>=17 (x_k=2^(-1048576)), lower bound increasing from there: True;  control sequence: never for k<5000

@@ -1,0 +1,16 @@
+al=0.1667 th=(1.0, 1.0) delta=1e-06 b=0.5 (12 s)
+   tau=  0.0 t=0 ||W1||/b=   0.0000 ||W2||/b=   1.0000 | linear    0.0000    1.0000 | min gap 1.000 max slope 0.000
+   tau=  4.0 t=0.04 ||W1||/b=   0.6348 ||W2||/b=   1.1829 | linear    0.6349    1.1845 | min gap 1.000 max slope 0.000
+   tau=  8.0 t=0.08 ||W1||/b=   2.1584 ||W2||/b=   2.3775 | linear    2.1588    2.3792 | min gap 0.999 max slope 0.001
+   tau= 12.0 t=0.12 ||W1||/b=   7.8291 ||W2||/b=   7.8927 | linear    7.8305    7.8941 | min gap 0.998 max slope 0.002
+   tau= 16.0 t=0.16 ||W1||/b=  29.5802 ||W2||/b=  29.6002 | linear   29.5844   29.6013 | min gap 0.992 max slope 0.008
+al=0.1667 th=(1.0, 1.0) delta=1e-03 b=0.5 (10 s)
+   tau=  0.0 t=0 ||W1||/b=   0.0000 ||W2||/b=   1.0000 | linear    0.0000    1.0000 | min gap 0.999 max slope 0.006
+   tau=  4.0 t=0.4 ||W1||/b=   0.6319 ||W2||/b=   1.1860 | linear    0.6349    1.1845 | min gap 0.994 max slope 0.010
+   tau=  8.0 t=0.8 ||W1||/b=   2.1485 ||W2||/b=   2.3664 | linear    2.1588    2.3792 | min gap 0.982 max slope 0.021
+   tau= 12.0 t=1.2 ||W1||/b=   7.8180 ||W2||/b=   7.8970 | linear    7.8305    7.8941 | min gap 0.933 max slope 0.070
+   tau= 16.0 t=1.6 ||W1||/b=  30.9552 ||W2||/b=  31.0931 | linear   29.5844   29.6013 | min gap 0.749 max slope 0.244
+
+real	0m22.560s
+user	1m13.751s
+sys	0m2.071s

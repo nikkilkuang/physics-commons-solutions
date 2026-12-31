@@ -1,0 +1,75 @@
+alpha=0.0500 theta=(1.0, 1.0) k*=1.025  |X|<423, 4956 nodes
+  delta=1e-03  int W d_tau psi=+0.00115  velocity part=+0.01716,-0.01938  defect=-1.07e-03
+  delta=1e-04  int W d_tau psi=+0.00115  velocity part=+0.01725,-0.01924  defect=-8.42e-04  local exponent=+0.11
+  delta=1e-05  int W d_tau psi=+0.00115  velocity part=+0.01723,-0.01908  defect=-7.02e-04  local exponent=+0.08
+  delta=1e-06  int W d_tau psi=+0.00115  velocity part=+0.01719,-0.01893  defect=-5.87e-04  local exponent=+0.08
+  delta=1e-07  int W d_tau psi=+0.00115  velocity part=+0.01717,-0.01880  defect=-4.85e-04  local exponent=+0.08
+  delta=1e-08  int W d_tau psi=+0.00115  velocity part=+0.01711,-0.01870  defect=-4.36e-04  local exponent=+0.05
+  delta=1e-09  int W d_tau psi=+0.00115  velocity part=+0.01712,-0.01876  defect=-4.86e-04  local exponent=-0.05
+alpha=0.0500 theta=(1.0, 2.0) k*=1.025  |X|<423, 4956 nodes
+  delta=1e-03  int W d_tau psi=+0.00488  velocity part=+0.01474,-0.02236  defect=-2.74e-03
+  delta=1e-04  int W d_tau psi=+0.00488  velocity part=+0.01488,-0.02194  defect=-2.18e-03  local exponent=+0.10
+  delta=1e-05  int W d_tau psi=+0.00488  velocity part=+0.01482,-0.02149  defect=-1.79e-03  local exponent=+0.08
+  delta=1e-06  int W d_tau psi=+0.00488  velocity part=+0.01473,-0.02109  defect=-1.48e-03  local exponent=+0.08
+  delta=1e-07  int W d_tau psi=+0.00488  velocity part=+0.01466,-0.02076  defect=-1.21e-03  local exponent=+0.09
+  delta=1e-08  int W d_tau psi=+0.00488  velocity part=+0.01459,-0.02056  defect=-1.09e-03  local exponent=+0.05
+  delta=1e-09  int W d_tau psi=+0.00488  velocity part=+0.01226,-0.01961  defect=-2.46e-03  local exponent=-0.35
+alpha=0.0500 theta=(1.0, -1.0) k*=1.025  |X|<423, 4956 nodes
+  delta=1e-03  int W d_tau psi=-0.00630  velocity part=+0.02199,-0.01343  defect=+2.25e-03
+  delta=1e-04  int W d_tau psi=-0.00630  velocity part=+0.02198,-0.01385  defect=+1.83e-03  local exponent=+0.09
+  delta=1e-05  int W d_tau psi=-0.00630  velocity part=+0.02205,-0.01426  defect=+1.48e-03  local exponent=+0.09
+  delta=1e-06  int W d_tau psi=-0.00630  velocity part=+0.02211,-0.01462  defect=+1.19e-03  local exponent=+0.09
+  delta=1e-07  int W d_tau psi=-0.00630  velocity part=+0.02216,-0.01491  defect=+9.51e-04  local exponent=+0.10
+  delta=1e-08  int W d_tau psi=-0.00630  velocity part=+0.02221,-0.01520  defect=+7.14e-04  local exponent=+0.12
+  delta=1e-09  int W d_tau psi=-0.00630  velocity part=+0.02380,-0.01598  defect=+1.52e-03  local exponent=-0.33
+alpha=0.1000 theta=(1.0, 1.0) k*=1.047  |X|<414, 4956 nodes
+  delta=1e-03  int W d_tau psi=-0.00042  velocity part=+0.04097,-0.04183  defect=-1.28e-03
+  delta=1e-04  int W d_tau psi=-0.00042  velocity part=+0.04114,-0.04144  defect=-7.19e-04  local exponent=+0.25
+  delta=1e-05  int W d_tau psi=-0.00042  velocity part=+0.04111,-0.04114  defect=-4.52e-04  local exponent=+0.20
+  delta=1e-06  int W d_tau psi=-0.00042  velocity part=+0.04106,-0.04094  defect=-2.96e-04  local exponent=+0.18
+  delta=1e-07  int W d_tau psi=-0.00042  velocity part=+0.04102,-0.04080  defect=-1.96e-04  local exponent=+0.18
+  delta=1e-08  int W d_tau psi=-0.00042  velocity part=+0.04101,-0.04070  defect=-1.13e-04  local exponent=+0.24
+  delta=1e-09  int W d_tau psi=-0.00042  velocity part=+0.04103,-0.04063  defect=-2.44e-05  local exponent=+0.67
+alpha=0.1000 theta=(1.0, 2.0) k*=1.047  |X|<414, 4956 nodes
+  delta=1e-03  int W d_tau psi=+0.00730  velocity part=+0.03579,-0.04654  defect=-3.45e-03
+  delta=1e-04  int W d_tau psi=+0.00730  velocity part=+0.03604,-0.04541  defect=-2.07e-03  local exponent=+0.22
+  delta=1e-05  int W d_tau psi=+0.00730  velocity part=+0.03595,-0.04456  defect=-1.32e-03  local exponent=+0.20
+  delta=1e-06  int W d_tau psi=+0.00730  velocity part=+0.03583,-0.04398  defect=-8.53e-04  local exponent=+0.19
+  delta=1e-07  int W d_tau psi=+0.00730  velocity part=+0.03574,-0.04359  defect=-5.53e-04  local exponent=+0.19
+  delta=1e-08  int W d_tau psi=+0.00730  velocity part=+0.03571,-0.04335  defect=-3.48e-04  local exponent=+0.20
+  delta=1e-09  int W d_tau psi=+0.00730  velocity part=+0.03534,-0.04317  defect=-5.41e-04  local exponent=-0.19
+alpha=0.1000 theta=(1.0, -1.0) k*=1.047  |X|<414, 4956 nodes
+  delta=1e-03  int W d_tau psi=-0.01585  velocity part=+0.05134,-0.03243  defect=+3.06e-03
+  delta=1e-04  int W d_tau psi=-0.01585  velocity part=+0.05133,-0.03349  defect=+1.99e-03  local exponent=+0.19
+  delta=1e-05  int W d_tau psi=-0.01585  velocity part=+0.05143,-0.03430  defect=+1.28e-03  local exponent=+0.19
+  delta=1e-06  int W d_tau psi=-0.01585  velocity part=+0.05152,-0.03485  defect=+8.18e-04  local exponent=+0.19
+  delta=1e-07  int W d_tau psi=-0.01585  velocity part=+0.05158,-0.03520  defect=+5.19e-04  local exponent=+0.20
+  delta=1e-08  int W d_tau psi=-0.01585  velocity part=+0.05163,-0.03544  defect=+3.42e-04  local exponent=+0.18
+  delta=1e-09  int W d_tau psi=-0.01585  velocity part=+0.05199,-0.03587  defect=+2.67e-04  local exponent=+0.11
+alpha=0.1667 theta=(1.0, 1.0) k*=1.071  |X|<405, 4956 nodes
+  delta=1e-03  int W d_tau psi=-0.00921  velocity part=+0.08764,-0.07933  defect=-9.02e-04
+  delta=1e-04  int W d_tau psi=-0.00921  velocity part=+0.08793,-0.07886  defect=-1.39e-04  local exponent=+0.81
+  delta=1e-05  int W d_tau psi=-0.00921  velocity part=+0.08792,-0.07866  defect=+5.58e-05  local exponent=+0.40
+  delta=1e-06  int W d_tau psi=-0.00921  velocity part=+0.08787,-0.07857  defect=+8.45e-05  local exponent=-0.18
+  delta=1e-07  int W d_tau psi=-0.00921  velocity part=+0.08782,-0.07854  defect=+6.95e-05  local exponent=+0.08
+  delta=1e-08  int W d_tau psi=-0.00921  velocity part=+0.08779,-0.07854  defect=+4.75e-05  local exponent=+0.17
+  delta=1e-09  int W d_tau psi=-0.00921  velocity part=+0.08778,-0.07853  defect=+3.86e-05  local exponent=+0.09
+alpha=0.1667 theta=(1.0, 2.0) k*=1.071  |X|<405, 4956 nodes
+  delta=1e-03  int W d_tau psi=+0.00409  velocity part=+0.07854,-0.08550  defect=-2.87e-03
+  delta=1e-04  int W d_tau psi=+0.00409  velocity part=+0.07902,-0.08406  defect=-9.46e-04  local exponent=+0.48
+  delta=1e-05  int W d_tau psi=+0.00409  velocity part=+0.07896,-0.08333  defect=-2.70e-04  local exponent=+0.54
+  delta=1e-06  int W d_tau psi=+0.00409  velocity part=+0.07884,-0.08298  defect=-4.20e-05  local exponent=+0.81
+  delta=1e-07  int W d_tau psi=+0.00409  velocity part=+0.07875,-0.08282  defect=+2.42e-05  local exponent=+0.24
+  delta=1e-08  int W d_tau psi=+0.00409  velocity part=+0.07869,-0.08274  defect=+3.31e-05  local exponent=-0.14
+  delta=1e-09  int W d_tau psi=+0.00409  velocity part=+0.07863,-0.08271  defect=+1.23e-05  local exponent=+0.43
+alpha=0.1667 theta=(1.0, -1.0) k*=1.071  |X|<405, 4956 nodes
+  delta=1e-03  int W d_tau psi=-0.03581  velocity part=+0.10583,-0.06699  defect=+3.03e-03
+  delta=1e-04  int W d_tau psi=-0.03581  velocity part=+0.10575,-0.06846  defect=+1.48e-03  local exponent=+0.31
+  delta=1e-05  int W d_tau psi=-0.03581  velocity part=+0.10584,-0.06932  defect=+7.08e-04  local exponent=+0.32
+  delta=1e-06  int W d_tau psi=-0.03581  velocity part=+0.10592,-0.06977  defect=+3.37e-04  local exponent=+0.32
+  delta=1e-07  int W d_tau psi=-0.03581  velocity part=+0.10597,-0.07000  defect=+1.60e-04  local exponent=+0.32
+  delta=1e-08  int W d_tau psi=-0.03581  velocity part=+0.10600,-0.07011  defect=+7.57e-05  local exponent=+0.33
+  delta=1e-09  int W d_tau psi=-0.03581  velocity part=+0.10602,-0.07016  defect=+5.27e-05  local exponent=+0.16
+control, wrong lambda : defect ['-0.3353', '-0.3344', '-0.3343']
+control, A instead of A^T : defect ['-0.0844', '-0.0835', '-0.0834']
+control, fixed slope .02 : defect ['-0.0014', '+0.0004', '+0.0008']

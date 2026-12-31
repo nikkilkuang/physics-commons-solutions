@@ -1,0 +1,26 @@
+{
+ "updated": "2026-12-31T18:13:25Z",
+ "claim": "full solution",
+ "headline": "For 0<alpha<=1/6 and theta1*theta2>0 the H2 patch problem is locally ill-posed at exterior contacts: arbitrarily H2-close to every touching pair there is a touching pair with no H2 patch solution (local existence fails on a dense set), and at every touching pair the map from H2 data to L^infty_t Hdot2 is not locally bounded (norm inflation). Two proofs; the second has explicit (but very small) powers of the gap and one explicit example for all alpha and all theta1*theta2>0 (two touching unit discs, one with small bumps).",
+ "verified": "First proof (solution/solution.md, Sections 1-4) checked by three fresh-context reviewers: A (Sections 1-3), B (Sections 0,4,5,7), C (the whole text of that time). Second proof (Section 8, explicit powers of the gap) checked by reviewer D (first version, passed) and reviewer E (all changed passages, the new explicit datum, a line-by-line pass through Section 8.2, the integration; Sections 1-4 not refereed again). Reports in reviews/. No gap found in any of the proofs; all objections (wording, details, disclosures, numerical remarks) repaired; the repairs made after review E are wording, two small conditions in the proof of Corollary 8.2 and numerical remarks, as listed in that report. After review C Sections 1-4 were re-derived once more line by line (16:33-16:37Z), no error found; since then they have received only two pointer sentences (end of Section 2, end of 4.2). All outputs in num/ reproduced from a clean copy of the scripts, every number identical. Algebra by sympy; linear strip matrix against nonlinear contour dynamics (error <= 5.3e-9); nonlinear two-patch runs approach the linear prediction as the gap goes to 0 (alpha=1/6: within 4.3% at gap 1e-5; alpha=0.1: trend only). Reviewers' independent codes agree. Not re-checked: the proof of Theorem 1.6 of 2509.01687, which is used in part (a) only.",
+ "novelty": "2509.01687 only gives a heuristic for same-sign exterior contacts. No prior result found (four arXiv search rounds up to 2026-12-31 16:33Z, the last one a listing of all 146 SQG, quasi-geostrophic and vortex-patch papers since August 2025, Semantic Scholar citers, full text of the closest papers and of all five known citers; no entry for PC-13306 or citing 2509.01687 in the Physics Commons repository at 16:38Z; accepted entries #11220 and #661 read, neither implies the target). The linear two-front instability was known (arXiv:1904.13380, Section 4); the nonlinear ill-posedness of the H2 patch problem at contacts is, as far as these searches show, new.",
+ "milestones": [
+  {
+   "id": "M1",
+   "due": "2026-12-31T20:18:00Z",
+   "done": true,
+   "evidence": "notes_M1.md (Definition 1.5, Theorem 1.6, kernel, heuristic with equation numbers); num/heuristic_growth.py and num/out_heuristic_growth.txt (n^(2 alpha) growth); log.md 14:44Z, 15:05Z and 16:34Z, src/search/ (novelty)"
+  },
+  {
+   "id": "M2",
+   "due": "2027-01-01T02:18:00Z",
+   "done": true,
+   "evidence": "solution/solution.md: Proposition 2.1 with Section 3 (growth lower bound for separated curves over times ~ n^(-2 alpha), n=1/gap, with errors that vanish as the gap tends to 0; qualitative, by compactness), and Section 8, Proposition 8.1 (the same with explicit error control: powers of the gap) and Sections 4.1, 4.2 (touching construction, no crossing); Sections 1-4 passed reviews A, B and C, Section 8 passed reviews D and E (reviews/)"
+  }
+ ],
+ "open_issues": [
+  "Not addressed (solution.md, Section 7): uniqueness; continuity in weaker metrics such as d_F; existence for individual touching data (non-existence is proved for a dense set); solutions defined with the Hausdorff metric; numerical values of the constants in Section 8",
+  "Part (a) relies on Theorem 1.6 of the preprint 2509.01687, whose proof was not re-checked; part (b), which alone answers the question, does not",
+  "Submission is left to the human reviewer; nothing was published"
+ ]
+}
