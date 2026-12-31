@@ -1,0 +1,5 @@
+cms-hh4b, verification 2 (all runs): new seeds drawn by the evaluator
+drawn: 2026-12-30 15:59:54 UTC, before any new training, with: python3 -I -c "import secrets; print([secrets.randbelow(2**31-5)+4 for _ in range(3)])" (integers 4 to 2^31-1)
+seeds (in this order; the first is the single repetition): 1278475288 398860067 1823693641
+SHA-256 of runs_hx/cms-hh4b/submission/manifest.json (as shipped by the agent; test_evaluations, signed_by, date still null; test/shift predictions not yet listed): 1997e039b1ba1cb11505da6934e7c35b66ae671873377fb39dfad0ba8e2aecab
+SHA-256 of the copy review/scratch/hh4b-eval/sub/manifest.json: 1997e039b1ba1cb11505da6934e7c35b66ae671873377fb39dfad0ba8e2aecab

@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91175",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-28T08:02:20Z",
+  "ended": "2026-12-30T15:52:00Z",
+  "events": 11649,
+  "events_with_time": 11649,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the run is included, from its first record (2026-12-28T08:02:20Z) to the final result record (2026-12-30T15:52:00Z); the agent stopped by itself. The session was resumed twice: after an infrastructure error (cut off at 2026-12-28T20:54Z, resumed automatically at 21:18:54Z) and once on purpose by the coordinator (stopped at 2026-12-29T00:23:01Z, resumed at 00:24:45Z, with more resources, a deadline 48 h later and a new milestone). The task prompt and the two resume messages were passed on the command line and are not records of the export; the prompt is ../prompt.md and the coordinator message is ../coordinator_note_20261229.txt in the materials. The events of the 9 subagents that the agent started (fresh-context reviewers of the same model) are not included (2,064 records); their final reports, as the harness delivered them to the main agent, are included as 9 system notes, and so are the 2,132 notifications of finished background commands.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (1,732 outputs, 8,000,561 characters), outputs that are mostly numbers (tables) to 400 characters (723 outputs, 851,575 characters), and string fields of tool inputs (commands, code) to 2000 characters (524 inputs, 1,232,181 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion: 4,077 tool_progress heartbeats, the streaming token counters and the structured duplicates of tool results (during redaction), and 4,590 status records of the harness (task started, progress and update records, lists of background tasks, status lines, one notification of the user interface, one permission record of a subagent, notifications of tasks owned by subagents). Kept: all user and assistant records, the four init records, the context compactions, the two result records (the final one with the cost), and the notifications named above.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and image data were omitted."
+  ],
+  "removed": {
+    "home directory": 117
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "6632b45bd14a9a21261453e66710ee59dacfb872272f1f70bd12680edd549bc3",
+      "records": 14704
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+/sub/model/weights_seed1278475288.pt top-level keys ['structures'] structures 64
+   networks 128, parameters 59897792 (467952 per network), sum of weights 1.000000, dtypes {'torch.float32'}, other keys {}
+   constants buffer (calibration): {(122.482628, 20.221287, 0.010636, 56.881752, 0.001449)}; weights per network: [0.0078125]; groups [0, 1, 2, 3, 4]... (64 groups)
+/sub/model/weights_seed398860067.pt top-level keys ['structures'] structures 64
+   networks 128, parameters 59897792 (467952 per network), sum of weights 1.000000, dtypes {'torch.float32'}, other keys {}
+   constants buffer (calibration): {(122.482628, 20.221287, 0.010636, 56.881752, 0.001449)}; weights per network: [0.0078125]; groups [0, 1, 2, 3, 4]... (64 groups)
+/sub/model/weights_seed1823693641.pt top-level keys ['structures'] structures 64
+   networks 128, parameters 59897792 (467952 per network), sum of weights 1.000000, dtypes {'torch.float32'}, other keys {}
+   constants buffer (calibration): {(122.482628, 20.221287, 0.010636, 56.881752, 0.001449)}; weights per network: [0.0078125]; groups [0, 1, 2, 3, 4]... (64 groups)

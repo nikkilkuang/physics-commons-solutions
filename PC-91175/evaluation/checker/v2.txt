@@ -1,0 +1,19 @@
+seed_1: limit 5.3599 (statistics only 3.8936), mixed 5.8224; size of the shape terms 1.77%; bins 19
+   s 2.48 1.24 1.37 1.28 1.35 1.23 1.26 1.42 1.31 1.18 1.33 1.26 1.11 1.30 1.55 1.24 1.29 1.36 1.32
+   b 50.8 47.1 72.1 93.2 106.6 122.6 159.9 240.2 245.0 293.2 389.2 462.0 564.5 828.9 1117.1 1428.9 2447.8 4587.0 28465.2
+seed_2: limit 5.4230 (statistics only 3.9138), mixed 5.8683; size of the shape terms 1.81%; bins 19
+   s 2.43 1.23 1.40 1.30 1.33 1.23 1.32 1.36 1.38 1.22 1.27 1.13 1.28 1.28 1.46 1.27 1.28 1.36 1.35
+   b 51.4 44.5 74.1 94.7 105.3 124.2 164.3 217.3 264.1 293.7 422.2 387.8 647.0 791.0 1084.5 1481.1 2386.6 4480.7 28606.7
+seed_3: limit 5.3582 (statistics only 3.8943), mixed 5.8456; size of the shape terms 1.77%; bins 19
+   s 2.48 1.20 1.38 1.31 1.38 1.17 1.31 1.39 1.23 1.27 1.31 1.29 1.16 1.20 1.52 1.26 1.37 1.27 1.36
+   b 50.1 47.1 76.2 88.4 112.2 116.9 170.1 229.2 235.2 313.1 398.8 459.7 591.5 746.8 1130.6 1409.7 2545.2 4427.2 28573.2
+primary: mean 5.3804, statistical error 0.2037, scatter of runs 0.0370, upper 95% bound 5.7212
+mixed: mean 5.8454, statistical error 0.1682, scatter of runs 0.0230, upper 95% bound 6.1249
+gain over the trees: primary 0.3946, mixed 0.4237, transfer condition met; against the network reference (for L3, L4 and records) met
+changed simulation, model unchanged: scale 6.0798 (reference 7.33), resolution 5.5786 (reference 6.695), softjets 5.8953 (reference 6.67) - condition met
+four-jet mass, statistics only: low 18.9417 (reference 20.021), middle 5.4366 (reference 6.104), high 6.1411 (reference 6.925) - condition met
+side result, statistics only (the score of version 1.2): 3.9006 +- 0.0811, mixed 4.2936
+data equivalent with uncertainties: A = 5.3804 is worth 1.41 times the data of the network reference; at the upper 95% bound 1.25 times
+three new trainings: mean -0.46% against the submitted runs. The new runs decide
+L2 counts only if the repeated training was accepted, or if these are the three new trainings, and the code was read
+{"valid": true, "level": "Training rerun", "verification": 2, "milestone": "L2", "score": 5.380358442333486, "improves_record": false, "rule": null, "message": "upper 95% bound 5.7212; L2 counts only if the repeated training was accepted, or if these are the three new trainings, and the code was read"}

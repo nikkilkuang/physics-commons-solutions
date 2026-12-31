@@ -1,0 +1,13 @@
+Last lines of the task's download.py and prepare.py, run by our coordinator on 2026-12-28 before the agent started
+(the other lines are per-file progress, cluster messages and directory listings with local paths):
+
+$ python download.py --out raw
+...
+download complete, checksums match
+
+$ python prepare.py --raw raw --out prep
+threetag 980225 events
+top 58603 events
+signal 63385 events
+mixed 1068046 events
+prepared arrays match arrays.json

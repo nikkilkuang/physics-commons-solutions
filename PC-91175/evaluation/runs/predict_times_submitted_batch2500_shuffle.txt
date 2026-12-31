@@ -1,0 +1,13 @@
+seed 3 val rc=0 343 s gpu 2 args --batch 2500 --shuffle 20261230
+seed 2 val rc=0 343 s gpu 1 args --batch 2500 --shuffle 20261230
+seed 1 val rc=0 344 s gpu 0 args --batch 2500 --shuffle 20261230
+seed 1 test rc=0 650 s gpu 0 args --batch 2500 --shuffle 20261230
+seed 2 test rc=0 652 s gpu 1 args --batch 2500 --shuffle 20261230
+seed 3 test rc=0 655 s gpu 2 args --batch 2500 --shuffle 20261230
+seed 2 shift rc=0 420 s gpu 1 args --batch 2500 --shuffle 20261230
+seed 3 shift rc=0 421 s gpu 2 args --batch 2500 --shuffle 20261230
+seed 1 shift rc=0 426 s gpu 0 args --batch 2500 --shuffle 20261230
+index, memory.used [MiB]
+0, 0 MiB
+1, 0 MiB
+2, 0 MiB

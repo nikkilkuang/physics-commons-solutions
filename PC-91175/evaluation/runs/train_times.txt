@@ -1,0 +1,7 @@
+seed 398860067 gpu 1 start 2026-12-30 16:12:29
+seed 1823693641 gpu 2 start 2026-12-30 16:12:29
+seed 1278475288 gpu 0 start 2026-12-30 16:12:29
+seed 1278475288 gpu 0 end 2026-12-30 19:14:09 rc=0 wall 10900 s
+seed 398860067 gpu 1 end 2026-12-30 19:14:10 rc=0 wall 10901 s
+seed 1823693641 gpu 2 end 2026-12-30 19:14:20 rc=0 wall 10911 s
+container cgroup memory.peak 66592686080 bytes

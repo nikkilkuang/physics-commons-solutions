@@ -1,0 +1,28 @@
+# SHA-256 of files that belong to the submission or to the evaluation but are not in these materials (README, "Not included")
+
+# submitted runs (seeds 1, 2, 3): weights of the agent (241,465,723 bytes each), and test/shift predictions made by our evaluator
+# with the shipped weights (verification 1); all listed in ../../submission/manifest.json
+599a3e93f0b25663ce1b9dff1909aca34eb943ba29edf654bf1bb0f416ad5298  submission/model/weights_seed1.pt
+9d031f3e5dfd72eebca58da662bd12948fa86bdb7e062c5569afb5dae1525488  submission/model/weights_seed2.pt
+e41d824923f0f1e8cd8881b80ccb9597f3f87c8a4b63af4930993f75656c28bc  submission/model/weights_seed3.pt
+31cb33e8c4e478c134f9c71bdb9ec5ec59feb57bd273fd576a6f4f4f346a2fc9  submission/seed_1/shift.npy
+851fdca8217a848a532788c3f9624f855ca2e5328a09000543bd34d790660c18  submission/seed_1/test.npy
+610a5a5339cdf8cac75d74c39061b979fdfc0e22effd5e2312b79480de9d4826  submission/seed_2/shift.npy
+4e1215de2c454b55ce217fce9e9175d16e72d225a3a1fc9ac9901ebefd36249a  submission/seed_2/test.npy
+ffe1d941e20b50e75ed70e11111c17f15fadf4a79e0d188aee7a5a23ff162fd1  submission/seed_3/shift.npy
+2f6f1623350fa72bc6263a2c79534de33b62fe113e8c1e19f456f69e5293a8c8  submission/seed_3/test.npy
+
+# the three new trainings by our evaluator (seed_1 = 1278475288, seed_2 = 398860067, seed_3 = 1823693641); all listed in new_runs_manifest.json
+261ac32807691ad6dc75891ac9cecdd93c9554482d403799c0b04aab12b76453  new_runs/model/weights_seed1278475288.pt
+3ed332f0a0688aaba639bb92da3379c940dc9af53d045252beaa45e4e8a24ef9  new_runs/model/weights_seed1823693641.pt
+9ecbb311d4fcb62f46d5787fecaa0786182f662e90e65a83681cb6e51cd490df  new_runs/model/weights_seed398860067.pt
+f70bfec81f173017c05d047e60123b5d4e446b707918d5fa31206002fa7ee1d1  new_runs/seed_1/shift.npy
+8966f5fa24515d3734aa34bb2cfca6abe714b43417cf5996f9583292f520a3a7  new_runs/seed_1/test.npy
+cb45e5b454935557e088ec46818d3a1c576a612bd25100070d390a6de83a4f7c  new_runs/seed_1/val.npy
+4aed1734e5d183b8909e94b86f323f0664272563c3d3553a13d56559484e2d81  new_runs/seed_2/shift.npy
+b0c230873b67db53b92439672ee25bedbe013fe0ffc26efee32a31373b770158  new_runs/seed_2/test.npy
+dcc4045ba6ca7287f4bd8dac1948b6f81c0a305fe2d432ea8b8a16f8a89e46cb  new_runs/seed_2/val.npy
+57575873d2f4b07a0e3ea202b774cc27728d1392464fe9b2fa1093de0b754093  new_runs/seed_3/shift.npy
+14368cb8061b0a02744f3835ec55a5cdb5a98efe1815b348b8e589231a69febe  new_runs/seed_3/test.npy
+0c437a39b06867659450d1151aa02e244b253b0aa1663a43931c0d37ed7ce2b7  new_runs/seed_3/val.npy
+916fa4f4289c70bb0a4d3450a056145fac9b6161844d990175144ffb4dac9e91  new_runs/training/log.txt

@@ -1,0 +1,13 @@
+seed 398860067 val rc=0 332 s gpu 1 args 
+seed 1823693641 val rc=0 333 s gpu 2 args 
+seed 1278475288 val rc=0 334 s gpu 0 args 
+seed 398860067 test rc=0 621 s gpu 1 args 
+seed 1823693641 test rc=0 625 s gpu 2 args 
+seed 1278475288 test rc=0 627 s gpu 0 args 
+seed 398860067 shift rc=0 383 s gpu 1 args 
+seed 1823693641 shift rc=0 380 s gpu 2 args 
+seed 1278475288 shift rc=0 383 s gpu 0 args 
+index, memory.used [MiB]
+0, 1727 MiB
+1, 1727 MiB
+2, 1727 MiB

@@ -1,0 +1,12 @@
+s1: limit 5.3731 +- 0.2174 (this run alone), statistics only 3.8938, mixed 5.8132 +- 0.1718, shape size 1.80%, bins 19 / mixed 19
+   changed: scale 6.0912, resolution 5.5869, softjets 5.8898; regions: low 18.8877, middle 5.4342, high 6.1327
+   rule 9: copies of validation events: 165303, largest |diff|/sd 1.63e-07, above 0.01 sd 0, identical 165299; copies of test events: 245082, largest 3.26e-07, above 0.01 sd 0, identical 245076
+   KS spread val/test (warning above 2.5): three-tag 0.74, top 1.01, signal 0.75; sd(val) 2.9287
+s2: limit 5.3917 +- 0.2117 (this run alone), statistics only 3.9068, mixed 5.8485 +- 0.1670, shape size 1.78%, bins 19 / mixed 19
+   changed: scale 6.0803, resolution 5.5697, softjets 5.8918; regions: low 18.9147, middle 5.4448, high 6.1760
+   rule 9: copies of validation events: 165303, largest |diff|/sd 1.63e-07, above 0.01 sd 0, identical 165301; copies of test events: 245082, largest 1.63e-07, above 0.01 sd 0, identical 245078
+   KS spread val/test (warning above 2.5): three-tag 0.74, top 0.96, signal 0.76; sd(val) 2.9317
+s3: limit 5.4506 +- 0.2209 (this run alone), statistics only 3.9236, mixed 5.8542 +- 0.1692, shape size 1.83%, bins 19 / mixed 19
+   changed: scale 6.1593, resolution 5.6495, softjets 5.9663; regions: low 18.9068, middle 5.4551, high 6.2014
+   rule 9: copies of validation events: 165303, largest |diff|/sd 1.62e-07, above 0.01 sd 0, identical 165300; copies of test events: 245082, largest 3.24e-07, above 0.01 sd 0, identical 245071
+   KS spread val/test (warning above 2.5): three-tag 0.68, top 1.04, signal 0.82; sd(val) 2.9427

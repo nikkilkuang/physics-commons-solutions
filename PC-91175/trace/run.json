@@ -1,0 +1,47 @@
+{
+  "problem": "PC-91175",
+  "problem_title": "Higgs boson pairs in four b-jets: a better expected limit from CMS Run 2 open data (data track)",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-91175",
+  "task": "cms-hh4b v1.3, github.com/yuema137/physics-commons-tasks at 1c39a759cb3cd87a045edd455a543259600f3a3c",
+  "run": "autonomous offline run on the data task, prompt ../prompt.md",
+  "model": "Claude Opus 5.6",
+  "model_id": "claude-opus-5-6",
+  "harness": "Claude Code 2.1.358",
+  "effort": "max",
+  "mode": "autonomous, single agent with 9 subagents of the same model (code and text reviews), no human input during the run, in a container without network access except the model API (through a proxy that lets only the model API through and logs every request); WebFetch and WebSearch disabled",
+  "container": {
+    "until_2026-12-29T00:23Z": {"cpu_cores": 12, "memory": "96g", "gpu": "2 x NVIDIA A100-SXM4-40GB"},
+    "from_2026-12-29T00:24Z": {"cpu_cores": 16, "memory": "128g", "gpu": "3 x NVIDIA A100-SXM4-40GB"},
+    "data": "prep/public of the task (training and validation events), read-only, and the task package; prep/predict (test events and changed simulation), the truth and the task's mixed sample were never mounted"
+  },
+  "budget_h": {"at_start": 72, "after_planned_restart": 120},
+  "start_utc": "2026-12-28T08:02:18Z",
+  "end_utc": "2026-12-30T15:52:01Z",
+  "end_note": "the agent ended the run itself (exit code 0), about 64 h before the extended deadline (2027-01-02T08:02:18Z); its last message is at 15:42:00Z (seq 11648), the final result record at 15:52:00Z (seq 11649)",
+  "wall_clock_h": 55.8,
+  "resumes": 2,
+  "interruptions": [
+    {"kind": "infrastructure error", "cut_off_utc": "2026-12-28T20:54:37Z", "resumed_utc": "2026-12-28T21:18:54Z", "message": "standard resume message of our launcher (quoted in the header of ../prompt.md); deadline unchanged"},
+    {"kind": "planned restart by the coordinator", "stopped_utc": "2026-12-29T00:23:01Z", "resumed_utc": "2026-12-29T00:24:45Z", "message": "../coordinator_note_20261229.txt (verbatim): deadline +48 h, one more GPU, 16 CPU cores, 128 GB, milestone M2 replaced by M3"}
+  ],
+  "api_cost_usd": 495.77,
+  "api_cost_note": "Claude Code's own total (total_cost_usd of the session's final result record, seq 11649: 495.7685), cumulative over the whole session and its two resumes (the result record without turns at the planned restart, seq 2196, shows the running total 139.79 then and is not added); its per-model output token count (7.41 M) exceeds that of the main thread (4.24 M), so it includes the subagents",
+  "web_requests": "0 web searches and 0 web fetches in the final result record; WebFetch and WebSearch were disabled. The egress proxy's log has, for the run's container, only connections to the model API (Amazon Bedrock)",
+  "subagents": {"started": 9, "role": "fresh-context reviews by the same model, listed in README.md; not independent of the run; final reports included as notes", "events_in_trace": false},
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "2423bd2e872e1ba1e044662a179461b8b54a5099c16dd7dcd280134e8b2d9c08",
+    "bytes_gz": 2623869,
+    "sha256_uncompressed": "fb5980485344c087ca6e0334b9129252698481b9430b1d8979cd74db737c9555",
+    "bytes_uncompressed": 9611872,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": false,
+    "events": 11649,
+    "t_first_utc": "2026-12-28T08:02:20Z",
+    "t_last_utc": "2026-12-30T15:52:00Z",
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

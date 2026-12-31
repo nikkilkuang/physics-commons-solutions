@@ -1,0 +1,22 @@
+seed_1: limit 5.3731 (statistics only 3.8938), mixed 5.8132; size of the shape terms 1.80%; bins 19
+   s 2.52 1.15 1.36 1.31 1.38 1.18 1.36 1.41 1.17 1.28 1.33 1.29 1.16 1.19 1.53 1.26 1.35 1.34 1.32
+   b 51.8 43.7 74.4 91.9 105.5 122.8 170.4 232.4 226.5 302.2 407.2 451.9 589.1 805.2 1128.6 1416.6 2525.7 4581.5 28393.9
+seed_2: limit 5.3917 (statistics only 3.9068), mixed 5.8485; size of the shape terms 1.78%; bins 19
+   s 2.46 1.22 1.42 1.25 1.43 1.16 1.24 1.44 1.33 1.25 1.19 1.35 1.10 1.27 1.47 1.27 1.41 1.27 1.34
+   b 51.3 43.8 78.7 86.3 114.9 119.9 163.5 227.4 248.3 305.4 377.6 482.0 583.2 799.1 1064.6 1425.6 2576.4 4499.5 28473.5
+seed_3: limit 5.4506 (statistics only 3.9236), mixed 5.8542; size of the shape terms 1.83%; bins 19
+   s 2.44 1.22 1.45 1.24 1.46 1.12 1.32 1.26 1.39 1.22 1.36 1.22 1.19 1.24 1.41 1.33 1.33 1.31 1.36
+   b 51.6 45.4 77.5 85.0 120.3 115.1 171.0 203.3 257.9 298.9 425.1 439.3 590.7 792.4 1047.1 1505.1 2460.3 4522.9 28512.5
+primary: mean 5.4052, statistical error 0.2146, scatter of runs 0.0405, upper 95% bound 5.7647
+mixed: mean 5.8386, statistical error 0.1685, scatter of runs 0.0222, upper 95% bound 6.1183
+gain over the trees: primary 0.3918, mixed 0.4244, transfer condition met; against the network reference (for L3, L4 and records) met
+changed simulation, model unchanged: scale 6.1103 (reference 7.33), resolution 5.6020 (reference 6.695), softjets 5.9160 (reference 6.67) - condition met
+four-jet mass, statistics only: low 18.9031 (reference 20.021), middle 5.4447 (reference 6.104), high 6.1700 (reference 6.925) - condition met
+side result, statistics only (the score of version 1.2): 3.9081 +- 0.0804, mixed 4.2887
+data equivalent with uncertainties: A = 5.4052 is worth 1.40 times the data of the network reference; at the upper 95% bound 1.23 times
+PREVIEW ONLY: L2 does not count before the training is repeated with new seeds and the code is read
+{"valid": true, "level": "Predictions rerun", "verification": 1, "milestone": "L2", "score": 5.405158468165609, "improves_record": false, "rule": null, "message": "upper 95% bound 5.7647; PREVIEW ONLY: L2 does not count before the training is repeated with new seeds and the code is read"}
+
+real	0m5.464s
+user	0m8.146s
+sys	0m0.357s

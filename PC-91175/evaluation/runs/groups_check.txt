@@ -1,0 +1,3 @@
+options 32 distinct columns 31 all odd popcount True unused odd column(s) [2]
+balanced True two-factor orthogonal True three-factor orthogonal (no main effect aliased with a two-factor interaction) True
+groups 64 distinct settings 64
