@@ -1,0 +1,29 @@
+{
+  "problem": "PC-91517",
+  "problem_title": "Does adaptive Gaussian tomography require a factor of the mode count in its energy cost?",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-91517",
+  "model": "GPT-6.2 Astra",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "effort": "max",
+  "mode": "autonomous, single agent, no subagents, no human input during the run; it stopped by itself, no resumes",
+  "start_utc": "2026-12-31T02:33:36Z",
+  "end_utc": "2026-12-31T02:49:41Z",
+  "wall_clock_min": 16,
+  "api_cost_usd_estimated": 5,
+  "api_cost_note": "about 5 USD, estimated from the token counts at list prices; Codex reports no dollar total",
+  "tokens": {"input": 4590746, "cached_input": 4445415, "cache_write_input": 145221, "output": 59725, "reasoning_output": 29769},
+  "steps_in_record": {"completed_items": 73, "command_executions": 62, "file_changes": 1, "agent_messages": 8, "harness_warnings_dropped": 2},
+  "trace": {
+    "file": "session.jsonl",
+    "bytes": 88675,
+    "sha256": "a087f6357e53fdbff2a4b13377396a5a852f5e9a27c21d89eb4b4222cac4b93d",
+    "manifest": "manifest.json",
+    "complete": "all completed items of the stream except the two harness warnings item_0 and item_1",
+    "thread": "main (the only thread)",
+    "events": 116,
+    "prep_script": "codex_prep.py",
+    "time_note": "the Codex stream has no timestamps; times are from date -u outputs inside the record",
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

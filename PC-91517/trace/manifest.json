@@ -1,0 +1,29 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91517",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 116,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "the 2 harness warnings about --dangerously-bypass-hook-trust (stream items item_0, item_1)",
+    "the 63 item.started lines (duplicates of item.completed) and the stream-level thread.started, turn.started and turn.completed lines (token totals are in run.json)",
+    "26 command outputs over 1000 characters cut to their first and last 500 (242,192 characters removed); 1 mostly-numeric output cut to 400 (77 characters); 11 command strings over 2000 characters cut to 2000 (53,402 characters)",
+    "the container path prefix /workspace removed (27 occurrences)"
+  ],
+  "removed": {},
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "fe57d7603043e566b7acb79a9f8925da5c3e83ce018bd113f5e4bcaa4ca90324",
+      "records": 71
+    }
+  ]
+}

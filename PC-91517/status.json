@@ -1,0 +1,26 @@
+{
+  "note": "Added for this submission: the run's status file, with the edits listed in EDITS.md (scope sentence in the headline; reviews 01-02 labelled as self-reviews by the authoring model; novelty wording). Otherwise it records the state of the run at the time of updated. After the run the checks were reproduced and the package audited; see README.md.",
+  "updated": "2026-12-31T02:49:29Z",
+  "claim": "full solution",
+  "headline": "For every fixed 0 < epsilon <= 1/12 the full adaptive Gaussian copy cost is eventually at least n log(log E)/12 in the requested regime. The hard inputs are mixed (centred Gaussian states with a single squeezed quadrature); whether the factor n is needed for pure inputs is not addressed.",
+  "verified": "Written referee passes in reviews/01-key-inequality.md and reviews/02-full-proof.md, both self-reviews by the authoring model (not independent), checked the physical reduction, arbitrary entangled Gaussian batches, homodyne limits, data-dependent sizes, branch likelihoods and asymptotics. SymPy, NumPy/SciPy and 440-digit mpmath checks passed. See solution/checks.txt.",
+  "novelty": "A correlated mixed Gaussian family lets a shift of one unknown shear be absorbed exactly by n-1 unknown displacement coefficients on a recent suffix. A joint-seed resolvent bound controls older data. The result is a self-contained proof, by a pointwise resolvent bound and a translation argument, of an n-fold analogue of the single-mode Omega(log log E) bound of Chen, Gong, Ye and Zhang; it does not use their theorem. No prior resolution was found in the recorded arXiv search.",
+  "milestones": [
+    {
+      "id": "M1",
+      "due": "2026-12-31T08:33:00Z",
+      "done": true,
+      "evidence": "sources/milestone1.md, all three sections; cached Atom feeds in sources/.",
+      "completed": "2026-12-31T02:40:47Z"
+    },
+    {
+      "id": "M2",
+      "due": "2026-12-31T14:33:00Z",
+      "done": true,
+      "evidence": "solution/solution.md §§1–5, especially (6), (11), (12), (15) and (16); reviews/01-key-inequality.md.",
+      "completed": "2026-12-31T02:43:22Z"
+    }
+  ],
+  "open_issues": [],
+  "external_review": "Independent human expert review is pending after this run."
+}

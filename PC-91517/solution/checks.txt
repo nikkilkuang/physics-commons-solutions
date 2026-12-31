@@ -1,0 +1,14 @@
+Exact family energy and distinguishing quadrature: passed
+Exact noncommuting two-mode Schur and resolvent identities: passed
+Exact moment, scalar inequalities and width recursion: passed
+Joint seeds checked: 400; max relative pole-trace error: 2.445e-12
+Ancilla reductions checked: 50; max pure-seed symplectic residual: 4.767e-15
+Projection length squared: empirical 0.494495, target 0.500000, MC SE 0.006542
+Max exact-compensation numerical residual: 4.402e-15
+Gaussian interval probability difference at worst boundary: 0.792018
+Direct full log likelihood on 5 old and 2 recent copies
+Maximum absolute change at tested comparison widths: 2.36537769e-46
+Log change on the unattenuated square-root scale: -0.210247481
+n=8, B=512, last epoch=113, log(log(lambda*h))=433.674369
+n=16, B=4096, last epoch=780, log(log(lambda*h))=3555.3452
+n=32, B=32768, last epoch=5825, log(log(lambda*h))=28730.4177
