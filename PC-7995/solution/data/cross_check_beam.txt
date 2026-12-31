@@ -1,0 +1,18 @@
+[beam] 6000 shells and 1500 beam particles, dt=0.2, 164212026 crossings; ADM drift 2e-14; shells that came back out of r<5M/2: 0; smallest eps at r_b: - (no shell lost)
+   energy carried outward through r_b 1.0006e-03 <= initial energy of the outgoing matter inside 1.0024e-03: True
+      t   N_well/N_g shells, particles   N_lost/N_g shells, particles   mass in J/M_shell shells, particles   D shells, particles
+      0        1.0000  1.0000               0.0000  0.0000               0.9999  0.9999               0.0000e+00  -1.3214e-19
+    300        1.0000  1.0000               0.0000  0.0000               1.0013  1.0012               9.1411e-04  9.0873e-04
+    600        1.0000  1.0000               0.0000  0.0000               1.0003  1.0004               9.1060e-04  9.0522e-04
+    900        1.0000  1.0000               0.0000  0.0000               1.0004  1.0001               9.0882e-04  9.0300e-04
+   1200        1.0000  1.0000               0.0000  0.0000               1.0000  1.0000               9.0748e-04  9.0166e-04
+   1500        1.0000  1.0000               0.0000  0.0000               1.0001  1.0003               9.0703e-04  9.0166e-04
+   1800        1.0000  1.0000               0.0000  0.0000               1.0001  1.0000               9.0658e-04  8.9986e-04
+   2100        1.0000  1.0000               0.0000  0.0000               1.0000  1.0000               9.0613e-04  8.9986e-04
+   2400        1.0000  1.0000               0.0000  0.0000               1.0003  1.0000               9.0568e-04  8.9986e-04
+   2700        1.0000  1.0000               0.0000  0.0000               1.0000  1.0001               9.0478e-04  8.9896e-04
+   3000        1.0000  1.0000               0.0000  0.0000               1.0000  1.0001               9.0478e-04  8.9850e-04
+  N_well/N_g: min 1.0000 (shells) 1.0000 (particles); difference of the curves: largest 0.0000, rms 0.0000, rms for t>=2000 0.0000
+  N_lost/N_g: max 0.0000 (shells) 0.0000 (particles); difference of the curves: largest 0.0000, rms 0.0000, rms for t>=2000 0.0000
+  mass in J : min 0.9999 (shells) 0.9999 (particles); difference of the curves: largest 0.0017, rms 0.0002, rms for t>=2000 0.0002
+  D         : D(3000) 9.0478e-04 (shells) 8.9850e-04 (particles); largest difference: 6.7e-06 = 0.0071 of the largest D

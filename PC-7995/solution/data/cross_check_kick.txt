@@ -1,0 +1,17 @@
+[kick] 8000 shells, dt=0.2, 233989137 crossings; ADM drift 2e-14; shells that came back out of r<5M/2: 0; smallest eps at r_b: 0.98957
+      t   N_well/N_g shells, particles   N_lost/N_g shells, particles   mass in J/M_shell shells, particles   D shells, particles
+      0        1.0000  1.0000               0.0000  0.0000               1.0027  1.0026               8.8227e-06  8.8227e-06
+    300        0.9998  0.9998               0.0002  0.0002               1.0000  0.9997               8.8180e-06  8.8215e-06
+    600        0.9704  0.9724               0.0002  0.0002               0.8393  0.8437               8.8300e-06  8.8333e-06
+    900        0.9593  0.9607               0.0002  0.0002               0.9002  0.9042               8.8143e-06  8.8173e-06
+   1200        0.9770  0.9784               0.0002  0.0002               0.9607  0.9623               8.8172e-06  8.8204e-06
+   1500        0.9893  0.9898               0.0002  0.0002               0.9523  0.9536               8.8178e-06  8.8210e-06
+   1800        0.9951  0.9954               0.0002  0.0002               0.8940  0.8980               8.8170e-06  8.8203e-06
+   2100        0.9831  0.9836               0.0002  0.0002               0.9228  0.9254               8.8174e-06  8.8203e-06
+   2400        0.9709  0.9722               0.0002  0.0002               0.9408  0.9431               8.8169e-06  8.8204e-06
+   2700        0.9785  0.9794               0.0002  0.0002               0.9179  0.9206               8.8170e-06  8.8203e-06
+   3000        0.9840  0.9855               0.0002  0.0002               0.9177  0.9225               8.8174e-06  8.8203e-06
+  N_well/N_g: min 0.9559 (shells) 0.9579 (particles); difference of the curves: largest 0.0025, rms 0.0012, rms for t>=2000 0.0012
+  N_lost/N_g: max 0.0002 (shells) 0.0002 (particles); difference of the curves: largest 0.0002, rms 0.0001, rms for t>=2000 0.0001
+  mass in J : min 0.8386 (shells) 0.8430 (particles); difference of the curves: largest 0.0058, rms 0.0031, rms for t>=2000 0.0029
+  D         : D(3000) 8.8174e-06 (shells) 8.8203e-06 (particles); largest difference: 5.0e-09 = 0.0006 of the largest D

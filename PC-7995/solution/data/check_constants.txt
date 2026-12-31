@@ -1,0 +1,12 @@
+s_L0=4.145898 Psi(s)=0.984525 r_L0=10.854102 e_min=0.958957 g=0.004525 L1=27.480546
+c1=0.250000  a_L in [3.17749,3.89590]  (11/4=2.75, r_b=2.5)  min Psi_L(a_L)-E0-3g/4=2.58e-04
+b_* = min of (ln Psi_L)' on K x [r_b,a_L] = 0.007804
+Theorem A: eta_0 = min(1/100, b_*/8=9.755e-04, g/56=8.081e-05) = 8.0805e-05,  R_* = 57.451,  zeta_0 = 0.04629
+Corollary 1.2 covers this family for M^delta <= eta_0/2 = 4.040e-05, i.e. delta <= 1.187e-06
+the same constants for Phi=a_+^2 (in C^1(R), as GRS Theorem 7.1 assumes): delta <= 1.820e-04
+(1.9): |M'-M| <= eta_0/4 = 2.02e-05;  energy of the perturbation <= g/16 = 2.83e-04 of M^delta
+min over r>=a_L of Psi_L - e_min on K: 1.0911073822228445e-08
+Phi=a_+, delta=1e-05: N=3.49146037e-04 energy by quadrature=3.39921393e-04 vs m(oo)-M=3.39921393e-04 (rel.diff -2.4e-10); <eps>=M/N=0.973579<=E^0=0.98; max eps=0.980000; guaranteed fraction (5.2) for eta+|M'-M| -> 0: 0.3726
+Phi=a_+, delta=1e-04: N=3.43953910e-03 energy by quadrature=3.34820700e-03 vs m(oo)-M=3.34820700e-03 (rel.diff -2.8e-10); <eps>=M/N=0.973446<=E^0=0.98; max eps=0.980000; guaranteed fraction (5.2) for eta+|M'-M| -> 0: 0.3783
+Phi=a_+, delta=1e-03: N=3.00721202e-02 energy by quadrature=2.92379878e-02 vs m(oo)-M=2.92379879e-02 (rel.diff -9.4e-10); <eps>=M/N=0.972262<=E^0=0.98; max eps=0.980000; guaranteed fraction (5.2) for eta+|M'-M| -> 0: 0.4291
+Phi=a_+^2, delta=1.820e-04: energy by quadrature=4.04025501e-05 vs m(oo)-M=4.04025501e-05 (rel.diff -2.6e-11); <eps>=M/N=0.971308; max eps=0.980000

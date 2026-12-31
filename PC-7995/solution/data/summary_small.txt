@@ -1,0 +1,8 @@
+[small] hypotheses of Corollary 1.2: M^delta=3.404e-05 <= eta_0/2=4.040e-05; |M'-M|=1.00e-05 <= eta_0/4=2.02e-05; int <v>|f-f^delta| = 2.18e-04 M^delta <= g/16=2.83e-04 M^delta; 53 of 12960 particles kicked
+[small] T=3000 particles=12960 wall=111s M_shell=3.404e-05 eta_energy=3.405e-05 N_g/N_shell=1.0000
+   ADM drift 8.9e-14; residual of (6.4) max 5.4e-11; re-emerging after inward crossing: 0;  particles that left the grid (r<449): 0, largest radius at the end 41.6
+   outflow through r_b 0.000e+00 <= omega bound 0.000e+00: True;  (4.4) m(t,r_b)-M' = 4.6974e-09 >= In = 4.6973e-09: True
+   good particles lost: 53 (fraction 0.0001); crossing energy min 1.54701  vs E^0+g/2=0.98226, E^0+3g/4=0.98339;  last loss at t=54
+   min_t N_well/N_g=0.9999 >= bound (5.2)|eta->0 0.3696;  mass in J: min 0.9999 max 1.0001 of M_shell
+   D(0)=1.9727e-09 max D=1.9727e-09 min D=3.7347e-12;  main inequality (6.9): min slack 0.000e+00 (>=0 expected up to discretisation error 5.4e-11)
+   conclusion of Corollary 1.2: min_t mass in I_*=[2.75,57.45] = 0.999920 M^delta >= 0.8 zeta_0 = 0.0370 M^delta;  1-N_well/N_g max 7.97e-05

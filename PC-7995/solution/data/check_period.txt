@@ -1,0 +1,3 @@
+shell with delta=1e-4: smallest period 335.5 at L=15.00 E=0.9587;  largest period 880.4 at L=15.00 E=0.9798
+limit delta->0      : smallest period 336.0 at L=15.00 E=0.9590;  largest period 890.6 at L=15.00 E=0.9800
+small oscillations at the bottom of the well for L0, Schwarzschild field: 2 pi/sqrt((1-6/r)/r^3) = 336.0

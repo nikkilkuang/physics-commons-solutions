@@ -1,0 +1,7 @@
+I1: |r'| E/((r-2m)(r-2M_ADM))   : quadrature 1.83208, upper sum 1.83210
+I2: |Pi r'|/r^2                 : quadrature 0.61375, upper sum 0.61376
+I3: |u| |F|/r, |u|dt=e^(lam-mu)|dr|: quadrature 1.28580, upper sum 1.28582
+|Pi|/(r eta) <= 2.0833 (r>=5/2), 1.3699 (r>=a_L);  total variation of tanh(theta-hat) <= 1.0260;  I4 (second term of (4.7)): 2.2284
+boundary terms: first part of beta in [0,2.0833 eta], second part at most |Pi|/r at both ends: together 5.5365
+SUM: |ln eps(t)-ln eps(t_0)| <= 11.497 eta   (text: 12 eta);  with the loss at t_0: 12.866 eta + 1.370 |M'-M|   (text: 14 (eta+|M'-M|))
+(4.1): 1-2m/r >= 0.1920, e^(2 lam) <= 5.2083, e^mu >= 0.4203, e^(mu-lam) >= 0.1842 (1/6=0.1667);  1/(r-2m) at r>=4: 0.5051;  e^lam at r>=11/4: 1.9409

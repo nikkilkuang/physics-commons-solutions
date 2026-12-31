@@ -1,0 +1,79 @@
+== check_identities.py
+unmutated script, numerical zero test: all checks pass
+caught 1258
+error 15
+SURVIVES 16
+BASE FAILS 0
+SURVIVES  line 51 col 2 [1 -> 2]   |  x=1-2*m/r
+SURVIVES  line 56 col 104 [+ <-> -]   |  used in the line above', sp.simplify(sp.diff(e,m)+(vq+wq**2/vq)/(r*sp.
+SURVIVES  line 56 col 181 [2 -> 3]   |  ))+sp.simplify(e**2-e2)**2)
+SURVIVES  line 83 col 111 [+ <-> -]   |  Tuu/Om**2)-(0-4*sp.pi*R*(Tuu-0)))
+SURVIVES  line 136 col 102 [* <-> /]   |  .exp(La-Mu)*law).subs(Mf,rr/2*(1-sp.exp(-2*La)))))
+SURVIVES  line 136 col 102 [* <-> /]   |  .exp(La-Mu)*law).subs(Mf,rr/2*(1-sp.exp(-2*La)))))
+SURVIVES  line 136 col 105 [2 -> 3]   |  p(La-Mu)*law).subs(Mf,rr/2*(1-sp.exp(-2*La)))))
+SURVIVES  line 136 col 108 [+ <-> -]   |  a-Mu)*law).subs(Mf,rr/2*(1-sp.exp(-2*La)))))
+SURVIVES  line 136 col 108 [1 -> 2]   |  a-Mu)*law).subs(Mf,rr/2*(1-sp.exp(-2*La)))))
+SURVIVES  line 136 col 117 [* <-> /]   |  ).subs(Mf,rr/2*(1-sp.exp(-2*La)))))
+SURVIVES  line 136 col 117 [-x -> +x]   |  ).subs(Mf,rr/2*(1-sp.exp(-2*La)))))
+SURVIVES  line 136 col 118 [2 -> 3]   |  .subs(Mf,rr/2*(1-sp.exp(-2*La)))))
+SURVIVES  line 140 col 11 [1 -> 2]   |  NN=sp.sqrt(1+LN/rN**2); pU=NN*sp.exp(-wN-vt); pV=NN*sp.e
+error     line 148 col 12 [4 -> 5] NonInvertibleMatrixError: Matrix det == 0; not invertible.  |  g4=sp.zeros(4); g4[0,1]=g4[1,0]=-O4**2/2; g4[2,2]=r4**2; 
+error     line 148 col 19 [0 -> 1] NonInvertibleMatrixError: Matrix det == 0; not invertible.  |  g4=sp.zeros(4); g4[0,1]=g4[1,0]=-O4**2/2; g4[2,2]=r4**2; g4[3,3]
+error     line 148 col 21 [1 -> 2] NonInvertibleMatrixError: Matrix det == 0; not invertible.  |  g4=sp.zeros(4); g4[0,1]=g4[1,0]=-O4**2/2; g4[2,2]=r4**2; g4[3,3]=r
+error     line 148 col 45 [2 -> 3] NonInvertibleMatrixError: Matrix det == 0; not invertible.  |  ,1]=g4[1,0]=-O4**2/2; g4[2,2]=r4**2; g4[3,3]=r4**2*sp.sin(th4)**2; h4=
+error     line 148 col 60 [3 -> 4] IndexError: Index out of range: a[4]  |  **2/2; g4[2,2]=r4**2; g4[3,3]=r4**2*sp.sin(th4)**2; h4=g4.inv(); D4=sp
+error     line 148 col 62 [3 -> 4] IndexError: Index out of range: a[4]  |  2/2; g4[2,2]=r4**2; g4[3,3]=r4**2*sp.sin(th4)**2; h4=g4.inv(); D4=sp.d
+error     line 148 col 121 [4 -> 5] IndexError: Index out of range: a[4]  |  (); D4=sp.diff; I4=range(4)
+error     line 149 col 10 [* <-> /] Bad: zoo/nan  |  Ga=[[[sum(h4[a,d]*(D4(g4[d,b],X4[c])+D4(g4[d,c],X4[b])-
+error     line 150 col 13 [4 -> 5] IndexError: list index out of range  |  Rc=sp.Matrix(4,4,lambda b,c: sp.simplify(sum(D4(Ga[a][b][c
+error     line 150 col 15 [4 -> 5] IndexError: list index out of range  |  Rc=sp.Matrix(4,4,lambda b,c: sp.simplify(sum(D4(Ga[a][b][c],
+error     line 150 col 93 [* <-> /] Bad: zoo/nan  |  4(Ga[a][b][a],X4[c])+sum(Ga[a][a][d]*Ga[d][b][c]-Ga[a][c][d]*Ga[d][b][
+error     line 150 col 117 [* <-> /] Bad: zoo/nan  |  (Ga[a][a][d]*Ga[d][b][c]-Ga[a][c][d]*Ga[d][b][a] for d in I4) for a in
+error     line 151 col 15 [* <-> /] Bad: zoo/nan  |  T4=((Rc-g4*sum(h4[a,b]*Rc[a,b] for a in I4 for b in I4)/2)/(
+error     line 157 col 136 [3 -> 4] IndexError: Index out of range: a[4]  |  *O4**2/r4**2*(T4[2,2]+T4[3,3]/sp.sin(th4)**2))
+error     line 157 col 138 [3 -> 4] IndexError: Index out of range: a[4]  |  4**2/r4**2*(T4[2,2]+T4[3,3]/sp.sin(th4)**2))
+SURVIVES  line 167 col 76 [+ <-> -]   |  hose of I16c and (7.8)', (W7.subs({Om:sp.exp(wN),R:rN,LP:LN})-WN)**2+s
+SURVIVES  line 167 col 118 [2 -> 3]   |  xp(wN),R:rN,LP:LN})-WN)**2+sp.expand_log(sp.log(pU*pV)/2+wN-(aN-wN),fo
+SURVIVES  line 167 col 174 [2 -> 3]   |  +wN-(aN-wN),force=True)**2)
+1289 mutations
+== check_base_equations.py
+unmutated script, numerical zero test: all checks pass
+caught 245
+error 26
+SURVIVES 8
+BASE FAILS 0
+error     line 7 col 94 [4 -> 5] IndexError: Index out of range: a[4]  |  gi = g.inv(); I4 = range(4)
+error     line 8 col 24 [* <-> /] Bad: zoo/nan  |  Ga = [[[sp.simplify(sum(gi[a, d]*(sp.diff(g[d, b], X[c])+sp.diff(g[d,
+error     line 9 col 81 [* <-> /] Bad: zoo/nan  |  f(Ga[a][b][a], X[c])+sum(Ga[a][a][d]*Ga[d][b][c]-Ga[a][c][d]*Ga[d][b][
+error     line 9 col 105 [* <-> /] Bad: zoo/nan  |  (Ga[a][a][d]*Ga[d][b][c]-Ga[a][c][d]*Ga[d][b][a] for d in I4) for a in
+error     line 10 col 16 [4 -> 5] IndexError: list index out of range  |  Ric = sp.Matrix(4, 4, lambda b, c: sp.simplify(ric(b, c))); R
+error     line 10 col 19 [4 -> 5] IndexError: list index out of range  |  Ric = sp.Matrix(4, 4, lambda b, c: sp.simplify(ric(b, c))); R = 
+error     line 21 col 6 [0 -> 1] KeyError: (0, 0)  |  T = {(0, 0): sp.exp(2*M)*rho, (0, 1): -sp.exp(M+La)
+error     line 21 col 9 [0 -> 1] KeyError: (0, 0)  |  T = {(0, 0): sp.exp(2*M)*rho, (0, 1): -sp.exp(M+La)*j,
+error     line 21 col 31 [0 -> 1] KeyError: (0, 1)  |  0, 0): sp.exp(2*M)*rho, (0, 1): -sp.exp(M+La)*j, (1, 1): sp.exp(2*La)*
+error     line 21 col 34 [1 -> 2] KeyError: (0, 1)  |  0): sp.exp(2*M)*rho, (0, 1): -sp.exp(M+La)*j, (1, 1): sp.exp(2*La)*p}
+error     line 21 col 56 [1 -> 2] KeyError: (1, 1)  |  0, 1): -sp.exp(M+La)*j, (1, 1): sp.exp(2*La)*p}
+error     line 21 col 59 [1 -> 2] KeyError: (1, 1)  |  1): -sp.exp(M+La)*j, (1, 1): sp.exp(2*La)*p}
+SURVIVES  line 22 col 95 [+ <-> -]   |  w^2/<v> f (integrands)", abs(sp.simplify(pt*pt/v-sp.exp(2*M)*v))+abs(s
+SURVIVES  line 22 col 95 [+ <-> -]   |  w^2/<v> f (integrands)", abs(sp.simplify(pt*pt/v-sp.exp(2*M)*v))+abs(s
+error     line 27 col 56 [0 -> 1] KeyError: (1, 0)  |  _tt", (A[0, 0]-8*sp.pi*T[0, 0]).subs(ins))
+error     line 28 col 56 [1 -> 2] KeyError: (2, 1)  |  _rr", (A[1, 1]-8*sp.pi*T[1, 1]).subs(ins))
+error     line 28 col 59 [1 -> 2] KeyError: (1, 2)  |  ", (A[1, 1]-8*sp.pi*T[1, 1]).subs(ins))
+error     line 29 col 59 [1 -> 2] KeyError: (0, 2)  |  ", (A[0, 1]-8*sp.pi*T[0, 1]).subs(ins))
+SURVIVES  line 33 col 68 [+ <-> -]   |  low from G_theta theta", sum(abs(sp.simplify(G[a, b])) for a, b in ((0
+SURVIVES  line 33 col 112 [0 -> 1]   |  (G[a, b])) for a, b in ((0, 2), (0, 3), (1, 2), (1, 3), (2, 3)))+abs(s
+SURVIVES  line 33 col 115 [2 -> 3]   |  a, b])) for a, b in ((0, 2), (0, 3), (1, 2), (1, 3), (2, 3)))+abs(sp.s
+SURVIVES  line 33 col 120 [0 -> 1]   |  )) for a, b in ((0, 2), (0, 3), (1, 2), (1, 3), (2, 3)))+abs(sp.simpli
+error     line 33 col 123 [3 -> 4] IndexError: Index out of range: a[4]  |  for a, b in ((0, 2), (0, 3), (1, 2), (1, 3), (2, 3)))+abs(sp.simplify(
+SURVIVES  line 33 col 131 [2 -> 3]   |   in ((0, 2), (0, 3), (1, 2), (1, 3), (2, 3)))+abs(sp.simplify(G[3, 3]-
+SURVIVES  line 33 col 136 [1 -> 2]   |  (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)))+abs(sp.simplify(G[3, 3]-G[2, 
+error     line 33 col 139 [3 -> 4] IndexError: Index out of range: a[4]  |   2), (0, 3), (1, 2), (1, 3), (2, 3)))+abs(sp.simplify(G[3, 3]-G[2, 2]*
+error     line 33 col 147 [3 -> 4] IndexError: Index out of range: a[4]  |   3), (1, 2), (1, 3), (2, 3)))+abs(sp.simplify(G[3, 3]-G[2, 2]*sp.sin(t
+error     line 33 col 170 [3 -> 4] IndexError: Index out of range: a[4]  |  , 3)))+abs(sp.simplify(G[3, 3]-G[2, 2]*sp.sin(th)**2)))
+error     line 33 col 173 [3 -> 4] IndexError: Index out of range: a[4]  |  )))+abs(sp.simplify(G[3, 3]-G[2, 2]*sp.sin(th)**2)))
+error     line 36 col 22 [* <-> /] Bad: zoo/nan  |  dtau = lambda a: -sum(alg(Ga[a][b][c].subs(th, sp.pi/2))*P[b]*P[c] 
+error     line 36 col 22 [* <-> /] Bad: zoo/nan  |  dtau = lambda a: -sum(alg(Ga[a][b][c].subs(th, sp.pi/2))*P[b]*P[c] 
+error     line 38 col 97 [3 -> 4] IndexError: list index out of range  |  exp(2*La)*P[1]**2+r**2*P[3]**2+1)
+error     line 42 col 43 [3 -> 4] IndexError: list index out of range  |  ponent, L-dot = 0", dtau(3)*r**2+2*r*P[1]*P[3])
+error     line 42 col 62 [3 -> 4] IndexError: list index out of range  |   dtau(3)*r**2+2*r*P[1]*P[3])
+279 mutations

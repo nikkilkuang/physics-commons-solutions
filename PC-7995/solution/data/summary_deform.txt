@@ -1,0 +1,5 @@
+[deform] T=3000 particles=12960 wall=114s M_shell=3.348e-03 eta_energy=3.369e-03 N_g/N_shell=1.0062
+   ADM drift 1.1e-14; residual of (6.4) max 1.7e-10; re-emerging after inward crossing: 0;  particles that left the grid (r<449): 0, largest radius at the end 40.8
+   outflow through r_b 0.000e+00 <= omega bound 0.000e+00: True;  (4.4) m(t,r_b)-M' = 0.0000e+00 >= In = 0.0000e+00: True
+   min_t N_well/N_g=1.0000 >= bound (5.2)|eta->0 0.3800;  mass in J: min 1.0062 max 1.0062 of M_shell
+   D(0)=2.5598e-07 max D=2.5803e-07 min D=2.5547e-07;  main inequality (6.9): min slack -5.738e-14 (>=0 expected up to discretisation error 1.7e-10)

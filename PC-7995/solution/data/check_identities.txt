@@ -1,0 +1,53 @@
+PASS I1a rdot = dH/dq
+PASS I1b qdot = -dH/dr
+PASS I2 eps-dot
+PASS I3 pair form of eps-dot
+PASS I4 theta-dot
+PASS I4b pair form
+PASS I5 m-dot
+PASS I6a de/dm = -(1/r) x^{-1/2} (<v>+w^2/<v>) = -(N^2+2 x q^2)/(r e)
+PASS I6a de/dm, first form of the label, directly from e; e^2 is the polynomial used in the line above
+PASS I6b d2e/dm2 = -N^4/(r^2 e^3)
+PASS I6c |d ln e/dm| <= 2/(r x): 2(N^2+x q^2)-(N^2+2 x q^2) = N^2 >= 0
+PASS I6d mass derivative of the shell source: 4 pi^2 dq dL = 4 pi r^2 e^lambda dv, so the integral is -4 pi r e^{2 lambda}(rho+p)
+PASS I7a q-dot = matter part + F
+PASS I7b pair form of the matter part of q-dot
+PASS I8a (ln Psi)prime
+PASS I8b difference to the L->oo bound = r/(r^2+L) >= 0
+PASS I8c (ln Psi)prime = M(s_L-r)(r_L-r)/(r(r-2M)(r^2+L))
+PASS I9a uv-component
+PASS I9b uu-component (Omega^2 d_u(Omega^-2 d_u r) = -4 pi r T_uu)
+PASS I9c geodesic force
+PASS I9d r-double-dot formula (7.5)
+PASS I10a pair form of (ln eps)-dot: (ut-u)(1-u ut) = (ut-u) - u ut (ut-u)
+PASS I10b flux measure: 4 pi^2 e^{mu-lam} dq~ dL~ = 4 pi r^2 e^mu dv~  (dq=e^lam dw, dv=pi/r^2 dw dL)
+PASS I10c E-dot = -(m-dot + m-prime r-dot) = 4 pi r^2 e^{mu-lam}(j - u rho)
+PASS I10d F/eps = e^{mu+lam}[-(e^{2 lam} m/r^2)(1+u^2) + (L/r^3)/<v>^2]
+PASS I10e (L/r^2)/<v>^2 = 1 - u^2 - 1/<v>^2
+PASS I9e local energy: eps^2 = rdot^2 + (1-2m/r)(1+L/r^2)
+PASS I9f flux: with T_ab=p_a p_b (p_u=-Om^2 p^v/2, p_v=-Om^2 p^u/2) d_v m = 2 pi r^2 Om^2 p^u eps
+PASS I9g (7.3): 4 pi r T_uu/r_u = [T_uu part of d_u m] * 2/(r(1-2m/r))
+PASS I9h grad r = -2 Om^-2 (r_u d_v + r_v d_u): both terms of dr are equal and |grad r|^2 = 1-2m/r
+PASS I11a (2.1): w-dot = 4 pi r e^{lam+mu}(jw-p<v>) - e^{lam+mu}(m/r^2)<v> + e^{mu-lam}L/(r^3<v>)
+PASS I11b the terms with d_r f cancel
+PASS I11c (2.2): Xi = -e^{mu-lam}[(2/r)(p-p_T)+mu-prime(rho+p)] - 2 lambda-dot j
+PASS I11d (2.3): 4 pi r e^{lam+mu}(j-prime w - p-prime <v>) = 4 pi r e^{2 lam}<v>(dj/dt - Xi)
+PASS I11e (w<v~>)^2-(w~<v>)^2 = w^2(1+L~/r^2)-w~^2(1+L/r^2)
+PASS I12a r_UV = -Omega^2/(4r) - r_U r_V/r in Kruskal
+PASS I12b r_VV = 2 (ln Omega)_V r_V in Kruskal (vacuum Raychaudhuri)
+PASS I12b r_UU = 2 (ln Omega)_U r_U in Kruskal
+PASS I12c (ln Omega)_UV = Omega^2/(4r^2) + r_U r_V/r^2 in Kruskal
+PASS I13 GRS (1.10) = 4 pi r e^{lam-mu} (2.2)
+PASS I14a (7.8), component p^u
+PASS I14b (7.8), component p^v
+PASS I15a (7.1), u
+PASS I15b (7.1), v
+PASS I15c (7.2), u
+PASS I15d (7.2), v
+PASS I15e (7.7), r
+PASS I15f (7.7), ln Omega
+PASS I16a d^3p/p^0 = (pi/r^2) d vartheta dL
+PASS I16b 4 pi r T_uv = (pi^2 Omega^2/r) int nu^2 f
+PASS I16c 4 pi T_uv + (pi Omega^2/r^2) gamma^AB T_AB = int W f
+PASS I16d weight W and exponent alpha in (7.9) are those of I16c and (7.8)
+PASS I16d (7.9)

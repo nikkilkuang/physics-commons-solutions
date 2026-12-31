@@ -1,0 +1,2 @@
+beam=both  E_beam=3.0e-03 eta=9.332e-03: 400 transits a_L->r_b (still inside: 0), re-emerging 0, transit time 2.4..19.5 M
+      max |d ln eps|/eta = 0.431 (particles with eps<1.5: 0.203, faster ones: 0.431; bound 12)   min eps in transit=0.98635 (E^0+g/2=0.98226, E^0+5g/8=0.98283, E^0+3g/4=0.98339)

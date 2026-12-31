@@ -1,0 +1,8 @@
+delta=1e-03: Q(this work)=9.8023738585e-06  Q(2305.02098)=9.8023738585e-06  rel.diff=-8.3e-15;  Q/positive part=0.955804
+delta=1e-04: Q(this work)=1.2544451182e-06  Q(2305.02098)=1.2544451182e-06  rel.diff=+5.3e-15;  Q/positive part=0.996589
+delta=1e-03 a=0.1 M'=1.0: LHS=+2.6650677910e-02 lin=+2.6678554005e-02 Rem=-2.7876e-05  LHS-lin-Rem(Taylor)=-2.0e-11  (exact form -2.0e-11)
+     D=1.174648e-02 >= lower bound 1.174234e-02: True   N=2.7802e-02  N/(sqrt(delta D)+D)=1.832  |Rem|/(|D_inf|+N)^2=0.0092
+delta=1e-03 a=-0.3 M'=1.004: LHS=+7.8038390274e-02 lin=+7.8242250895e-02 Rem=-2.0386e-04  LHS-lin-Rem(Taylor)=-2.0e-11  (exact form -2.0e-11)
+     D=3.203767e-02 >= lower bound 3.200042e-02: True   N=8.0138e-02  N/(sqrt(delta D)+D)=2.126  |Rem|/(|D_inf|+N)^2=0.0079
+delta=1e-04 a=0.2 M'=0.9995: LHS=+2.3361479331e-03 lin=+2.3361156863e-03 Rem=+3.2247e-08  LHS-lin-Rem(Taylor)=+2.4e-13  (exact form +2.4e-13)
+     D=8.484004e-04 >= lower bound 8.479649e-04: True   N=2.5802e-03  N/(sqrt(delta D)+D)=2.264  |Rem|/(|D_inf|+N)^2=0.0016

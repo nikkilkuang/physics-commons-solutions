@@ -1,0 +1,11 @@
+part 1 (symbolic): (4.7) first equation True   second equation True
+part 2 seed 1: M_ADM-M'=0.6338; residuals of (4.6) 2e-17, 3e-17 (exchange terms up to 4.8e-02, 5.4e-02); |E-(M_ADM-m)| 1e-15; (4.11): |Pi|(r-2M_ADM)/(rE) <= 0.868, |F|/(s eps) <= 0.656, r F/eps <= 0.234
+part 2 seed 2: M_ADM-M'=0.3005; residuals of (4.6) 2e-17, 2e-17 (exchange terms up to 1.8e-02, 2.9e-02); |E-(M_ADM-m)| 2e-15; (4.11): |Pi|(r-2M_ADM)/(rE) <= 0.796, |F|/(s eps) <= 0.750, r F/eps <= 0.252
+part 2 seed 3: M_ADM-M'=0.2413; residuals of (4.6) 2e-17, 1e-17 (exchange terms up to 1.1e-02, 1.2e-02); |E-(M_ADM-m)| 4e-16; (4.11): |Pi|(r-2M_ADM)/(rE) <= 0.633, |F|/(s eps) <= 0.772, r F/eps <= 0.275
+part 2 seed 4: M_ADM-M'=0.7283; residuals of (4.6) 4e-17, 3e-17 (exchange terms up to 2.5e-02, 2.4e-02); |E-(M_ADM-m)| 7e-16; (4.11): |Pi|(r-2M_ADM)/(rE) <= 0.159, |F|/(s eps) <= 0.436, r F/eps <= 0.242
+part 2 seed 5: M_ADM-M'=0.0300; residuals of (4.6) 4e-17, 1e-17 (exchange terms up to 4.7e-03, 5.1e-03); |E-(M_ADM-m)| 2e-16; (4.11): |Pi|(r-2M_ADM)/(rE) <= 0.636, |F|/(s eps) <= 0.947, r F/eps <= 0.331
+part 2 seed 6: M_ADM-M'=0.0223; residuals of (4.6) 3e-17, 7e-18 (exchange terms up to 1.4e-03, 1.6e-03); |E-(M_ADM-m)| 2e-16; (4.11): |Pi|(r-2M_ADM)/(rE) <= 0.917, |F|/(s eps) <= 0.946, r F/eps <= 0.336
+part 2 seed 7: M_ADM-M'=0.0165; residuals of (4.6) 3e-17, 1e-17 (exchange terms up to 1.6e-03, 1.8e-03); |E-(M_ADM-m)| 2e-16; (4.11): |Pi|(r-2M_ADM)/(rE) <= 0.395, |F|/(s eps) <= 0.958, r F/eps <= 0.336
+part 2 seed 8: M_ADM-M'=0.0131; residuals of (4.6) 3e-17, 2e-17 (exchange terms up to 8.2e-04, 1.0e-03); |E-(M_ADM-m)| 2e-16; (4.11): |Pi|(r-2M_ADM)/(rE) <= 0.759, |F|/(s eps) <= 0.965, r F/eps <= 0.340
+part 2 seed 9: M_ADM-M'=0.0182; residuals of (4.6) 5e-17, 1e-17 (exchange terms up to 5.9e-04, 7.1e-04); |E-(M_ADM-m)| 2e-16; (4.11): |Pi|(r-2M_ADM)/(rE) <= 0.570, |F|/(s eps) <= 0.955, r F/eps <= 0.340
+part 2 seed 10: M_ADM-M'=0.0176; residuals of (4.6) 4e-17, 3e-17 (exchange terms up to 1.8e-03, 1.9e-03); |E-(M_ADM-m)| 2e-16; (4.11): |Pi|(r-2M_ADM)/(rE) <= 0.752, |F|/(s eps) <= 0.956, r F/eps <= 0.340

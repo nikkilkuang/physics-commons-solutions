@@ -1,0 +1,16 @@
+V: closed form / quadrature - 1 = -6.7e-16
+   quadrature rule used for k=2, applied to k=1: ratio to the closed form - 1 = 6.7e-16
+Phi=a_+
+   delta     M^delta    sup(grav/kin), M'=M, M_ADM free   /delta     sup(grav/kin), M_ADM fixed, M' free
+ 1.00e-05  3.3992e-04     0.00442                        441.7      0.00096
+ 1.00e-04  3.3482e-03     0.04364                        436.4      0.00939
+ 1.00e-03  2.9238e-02     0.39204                        392.0      0.08071
+ 3.00e-03  6.9498e-02     0.98059                        326.9      0.18786
+ 1.00e-02  1.4058e-01     2.22997                        223.0      0.37079
+the ratio of the first kind reaches 1 at delta = 3.078e-03, M^delta = 0.0708
+Phi=a_+^2 (in C^1(R), as GRS Theorem 7.1 assumes)
+   delta     M^delta    sup(grav/kin), M'=M, M_ADM free   /delta     sup(grav/kin), M_ADM fixed, M' free
+ 1.53e-03  3.4000e-04     0.00559                        3.6      0.00108
+ 1.51e-02  3.3000e-03     0.05449                        3.6      0.01049
+ 1.54e-01  2.9000e-02     0.49693                        3.2      0.09044
+the ratio of the first kind reaches 1 at delta = 3.505e-01, M^delta = 0.0559

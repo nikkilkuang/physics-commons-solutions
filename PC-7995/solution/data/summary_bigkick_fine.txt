@@ -1,0 +1,6 @@
+[bigkick] T=1000 particles=32256 wall=126s M_shell=3.348e-03 eta_energy=3.403e-03 N_g/N_shell=1.0000
+   ADM drift 5.8e-11; residual of (6.4) max 1.5e-07; re-emerging after inward crossing: 0;  particles that left the grid (r<1199): 0, largest radius at the end 260.3
+   outflow through r_b 0.000e+00 <= omega bound 0.000e+00: True;  (4.4) m(t,r_b)-M' = 8.5396e-05 >= In = 8.5396e-05: True
+   good particles lost: 1659 (fraction 0.0245); crossing energy min 0.98579  vs E^0+g/2=0.98226, E^0+3g/4=0.98339;  last loss at t=263
+   min_t N_well/N_g=0.4473 >= bound (5.2)|eta->0 -0.3077;  mass in J: min 0.3190 max 1.0164 of M_shell
+   D(0)=5.4986e-05 max D=5.5075e-05 min D=5.1837e-05;  main inequality (6.9): min slack 0.000e+00 (>=0 expected up to discretisation error 1.5e-07)

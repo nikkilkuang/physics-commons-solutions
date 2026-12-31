@@ -1,0 +1,6 @@
+delta=1e-03 L0=15.0 E0=0.98 k=1.0 l=+1.00 c1=0.250: (6.1) min(h0-E^d | f0=0)=+2.2e-07; (6.6a) min=+0.0e+00; (6.7) min(lhs-rhs)/scale=+0.0e+00; Lipschitz constant of C 0.9780; h0>=0.957; f0>0 at 13%, f>fmax at 33%, f>fmax+A at 14% of 400000 points
+delta=1e-04 L0=15.0 E0=0.98 k=2.0 l=+0.00 c1=0.250: (6.1) min(h0-E^d | f0=0)=+2.3e-07; (6.6a) min=+0.0e+00; (6.7) min(lhs-rhs)/scale=-8.6e-17; Lipschitz constant of C 0.9800; h0>=0.959; f0>0 at 15%, f>fmax at 39%, f>fmax+A at 19% of 400000 points
+delta=1e-03 L0=15.0 E0=0.98 k=1.0 l=-0.40 c1=0.250: (6.1) min(h0-E^d | f0=0)=+6.6e-08; (6.6a) min=+0.0e+00; (6.7) min(lhs-rhs)/scale=+0.0e+00; Lipschitz constant of C 0.9791; h0>=0.958; f0>0 at 14%, f>fmax at 32%, f>fmax+A at 15% of 400000 points
+delta=1e-05 L0=30.0 E0=0.985 k=1.5 l=+2.00 c1=0.250: (6.1) min(h0-E^d | f0=0)=+2.3e-08; (6.6a) min=+0.0e+00; (6.7) min(lhs-rhs)/scale=+0.0e+00; Lipschitz constant of C 0.9850; h0>=0.982; f0>0 at 7%, f>fmax at 40%, f>fmax+A at 13% of 400000 points
+delta=1e-03 L0=12.5 E0=0.9478 k=1.0 l=+0.50 c1=0.250: (6.1) min(h0-E^d | f0=0)=+4.1e-08; (6.6a) min=+0.0e+00; (6.7) min(lhs-rhs)/scale=+0.0e+00; Lipschitz constant of C 0.9478; h0>=0.947; f0>0 at 3%, f>fmax at 33%, f>fmax+A at 5% of 400000 points
+all bounds hold
