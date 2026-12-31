@@ -1,0 +1,6 @@
+# Python 3.12 (the run used 3.12.16). numpy, scipy, sympy: the versions the run reported;
+# mpmath (needed by sympy): the version installed with them in our re-runs.
+numpy==2.2.6
+scipy==1.15.3
+sympy==1.14.0
+mpmath==1.3.0

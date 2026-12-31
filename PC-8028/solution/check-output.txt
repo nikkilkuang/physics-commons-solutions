@@ -1,0 +1,6 @@
+Symbolic checks passed: square completion, quartic curvature, lag, Hermite cross moments, Fourier sign contractions, and cumulative-field derivatives.
+Quartic K=2 interior mass        moment method 2.165927265  Bellman method 2.165927297
+Quartic K=2 first squared moment moment method 0.500000000  Bellman method 0.500000026
+Quartic K=2 grid value           moment method 1.295429564  Bellman method 1.295429564
+Quartic K=2 shifted value        moment method 0.316269997  Bellman method 0.316269986
+Mixed-predicate one-step target: quadrature 0.082542210  Gaussian formula 0.082542210

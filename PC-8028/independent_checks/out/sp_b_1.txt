@@ -1,0 +1,6 @@
+r=2 K=3 alpha=128 n=80000 seed=1 c=[1.0, 1.0, 2.0, 1.0]
+  predicted C(g) = 0.19462   q = [0.09126, 0.18446, 0.65553]  emp q = [0.09142, 0.18526, 0.65363]  Var(U^j) emp = [0.9954, 0.9917]
+  sqrt(alpha)(frac-1/2): rounded 0.19553   multilinear 0.19585   (repeated-vertex clauses 1.11e-05)
+r=2 K=3 alpha=512 n=20000 seed=1 c=[1.0, 1.0, 2.0, 1.0]
+  predicted C(g) = 0.19462   q = [0.09126, 0.18446, 0.65553]  emp q = [0.09104, 0.18337, 0.65712]  Var(U^j) emp = [1.0075, 1.0201]
+  sqrt(alpha)(frac-1/2): rounded 0.18762   multilinear 0.18966   (repeated-vertex clauses 4.84e-05)

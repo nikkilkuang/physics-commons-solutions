@@ -1,0 +1,4 @@
+Gaussian limit 0.082542210
+alpha   8  roots 4096  scaled response 0.0824271  Monte Carlo SE 0.0013056
+alpha  64  roots 4096  scaled response 0.0812632  Monte Carlo SE 0.0012959
+alpha 256  roots 4096  scaled response 0.0833174  Monte Carlo SE 0.0012885

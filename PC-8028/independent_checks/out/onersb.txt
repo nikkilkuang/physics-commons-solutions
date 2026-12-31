@@ -1,0 +1,3 @@
+xi=t^4: 1RSB-type upper bound on OPT = 1.16701 at c=1.0905, q=0.0000
+xi=t^2/2: 1RSB-type upper bound on OPT = 0.76469 at c=1.3992, q=0.5000
+spherical bound int sqrt(xi'') for t^4: 1.7320508075688772

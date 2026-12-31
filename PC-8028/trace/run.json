@@ -1,0 +1,45 @@
+{
+  "problem": "PC-8028",
+  "problem_title": "Unconditional message-passing achievability of the extended Parisi value for even random Max-CSPs",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-8028",
+  "model": "GPT-6.2 Astra",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "effort": "max",
+  "mode": "autonomous, single agent, no subagents, no human input during the run; it stopped by itself, no resumes",
+  "start_utc": "2026-12-31T07:43:51Z",
+  "end_utc": "2026-12-31T08:06:33Z",
+  "wall_clock_min": 23,
+  "api_cost_usd_estimated": 8,
+  "api_cost_note": "about 8 USD, estimated from the token counts at list prices; Codex reports no dollar total",
+  "tokens": {
+    "input": 9121184,
+    "cached_input": 8916916,
+    "cache_write_input": 204120,
+    "output": 71272,
+    "reasoning_output": 29774
+  },
+  "steps_in_record": {
+    "completed_items": 186,
+    "command_executions": 174,
+    "file_changes": 1,
+    "agent_messages": 9,
+    "harness_warnings_dropped": 2
+  },
+  "trace": {
+    "file": "session.jsonl",
+    "bytes": 187976,
+    "sha256": "fcd7cab4f42a7727a1a253f908709605e3ae6f030459053d009a229c46a1e982",
+    "manifest": "manifest.json",
+    "complete": "all completed items of the stream except the two harness warnings item_0 and item_1",
+    "thread": "main (the only thread)",
+    "events": 320,
+    "prep_script": "codex_prep.py",
+    "time_note": "the Codex stream has no timestamps; times are from date -u outputs inside the record",
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

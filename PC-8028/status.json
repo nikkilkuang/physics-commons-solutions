@@ -1,0 +1,25 @@
+{
+  "note": "Added for this submission: the run's status file, with the edits listed in EDITS.md (the headline carries the conditions of the theorem; reviews 01-03 are labelled as self-reviews by the authoring model; the last sentence of novelty is replaced; the pending-review item is removed). Otherwise it records the state of the run at the time of updated; M1 and M2 are internal checkpoints set by the run's prompt. After the run the checks were reproduced and the package audited; see README.md.",
+  "updated": "2026-12-31T08:06:24Z",
+  "claim": "full solution",
+  "headline": "Every even signed random Max-CSP admits an overlap-concentrated finite-depth message-passing algorithm reaching E[f] + (ALG_xi - eps)/sqrt(alpha), for every eps > 0 and every sufficiently large fixed clause density alpha, without assuming that the infimum defining ALG_xi is attained.",
+  "verified": "The proof in solution/solution.md passed the run's three referee reports in reviews/ after corrections; all three are self-reviews by the authoring model, not independent. SymPy checked the principal identities. Independent numerical methods agreed on the two-interval quartic objective; two signed-tree implementations checked the sparse normalization.",
+  "novelty": "The finite multiplier minimum supplies exact conditional moments on the grid, including at zero multiplier coordinates. Its smoothed terminal rule transfers directly to the signed Poisson tree with a quantified one-step cost. As far as we found, the sparse random Max-CSP statement for every even predicate (and the log-depth circuit corollary) is new. A dense analogue without minimizer hypotheses is announced in an unrefereed Zenodo record by Daniil Demin published one day before the run (doi:10.5281/zenodo.25771198; its full text was read after the run; it treats dense Gaussian models only, not sparse random graphs, hypergraphs or Max-CSPs; the run did not see it). The proof is self-contained and does not use it; no priority is claimed for the finite-grid idea.",
+  "milestones": [
+    {
+      "id": "M1",
+      "due": "2026-12-31T13:43:00Z",
+      "done": true,
+      "evidence": "sources/M1.md, Published statements, Dependencies, Dense results and Novelty search; saved sources and index responses.",
+      "completed": "2026-12-31T07:52:07Z"
+    },
+    {
+      "id": "M2",
+      "due": "2026-12-31T19:43:00Z",
+      "done": true,
+      "evidence": "solution/solution.md \u00a7\u00a72\u20134, especially (9)\u2013(14), and \u00a7\u00a75\u20136 for sparse realization and uniformity; reviews/01-grid-and-quartic.md and reviews/03-final.md.",
+      "completed": "2026-12-31T08:05:04Z"
+    }
+  ],
+  "open_issues": []
+}
