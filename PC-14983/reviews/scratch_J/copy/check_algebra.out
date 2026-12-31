@@ -1,0 +1,31 @@
+PASS  (1.1): P*=x^4 G, Q*=x^5 H, H-2cG=F, F'(c_i)=-2L G(c_i)/l_i, first integral prod|f_i|^l_i
+PASS  1.1: (x,y)->(sx,ty): c_i->(t/s^2)c_i, l_i->(s/t^2)l_i ; mirror y->-y: c->-c reversed, l reversed
+PASS  1.2: brackets of d_x, x d_y, d_y with v*; dim W=3 iff p1^2 != 4 L p2 (G has two different real roots)
+PASS  Lemma 1 (all l_i>0): dim W=3; minor y d_x, xy d_x, x^3 d_x: 4L(p1^2-4L p2), p1^2-4L p2=(2L c_2+p1)^2+4L l_2(c_2-c_1)(c_3-c_2)>0
+      explicit family: c=(0,1,3), l=(3,1,4), v*= 9*x**4 - 19*x**2*y + 8*y**2 d_x + -30*x**3*y + 26*x*y**2 d_y
+      N_1..N_12 = ['x^0 y^0 d_x', 'x^1 y^0 d_x', 'x^0 y^1 d_x', 'x^0 y^0 d_y', 'x^1 y^0 d_y', 'x^2 y^0 d_y', 'x^3 y^0 d_y', 'x^4 y^0 d_y', 'x^0 y^1 d_y', 'x^1 y^1 d_y', 'x^2 y^1 d_y', 'x^0 y^2 d_y']
+      determinant of the 15x15 matrix of (B) = -2774
+PASS  (B) holds for the explicit family v*+sum alpha_j N_j (exact rational determinant != 0)
+PASS  (3,1,4) is in Lambda (integer arithmetic); A1=ln(16/3), A2=ln(9/4), m=0.724775169212
+      for l=(3/2,1,17/10): m=0.849975272404 ; for l=(3,1,3): A1=A2, m=0
+PASS  Lemma 3: Res_y(P*,Q*)=const*x^10, const!=0 for the example
+PASS  (2.5): derivative of y-c_i z along the flow on y=c_i z equals z^2 (S(c_i)+d c_i G(c_i))
+PASS  (2.6),(2.7): quadratic parts at p and q in the variable c; a line c=const is invariant iff n_p(c)=0 (n_q(c)=0); n_p(c_i)=n_q(c_i)=xi_i
+PASS  Lemma 4: (x,t)->(d-x,-t) preserves the form and changes xi_i to -xi_i
+PASS  (2.10),(2.11): polynomial fields with zero 1-jets at (0,0),(1,0), principal part v*; c'=(X-1/2)F+e
+PASS  Lemma 5 (d=0): the 12 jet conditions are independent on the 15-dimensional space, 3 parameters e remain
+PASS  Prop. 1(c): e=0 is the field sum l_i prod_{j!=i}(Y-c_j Z) J grad(Y-c_i Z)
+PASS  Lemma 6: (|Z|^k delta)' = -e_i |Z|^(k-1)/G(c_i), k=L/l_i
+PASS  (2.1): x Q2 - y Q1 = -(sum l_i) l_1 l_2 l_3
+PASS  Lemma 11: Xi=0 and Xi'=-(sum l_j)/l_i at the slope of the line l_i=0, i=1,2,3
+PASS  Lemma 8: lines L_i=0 invariant; at L_i=L_j=0 the eigenvalues K_i,K_j satisfy l_i K_i + l_j K_j = 0
+PASS  Lemma 8: vector product of the coefficient vectors = (J(A_3),J(A_2),J(A_1)) up to the common area factor
+PASS  Lemma 10 (example l=(3,1,4)): omega has rank 3 and vanishes on the derivatives of (3.1) with respect to h
+PASS  Lemma 10 (all l_i>0, affine normal form): a 3x3 minor of omega is (l1+l3)(l2+l3)L^3/(l1 l2^2 l3^2)>0; omega vanishes on the derivatives with respect to h
+PASS  (3.2)-(3.4): exponents of the six saddles, products l3^2/(l1 l2) and l2 l3/l1^2; product over each of the four triangles is 1
+PASS  proof of (4.1): lambda+d ln Y/d ln X vanishes for y=0 (x A'=g) and for x=0 (y B'=-g/(la(la+g)))
+PASS  levels (a)-(c) of Prop. 5: eta_out from T=t^lambda, T=x_0^(lambda-1)t, T=x_0^lambda
+PASS  (4.4): level map without error terms
+PASS  (4.4) in reversed time: the same with l1 and l3 exchanged
+PASS  example l=(3,1,4): levels of w: eta, 5eta/2, 3eta/2, 3eta; of w' (reversed time): eta, 2eta, 5eta/4, 7eta/4; w_2, w'_2: eta/2
+ALL CHECKS PASSED

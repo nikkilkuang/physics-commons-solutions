@@ -1,0 +1,67 @@
+{
+ "updated": "2026-12-31 09:20 UTC",
+ "claim": "at-or-above-line",
+ "headline": "Work finished; the package is final. submission/ and submission_budget10k/ hold generator v7, seed 1 (fixed in advance), with seeds 1-3 alongside. Held-out background: J_LOGO -2.81 / -2.84 / -2.88 (sigma 0.11; density score -3.22, pilot autoencoder -7.3 to -7.6). Three complete trainings of seed 1 are bit-identical for both tracks; retraining with AVX2 kernels changes the efficiencies at 1e-5 by factors 0.95 to 1.08 (open track) and 0.83 to 1.00 (budget10k). check.py's manifest check, inspection and runner pass for all eight folders. No signal or test-background event was seen; test performance is unknown. Expectation: A->4l above the line, LQ and h0 near it, h+- probably below, so at_or_above_line_on_1_signal(s), no record expected (roughly one in ten).",
+ "task": "l1-trigger-anomaly",
+ "task_version": "1.1",
+ "task_commit": "03a5f72af711f46968b79ba531d0efef6913be19",
+ "selection": {
+  "criterion": "J_LOGO: mean over 4 generic perturbation groups of the mean ln TPR at background acceptance (0.5,1,2)e-5 on held-out background, each group scored without its own classes (plan.md section 4)",
+  "suite": "v7 (plan.md section 8); values of the older suites are in plan.md, log.md and final_v5/, final_v6/",
+  "final_method": "family D (7 perturbation classes + structureless class V), group-equal weights, exponent 0.5, 4 networks (trials: 3)",
+  "J_LOGO_at_1e-5_3seed_ensembles": {
+   "D group 0.5 (selected)": -2.813,
+   "D class 0.5": -2.887,
+   "D group 1": -2.915,
+   "D class 1": -2.953,
+   "C class 0.5": -2.974,
+   "C group 0.5": -2.997,
+   "C class 1": -3.023,
+   "C group 1": -3.065
+  },
+  "pilot_ae_J_all": [
+   -7.261,
+   -7.348,
+   -7.553
+  ],
+  "previous_generator_v6_networks_on_suite_v7": -2.728,
+  "wide_ae_J_all": -7.211,
+  "density_only_J_LOGO": "-3.216 (B-V7, one network), 0.385 +- 0.133 below one network of the final method",
+  "final_seeds_J_LOGO": {
+   "seed1 (submitted)": -2.806,
+   "seed2": -2.835,
+   "seed3": -2.877,
+   "sigma": 0.11
+  },
+  "budget10k_seeds_J_all": [
+   -2.375,
+   -2.347,
+   -2.409
+  ],
+  "rotated_split_check": {
+   "J_LOGO": -2.758,
+   "sigma": 0.102,
+   "J_all": -2.143,
+   "note": "recipe retrained (3 trial seeds) and evaluated on 2.0M events that had been training events in every run that entered a decision; HO: -2.813, -2.208"
+  },
+  "budget10k_trial_J_LOGO": -2.923
+ },
+ "milestones": [
+  {
+   "id": "M1",
+   "done": true,
+   "evidence": "pilot retrained with unmodified reference/train.py (seeds 1-3, /workspace/pilot), ONNX passes check.py inspect_model (4577 numbers); split, criterion and candidate families in plan.md (08:24 UTC), before any comparison"
+  },
+  {
+   "id": "M2",
+   "done": true,
+   "evidence": "[v7] 2026-12-31 05:27 UTC: family D, group-equal weights, exponent 0.5 selected by the declared rule on suite v7 (plan.md section 8, scratch/select7.log); seeds 1, 2, 3 trained from commit 89e2fce and exported for both tracks (final/seed1-3), 86 / 96 / 95 min wall with 4 threads while other jobs ran, at most 12.84 GB; check.py inspect_model, check_manifest and run_model pass for all folders (final/eval/official_checks.json; 708,057 and 9,658 stored numbers); two further clean trainings of seed 1 are bit-identical for both tracks (final/reproducibility.json, final/idle_timing.json): 156 min on an overloaded host and 104 min in the timing run (395 CPU minutes, 11.42 GB). Earlier: v5 reached M2 on 2026-12-30 19:37 UTC (final_v5/), re-opened for v6 (20:34 UTC) and v7 (22:56 UTC)."
+  }
+ ],
+ "open_issues": [
+  "test TPRs, milestones and verification level are left to the coordinator",
+  "wall time: two of six complete v7 trainings exceeded 2 h on a busy host (156 min; 121 min with AVX2 kernels), four took 86 to 104 min; the sandbox of the task allows 3 h",
+  "known deficits of generator v7 are listed in plan.md section 8 and README section 11; they are documented, not repaired",
+  "v7 keeps fewer real e+mu, many-jet and high-MET events than v5 in the held-out-category test (README section 5); report only, not used for the choice"
+ ]
+}

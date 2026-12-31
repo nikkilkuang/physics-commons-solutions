@@ -1,0 +1,43 @@
+{
+ "cmd": [
+  "python",
+  "-I",
+  "train.py",
+  "--data",
+  "/data/public/train_background.npy",
+  "--task",
+  "/task",
+  "--out",
+  "/out/seed1",
+  "--seed",
+  "1",
+  "--threads",
+  "4"
+ ],
+ "rc": 0,
+ "wall_s": 6137.8,
+ "cpu_user_s": 22109.4,
+ "cpu_sys_s": 1514.6,
+ "cpu_total_s": 23624.0,
+ "cpu_over_4_cores_s": 5906.0,
+ "mean_cores_used": 3.85,
+ "cgroup_cpu_usage_s": 23624.1,
+ "cgroup_nr_throttled": 10970,
+ "cgroup_throttled_s": 6.6,
+ "peak_rss_children_gb": 10.874,
+ "cgroup_memory_peak_gb": 10.844,
+ "cpu_affinity": 96,
+ "cpu_max": "400000 100000",
+ "host_load_1min_start_end": [
+  121.83,
+  126.23
+ ],
+ "host_load_1min_per_minute": {
+  "n": 102,
+  "min": 60.31,
+  "mean": 163.1,
+  "max": 241.21
+ },
+ "start_utc": "2026-12-31T09:28:54Z",
+ "end_utc": "2026-12-31T11:11:11Z"
+}

@@ -1,0 +1,4 @@
+tables (a)/(b) in the proof of Lemma 4 for E_1>0 and E_2>0 agree with 2.2
+own enumeration, opposite cyclic orders at p and q (correct): (108, 0)
+own enumeration, same cyclic orders (wrong geometry)          : (108, 0)
+any three pairs, no cyclic condition: cases 2016 survivors 240 (so the cyclic-order condition is needed for the lemma)

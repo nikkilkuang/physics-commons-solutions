@@ -1,0 +1,7 @@
+zeros of b_1 verified:  3.83170597 7.01558667 10.17346814 13.32369194 16.47063005 19.61585851 22.76008438
+d=2 (1, 2, 3): verified boxes 2 (spread 1.8e-06) lambda=0.2303348 C=2.49294 r=(1.659469, 4.710069, 8.080100) | min rel dU 0.167 (n=7) rel dD2 0.377 g/r1 14.5 | boxes 12596 time 9.4
+d=2 (1, 3, 5): verified boxes 1 (spread 0.0e+00) lambda=0.1377049 C=3.19094 r=(1.799429, 7.857442, 14.413679) | min rel dU 0.421 (n=9) rel dD2 1 g/r1 35.2 | boxes 8352 time 6.1
+d=2 (1, 5, 6): verified boxes 1 (spread 0.0e+00) lambda=0.0913561 C=3.77883 r=(1.924093, 14.235428, 17.472978) | min rel dU 0.124 (n=13) rel dD2 0.515 g/r1 66.5 | boxes 6430 time 4.8
+d=2 (2, 3, 7): verified boxes 2 (spread 6.0e-06) lambda=0.1016515 C=12.30044 r=(4.784991, 7.855952, 20.746382) | min rel dU 0.062 (n=16) rel dD2 1 g/r1 9.71 | boxes 4894 time 3.5
+d=2 (2, 6, 7): verified boxes 1 (spread 0.0e+00) lambda=0.0704818 C=17.52587 r=(4.905948, 17.395258, 20.604985) | min rel dU 0.00294 (n=4) rel dD2 1 g/r1 17.5 | boxes 2316 time 1.8
+d=2 (3, 6, 7): verified boxes 2 (spread 4.3e-06) lambda=0.0645384 C=32.41658 r=(7.982379, 17.400439, 20.596992) | min rel dU 0.0206 (n=4) rel dD2 1 g/r1 7.89 | boxes 1132 time 1.1

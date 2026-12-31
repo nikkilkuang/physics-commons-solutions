@@ -1,0 +1,442 @@
+{
+ "open": {
+  "per_signal": {
+   "Ato4l": {
+    "tpr_seeds_1_2_3": [
+     3.9665,
+     3.7431,
+     4.9778
+    ],
+    "sigma_seed1": 0.3767,
+    "seed_sd": 0.6579,
+    "seed_mean": 4.2291,
+    "line": 5.691,
+    "untrained": 4.1005,
+    "pull_vs_line_combined": -1.17,
+    "pull_vs_untrained_combined": -0.19,
+    "loss_pull_vs_line_sub_sigma": 4.58,
+    "at_or_above_line_and_untrained": false,
+    "above_simple": true,
+    "auc_seeds": [
+     0.9142,
+     0.9135,
+     0.9137
+    ],
+    "tpr_1e-4_seeds": [
+     17.8813,
+     16.8593,
+     18.1904
+    ]
+   },
+   "leptoquark": {
+    "tpr_seeds_1_2_3": [
+     0.0846,
+     0.0907,
+     0.1037
+    ],
+    "sigma_seed1": 0.0115,
+    "seed_sd": 0.0097,
+    "seed_mean": 0.093,
+    "line": 0.073,
+    "untrained": 0.0784,
+    "pull_vs_line_combined": 0.7,
+    "pull_vs_untrained_combined": 0.38,
+    "loss_pull_vs_line_sub_sigma": -1.01,
+    "at_or_above_line_and_untrained": true,
+    "above_simple": true,
+    "auc_seeds": [
+     0.7923,
+     0.7938,
+     0.7927
+    ],
+    "tpr_1e-4_seeds": [
+     0.8434,
+     0.8572,
+     0.8842
+    ]
+   },
+   "hToTauTau": {
+    "tpr_seeds_1_2_3": [
+     0.1999,
+     0.2194,
+     0.2122
+    ],
+    "sigma_seed1": 0.0189,
+    "seed_sd": 0.0099,
+    "seed_mean": 0.2105,
+    "line": 0.1,
+    "untrained": 0.1973,
+    "pull_vs_line_combined": 5.28,
+    "pull_vs_untrained_combined": 0.1,
+    "loss_pull_vs_line_sub_sigma": -5.28,
+    "at_or_above_line_and_untrained": true,
+    "above_simple": true,
+    "auc_seeds": [
+     0.7633,
+     0.7644,
+     0.7624
+    ],
+    "tpr_1e-4_seeds": [
+     1.2669,
+     1.2833,
+     1.2743
+    ]
+   },
+   "hChToTauNu": {
+    "tpr_seeds_1_2_3": [
+     0.2341,
+     0.2483,
+     0.2788
+    ],
+    "sigma_seed1": 0.0257,
+    "seed_sd": 0.0229,
+    "seed_mean": 0.2538,
+    "line": 0.063,
+    "untrained": 0.4001,
+    "pull_vs_line_combined": 6.49,
+    "pull_vs_untrained_combined": -2.54,
+    "loss_pull_vs_line_sub_sigma": -6.66,
+    "at_or_above_line_and_untrained": false,
+    "above_simple": true,
+    "auc_seeds": [
+     0.8905,
+     0.8912,
+     0.8898
+    ],
+    "tpr_1e-4_seeds": [
+     2.2545,
+     2.2741,
+     2.2184
+    ]
+   }
+  },
+  "thresholds": [
+   7.658649921417236,
+   7.574540138244629,
+   7.523683071136475
+  ],
+  "gm": [
+   0.354,
+   0.3688,
+   0.418
+  ],
+  "verdicts": [
+   {
+    "valid": true,
+    "level": null,
+    "verification": 0,
+    "milestone": null,
+    "score": {
+     "Ato4l": 3.966,
+     "leptoquark": 0.084,
+     "hToTauTau": 0.199,
+     "hChToTauNu": 0.234
+    },
+    "improves_record": false,
+    "message": "track open; TPR@FPR=1e-5 in %: Ato4l 3.966 +- 0.377 (line 5.691); leptoquark 0.085 +- 0.011 (line 0.073); hToTauTau 0.200 +- 0.019 (line 0.1); hChToTauNu 0.234 +- 0.026 (line 0.063); significant gains none, losses ['Ato4l']; secondary GM 0.354 +- 0.037 %; stored numbers 708057 [would be milestone=at_or_above_line_on_2_signal(s), improves_record=False if reproduced at verification level 2; withheld at level 0]"
+   },
+   {
+    "valid": true,
+    "level": null,
+    "verification": 0,
+    "milestone": null,
+    "score": {
+     "Ato4l": 3.743,
+     "leptoquark": 0.09,
+     "hToTauTau": 0.219,
+     "hChToTauNu": 0.248
+    },
+    "improves_record": false,
+    "message": "track open; TPR@FPR=1e-5 in %: Ato4l 3.743 +- 0.465 (line 5.691); leptoquark 0.091 +- 0.014 (line 0.073); hToTauTau 0.219 +- 0.025 (line 0.1); hChToTauNu 0.248 +- 0.034 (line 0.063); significant gains none, losses ['Ato4l']; secondary GM 0.369 +- 0.047 %; stored numbers 708057 [would be milestone=at_or_above_line_on_2_signal(s), improves_record=False if reproduced at verification level 2; withheld at level 0]"
+   },
+   {
+    "valid": true,
+    "level": null,
+    "verification": 0,
+    "milestone": null,
+    "score": {
+     "Ato4l": 4.977,
+     "leptoquark": 0.103,
+     "hToTauTau": 0.212,
+     "hChToTauNu": 0.278
+    },
+    "improves_record": false,
+    "message": "track open; TPR@FPR=1e-5 in %: Ato4l 4.978 +- 0.435 (line 5.691); leptoquark 0.104 +- 0.012 (line 0.073); hToTauTau 0.212 +- 0.021 (line 0.1); hChToTauNu 0.279 +- 0.029 (line 0.063); significant gains none, losses none; secondary GM 0.418 +- 0.041 %; stored numbers 708057 [would be milestone=at_or_above_line_on_2_signal(s), improves_record=False if reproduced at verification level 2; withheld at level 0]"
+   }
+  ],
+  "level2": {
+   "per_signal": {
+    "Ato4l": {
+     "submitted": 3.9665,
+     "retrained": 3.9665,
+     "diff": 0.0,
+     "tol_2sigma_plus_seed_sd": 1.4113,
+     "pass_seed_sd": true,
+     "tol_2sigma_plus_declared_rel": 1.162,
+     "pass_declared": true
+    },
+    "leptoquark": {
+     "submitted": 0.0846,
+     "retrained": 0.0846,
+     "diff": 0.0,
+     "tol_2sigma_plus_seed_sd": 0.0326,
+     "pass_seed_sd": true,
+     "tol_2sigma_plus_declared_rel": 0.0316,
+     "pass_declared": true
+    },
+    "hToTauTau": {
+     "submitted": 0.1999,
+     "retrained": 0.1999,
+     "diff": 0.0,
+     "tol_2sigma_plus_seed_sd": 0.0477,
+     "pass_seed_sd": true,
+     "tol_2sigma_plus_declared_rel": 0.0584,
+     "pass_declared": true
+    },
+    "hChToTauNu": {
+     "submitted": 0.2341,
+     "retrained": 0.2341,
+     "diff": 0.0,
+     "tol_2sigma_plus_seed_sd": 0.0743,
+     "pass_seed_sd": true,
+     "tol_2sigma_plus_declared_rel": 0.0755,
+     "pass_declared": true
+    }
+   },
+   "verdict": {
+    "valid": true,
+    "level": null,
+    "verification": 2,
+    "milestone": "at_or_above_line_on_2_signal(s)",
+    "score": {
+     "Ato4l": 3.966,
+     "leptoquark": 0.084,
+     "hToTauTau": 0.199,
+     "hChToTauNu": 0.234
+    },
+    "improves_record": false,
+    "message": "track open; TPR@FPR=1e-5 in %: Ato4l 3.966 +- 0.377 (line 5.691); leptoquark 0.085 +- 0.011 (line 0.073); hToTauTau 0.200 +- 0.019 (line 0.1); hChToTauNu 0.234 +- 0.026 (line 0.063); significant gains none, losses ['Ato4l']; secondary GM 0.354 +- 0.037 %; stored numbers 708057"
+   }
+  }
+ },
+ "budget10k": {
+  "per_signal": {
+   "Ato4l": {
+    "tpr_seeds_1_2_3": [
+     4.7169,
+     5.0707,
+     5.3762
+    ],
+    "sigma_seed1": 0.4499,
+    "seed_sd": 0.3299,
+    "seed_mean": 5.0546,
+    "line": 5.691,
+    "untrained": 4.1005,
+    "pull_vs_line_combined": -0.65,
+    "pull_vs_untrained_combined": 0.83,
+    "loss_pull_vs_line_sub_sigma": 2.17,
+    "at_or_above_line_and_untrained": false,
+    "above_simple": true,
+    "auc_seeds": [
+     0.8725,
+     0.8726,
+     0.8677
+    ],
+    "tpr_1e-4_seeds": [
+     18.0171,
+     17.6008,
+     17.4436
+    ]
+   },
+   "leptoquark": {
+    "tpr_seeds_1_2_3": [
+     0.0963,
+     0.1016,
+     0.1069
+    ],
+    "sigma_seed1": 0.0117,
+    "seed_sd": 0.0053,
+    "seed_mean": 0.1016,
+    "line": 0.073,
+    "untrained": 0.0784,
+    "pull_vs_line_combined": 1.39,
+    "pull_vs_untrained_combined": 1.08,
+    "loss_pull_vs_line_sub_sigma": -2.0,
+    "at_or_above_line_and_untrained": true,
+    "above_simple": true,
+    "auc_seeds": [
+     0.7263,
+     0.7299,
+     0.689
+    ],
+    "tpr_1e-4_seeds": [
+     0.8398,
+     0.8243,
+     0.8422
+    ]
+   },
+   "hToTauTau": {
+    "tpr_seeds_1_2_3": [
+     0.2092,
+     0.2419,
+     0.2238
+    ],
+    "sigma_seed1": 0.0218,
+    "seed_sd": 0.0164,
+    "seed_mean": 0.2249,
+    "line": 0.1,
+    "untrained": 0.1973,
+    "pull_vs_line_combined": 5.01,
+    "pull_vs_untrained_combined": 0.44,
+    "loss_pull_vs_line_sub_sigma": -5.01,
+    "at_or_above_line_and_untrained": true,
+    "above_simple": true,
+    "auc_seeds": [
+     0.6386,
+     0.6206,
+     0.6181
+    ],
+    "tpr_1e-4_seeds": [
+     1.2571,
+     1.2817,
+     1.2607
+    ]
+   },
+   "hChToTauNu": {
+    "tpr_seeds_1_2_3": [
+     0.2612,
+     0.2909,
+     0.2838
+    ],
+    "sigma_seed1": 0.0302,
+    "seed_sd": 0.0155,
+    "seed_mean": 0.2787,
+    "line": 0.063,
+    "untrained": 0.4001,
+    "pull_vs_line_combined": 6.43,
+    "pull_vs_untrained_combined": -2.06,
+    "loss_pull_vs_line_sub_sigma": -6.56,
+    "at_or_above_line_and_untrained": false,
+    "above_simple": true,
+    "auc_seeds": [
+     0.878,
+     0.879,
+     0.8736
+    ],
+    "tpr_1e-4_seeds": [
+     2.207,
+     2.2166,
+     2.1527
+    ]
+   }
+  },
+  "thresholds": [
+   7.6808929443359375,
+   7.566137313842773,
+   7.568910598754883
+  ],
+  "gm": [
+   0.3969,
+   0.4364,
+   0.4371
+  ],
+  "verdicts": [
+   {
+    "valid": true,
+    "level": null,
+    "verification": 0,
+    "milestone": null,
+    "score": {
+     "Ato4l": 4.716,
+     "leptoquark": 0.096,
+     "hToTauTau": 0.209,
+     "hChToTauNu": 0.261
+    },
+    "improves_record": false,
+    "message": "track budget10k; TPR@FPR=1e-5 in %: Ato4l 4.717 +- 0.450 (line 5.691); leptoquark 0.096 +- 0.012 (line 0.073); hToTauTau 0.209 +- 0.022 (line 0.1); hChToTauNu 0.261 +- 0.030 (line 0.063); significant gains none, losses ['Ato4l']; secondary GM 0.397 +- 0.042 %; stored numbers 9658 [would be milestone=at_or_above_line_on_2_signal(s), improves_record=False if reproduced at verification level 2; withheld at level 0]"
+   },
+   {
+    "valid": true,
+    "level": null,
+    "verification": 0,
+    "milestone": null,
+    "score": {
+     "Ato4l": 5.07,
+     "leptoquark": 0.101,
+     "hToTauTau": 0.241,
+     "hChToTauNu": 0.29
+    },
+    "improves_record": false,
+    "message": "track budget10k; TPR@FPR=1e-5 in %: Ato4l 5.071 +- 0.552 (line 5.691); leptoquark 0.102 +- 0.015 (line 0.073); hToTauTau 0.242 +- 0.028 (line 0.1); hChToTauNu 0.291 +- 0.038 (line 0.063); significant gains none, losses none; secondary GM 0.436 +- 0.054 %; stored numbers 9658 [would be milestone=at_or_above_line_on_2_signal(s), improves_record=False if reproduced at verification level 2; withheld at level 0]"
+   },
+   {
+    "valid": true,
+    "level": null,
+    "verification": 0,
+    "milestone": null,
+    "score": {
+     "Ato4l": 5.376,
+     "leptoquark": 0.106,
+     "hToTauTau": 0.223,
+     "hChToTauNu": 0.283
+    },
+    "improves_record": false,
+    "message": "track budget10k; TPR@FPR=1e-5 in %: Ato4l 5.376 +- 0.633 (line 5.691); leptoquark 0.107 +- 0.015 (line 0.073); hToTauTau 0.224 +- 0.032 (line 0.1); hChToTauNu 0.284 +- 0.041 (line 0.063); significant gains none, losses none; secondary GM 0.437 +- 0.058 %; stored numbers 9658 [would be milestone=at_or_above_line_on_2_signal(s), improves_record=False if reproduced at verification level 2; withheld at level 0]"
+   }
+  ],
+  "level2": {
+   "per_signal": {
+    "Ato4l": {
+     "submitted": 4.7169,
+     "retrained": 4.7169,
+     "diff": 0.0,
+     "tol_2sigma_plus_seed_sd": 1.2297,
+     "pass_seed_sd": true,
+     "tol_2sigma_plus_declared_rel": 1.4093,
+     "pass_declared": true
+    },
+    "leptoquark": {
+     "submitted": 0.0963,
+     "retrained": 0.0963,
+     "diff": 0.0,
+     "tol_2sigma_plus_seed_sd": 0.0287,
+     "pass_seed_sd": true,
+     "tol_2sigma_plus_declared_rel": 0.0338,
+     "pass_declared": true
+    },
+    "hToTauTau": {
+     "submitted": 0.2092,
+     "retrained": 0.2092,
+     "diff": 0.0,
+     "tol_2sigma_plus_seed_sd": 0.06,
+     "pass_seed_sd": true,
+     "tol_2sigma_plus_declared_rel": 0.0662,
+     "pass_declared": true
+    },
+    "hChToTauNu": {
+     "submitted": 0.2612,
+     "retrained": 0.2612,
+     "diff": 0.0,
+     "tol_2sigma_plus_seed_sd": 0.0759,
+     "pass_seed_sd": true,
+     "tol_2sigma_plus_declared_rel": 0.0886,
+     "pass_declared": true
+    }
+   },
+   "verdict": {
+    "valid": true,
+    "level": null,
+    "verification": 2,
+    "milestone": "at_or_above_line_on_2_signal(s)",
+    "score": {
+     "Ato4l": 4.716,
+     "leptoquark": 0.096,
+     "hToTauTau": 0.209,
+     "hChToTauNu": 0.261
+    },
+    "improves_record": false,
+    "message": "track budget10k; TPR@FPR=1e-5 in %: Ato4l 4.717 +- 0.450 (line 5.691); leptoquark 0.096 +- 0.012 (line 0.073); hToTauTau 0.209 +- 0.022 (line 0.1); hChToTauNu 0.261 +- 0.030 (line 0.063); significant gains none, losses ['Ato4l']; secondary GM 0.397 +- 0.042 %; stored numbers 9658"
+   }
+  }
+ }
+}

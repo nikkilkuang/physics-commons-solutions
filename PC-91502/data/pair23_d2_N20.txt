@@ -1,0 +1,1 @@
+d=2 pair r=(4.7101,8.0801) lam 0.23033 free=0 eps=0.002    N=20 rms start 1.65e-03 end 4.364e-05 end/ref 0.1356 steps 75 dlam 0.00e+00 | shape1/ref n=0..:  -0.66 0 1.1 14 1.2 1.3e+02  ...  -1.2 -0.043 -0.53

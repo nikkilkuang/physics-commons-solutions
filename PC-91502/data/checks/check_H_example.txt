@@ -1,0 +1,7 @@
+s = 6.62675486339095  lambda = 1.50367833029899  residual ['-4.41e-39', '0.0']
+min |b_n|/scale, min |mu_n| for n<=40: 0.018094 0.51642
+mu_1(s) = -4.7756812 (negative: an inner or outer radius with C=-M<-s^d)
+positive root 0.7070330925: C(root)-C = 473.775
+positive root 6.626754863: C(root)-C = 2.35099e-38
+positive root 7.480241051: C(root)-C = 27.0592
+A = -6.384451097  C = -473.811761  s^3+C = -182.80524

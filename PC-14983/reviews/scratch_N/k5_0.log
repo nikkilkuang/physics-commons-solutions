@@ -1,0 +1,4 @@
+cases found 8 backend gmpy
+23 ['2.60132', '0.392877', '1.16647'] 1200 digits (True, True, False, True) 45000 digits (True, True, True, True) t 10.1
+107 ['2.41273', '0.423682', '1.28445'] 1200 digits (True, True, False, True) 45000 digits (True, True, True, True) t 9.6
+357 ['0.982149', '0.372339', '1.92978'] 1200 digits (False, True, True, True) 45000 digits (True, True, True, True) t 11.2

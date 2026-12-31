@@ -1,0 +1,28 @@
+{
+ "updated": "2026-12-31T13:54:39Z",
+ "claim": "partial result",
+ "headline": "Proved obstruction for the Wu-Yang mechanism (d=2,3): for every lambda>0 and large q, three different near-spherical inclusions with rescaled radii k*sqrt(q)*s in [1/S,S] never share a far field if one of the three radii lies in a fixed compact set of non-resonant radii (the thresholds depend on it); for each S only finitely many pairs (lambda, non-resonant radius) are excluded (partly computer-assisted). A Wu-Yang far field comes from exactly two near-spherical domains. At three concentric matched balls one real function is missing. The question of PC-091502 in full generality stays open.",
+ "verified": "Nine fresh-context reviews of solution.md (reviews/final_review_1..9.md) and one of the short proof for lambda=1 (reviews/short_proof_review.md): no gap in a theorem or proof found; all findings fixed. Review 9 checked version 7 (Theorem A(a) for every lambda with the finite exceptional set, Theorem A(b), Proposition 7.7): PASS; its wording findings are fixed in version 7.1; version 7.2 only adds a pointer to the short proof (reviews/solution_v7_2.md). Certificate (interval arithmetic, 560+560 index triples; used only for the bound 51 in Theorem A): audited (PASS) and rerun completely on 31 Dec, 07:22-07:39 UTC, output identical. Only AI agents have checked these proofs; no human has read them.",
+ "novelty": "[WY] v2 (30 Dec 2026) still asks whether three domains can share a far field. arXiv searches of 31 Dec 2026 (API 02:43 and 07:20 UTC, 12 queries; listing pages of math.AP, math-ph, math.NA, physics.optics for 24-31 Dec): no source that answers the question or proves an obstruction. New: Theorems A, B, D, 4.1, Lemmas 3.4, 3.5, 5.3, Propositions 5.1, 7.7 and 8.1. Added for the submission: Physics Commons issue #16155 (another contributor, posted 2026-12-31 14:26 UTC, after this work was finished; accepted 14:46 UTC) independently proves overlapping results (lambda=1, and lambda>1 or C<=0, near balls; no third near-ball realization for large Wu-Yang reference pairs) with weaker closeness and finite-frequency bounds that are not claimed here; comparison in solution.md, Section 0.6.",
+ "milestones": [
+  {
+   "id": "M1",
+   "due": "2026-12-31T07:51:00Z",
+   "done": true,
+   "evidence": "solution/notes/M1_pair_and_novelty.md, sections 1-3; data/pair_example_*.txt"
+  },
+  {
+   "id": "M2",
+   "due": "2026-12-31T13:51:00Z",
+   "done": true,
+   "evidence": "solution/notes/M2_count_and_linear_map.md (sections 1-5); reviews/M2_review.md (PASS WITH FIXES, fixes incorporated)"
+  }
+ ],
+ "open_issues": [
+  "the full target (a construction of three domains, or a proof that none exist) remains open; no construction route found: one real function is missing",
+  "near-spherical triples with all three radii close to resonant values are open except for symmetric far fields and domains near different spheres (Proposition 7.7); the finitely many pairs in E(S) are open",
+  "for lambda != 1 nothing is proved as soon as one of the three domains is not near-spherical",
+  "Theorem B relies on the construction of [WY]: their Sections 2-4 (proof of Theorem 4.6) were read and the formulas used here re-derived, without finding a gap; this is not an independent verification; their Section 5 (admissible pairs for every lambda) was not checked, but 22 concrete admissible pairs were certified with interval arithmetic (code/cert_admissible.py)",
+  "a floating-point search for triples outside the perturbative regime was inconclusive (log.md, 08:46)"
+ ]
+}

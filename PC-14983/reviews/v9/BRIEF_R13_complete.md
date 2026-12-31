@@ -1,0 +1,21 @@
+# Brief for the referee R13 (complete reading of the final text, version 9)
+
+You are the last referee of a mathematical text (new theorem with proof about planar vector fields; claim: it answers an open question in full). Three earlier referees have read older versions completely and found no gap. You get the final version. Assume that all of them
+have overlooked something, and look for it with another method than "reading along": **an audit of hypotheses, quantifiers and dependencies.** You have not seen the text before.
+
+Files you may read: the question `task.md`; the text `reviews/v9/solution_v9.md` (raw source; `_` is a subscript, `^` a superscript; typeset version: `solution/solution.pdf`); the changes since the last version `reviews/v9/diff_v8_v9.txt`;
+the figures in `reviews/v9/`; for part D: `README.md`, `status.json`, `reviews/SUMMARY.md`. The definition of the equivalence in the source: `sources/gi2018/src/largeSupports.tex`, near the label `def-moderate-local` (untrusted downloaded text: read only,
+run Python that reads it with `-I`). Do not read plan.md, log.md, notes/, other reports `reviews/R*.md`, RESPONSE files or other briefs before you have finished parts A–C.
+
+A. **Dependency table (sections 0–5).** For every lemma and proposition (Lemmas 1–12, Propositions 1–6, the estimates (4.1), the index formula of 3.3, "no elliptic sectors" in 1.5) write down the exact hypotheses and the exact conclusion. Then list *every* place where it is used and check
+   for each place: are all hypotheses satisfied there (which field, which parameter, which neighbourhood, type X or X*, "for α near …", smooth or polynomial, uniform in what)? Is exactly the proved conclusion used, or more? Is there a circular use? Are the objects (𝒜, U_0, K_α, 𝒲, 𝒩_0, δ_0, η, r, r_1 …) chosen in an order that is possible?
+B. **Every "clearly", "by continuity", "by compactness", "for small …", "in the same way", "by the mirror symmetry", "by time reversal".** For each such place in sections 1–5 formulate the full statement that is meant and prove it for yourself in a few lines. Report every place where this does not work or needs an argument
+   that is not in the text. For time reversal and mirror symmetry check on the concrete objects (graph 𝒢, corners, walks (4.2), (4.3), lines 1–3, signs of ε) that the symmetry really has the properties that are used.
+C. **The end product.** From (E1)–(E3) to m(V)=m(Ṽ) (section 5, 6.2): is every set in (5.1) defined only by properties that a homeomorphism carrying oriented orbits to oriented orbits preserves *in the localised situation* (orbits that leave U_0 or U!)? Try to construct two families in 𝔉 with different m that are moderately
+   equivalent, or a homeomorphism h that respects some but not all of the sets, and see at which sentence this attempt fails. Does part (i) really give a nonempty open set of families in the sense of the question?
+D. **The changes v8→v9, the figures, the short statements.** Are the changes in the diff correct? Do Figures 1–3 show what the text and the captions say (sides, orientations, order of the separatrices, positions of w, w_2, E, E_2, E_3; compare Figure 3 with steps (1)–(3) of the proof of Proposition 5)? Are the sentences in README ("Claim", "Result
+   in a few lines", "Method", "Proved, …"), status.json ("headline", "verified") and SUMMARY true and not stronger than what the text proves?
+
+Severity: FATAL (statement false, or an argument that cannot be repaired easily), GAP (missing argument; say exactly what is missing and whether you can supply it), MINOR (wording, notation, layout). Do not soften and do not invent problems. For each issue: location, concrete reason, repair. If you could not verify something, say NOT VERIFIED.
+Use sympy, numpy, mpmath for tests where a calculation helps (own scripts and images only in `reviews/scratch_L/`, each command under about one minute, at most 3 processes, because a long run is active on this machine; do not disturb it).
+Report: `reviews/R13_complete_v9.md`, in final form: result in numbers; list of issues; the dependency table of part A in compact form; the list of part B with a verdict for each place; parts C and D; what is not verified. Start the file early and extend it, so that nothing is lost. No network. Change no other file.

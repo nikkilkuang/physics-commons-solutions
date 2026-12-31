@@ -1,0 +1,42 @@
+open seed 1 at line: ['leptoquark', 'hToTauTau'] k 67
+  Ato4l       3.9665 +- 0.3767  gain/line -1.17  gain/untr -0.19  loss/line +4.58  x line 0.70
+  leptoquark  0.0846 +- 0.0115  gain/line +0.70  gain/untr +0.38  loss/line -1.01  x line 1.16
+  hToTauTau   0.1999 +- 0.0189  gain/line +5.28  gain/untr +0.10  loss/line -5.28  x line 2.00
+  hChToTauNu  0.2341 +- 0.0257  gain/line +6.49  gain/untr -2.54  loss/line -6.66  x line 3.72
+open seed 2 at line: ['leptoquark', 'hToTauTau'] k 67
+  Ato4l       3.7431 +- 0.4650  gain/line -1.29  gain/untr -0.47  loss/line +4.19  x line 0.66
+  leptoquark  0.0907 +- 0.0139  gain/line +0.97  gain/untr +0.68  loss/line -1.28  x line 1.24
+  hToTauTau   0.2194 +- 0.0251  gain/line +4.76  gain/untr +0.74  loss/line -4.76  x line 2.19
+  hChToTauNu  0.2483 +- 0.0337  gain/line +5.42  gain/untr -2.20  loss/line -5.51  x line 3.94
+open seed 3 at line: ['leptoquark', 'hToTauTau'] k 67
+  Ato4l       4.9778 +- 0.4350  gain/line -0.48  gain/untr +1.19  loss/line +1.64  x line 0.87
+  leptoquark  0.1037 +- 0.0117  gain/line +1.83  gain/untr +1.52  loss/line -2.62  x line 1.42
+  hToTauTau   0.2122 +- 0.0206  gain/line +5.44  gain/untr +0.57  loss/line -5.44  x line 2.12
+  hChToTauNu  0.2788 +- 0.0294  gain/line +7.20  gain/untr -1.81  loss/line -7.35  x line 4.43
+budget10k seed 1 at line: ['leptoquark', 'hToTauTau'] k 67
+  Ato4l       4.7169 +- 0.4499  gain/line -0.65  gain/untr +0.83  loss/line +2.17  x line 0.83
+  leptoquark  0.0963 +- 0.0117  gain/line +1.39  gain/untr +1.08  loss/line -2.00  x line 1.32
+  hToTauTau   0.2092 +- 0.0218  gain/line +5.01  gain/untr +0.44  loss/line -5.01  x line 2.09
+  hChToTauNu  0.2612 +- 0.0302  gain/line +6.43  gain/untr -2.06  loss/line -6.56  x line 4.15
+budget10k seed 2 at line: ['leptoquark', 'hToTauTau'] k 67
+  Ato4l       5.0707 +- 0.5519  gain/line -0.40  gain/untr +1.19  loss/line +1.12  x line 0.89
+  leptoquark  0.1016 +- 0.0153  gain/line +1.47  gain/untr +1.20  loss/line -1.87  x line 1.39
+  hToTauTau   0.2419 +- 0.0282  gain/line +5.04  gain/untr +1.37  loss/line -5.04  x line 2.42
+  hChToTauNu  0.2909 +- 0.0379  gain/line +5.94  gain/untr -1.53  loss/line -6.02  x line 4.62
+budget10k seed 3 at line: ['leptoquark', 'hToTauTau'] k 67
+  Ato4l       5.3762 +- 0.6328  gain/line -0.20  gain/untr +1.47  loss/line +0.50  x line 0.94
+  leptoquark  0.1069 +- 0.0150  gain/line +1.76  gain/untr +1.49  loss/line -2.26  x line 1.46
+  hToTauTau   0.2238 +- 0.0324  gain/line +3.82  gain/untr +0.73  loss/line -3.82  x line 2.24
+  hChToTauNu  0.2838 +- 0.0406  gain/line +5.38  gain/untr -1.60  loss/line -5.44  x line 4.51
+same blocks {'open': {'L0 == L1': True, 'L0 == L2': True}, 'budget10k': {'L0 == L1': True, 'L0 == L2': True}}
+student above ensemble {'seed 1': {'Ato4l': True, 'leptoquark': True, 'hToTauTau': True, 'hChToTauNu': True}, 'seed 2': {'Ato4l': True, 'leptoquark': True, 'hToTauTau': True, 'hChToTauNu': True}, 'seed 3': {'Ato4l': True, 'leptoquark': True, 'hToTauTau': True, 'hChToTauNu': True}}
+L0_open 0 None False
+L0_open_seed2 0 None False
+L0_open_seed3 0 None False
+L0_b10k 0 None False
+L0_b10k_seed2 0 None False
+L0_b10k_seed3 0 None False
+L1_open 1 None False
+L2_open 2 at_or_above_line_on_2_signal(s) False
+L1_b10k 1 None False
+L2_b10k 2 at_or_above_line_on_2_signal(s) False

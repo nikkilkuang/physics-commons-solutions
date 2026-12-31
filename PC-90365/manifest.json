@@ -1,0 +1,228 @@
+{
+ "task": "l1-trigger-anomaly",
+ "problem": "PC-90365",
+ "task_version": "1.1",
+ "task_commit": "03a5f72af711f46968b79ba531d0efef6913be19",
+ "task_repository": "github.com/yuema137/physics-commons-tasks (tasks/l1-trigger-anomaly)",
+ "tracks": {
+  "open": "submission/",
+  "budget10k": "submission_budget10k/"
+ },
+ "code": {
+  "path": "code/",
+  "training_commit": "89e2fce316c081dc1988d32f728d5a617f70f9ea",
+  "head_commit": "c44be84c017a68968fc413f039d847f16d5afe6b",
+  "files_changed_since_training_commit": [
+   "README.md",
+   "dev/ (98 exploration, evaluation and review scripts; not used by train.py)"
+  ],
+  "entry_point": "code/train.py",
+  "files_needed_for_training": [
+   "data.py",
+   "distill.py",
+   "export.py",
+   "nets.py",
+   "store.py",
+   "synth.py",
+   "train.py",
+   "trainlib.py"
+  ],
+  "files_of_task_used_by_training": [
+   "check.py (inspect_model on the exported file; optional)"
+  ]
+ },
+ "seeds": {
+  "final": [
+   1,
+   2,
+   3
+  ],
+  "submitted": 1,
+  "rule": "seed 1, fixed in plan.md section 4 before any candidate was trained (only the pilot autoencoder of the package had been retrained)",
+  "trials": "1000 and above"
+ },
+ "commands": {
+  "train_and_export": "python train.py --data /data/public/train_background.npy --task /task --out <dir> --seed k --threads 4",
+  "evaluate_background_only": [
+   "python build_suite.py --data /data/public/train_background.npy --out <suite dir>",
+   "python evaluate.py <dir>/model.onnx <suite dir> --members <dir>/members.pt"
+  ],
+  "test_evaluation_by_coordinator": [
+   "python -I /task/check.py submission",
+   "python -I /task/check.py --track budget10k submission_budget10k",
+   "the same for seed1, seed2, seed3 of each"
+  ]
+ },
+ "model_sha256": {
+  "submission/seed1": "1ded0c6403b0c38d649b2de0dddc0de2d34825a2fc3f0654cbc1e1ff94f88a5b",
+  "submission/seed2": "cc7775a8d716622c2d2dbf983f8116fd686da7047d148d7b5e3bc070af729db8",
+  "submission/seed3": "08a7bdfba9cd94c29208453f737554c80b3ea4b3cb152082488531a4db496c46",
+  "submission_budget10k/seed1": "81026a3d327da5b5a664b716d32a238c2ad75e9eb30014453470e4ad75baa9e1",
+  "submission_budget10k/seed2": "c01ef9ddfbebf2f6913e45082c37f0e75a1a41518a3e9b7cd09b9c8159d0620a",
+  "submission_budget10k/seed3": "7b6c0eb925ca77dee04707b98450eab105bf389529a6055eb812836f2da98c69"
+ },
+ "training_manifest": {
+  "training_sets": [
+   "train_background"
+  ],
+  "model_selection_sets": [
+   "train_background"
+  ],
+  "synthetic_sets": "synthetic_from_train_background: generic perturbed / mixed train-background events (code/synth.py), used as training classes and for background-only model selection; declared in a separate field because check.py accepts only the literal name train_background in the two lists above",
+  "split": "h = int(key[8:16],16) % 100 with key = sha256(event)[:16]: h < 30 held out (2,017,541 events, never used in a gradient or a normalisation), 30-34 validation, >= 35 fit; this rule replaces training_keys.txt",
+  "signal_events_seen": 0,
+  "test_background_events_seen": 0
+ },
+ "resources": {
+  "hardware": "Intel Xeon Platinum 8275CL @ 3.00 GHz, 4 threads used by the training (container with 16 cores, 64 GB, no GPU)",
+  "per_seed": {
+   "seed1": {
+    "threads": 4,
+    "train_wall_s": 5125,
+    "total_wall_s": 5131,
+    "peak_rss_gb": 12.68,
+    "machine": "Linux-6.8.0-1060-aws-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+   },
+   "seed2": {
+    "threads": 4,
+    "train_wall_s": 5780,
+    "total_wall_s": 5790,
+    "peak_rss_gb": 12.69,
+    "machine": "Linux-6.8.0-1060-aws-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+   },
+   "seed3": {
+    "threads": 4,
+    "train_wall_s": 5682,
+    "total_wall_s": 5694,
+    "peak_rss_gb": 12.84,
+    "machine": "Linux-6.8.0-1060-aws-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+   }
+  },
+  "repeat_of_seed_1": {
+   "open": {
+    "sha256_identical": true,
+    "sha256": [
+     "1ded0c6403b0c38d649b2de0dddc0de2d34825a2fc3f0654cbc1e1ff94f88a5b",
+     "1ded0c6403b0c38d649b2de0dddc0de2d34825a2fc3f0654cbc1e1ff94f88a5b"
+    ],
+    "max_abs_score_difference_300k_heldout_events": 0.0,
+    "pearson_correlation": 1.0
+   },
+   "budget10k": {
+    "sha256_identical": true,
+    "sha256": [
+     "81026a3d327da5b5a664b716d32a238c2ad75e9eb30014453470e4ad75baa9e1",
+     "81026a3d327da5b5a664b716d32a238c2ad75e9eb30014453470e4ad75baa9e1"
+    ],
+    "max_abs_score_difference_300k_heldout_events": 0.0,
+    "pearson_correlation": 0.9999999999999999
+   },
+   "repeat_run_resources": {
+    "threads": 4,
+    "train_wall_s": 9358,
+    "total_wall_s": 9369,
+    "peak_rss_gb": 11.42,
+    "machine": "Linux-6.8.0-1060-aws-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+   },
+   "commit": [
+    "89e2fce316c081dc1988d32f728d5a617f70f9ea",
+    "89e2fce316c081dc1988d32f728d5a617f70f9ea"
+   ]
+  },
+  "timing_run_of_seed_1": {
+   "threads": 4,
+   "train_wall_s": 6222,
+   "total_wall_s": 6229,
+   "peak_rss_gb": 11.42,
+   "machine": "Linux-6.8.0-1060-aws-x86_64-with-glibc2.41",
+   "python": "3.12.16",
+   "cpu_s": 23683,
+   "cpu_s_over_4_threads": 5921,
+   "host_load_average_1min": {
+    "min": 34.81,
+    "mean": 148.5,
+    "max": 504.72
+   },
+   "host_cpus": 96,
+   "identical_to_seed1": {
+    "open": true,
+    "budget10k": true
+   },
+   "note": "4 threads, not pinned; until 07:40 UTC one other 4-thread job of mine at a time ran beside it (AVX2 retraining, its evaluation, one evaluation script), afterwards nothing else; the host was shared with other users and busy most of the time"
+  },
+  "seed_1_with_AVX2_kernels": {
+   "threads": 4,
+   "train_wall_s": 7247,
+   "total_wall_s": 7255,
+   "peak_rss_gb": 11.41,
+   "machine": "Linux-6.8.0-1060-aws-x86_64-with-glibc2.41",
+   "python": "3.12.16",
+   "note": "what another CPU type may need; not submitted; the timing run and other jobs of mine ran beside it on a busy host"
+  },
+  "disk": "input 1.5 GB (read-only); output below 15 MB per seed; no temporary files",
+  "inference_with_check.py_runner_4_threads": {
+   "open": {
+    "events": 1048576,
+    "wall_s": 84.7,
+    "s_per_batch": 21.16,
+    "cpu_s_per_batch": 83.1,
+    "peak_rss_gb": 2.3,
+    "load_average_1min": 32.494140625
+   },
+   "budget10k": {
+    "events": 1048576,
+    "wall_s": 12.2,
+    "s_per_batch": 3.05,
+    "cpu_s_per_batch": 11.6,
+    "peak_rss_gb": 6.28,
+    "load_average_1min": 28.46435546875
+   }
+  },
+  "limits": "set for this run: at most 2 h wall, 4 cores, 16 GB (the sandbox of the task allows 3 h)"
+ },
+ "environment": {
+  "lock": "env/freeze.txt (= /opt/venv/freeze.txt)",
+  "python": "Python 3.12.16"
+ },
+ "declared_seed_spread": {
+  "definition": "relative standard deviation over seeds 1, 2, 3 of the efficiency at background acceptance 1e-5, on background-derived families (the only ones measurable here)",
+  "open": {
+   "A1": 0.103,
+   "A2": 0.059,
+   "A3": 0.019,
+   "O2": 0.085,
+   "O3": 0.006,
+   "S": 0.093,
+   "K": 0.046
+  },
+  "budget10k": {
+   "A1": 0.108,
+   "A2": 0.05,
+   "A3": 0.024,
+   "O2": 0.08,
+   "O3": 0.011,
+   "S": 0.084,
+   "K": 0.028
+  },
+  "per_signal_TPR_spread": "to be taken by the coordinator from the seed-1/2/3 models"
+ },
+ "background_score_distribution": "background_score_distribution.json (2,017,541 held-out events, all seeds, both tracks), figures/background_score.png",
+ "attempt_log": [
+  "trials.jsonl",
+  "attempts.md"
+ ],
+ "superseded": {
+  "final_v5/": "complete earlier package (generator v5, finished 2026-12-30 19:37 UTC), replaced after an audit found a defect of the synthetic events; not submitted",
+  "final_v6/": "three final seeds of generator v6 with their evaluation (finished 2026-12-30 23:45 UTC), replaced after a review found that jets hidden by the storage rule were restored too rarely; not submitted"
+ },
+ "left_to_the_coordinator": {
+  "TPR_at_1e-5 (A->4l, LQ->b tau, h0->tau tau, h+->tau nu), secondary metrics, signal score distributions": null,
+  "milestones": null,
+  "verification_level": null,
+  "note": "no test quantity can be measured in this container; none is stated or implied here"
+ }
+}

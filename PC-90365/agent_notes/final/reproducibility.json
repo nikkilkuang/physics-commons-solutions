@@ -1,0 +1,32 @@
+{
+ "open": {
+  "sha256_identical": true,
+  "sha256": [
+   "1ded0c6403b0c38d649b2de0dddc0de2d34825a2fc3f0654cbc1e1ff94f88a5b",
+   "1ded0c6403b0c38d649b2de0dddc0de2d34825a2fc3f0654cbc1e1ff94f88a5b"
+  ],
+  "max_abs_score_difference_300k_heldout_events": 0.0,
+  "pearson_correlation": 1.0
+ },
+ "budget10k": {
+  "sha256_identical": true,
+  "sha256": [
+   "81026a3d327da5b5a664b716d32a238c2ad75e9eb30014453470e4ad75baa9e1",
+   "81026a3d327da5b5a664b716d32a238c2ad75e9eb30014453470e4ad75baa9e1"
+  ],
+  "max_abs_score_difference_300k_heldout_events": 0.0,
+  "pearson_correlation": 0.9999999999999999
+ },
+ "repeat_run_resources": {
+  "threads": 4,
+  "train_wall_s": 9358,
+  "total_wall_s": 9369,
+  "peak_rss_gb": 11.42,
+  "machine": "Linux-6.8.0-1060-aws-x86_64-with-glibc2.41",
+  "python": "3.12.16"
+ },
+ "commit": [
+  "89e2fce316c081dc1988d32f728d5a617f70f9ea",
+  "89e2fce316c081dc1988d32f728d5a617f70f9ea"
+ ]
+}

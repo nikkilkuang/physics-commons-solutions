@@ -1,0 +1,33 @@
+unperturbed offsets max 3.7587012278281296e-57 time 2.5
+M exponent |mu-|/mu+ = 1.5
+S1 exponent |mu-|/mu+ = 1.1333333333333333
+I exponent |mu-|/mu+ = 0.5882352941176471
+I' exponent |mu-|/mu+ = 1.5
+S2 exponent |mu-|/mu+ = 1.1333333333333333
+M' exponent |mu-|/mu+ = 0.5882352941176471
+jacobian done 5.3
+singular values of d(offsets)/d(coeffs): [1.04940916e+02 1.76062236e+01 2.70859699e+00 1.71825802e+00
+ 3.68860372e-01 1.70489418e-01 1.26494507e-01 5.11515477e-02
+ 8.70401139e-03]
+it 0 log10 residual -9.82 D= 1.2163266642903538e-35 4.702849141337389e-21 1.5208160225977735e-10 1.2017178653882611e-18 10.1
+it 1 log10 residual -18.92 D= 1.216326662324405e-35 4.702849133336267e-21 1.5208160214033583e-10 1.201717864676268e-18 14.8
+it 2 log10 residual -29.89 D= 1.216326662324405e-35 4.702849133336267e-21 1.5208160214033583e-10 1.201717864676268e-18 19.7
+it 3 log10 residual -38.15 D= 1.216326662324405e-35 4.702849133336267e-21 1.5208160214033583e-10 1.201717864676268e-18 25.2
+it 4 log10 residual -44.37 D= 1.216326662324405e-35 4.702849133336267e-21 1.5208160214033583e-10 1.201717864676268e-18 30.0
+perturbation [-1.0181726109803776e-10, -2.4642372977701574e-11, 5.688046134623166e-10, -3.8500740730296256e-10, 6.605769378939993e-11, -6.8315912066049975e-12, 6.18256463618999e-10, -2.1818378821369147e-10, 1.74234612945681e-10]
+M exponent 1.499999999999194
+S1 exponent 1.133333333305997
+I exponent 0.5882352941383134
+I' exponent 1.5000000000280145
+S2 exponent 1.1333333333727624
+M' exponent 0.5882352941063954
+edges visited: ["S2I'", "I'I", 'IS1'] ['S1M'] ['MI', 'IS2'] ["S1I'", "I'M'"] ["M'S2"]
+distances are ln|y-y_ref| to the nearest reference orbit (E,E1..E4 or stable separatrix s of the end saddle)
+u(I)->S1 side:  IS1:s-e^-46.8 S1M:s-e^-54.8 MI:E2+e^-82.7 IS2:E2+e^-65.8 S2I':E-e^-73.6 I'I:E-e^-100.2 IS1:s-e^-67.6 S1M:s-e^-78.3 MI:E2+e^-118.0
+u(I)->S2 side:  IS2:E2+e^-22.6 S2I':E-e^-24.6 I'I:s-e^-37.3 IS2:E2+e^-21.9 S2I':E-e^-23.8 I'I:s-e^-36.1 IS2:E2+e^-21.5 S2I':E-e^-23.4 I'I:s-e^-35.4
+s(I') from S1 side (backward):  S1I':s-0 IS1:E+e^-22.5 I'I:E+e^-38.7 S1I':s-e^-26.7 IS1:E+e^-21.9 I'I:E+e^-37.7 S1I':s-e^-26.0 IS1:E+e^-21.6 I'I:E+e^-37.1
+s(I') from S2 side (backward):  S2I':s-0 M'S2:s+e^-48.4 I'M':E3-e^-82.9 S1I':E3-e^-68.7 IS1:E+e^-59.7 I'I:E+e^-92.3 S2I':E+e^-65.7 M'S2:s+e^-59.3 I'M':E3-e^-101.4
+TABLE  w: -ln(distance to E) on S2->I' 73.6 (level formulas 72.0), on I'->I 100.2 (98.7); gate eta/l_2=80; log10 residual -44.4
+TABLE  w' (reversed time): on I->S1 59.7 (58.8), on I'->I 92.3 (91.8); the other separatrices of I and I' are trapped
+PASS
+total time 68.8

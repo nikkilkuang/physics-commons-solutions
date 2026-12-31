@@ -1,0 +1,12 @@
+check_algebra            exit 0   ALL CHECKS PASSED
+check_example            exit 0   PASS  p,q have multiplicity 4; two simple antisaddles (0, delta(-73+-19 sqrt(73))/304), one in each bounded face: 4+4+1+1=10
+check_three_parabolas    exit 0   PASS
+check_T_combos           exit 0   checked 108 cases; surviving 0
+check_graph              exit 0   ALL CHECKS PASSED
+check_melnikov           exit 0   max deviation: 3.5e-09
+check_dulac              exit 0   x=1e-09 D/x^l=1.000000  D_x/x^(l-1)=1.400000 (difference quotient 1.400000)  D_a/(x^l ln(1/x))=-0.333333
+all quick checks passed
+
+real	0m12.550s
+user	0m26.927s
+sys	0m0.776s

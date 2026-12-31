@@ -1,0 +1,10 @@
+d=0.1  e_T/d=[-1.98884845 -1.30545316 -0.75646897]  |Delta|=1.5e-14
+dDelta/de =
+ [[-0.61644733 -0.01608205  0.00543509]
+ [ 0.03052977  1.56801105 -0.04641315]
+ [-0.01096536  0.056609   -0.7116375 ]]
+p residues/l2 [1.35446045 1.         1.53517556]  side lengths (on line 2, 1, 3) relative to the longest: [1.         0.45516668 0.55030049]
+q residues/l2 [1.37544605 1.         1.68601958]  side lengths (on line 2, 1, 3) relative to the longest: [1.         0.47514617 0.53051585]
+eps=(0.01,0.01): |dalpha/dw_p|/eps_p=0.99 |dalpha/dw_q|/eps_q=0.97 | value at base: g 8.1e-03 Delta 9.8e-02 | dgp/dwq 1.1e-05 dgp/de 7.6e-03 dgq/dwp 8.3e-05 dgq/de 8.3e-03 | dD/dwp 3.6e-02 dD/dwq 1.5e-02 |dD/de-dDelta/de| 1.2e-02 | sv(dgp/dwp) [4.065 2.773 0.316] sv(dgq/dwq) [3.944 2.78  0.3  ]  sv_min(9x9) 0.300
+    point of T': max gap 4.6e-13, w_p [-0.00833 -0.0028  -0.00337] w_q [ 0.01024  0.00338 -0.00358] e-e_T [-0.05704619 -0.06411382 -0.08046923]
+    free separatrices, distance on the circle of radius 3 to the separatrices of p,q: ['2.7e-03', '4.9e-03', '1.7e-03', '3.0e-03', '5.0e-03', '1.5e-03']

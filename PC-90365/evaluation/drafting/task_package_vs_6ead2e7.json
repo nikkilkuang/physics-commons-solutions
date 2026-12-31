@@ -1,0 +1,60 @@
+{
+ "local_files": 97,
+ "6ead2e77bf24cb6387fe4d20d0eb94dc3b5576e3": {
+  "remote_blobs": 86,
+  "identical": 86,
+  "different": [],
+  "only_remote": [],
+  "only_local": [
+   "cache/test_Ato4l.npy",
+   "cache/test_background.npy",
+   "cache/test_hChToTauNu.npy",
+   "cache/test_hToTauTau.npy",
+   "cache/test_leptoquark.npy",
+   "cache/train_background.npy",
+   "data/Ato4l_lepFilter_13TeV_filtered.h5",
+   "data/background_for_training.h5",
+   "data/hChToTauNu_13TeV_PU20_filtered.h5",
+   "data/hToTauTau_13TeV_PU20_filtered.h5",
+   "data/leptoquark_LOWMASS_lepFilter_13TeV_filtered.h5"
+  ]
+ },
+ "1c39a759cb3cd87a045edd455a543259600f3a3c": {
+  "remote_blobs": 86,
+  "identical": 86,
+  "different": [],
+  "only_remote": [],
+  "only_local": [
+   "cache/test_Ato4l.npy",
+   "cache/test_background.npy",
+   "cache/test_hChToTauNu.npy",
+   "cache/test_hToTauTau.npy",
+   "cache/test_leptoquark.npy",
+   "cache/train_background.npy",
+   "data/Ato4l_lepFilter_13TeV_filtered.h5",
+   "data/background_for_training.h5",
+   "data/hChToTauNu_13TeV_PU20_filtered.h5",
+   "data/hToTauTau_13TeV_PU20_filtered.h5",
+   "data/leptoquark_LOWMASS_lepFilter_13TeV_filtered.h5"
+  ]
+ },
+ "7f6c1e7a1b47c26a4100c0e2240f044d57a01856": {
+  "remote_blobs": 86,
+  "identical": 86,
+  "different": [],
+  "only_remote": [],
+  "only_local": [
+   "cache/test_Ato4l.npy",
+   "cache/test_background.npy",
+   "cache/test_hChToTauNu.npy",
+   "cache/test_hToTauTau.npy",
+   "cache/test_leptoquark.npy",
+   "cache/train_background.npy",
+   "data/Ato4l_lepFilter_13TeV_filtered.h5",
+   "data/background_for_training.h5",
+   "data/hChToTauNu_13TeV_PU20_filtered.h5",
+   "data/hToTauTau_13TeV_PU20_filtered.h5",
+   "data/leptoquark_LOWMASS_lepFilter_13TeV_filtered.h5"
+  ]
+ }
+}

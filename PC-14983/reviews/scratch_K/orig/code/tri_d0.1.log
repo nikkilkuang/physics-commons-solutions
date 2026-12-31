@@ -1,0 +1,6 @@
+d = 0.1   l^p/l_2 = [3.28375182 1.         4.37220866]   l^q/l_2 = [3.39731038 1.         4.49224296]
+eps=0.040  max gap 9e-03->8e-13  M 3.2711  S1 1.3319  I 0.2290  I' 3.3851  S2 1.3227  M' 0.2229   ratio 1.8741   singular values of the 9x15 gap matrix: 1.1e+02 ... 1.4e-01
+eps=0.020  max gap 5e-03->2e-12  M 3.2774  S1 1.3317  I 0.2289  I' 3.3912  S2 1.3225  M' 0.2228   ratio 1.8737   singular values of the 9x15 gap matrix: 2.2e+02 ... 1.4e-01
+eps=0.010  max gap 3e-03->7e-13  M 3.2806  S1 1.3316  I 0.2288  I' 3.3942  S2 1.3224  M' 0.2227   ratio 1.8735   singular values of the 9x15 gap matrix: 4.3e+02 ... 1.4e-01
+limits (3.2), eps->0:           M 3.2838  S1 1.3315  I 0.2287  I' 3.3973  S2 1.3223  M' 0.2226   ratio 1.8732 ;  d->0: ratio 2.0643
+PASS

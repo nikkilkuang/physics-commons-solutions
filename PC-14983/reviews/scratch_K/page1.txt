@@ -1,0 +1,84 @@
+A numerical modulus of moderate topological 
+equivalence for an open set of 12-parameter local 
+families of planar vector fields
+(solution to PC-014983, 30 December 2026. Written by an AI agent and reviewed by other AI agents, 
+not yet by a human expert; see README.md and reviews/.)
+0. Result . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠1
+1. Preliminaries . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠3
+1.1 The principal part . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠3
+1.2 Normal form of the family; openness . . . . . . . . . . . . ⁠4
+1.3 Rescaling . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠5
+1.4 Localisation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠5
+1.5 Multiplicities and indices . . . . . . . . . . . . . . . . . . . . . . . . ⁠5
+2. The double eye . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠6
+2.1 Two points with zero 1-jet . . . . . . . . . . . . . . . . . . . . . . . ⁠7
+2.2 The contact functions . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠8
+2.3 Exclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠9
+2.4 The blown-up strip . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠10
+2.5 End of the proof of Proposition 1 . . . . . . . . . . . . . . ⁠11
+3. Splitting the two six-saddles into triangles . . . . . . . . . ⁠11
+3.1 Connections near a skeleton . . . . . . . . . . . . . . . . . . . . ⁠11
+3.2 The set 𝐓′ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠12
+3.3 Quadratic fields with a triangle of saddles . . . . . . ⁠13
+3.4 Rigidity of 𝐓′ near 𝐓 . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠15
+3.5 Existence and transversality . . . . . . . . . . . . . . . . . . . . ⁠16
+4. The hidden pair of polycycles near 𝐓′ . . . . . . . . . . . . . ⁠18
+4.1 Definition of Σ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠19
+4.2 Points of Σ near 𝛼′ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠20
+4.3 Sparkling connections near a point of Σ . . . . . . . . ⁠22
+5. Proof of part (iii) of the Theorem . . . . . . . . . . . . . . . . . . ⁠25
+6. Conditions, checks, relation to the literature . . . . . . . ⁠26
+6.1 All openness and genericity conditions, and how 
+each is verified . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠26
+6.2 What is used of the equivalence . . . . . . . . . . . . . . . . ⁠27
+6.3 An explicit family . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠27
+6.4 Computations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠28
+6.5 Relation to the literature . . . . . . . . . . . . . . . . . . . . . . . ⁠30
+6.6 Limitations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠30
+References . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠31
+0. Result
+Notation. “Smooth” means 𝐶∞. A local family is the germ at (0, 𝑂) of a smooth family 𝑉= (𝑣𝛼), 𝛼∈
+(𝑅𝑘, 0), of vector fields near a point 𝑂∈𝑅2, with 𝑣0(𝑂) = 0.
+Moderate equivalence is the relation of the problem statement, i.e. [GI, Def. “def-moderate-local”] with 
+𝑍1 = {𝑂}, 𝑍2 = {𝑂̃}. From it we shall use only the following:
+(E1) ℎ is a homeomorphism of the parameter germs, ℎ(0) = 0;
+(E2) there is an open neighbourhood 𝑈 of 𝑂, not depending on 𝛼, such that for every small 𝛼 the 
+map 𝐻𝛼 is a homeomorphism of 𝑈 onto 𝐻𝛼(𝑈), carrying oriented orbits of 𝑣𝛼|𝑈 to oriented orbits of 
+𝑣̃ℎ(𝛼)|𝐻𝛼(𝑈) (joint continuity at (0, 𝑂) presupposes that 𝐇 is defined near (0, 𝑂), so 𝑈 can be taken 
+independent of 𝛼);
+(E3) for every neighbourhood 𝒱 of (0, 𝑂) (of (0, 𝑂̃)) the set 𝐇(𝒱) (𝐇−1(𝒱)) contains a neighbourhood 
+of (0, 𝑂̃) (of (0, 𝑂)), where 𝐇(𝛼, 𝑥) = (ℎ(𝛼), 𝐻𝛼(𝑥)).
+(E3) is condition 4 of the cited definition. It also follows from the formulation in the problem statement, 
+where every 𝐻𝛼 is a homeomorphism between neighbourhoods of the two equilibria and 𝐇, 𝐇−1 are 
+continuous at (0, 𝑂), (0, 𝑂̃) (proof in 6.2). No other continuity of 𝐻𝛼 in 𝛼 is used; for 𝛼≠0 none is 
+available. The homeomorphisms 𝐻𝛼 may preserve or reverse the orientation of the plane.
+The class. Give 𝑥 the weight 1 and 𝑦 the weight 2; the monomial fields 𝑥𝑎 𝑦𝑏 𝜕𝑥 and 𝑥𝑎 𝑦𝑏 𝜕𝑦 have 
+degree 𝑎+ 2𝑏−1 and 𝑎+ 2𝑏−2. There are 15 monomial fields of degree ≤2 (six with 𝜕𝑥, nine with 𝜕𝑦). 
+For 𝑐1 < 𝑐2 < 𝑐3 and 𝑙= (𝑙1, 𝑙2, 𝑙3), 𝑙𝑖> 0, put 𝑓𝑖= 𝑦−𝑐𝑖𝑥2 and let 𝑣∗= 𝑣∗[𝑐, 𝑙] be the field of degree 3
+𝑃∗= ∑
+𝑖
+𝑙𝑖∏
+𝑗≠𝑖
+𝑓𝑗, 𝑄∗= 2𝑥 ∑
+𝑖
+𝑐𝑖𝑙𝑖∏
+𝑗≠𝑖
+𝑓𝑗.
+(0.1)
+It has the first integral ∏|𝑓𝑖|𝑙𝑖, and the parabolas 𝑓𝑖= 0 are invariant. Let
+Λ = {𝑙∈𝑅3
+>0 : 𝑙2
+3 > 𝑙1𝑙2, 𝑙2
+1 > 𝑙2𝑙3} (open, nonempty, e.g. (3, 1, 4) ∈Λ).
+For 𝑙∈Λ we have 𝑙2 < 𝑙1 and 𝑙2 < 𝑙3, because 𝑙4
+1 > 𝑙2
+2𝑙2
+3 > 𝑙3
+2𝑙1 and 𝑙4
+3 > 𝑙2
+1𝑙2
+2 > 𝑙3
+2𝑙3.
+𝔉 denotes the set of local 12-parameter families such that
+(A) in suitable linear coordinates centred at 𝑂, 𝑣0 = 𝑣∗[𝑐, 𝑙] + (terms of degree ≥4) with 𝑐1 < 𝑐2 < 𝑐3, 
+𝑙∈Λ;

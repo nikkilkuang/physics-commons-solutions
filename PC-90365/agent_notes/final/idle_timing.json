@@ -1,0 +1,21 @@
+{
+ "threads": 4,
+ "train_wall_s": 6222,
+ "total_wall_s": 6229,
+ "peak_rss_gb": 11.42,
+ "machine": "Linux-6.8.0-1060-aws-x86_64-with-glibc2.41",
+ "python": "3.12.16",
+ "cpu_s": 23683,
+ "cpu_s_over_4_threads": 5921,
+ "host_load_average_1min": {
+  "min": 34.81,
+  "mean": 148.5,
+  "max": 504.72
+ },
+ "host_cpus": 96,
+ "identical_to_seed1": {
+  "open": true,
+  "budget10k": true
+ },
+ "note": "4 threads, not pinned; until 07:40 UTC one other 4-thread job of mine at a time ran beside it (AVX2 retraining, its evaluation, one evaluation script), afterwards nothing else; the host was shared with other users and busy most of the time"
+}

@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-14983",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-30T22:01:28Z",
+  "ended": "2026-12-30T22:52:07Z",
+  "events": 222,
+  "events_with_time": 222,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of one subagent of the run, the referee R13 (agent id a10e7541d208f106c), from its brief (written by the main agent) to its last event; the main session is ../../session.jsonl.gz.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (51 outputs, 476,719 characters), outputs that are mostly numbers (tables) to 400 characters (6 outputs, 5,740 characters), and string fields of tool inputs (commands, code) to 2000 characters (15 inputs, 43,004 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (826 replacements in 344 records of the session file), before the other steps.",
+    "Dropped before conversion: 150 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 0 status records of type system (stop-hook summaries and similar) are not converted by pc_trace.py; the stop-hook messages themselves are kept as user messages.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 56 reasoning blocks of the session file, 56 are stored without text and do not appear; the other 0 are included."
+  ],
+  "removed": {
+    "home directory": 2
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "a8e0cca79a723e37c972e9af396b857b269e1f7bada468e9b3a5de5209c10369",
+      "records": 278
+    }
+  ]
+}

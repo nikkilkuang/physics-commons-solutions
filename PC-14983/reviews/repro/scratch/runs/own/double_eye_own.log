@@ -1,0 +1,4 @@
+R1 has degree 4, R2 degree 5: yes
+d=0.02  max |1-jet|=2.9e-14  gaps at X=0.3: -5.4e-15 -8.3e-15 7.3e-14  residues p 3.060 4.079  q 3.086 4.109  limit ratio 2.0162  max|e|/d=1.051
+d=0.05  max |1-jet|=1.7e-14  gaps at X=0.3: 2.8e-15 2.1e-15 1.1e-13  residues p 3.147 4.194  q 3.210 4.264  limit ratio 1.9541  max|e|/d=0.990
+d=0.10  max |1-jet|=2.7e-14  gaps at X=0.3: -2.7e-14 -6.5e-15 -2.0e-13  residues p 3.284 4.372  q 3.397 4.492  limit ratio 1.8732  max|e|/d=0.889

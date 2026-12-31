@@ -1,0 +1,48 @@
+d = 0.02   l^p/l_2 = [3.05960039 1.         4.07896776]   l^q/l_2 = [-5.75630453  1.         -3.01039476]
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "reviews/repro/scratch/stale/check_triangles.py", line 55, in half
+    return solve_ivp(f,(0,1),y+m*h+q*h*h,rtol=1e-11,atol=1e-14,method='DOP853').y[:,-1]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/integrate/_ivp/ivp.py", line 621, in solve_ivp
+    solver = method(fun, t0, y0, tf, vectorized=vectorized, **options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/integrate/_ivp/rk.py", line 505, in __init__
+    super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+  File "/usr/local/lib/python3.12/site-packages/scipy/integrate/_ivp/rk.py", line 89, in __init__
+    super().__init__(fun, t0, y0, t_bound, vectorized,
+  File "/usr/local/lib/python3.12/site-packages/scipy/integrate/_ivp/base.py", line 135, in __init__
+    self._fun, self.y = check_arguments(fun, y0, support_complex)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/integrate/_ivp/base.py", line 20, in check_arguments
+    raise ValueError("All components of the initial state `y0` must be finite.")
+ValueError: All components of the initial state `y0` must be finite.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "reviews/repro/scratch/stale/check_triangles.py", line 70, in <module>
+    hh=1e-6*eps; B=np.vstack([beta]+[beta+hh*e for e in np.eye(15)]+[beta-hh*e for e in np.eye(15)]); g_=gaps(pool,B,d,V); F=g_[:,0]; J=(g_[:,1:16]-g_[:,16:])/(2*hh)
+                                                                                                         ^^^^^^^^^^^^^^^^
+  File "reviews/repro/scratch/stale/check_triangles.py", line 57, in gaps
+    r=pool.map(half,[(B,d,V,e,s) for e in range(9) for s in (0,1)],chunksize=1); return np.array([r[2*e]-r[2*e+1] for e in range(9)])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/multiprocessing/pool.py", line 774, in get
+    raise self._value
+ValueError: All components of the initial state `y0` must be finite.
+
+real	1m43.694s
+user	1m43.797s
+sys	0m0.432s
+exit 1

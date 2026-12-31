@@ -1,0 +1,33 @@
+{
+ "cmd": [
+  "bash",
+  "-c",
+  "python -I /task/check.py /sub/budget10k/seed3 --track budget10k > /out/L0_b10k_seed3.txt 2> /out/L0_b10k_seed3.err"
+ ],
+ "rc": 0,
+ "wall_s": 133.1,
+ "cpu_user_s": 453.6,
+ "cpu_sys_s": 33.9,
+ "cpu_total_s": 487.5,
+ "cpu_over_4_cores_s": 121.9,
+ "mean_cores_used": 3.66,
+ "cgroup_cpu_usage_s": 487.5,
+ "cgroup_nr_throttled": 267,
+ "cgroup_throttled_s": 0.2,
+ "peak_rss_children_gb": 7.04,
+ "cgroup_memory_peak_gb": 7.844,
+ "cpu_affinity": 96,
+ "cpu_max": "400000 100000",
+ "host_load_1min_start_end": [
+  148.71,
+  115.75
+ ],
+ "host_load_1min_per_minute": {
+  "n": 2,
+  "min": 141.9,
+  "mean": 150.3,
+  "max": 158.67
+ },
+ "start_utc": "2026-12-31T12:11:34Z",
+ "end_utc": "2026-12-31T12:13:47Z"
+}

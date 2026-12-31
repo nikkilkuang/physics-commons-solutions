@@ -1,0 +1,36 @@
+== batch alg1
+check_algebra.py             (1.1) sign of F                                                exit 1 (1.0 s)  CAUGHT  line 24, in <module> AssertionError
+check_algebra.py             (2.5) sign in E_i                                              exit 1 (1.5 s)  CAUGHT  line 88, in <module> AssertionError
+check_algebra.py             (2.7) sign of dH in S_q                                        exit 1 (1.6 s)  CAUGHT  line 99, in <module> AssertionError
+check_algebra.py             (2.10) S_e: -F/2 -> +F/2                                       exit 1 (1.7 s)  CAUGHT  line 111, in <module> AssertionError
+check_algebra.py             (2.11) X-1/2 -> X+1/2                                          exit 1 (2.2 s)  CAUGHT  line 113, in <module> AssertionError
+== batch alg2
+check_algebra.py             Lemma 6 sign                                                   exit 1 (2.4 s)  CAUGHT  line 145, in <module> AssertionError
+check_algebra.py             Lemma 8 l_iK_i+l_jK_j -> -                                     exit 1 (2.8 s)  CAUGHT  line 163, in <module> AssertionError
+check_algebra.py             Lemma 10 minor: l1+l3 -> l1+l2                                 exit 1 (5.5 s)  CAUGHT  line 220, in lemma10_general AssertionError
+check_algebra.py             (3.2) line of incoming at S1: 3->2                             exit 1 (5.3 s)  CAUGHT  line 232, in <module> AssertionError
+check_algebra.py             (4.4) l3/l2 -> l3/l1                                           exit 1 (5.6 s)  CAUGHT  line 243, in <module> AssertionError
+== batch gap
+check_algebra.py             GAP? Lemma 1 discriminant p1^2-4Lp2 -> p1^2+4Lp2               exit 0 (5.6 s)  *** NOT CAUGHT ***   ALL CHECKS PASSED
+check_algebra.py             GAP? N_1..N_12: other complementary monomials possible (det value not asserted) exit 0 (5.8 s)  *** NOT CAUGHT ***   ALL CHECKS PASSED
+== batch other
+check_example.py             (6.3) y-shift -18/19 -> +18/19                                 exit 1 (0.7 s)  CAUGHT  line 17, in <module> AssertionError
+check_example.py             (6.3) coefficient 26xy^2 -> 24xy^2                             exit 1 (0.5 s)  CAUGHT  line 12, in <module> AssertionError
+check_example.py             residue 3 -> 2 in the claim                                    exit 1 (0.6 s)  CAUGHT  line 12, in <module> AssertionError
+check_three_parabolas.py     exchange names S1 and I                                        exit 1 (1.0 s)  CAUGHT  line 35, in test AssertionError: ('X', {('M', 'S1'), ('S1', 'S2'), ("M'", 'S2'), ('S1', 'I'), ("I'", "M'"), ('I', 'M'), ("I'", 
+check_three_parabolas.py     exponent l_in/l_out inverted                                   exit 1 (0.6 s)  CAUGHT  line 26, in test AssertionError
+check_T_combos.py            sign rule at p                                                 exit 1 (0.0 s)  CAUGHT  line 37, in <module> AssertionError
+check_T_combos.py            sign rule at q                                                 exit 1 (0.0 s)  CAUGHT  line 37, in <module> AssertionError
+check_T_combos.py            cyclic order at q reversed                                     exit 0 (0.0 s)  *** NOT CAUGHT ***   checked 108 cases; surviving 0
+check_melnikov.py            Lemma 6 sign of k_i                                            exit 1 (3.7 s)  CAUGHT  line 18, in <module> AssertionError
+check_melnikov.py            Lemma 6 exponent L/l_i -> L/l_i -1 in B                        exit 1 (3.5 s)  CAUGHT  line 18, in <module> AssertionError
+check_dulac.py               (4.1) proof: sign of B'                                        exit 1 (1.4 s)  CAUGHT  line 9, in <module> AssertionError
+check_dulac.py               (4.1) proof: 1/(lam(lam+g)) -> 1/(lam+g)                       exit 1 (1.6 s)  CAUGHT  line 9, in <module> AssertionError
+== batch graph
+check_graph.py               cyclic order at S1: exchange two entries                       exit 1 (1.2 s)  CAUGHT  line 48, in geometry AssertionError: ('X', 'S1', [('from I', 3, 1), ("to I'", 1, 1), ('free in', 3, -1), ('to M', 1, -1)])
+check_graph.py               corner at I named f1 -> f23                                    exit 1 (1.2 s)  CAUGHT  line 86, in geometry AssertionError: ('I', 'to S1', 'from M', 'f1')
+check_graph.py               line of S2->I': 1 -> 3                                         exit 1 (1.2 s)  CAUGHT  line 51, in geometry AssertionError
+check_graph.py               walk (4.2): M and S2 exchanged                                 exit 1 (7.1 s)  CAUGHT  line 120, in <module> AssertionError
+check_graph.py               Prop 6 (1): a wrong corner (S1: from I, to M)                  exit 1 (6.4 s)  CAUGHT  line 135, in <module> AssertionError
+check_graph.py               time reversal S1<->S2 replaced by identity on S                exit 1 (6.6 s)  CAUGHT  line 143, in <module> AssertionError
+finished-all-batches

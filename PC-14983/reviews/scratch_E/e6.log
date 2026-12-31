@@ -1,0 +1,51 @@
+hp_a.json l = [3.0, 1.0, 4.0] eta = 40.0
+  exponents: M 3.0000  S1 1.3292  I 0.2511  I' 3.0075  S2 1.3383  M' 0.2494
+  E  route S2>I' I'>I I>S1, closes up to 10^-34.7
+  E1 route S1>M, closes up to 10^-47.1
+  E2 route M>I I>S2, closes up to 10^-40.3
+  E3 route S1>I' I'>M', closes up to 10^-46.1
+  E4 route M'>S2, closes up to 10^-46.5
+  E  on S2>I' distance from the separatrix of the hidden saddle e^-13.3333, prescribed e^-13.3333, difference 10^-46.4
+  E  on I'>I  distance from the separatrix of the hidden saddle e^-40.0000, prescribed e^-40.0000, difference 10^-47.2
+  E2 on M>I   distance from the separatrix of the hidden saddle e^-20.0000, prescribed e^-20.0000, difference 10^-46.7
+  E3 on S1>I' distance from the separatrix of the hidden saddle e^-6.6667, prescribed e^-6.6667, difference 10^-46.8
+  w    (I, towards S1)       I>S1:E-e^-9.8 S1>M:E1-e^-14.8 M>I:E2+e^-46.1 I>S2:E2+e^-31.4 S2>I':E-e^-41.2 I'>I:E-e^-67.8
+  w_2  (I, towards S2)       I>S2:E2+e^-3.9 S2>I':E-e^-4.4 I'>I:E-e^-14.2 I>S2:E2+e^-3.2 S2>I':E-e^-3.5 I'>I:E-e^-11.6
+  w'   (I', backwards to S2) S2>I':E+e^-13.3 M'>S2:E4+e^-10.9 I'>M':E3-e^-46.1 S1>I':E3-e^-30.9 I>S1:E+e^-22.4 I'>I:E+e^-51.2
+  w'_2 (I', backwards to S1) S1>I':E3-e^-6.7 I>S1:E+e^-4.2 I'>I:E+e^-17.6 S1>I':E3-e^-6.0 I>S1:E+e^-3.6 I'>I:E+e^-15.5
+  (40 s)
+real	0m40.471s
+hp_b.json l = [4.0, 1.0, 3.0] eta = 40.0
+  exponents: M 4.0029  S1 0.7487  I 0.3333  I' 3.9959  S2 0.7512  M' 0.3332
+  E  route S2>I' I'>I I>S1, closes up to 10^-34.2
+  E1 route S1>M, closes up to 10^-45.9
+  E2 route M>I I>S2, closes up to 10^-41.0
+  E3 route S1>I' I'>M', closes up to 10^-44.5
+  E4 route M'>S2, closes up to 10^-44.9
+  E  on S2>I' distance from the separatrix of the hidden saddle e^-10.0000, prescribed e^-10.0000, difference 10^-45.1
+  E  on I'>I  distance from the separatrix of the hidden saddle e^-40.0000, prescribed e^-40.0000, difference 10^-45.4
+  E2 on M>I   distance from the separatrix of the hidden saddle e^-20.0000, prescribed e^-20.0000, difference 10^-46.7
+  E3 on S1>I' distance from the separatrix of the hidden saddle e^-5.0000, prescribed e^-5.0000, difference 10^-45.2
+  w    (I, towards S1)       I>S1:E-e^-13.1 S1>M:E1-e^-10.8 M>I:E2+e^-45.3 I>S2:E2+e^-32.1 S2>I':E-e^-23.3 I'>I:E-e^-52.8
+  w_2  (I, towards S2)       I>S2:E2+e^-5.7 S2>I':E-e^-3.4 I'>I:E-e^-14.7 I>S2:E2+e^-5.0 S2>I':E-e^-2.9 I'>I:E-e^-12.6
+  w'   (I', backwards to S2) S2>I':E+e^-10.0 M'>S2:E4+e^-15.1 I'>M':E3-e^-47.0 S1>I':E3-e^-28.9 I>S1:E+e^-37.8 I'>I:E+e^-63.7
+  w'_2 (I', backwards to S1) S1>I':E3-e^-5.0 I>S1:E+e^-5.9 I'>I:E+e^-18.5 S1>I':E3-e^-4.3 I>S1:E+e^-5.0 I'>I:E+e^-15.8
+  (42 s)
+real	0m42.401s
+hp_c.json l = [1.5, 1.0, 1.7] eta = 80.0
+  exponents: M 1.5000  S1 1.1333  I 0.5882  I' 1.5000  S2 1.1333  M' 0.5882
+  E  route S2>I' I'>I I>S1, closes up to 10^-35.4
+  E1 route S1>M, closes up to 10^-50.1
+  E2 route M>I I>S2, closes up to 10^-42.7
+  E3 route S1>I' I'>M', closes up to 10^-49.4
+  E4 route M'>S2, closes up to 10^-50.1
+  E  on S2>I' distance from the separatrix of the hidden saddle e^-53.3333, prescribed e^-53.3333, difference 10^-49.5
+  E  on I'>I  distance from the separatrix of the hidden saddle e^-80.0000, prescribed e^-80.0000, difference 10^-49.6
+  E2 on M>I   distance from the separatrix of the hidden saddle e^-40.0000, prescribed e^-40.0000, difference 10^-50.1
+  E3 on S1>I' distance from the separatrix of the hidden saddle e^-26.6667, prescribed e^-26.6667, difference 10^-49.7
+  w    (I, towards S1)       I>S1:E-e^-46.8 S1>M:E1-e^-54.8 M>I:E2+e^-82.7 I>S2:E2+e^-65.8 S2>I':E-e^-73.6 I'>I:E-e^-100.2
+  w_2  (I, towards S2)       I>S2:E2+e^-22.6 S2>I':E-e^-24.6 I'>I:E-e^-37.3 I>S2:E2+e^-21.9 S2>I':E-e^-23.8 I'>I:E-e^-36.1
+  w'   (I', backwards to S2) S2>I':E+e^-53.3 M'>S2:E4+e^-48.4 I'>M':E3-e^-82.9 S1>I':E3-e^-68.7 I>S1:E+e^-59.7 I'>I:E+e^-92.3
+  w'_2 (I', backwards to S1) S1>I':E3-e^-26.7 I>S1:E+e^-22.5 I'>I:E+e^-38.7 S1>I':E3-e^-26.0 I>S1:E+e^-21.9 I'>I:E+e^-37.7
+  (51 s)
+real	0m50.727s

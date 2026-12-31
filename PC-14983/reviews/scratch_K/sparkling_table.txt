@@ -1,0 +1,20 @@
+three parabolas: l=[1.5, 1.0, 1.7], eta=30.0, 620 bits: ln lambda(gamma)=0.6558, |ln lambda(gamma')|=0.2803, phi=2.3395
+  -ln eps_n  : [26.51, 44.07, 77.91, 143.11, 268.73]
+    increments of ln(-ln eps): [0.5083, 0.5697, 0.608, 0.6301]  limit 0.6558
+    ratios of successive differences: [1.92674, 1.92672, 1.92672]  limit 1.92672
+  -ln eps'_n : [22.89, 29.47, 38.18, 49.7, 64.96, 85.15, 111.88, 147.25, 194.07, 256.04]
+    increments of ln(-ln eps): [0.2526, 0.2589, 0.2639, 0.2677, 0.2707, 0.273, 0.2747, 0.2761, 0.2771]  limit 0.2803
+    ratios of successive differences: [1.32358, 1.32378, 1.32358, 1.32356, 1.32356, 1.32356, 1.32356, 1.32356]  limit 1.32356
+  number of values with -ln eps <= 256.0: nu=4, nu'=10
+local_0.05_0.1_1.5_1_1.7: l=[1.5, 1.0, 1.7], eta=60.0, 800 bits: ln lambda(gamma)=0.6984, |ln lambda(gamma')|=0.3516, phi=1.9863
+  -ln eps_n  : [49.1, 83.38, 152.3, 290.87]
+    increments of ln(-ln eps): [0.5295, 0.6024, 0.647]  limit 0.6984
+    ratios of successive differences: [2.01061, 2.01061]  limit 2.01061
+  -ln eps'_n : [48.79, 61.49, 79.54, 105.2, 141.66, 193.5, 267.18, 371.9]
+    increments of ln(-ln eps): [0.2313, 0.2574, 0.2796, 0.2976, 0.3118, 0.3226, 0.3307]  limit 0.3516
+    ratios of successive differences: [1.42139, 1.42139, 1.42139, 1.42139, 1.42139, 1.42139]  limit 1.42139
+  number of values with -ln eps <= 290.9: nu=4, nu'=7
+
+real	0m0.066s
+user	0m0.047s
+sys	0m0.015s

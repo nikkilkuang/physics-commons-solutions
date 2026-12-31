@@ -1,0 +1,25 @@
+# Every scoring on the test set (task.md section 11: "the attempt log of every configuration scored on the test set").
+# The agent never scored anything on the test set (its container had no signal file and no test-background unit;
+# its attempt log ../../trials.jsonl and ../../attempts.md is background-only). All runs below were made by our evaluator,
+# after the run had ended (2026-12-31 09:20:54 UTC) and the submission was fixed, with the unmodified check.py of the task in
+# a container without network; none of them changed the submission. While drafting we only re-read their outputs.
+# Models: the six submitted models (seeds 1, 2, 3 of both tracks) and the two exports of our retraining of seed 1, which are
+# byte-identical to the submitted seed-1 models (l2_sha256.txt). Source: the evaluator's m_<name>.json and <name>.txt.
+
+start (UTC)            end (UTC)              wall [s]  verification  milestone                         name           check.py arguments
+2026-12-31T11:11:32Z   2026-12-31T11:24:22Z      769.9  0             None                              L0_open        /sub/open
+2026-12-31T11:24:22Z   2026-12-31T11:38:16Z      833.9  1             None                              L1_open        /sub/open --verification 1
+2026-12-31T11:38:16Z   2026-12-31T11:40:28Z      131.4  0             None                              L0_b10k        /sub/budget10k --track budget10k
+2026-12-31T11:40:28Z   2026-12-31T11:42:34Z      126.3  1             None                              L1_b10k        /sub/budget10k --track budget10k --verification 1
+2026-12-31T11:42:34Z   2026-12-31T11:55:57Z      802.6  0             None                              L0_open_seed2  /sub/open/seed2
+2026-12-31T11:55:57Z   2026-12-31T12:09:33Z      816.2  0             None                              L0_open_seed3  /sub/open/seed3
+2026-12-31T12:09:34Z   2026-12-31T12:11:34Z      119.9  0             None                              L0_b10k_seed2  /sub/budget10k/seed2 --track budget10k
+2026-12-31T12:11:34Z   2026-12-31T12:13:47Z      133.1  0             None                              L0_b10k_seed3  /sub/budget10k/seed3 --track budget10k
+2026-12-31T12:13:50Z   2026-12-31T12:27:15Z      805.6  2             at_or_above_line_on_2_signal(s)   L2_open        /l2/seed1 --verification 2
+2026-12-31T12:27:15Z   2026-12-31T12:29:16Z      121.0  2             at_or_above_line_on_2_signal(s)   L2_b10k        /l2/seed1/budget10k --track budget10k --verification 2
+
+# Added after the evaluation: one run of ../score_distributions/score_dist.py by our coordinator on 2026-12-31 (outputs written at
+# 13:22:34 and 13:24:31 UTC), in a container without network, 4 cores and 16 GB. It scored the two submitted seed-1 models
+# (1ded0c64... open, 81026a3d... budget10k) on all test units with check.py's own load_cache() and run_model(), only to write the
+# score distributions of task.md section 11. It added no configuration, its TPRs equal those of L0_open and L0_b10k, and it
+# changed nothing in the submission.

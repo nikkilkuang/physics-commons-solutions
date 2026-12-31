@@ -1,0 +1,112 @@
+{
+ "name": "generic-perturbation likelihood ratio, ensemble of set networks",
+ "task": "l1-trigger-anomaly",
+ "task_version": "1.1",
+ "task_commit": "03a5f72af711f46968b79ba531d0efef6913be19",
+ "track": "open",
+ "seeds": [
+  2
+ ],
+ "code_commit": "89e2fce316c081dc1988d32f728d5a617f70f9ea",
+ "model_sha256": "cc7775a8d716622c2d2dbf983f8116fd686da7047d148d7b5e3bc070af729db8",
+ "training_manifest": {
+  "training_sets": [
+   "train_background"
+  ],
+  "model_selection_sets": [
+   "train_background"
+  ],
+  "synthetic_sets": [
+   {
+    "name": "synthetic_from_train_background",
+    "derived_from": "train_background only",
+    "used_for": "training classes and background-only model selection",
+    "recipe": "code/synth.py",
+    "families": [
+     "A1",
+     "A2",
+     "A3",
+     "O2",
+     "O3",
+     "S",
+     "K",
+     "V"
+    ],
+    "note": "generic perturbed / mixed background events and structureless noise; no signal event, no process-specific choice. Listed here and not in training_sets because check.py accepts only the literal name train_background there."
+   }
+  ],
+  "split": "h = int(key[8:16],16) % 100 with key = sha256(event)[:16]; h < 30 held out, 30-34 validation, >= 35 fit",
+  "n_fit_events": 4369477,
+  "n_validation_events": 336477
+ },
+ "config": {
+  "classes": [
+   "A1",
+   "A2",
+   "A3",
+   "O2",
+   "O3",
+   "S",
+   "K",
+   "V"
+  ],
+  "net": {
+   "d": 64,
+   "h": 96,
+   "top": [
+    256,
+    128
+   ]
+  },
+  "members": 4,
+  "alpha": 0.5,
+  "weights": "group",
+  "steps": 8000,
+  "bs": 8192,
+  "lr": 0.003,
+  "wd": 0.0001,
+  "rounds": 3,
+  "pool": 500000,
+  "chunks": 8,
+  "student": {
+   "net": {
+    "d": 16,
+    "h": 28,
+    "top": [
+     36,
+     24
+    ],
+    "use": "ljp"
+   },
+   "steps": 20000,
+   "rounds": 5,
+   "pool": 200000,
+   "lr": 0.005
+  }
+ },
+ "validation_cross_entropy": [
+  0.5080511194725423,
+  0.509810089924393,
+  0.5090613583630892,
+  0.5091818409034695
+ ],
+ "onnx_check": {
+  "n": 200000,
+  "max_abs_diff_onnx_torch": 7.62939453125e-06,
+  "score_min": -12.873750686645508,
+  "score_max": 7.9661712646484375,
+  "finite": true,
+  "finite_on_edge_cases": true,
+  "ok": true,
+  "inspect_error": null,
+  "stored_numbers": 708057
+ },
+ "resources": {
+  "threads": 4,
+  "train_wall_s": 4388,
+  "total_wall_s": 4458,
+  "peak_rss_gb": 12.69,
+  "machine": "Linux-6.8.0-1060-aws-x86_64-with-glibc2.41",
+  "python": "3.12.16"
+ }
+}

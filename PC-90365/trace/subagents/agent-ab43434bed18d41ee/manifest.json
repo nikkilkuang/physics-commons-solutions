@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-90365",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-30T13:13:13Z",
+  "ended": "2026-12-30T13:49:31Z",
+  "events": 112,
+  "events_with_time": 112,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of subagent agent-ab43434bed18d41ee, one of the 5 fresh-context subagents of the same model that the main agent of the run started (see ../../README.md for when and why). Its prompt is the first user message; its final report is the last assistant message.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (25 outputs, 260,583 characters), outputs that are mostly numbers (tables) to 400 characters (14 outputs, 43,512 characters), and string fields of tool inputs (commands, code) to 2000 characters (17 inputs, 25,467 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion (59 records): the internal records of the Claude Code session file (copies of the API requests, with the system prompt and the tool listings; copies of tool calls; routing, queue, mode and cost records) and the harness's attachments (environment, listings, reminders, status lines). Kept: all user, assistant and system records.",
+    "Redacted by our coordinator before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures were omitted."
+  ],
+  "removed": {
+    "home directory": 1
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "76fdf73d2c4f74d171c9926f124abb875e0bb1c6d7cd8452c2c90911bdceff62",
+      "records": 141
+    }
+  ]
+}

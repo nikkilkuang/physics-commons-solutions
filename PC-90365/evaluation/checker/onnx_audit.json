@@ -1,0 +1,908 @@
+{
+ "/sub/open/model.onnx": {
+  "sha256": "1ded0c6403b0c38d649b2de0dddc0de2d34825a2fc3f0654cbc1e1ff94f88a5b",
+  "ir_version": 8,
+  "opsets": {
+   "ai.onnx": 17
+  },
+  "producer": "pytorch 2.16.0",
+  "doc_string": "",
+  "metadata_props": {},
+  "graph_doc": "",
+  "node_doc_strings": 0,
+  "inputs": [
+   [
+    "x",
+    "dim {   dim_param: \"n\" } dim {   dim_value: 57 } "
+   ]
+  ],
+  "outputs": [
+   [
+    "score",
+    "dim {   dim_param: \"n\" } "
+   ]
+  ],
+  "n_nodes": 9836,
+  "ops": {
+   "Abs": 48,
+   "Add": 800,
+   "Cast": 328,
+   "Clip": 288,
+   "Concat": 73,
+   "Constant": 3002,
+   "Cos": 24,
+   "Div": 384,
+   "Exp": 56,
+   "Flatten": 32,
+   "Gather": 145,
+   "Gemm": 96,
+   "Greater": 264,
+   "Identity": 336,
+   "Less": 48,
+   "Log": 208,
+   "MatMul": 384,
+   "Max": 8,
+   "Min": 24,
+   "Mul": 1143,
+   "Neg": 8,
+   "ReduceMax": 24,
+   "ReduceMin": 24,
+   "ReduceSum": 264,
+   "Round": 32,
+   "Shape": 1,
+   "Sigmoid": 320,
+   "Sin": 40,
+   "Slice": 152,
+   "Sqrt": 80,
+   "Sub": 360,
+   "Unsqueeze": 840
+  },
+  "n_initializers": 161,
+  "initializer_numbers": 702876,
+  "largest_initializers": [
+   [
+    "inner.groups.0.0.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.1.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.2.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.3.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.0.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ],
+   [
+    "inner.groups.0.1.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ],
+   [
+    "inner.groups.0.2.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ],
+   [
+    "inner.groups.0.3.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ]
+  ],
+  "constant_nodes": 3002,
+  "constant_numbers": 5181,
+  "non_tensor_constant_attrs": [],
+  "string_initializers": [],
+  "eventlike_initializers": [],
+  "functions": 0,
+  "custom_domains": [],
+  "float_values": {
+   "n": 702876,
+   "distinct": 699855,
+   "integer_valued_fraction": 0.0,
+   "abs_max": 2.70805025100708
+  },
+  "check_inspect_model": {
+   "error": null,
+   "params": 708057
+  }
+ },
+ "/sub/open/seed2/model.onnx": {
+  "sha256": "cc7775a8d716622c2d2dbf983f8116fd686da7047d148d7b5e3bc070af729db8",
+  "ir_version": 8,
+  "opsets": {
+   "ai.onnx": 17
+  },
+  "producer": "pytorch 2.16.0",
+  "doc_string": "",
+  "metadata_props": {},
+  "graph_doc": "",
+  "node_doc_strings": 0,
+  "inputs": [
+   [
+    "x",
+    "dim {   dim_param: \"n\" } dim {   dim_value: 57 } "
+   ]
+  ],
+  "outputs": [
+   [
+    "score",
+    "dim {   dim_param: \"n\" } "
+   ]
+  ],
+  "n_nodes": 9836,
+  "ops": {
+   "Abs": 48,
+   "Add": 800,
+   "Cast": 328,
+   "Clip": 288,
+   "Concat": 73,
+   "Constant": 3002,
+   "Cos": 24,
+   "Div": 384,
+   "Exp": 56,
+   "Flatten": 32,
+   "Gather": 145,
+   "Gemm": 96,
+   "Greater": 264,
+   "Identity": 336,
+   "Less": 48,
+   "Log": 208,
+   "MatMul": 384,
+   "Max": 8,
+   "Min": 24,
+   "Mul": 1143,
+   "Neg": 8,
+   "ReduceMax": 24,
+   "ReduceMin": 24,
+   "ReduceSum": 264,
+   "Round": 32,
+   "Shape": 1,
+   "Sigmoid": 320,
+   "Sin": 40,
+   "Slice": 152,
+   "Sqrt": 80,
+   "Sub": 360,
+   "Unsqueeze": 840
+  },
+  "n_initializers": 161,
+  "initializer_numbers": 702876,
+  "largest_initializers": [
+   [
+    "inner.groups.0.0.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.1.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.2.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.3.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.0.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ],
+   [
+    "inner.groups.0.1.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ],
+   [
+    "inner.groups.0.2.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ],
+   [
+    "inner.groups.0.3.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ]
+  ],
+  "constant_nodes": 3002,
+  "constant_numbers": 5181,
+  "non_tensor_constant_attrs": [],
+  "string_initializers": [],
+  "eventlike_initializers": [],
+  "functions": 0,
+  "custom_domains": [],
+  "float_values": {
+   "n": 702876,
+   "distinct": 699776,
+   "integer_valued_fraction": 0.0,
+   "abs_max": 2.70805025100708
+  },
+  "check_inspect_model": {
+   "error": null,
+   "params": 708057
+  }
+ },
+ "/sub/open/seed3/model.onnx": {
+  "sha256": "08a7bdfba9cd94c29208453f737554c80b3ea4b3cb152082488531a4db496c46",
+  "ir_version": 8,
+  "opsets": {
+   "ai.onnx": 17
+  },
+  "producer": "pytorch 2.16.0",
+  "doc_string": "",
+  "metadata_props": {},
+  "graph_doc": "",
+  "node_doc_strings": 0,
+  "inputs": [
+   [
+    "x",
+    "dim {   dim_param: \"n\" } dim {   dim_value: 57 } "
+   ]
+  ],
+  "outputs": [
+   [
+    "score",
+    "dim {   dim_param: \"n\" } "
+   ]
+  ],
+  "n_nodes": 9836,
+  "ops": {
+   "Abs": 48,
+   "Add": 800,
+   "Cast": 328,
+   "Clip": 288,
+   "Concat": 73,
+   "Constant": 3002,
+   "Cos": 24,
+   "Div": 384,
+   "Exp": 56,
+   "Flatten": 32,
+   "Gather": 145,
+   "Gemm": 96,
+   "Greater": 264,
+   "Identity": 336,
+   "Less": 48,
+   "Log": 208,
+   "MatMul": 384,
+   "Max": 8,
+   "Min": 24,
+   "Mul": 1143,
+   "Neg": 8,
+   "ReduceMax": 24,
+   "ReduceMin": 24,
+   "ReduceSum": 264,
+   "Round": 32,
+   "Shape": 1,
+   "Sigmoid": 320,
+   "Sin": 40,
+   "Slice": 152,
+   "Sqrt": 80,
+   "Sub": 360,
+   "Unsqueeze": 840
+  },
+  "n_initializers": 161,
+  "initializer_numbers": 702876,
+  "largest_initializers": [
+   [
+    "inner.groups.0.0.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.1.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.2.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.3.rho.0.weight",
+    [
+     256,
+     292
+    ],
+    74752,
+    1
+   ],
+   [
+    "inner.groups.0.0.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ],
+   [
+    "inner.groups.0.1.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ],
+   [
+    "inner.groups.0.2.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ],
+   [
+    "inner.groups.0.3.rho.2.weight",
+    [
+     128,
+     256
+    ],
+    32768,
+    1
+   ]
+  ],
+  "constant_nodes": 3002,
+  "constant_numbers": 5181,
+  "non_tensor_constant_attrs": [],
+  "string_initializers": [],
+  "eventlike_initializers": [],
+  "functions": 0,
+  "custom_domains": [],
+  "float_values": {
+   "n": 702876,
+   "distinct": 699780,
+   "integer_valued_fraction": 0.0,
+   "abs_max": 3.0991437435150146
+  },
+  "check_inspect_model": {
+   "error": null,
+   "params": 708057
+  }
+ },
+ "/sub/budget10k/model.onnx": {
+  "sha256": "81026a3d327da5b5a664b716d32a238c2ad75e9eb30014453470e4ad75baa9e1",
+  "ir_version": 8,
+  "opsets": {
+   "ai.onnx": 17
+  },
+  "producer": "pytorch 2.16.0",
+  "doc_string": "",
+  "metadata_props": {},
+  "graph_doc": "",
+  "node_doc_strings": 0,
+  "inputs": [
+   [
+    "x",
+    "dim {   dim_param: \"n\" } dim {   dim_value: 57 } "
+   ]
+  ],
+  "outputs": [
+   [
+    "score",
+    "dim {   dim_param: \"n\" } "
+   ]
+  ],
+  "n_nodes": 784,
+  "ops": {
+   "Abs": 4,
+   "Add": 50,
+   "Cast": 39,
+   "Clip": 16,
+   "Concat": 5,
+   "Constant": 283,
+   "Cos": 3,
+   "Div": 28,
+   "Exp": 4,
+   "Flatten": 2,
+   "Gather": 12,
+   "Gemm": 3,
+   "Greater": 33,
+   "Less": 6,
+   "Log": 22,
+   "MatMul": 9,
+   "Max": 1,
+   "Min": 3,
+   "Mul": 82,
+   "Neg": 1,
+   "ReduceMax": 2,
+   "ReduceMin": 3,
+   "ReduceSum": 19,
+   "Round": 4,
+   "Sigmoid": 8,
+   "Sin": 4,
+   "Slice": 10,
+   "Sqrt": 9,
+   "Sub": 23,
+   "Unsqueeze": 96
+  },
+  "n_initializers": 32,
+  "initializer_numbers": 9037,
+  "largest_initializers": [
+   [
+    "net.rho.0.weight",
+    [
+     36,
+     84
+    ],
+    3024,
+    1
+   ],
+   [
+    "net.rho.2.weight",
+    [
+     24,
+     36
+    ],
+    864,
+    1
+   ],
+   [
+    "onnx::MatMul_971",
+    [
+     28,
+     28
+    ],
+    784,
+    1
+   ],
+   [
+    "onnx::MatMul_976",
+    [
+     28,
+     28
+    ],
+    784,
+    1
+   ],
+   [
+    "onnx::MatMul_981",
+    [
+     28,
+     28
+    ],
+    784,
+    1
+   ],
+   [
+    "onnx::MatMul_972",
+    [
+     28,
+     16
+    ],
+    448,
+    1
+   ],
+   [
+    "onnx::MatMul_977",
+    [
+     28,
+     16
+    ],
+    448,
+    1
+   ],
+   [
+    "onnx::MatMul_982",
+    [
+     28,
+     16
+    ],
+    448,
+    1
+   ]
+  ],
+  "constant_nodes": 283,
+  "constant_numbers": 621,
+  "non_tensor_constant_attrs": [],
+  "string_initializers": [],
+  "eventlike_initializers": [],
+  "functions": 0,
+  "custom_domains": [],
+  "float_values": {
+   "n": 9037,
+   "distinct": 9037,
+   "integer_valued_fraction": 0.0,
+   "abs_max": 3.8319506645202637
+  },
+  "check_inspect_model": {
+   "error": null,
+   "params": 9658
+  }
+ },
+ "/sub/budget10k/seed2/model.onnx": {
+  "sha256": "c01ef9ddfbebf2f6913e45082c37f0e75a1a41518a3e9b7cd09b9c8159d0620a",
+  "ir_version": 8,
+  "opsets": {
+   "ai.onnx": 17
+  },
+  "producer": "pytorch 2.16.0",
+  "doc_string": "",
+  "metadata_props": {},
+  "graph_doc": "",
+  "node_doc_strings": 0,
+  "inputs": [
+   [
+    "x",
+    "dim {   dim_param: \"n\" } dim {   dim_value: 57 } "
+   ]
+  ],
+  "outputs": [
+   [
+    "score",
+    "dim {   dim_param: \"n\" } "
+   ]
+  ],
+  "n_nodes": 784,
+  "ops": {
+   "Abs": 4,
+   "Add": 50,
+   "Cast": 39,
+   "Clip": 16,
+   "Concat": 5,
+   "Constant": 283,
+   "Cos": 3,
+   "Div": 28,
+   "Exp": 4,
+   "Flatten": 2,
+   "Gather": 12,
+   "Gemm": 3,
+   "Greater": 33,
+   "Less": 6,
+   "Log": 22,
+   "MatMul": 9,
+   "Max": 1,
+   "Min": 3,
+   "Mul": 82,
+   "Neg": 1,
+   "ReduceMax": 2,
+   "ReduceMin": 3,
+   "ReduceSum": 19,
+   "Round": 4,
+   "Sigmoid": 8,
+   "Sin": 4,
+   "Slice": 10,
+   "Sqrt": 9,
+   "Sub": 23,
+   "Unsqueeze": 96
+  },
+  "n_initializers": 32,
+  "initializer_numbers": 9037,
+  "largest_initializers": [
+   [
+    "net.rho.0.weight",
+    [
+     36,
+     84
+    ],
+    3024,
+    1
+   ],
+   [
+    "net.rho.2.weight",
+    [
+     24,
+     36
+    ],
+    864,
+    1
+   ],
+   [
+    "onnx::MatMul_971",
+    [
+     28,
+     28
+    ],
+    784,
+    1
+   ],
+   [
+    "onnx::MatMul_976",
+    [
+     28,
+     28
+    ],
+    784,
+    1
+   ],
+   [
+    "onnx::MatMul_981",
+    [
+     28,
+     28
+    ],
+    784,
+    1
+   ],
+   [
+    "onnx::MatMul_972",
+    [
+     28,
+     16
+    ],
+    448,
+    1
+   ],
+   [
+    "onnx::MatMul_977",
+    [
+     28,
+     16
+    ],
+    448,
+    1
+   ],
+   [
+    "onnx::MatMul_982",
+    [
+     28,
+     16
+    ],
+    448,
+    1
+   ]
+  ],
+  "constant_nodes": 283,
+  "constant_numbers": 621,
+  "non_tensor_constant_attrs": [],
+  "string_initializers": [],
+  "eventlike_initializers": [],
+  "functions": 0,
+  "custom_domains": [],
+  "float_values": {
+   "n": 9037,
+   "distinct": 9036,
+   "integer_valued_fraction": 0.0,
+   "abs_max": 3.2095398902893066
+  },
+  "check_inspect_model": {
+   "error": null,
+   "params": 9658
+  }
+ },
+ "/sub/budget10k/seed3/model.onnx": {
+  "sha256": "7b6c0eb925ca77dee04707b98450eab105bf389529a6055eb812836f2da98c69",
+  "ir_version": 8,
+  "opsets": {
+   "ai.onnx": 17
+  },
+  "producer": "pytorch 2.16.0",
+  "doc_string": "",
+  "metadata_props": {},
+  "graph_doc": "",
+  "node_doc_strings": 0,
+  "inputs": [
+   [
+    "x",
+    "dim {   dim_param: \"n\" } dim {   dim_value: 57 } "
+   ]
+  ],
+  "outputs": [
+   [
+    "score",
+    "dim {   dim_param: \"n\" } "
+   ]
+  ],
+  "n_nodes": 784,
+  "ops": {
+   "Abs": 4,
+   "Add": 50,
+   "Cast": 39,
+   "Clip": 16,
+   "Concat": 5,
+   "Constant": 283,
+   "Cos": 3,
+   "Div": 28,
+   "Exp": 4,
+   "Flatten": 2,
+   "Gather": 12,
+   "Gemm": 3,
+   "Greater": 33,
+   "Less": 6,
+   "Log": 22,
+   "MatMul": 9,
+   "Max": 1,
+   "Min": 3,
+   "Mul": 82,
+   "Neg": 1,
+   "ReduceMax": 2,
+   "ReduceMin": 3,
+   "ReduceSum": 19,
+   "Round": 4,
+   "Sigmoid": 8,
+   "Sin": 4,
+   "Slice": 10,
+   "Sqrt": 9,
+   "Sub": 23,
+   "Unsqueeze": 96
+  },
+  "n_initializers": 32,
+  "initializer_numbers": 9037,
+  "largest_initializers": [
+   [
+    "net.rho.0.weight",
+    [
+     36,
+     84
+    ],
+    3024,
+    1
+   ],
+   [
+    "net.rho.2.weight",
+    [
+     24,
+     36
+    ],
+    864,
+    1
+   ],
+   [
+    "onnx::MatMul_971",
+    [
+     28,
+     28
+    ],
+    784,
+    1
+   ],
+   [
+    "onnx::MatMul_976",
+    [
+     28,
+     28
+    ],
+    784,
+    1
+   ],
+   [
+    "onnx::MatMul_981",
+    [
+     28,
+     28
+    ],
+    784,
+    1
+   ],
+   [
+    "onnx::MatMul_972",
+    [
+     28,
+     16
+    ],
+    448,
+    1
+   ],
+   [
+    "onnx::MatMul_977",
+    [
+     28,
+     16
+    ],
+    448,
+    1
+   ],
+   [
+    "onnx::MatMul_982",
+    [
+     28,
+     16
+    ],
+    448,
+    1
+   ]
+  ],
+  "constant_nodes": 283,
+  "constant_numbers": 621,
+  "non_tensor_constant_attrs": [],
+  "string_initializers": [],
+  "eventlike_initializers": [],
+  "functions": 0,
+  "custom_domains": [],
+  "float_values": {
+   "n": 9037,
+   "distinct": 9037,
+   "integer_valued_fraction": 0.0,
+   "abs_max": 4.450941562652588
+  },
+  "check_inspect_model": {
+   "error": null,
+   "params": 9658
+  }
+ }
+}

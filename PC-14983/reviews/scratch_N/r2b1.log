@@ -1,0 +1,19 @@
+point of T' for the perturbed field: residual 1.021405182655144e-14 exponents {'M': 2.9814, 'S1': 1.3334, 'I': 0.2502, 'Ip': 3.0117, 'S2': 1.3388, 'Mp': 0.2463} t 2.1
+eta=10.0 residual 2.9e-14  |a-aT|=1.05e+00 lambda(gamma)=5.8254 lambda(gamma')=0.4480 phi=2.1949  t=2.7
+   w IS1:-0.76 S1M:-1.01 MI:+1.03 IS2:+3.47 S2Ip:-3.48 IpI:-1.76 IS1:-4.30 S1M:-4.31 MI:+3.45 IS2:+12.65 S2Ip:-10.65 IpI:+3.95 IS1:+11.73
+   w2 IS2:+0.80 S2Ip:-0.51 IpI:-0.59 IS2:+0.52 IpI:-0.37 IS2:+0.38 IpI:-0.27 IS2:+0.29 IpI:-0.20 IS2:+0.23
+   w' S2Ip:+1.00 MpS2:+1.09 IpMp:-1.16 S1Ip:-3.29 IS1:+3.08 IpI:+1.46 S2Ip:+2.57 MpS2:+2.52 IpMp:-2.60 S1Ip:-7.60 IS1:+7.77 IpI:+2.63 S2Ip:+6.09
+   w2' S1Ip:-0.50 IpI:+0.33 S1Ip:-0.33 IpI:+0.22 S1Ip:-0.24 IpI:+0.17 S1Ip:-0.18 IpI:+0.15 IpI:+0.13 IpI:+0.09
+   sep(I) on I'->I minus E: -4.540e-05  sep(I') on S2->I' minus E: 3.567e-02
+eta=14.0 residual 2.4e-14  |a-aT|=5.68e-01 lambda(gamma)=5.5088 lambda(gamma')=0.4349 phi=2.0494  t=3.4
+   w IS1:-0.84 S1M:-1.04 MI:+1.04 IS2:+3.23 S2Ip:-3.15 IpI:-1.69 IS1:-3.99 S1M:-4.05 MI:+2.34 IS2:+8.73 S2Ip:-7.68 IpI:+2.87 IS1:-7.72
+   w2 IS2:+0.66 S2Ip:-0.44 IpI:-0.52 IS2:+0.48 IpI:-0.36 IS2:+0.38 IpI:-0.27 IS2:+0.31 IpI:-0.22 IS2:+0.26
+   w' S2Ip:+1.00 MpS2:+1.10 IpMp:-1.17 S1Ip:-3.06 IS1:+2.86 IpI:+1.41 S2Ip:+2.30 MpS2:+2.34 IpMp:-2.44 S1Ip:-6.85 IS1:+6.83 IpI:+2.40 S2Ip:+5.22
+   w2' S1Ip:-0.50 IpI:+0.35 S1Ip:-0.36 IpI:+0.24 S1Ip:-0.29 IpI:+0.19 S1Ip:-0.25 IpI:+0.15 S1Ip:-0.21 IpI:+0.13
+   sep(I) on I'->I minus E: -8.315e-07  sep(I') on S2->I' minus E: 9.404e-03
+eta=18.0 residual 1.2e-11  |a-aT|=3.24e-01 lambda(gamma)=5.4034 lambda(gamma')=0.4354 phi=2.0290  t=4.2
+   w IS1:-0.88 S1M:-1.05 MI:+1.04 IS2:+3.06 S2Ip:-2.97 IpI:-1.65 IS1:-3.78 S1M:-3.87 MI:+1.86 IS2:-8.01 S2Ip:-6.01 IpI:-2.18 IS1:+5.64
+   w2 IS2:+0.61 S2Ip:-0.43 IpI:-0.50 IS2:+0.46 S2Ip:-0.26 IpI:-0.36 IS2:+0.38 IpI:-0.29 IS2:+0.33 IpI:-0.24
+   w' S2Ip:+1.00 MpS2:+1.09 IpMp:-1.15 S1Ip:-2.83 IS1:+2.64 IpI:+1.36 S2Ip:+2.11 MpS2:+2.17 IpMp:-1.96 S1Ip:-5.13 IS1:+5.00 IpI:+1.95 S2Ip:+3.76
+   w2' S1Ip:-0.50 IpI:+0.37 S1Ip:-0.39 IpI:+0.27 S1Ip:-0.33 IpI:+0.22 S1Ip:-0.29 IpI:+0.18 S1Ip:-0.25 IpI:+0.16
+   sep(I) on I'->I minus E: -1.523e-08  sep(I') on S2->I' minus E: 2.479e-03

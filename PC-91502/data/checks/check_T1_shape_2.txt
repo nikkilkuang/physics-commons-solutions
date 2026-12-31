@@ -1,0 +1,9 @@
+d2 C<0 inner turning points : 1
+d2 C<0 max(inner)-min(outer) (must be <0) : -0.0004783254661466785
+d2 C<0 outer turning points : 1
+d3 C<0 inner turning points : 1
+d2 C>0 l>=1 min -psi' beyond x_c (must be <0) : -0.0015198217468688948
+d3 C>0 l>=1 max H' beyond s_c (must be <=0) : -0.003362134589409822
+d3 C<0 l>=1 outer turning points : 1
+d2 C>0 l<1 turning points (<=2) : 2
+d3 C<0 l>1 max(outer H)-min(inner H) (must be <0) : -0.00010511762895453608

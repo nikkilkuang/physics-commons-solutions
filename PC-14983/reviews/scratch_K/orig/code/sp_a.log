@@ -1,0 +1,47 @@
+stage 0 log10 residual -3.4 time 23.1
+stage 1 log10 residual -8.0 time 46.9
+stage 2 log10 residual -16.7 time 70.6
+  newton 0 log10 residual -16.7 74.6
+  newton 1 log10 residual -33.8 78.6
+  newton 2 log10 residual -50.6 82.5
+  newton 3 log10 residual -67.6 86.4
+  newton 4 log10 residual -84.5 90.4
+  newton 5 log10 residual -101.4 94.4
+  newton 6 log10 residual -118.3 98.3
+  newton 7 log10 residual -135.2 102.3
+  newton 8 log10 residual -152.2 106.2
+  newton 9 log10 residual -169.1 110.3
+  newton 10 log10 residual -179.4 114.3
+point of Sigma: log10 residual of the nine gaps -179.4
+parameters (coefficients of 1,x,x^2,x^3,x^4,y,xy,x^2y,y^2 in y'; for a local model: coordinates in the nine-dimensional slice): [-4.10857785808435e-05, -0.0013067401240708435, 0.0029327281200702067, -0.0015564330454090763, 0.0002390803565824156, -0.0002624199519399194, 0.0019584820305813874, -0.0006457969490793513, 0.00046629800430598105]
+exponents {'M': 1.500005, 'S1': 1.133256, 'I': 0.588283, "I'": 1.500053, 'S2': 1.133437, "M'": 0.588208}
+ln lambda(gamma) = 0.655818   |ln lambda(gamma')| = 0.280325   phi = 2.33949
+w : ['IS1', 'S1M', 'MI', 'IS2', "S2I'", "I'I", 'IS1', 'S1M', 'MI', 'IS2', "S2I'", "I'I", 'IS1', 'S1M']
+w': ["S2I'", "M'S2", "I'M'", "S1I'", 'IS1', "I'I", "S2I'", "M'S2", "I'M'", "S1I'", 'IS1', "I'I", "S2I'", "M'S2"]
+at alpha_0: -ln distance of w  from E on I->S1 at turn 0,1,..: [17.396, 26.511, 44.074, 77.914, 143.112, 268.731]
+            -ln distance of w' from E on S2->I' at turn 0,1,..: [20.0, 24.969, 31.549, 40.258, 51.785, 67.041, 87.234, 113.961, 149.335, 196.155, 258.124]  time 349.0
+w  n=3: -ln eps = 77.913625   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ['S1M', "S1I'"]   bits 285   time 391
+w  n=2: -ln eps = 44.074486   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ['S1M', "S1I'"]   bits 236   time 392
+w  n=1: -ln eps = 26.511598   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ['S1M', "S1I'"]   bits 211   time 401
+w  n=4: -ln eps = 143.112104   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ['S1M', "S1I'"]   bits 379   time 431
+w' n=3: -ln eps = 38.175147   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ["M'S2", 'IS2']   bits 239   time 436
+w' n=5: -ln eps = 64.958372   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ["M'S2", 'IS2']   bits 282   time 449
+w' n=2: -ln eps = 29.467770   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ["M'S2", 'IS2']   bits 224   time 450
+w' n=1: -ln eps = 22.889115   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ["M'S2", 'IS2']   bits 214   time 452
+w' n=4: -ln eps = 49.701840   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ["M'S2", 'IS2']   bits 257   time 455
+w' n=6: -ln eps = 85.151327   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ["M'S2", 'IS2']   bits 315   time 463
+w' n=7: -ln eps = 111.877921   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ["M'S2", 'IS2']   bits 359   time 477
+w' n=8: -ln eps = 147.252178   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ["M'S2", 'IS2']   bits 417   time 571
+w  n=5: -ln eps = 268.731186   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ['S1M', "S1I'"]   bits 561   time 571
+w' n=9: -ln eps = 194.072139   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ["M'S2", 'IS2']   bits 494   time 683
+w' n=10: -ln eps = 256.041178   converged True   passes on different sides for eps(1-1e-6), eps(1+1e-6): True ["M'S2", 'IS2']   bits 595   time 908
+eps=-eps_1 (about): itineraries of w and w' over four turns are the cycles of gamma, gamma': True True   (246 bits, needed about 246)
+three parabolas: l=[1.5, 1.0, 1.7], eta=30.0, 620 bits: ln lambda(gamma)=0.6558, |ln lambda(gamma')|=0.2803, phi=2.3395
+  -ln eps_n  : [26.51, 44.07, 77.91, 143.11, 268.73]
+    increments of ln(-ln eps): [0.5083, 0.5697, 0.608, 0.6301]  limit 0.6558
+    ratios of successive differences: [1.92674, 1.92672, 1.92672]  limit 1.92672
+  -ln eps'_n : [22.89, 29.47, 38.18, 49.7, 64.96, 85.15, 111.88, 147.25, 194.07, 256.04]
+    increments of ln(-ln eps): [0.2526, 0.2589, 0.2639, 0.2677, 0.2707, 0.273, 0.2747, 0.2761, 0.2771]  limit 0.2803
+    ratios of successive differences: [1.32358, 1.32378, 1.32358, 1.32356, 1.32356, 1.32356, 1.32356, 1.32356]  limit 1.32356
+  number of values with -ln eps <= 256.0: nu=4, nu'=10
+total time 924.8

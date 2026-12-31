@@ -1,0 +1,33 @@
+unperturbed offsets max 7.368050088987592e-58 time 5.1
+M exponent |mu-|/mu+ = 3.0
+S1 exponent |mu-|/mu+ = 1.3333333333333333
+I exponent |mu-|/mu+ = 0.25
+I' exponent |mu-|/mu+ = 3.0
+S2 exponent |mu-|/mu+ = 1.3333333333333333
+M' exponent |mu-|/mu+ = 0.25
+jacobian done 8.9
+singular values of d(offsets)/d(coeffs): [7.78114178e+01 1.39153983e+01 2.43846169e+00 8.68053490e-01
+ 2.35967840e-01 1.09425121e-01 9.86426349e-02 3.20807815e-02
+ 4.98281849e-03]
+it 0 log10 residual -1.68 D= 1.8329582711355544e-18 5.852049372483493e-05 0.020771062416261796 1.017148753425769e-10 18.2
+it 1 log10 residual -3.44 D= 1.6121786899813838e-18 5.5710030130117063e-05 0.020422149129603467 1.0041785237569316e-10 26.3
+it 2 log10 residual -6.07 D= 1.6160774748296339e-18 5.575718093916215e-05 0.020427905065637145 1.0045241458593429e-10 31.4
+perturbation [-0.011255369206765432, -0.026204358824273837, 0.17098891291075538, -0.10868943823042747, 0.018192083134701664, -0.010121581449920791, 0.20087054220021727, -0.06791226594256991, 0.05243348003684035]
+M exponent 2.9999755248109587
+S1 exponent 1.3291732468642365
+I exponent 0.25105094028014285
+I' exponent 3.0075017472184826
+S2 exponent 1.3383234611711552
+M' exponent 0.2494221274185471
+edges visited: ["S2I'", "I'I", 'IS2'] ['S1M'] ['MI', 'IS2'] ["S1I'", "I'M'"] ["M'S2"]
+distances are ln|y-y_ref| to the nearest reference orbit (E,E1..E4 or stable separatrix s of the end saddle)
+u(I)->S1 side:  IS1:s-e^-9.8 S1M:E1-e^-14.8 MI:E2+e^-45.9 IS2:E2+e^-33.2 exit
+u(I)->S2 side:  IS2:E-e^-4.3 S2I':E-e^-4.4 I'I:E-e^-14.2 IS2:E+e^-5.0 S2I':E-e^-3.5 I'I:E-e^-11.5
+s(I') from S1 side (backward):  S1I':s-0 IS1:s+e^-4.2 I'I:s+e^-17.6 S1I':s-e^-6.0 IS1:s+e^-3.3 I'I:s+e^-14.3
+s(I') from S2 side (backward):  S2I':s-0 M'S2:E4+e^-11.1 I'M':s-e^-46.7 S2I':s+e^-3.0 M'S2:E4+e^-3.2 I'M':s-e^-15.1
+total time 42.7
+
+real	0m42.938s
+user	1m8.526s
+sys	0m0.227s
+exit 0

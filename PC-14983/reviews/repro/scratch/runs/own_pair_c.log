@@ -1,0 +1,16 @@
+l= [1.5, 1.0, 1.7] eta= 80.0 bits 230 levels 20
+  E   from S2 visits ["S2I'", "I'I", 'IS1']
+  E1  from S1 visits ['S1M']
+  E2  from M  visits ['MI', 'IS2']
+  E3  from S1 visits ["S1I'", "I'M'"]
+  E4  from M' visits ["M'S2"]
+u(I) towards S1 :  IS1:s-e^-46.8 S1M:s-e^-54.8 MI:E2+e^-82.7 IS2:E2+e^-65.8 S2I':E-e^-73.6 I'I:E-e^-100.2
+u(I) towards S2 :  IS2:E2+e^-22.6 S2I':E-e^-24.6 I'I:s-e^-37.3 IS2:E2+e^-21.9 S2I':E-e^-23.8 I'I:s-e^-36.1
+s(I') from S1, backward:  S1I':s-e^-inf IS1:E+e^-22.5 I'I:E+e^-38.7 S1I':s-e^-26.7 IS1:E+e^-21.9 I'I:E+e^-37.7
+s(I') from S2, backward:  S2I':s-e^-inf M'S2:s+e^-48.4 I'M':E3-e^-82.9 S1I':E3-e^-68.7 IS1:E+e^-59.7 I'I:E+e^-92.3
+  log10 of the gaps of the five connections E,E1,E2,E3,E4 at their end saddles: {'IS1': -35.4, 'S1M': -50.1, 'IS2': -42.7, "I'M'": -49.4, "M'S2": -50.1}
+  steps 10503  time 39 s
+  x_1=e^(-eta/l1)  |E-s| at S2I' = 6.880621e-24, prescribed 6.880621e-24, difference 10^-49.5
+  x_2=e^(-eta/l2)  |E-s| at I'I  = 1.804851e-35, prescribed 1.804851e-35, difference 10^-49.6
+  y_1=e^(-eta/2l2) |E2-s| at MI   = 4.248354e-18, prescribed 4.248354e-18, difference 10^-50.1
+  z_1=e^(-eta/2l1) |E3-s| at S1I' = 2.623094e-12, prescribed 2.623094e-12, difference 10^-49.7

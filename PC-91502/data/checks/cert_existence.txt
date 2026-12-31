@@ -1,0 +1,5 @@
+d=2: K(X) in the interior of X: True (row-sum norm of I-Y f'(X): 1.8e-17); mu_0,mu_1,b_0,b_1 != 0: True; 0<lambda<1: True; r1<r2<r3: True; C>0: True
+     r = 1.659469790743399, 4.710069099343288, 8.080099970605129, lambda = 0.2303346246591541, C = 2.49294716514, A = 2.42336638566
+d=3: K(X) in the interior of X: True (row-sum norm of I-Y f'(X): 9.9e-18); mu_0,mu_1,b_0,b_1 != 0: True; 0<lambda<1: True; r1<r2<r3: True; C>0: True
+     r = 2.480869559570548, 5.486841490707620, 8.870207458143482, lambda = 0.3058461555933636, C = 9.66171336824, A = -11.2768757937
+ALL OK

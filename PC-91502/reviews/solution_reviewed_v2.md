@@ -1,0 +1,669 @@
+# PC-091502: an obstruction to a third domain in the Wu–Yang construction
+
+*For large contrast, three different near-spherical inclusions do not share a far field: proved for all $\lambda$ outside a countable set, and for the exceptional $\lambda$ if the radii are bounded.*
+
+**Type of result: negative result (a proved obstruction for the Wu–Yang mechanism), partly computer-assisted. The question of PC-091502 in full generality stays open.**
+
+[WY] = Chengyu Wu and Jiaqing Yang, *Nonuniqueness in inverse scattering from a single plane wave: II. Homogeneous media*, arXiv:2612.38270, version 2 (30 December 2026). [WY] construct *two* different strictly convex homogeneous inclusions with the same nonzero far field for one plane wave, and ask whether *three* are possible.
+Their two domains are small perturbations of two concentric balls, and the contrast $q$ is large. We prove that small perturbations of balls at large contrast do not give a third domain (for all $\lambda$ outside a countable set; for the exceptional $\lambda$ the proof needs a bound on the radii), and we identify what is missing: one real function.
+
+---
+
+## 0. Results
+
+### 0.1 The problem
+Let $d\in\{2,3\}$, $k,q,\lambda>0$, $(q,\lambda)\neq(1,1)$, $|e|=1$. A *domain* is a bounded open connected set $D\subset\mathbb R^d$ with $C^{2,\alpha}$ boundary ($0<\alpha<1$ fixed) and connected exterior. (Strictly convex domains with real-analytic boundary are included.) The total field solves
+$$\Delta u+k^2u=0\ \text{ in }\mathbb R^d\setminus\overline D,\qquad \Delta v+k^2q\,v=0\ \text{ in }D,\qquad u=v,\quad \partial_\nu u=\lambda\,\partial_\nu v\ \text{ on }\partial D,$$
+$u=e^{ik\,x\cdot e}+u^s$ with $u^s$ outgoing. Two domains *have the same far field* if the far fields of $u^s$ agree for the same $(k,q,\lambda,e)$.
+
+A domain $D$ is *$\delta$-close to the sphere of radius $s$ and centre $a$* if $\partial D=\{a+(s+h(\omega))\omega:\omega\in S^{d-1}\}$ with $\|h\|_{C^{2,\alpha}(S^{d-1})}<\delta$.
+All lengths are measured in units of $1/(k\sqrt q)$: statements about $D$ refer to the scaled domain $k\sqrt q\,D$.
+
+Let $b_n=J_n$ ($d=2$) or $b_n=j_n$ ($d=3$), $d_n(s)=s\,b_n'(s)/b_n(s)$, $\mu_n(s)=n+d-2+\lambda d_n(s)$. A radius $s>0$ is **non-resonant** (for $\lambda$) if $b_n(s)\ne0$ and $\mu_n(s)\neq0$ for all $n\ge0$; this is condition (2.6) of [WY].
+For each $\lambda$ only finitely many radii in a bounded interval are resonant. A radius is **regular** if it is non-resonant and satisfies the linear injectivity condition $(I_s)$ of Section 3.3. For $\lambda=1$, and for all $\lambda$ outside a countable set, every non-resonant radius is regular (Lemma 3.4).
+
+### 0.2 Theorems
+
+**Theorem A (no near-spherical triple).** Let $d\in\{2,3\}$.
+
+(a) There is a countable set $\Lambda\subset(0,\infty)$ with $1\notin\Lambda$ such that for every $\lambda\in(0,\infty)\setminus\Lambda$ and every compact set $K\subset(0,\infty)$ of non-resonant radii (for $\lambda$) the following holds. There are $\delta>0$ and $q_0$ such that for all $q\ge q_0$, $k>0$ and every incident direction: if $D_1,D_2,D_3$ are domains with the same far field, and each $k\sqrt q\,D_j$ is $\delta$-close to a sphere (with any centre) whose radius lies in $K$, then two of the three domains are equal.
+
+(b) (Uniformity in $\lambda$, and the exceptional $\lambda$.) Let $\Lambda_3\subset(0,1)$ be the set of those $\lambda$ for which three concentric balls with common static fields exist; it is countable (Lemma 5.3). Let $\mathcal R$ be a compact set of pairs $(\lambda,s)$ with $s$ regular for $\lambda$, such that either $\lambda=1$ for all pairs or $\lambda\ne1$ for all pairs, and $s\le 51$ for all pairs with $\lambda\in\Lambda_3$. There are $\delta>0$ and $q_0$ such that for all $q\ge q_0$, $k,\lambda>0$ and every incident direction: if $D_1,D_2,D_3$ are domains with the same far field, and $k\sqrt q\,D_j$ is $\delta$-close to a sphere of radius $s_j$ (with any centre) with $(\lambda,s_j)\in\mathcal R$ for $j=1,2,3$, then two of the three domains are equal.
+
+(c) Let $\lambda=1$, $S>1$, $\eta_0>0$, and let $\mathcal R_1$ be a compact set of radii $r$ such that $r$ and every other radius with the same static parameters $(A(r),C(r))$ (Section 1.3) is non-resonant. There are $\delta>0$ and $q_0$ such that for all $q\ge q_0$, $k>0$ and every incident direction: if $D_1,D_2,D_3$ are domains with the same far field, $k\sqrt q\,D_1$ is $\delta$-close to a sphere with radius in $\mathcal R_1$, and $k\sqrt q\,D_2$, $k\sqrt q\,D_3$ belong to the class $\mathcal K(S,\eta_0)$ of Section 7.2 (bounded geometry, and $1$ has distance $\geq\eta_0$ from the Dirichlet spectrum of $-\Delta$), then two of the three domains are equal.
+
+So for $\lambda=1$ only one of the three domains has to be near-spherical.
+The proofs of (a) and (c), and of (b) if $\lambda\notin\Lambda_3$ for all pairs in $\mathcal R$ (in particular for $\lambda\geq1$), are purely analytic. For $\lambda\in\Lambda_3$ the proof of (b) uses an interval-arithmetic computation (Proposition 5.1); the bound 51 comes from the range of that computation. $\Lambda_3$ is contained in $(0,0.4435)$ for $d=2$ and in $(0,0.5618)$ for $d=3$, and it is not empty.
+
+**Theorem B (a Wu–Yang far field belongs to exactly two near-spherical domains).** Let $(r,R)$ be an admissible pair of [WY] (Section 7.3). If $d=3$ and $\lambda>1$, assume also condition (H) of Section 7.3, which holds for all $\lambda$ outside a countable set. Let $D_1(\tau,\varepsilon),D_2(\tau,\varepsilon)$, $\varepsilon=q^{-1/2}$, be the branch of [WY, Theorem 4.6].
+(a) For every $S>1$ there are $\delta,\tau_0,\varepsilon_0>0$ such that for $|\tau|<\tau_0$, $0<\varepsilon<\varepsilon_0$: a domain that is $\delta$-close to a sphere with radius in $[1/S,S]$ and any centre and has the same far field as $D_1(\tau,\varepsilon)$ is $D_1(\tau,\varepsilon)$ or $D_2(\tau,\varepsilon)$.
+(b) For $\lambda=1$ the same holds for all domains in the class $\mathcal K(S,\eta_0)$, without closeness to a sphere.
+
+**Theorem C (static count).** For all $\lambda>0$ and all $(A,C)$, at most three concentric balls share the static exterior fields with parameters $(A,C)$ (Section 1.3). Three occur only if $\lambda<1$ and $C>0$. In the regime of [WY] ($C=-M<0$) and for $\lambda\ge1$ there are at most two.
+
+**Theorem D (what is missing).** At three concentric balls with common static fields, the linearization of "the three domains have the same exterior field" has a range of infinite codimension, also after adding finitely many parameters ($q,k,\lambda$, translations, mean radii). Up to finitely many numbers, the defect is one real number for every angular order, i.e. one real function on the sphere (Proposition 8.1).
+
+### 0.3 Status of each part
+
+| statement | status |
+|---|---|
+| Theorem A(a), (c); Theorem A(b) if $\mathcal R$ contains no $\lambda\in\Lambda_3$; Theorems B, C, D; Theorem 4.1 (local obstruction); Proposition 6.1; all lemmas | proved analytically (Theorem B uses the construction of [WY]) |
+| Proposition 5.1 (the hypotheses of Theorem 4.1 hold for *all* matched triples with radii $<z_{16}$), hence Theorem A(b) for $\lambda\in\Lambda_3$ | proved with interval arithmetic (Arb) |
+| absence of three such domains when all three are far from spheres (for any $q$); near resonant radii; for bounded $q$ at parameters excluded in Proposition 6.1(c); for $\lambda\in\Lambda_3$ with a radius $>51$ | **not** proved |
+| numerical illustrations (Section 10) | floating point, not part of any proof |
+
+Every threshold ($\delta$, $q_0$, $\tau_0$, $\varepsilon_0$) comes from a compactness argument; no explicit value is claimed.
+
+### 0.4 Which result uses what
+
+| result | proof | uses |
+|---|---|---|
+| Theorem C | Section 2 | elementary calculus and Descartes' rule |
+| Theorem A(b) | Section 6 | Lemmas 3.1–3.3, Theorem C; for $\lambda\in\Lambda_3$ also Theorem 4.1 and Proposition 5.1 (which uses Lemma 5.2 and the computation of Section 5.3) |
+| Theorem A(a) | Section 6 | the part of (b) with $\lambda\notin\Lambda_3$; Lemmas 3.4 and 5.3 (which uses Lemma 5.2) |
+| Theorem A(c) | Section 7.2 | Lemmas 3.1–3.4, 7.1–7.3, Theorem C |
+| Theorem B | Section 7.5 | [WY, Theorem 4.6] and facts from its proof (Section 7.3), Lemmas 3.1–3.3, 7.1, 7.2, 7.4, Theorems C and A(c) |
+| Theorem 4.1 | Section 4 | Lemma 3.1, Section 1.2 |
+| Theorem D | Section 8 | formulas (1.3), (1.4) |
+
+---
+
+## 1. Setting
+
+### 1.1 Rescaling and notation
+Multiply lengths by $k\sqrt q$, rotate $e$ to $e_1$, put $\varepsilon=q^{-1/2}$, $p=d-2$, $\eta=\lambda-1$. The problem becomes
+$$(\Delta+1)v=0\ \text{in }D,\qquad(\Delta+\varepsilon^2)u=0\ \text{outside},\qquad u=v,\ \ \partial_\nu u=\lambda\partial_\nu v\ \text{on }\partial D,\qquad u=e^{i\varepsilon x_1}+\text{outgoing}.\tag{1.1}$$
+The wave number $k$ does not appear in (1.1); in the proofs, $k$ is used as a sequence index. $U_D$ denotes the total field ($u$ outside, $v$ inside). $\rho=|x|$, $\omega=x/|x|$, $\cos\theta=\omega_1$; $\mathcal H_n$ is the space of spherical harmonics of order $n$ ($d=2$: span of $e^{\pm in\theta}$), $\Pi_n$ the $L^2(S^{d-1})$-projection onto $\mathcal H_n$.
+The functions $d_n(s)\in\mathbb R\cup\{\infty\}$ satisfy
+$$b_0'=-b_1,\qquad b_1'=b_0-\tfrac{d-1}{s}b_1,\qquad (n-d_n)(d_{n+1}+n+d-1)=s^2,\qquad -d_0(d_1+d-1)=s^2.\tag{1.2}$$
+We write $d_n=n-u_n$, $u_n=s\,b_{n+1}/b_n=s^2/(2n+d-u_{n+1})$. If $4s^2\le(2n+d)(2n+d+2)$ then $0<u_m\le 2s^2/(2m+d)$ for all $m\ge n$ (downward induction from $m=\infty$). So $d_n=n+O(1/n)$.
+For a radius $s$ put
+$$F=\frac1{\mu_0},\quad X=\frac{ds}{\mu_1},\quad Y_0=\lambda d_0F=1-pF,\quad Y_1=\lambda d_1X=ds-(d-1)X,$$
+$$G_n=\frac{s^{n+p-1}}{\mu_n}\big[\lambda s^2F-\eta Y_0d_n\big],\qquad D_n=s^{2n+p}\,\frac{n-\lambda d_n}{\mu_n},$$
+$$K_n^-=\frac{s^{n+p-1}}{\mu_n}\big[\lambda s^2X-\eta(Y_1d_n+(n+p)X)\big],\qquad K_n^+=\frac{s^{n+p-1}}{\mu_n}\big[\lambda s^2X-\eta(Y_1d_n-nX)\big],\qquad U_n=\frac{K_n^-}{G_{n-1}},\quad V_n=\frac{K_n^+}{G_{n+1}}.$$
+
+### 1.2 First-order response of a ball [WY, Lemma 4.1]
+Let $E$ be a static exterior field (harmonic for $\rho\ge s$) that solves the static transmission problem of $B_s$. If $\partial B_s$ is displaced radially by a small $h=\sum h_n$, $h_n\in\mathcal H_n$, and the growing part of $E$ is kept fixed, then to first order the coefficient of $\rho^{-(n+p)}$ in the exterior field changes by
+$$G_n\,h_n\ \ (E=E_0),\qquad K_n^-\,\Pi_n(\cos\theta\,h_{n-1})+K_n^+\,\Pi_n(\cos\theta\,h_{n+1})\ \ (E=E_1),\tag{1.3}$$
+with $E_0,E_1$ from 1.3; and an added growing multipole $P\rho^n$, $P\in\mathcal H_n$, produces the response $D_nP$. ($G_n$, $K_n^-$, $K_n^+$ are $s^{n+p}$ times the multipliers $G_{0,n}$, $G_{+,n}$, $G_{-,n}$ of [WY], where axisymmetric displacements are treated.)
+
+*Derivation (all harmonics, $n\ge0$).* Let $e$ (decaying) and $w$ (with $(\Delta+1)w=0$) be the first-order changes outside and inside. Expand $u=v$ and $\partial_\nu u=\lambda\partial_\nu v$ on $\rho=s+h$ to first order. With $\partial_\rho E^+=\lambda\partial_\rho E^-$, $\partial_\rho^2E^+=-\frac{d-1}s\partial_\rho E^+-\Delta_tE$ and $\partial_\rho^2E^-=-\frac{d-1}s\partial_\rho E^--\Delta_tE-E$ one gets on $\rho=s$
+$$e-w=-\tfrac\eta\lambda\,h\,\partial_\rho E^+,\qquad \partial_\rho e-\lambda\,\partial_\rho w=-\eta\operatorname{div}_t(h\nabla_tE)-\lambda hE .$$
+On $\mathcal H_n$, $\partial_\rho e=-\frac{n+p}se$ and $\partial_\rho w=\frac{d_n}sw$. So the order-$n$ part of $e$ on $\rho=s$ is
+$$e_n=\frac s{\mu_n}\,\Pi_n\Big[\lambda hE+\eta\operatorname{div}_t(h\nabla_tE)-\tfrac{\eta d_n}s\,h\,\partial_\rho E^+\Big].$$
+For $E=E_0$ the middle term is $0$. For $E=E_1$ use $\Pi_n\operatorname{div}_\omega(h_{n\mp1}\nabla_\omega\cos\theta)=c\,\Pi_n(\cos\theta\,h_{n\mp1})$ with $c=-(n+p)$ for $h_{n-1}$ and $c=n$ for $h_{n+1}$; this follows from $\operatorname{div}(h\nabla f)=\frac12[\Delta(hf)+h\Delta f-f\Delta h]$. (`code/check_response.py`.)
+
+In particular $A'(s)=\mp G_0(s)$ ($-$ for $d=2$, $+$ for $d=3$) and $C'(s)=K_1^-(s)$.
+Since $d_n=n+O(1/n)$, for $\lambda\ne1$ and $Y_0\neq0$, as $n\to\infty$,
+$$s^{-(n+p)}G_n(s)\to\frac{(1-\lambda)Y_0}{(1+\lambda)s}\neq0,\qquad U_n(s)\to\frac{s(Y_1+X)}{Y_0},\qquad V_n(s)\to\frac{Y_1-X}{s\,Y_0},\qquad D_n(s)=O(s^{2n}),\tag{1.4}$$
+locally uniformly in $(\lambda,s)$.
+
+### 1.3 Static fields and compatible radii
+$$E_0(\rho)=\log\rho-A\ \ (d=2),\qquad E_0(\rho)=1+\frac A\rho\ \ (d=3),\qquad E_1=X(\rho)\cos\theta,\ \ X(\rho)=\rho+C\rho^{1-d}.$$
+A radius $s$ is *compatible with $(A,C)$* if both fields, restricted to $\rho\ge s$, extend into $B_s$ as solutions of the static ($\varepsilon=0$) transmission problem, i.e. there are real $c_0,c_1$ with
+$$E_0(s)=c_0b_0(s),\ E_0'(s)=\lambda c_0b_0'(s);\qquad X(s)=c_1b_1(s),\ X'(s)=\lambda c_1b_1'(s).$$
+If $\mu_0(s),\mu_1(s)\ne0$ this means $A=A(s)$, $C=C(s)$, where
+$$A(s)=\log s-F\ (d=2),\quad A(s)=s(F-1)\ (d=3),\qquad C(s)=s^{d-1}(X-s)=D_1(s),$$
+and then $F,X,Y_0,Y_1$ are the values of $E_0,X,\rho E_0',\rho X'$ at $\rho=s$. Three radii compatible with the same $(A,C)$ (for the same $\lambda$) are called a **matched triple**. The pairs of [WY] are built on two radii $r<R$ compatible with the same $(A,C)$ with $C=-M$, $M>R^d$.
+
+### 1.4 Standard facts used without proof
+Rellich's lemma and unique continuation; existence and uniqueness for (1.1); Schauder estimates up to the interface for two-phase transmission problems with $C^{1,\alpha}$ coefficients and $C^{2,\alpha}$ interface, for the Dirichlet problem, and for the Robin problem in a ball; continuity of Dirichlet eigenvalues under $C^2$ convergence of domains; Whitney extension;
+the boundary of a bounded domain with connected exterior is connected, and the complement of two disjoint closed sets, each with connected complement, is connected (Alexander duality); the analytic implicit function theorem in Banach spaces; Brouwer's theorem; Schur's lemma; pseudodifferential operators on the sphere, in particular that $\Lambda_s$ (Section 3.3) is one of order 1 with principal symbol $|\xi|$ (used only in Proposition 6.1(c)).
+(DN) If $D'\to B_s$ in $C^{2,\alpha}$ and $b_n(s)\neq0$ for all $n$, the Dirichlet-to-Neumann maps of $\Delta+1$ in $D'$, pulled back to the sphere, converge to that of $B_s$ in $\mathcal L(H^1,L^2)$. (Pull back to $B_s$; the coefficients converge in $C^1$; the difference is $o(1)$ from $H^{1/2}$ to $H^{-1/2}$ by the weak form and from $H^{3/2}$ to $H^{1/2}$ by $H^2$ regularity; interpolate.)
+
+---
+
+## 2. How many concentric balls share the static fields? (Theorem C)
+
+Let $S(A,C)$ be the set of radii compatible with $(A,C)$, $(A,C)\in\mathbb R^2$. We show: $|S(A,C)|\le3$; if $|S(A,C)|=3$ then $\lambda<1$, $C>0$, and $A<0$ when $d=3$.
+
+### 2.1 An algebraic equation
+**Lemma 2.1.** Let $s$ be compatible with $(A,C)$, and let $F,Y_0,X,Y_1$ be the values of $E_0,\rho E_0',X,\rho X'$ at $\rho=s$. Then
+$$Y_0\,\big(Y_1+\lambda(d-1)X\big)=-\lambda^2s^2FX.\tag{2.1}$$
+*Proof.* $F=c_0b_0$, $Y_0=-\lambda c_0s\,b_1$, $X=c_1b_1$, $Y_1=\lambda c_1s\,b_1'=\lambda c_1(s\,b_0-(d-1)b_1)$ by (1.2). So $Y_1+\lambda(d-1)X=\lambda c_1s\,b_0$, and the left side is $-\lambda^2s^2c_0c_1b_0b_1$. ∎
+
+*$d=2$* ($F=\log s-A$, $Y_0=1$, $X=s+C/s$, $Y_1=s-C/s$, $x=s^2$). (2.1) times $s$ is $(1+\lambda)x-(1-\lambda)C=-\lambda^2x(x+C)(\tfrac12\log x-A)$. If $x=-C$ the left side is $2x>0$, a contradiction; so $x\ne-C$ and
+$$\psi(x)=A,\qquad \psi(x):=\tfrac12\log x+\frac1{\lambda^2}\Big[\frac2{x+C}+\frac{\lambda-1}{x}\Big].\tag{2.2}$$
+*$d=3$* ($F=1+A/s$, $Y_0=-A/s$, $X=s+C/s^2$, $Y_1=s-2C/s^2$). (2.1) times $s^3$ is
+$$P(s):=\lambda^2s^6+\lambda^2As^5+[\lambda^2C-(1+2\lambda)A]s^3+\lambda^2ACs^2+2(1-\lambda)AC=0.\tag{2.3}$$
+If $A=0$, then $s^3=-C$. If $A\ne0$, then $s^3\neq-C$ (otherwise $P(s)=-3As^3\ne0$) and (2.3) is equivalent to
+$$H(s)=-\frac1A,\qquad H(s):=\frac1s-\frac1{\lambda^2}\Big[\frac3{s^3+C}+\frac{2(\lambda-1)}{s^3}\Big].\tag{2.4}$$
+
+### 2.2 Two lemmas
+**Lemma 2.2.** On every interval where $b_1\neq0$: $\;d_1'(s)=-2s^{1-d}b_1(s)^{-2}\int_0^st^{d-1}b_1(t)^2\,dt<0$.
+*Proof.* Let $R=s^p[(s^2-d+1)b_1^2+ps\,b_1b_1'+s^2b_1'^2]$. Where $b_1\ne0$, $R=s^pb_1^2W$ with $W=s^2-(d-1)+pd_1+d_1^2$, and the radial equation gives $s\,d_1'=-W$. Hence $R'=ps^{p-1}b_1^2W+2s^{p-1}b_1^2d_1W+s^pb_1^2(2s+(p+2d_1)d_1')=2s^{d-1}b_1^2$, by continuity also at zeros of $b_1$. As $b_1\sim c\,s$, $d_1\to1$ for $s\to0$, $R(0+)=0$. So $R=2\int_0^st^{d-1}b_1^2$ and $d_1'=-R/(s^{d-1}b_1^2)$. ∎
+
+**Lemma 2.3.** Let $s$ be compatible with $(A,C)$.
+(i) If $s^d+C<0$, then $s>\sigma_d$, $\sigma_2=1$, $\sigma_3=\sqrt3$.
+(ii) If $C\ge0$, then $b_1(s)\neq0$ and $\mu_1(s)=d\,s^d/(s^d+C)\in(0,d]$. On an interval on which $b_1\neq0$ there is at most one radius compatible with a given $C\ge0$ (for any $A$).
+*Proof.* (i) $X=s^{1-d}(s^d+C)<0$, so $c_1\ne0\neq b_1(s)$; $Y_1=s-(d-1)Cs^{1-d}>0$ because $C<0$. So $b_1'(s)/b_1(s)=X'/(\lambda X)<0$. But $b_1,b_1'>0$ on $(0,\sigma_d]$: $J_1'(s)\ge\frac12-\frac{3s^2}{16}>0$ for $s\le1$, $j_1'(s)\ge\frac13-\frac{s^2}{10}>0$ for $s^2\le3$ (alternating series with decreasing terms).
+(ii) $X>0$, so $b_1(s)\ne0$, and $\lambda d_1(s)=Y_1/X=(s^d-(d-1)C)/(s^d+C)$ gives the formula for $\mu_1=d-1+\lambda d_1$, i.e. $C=s^d(d/\mu_1(s)-1)$. If $s<s'$ in the interval were both compatible with $C$, then $0<\mu_1(s')<\mu_1(s)\le d$ by Lemma 2.2, so $C=s'^d(d/\mu_1(s')-1)>s^d(d/\mu_1(s)-1)=C$, absurd. ∎
+
+### 2.3 Proof of Theorem C, $d=2$
+Radii are $s$ with $x=s^2\ne-C$, $\psi(x)=A$.
+
+**$C<0$**, $M=-C$. Put $\phi(x)=\frac12\log x+\frac{\lambda-1}{\lambda^2x}$, so $\psi=\phi-\frac{2}{\lambda^2(M-x)}$; note $(\lambda-1)/\lambda^2\le\frac14$.
+*Inner radii ($x<M$).* $x>1$ by Lemma 2.3(i). $\psi''=-\frac1{2x^2}+\frac{2(\lambda-1)}{\lambda^2x^3}-\frac{4}{\lambda^2(M-x)^3}<0$, because for $\lambda>1$, $x>1$ the second term is $\le\frac1{2x^3}<\frac1{2x^2}$. So there are at most two inner radii.
+*Outer radii ($x>M$).* $x^2\psi'(x)=\frac x2-\frac1{\lambda^2}\big[\frac{2x^2}{(x-M)^2}+\lambda-1\big]$ is strictly increasing: at most two outer radii.
+*Not both kinds.* $\phi'(x)=\frac1{2x}-\frac{\lambda-1}{\lambda^2x^2}>0$ for $x\ge1$. If $x<M<y$ both solve $\psi=A$, then $x>1$ and $A=\psi(x)<\phi(x)<\phi(y)<\psi(y)=A$, absurd. So $|S(A,C)|\le2$.
+
+**$C=0$.** $\psi=\frac12\log x+\frac{\lambda+1}{\lambda^2x}$ has one critical point: at most two radii.
+
+**$C>0,\ \lambda\ge1$.** $2\lambda^2x^2(x+C)^2\psi'(x)=(x+C)^2[\lambda^2x-2(\lambda-1)]-4x^2$. For $x>x_c:=2(\lambda+1)/\lambda^2$ the bracket exceeds 4, so the expression is $\geq x^2[\lambda^2x-2(\lambda+1)]>0$: at most one radius has $s^2\ge x_c$. The others have $s^2<x_c\le4$; $J_1(s)\ge\frac s2(1-\frac{s^2}8)>0$ on $(0,2]$, so by Lemma 2.3(ii) there is at most one of them. Total at most two.
+
+**$C>0,\ \lambda<1$.**
+$$2\lambda^2x^2(x+C)^2\psi'(x)=\lambda^2x^3+[2\lambda^2C-2-2\lambda]x^2+[\lambda^2C^2+4(1-\lambda)C]x+2(1-\lambda)C^2\tag{2.5}$$
+has at most two sign changes, so at most two positive zeros: at most three radii. ∎
+
+### 2.4 Proof of Theorem C, $d=3$
+$A=0$ gives at most one radius. Let $A\neq0$.
+
+**$C<0$, $M=-C$, $\lambda\le1$.** The coefficients of $P$ (degrees 6,5,3,2,0) are $\lambda^2$, $\lambda^2A$, $-(\lambda^2M+(1+2\lambda)A)$, $-\lambda^2AM$, $-2(1-\lambda)AM$. For $A>0$ the signs are $+\,+\,-\,-\,(-\text{ or }0)$: one change. For $A<0$: $+\,-\,?\,+\,(+\text{ or }0)$: two changes. At most two radii.
+
+**$C<0$, $\lambda>1$.** *Inner ($s^3<M$):* $s>\sqrt3$. Here $-3/(s^3+C)=3/(M-s^3)$ is convex and $\big(\frac1s-\frac{2(\lambda-1)}{\lambda^2s^3}\big)''=\frac2{s^5}\big(s^2-\frac{12(\lambda-1)}{\lambda^2}\big)\ge\frac2{s^5}(s^2-3)>0$. So $H$ is strictly convex: at most two inner radii.
+*Outer ($s^3>M$):* $s^4H'(s)=-s^2+\frac1{\lambda^2}\big[\frac{9s^6}{(s^3-M)^2}+6(\lambda-1)\big]$ is strictly decreasing: at most two outer radii.
+*Not both kinds.* $\chi(s)=\frac1s-\frac{2(\lambda-1)}{\lambda^2s^3}$ is decreasing for $s^2>\frac32$. If $r$ is inner and $s>r$ outer, then $r>\sqrt3$ and $-1/A=H(r)>\chi(r)>\chi(s)>H(s)=-1/A$, absurd. At most two radii.
+
+**$C=0$.** $P/s^3=\lambda^2s^3+\lambda^2As^2-(1+2\lambda)A$ has at most two sign changes.
+
+**$C>0$, $\lambda\ge1$.** $s^4H'(s)=-s^2+\frac1{\lambda^2}\big[\frac{9s^6}{(s^3+C)^2}+6(\lambda-1)\big]<-s^2+s_c^2$, $s_c^2:=(6\lambda+3)/\lambda^2\le9$: at most one radius has $s\ge s_c$, and the others lie in $(0,3)$, where $j_1>0$; by Lemma 2.3(ii) there is at most one of them.
+
+**$C>0$, $\lambda<1$.** Signs of $P$ for $A>0$: $+\,+\,?\,+\,+$, at most two radii. For $A<0$: $+\,-\,+\,-\,-$, at most three. ∎
+
+*Remarks.* (1) The bound is sharp: matched triples exist for $\lambda<1$, $C>0$, e.g. $d=2$: $(1.65947,4.71007,8.08010)$, $\lambda=0.230335$, $C=2.49295$; $d=3$: $(2.48087,5.48684,8.87021)$, $\lambda=0.305846$, $C=9.66171$ (existence certified by interval arithmetic in `reviews/scratch_M2b/v10_certify_triple.py`).
+(2) The degenerate static fields $E_0=1$ ($d=2$), $1/\rho$ ($d=3$) or $E_1=\rho^{1-d}\cos\theta$ occur only at radii with $\mu_0(s)=0$ or $\mu_1(s)=0$; they also admit at most two radii (`solution/notes/M2_count_and_linear_map.md`, 1.6). They are not needed below.
+(3) Checks: `code/check_T1.py` (identities), `code/check_T1_shape.py` (turning points for random parameters).
+
+---
+
+## 3. From the scattering problem to static fields
+
+### 3.1 Real fields attached to a far field
+Let $p_n(\rho),q_n(\rho)$ be the real radial solutions of $(\Delta+\varepsilon^2)u=0$ of angular order $n$, regular resp. singular at $0$, with $p_n\to\rho^n$, $q_n\to\rho^{-(n+p)}$ as $\varepsilon\to0$, except $q_0\to\log\rho$ for $d=2$:
+
+* $d=3$: $p_n=(2n+1)!!\,\varepsilon^{-n}j_n(\varepsilon\rho)$, $\;q_n=-\varepsilon^{n+1}y_n(\varepsilon\rho)/(2n-1)!!$;
+* $d=2$: $p_n=2^nn!\,\varepsilon^{-n}J_n(\varepsilon\rho)$, $\;q_n=-\frac{\pi\varepsilon^n}{2^n(n-1)!}Y_n(\varepsilon\rho)$ $(n\ge1)$, $\;q_0=\frac\pi2Y_0(\varepsilon\rho)-\ell\,p_0$, $\;\ell:=\log(\varepsilon/2)+\gamma_E$.
+
+Let $Y_{nm}$ be real orthogonal spherical harmonics ($d=2$: $\cos,\sin$) with $Y_{00}=1$, $Y_{11}=\cos\theta$. A solution of $(\Delta+\varepsilon^2)u=0$ for large $|x|$ is $u=\sum(P_{nm}p_n+Q_{nm}q_n)Y_{nm}$. Its *data* are
+$$a_{00}(u)=P_{00}\ (d=3),\qquad a_{00}(u)=Q_{00}\ (d=2),\qquad a_{nm}(u)=P_{nm}\ (n\ge1);$$
+the other coefficients are the *response*. For a domain $D$ let $E_0^D,E_1^D$ be the real linear combinations of $\operatorname{Re}U_D,\operatorname{Im}U_D$ with $(a_{00},a_{11})=(1,0)$ and $(0,1)$, whenever they exist and are unique ("canonical fields"). They are real solutions of the transmission problem of $D$ (without radiation condition) and depend only on $U_D$ near infinity.
+If $D,D'$ have the same far field, then $U_D=U_{D'}$ in the unbounded component of the complement of $\overline D\cup\overline{D'}$ (Rellich), hence $E_i^D=E_i^{D'}$ there.
+
+**Lemma 3.1 (static limit).** Let $\lambda_k\to\lambda_*>0$, $\varepsilon_k\to0$ $(\varepsilon_k>0)$, let $\mu_n(s)\neq0$ for all $n\ge0$ at $\lambda_*$ ($\mu_n=\infty$ is allowed when $b_n(s)=0$), and let $\partial D^k=\{(s+h_k(\omega))\omega\}$ with $\|h_k\|_{C^{2,\alpha}}\to0$. Then for large $k$ the fields $E_i^{D^k}$ exist and converge to the static fields $E_i$ of $B_s$ (parameters $A(s),C(s)$ for $\lambda_*$): locally uniformly, and, after pulling back by diffeomorphisms $\Theta_k\to\mathrm{id}$ in $C^{2,\alpha}$ with $\Theta_k(B_s)=D^k$, in $C^2$ on each closed side of the interface, with bounded $C^{2,\alpha}$ norms. Moreover $U_{D^k}=a_{00}E_0^{D^k}+a_{11}E_1^{D^k}$ with
+$$d=3:\ a_{00}=1+i\varepsilon(A(s)+o(1)),\ a_{11}=i\varepsilon+O(\varepsilon^3);\qquad d=2:\ \tfrac1{a_{00}}=\big(|\ell|-A(s)+\tfrac{i\pi}2+o(1)\big)(1+O(\varepsilon)),\ a_{11}=i\varepsilon+O(\varepsilon^2).\tag{3.1}$$
+
+*Proof.* (1) Fix $T>s+1$. For data $a$ with $\sum(1+n)T^{2n}|a_{nm}|^2<\infty$ consider in $B_T$ the real problem $\operatorname{div}(a_D\nabla\Psi)+b_D\Psi=0$, $a_D=b_D=\lambda_k$ in $D$, $a_D=1$, $b_D=\varepsilon^2$ outside, with $\partial_\rho\Psi=N_\varepsilon\Psi+J_\varepsilon a$ on $|x|=T$, where $N_\varepsilon$ multiplies order $n$ by $q_n'(T)/q_n(T)$ (by $p_0'(T)/p_0(T)$ if $d=2$, $n=0$) and $J_\varepsilon a$ has the coefficients $a_{nm}(p_n'q_n-p_nq_n')(T)/q_n(T)$ (resp. $a_{00}(q_0'p_0-q_0p_0')(T)/p_0(T)$).
+Its solutions are the solutions in $B_T$ whose Cauchy data on $|x|=T$ are those of the series with data $a$. As $\varepsilon\to0$ the multipliers tend to $-(n+p)/T$ and $(2n+p)T^{n-1}$ (to $0$ and $1/T$ if $d=2$, $n=0$) with errors $o(1)(1+n)$, resp. relative errors $o(1)$, uniformly in $n$.
+The weak form on $H^1(B_T)$ satisfies a Gårding inequality. For $D=B_s$, $\varepsilon=0$ its kernel is trivial: an order-$n$ element is $c\rho^{-(n+p)}$ outside and $c'b_n$ inside; if $b_n(s)\ne0$, then $\mu_n(s)c=0$; if $b_n(s)=0$, then $c=0$ and $c'b_n'(s)=0$, so $c'=0$. Pulled back by $\Theta_k$ (identity near $|x|=T$) the forms converge in operator norm. So the problem is uniquely solvable for large $k$, and $\Psi^k_{a^k}\circ\Theta_k\to\Psi_a$ in $H^1(B_T)$ if $a^k\to a$. Schauder estimates on both sides of the fixed interface $\partial B_s$ bound the $C^{2,\alpha}$ norms, so convergence holds in $C^2$ on each side.
+
+(2) Outgoing solutions are $q_n+i\gamma_np_n$ with $\gamma_n=\frac{\varepsilon^{2n+1}}{(2n-1)!!(2n+1)!!}$ ($d=3$), $\gamma_n=\frac{\pi\varepsilon^{2n}}{4^nn!(n-1)!}$ ($d=2$, $n\ge1$), and $q_0+(\ell-\frac{i\pi}2)p_0$ for $d=2$, $n=0$. The incident wave is $\sum i_{nm}p_nY_{nm}$ with $i_{00}=1$, $i_{11}=i\varepsilon$, $|i_{nm}|\le c^n\varepsilon^n/n!$. Hence $U_{D^k}=\Psi_a$ with $a_{nm}=i_{nm}+i\gamma_nQ_{nm}$ ($n\ge1$, or $d=3$), and for $d=2$: $P_{00}=1+(\ell-\frac{i\pi}2)a_{00}$. The response depends linearly, boundedly and with real coefficients on $a$.
+
+*$d=3$.* $|a-i|\le c\,\varepsilon|a|$, hence $a_{00}=1+i\varepsilon(A(s)+o(1))$, $a_{11}=i\varepsilon+O(\varepsilon^3)$, all other $a_{nm}=O(\varepsilon^2)$. Solving for the real combinations,
+$$E_0=(1+o(1))\operatorname{Re}U+O(\varepsilon^2)\operatorname{Im}U,\qquad E_1=(-A(s)+o(1))\operatorname{Re}U+\varepsilon^{-1}(1+o(1))\operatorname{Im}U\tag{3.2}$$
+have data $(1,0;O(\varepsilon^2))$ and $(0,1;O(\varepsilon))$.
+
+*$d=2$.* For the static ball $P_{00}=-A(s)a_{00}$; so $P_{00}=(-A(s)+o(1))a_{00}+O(\varepsilon(1+|a_{00}|))$, while $a_{11}=i\varepsilon+O(\varepsilon^2(1+|a_{00}|))$ and the other $a_{nm}$ are $O(\varepsilon^2(1+|a_{00}|))$. This gives (3.1). With $\zeta=1/a_{00}$, the field $\zeta U$ has data $(1,\,i\varepsilon\zeta+O(\varepsilon^2|\ell|);\,O(\varepsilon^2|\ell|))$, so $\operatorname{Im}a_{11}(\zeta U)=\varepsilon|\ell|(1+o(1))$, $\operatorname{Re}a_{11}(\zeta U)=O(\varepsilon)$, and
+$$E_1=\frac{\operatorname{Im}(\zeta U)}{\operatorname{Im}a_{11}(\zeta U)},\qquad E_0=\operatorname{Re}(\zeta U)-\frac{\operatorname{Re}a_{11}(\zeta U)}{\operatorname{Im}a_{11}(\zeta U)}\operatorname{Im}(\zeta U)\tag{3.3}$$
+have data $(0,1;O(\varepsilon))$ and $(1,0;O(\varepsilon^2|\ell|))$.
+In both cases the data converge to those of the static fields, and (1) gives the claim. ∎
+
+### 3.2 Domains with the same far field have the same static limit
+**Lemma 3.2.** Let $\lambda_k\to\lambda_*>0$, $\varepsilon_k\to0$, let $s,s'$ be non-resonant for $\lambda_*$, and let $D^k,D'^k$ be domains with the same far field for $(\lambda_k,\varepsilon_k)$ such that $D^k-a^k\to B_s$, $D'^k-a'^k\to B_{s'}$ (in the sense of Lemma 3.1). Then the far field is not zero for large $k$, $a^k-a'^k\to0$, and $A(s)=A(s')$, $C(s)=C(s')$.
+
+*Proof.* Translating a domain by $-b$ multiplies its total field by a phase and translates it. So Lemma 3.1 applies to $D^k-a^k$. The order-0 decaying coefficient of its total field is $A(s)+o(1)$ for $d=3$, with $A(s)=-\lambda_* s\,d_0(s)F\neq0$ because $b_1(s)\ne0$, and $a_{00}\neq0$ for $d=2$. So the far field is not zero. If $\overline{D^k}\cap\overline{D'^k}=\emptyset$, the common scattered field would extend to an entire radiating solution, i.e. to $0$. So the closures intersect, $a^k-a'^k$ is bounded, and we may assume $a^k=0$, $a'^k\to a'$ (subsequence).
+$d=3$: by (3.1) and Lemma 3.1, $U\to1+A(s)/|x|$ and $U\to1+A(s')/|x-a'|$ for large $|x|$; so $A(s)=A(s')\ne0$, $a'=0$. $d=2$: $U/a_{00}\to\log|x|-A(s)$ and $U/a_{00}'\to\log|x-a'|-A(s')$, where by (3.1) $a_{00}/a_{00}'\to1$; again $a'=0$, $A(s)=A(s')$.
+The canonical fields $E_1$ of $D^k$ and of $D'^k-a'^k$ then have the same limit near infinity (they are combinations of $U$ and $U(\cdot+a'^k)$, $a'^k\to0$, with the normalization of 3.1), i.e. $(\rho+C(s)\rho^{1-d})\cos\theta=(\rho+C(s')\rho^{1-d})\cos\theta$. ∎
+
+### 3.3 Two different domains near the same regular sphere have different far fields
+Let $\Lambda_s$ be the Dirichlet-to-Neumann map of $\Delta+1$ in $B_s$ (it multiplies $\mathcal H_n$ by $d_n(s)/s$). For $\kappa\in L^2(S^{d-1})$, $\varphi\in C^\infty(S^{d-1})$ and the static fields $E_i$ of $B_s$ put
+$$B_i(\kappa,\varphi)=\int_{S^{d-1}}\kappa\,\big\{\eta\,[\partial_\rho E_i^+\,\Lambda_s\varphi+\nabla_tE_i\cdot\nabla_t\varphi]-\lambda E_i\varphi\big\}\,d\omega\qquad(\text{values on }|x|=s).$$
+$$(I_s):\qquad B_0(\kappa,\cdot)=B_1(\kappa,\cdot)=0\ \Longrightarrow\ \kappa=0 .$$
+For $Y\in\mathcal H_n$, $B_i(\kappa,Y)$ is $-\mu_n s^{-(n+p+1)}$ times the $L^2$-product of $Y$ with the first-order response (1.3) to the displacement $\kappa$ (`code/check_H.py`, and `reviews/scratch_T2/d_nonaxi.py` for non-zonal harmonics). In particular
+$$B_0(\kappa,Y)=g_n(\kappa,Y),\qquad g_n=\frac{\eta Y_0d_n}{s^2}-\lambda F=-\frac{\mu_n}{s^{n+p+1}}G_n .\tag{3.4}$$
+So $(I_s)$ holds if $G_n(s)\neq0$ for all $n$.
+
+**Lemma 3.3.** Let $\lambda_k\to\lambda_*$, where either $\lambda_k=1$ for all $k$ or $\lambda_*\neq1$; let $\varepsilon_k\to0$, let $s$ be regular for $\lambda_*$, and let $D^k,D'^k$ be domains with boundaries $\{(s+h_k)\omega\}$, $\{(s+h_k')\omega\}$, $h_k,h_k'\to0$ in $C^{2,\alpha}$, with the same far field for $(\lambda_k,\varepsilon_k)$. Then $D^k=D'^k$ for all large $k$.
+
+*Proof.* Otherwise $\kappa=h-h'\ne0$ for infinitely many $k$; we drop $k$. Put $U=E_i^D$, $U'=E_i^{D'}$, $a=1+\eta\chi_D$, $b=\varepsilon^2+(\lambda-\varepsilon^2)\chi_D$, and $a',b'$ with $D'$. $D,D'$ are star-shaped about $0$, so the complement of $D\cup D'$ is connected and $W:=U-U'=0$ there.
+
+*Identity.* Let $w$ be continuous near $\overline{D\cup D'}$, $C^2$ up to $\partial D'$ from both sides, $(\Delta+1)w=0$ in $D'$, $\lambda\partial_\nu w^-=\partial_\nu w^+$ on $\partial D'$, and $r_w=(\Delta+\varepsilon^2)w$ outside $D'$. Subtract the weak equations of $U$ and $U'$ tested with $w$ (cut off where $W=0$) and integrate by parts on both sides of $\partial D'$:
+$$\int(a-a')\nabla U\cdot\nabla w-(b-b')Uw=-\int(a'\nabla W\cdot\nabla w-b'Ww)=\int_{D\setminus D'}W\,r_w .\tag{3.5}$$
+*Main term.* On the ray through $\omega$ the set $D\setminus D'$ (if $\kappa(\omega)>0$) or $D'\setminus D$ (if $\kappa(\omega)<0$) has length $|\kappa(\omega)|$ and touches $x'=(s+h'(\omega))\omega\in\partial D'$. By Lemma 3.1, $\nabla U$ at $x'$ is $\nabla E_i^-(s\omega)+o(1)$ if $\kappa>0$ and $\nabla E_i^+(s\omega)+o(1)$ if $\kappa<0$; second derivatives are bounded; and $\partial_\nu E^-\partial_\nu w^+=\partial_\nu E^+\partial_\nu w^-$ since $\lambda\partial_\nu E^-=\partial_\nu E^+$, $\partial_\nu w^+=\lambda\partial_\nu w^-$. With $\varphi(\omega)=w(x')$ the left side of (3.5) equals
+$$s^{d-1}\int\kappa\,\{\eta[\partial_\rho E_i^+\,\partial_\nu w^-+\nabla_tE_i\cdot\nabla_t\varphi]-\lambda E_i\varphi\}\,d\omega+\mathrm{Err},\quad |\mathrm{Err}|\le o(1)\int|\kappa|(|\varphi|+|\eta||\nabla w|)+c\int\kappa^2\|w\|_{C^2}.$$
+$W=0$ on $\partial D$ and $\nabla W$ is bounded, so $|W|\le c|\kappa|$ in $D\setminus D'$ and the right side of (3.5) is $\le c\int\kappa^2\|w\|_{C^2}$.
+
+*Choice of $w$.* Given $\varphi\in C^{2,\alpha}(S^{d-1})$ let $w^-$ solve $(\Delta+1)w^-=0$ in $D'$, $w^-(x')=\varphi(\omega)$ (unique for small $h'$, as $b_n(s)\neq0$), and let $w^+$ be a $C^{2,\alpha}$ extension with $w^+=w^-$, $\partial_\nu w^+=\lambda\partial_\nu w^-$ on $\partial D'$ (Whitney extension with the $C^{1,\alpha}$ gradient field $\nabla w^-+\eta(\partial_\nu w^-)\nu$). Then $\|w\|_{C^2}\le c\|\varphi\|_{C^{2,\alpha}}$ and, by (DN), $\|\partial_\nu w^--\Lambda_s\varphi\|_{L^2}\le o(1)\|\varphi\|_{H^1}$. Hence, with $B_i$ formed for $\lambda_*$ (if $\lambda_*\neq1$ the change from $\lambda_k$ to $\lambda_*$ is absorbed in the first term),
+$$|B_i(\kappa,\varphi)|\le o(1)\|\kappa\|_{L^2}\big(\|\varphi\|_{L^2}+|\eta|\,\|\varphi\|_{H^1}\big)+c\|\kappa\|_{L^2}^2\,\|\varphi\|_{C^{2,\alpha}} .\tag{3.6}$$
+*Case $\lambda=1$.* $B_0(\kappa,\varphi)=-F\int\kappa\varphi$, $F\neq0$. With $\varphi=-\kappa/F$, $\|\varphi\|_{C^{2,\alpha}}\to0$, (3.6) gives $\|\kappa\|^2\le o(1)\|\kappa\|^2$: contradiction.
+
+*Case $\lambda_*\ne1$.* $|g_n|\ge c(1+n)$ for large $n$, because $Y_0=\lambda d_0F\neq0$. Let $Z=\{n:g_n=0\}$ (finite) and $\Pi_Z$ the projection onto these orders. The function $\varphi$ with $\Pi_n\varphi=\Pi_n\kappa/g_n$ ($n\notin Z$), $\Pi_n\varphi=0$ ($n\in Z$) is the trace of the solution of the Robin problem $(\Delta+1)w=0$ in $B_s$, $\eta\frac{Y_0}{s}\partial_\rho w-\lambda Fw=\kappa-\Pi_Z\kappa$, so $\|\varphi\|_{H^1}\le c\|\kappa\|_{L^2}$ and $\|\varphi\|_{C^{2,\alpha}}\le c\|\kappa\|_{C^{1,\alpha}}\to0$. (3.6) with $i=0$ gives $\|\kappa-\Pi_Z\kappa\|^2\le o(1)\|\kappa\|^2$. So a subsequence of $\kappa/\|\kappa\|$ converges in $L^2$ to some $\kappa_*$ in the range of $\Pi_Z$, $\|\kappa_*\|=1$.
+Dividing (3.6) by $\|\kappa\|$ for fixed smooth $\varphi$ and $i=0,1$ gives $B_0(\kappa_*,\cdot)=B_1(\kappa_*,\cdot)=0$, so $\kappa_*=0$ by $(I_s)$: contradiction. ∎
+
+**Lemma 3.4 (regular versus non-resonant).** There is a countable set $\Lambda_1\subset(0,\infty)\setminus\{1\}$ such that for every $\lambda\in(0,\infty)\setminus\Lambda_1$ (in particular for $\lambda=1$) every non-resonant radius is regular.
+
+*Proof.* $\lambda=1$: $G_n=s^{n+p+1}F/\mu_n\ne0$. Let $\lambda\neq1$, $s$ non-resonant, and suppose $0\neq\kappa$ is in the kernel of $B_0$ and $B_1$. By (1.3) and (3.4), $G_n(s)\Pi_n\kappa=0$ for all $n\ge0$ and $K_n^-(s)\Pi_n(\cos\theta\,\Pi_{n-1}\kappa)+K_n^+(s)\Pi_n(\cos\theta\,\Pi_{n+1}\kappa)=0$ for all $n\geq1$. By (1.4) (with $Y_0=\lambda d_0F\neq0$, because $b_1(s)\neq0$) $G_n(s)\neq0$ for large $n$, so only finitely many $\Pi_n\kappa$ are non-zero. Let $N$ be the largest $n$ with $\Pi_n\kappa\neq0$. Then $G_N(s)=0$, and the second relation for $n=N+1$ gives $K_{N+1}^-(s)=0$, because $\Pi_{N+1}(\cos\theta\,Y)\neq0$ for $0\ne Y\in\mathcal H_N$ (the polynomial $x_1Y(x)$ is not divisible by $|x|^2$). $N\ne1$, since $G_1(s)$ is a non-zero multiple of $Y_0$. As $F\neq0$, $G_N(s)=0$ means $\eta d_0d_N=s^2$, i.e. $\lambda=1+s^2/(d_0(s)d_N(s))$; inserting this in $K_{N+1}^-(s)=0$ gives $f_N(s):=\lambda s^2-(\lambda-1)(\lambda d_1d_{N+1}+N+1+p)=0$. $f_N$ is meromorphic on $(0,\infty)$; as $s\to0$, $d_0\sim-s^2/d$, $d_n\to n$, so $f_N\to d(2N^2-d)/N^2\neq0$ for $N\ge2$, and $f_0\to-\infty$. So $f_N$ has countably many zeros. Hence there are only countably many pairs $(\lambda,s)$, $\lambda\neq1$, with $s$ non-resonant and not regular. ∎ (`code/check_T3.py`, (f))
+
+---
+
+## 4. The local obstruction near a matched triple
+
+### 4.1 Statement
+For $0<r_2<r_3$ and $C>0$ let $g>0$ be given by
+$$g^2=\frac{r_2^2r_3^2}{C}\ \ (d=2),\qquad g^2=\frac{2\,r_2^2r_3^2\,(r_2^2+r_2r_3+r_3^2)}{3\,C\,(r_2+r_3)}\ \ (d=3).\tag{4.1}$$
+
+**Theorem 4.1.** Let $0<\lambda_*<1$ and let $r_1<r_2<r_3$ be a matched triple for $\lambda_*$ with parameters $(A,C)$ (so $C>0$, and $A<0$ if $d=3$). Assume that at $\lambda_*$
+
+* (N1) $r_1,r_2,r_3$ are non-resonant;
+* (N2) $G_n(r_2)\neq0$ and $G_n(r_3)\neq0$ for all $n\ge0$;
+* (N3) $U_n(r_2)\neq U_n(r_3)$ for $n=1$ and for all $n\geq3$;
+* (N4) $D_2(r_2)\neq D_2(r_3)$;
+* (N5) $g>r_1$.
+
+Let $\lambda_k\to\lambda_*$, $\varepsilon_k\to0$ $(\varepsilon_k>0)$, and let $D_1^k,D_2^k,D_3^k$ be domains whose boundaries converge in $C^{2,\alpha}$ to the spheres $|x|=r_1,r_2,r_3$. Then for all large $k$ the three domains do not all have the same far field for $(\lambda_k,\varepsilon_k)$.
+
+*Idea.* The common exterior field is defined outside $D_1$, so near $\partial D_2$ and $\partial D_3$ it is analytic with uniform bounds. $D_2$ and $D_3$ give two equations for each angular order. Eliminating the field $E_1$ leaves a two-term recursion for the field $E_0$ whose solutions either grow like $g^n$, which is impossible because the field exists down to radius $r_1<g$, or are of the size of the forcing. The forcing is the part of the plane wave of order 2. At this order the two equations then contradict each other.
+
+*Conventions for the proof.* Suppose that the far fields are equal for a sequence $k\to\infty$. We drop $k$. $o(1)$ and $O(\cdot)$ refer to $k\to\infty$; $a\lesssim b$ means $a\le cb$ with $c$ independent of $k$ and of the angular order $n$. $|\cdot|$ on $\mathcal H_n$ is the $L^2(S^{d-1})$ norm. *Zonal* means invariant under rotations about $e_1$ ($d=2$: even in $\theta$).
+For large $k$ the closure of $D_j$ lies in $D_{j+1}$. By Rellich's lemma and unique continuation the total field of $D_1$ equals that of $D_2$ outside $D_2$ and that of $D_3$ outside $D_3$. So there is one field $U$ outside $D_1$, and the canonical fields $E_i:=E_i^{D_1}$ $(i=0,1)$ are real solutions of $(\Delta+\varepsilon^2)E_i=0$ outside $D_1$, for which $D_2$ and $D_3$ both solve the transmission problem. Nothing else about $D_1$ is used.
+By Lemma 3.1, $E_i$ tends to the static field with parameters $(A,C)$, uniformly on compact subsets of $\{|x|>r_1\}$. For $|x|>r_1+o(1)$ write
+$$E_i=\sum_n\big[p_n(\rho)P_n^{(i)}(\omega)+q_n(\rho)Q_n^{(i)}(\omega)\big],\qquad P_n^{(i)},Q_n^{(i)}\in\mathcal H_n .$$
+
+### 4.2 Step 0: choice of the origin
+*After translating the three domains by a common vector $o(1)$ we have $Q_1^{(0)}=0$.*
+The total field of $D-b$ is $e^{-i\varepsilon b\cdot e_1}U(\cdot+b)$. So the canonical fields $E_i^b$ of $D_1-b$ are the elements with data $(1,0)$, $(0,1)$ in the real span of $E_0(\cdot+b),E_1(\cdot+b)$. For the static fields, $E_0(\cdot+b)$ has data $(1,0)$ and $E_1(\cdot+b)$ has data $(b_1,1)$ ($d=3$), $(0,1)$ ($d=2$). Hence $E_0^b=E_0(\cdot+b)+o(1)$, uniformly for $|b|\le\beta_0$ ($\beta_0$ small) and on compact subsets of $|x|>r_1+\beta_0$. Identify $\mathcal H_1$ with $\mathbb R^d$ by $v\mapsto v\cdot\omega$. The decaying coefficient of order 1 of $E_0^b$ is $b+o(1)$ for $d=2$ and $-Ab+o(1)$ for $d=3$, uniformly and continuously in $b$. By Brouwer's theorem it vanishes for some $b=o(1)$. The translated domains still converge to the spheres $|x|=r_j$. From now on $Q_1^{(0)}=0$.
+
+### 4.3 Step 1: size of the data
+Put $\varpi=\varepsilon^2$ for $d=3$, $\varpi=\varepsilon/|\log\varepsilon|$ for $d=2$. By definition $P_0^{(0)}=1$, $P_0^{(1)}=0$ ($d=3$), $Q_0^{(0)}=1$, $Q_0^{(1)}=0$ ($d=2$), and the $\cos\theta$-components of $P_1^{(0)},P_1^{(1)}$ are $0$ and $1$. For $n\ge1$ let $\dot P_n^{(i)}=P_n^{(i)}$, except $\dot P_1^{(1)}=P_1^{(1)}-\cos\theta$. Let $Z_n=P_n(\cos\theta)$ ($d=3$), $Z_n=\cos n\theta$ ($d=2$).
+*For every $T>1$ and all $n\ge1$, with constants depending on $T$:*
+$$|\dot P_n^{(i)}|\lesssim\varpi T^{-n};\qquad\text{zonal part of }P_2^{(1)}=\varpi(\kappa_*+o(1))Z_2,\quad\kappa_*=\tfrac A3\ (d=3),\ \ \kappa_*=-\tfrac\pi8\ (d=2);\tag{4.2}$$
+$$|P_n^{(1)}|\le o(1)\,\varpi T^{-n}\ (n\ge4\text{ even}),\qquad|\dot P_n^{(0)}|\le o(1)\,\varpi T^{-n}\ (n\geq1\text{ odd}).\tag{4.3}$$
+
+*$d=3$.* The growing part of order $n$ of $U$ is $P_n(U)=i_n+i\gamma_nQ_n(U)$ with $i_n=\frac{i^n\varepsilon^n}{(2n-1)!!}Z_n$, $\gamma_n=\frac{\varepsilon^{2n+1}}{(2n-1)!!(2n+1)!!}$, and $|Q_n(U)|\lesssim t^n$ for a fixed $t>r_1$. $i_n$ is real for even $n$ and imaginary for odd $n$. Insert this in (3.2).
+$n=2$: $P_2^{(1)}=(-A+o(1))(-\frac{\varepsilon^2}3)Z_2+O(\varepsilon^4)$ and $P_2^{(0)}=O(\varepsilon^2)$.
+$n\ge3$: $P_n^{(1)}=O(\varepsilon^n)$ for even $n$ and $O(\varepsilon^{n-1})$ for odd $n$; $P_n^{(0)}=O(\varepsilon^n)$ for even $n$ and $O(\varepsilon^{n+2})$ for odd $n$.
+$n=1$: the components orthogonal to $\cos\theta$ come only from $i\gamma_1Q_1(U)$. In $E_1$ the largest term is $\varepsilon^{-1}\gamma_1\operatorname{Re}Q_1(U)$; since $\operatorname{Re}U=(1+o(1))E_0+O(\varepsilon^3)E_1$ and $Q_1^{(0)}=0$, it is $O(\varepsilon^2\cdot\varepsilon^3)$. The other terms are $O(\varepsilon^4)$.
+The factors $1/(2n-1)!!$ give the decay $T^{-n}$.
+
+*$d=2$.* With $\zeta=1/a_{00}$ write $\zeta U=E_0+(\varrho+i)\nu E_1$, $\nu=\operatorname{Im}a_{11}(\zeta U)$, $\varrho=\operatorname{Re}a_{11}(\zeta U)/\nu$; by (3.1) and the lines after it $\nu=\varepsilon|\ell|(1+o(1))$, $\varrho=O(1/|\ell|)$, and $|\ell|=|\log\varepsilon|(1+o(1))$. The growing part of order $n\geq1$ of $\zeta U$ is $P_n(\zeta U)=\zeta i_n+i\gamma_n\big[Q_n^{(0)}+(\varrho+i)\nu Q_n^{(1)}\big]$ with $i_n=\frac{2i^n\varepsilon^n}{2^nn!}Z_n$, $\gamma_n=\frac{\pi\varepsilon^{2n}}{4^nn!(n-1)!}$. By (3.3)
+$$P_n^{(1)}=\tfrac1\nu\operatorname{Im}P_n(\zeta U),\qquad P_n^{(0)}=\operatorname{Re}P_n(\zeta U)-\varrho\operatorname{Im}P_n(\zeta U).$$
+$n=2$: $\operatorname{Im}(\zeta i_2)=-\frac{\varepsilon^2}4(\frac\pi2+o(1))Z_2$, so $P_2^{(1)}=-\frac\pi8\frac{\varepsilon}{|\ell|}(1+o(1))Z_2+O(\varepsilon^3)$. $n\geq3$: $P_n^{(1)}=O(\varepsilon^{n-1})$. $n=1$, component $\sin\theta$: $P_1^{(1)}=\frac{\gamma_1}\nu(Q_1^{(0)}+\varrho\nu Q_1^{(1)})=O(\varepsilon^2)$ because $Q_1^{(0)}=0$. Finally $P_n^{(0)}=O(|\ell|\varepsilon^n)$ for $n\geq2$, and the $\sin\theta$-component of $P_1^{(0)}$ is $O(\varepsilon^3|\ell|)$. So for $d=2$ all data except $P_2^{(1)}$ are $o(\varpi)T^{-n}$. ∎(Step 1)
+
+### 4.4 Reference radii and unknowns
+$A(s)$ and $C(s)$ depend on $\lambda$. Because $A'=\mp G_0$, $C'=K_1^-$, the Jacobian of $(a,b)\mapsto(A(a)-A(b),C(a)-C(b))$ at $(r_2,r_3)$ is $\mp G_0(r_2)G_0(r_3)(U_1(r_2)-U_1(r_3))\ne0$. So for $\lambda$ near $\lambda_*$ there are radii $r_2(\lambda),r_3(\lambda)$, continuous in $\lambda$ and equal to $r_2,r_3$ at $\lambda_*$, that are compatible for $\lambda$ with common parameters $(A_\lambda,C_\lambda)\to(A,C)$. From now on $r_2,r_3$ denote $r_2(\lambda_k),r_3(\lambda_k)$ and $E_i^0$ the static fields with parameters $(A_{\lambda_k},C_{\lambda_k})$.
+Put $\delta U_n=U_n(r_2)-U_n(r_3)$, $\delta V_n=V_n(r_2)-V_n(r_3)$. With the values of 2.1, (1.4) gives the limits $2(r_2^2-r_3^2)$ and $-2C(r_2^{-2}-r_3^{-2})$ for $d=2$, $-\frac2A(r_2^3-r_3^3)$ and $\frac{3C}A(r_2^{-2}-r_3^{-2})$ for $d=3$. Hence $|\delta V_n/\delta U_n|\to g^{-2}$, locally uniformly in $\lambda$. Together with (N2)–(N4) this gives, with bounds independent of $k$,
+$$|\delta U_n|\gtrsim1\ (n=1,\ n\geq3),\qquad\limsup_{n\to\infty}\sup_k|\delta V_n/\delta U_n|\le g^{-2},\qquad |U_n(r_j)|+|V_n(r_j)|\lesssim1,\qquad|D_2(r_2)-D_2(r_3)|\gtrsim1.\tag{4.4}$$
+By (N5) we can fix $r_1<t_0<t_1<t_2<t_3<\min(r_2,g)$ with $t_1=t_0^{1/4}t_3^{3/4}$.
+
+Let $x_n^{(i)}\in\mathcal H_n$ be the deviation of the response of $E_i$ from that of $E_i^0$: $x_n^{(i)}=Q_n^{(i)}$, except $x_0^{(0)}=Q_0^{(0)}-A_\lambda$ ($d=3$), $x_0^{(0)}=P_0^{(0)}+A_\lambda$, $x_0^{(1)}=P_0^{(1)}$ ($d=2$), and $x_1^{(1)}=Q_1^{(1)}-C_\lambda\cos\theta$. For $t>r_1$ put $|x|_t=\sup_{n,i}t^{-n}|x_n^{(i)}|$. Since $e_i:=E_i-E_i^0\to0$ uniformly on $|x|=t_0$, $|x|_{t_0}\to0$. By Step 0, $x_1^{(0)}=0$.
+
+### 4.5 Step 2: compatibility maps
+Let $s\in\{r_2,r_3\}$, $\sigma>0$ small, and let $\mathcal Z$ be the space of bounded holomorphic functions on $\mathcal U=\{z\in\mathbb C^d:\operatorname{dist}(z,\{|x|=s\})<\sigma\}$ with the sup norm. For small $h\in C^{2,\alpha}(S^{d-1};\mathbb C)$ let $\Theta_h(y)=y+\chi(|y|)h(y/|y|)\,y/|y|$ on $\overline{B_s}$, $\chi$ a cut-off, $\chi=1$ near $s$ and $\chi=0$ near $0$. For real $h$ it maps $B_s$ onto $D_h=\{\rho<s+h(\omega)\}$.
+The problem $(\Delta+1)v=0$ in $D_h$, $v=E$ on $\partial D_h$ becomes $L_hw+w=0$ in $B_s$, $w=E\circ\Theta_h$ on $\partial B_s$ for $w=v\circ\Theta_h$. The coefficients of $L_h$ are analytic in $(h,\partial h,\partial^2h)$, so the problem makes sense for complex $h$. $L_h-\Delta$ is small from $C^{2,\alpha}$ to $C^{0,\alpha}$, and $\Delta+1$ with Dirichlet data is an isomorphism because $b_n(s)\ne0$ for all $n$. So $w$ is an analytic function of $(E,h)\in\mathcal Z\times C^{2,\alpha}$, linear in $E$. Put
+$$\mathcal N(E,h)=\big[(\nabla E)\circ\Theta_h-\lambda(D\Theta_h)^{-T}\nabla w\big]\cdot(D\Theta_h)^{-T}\tfrac{y}{|y|}\Big|_{|y|=s},\qquad\mathcal N:\mathcal Z\times\{\|h\|_{C^{2,\alpha}}<c\}\to C^{1,\alpha}(S^{d-1};\mathbb C).$$
+$\mathcal N$ is analytic, linear in $E$, and equivariant under rotations. For real $h$, $\mathcal N(E,h)=0$ if and only if $D_h$ solves the transmission problem with exterior field $E$.
+
+*Linear parts.* For a field $e$ with order-$n$ part $e_n(\rho)Y$ put $\hat q_n[e]=-\frac{s^{n+p+1}}{\mu_n}\big(e_n'(s)-\frac{\lambda d_n}se_n(s)\big)Y$. Then $\mathcal N(e,0)$ has the order-$n$ part $-\frac{\mu_n}{s^{n+p+1}}\hat q_n[e]$, and
+$$\hat q_n[P\rho^n+Q\rho^{-(n+p)}]=Q-D_nP.$$
+By (1.3), $\partial_h\mathcal N(E_0^0,0)$ multiplies $\mathcal H_n$ by $\frac{\mu_n}{s^{n+p+1}}G_n=\lambda F-\eta\frac{Y_0}{s^2}d_n$, i.e. $\partial_h\mathcal N(E_0^0,0)\kappa=\lambda F\kappa-\eta\frac{Y_0}s\Lambda_s\kappa$; and the order-$n$ part of $\partial_h\mathcal N(E_1^0,0)\kappa$ is $\frac{\mu_n}{s^{n+p+1}}\big[K_n^-\Pi_n(\cos\theta\,\kappa_{n-1})+K_n^+\Pi_n(\cos\theta\,\kappa_{n+1})\big]$.
+$\Lambda_s$ is a first-order elliptic operator, $\eta Y_0\neq0$ and $G_n(s)\neq0$ for all $n$. So $\partial_h\mathcal N(E_0^0,0):C^{2,\alpha}\to C^{1,\alpha}$ is an isomorphism. By the analytic implicit function theorem there is an analytic map $\mathcal S$ from $\{\|E-E_0^0\|_{\mathcal Z}<c_0\}$ to $C^{2,\alpha}$ such that for small $h$: $\mathcal N(E,h)=0\iff h=\mathcal S(E)$.
+
+By continuity of $d_n,\mu_n,G_n$ in $(\lambda,s)$ and the locally uniform limits (1.4), $c$, $c_0$ and all constants in 4.5–4.7 can be chosen uniformly for $\lambda$ near $\lambda_*$ and $s$ near the radii $r_2,r_3$ of $\lambda_*$, i.e. independently of $k$.
+For $s=r_j$, $j=2,3$, the boundary of $D_j$ is $\{(s+h_j)\omega\}$ with $h_j\to0$ in $C^{2,\alpha}$, and $E_0,E_1\in\mathcal Z$ because their expansions converge for $|x|>r_1+o(1)$. So $h_j=\mathcal S(E_0)$ and $\mathcal N(E_1,\mathcal S(E_0))=0$. Since $\mathcal N(E_1^0,0)=0$ and $\mathcal S(E_0^0+e_0)=\kappa+O(\|e_0\|^2_{\mathcal Z})$ with $\kappa_n=\hat q_n[e_0]/G_n$, this reads
+$$0=\mathcal N(e_1,0)+\partial_h\mathcal N(E_1^0,0)\kappa+\mathcal R_s,\qquad\|\mathcal R_s\|_{C^{1,\alpha}}\lesssim\|E_1^0\|_{\mathcal Z}\|e_0\|_{\mathcal Z}^2+\|e_0\|_{\mathcal Z}\|e_1\|_{\mathcal Z},\tag{4.5}$$
+$$\mathcal R_s=\mathcal N(E_1^0,\mathcal S(E_0^0+e_0))-\partial_h\mathcal N(E_1^0,0)\kappa+\mathcal N(e_1,\mathcal S(E_0^0+e_0))-\mathcal N(e_1,0).$$
+
+**Lemma 4.2 (the remainder is analytic in the angle).** For $\tau>0$ let $\mathcal G_\tau$ be the set of complex rotations $e^{i\tau'L}$, $|\tau'|\le\tau$, $L$ a unit generator (rotation in a 2-plane with angular speed 1), and let $\mathcal E=\max_i\sup_{g\in\mathcal G_\tau}\|e_i\circ g\|_{\mathcal Z}$. If $\mathcal E\le c_0$, then $|\Pi_n\mathcal R_s|\lesssim(n+1)^{1/2}e^{-n\tau}\mathcal E^2$.
+
+*Proof.* Fix $L$. For real $t$, equivariance and $E_0^0\circ e^{tL}=E_0^0$ give $\mathcal R_s\circ e^{tL}=\Phi(t)$, where $\Phi(t)$ is the expression $\mathcal R_s$ with $e_i$ replaced by $e_i\circ e^{tL}$ and $E_1^0$ by $E_1^0\circ e^{tL}$. $\Phi$ extends holomorphically to $|\operatorname{Im}t|<\tau$ with values in $C^{1,\alpha}(S^{d-1};\mathbb C)$, and $\|\Phi\|\lesssim\mathcal E^2$ there; $\mathcal N$ is linear in its first argument, so $E_1^0\circ e^{tL}$ has to be bounded only.
+For real $t$, $\Pi_n\Phi(t)=(\Pi_n\mathcal R_s)\circ e^{tL}$. Both sides are holomorphic, so this holds for $|\operatorname{Im}t|<\tau$. Hence $f=\Pi_n\mathcal R_s\in\mathcal H_n$ satisfies $|f\circ e^{i\tau'L}|\lesssim\mathcal E^2$ for all $L$ and $|\tau'|<\tau$. On $\mathcal H_n$ the map $f\mapsto f\circ e^{i\tau'L}$ is $\exp(\tau'\hat L)$ with $\hat L$ self-adjoint and with eigenvalues $-n,\dots,n$ ($d=2$: $\pm n$). So $|f\circ e^{i\tau'L}|^2=\langle\exp(2\tau'\hat L)f,f\rangle$. The average of $\exp(2\tau'\hat L)$ over all unit generators commutes with rotations. By Schur's lemma it is a multiple of the identity on $\mathcal H_n$ ($d=2$: average over $\pm L$), and the trace shows that the multiple is $\frac1{2n+1}\sum_{|m|\le n}e^{2m\tau'}$ ($d=3$), $\cosh2n\tau'$ ($d=2$). Both are $\ge\frac{e^{2n\tau'}}{2n+1}$. Let $\tau'\to\tau$. ∎
+
+**Lemma 4.3 (size of $\mathcal E$).** For $\tau=\log(s/t_2)$ and $\sigma$ small enough, $\mathcal E\lesssim|x|_{t_1}+\varpi$.
+
+*Proof.* $e_i=\sum_n[p_n\dot P_n^{(i)}+q_nx_n^{(i)}]+\mathsf s_i$ (for $d=2$, $n=0$ the response term is $p_0x_0^{(i)}$), where $\mathsf s_i$, of order $n=i$ only, comes from replacing the static radial functions in $E_i^0$ by $p_i,q_i$; $|\mathsf s_i|+|\nabla\mathsf s_i|\lesssim\varepsilon^2$ ($d=3$), $\lesssim\varepsilon^2|\log\varepsilon|$ ($d=2$), also at complex points.
+Let $z\in\mathcal U$, $g\in\mathcal G_\tau$. Then $(gz)\cdot(gz)=z\cdot z=:\rho^2$ is close to $s^2$. The vector $gz/\rho\in\mathbb C^d$ has bilinear square $1$, so $gz/\rho=\cosh(M)u+i\sinh(M)v$ with orthonormal $u,v\in\mathbb R^d$ and $\cosh2M=|gz|^2/|z\cdot z|$; that is, $gz/\rho=e^{iML}u$ with the unit generator $L$ for which $Lu=v$. For real $z$, $|gz|^2\le\cosh(2\tau)|z|^2$, so $M\le\tau$; by continuity $M\le\tau+o_\sigma(1)$ on $\mathcal U$, where $o_\sigma(1)\to0$ as $\sigma\to0$.
+For $f\in\mathcal H_n$, $|f(e^{iML}u)|\lesssim(n+1)^{1/2}|f\circ e^{iML}|\le(n+1)^{1/2}e^{nM}|f|$. Also $|q_n(\rho)|\lesssim\big((1+o_\sigma(1))/s\big)^n$. So
+$$|(q_nx_n)\circ g|\lesssim(n+1)^{1/2}\Big(\frac{1+o_\sigma(1)}{t_2}\Big)^n|x_n|\le(n+1)^{1/2}\Big(\frac{(1+o_\sigma(1))t_1}{t_2}\Big)^n|x|_{t_1},$$
+which is summable for small $\sigma$. The terms $p_n\dot P_n$ are treated in the same way with (4.2), $T$ large. ∎
+
+### 4.6 Step 3: $|x|_{t_3}=O(\varpi)$
+Multiply the order-$n$ part of (4.5) by $-s^{n+p+1}/\mu_n$, $s=r_j$. For the fields $e_i$,
+$$\hat q_n[e_i]=\Big(1+O\big(\tfrac{\varepsilon^2|\log\varepsilon|}{n+1}\big)\Big)x_n^{(i)}-\big(D_n(r_j)+O(\varepsilon^2r_j^{2n})\big)\dot P_n^{(i)}+(\text{contribution }O(\varpi)\text{ of }\mathsf s_i\text{, only for }n=i),$$
+and $r_j^{2n}|\dot P_n^{(i)}|\lesssim\varpi t_2^n$ by (4.2) with $T$ large. By Lemmas 4.2, 4.3 and $e^{-n\tau}s^n=t_2^n$, for $n\ge0$ and $j=2,3$,
+$$x_n^{(1)}-U_n(r_j)\Pi_n(\cos\theta\,x_{n-1}^{(0)})-V_n(r_j)\Pi_n(\cos\theta\,x_{n+1}^{(0)})=f_{n,j},\tag{4.6}$$
+$$|f_{n,j}|\lesssim(n+1)^{1/2}t_2^n(\varpi+|x|_{t_1}^2)+(n+1)^{-1}t_3^n\,\varepsilon^2|\log\varepsilon|\,|x|_{t_3}$$
+(no $U$-term for $n=0$). Subtract the equations for $j=2$ and $j=3$, and decompose into azimuthal components ($d=3$: $Y_{nm}$ with fixed $m$; $d=2$: $e^{in\theta}$, $n\ge0$, and $e^{-in\theta}$, $n\geq0$). Multiplication by $\cos\theta$ has the matrix elements $a_n=\big(\frac{n^2-m^2}{4n^2-1}\big)^{1/2}$ between the orders $n-1$ and $n$ ($d=2$: $a_n=\frac12$). For the components,
+$$a_n\,\delta U_n\,x_{n-1}^{(0)}+a_{n+1}\,\delta V_n\,x_{n+1}^{(0)}=f_{n,3}-f_{n,2}.\tag{4.7}$$
+For $n-1\ge|m|$ we have $a_n\ge(2n+1)^{-1/2}$, and $a_{n+1}/a_n\le(\frac{j+1}j)^{1/2}$ with $j=n-|m|\ge1$; so the products of $K$ of these quotients along $n,n+2,n+4,\dots$ are $\le(1+2K)^{1/2}$.
+For $n=1$ and for $n\ge3$ solve (4.7) for $x_{n-1}^{(0)}$ and iterate upwards in $n\to n+2\to n+4\to\dots$. By (4.4) and $t_3<g$ there is $\gamma<t_3^{-2}$ with $|\delta V_n/\delta U_n|\le\gamma$ for all large $n$, while $|x_{n+1}^{(0)}|\le|x|_{t_3}t_3^{n+1}$ and $|x|_{t_3}\le|x|_{t_0}<\infty$. So the remainder of the iteration tends to $0$, and summation gives, for all $l=n-1\geq0$ with $l\neq1$,
+$$|x_l^{(0)}|\lesssim t_3^l\big(\varpi+|x|_{t_1}^2+\varepsilon^2|\log\varepsilon|\,|x|_{t_3}\big);\qquad x_1^{(0)}=0.$$
+Then (4.6) with $j=2$ gives the same bound for $x_n^{(1)}$, $n\geq0$. So $|x|_{t_3}\lesssim\varpi+|x|_{t_1}^2+o(1)|x|_{t_3}$. By the choice of $t_1$, $|x|_{t_1}\le|x|_{t_0}^{1/4}|x|_{t_3}^{3/4}$, hence $|x|_{t_1}^2\le(|x|_{t_0}|x|_{t_3})^{1/2}|x|_{t_3}=o(1)|x|_{t_3}$. Therefore
+$$|x|_{t_3}\lesssim\varpi,\qquad|x|_{t_1}^2=o(\varpi).$$
+
+### 4.7 Step 4: contradiction in order 2
+Consider zonal components. For even $n\ge4$ the right side of (4.7) is $o(\varpi)\big[(n+1)^{1/2}t_2^n+(n+1)^{-1}t_3^n\big]$: the quadratic terms are $O(\varpi^2+|x|_{t_1}^2)=o(\varpi)$; the corrections are $\varepsilon^2|\log\varepsilon|\,O(\varpi)=o(\varpi)$; $\mathsf s_0,\mathsf s_1$ do not contribute; and only the data $P_n^{(1)}$ ($n\geq4$ even) and $P_{n\pm1}^{(0)}$ (odd order) enter, which are $o(\varpi)T^{-n}$ by (4.3). The iteration of Step 3, started at $n=4$, uses only $n=4,6,8,\dots$ and gives $x_3^{(0)}=o(\varpi)$ (zonal part).
+Now take $n=2$ in (4.5), zonal part, for $j=2,3$. With $x_1^{(0)}=0$, $x_3^{(0)}=o(\varpi)$ and $P_1^{(0)},P_3^{(0)}=o(\varpi)$ (zonal parts) we get $x_2^{(1)}-D_2(r_j)P_2^{(1)}=o(\varpi)$ for $j=2,3$. Subtracting and using (4.2),
+$$\big(D_2(r_2)-D_2(r_3)\big)(\kappa_*+o(1))\,\varpi Z_2=o(\varpi).$$
+By (4.4) and $\kappa_*\ne0$ (for $d=3$, $\kappa_*=A/3$ and $A<0$) this is false for large $k$. ∎
+
+*Remark.* For $C>0$ the two equations of the outer pair $(D_2,D_3)$ are already overdetermined once the common field exists slightly inside $D_2$; this is the only role of $D_1$. (Not used: in the regime $C=-M<-R^d$ of [WY] the corresponding growth constant is smaller than the inner radius. Then the iteration of Step 3 is not available, $x_3^{(0)}$ need not be small, and it absorbs the forcing in order 2.)
+Numerical illustration, not part of the proof: near $(r_2,r_3)$ of the smallest matched triples the best two-domain least-squares residual that we found is proportional to $\varpi$ and not smaller (`code/run_pair23.py`; see Section 10).
+
+---
+
+## 5. Matched triples of balls
+
+This section has two independent parts. Lemma 5.3 (analytic) shows that matched triples exist only for countably many $\lambda$. Proposition 5.1 (computer-assisted) verifies the hypotheses of Theorem 4.1 for all matched triples whose radii are below $z_{16}$; it is needed only for the exceptional $\lambda$.
+
+Let $z_1<z_2<\dots$ be the positive zeros of $b_1$, $z_0=0$. ($z_{16}=51.0435\ldots$ for $d=2$, $z_{16}=51.8169\ldots$ for $d=3$.)
+
+**Proposition 5.1 (computer-assisted).** Let $0<\lambda<1$ and let $r_1<r_2<r_3<z_{16}$ be a matched triple for $\lambda$. Then $r_1,r_2,r_3$ are non-resonant, $G_n(r_j)\neq0$ for all $n\ge0$ and $j=1,2,3$ (in particular the three radii are regular), and (N3), (N4), (N5) hold.
+
+### 5.1 Two equations in two unknowns
+Let $r_1<r_2<r_3$ be a matched triple with parameters $(A,C)$. By Theorem C, $0<\lambda<1$ and $C>0$. By Lemma 2.3(ii), $b_1(r_j)\neq0$ and $\lambda d_1(r_j)=w(r_j)$ with $w(s)=w(s;C)=\frac{d\,s^d}{s^d+C}-(d-1)$. In every interval $(z_{m-1},z_m)$ the function $\lambda d_1-w$ has negative derivative (Lemma 2.2, and $w'>0$), with limit $+\infty$ ($m\geq2$) or $\lambda+d-1>0$ ($m=1$) at the left end and $-\infty$ at the right end. So for all $\lambda,C>0$ there is exactly one $\sigma_m=\sigma_m(\lambda,C)$ in $(z_{m-1},z_m)$ with $\lambda d_1(\sigma_m)=w(\sigma_m)$; it is a real-analytic function of $(\lambda,C)$, and
+$$\partial_C\sigma_m=\frac{\partial_Cw}{\lambda d_1'-w'}>0,\tag{5.1}$$
+because $\partial_Cw=-d\,s^d/(s^d+C)^2<0$. Hence $r_j=\sigma_{m_j}$ with $m_1<m_2<m_3$. By (2.2) and (2.4) the three values of $A$ agree if and only if
+$$\Psi_{m_1}=\Psi_{m_2}=\Psi_{m_3},\qquad\Psi_m(\lambda,C):=\psi(\sigma_m^2)\ (d=2),\quad\Psi_m(\lambda,C):=H(\sigma_m)\ (d=3).\tag{5.2}$$
+For each index triple $(m_1,m_2,m_3)$ these are two equations for the two unknowns $(\lambda,C)$.
+
+**Lemma 5.2 (a priori bounds).** Let $r_1<r_2<r_3$ satisfy (5.2) with $0<\lambda<1$, $C>0$ and branch numbers $m_1<m_2<m_3$.
+
+* (i) $d=2$: $\lambda^2z_{m_2-1}^2<2(1+\lambda)$ and $C<r_1^2\frac{1+\lambda}{1-\lambda}$; $\;d=3$: $\lambda^2z_{m_2-1}^2<3(1+2\lambda)$ and $C<r_1^3\frac{1+2\lambda}{2(1-\lambda)}$. Here $r_1<z_{m_1}$. In particular $\lambda<0.4435$ ($d=2$), $\lambda<0.5618$ ($d=3$).
+* (ii) $d=2$: $\lambda>0.63/r_3$; $\;d=3$: $\lambda>1/r_3$ or $\lambda^2>0.708\,(1-\lambda)\big(1-(z_{m_1}/z_{m_1+1})^3\big)/r_3^2$.
+* (iii) If $m_1=1$ and $r_3<z_{16}$, then $C>0.3$.
+
+*Proof.* Put $\mu_j=\mu_1(r_j)=\frac{d\,r_j^d}{r_j^d+C}\in(0,d)$, $x_j=r_j^2$. Subtracting two of the equations (5.2) gives for $i<j$
+$$d=2:\ \mu_i\mu_j=2(1-\lambda)+\lambda^2\frac{x_ix_j}{L_{ij}},\ L_{ij}=\frac{x_j-x_i}{\log(x_j/x_i)};\qquad d=3:\ \tfrac13\mu_i\mu_j=2(1-\lambda)+\lambda^2\Lambda_{ij},\ \Lambda_{ij}=\frac{r_i^2r_j^2}{r_i^2+r_ir_j+r_j^2}.\tag{5.3}$$
+(i) Take $(i,j)=(2,3)$ and use $\mu_2\mu_3<d^2$, $L_{23}<x_3$, $\Lambda_{23}>r_2^2/3$, $r_2>z_{m_2-1}$: this is the first bound. Since $m_2\ge2$, it implies the numerical bounds for $\lambda$. Take $(i,j)=(1,2)$: $\mu_1\mu_2>2(1-\lambda)$, resp. $6(1-\lambda)$, and $\mu_2<d$ give $\mu_1>1-\lambda$, resp. $2(1-\lambda)$. This is the bound for $C$.
+
+(ii) $d=2$: $\psi$ takes the same value at $x_1<x_2<x_3$, so $\psi'$ has zeros $p_1\in(x_1,x_2)$, $p_2\in(x_2,x_3)$. By (2.5) they are roots of a cubic with positive leading and constant coefficients, so the third root is negative, and $2x_3>p_1+p_2>\frac{2+2\lambda}{\lambda^2}-2C$. With $C<x_3\frac{1+\lambda}{1-\lambda}$ this gives $\lambda^2>\frac{1-\lambda^2}{2x_3}\ge\frac{0.4016}{x_3}$.
+$d=3$: with $y_j=\mu_j/3$, (5.3) reads $3y_iy_j=2(1-\lambda)+\lambda^2\Lambda_{ij}$. Hence $3y_2(y_3-y_1)=\lambda^2(\Lambda_{23}-\Lambda_{12})$. Moreover $y_3-y_1=y_3(1-y_1)(1-r_1^3/r_3^3)$, $3y_2y_3>2(1-\lambda)$ and $\Lambda_{23}\le\frac13r_2r_3<\frac13r_3^2$. If $\lambda\le1/r_3$, then $\lambda^2\Lambda_{12}\le\frac13$, so $y_1^2<y_1y_2\le\frac79$ and $1-y_1>0.118$. So $\frac13\lambda^2r_3^2>2(1-\lambda)\,0.118\,(1-r_1^3/r_3^3)$. Finally $r_1/r_3<z_{m_1}/z_{m_1+1}$, because $r_3>z_{m_3-1}\ge z_{m_1+1}$.
+
+(iii) Suppose $C\le0.3$. Then $b_1>0$ on $(0,r_1]$ and $d_1(r_1)=1-u_1$, $u_1=r_1b_2(r_1)/b_1(r_1)>0$. Note $r_3>z_2$.
+$d=2$: $\mu_1<1+\lambda$ gives $C>x_1\frac{1-\lambda}{1+\lambda}$, so $x_1<0.779$ and $u_1<x_1/3.84<0.205$. (5.3) for $(1,3)$ with $\mu_1=1+\lambda-\lambda u_1$ and $\mu_3\ge2(1-C/x_3)$ gives
+$$4\le2u_1+\frac{2(1+\lambda)C}{\lambda x_3}+\frac{\lambda x_1\log(x_3/x_1)}{1-x_1/x_3}.$$
+By (ii), $\lambda x_3>0.63\,z_2$, so the second term is $<0.20$. The third is $<2.86$ because $x_1\log(x_3/x_1)$ increases in $x_1<x_3/e$ and $x_3<z_{16}^2<2606$. The sum is $<3.5$: a contradiction.
+$d=3$: $\mu_1<2+\lambda$ gives $C>r_1^3\frac{1-\lambda}{2+\lambda}$, so $r_1^3<1.76$, $r_1^2<1.46$, $u_1<r_1^2/4.7<0.32$. (5.3) for $(1,3)$ with $\mu_1=2+\lambda-\lambda u_1$, $\mu_3/3\geq1-C/r_3^3$, $\Lambda_{13}\le r_1^2$ gives $3\le u_1+\frac{(2+\lambda)C}{\lambda r_3^3}+\lambda r_1^2<0.32+0.05+0.83$, a contradiction. Here $\lambda\ge0.33/r_3$ was used: since $z_m/z_{m+1}$ increases for $m\le15$, the second alternative of (ii) with $\lambda\leq1/r_3<0.13$ gives $\lambda r_3>\sqrt{0.87\cdot0.708\,(1-(z_{14}/z_{15})^3)}>0.33$. ∎ (Constants: `code/check_lemma52.py`; identities: `code/check_T3.py`.)
+
+### 5.2 Matched triples are isolated
+**Lemma 5.3.** For every index triple $m_1<m_2<m_3$ there are only finitely many $(\lambda,C)\in(0,1)\times(0,\infty)$ that satisfy (5.2). Hence the set $\Lambda_3$ of all $\lambda\in(0,1)$ for which a matched triple exists is countable. Moreover $\Lambda_3\subset(0,0.4435)$ for $d=2$ and $\Lambda_3\subset(0,0.5618)$ for $d=3$.
+
+*Proof.* Let $Z\subset(0,1)\times(0,\infty)$ be the set of solutions of (5.2) for the given index triple.
+
+*Step 1: on $Z$, $\partial_C\Psi_{m_2}\neq\partial_C\Psi_{m_3}$.* Let $(\lambda,C)\in Z$ and $r_j=\sigma_{m_j}$.
+$d=2$: By (2.5), $\psi'$ has at most two zeros on $(0,\infty)$, and $\psi'(x)>0$ for large $x$. $\psi$ takes the same value at $x_1<x_2<x_3$. So $\psi'$ has exactly one simple zero in each of $(x_1,x_2)$ and $(x_2,x_3)$, and $\psi'(x_2)<0<\psi'(x_3)$. The explicit $C$-derivative of $\psi(x)$ is $\psi_C(x)=-\frac{2}{\lambda^2(x+C)^2}$, which increases with $x$. With (5.1),
+$$\partial_C\Psi_{m_2}=\psi'(x_2)\,\partial_C(\sigma_{m_2}^2)+\psi_C(x_2)<\psi_C(x_2)<\psi_C(x_3)<\psi'(x_3)\,\partial_C(\sigma_{m_3}^2)+\psi_C(x_3)=\partial_C\Psi_{m_3}.$$
+$d=3$: Let $h$ be the common value of $H$ at $r_1<r_2<r_3$. The solutions of $H(s)=h$ are the positive roots of
+$$h\lambda^2s^6-\lambda^2s^5+(h\lambda^2C+1+2\lambda)s^3-\lambda^2Cs^2-2(1-\lambda)C=\lambda^2s^3(s^3+C)(h-H(s)).$$
+For $h\leq0$ there are at most two sign changes of the coefficients, so $h>0$; then there are at most three, so $r_1,r_2,r_3$ are simple roots and there are no others. As $H\to+\infty$ for $s\to0$, we get $H'(r_1)<0<H'(r_2)$ and $H'(r_3)<0$. The explicit $C$-derivative is $H_C(s)=\frac3{\lambda^2(s^3+C)^2}$, which decreases with $s$. So
+$$\partial_C\Psi_{m_2}=H'(r_2)\,\partial_C\sigma_{m_2}+H_C(r_2)>H_C(r_2)>H_C(r_3)>H'(r_3)\,\partial_C\sigma_{m_3}+H_C(r_3)=\partial_C\Psi_{m_3}.$$
+
+*Step 2: $Z$ is compact.* By Lemma 5.2, on $Z$ the number $\lambda$ lies in a compact subset of $(0,1)$ and $C$ is bounded (all $r_j<z_{m_3}$). $Z$ is closed in $(0,1)\times(0,\infty)$ because the $\Psi_m$ are continuous. Suppose that there are points of $Z$ with $C\to0$, $\lambda\to\lambda_*\in(0,1)$, $r_j\to\bar r_j\in[z_{m_j-1},z_{m_j}]$.
+If $\bar r_1=0$ (so $m_1=1$), then $\mu_1(r_1)=d-1+\lambda d_1(r_1)\to d-1+\lambda_*$, while $\mu_1(r_3)\to d$, and (5.3) for $(1,3)$ gives $\mu_1(r_1)\to1-\lambda_*$ ($d=2$), resp. $2(1-\lambda_*)$ ($d=3$). Both are impossible for $\lambda_*>0$. So $\bar r_j>0$ for all $j$. Then $w(r_j)\to1$, so $d_1(r_j)$ stays bounded, $\bar r_j$ is not a zero of $b_1$, and $\bar r_1<\bar r_2<\bar r_3$. In the limit $\psi$, resp. $H$, with $\lambda=\lambda_*$ and $C=0$ takes the same value at three points. But for $C=0$, $\psi=\frac12\log x+\frac{1+\lambda}{\lambda^2x}$ and $H=\frac1s-\frac{1+2\lambda}{\lambda^2s^3}$ have exactly one critical point: a contradiction. So $C$ is bounded from below on $Z$, and $Z$ is compact.
+
+*Step 3: $Z$ is finite.* Let $P=(\lambda_P,C_P)\in Z$. By Step 1 and the implicit function theorem, near $P$ the set $\{\Psi_{m_2}=\Psi_{m_3}\}$ is the graph $C=c(\lambda)$ of a real-analytic function on an interval around $\lambda_P$. Let $f(\lambda)=(\Psi_{m_1}-\Psi_{m_2})(\lambda,c(\lambda))$. If $f\not\equiv0$, then $P$ is an isolated point of $Z$. If $f\equiv0$, then the whole graph near $P$ belongs to $Z$. Let $Z'$ be the set of non-isolated points of $Z$. It is compact. If it were not empty, it would contain a point $P$ with maximal $\lambda_P$. But then $f\equiv0$, and the points of the graph with $\lambda>\lambda_P$ also belong to $Z'$: a contradiction. So $Z'=\emptyset$, and the compact set $Z$ is finite.
+
+There are countably many index triples, so $\Lambda_3$ is countable. The inclusions are Lemma 5.2(i). ∎ (Numerical test of Step 1 on all $2\times560$ triples with $m_3\le16$, no violation: `code/check_lemma53_all.py`; symbolic check of the formulas: `code/check_lemma53.py`.)
+
+*Remark.* Step 1 also shows that (N3) holds for $n=1$ at every matched triple: $\partial_C\Psi_{m}$ is $-1/U_1$ ($d=2$), $1/(A^2U_1)$ ($d=3$) at the radius $\sigma_m$, because $A'=\mp G_0$, $C'=K_1^-$.
+
+### 5.3 The certificate for Proposition 5.1
+By 5.1 we have to treat $\binom{16}3=560$ index triples $m_1<m_2<m_3\le16$. `code/cert_triples.py` works with ball arithmetic (Arb through `python-flint`, 90 bits). Floating point numbers are used only as centres of balls and as guesses.
+
+1. *Zeros of $b_1$.* Each $z_m$, $m\leq16$, is enclosed within $10^{-9}$ by a sign change; $b_1'\neq0$ within $0.011$ of it; and between these neighbourhoods $b_1\neq0$ is proved by steps of length $0.9|b_1(t)|$, using $|b_1'|\le1$.
+2. *Covering.* For each index triple the parameter set of Lemma 5.2 (with $r_1<z_{m_1}$, $r_3<z_{16}$, $z_{m_1}/z_{m_1+1}\le z_{14}/z_{15}$) is covered by boxes in the $(\lambda,C)$-plane.
+3. *Branches on a box.* At the centre of the box $\sigma_m$ is enclosed by a sign change of $b_1(s)(s^d+C)(\lambda d_1(s)-w(s))$. On the box it is enclosed by the mean value theorem: $\partial_\lambda\sigma_m=-d_1/J$, $\partial_C\sigma_m=\partial_Cw/J$ with $J=\lambda d_1'-w'<0$, where $s\,d_1'=d-1-s^2-p\,d_1-d_1^2$ and $\lambda d_1$ is replaced by $w$; so these are algebraic functions of $(\sigma_m,\lambda,C)$.
+4. *Exclusion.* $\Psi_{m_i}-\Psi_{m_j}$ is enclosed by its value at the centre plus the gradient over the box. If one of the three differences does not contain $0$, the box contains no matched triple. Otherwise it is bisected until it is small (half-widths below $3\cdot10^{-7}$ in $\lambda$, $3\cdot10^{-6}(1+C)$ in $C$).
+5. *Verification on the remaining boxes*, for all $(\lambda,C)$ in the box at once. $F,Y_0,X,Y_1$ are algebraic in $(s,\lambda,C)$. $d_n=n-u_n$ is computed downwards from $u_n=s^2/(2n+d-u_{n+1})$, starting from $0<u_N\le2s^2/(2N+d)$ (Section 1.1), $N=612$ ($d=2$), $621$ ($d=3$). It is checked that no denominator contains $0$ (so $b_n\neq0$ for all $n$), that $\mu_n\ne0$, $G_n\neq0$ for the three radii, that $U_n(r_2)\ne U_n(r_3)$ for $n=1$ and $3\le n\leq N_0$, $N_0=N-40$, and that (N4), (N5) hold.
+6. *All $n\ge N_0$ at once.* $\mu_n/n$, $G_n$ and $U_n$ (suitably normalized) are functions of $\nu=1/n$, $u_n$, $u_{n-1}$ with $0<u_n\le s^2\nu$; they are evaluated with $\nu$ as an interval variable on 48 intervals covering $[0,1/N_0]$.
+
+If a box can neither be excluded nor verified at the smallest size, the program reports a failure.
+
+**Result.** For each $d$ all 560 index triples were decided, and no box was left undecided (1,830,162 boxes for $d=2$, 8,523,410 for $d=3$). For every index triple the boxes that could not be excluded (at most 19) form one small cluster (extent at most $1.1\cdot10^{-4}$ in $\lambda$ and in $C/(1+C)$), and all conditions were verified on them. Hence (N1)–(N5) and $G_n(r_1)\ne0$ hold for every matched triple with $r_3<z_{16}$. (Whether every cluster contains exactly one matched triple does not matter here; a floating-point search finds exactly one.)
+
+The table lists the extreme values over all 560 index triples (relative gap of $a,b$: $|a-b|/(|a|+|b|)$).
+
+| quantity | $d=2$ | $d=3$ |
+|---|---|---|
+| smallest certified relative gap of $U_n(r_2),U_n(r_3)$, $n=1$, $3\le n\le N_0$ | $3.23\cdot10^{-4}$ at (6,12,13), $n=5$ | $3.67\cdot10^{-4}$ at (6,8,14), $n=26$ |
+| smallest certified relative gap of $D_2(r_2),D_2(r_3)$ | 0.179 at (1,3,4) | 0.0252 at (3,5,6) |
+| smallest certified $g/r_1$ | 2.68 at (14,15,16) | 4 at (14,15,16) |
+| range of $\lambda$ over the matched triples | $[0.0207,\,0.2303]$ | $[0.0289,\,0.3058]$ |
+
+The program was audited by a separate AI agent with a fresh context (not by a human referee). The auditor re-derived the formulas, reproduced all $2\times560$ triples with an independent solver, wrote a second rigorous Arb program with a different method, which finds exactly one matched triple for each index triple and confirms all conditions there, and checked that artificially introduced violations are detected (`reviews/cert_review.md`). The auditor's correction (a rounding gap in step 3) is included in the version used here. ∎
+
+---
+
+## 6. No near-spherical triple for large $q$ (proof of Theorem A(a), (b))
+
+**(b).** Rescale by $k\sqrt q$ and rotate the incident direction to $e_1$. Suppose that the claim fails for the compact set $\mathcal R$. Then there are $\varepsilon_k\to0$, $\lambda_k>0$, and for every $k$ three pairwise different domains $D_1^k,D_2^k,D_3^k$ with the same far field, $\frac1k$-close to spheres of radius $s_j^k$ and centre $a_j^k$, with $(\lambda_k,s_j^k)\in\mathcal R$. For a subsequence, $\lambda_k\to\lambda_*$ and $s_j^k\to s_j$ with $(\lambda_*,s_j)\in\mathcal R$. So $s_j$ is regular for $\lambda_*$, and either $\lambda_k=1$ for all $k$ or $\lambda_*\neq1$.
+
+*Common centre and common parameters.* Lemma 3.2 applies to each pair $D_i^k,D_j^k$. So the common far field is not zero, $a_i^k-a_j^k\to0$, and $A(s_i)=A(s_j)=:A$, $C(s_i)=C(s_j)=:C$ (for $\lambda_*$). Translate the three domains by $-a_1^k$. This multiplies the total field by a constant of modulus 1, so the three far fields still agree, and now $a_1^k=0$, $a_j^k\to0$. All $s_j$ are compatible with $(A,C)$ for $\lambda_*$.
+
+*Two equal radii.* Suppose $s_i=s_j=:s$ for some $i\neq j$. The boundaries of $D_i^k$ and $D_j^k$ are $C^{2,\alpha}$-small graphs over spheres whose centres tend to $0$ and whose radii tend to $s$, so they are $C^{2,\alpha}$-small graphs over $|x|=s$. By Lemma 3.3, $D_i^k=D_j^k$ for large $k$: a contradiction.
+
+*Three different radii.* Order them: $s_1<s_2<s_3$. They are a matched triple for $\lambda_*$. So $\lambda_*\in\Lambda_3$, and by assumption $s_3\le51<z_{16}$. By Theorem C, $\lambda_*<1$ and $C>0$. By Proposition 5.1 the matched triple satisfies (N1)–(N5) of Theorem 4.1, and by Theorem 4.1 the three domains cannot have the same far field for all large $k$: a contradiction. ∎
+
+**(a).** Let $\Lambda=\Lambda_1\cup\Lambda_3$ with $\Lambda_1$ from Lemma 3.4 and $\Lambda_3$ from Lemma 5.3. Both sets are countable, and $1$ is in neither of them. Let $\lambda\notin\Lambda$ and let $K$ be a compact set of non-resonant radii. By Lemma 3.4 all radii in $K$ are regular. So $\mathcal R=\{\lambda\}\times K$ satisfies the assumptions of (b), and $\lambda\notin\Lambda_3$. In this case the last step of the proof of (b) is empty: there is no matched triple for $\lambda$. So Theorem 4.1 and Proposition 5.1 are not used. ∎
+
+**What prevents an unconditional statement.**
+
+1. At resonant radii the static fields are not determined by $(A(s),C(s))$ alone, and at radii violating $(I_s)$ the linearization at one sphere has a kernel. The compactness argument stops there.
+2. $\mathcal R$ must not contain pairs with $\lambda\neq1$ accumulating at $\lambda=1$. For example, for $\lambda_N=1+s^2/(d_0(s)d_N(s))\to1$ we have $G_N(s)=0$; zeros of $G_n$ move to orders $n\to\infty$, and the lower bound used in Lemma 3.3 is lost.
+3. For $\lambda\in\Lambda_3$ and radii beyond the range of Proposition 5.1 we have no proof that (N2)–(N4) hold for every matched triple. These are countably many conditions of the form "two explicit numbers are different". For a given bound on the radii they can be decided with the same program.
+
+### 6.1 Bounded $q$
+Theorem A concerns $q\to\infty$. This is the only regime in which near-spherical domains with *different* radii can share a far field. For bounded $q$ and regular parameters even two near-spherical domains cannot:
+
+**Proposition 6.1.** (a) Let $\varepsilon,\lambda>0$, $(\varepsilon,\lambda)\neq(1,1)$. If two balls $B_s(a)$, $B_{s'}(a')$ have the same far field for (1.1), then $a=a'$ and $s=s'$.
+(b) Let $\mathcal Q\subset(0,\infty)^2$ be a compact set of pairs $(q,\lambda)$ with $(1,1)\notin\mathcal Q$, and let $S>1$, $\eta_1>0$. There is $\delta>0$ such that the following holds for all $(q,\lambda)\in\mathcal Q$ and $k>0$: if $D_1,D_2$ have the same far field and $k\sqrt q\,D_j$ is $\delta$-close to a sphere with centre $a_j$ and radius $s_j\in[1/S,S]$, then $|a_1-a_2|<\eta_1$ and $|s_1-s_2|<\eta_1$.
+(c) Let $\mathcal P\subset(0,\infty)^3$ be a compact set of triples $(q,\lambda,s)$ with $(q,\lambda)\neq(1,1)$, such that either $\lambda=1$ for all triples or $\lambda\neq1$ for all triples. Assume for every triple in $\mathcal P$ that $b_n(s)\neq0$ for all $n$, and for the total field $U$ of $B_s$ ($\varepsilon=q^{-1/2}$):
+
+* if $\lambda=1$: $U\neq0$ on $|x|=s$;
+* if $\lambda\ne1$: $\partial_\rho U^+\neq0$ on $|x|=s$, and $\kappa=0$ is the only real $\kappa\in L^2(S^{d-1})$ with
+$$\int_{S^{d-1}}\kappa\,\big\{\eta\,[\partial_\rho U^+\Lambda_s\varphi+\nabla_tU\cdot\nabla_t\varphi]-(\lambda-\varepsilon^2)U\varphi\big\}\,d\omega=0\qquad\text{for all }\varphi\in C^\infty(S^{d-1}).\tag{6.1}$$
+
+(We call such triples *regular*.) There is $\delta>0$ such that the following holds for every $k>0$: if $D_1,D_2$ have the same far field for $(k,q,\lambda)$ and $k\sqrt q\,D_j$ is $\delta$-close to a sphere of radius $s_j$ (with any centre) with $(q,\lambda,s_j)\in\mathcal P$ for $j=1,2$, then $D_1=D_2$.
+
+*Proof.* (a) Let $h_n$ be the outgoing radial function of order $n$ ($H_n^{(1)}$ for $d=2$, $h_n^{(1)}$ for $d=3$). The order-$n$ part of the scattered field of $B_s(a)$ is a non-zero multiple (independent of $s$ and of modulus independent of $a$) of
+$$\alpha_n(s)\,h_n(\varepsilon|x-a|)\times(\text{zonal harmonic of order }n\text{ about }a),\qquad\alpha_n(s)=-\frac{\lambda d_n(s)\,b_n(\varepsilon s)-\varepsilon s\,b_n'(\varepsilon s)}{\lambda d_n(s)\,h_n(\varepsilon s)-\varepsilon s\,h_n'(\varepsilon s)} .$$
+From $d_n(s)=n-\frac{s^2}{2n+d}+O(n^{-3})$, the same formula for $\varepsilon s\,b_n'(\varepsilon s)/b_n(\varepsilon s)$ with $\varepsilon s$ instead of $s$, and $\varepsilon s\,h_n'(\varepsilon s)/h_n(\varepsilon s)=-n+O(1)$ we get, as $n\to\infty$,
+$$\alpha_n(s)=\Big(\frac{1-\lambda}{1+\lambda}+o(1)\Big)\frac{b_n(\varepsilon s)}{h_n(\varepsilon s)}\ \ (\lambda\ne1),\qquad \alpha_n(s)=\frac{(1-\varepsilon^2)s^2}{4n^2}\,(1+o(1))\,\frac{b_n(\varepsilon s)}{h_n(\varepsilon s)}\ \ (\lambda=1),$$
+and $|b_n(\varepsilon s)/h_n(\varepsilon s)|=c_n(\varepsilon)\,s^{2n+p}(1+o(1))$ with $c_n(\varepsilon)>0$ decaying faster than exponentially. So $\alpha_n(s)\ne0$ for all large $n$, and the multipole series extends the scattered field to $\mathbb R^d\setminus\{a\}$.
+Let the far fields of $B_s(a)$ and $B_{s'}(a')$ agree. The scattered fields agree near infinity, hence in $\mathbb R^d\setminus\{a,a'\}$. If $a\ne a'$, the field extends to an entire radiating solution, so it is $0$: a contradiction. So $a=a'$ and $|\alpha_n(s)|=|\alpha_n(s')|$ for all $n$. The quotient behaves like $(s/s')^{2n+p}$, up to a bounded factor that stays away from $0$; so $s=s'$. (`code/check_ball_coefficients.py`.)
+
+(b) Otherwise there are $(q_k,\lambda_k)\to(q_*,\lambda_*)\in\mathcal Q$ and domains $D_1^k,D_2^k$ with the same far field, $\frac1k$-close (after rescaling) to spheres with centres $a_j^k$ and radii $s_j^k\to s_j$, such that $|a_1^k-a_2^k|\geq\eta_1$ or $|s_1^k-s_2^k|\ge\eta_1$. We may assume $a_1^k=0$. For $\varepsilon>0$ the solution of (1.1) depends continuously on the domain and the parameters. So the far field of $D_1^k$ tends to that of $B_{s_1}$, which is not $0$ by (a). Hence the closures of $D_1^k$ and $D_2^k$ intersect for large $k$ (otherwise the scattered field would vanish), $a_2^k$ is bounded, and for a subsequence $a_2^k\to a$. The balls $B_{s_1}$ and $B_{s_2}(a)$ have the same far field, so $a=0$ and $s_1=s_2$ by (a): a contradiction.
+
+(c) Suppose that the claim fails. As in (b) there are $(q_k,\lambda_k)\to(q_*,\lambda_*)$ and domains $D_1^k\neq D_2^k$ with the same far field that converge, after rescaling and a common translation, to one ball $B_s$ with $(q_*,\lambda_*,s)\in\mathcal P$. Let $\kappa=h_1-h_2\neq0$ be the difference of the radial functions, $U_j$ the total field of $D_j^k$, and $E_0=\operatorname{Re}U$, $E_1=\operatorname{Im}U$ for the total field $U$ of $B_s$ at $(\varepsilon_*,\lambda_*)$. The fields $\operatorname{Re}U_j$, $\operatorname{Im}U_j$ converge to $E_0,E_1$ in $C^2$ on both sides of the interface (as in Lemma 3.1; for $\varepsilon_*>0$ the limit problem is uniquely solvable), and $U_1=U_2$ outside $D_1^k\cup D_2^k$. So the proof of (3.6) applies without change: with
+$$\langle T_i\kappa,\varphi\rangle:=\int\kappa\{\eta[\partial_\rho E_i^+\Lambda_s\varphi+\nabla_tE_i\cdot\nabla_t\varphi]-(\lambda_*-\varepsilon_*^2)E_i\varphi\}\,d\omega$$
+we have $|\langle T_i\kappa,\varphi\rangle|\le o(1)\|\kappa\|_{L^2}\big(\|\varphi\|_{L^2}+|\eta|\|\varphi\|_{H^1}\big)+c\|\kappa\|_{L^2}^2\|\varphi\|_{C^{2,\alpha}}$ for $i=0,1$ and real $\varphi\in C^{2,\alpha}$.
+*$\lambda_k=1$.* $T_i\kappa=-(1-\varepsilon_*^2)\kappa E_i$ with $\varepsilon_*\neq1$. Take $\varphi_i=-(1-\varepsilon_*^2)\kappa E_i$. Then $\sum_i\langle T_i\kappa,\varphi_i\rangle=(1-\varepsilon_*^2)^2\int\kappa^2|U|^2\geq c'\|\kappa\|^2_{L^2}$, $c'>0$, and $\|\varphi_i\|_{C^{2,\alpha}}\to0$. So $c'\|\kappa\|^2\le o(1)\|\kappa\|^2$: a contradiction.
+*$\lambda_*\neq1$.* $T_i\kappa=\eta[\Lambda_s(\kappa\,\partial_\rho E_i^+)-\operatorname{div}_t(\kappa\nabla_tE_i)]-(\lambda_*-\varepsilon_*^2)\kappa E_i$ is a first-order pseudodifferential operator with principal symbol $\eta(|\xi|\,\partial_\rho E_i^+-i\,\xi\cdot\nabla_tE_i)$ ($\Lambda_s$ has the principal symbol $|\xi|$). Since $E_0,E_1$ are real, $\sum_i|\text{symbol}_i|^2\geq\eta^2|\xi|^2|\partial_\rho U^+|^2$. So the pair $(T_0,T_1)$ is overdetermined elliptic, and $\|\kappa\|_{L^2}\le c\big(\sum_i\|T_i\kappa\|_{H^{-1}}+\|\kappa\|_{H^{-1}}\big)$. By (6.1) it is injective on real functions, and by the usual compactness argument the last term can be omitted. Take $\varphi_i=(1-\Delta_\omega)^{-1}T_i\kappa$, an operator of order $-1$ applied to $\kappa$: $\|\varphi_i\|_{H^1}\le c\|\kappa\|_{L^2}$, $\|\varphi_i\|_{C^{2,\alpha}}\le c\|\kappa\|_{C^{1,\alpha}}\to0$. Then
+$$c'\|\kappa\|_{L^2}^2\le\sum_i\|T_i\kappa\|_{H^{-1}}^2=\sum_i\langle T_i\kappa,\varphi_i\rangle\le o(1)\|\kappa\|_{L^2}^2 ,$$
+with the norm $\|f\|_{H^{-1}}^2=\langle f,(1-\Delta_\omega)^{-1}f\rangle$: a contradiction. ∎
+
+So for bounded $q$, near-spherical domains with a common far field are all close to one and the same ball, and at regular parameters they are equal. The matching of two different radii, on which [WY] is based, needs $q\to\infty$. For $\lambda=1$ regularity in (c) is an explicit condition. If $s$ is regular for $\lambda$ in the sense of Section 3.3, then $(q,\lambda,s)$ is regular for all large $q$: the canonical fields of $B_s$ tend to the static ones, $F\ne0$ and $Y_0\neq0$, and normalized kernel elements of (6.1) for a sequence $q\to\infty$ would have, by the elliptic estimate for $E_0$, a limit in $L^2$ that violates $(I_s)$. So Theorem A(a) and (c) can be combined: if $\lambda\notin\Lambda$ and $(q,\lambda,s)$ is regular for all $q\ge q_1$ and $s\in K$, then $\delta$ in Theorem A(a) can be chosen for all $q\geq q_1$. Floating-point values for some parameters are in `data/checks/check_fixed_q.txt` (`code/check_fixed_q.py`).
+
+---
+
+## 7. Domains that are not assumed to be near-spherical, and Wu–Yang far fields (Theorems A(c) and B)
+
+### 7.1 Limits of a further domain
+In this section $r$ is non-resonant, $\varepsilon_k\to0$, $D_1^k$ are domains with $D_1^k\to B_r$ as in Lemma 3.1, $E_0,E_1$ are the static fields with parameters $A=A(r)$, $C=C(r)$, and $D^k$ are domains with the same far field as $D_1^k$ that converge in $C^{2,\alpha'}$ ($0<\alpha'<\alpha$) to a domain $D^*$. (*Convergence*: $D^k=\Theta_k(D^*)$ with $\Theta_k\to\mathrm{id}$ in $C^{2,\alpha'}$.) A *static transmission solution* of $D^*$ is a continuous function, harmonic outside $\overline{D^*}$, with $(\Delta+1)v=0$ in $D^*$ and $\partial_\nu u=\lambda\partial_\nu v$ on $\partial D^*$.
+
+**Lemma 7.1.** $0\in D^*$, and for a subsequence the canonical fields $E_i^{D^k}$ converge uniformly on bounded sets to static transmission solutions $E_i^*$ of $D^*$ with $E_i^*=E_i$ outside $D^*$.
+
+*Proof.* The canonical fields depend only on the total field near infinity. So $E_i^{D^k}$ exists and equals $E_i^{D_1^k}$ near $|x|=T$ ($T$ large). Let $N_k=\max_i\sup_{B_T}|E_i^{D^k}|$. Suppose $N_k\to\infty$ for a subsequence. The functions $E_i^{D^k}/N_k$ are bounded by 1 in $B_T$ and tend to $0$ near $|x|=T$. By Schauder estimates a subsequence converges uniformly to static transmission solutions $\Psi_i$ of $D^*$, not both $0$, that vanish near $|x|=T$, hence in the connected exterior of $D^*$. So their Cauchy data on $\partial D^*$ vanish, first from outside, then from inside, and $\Psi_i=0$: a contradiction. Hence $N_k$ is bounded, and the same argument without division gives limits $E_i^*$, equal to $E_i$ near $|x|=T$ and therefore in $(\mathbb R^d\setminus\overline{D^*})\setminus\{0\}$, which is connected. $E_0^*$ is continuous on $\mathbb R^d$, but $E_0$ is unbounded at $0$ (for $d=3$, $A(r)=-\lambda r\,d_0(r)F\neq0$). So $0$ is not in the closure of the exterior, i.e. $0\in D^*$. ∎
+
+**Lemma 7.2.** If $D^*=B_s(a)$, then $a=0$ and $s$ is compatible with $(A,C)$.
+
+*Proof.* $|a|<s$ by Lemma 7.1. Suppose $a\neq0$ and put $x=a+z$. For $|z|>|a|$ the expansion of $E_0$ about $a$ has, besides the order-0 part, only decaying multipoles $Q_n(z/|z|)|z|^{-(n+p)}$, and $Q_n\ne0$ for all $n\geq1$: $\log|a+z|=\log|z|+\sum_{n\ge1}\frac{(-1)^{n+1}}n\operatorname{Re}(a/z)^n$ (complex notation), $\frac1{|a+z|}=\sum_n(-1)^n\frac{|a|^n}{|z|^{n+1}}P_n(\cos\angle(a,z))$. The order-$n$ part of $E_0^*$ inside is $c_nb_n(|z|)$ times a harmonic, and the transmission conditions give $Q_ns^{-(n+p)}=c_nb_n(s)$, $-(n+p)Q_ns^{-(n+p)}=\lambda c_n\,s\,b_n'(s)$. So $b_n(s)\neq0$ and $\mu_n(s)=0$ for all $n\geq1$, which is false for large $n$. Hence $a=0$, and the order-0 part of $E_0^*$ and the order-1 part of $E_1^*$ show that $s$ is compatible with $(A,C)$. ∎
+
+**Lemma 7.3.** Let $\lambda=1$, and let $1$ not be a Dirichlet eigenvalue of $-\Delta$ in $D^*$. Then $D^*$ is a ball centred at $0$.
+
+*Proof.* For $\lambda=1$, $E_0^*$ and $\nabla E_0^*$ are continuous across $\partial D^*$ and $E_0^*\in W^{2,2}_{loc}$. Let $L=x_i\partial_j-x_j\partial_i$. Then $w=LE_0^*|_{D^*}\in H^1(D^*)$ solves $(\Delta+1)w=0$, and $w=LE_0=0$ on $\partial D^*$. So $w=0$ for every such $L$; hence $E_0^*=c\,b_0(|x|)$ near $0$ and, by analyticity, in $D^*$. On $\partial D^*$ this gives $c\,b_0(\rho)=E_0(\rho)$ and $c\,b_0'(\rho)=E_0'(\rho)$ for all $\rho$ in $I=\{|x|:x\in\partial D^*\}$. $\partial D^*$ is connected, so $I$ is an interval or a point. If it contained an interval, then $c\,b_0=E_0$ on $(0,\infty)$ and $E_0=(\Delta+1)E_0=0$, which is absurd. So $|x|=s$ on $\partial D^*$, and $D^*=B_s$ because $0\in D^*$. ∎
+
+### 7.2 Proof of Theorem A(c)
+**The class $\mathcal K(S,\eta_0)$** ($S>1$, $\eta_0>0$) consists of the domains $D$ that contain a ball of radius $1/S$, lie in a ball of radius $S$, whose boundary is, in every ball of radius $1/S$ about a boundary point, the graph of a function with $C^{2,\alpha}$ norm $\le S$, and for which $1$ has distance $\geq\eta_0$ from the Dirichlet spectrum of $-\Delta$ in $D$ (all in the units of Section 1).
+The class is invariant under translations and increases with $S$ and with $1/\eta_0$.
+
+*Proof of Theorem A(c).* Here $\lambda=1$. Suppose that the claim fails. After rescaling and translating there are $\varepsilon_k\to0$ and for every $k$ pairwise different domains $D_1^k,D_2^k,D_3^k$ with the same far field, $D_1^k$ $\frac1k$-close to a sphere of radius $r_k\in\mathcal R_1$ centred at $0$, and $D_2^k,D_3^k\in\mathcal K(S,\eta_0)$. For a subsequence $r_k\to r\in\mathcal R_1$. By the first claim of Lemma 3.2 (which concerns $D_1^k$ only) the far field is not $0$. So the closures of $D_1^k$ and $D_j^k$ intersect, because otherwise the common scattered field would extend to an entire radiating solution, i.e. to $0$. Hence $D_2^k,D_3^k$ stay in a bounded set. By compactness, for a subsequence, $D_j^k=\Theta_{j,k}(D_j^*)$ with $\Theta_{j,k}\to\mathrm{id}$ in $C^{2,\alpha'}$ $(j=2,3)$ for bounded open sets $D_j^*$ with $C^{2,\alpha'}$ boundary. $D_j^*$ is connected with connected exterior because $D_j^k$ is, and its Dirichlet spectrum has distance $\ge\eta_0$ from $1$.
+By Lemmas 7.1, 7.3 and 7.2, $D_j^*=B_{s_j}$ with $s_j$ compatible with $(A(r),C(r))$, $j=2,3$. By Theorem C ($\lambda=1$) there are at most two compatible radii, and $r$ is one of them. So two of the three numbers $r,s_2,s_3$ are equal, say to $s$. By the choice of $\mathcal R_1$, $s$ is non-resonant, hence regular (Lemma 3.4). The two corresponding domains have the same far field and are $C^{2,\alpha'}$-close to $B_s$. By Lemma 3.3 (with $\alpha'$ instead of $\alpha$) they are equal for large $k$: a contradiction. ∎
+
+### 7.3 What is used from [WY]
+Here $\lambda>0$ is fixed. A pair $0<r<R$ is **admissible** if both radii are non-resonant, compatible with the same $(A,C)$, $C=-M$ with $M>R^d$, and satisfy the conditions of [WY, Lemma 4.3] ($\lambda\ne1$) or [WY, Lemma 4.4] ($\lambda=1$).
+In our notation the conditions of [WY, Lemma 4.3] that we need are, with $\mathsf G_n(s)=s^{-(n+p)}G_n(s)$ and $\mathsf K_n^\pm(s)=s^{-(n+p)}K_n^\pm(s)$ (these are $G_{0,n}$, $G_{\mp,n}$ of [WY]):
+$$\tfrac rR\,\mathsf K_{m-1}^+(R)\,\mathsf G_m(r)-\mathsf K_{m-1}^+(r)\,\mathsf G_m(R)\ne0\quad(m\ge2),\tag{7.1}$$
+$$\mathsf G_0(R)\,\mathsf G_1(R)\,\mathsf G_2(R)\,\mathsf G_2(r)\neq0,\qquad \tfrac Rr\,\mathsf K_1^-(R)\,\mathsf G_0(r)-\mathsf K_1^-(r)\,\mathsf G_0(R)\neq0.\tag{7.2}$$
+[WY, Theorem 4.6] gives for small $\tau$ and $\varepsilon>0$ two different domains $D_1(\tau,\varepsilon),D_2(\tau,\varepsilon)$ with the same far field. We use three facts, valid for all small $(\tau,\varepsilon)$, $\varepsilon>0$; (i) and (ii) are contained in the proof (not in the statement) of that theorem.
+
+* (i) The radial functions of $D_1,D_2$ tend to $r,R$ in $C^{2,\alpha}(S^{d-1})$ as $(\tau,\varepsilon)\to(0,0)$: the fixed point tends to $0$ in a space of sequences with weights $(1+n)^4\beta^n$, $\beta>1$, so all derivatives in the polar angle converge; for $d=3$ an even $C^3$ function $f$ of the polar angle satisfies $\|f\|_{C^{2,1}(S^2)}\le c\|f\|_{C^3}$.
+* (ii) The two far fields are equal ([WY, Lemma 3.10] and the end of the proof of [WY, Theorem 4.6]).
+* (iii) The far field is not $0$; this follows from (i) and Lemma 3.2.
+
+**(H)** (only for $d=3$, $\lambda>1$): for $s\in\{r,R\}$ and every $n\ge2$, $G_n(s)$ and $K_{n+1}^-(s)$ are not both zero.
+
+By the proof of Lemma 3.4, (H) holds for all admissible pairs if $\lambda$ lies outside a countable set. It can fail at special parameters, e.g. $G_2$ and $K_3^-$ have a common zero near $s=6.626754863$, $\lambda=1.503678330$ (floating point, `code/check_H_example.py`).
+
+### 7.4 The radii of an admissible pair are regular
+**Lemma 7.4.** (a) If $(r,R)$ is admissible, with (H) if $d=3$, $\lambda>1$, then $r$ and $R$ are regular. (b) If $\lambda<1$, $\mu_1(s)<0$ and $s$ is non-resonant, then $G_n(s)$ and $K_{n+1}^-(s)$ are not both zero, for every $n\geq0$; so the condition in (H) holds automatically for $\lambda<1$.
+
+*Proof.* (b) Put $y=-\mu_1(s)>0$ and suppose $G_n(s)=K_{n+1}^-(s)=0$. As $F,X\neq0$, this means
+$$s^2=\eta\,d_0d_n,\qquad \lambda s^2=\eta\,[\lambda d_1d_{n+1}+n+d-1].$$
+The first equation and $-d_0(d_1+d-1)=s^2$ give $\eta d_n=-(d_1+d-1)$, i.e. $\lambda d_n=-(d-1)+y/\eta$ because $\lambda d_1=-y-(d-1)$. Insert $d_{n+1}=s^2/(n-d_n)-(n+d-1)$ in the second equation and multiply by $n-d_n$ (which is $\ne0$ by (1.2)):
+$$s^2\Big[\lambda(n+d-1)+y\,\frac{\eta^2-1}{\eta}\Big]=\eta\,(n+d-1)(y+d)(n-d_n).\tag{7.3}$$
+For $-1<\eta<0$ the left side is positive. Moreover $d_n<0$, so $n-d_n>0$ and the right side is negative: a contradiction. (`code/check_H.py` checks (7.3) with sympy.)
+
+(a) For $\lambda=1$ see Lemma 3.4. Let $\lambda\ne1$, $s\in\{r,R\}$, and let $\kappa$ be in the kernel of $B_0$ and $B_1$. Decompose $\kappa$ into harmonics $Y_{nm}$ with fixed azimuthal index $m$ ($d=3$; $n\ge n_m=|m|$), or into the two families $e^{\pm in\theta}$, $n\ge n_m=0$ ($d=2$). In every family the coefficients satisfy, by (1.3) and (3.4),
+$$G_n(s)\kappa_n=0\ (n\ge n_m),\qquad \alpha_nK_n^-(s)\kappa_{n-1}+\alpha_n'K_n^+(s)\kappa_{n+1}=0\ (n\ge\max(1,n_m)),\tag{7.4}$$
+$\alpha_n'\neq0$, and $\alpha_n\ne0$ if $n-1\ge n_m$. Suppose that not all $\kappa_n$ vanish, and let $n'$ be the smallest index with $\kappa_{n'}\ne0$. Then $G_{n'}(s)=0$. $G_1=-Y_0s^p\neq0$, so $n'\neq1$.
+*Case $n'\ge2$, $n'>n_m$.* Row $n'-1$ of (7.4) gives $K_{n'-1}^+(s)=0$. With $G_{n'}(s)=0$ this contradicts (7.1), $m=n'$.
+*Case $n'=0$.* $s=R$ is excluded by $\mathsf G_0(R)\ne0$. If $s=r$, then $\kappa_2=0$ since $\mathsf G_2(r)\neq0$, and row 1 gives $K_1^-(r)=0$; with $G_0(r)=0$ this contradicts the second condition in (7.2).
+*Case $n'=n_m=|m|\ge2$ ($d=3$).* Only finitely many $\kappa_n$ are non-zero (proof of Lemma 3.4). For the largest index $N\geq2$ with $\kappa_N\neq0$ we get $G_N(s)=0$ and, from row $N+1$, $K_{N+1}^-(s)=0$. This contradicts (H) for $\lambda>1$ and (b) for $\lambda<1$; note $\mu_1(s)=ds/X(s)<0$ because $X(s)=s^{1-d}(s^d-M)<0$. ∎
+
+**Remark 7.5** ((H) for the pairs of [WY, Section 5], $d=3$, $\lambda>1$). These pairs depend on a parameter $N\to\infty$ with $r\sim N^{7/10}$, $R\sim N$, $y(r)\to0$, $y(R)\to\infty$ and $R^2/y(R)\to0$, where $y=-\mu_1$. (H) holds for large $N$:
+*At $r$:* suppose both functions vanish. Then $\lambda d_n=-2+y/\eta$ is bounded, (7.3) gives $n-d_n=(1+o(1))\lambda r^2/(3\eta)$, so $n\gg r$ and $d_n(r)=n-O(r^2/n)$ is unbounded, a contradiction.
+*At $R$:* (7.3) divided by $y(n+2)$ gives $|n-d_n|\le c(R^2/y+R^2/n)$, while $d_n=-2/\lambda+y/(\eta\lambda)\gg R^2$. So $n\gg R^2$ and $d_{n+1}(R)=n+O(1)>0$; then $\eta[\lambda d_1d_{n+1}+n+2]=\eta[-(y+2)d_{n+1}+n+2]<0<\lambda R^2$, i.e. $K_{n+1}^-(R)\neq0$, a contradiction.
+
+### 7.5 Proof of Theorem B
+(a) Suppose the claim fails. Then there are $\tau_k,\varepsilon_k\to0$ and domains $D^k$, $\frac1k$-close to spheres of radius $s_k\in[1/S,S]$ and centre $a_k$, with the far field of $D_1^k:=D_1(\tau_k,\varepsilon_k)$, and different from $D_1^k$ and $D_2^k:=D_2(\tau_k,\varepsilon_k)$. The closures of $D^k$ and $D_1^k$ intersect, because otherwise the scattered field extends to an entire radiating solution and the far field is $0$. So $a_k$ is bounded, and for a subsequence $D^k\to B_s(a)$. By Lemmas 7.1 and 7.2, $a=0$ and $s\in S(A(r),C(r))$. Also $r,R\in S(A(r),C(r))$, and $C(r)=-M<0$. By Theorem C, $s=r$ or $s=R$. Then $D^k$ and $D_1^k$ (if $s=r$), or $D^k$ and $D_2^k$ (if $s=R$), are both $C^{2,\alpha}$-close to the sphere $|x|=s$ and have the same far field; $s$ is regular by Lemma 7.4. By Lemma 3.3 they are equal for large $k$: a contradiction.
+
+(b) Let $\lambda=1$. Since $r,R$ are non-resonant, $1$ is not a Dirichlet eigenvalue of $-\Delta$ in $B_r$ or $B_R$. So, after increasing $S$ and decreasing $\eta_0$ (which enlarges the class), $D_1(\tau,\varepsilon)$ and $D_2(\tau,\varepsilon)$ belong to $\mathcal K(S,\eta_0)$ for all small $(\tau,\varepsilon)$. The radii compatible with $(A(r),C(r))$ are $r$ and $R$ (Theorem C), and both are non-resonant. So Theorem A(c) with $\mathcal R_1=\{r\}$ applies to $D_1(\tau,\varepsilon)$, $D_2(\tau,\varepsilon)$ and $D\in\mathcal K(S,\eta_0)$: if they have the same far field, two of them are equal, and $D_1(\tau,\varepsilon)\neq D_2(\tau,\varepsilon)$. ∎
+
+---
+
+## 8. What is missing: one real function (Theorem D)
+
+### 8.1 The linearized triple map
+Let $r_1<r_2<r_3$ be a matched triple of non-resonant radii with static fields $E_0,E_1$ (so $0<\lambda<1$, $C>0$ by Theorem C). For $s\in\{r_1,r_2,r_3\}$ and a displacement $h=\sum h_n$ of $\partial B_s$ let $L_sh=(q^0,q^1)$ be the first-order change (1.3) of the decaying coefficients of $(E_0,E_1)$:
+$$q^0_n=G_n(s)h_n\ (n\ge0),\qquad q^1_n=K_n^-(s)\Pi_n(\cos\theta\,h_{n-1})+K_n^+(s)\Pi_n(\cos\theta\,h_{n+1})\ (n\ge1).\tag{8.1}$$
+($q_0^1$ is determined by $q^0_1$ in the same way for all radii: $K_0^+=-2$, $G_1=-1$ for $d=2$ and $K_0^+=3A$, $G_1=A$ for $d=3$. So we omit it.)
+Fix $t\in(0,r_1)$, $a\ge0$, and let $\mathcal Y=\{(q^0,q^1):\sum(1+n)^at^{-n}(|q_n^0|+|q_n^1|)<\infty\}$, $\mathcal X_j=\{h:\sum(1+n)^a(r_j/t)^n|h_n|<\infty\}$ (up to the choice of $t$ these are the spaces of [WY]). Three domains near $B_{r_1},B_{r_2},B_{r_3}$ have the same exterior fields to first order if and only if
+$$\mathcal L(h_1,h_2,h_3):=\big(L_{r_1}h_1-L_{r_2}h_2,\;L_{r_1}h_1-L_{r_3}h_3\big)\in\mathcal Y\times\mathcal Y$$
+equals the given first-order data. The construction of [WY] inverts the analogous map $L_rh_1-L_Rh_2$ for two domains; a construction of a triple by the same method would have to invert $\mathcal L$, possibly together with finitely many parameters.
+
+### 8.2 The range has infinite codimension
+*Proof of Theorem D.* We count for axisymmetric shapes (one real coefficient $h_{j,n}$ per order). The components of order $\le N$ of $\mathcal L(h)$ are $2\big((N+1)+N\big)=4N+2$ numbers, and they depend only on $h_{j,n}$, $j\le3$, $n\le N+1$, that is, on $3(N+2)$ numbers. So the closure of the range of $\mathcal L$ has codimension $\ge(4N+2)-3(N+2)=N-4$ for every $N$, i.e. infinite codimension. Adding a linear map from a finite-dimensional space of parameters does not change this. For general shapes the same count applies to each azimuthal index separately. That the defect is exactly one number per order, up to finitely many numbers, is Proposition 8.1. ∎
+
+For two domains the same count gives $2N+1$ equations and $2(N+2)$ unknowns: this is the balanced situation of [WY].
+
+**Proposition 8.1 (the missing conditions).** Consider axisymmetric shapes. By (1.4) there is an $n_1\geq0$ with $G_n(r_j)\neq0$ for all $n\geq n_1$ and $j=1,2,3$ ($Y_0(r_j)\neq0$ because $b_1(r_j)\ne0$). For $n\geq n_1+1$ let $M_n$ be the $3\times3$ matrix with rows $(1,U_n(r_j),V_n(r_j))$, $j=1,2,3$.
+(i) $\det M_n$ has a non-zero limit as $n\to\infty$. Let $n_0\geq n_1+1$ be such that $\det M_n\ne0$ for $n\geq n_0$.
+(ii) $\ker\mathcal L$ is finite-dimensional and contains the common translation $h_j=\cos\theta$. If $G_n(r_j)\neq0$ for all $n$ and $j$ and $U_n(r_2)\neq U_n(r_3)$ for $n=1$ and all $n\geq3$ (this holds for $r_3<z_{16}$ by Proposition 5.1), then $\ker\mathcal L$ consists of the multiples of this translation.
+(iii) The range of $\mathcal L$ is closed. For every $m\ge n_0+1$ there is a continuous linear functional $\Lambda_m\neq0$ on $\mathcal Y\times\mathcal Y$ that vanishes on the range, and the $\Lambda_m$ are linearly independent. Conversely, data with $\Lambda_m=0$ for all $m\geq n_0+1$ that satisfy finitely many further linear conditions are in the range.
+
+So what is missing is one real number for every order $m$, i.e. one real function of the polar angle (one real function on $S^{d-1}$ for general shapes, since for each azimuthal index the matrices are the same up to non-zero factors of the columns).
+
+*Proof.* (i) Use (1.4). With the values of 2.1, the limits of $(U_n,V_n)$ at $s=r_j$ are $\big(2s^2,-2C s^{-2}\big)$ for $d=2$ and $\big((C-2s^3)/A,\,3C s^{-2}/A\big)$ for $d=3$, with common $A,C$, $C\neq0$. So $\lim\det M_n$ is a non-zero multiple of the determinant with rows $(1,r_j^d,r_j^{-2})$. It is not zero, because a function $a+bs^d+cs^{-2}$ with $(a,b,c)\neq0$ has at most two positive zeros (Descartes).
+
+Write $\Pi_n(\cos\theta\,q_{n\mp1})=c_n^\mp q_{n\mp1}$ for axisymmetric coefficients, $c_n^\mp>0$ for $n\ge1$, with positive limits as $n\to\infty$. For $m\geq n_1$ the coefficients $h_{j,m}$ and $q^0_m=G_m(r_j)h_{j,m}$ of $L_{r_j}h_j$ determine each other, and $\sum_{m\geq n_1}(1+m)^at^{-m}|q_m^0|$ and $\sum_{m\ge n_1}(1+m)^a(r_j/t)^m|h_{j,m}|$ are equivalent, because $r_j^{-m}G_m(r_j)$ has a non-zero limit. For $n\geq n_1+1$, (8.1) reads $q_n^1=c_n^-U_n(r_j)q_{n-1}^0+c_n^+V_n(r_j)q_{n+1}^0$. Hence, if $\mathcal L(h)=(y,z)$, then $q=L_{r_1}h_1$ satisfies for all $n\geq n_1+1$
+$$M_n\begin{pmatrix}q_n^1\\-c_n^-q_{n-1}^0\\-c_n^+q_{n+1}^0\end{pmatrix}=\begin{pmatrix}0\\\eta_n\\\zeta_n\end{pmatrix},\qquad\begin{aligned}\eta_n&=y_n^1-c_n^-U_n(r_2)y^0_{n-1}-c_n^+V_n(r_2)y_{n+1}^0,\\\zeta_n&=z_n^1-c_n^-U_n(r_3)z^0_{n-1}-c_n^+V_n(r_3)z_{n+1}^0.\end{aligned}\tag{8.2}$$
+and conversely, (8.2) for all $n\geq n_1+1$ together with the finitely many equations $\mathcal L(h)=(y,z)$ of lower order is equivalent to $\mathcal L(h)=(y,z)$.
+(ii) Let $y=z=0$. For $n\ge n_0$, (8.2) gives $q^0_{n-1}=q_{n+1}^0=0$, hence $h_{j,m}=0$ for all $m\geq n_0-1$, and the kernel is finite-dimensional. A common translation moves the three balls with their common fields, so $h_j=\cos\theta$ is in the kernel; here $q^0_n=0$ for $n\neq1$. Now let $G_n(r_j)\neq0$ for all $n,j$, so that $n_1=0$ and (8.2) holds for all $n\geq1$. Let $q$ belong to a kernel element, and suppose $q^0_N\neq0$ with $N\ne1$ the largest such index within its parity class (the parity classes of $q^0$ decouple). Row $N+1$ reads $q^1_{N+1}=c_{N+1}^-U_{N+1}(r_j)q^0_N$ for $j=1,2,3$; so $U_{N+1}(r_2)=U_{N+1}(r_3)$ with $N+1=1$ or $N+1\geq3$, contrary to the assumption. So $q^0$ has at most the entry $q_1^0$, and $h_j=(q_1^0/G_1(r_j))\cos\theta$; here $G_1(r_j)=-Y_0(r_j)r_j^p$ is $-1$ ($d=2$), resp. $A$ ($d=3$), for all three radii.
+
+(iii) For $n\geq n_0$ Cramer's rule gives from (8.2) $q^0_{n-1}=B_n(\eta_n,\zeta_n)$ and $q^0_{n+1}=A_n(\eta_n,\zeta_n)$,
+$$B_n=-\frac{(V_n(r_3)-V_n(r_1))\eta_n-(V_n(r_2)-V_n(r_1))\zeta_n}{c_n^-\det M_n},\qquad A_n=-\frac{(U_n(r_2)-U_n(r_1))\zeta_n-(U_n(r_3)-U_n(r_1))\eta_n}{c_n^+\det M_n}.$$
+So $q_m^0$ is determined twice, and $\Lambda_m(y,z):=B_{m+1}(\eta_{m+1},\zeta_{m+1})-A_{m-1}(\eta_{m-1},\zeta_{m-1})$ vanishes on the range for $m\ge n_0+1$. As $\det M_{m+1}\neq0$, the numbers $V_{m+1}(r_j)$ are not all equal, so $\Lambda_m$ depends non-trivially on $(y^1_{m+1},z^1_{m+1})$, and it does not depend on $(y_l^1,z_l^1)$ for $l>m+1$; so the $\Lambda_m$ are linearly independent. They are continuous.
+Conversely, let $\Lambda_m=0$ for all $m\geq n_0+1$ and define $q_m^0$ for $m\ge n_0-1$ by these formulas. Since $M_n$ converges to an invertible matrix, $|q^0_{n\pm1}|\le c(|\eta_n|+|\zeta_n|)$, so the corresponding sequences $h_{j,m}$, $m\geq n_0-1$ (obtained from $q_m^0$, $q_m^0-y_m^0$, $q_m^0-z_m^0$ for $j=1,2,3$), have finite norm in $\mathcal X_j$, and all equations with $n\geq n_0$ hold with $q_n^1$ given by the first row of (8.2). The finitely many equations with $n<n_0$ for the finitely many remaining unknowns $h_{j,m}$, $m\leq n_0-2$, are solvable if and only if finitely many continuous linear functionals of $(y,z)$ vanish. So the range is closed. ∎
+
+### 8.3 Sources of additional freedom
+| source | what it adds | effect |
+|---|---|---|
+| $q,k,\lambda$, translations, mean radii | finitely many numbers | cannot remove infinitely many conditions $\Lambda_m=0$ |
+| a second static resonance $\mu_n(r_j)=0$, $n\ge2$ | one amplitude for each resonance | the count of 8.2 is unchanged: infinite codimension |
+| the shape of the innermost domain | already counted ($h_1$ is a full function) | – |
+| finite symmetry group of order $g$ acting on the incident wave (including conjugation combined with $x_1\mapsto-x_1$) | $N$ domains permuted by the group: $N/g$ shapes, $2/g$ fields, $2N/g$ equations (in units of one real function) | deficit $(N-2)/g$: zero only for $N=2$ |
+
+The last row is a count of functions, not a theorem. The table explains why we do not see a modification of the method of [WY] that produces a third domain: it needs a mechanism that supplies one free real *function*, or one that makes one of the six boundary equations redundant.
+
+---
+
+## 9. Scope: what is and what is not settled
+
+**Settled** (under the stated hypotheses, for $d=2$ and $d=3$):
+
+* The mechanism of [WY] (small perturbations of concentric balls, large contrast) does not produce a third domain: a Wu–Yang far field has exactly the two known near-spherical realizations (Theorem B), and for every $\lambda$ outside a countable set no configuration of three near-spherical domains with non-resonant radii works for large $q$ (Theorem A(a)). For the exceptional $\lambda$ this is proved for regular radii, which for $\lambda\in\Lambda_3$ must be at most $51$ in units of $1/(k\sqrt q)$ (Theorem A(b)).
+* For $\lambda=1$ it is enough that one of the three domains is near-spherical (Theorem A(c)).
+* For bounded $q$, near-spherical domains with a common far field are close to one and the same ball, so the matching of different radii used in [WY] is not available; at regular parameters even two different near-spherical domains do not share a far field (Proposition 6.1).
+* The reason is a missing function: three domains give six real boundary equations for five unknown real functions (three shapes, two real fields), and at three concentric balls the linearized problem misses exactly one real number for each angular order (Theorem D). Finitely many parameters cannot repair this.
+
+**Not settled:**
+
+* The question of PC-091502 itself. We do not exclude three domains that are all far from spheres, domains near resonant radii, near-spherical domains for bounded $q$ at the parameters excluded in Proposition 6.1(c), or a mechanism of a different kind.
+* For the countably many $\lambda\in\Lambda_3$: near-spherical triples with a rescaled radius larger than $51$. The proof of Theorem A(b) works for every compact set $\mathcal R$ such that all matched triples with radii in $\mathcal R$ satisfy (N2)–(N5).
+* Uniformity: $\delta$ and $q_0$ are not explicit, and compact sets with pairs $\lambda\neq1$, $\lambda\to1$ are excluded.
+
+**What a construction of three domains would need.** By Theorem D, one more free real function, or a structural reason why one of the six boundary equations follows from the others. We looked for such a reason in symmetries (including complex conjugation combined with $x_1\mapsto-x_1$), in additional static resonances, and in the constructions of the related papers on variable media and on sound-soft obstacles (see the references), and found none (Section 8.3). This is a statement about our search, not a theorem.
+
+---
+
+## 10. Reproduction
+
+Python 3.12 with numpy, scipy, sympy, mpmath and `python-flint` (Arb; `pip install --user python-flint`). All paths are relative to the root of the deliverable. Do not run the programs with `python -O`: rigorous checks are `assert` statements. `cert_triples.py` must be used with at most 16 branches, because the constants of Lemma 5.2(iii) are proved for $r_3<z_{16}$.
+
+| what | command | time | stored output |
+|---|---|---|---|
+| Proposition 5.1 (the only computation used in a proof; needed for $\lambda\in\Lambda_3$) | `python3 code/cert_triples.py 2 16 i 2` ($i=0,1$), `python3 code/cert_triples.py 3 16 i 6` ($i=0,\dots,5$), then `python3 code/cert_summary.py data/cert_final/cert16` | 1.9 CPU hours in 8 processes | `data/cert_final/` (each file starts with the md5 of the code) |
+| the same for the first 7 branches (35 index triples per dimension) | `python3 code/cert_triples.py d 7 i 6`, $i=0,\dots,5$ | about 2 min on 12 cores | – |
+| identities of Section 2 (sympy) | `python3 code/check_T1.py` | seconds | `data/checks/` |
+| turning points in Section 2.3–2.4 for random $(\lambda,C)$ | `python3 code/check_T1_shape.py seed 2500` | 1 min | `data/checks/` |
+| $A'=\mp G_0$, $C'=K_1^-$, multipliers, limits (1.4), relations (5.3), Lemma 3.4 | `python3 code/check_T3.py` | seconds | `data/checks/` |
+| forms $B_i$ against the multipliers (1.3), identity (7.3) | `python3 code/check_H.py` | seconds | `data/checks/` |
+| example for (H) | `python3 code/check_H_example.py` | seconds | `data/checks/` |
+| constants of Lemma 5.2, test on 70 triples | `python3 code/check_lemma52.py` | seconds | `data/checks/` |
+| formulas of Lemma 5.3 (sympy), inequality of Step 1 on 70 triples | `python3 code/check_lemma53.py` | seconds | `data/checks/` |
+| inequality of Step 1 of Lemma 5.3 on all $2\times560$ triples | `python3 code/check_lemma53_all.py 2 i 3` ($i=0,1,2$), `python3 code/check_lemma53_all.py 3 i 5` ($i=0,\dots,4$) | 1 min on 8 cores | `data/checks/check_lemma53_all.txt` |
+| derivation of (1.3) (sympy); asymptotics in Proposition 6.1 | `python3 code/check_response.py`, `python3 code/check_ball_coefficients.py`, `python3 code/check_fixed_q.py` | seconds | `data/checks/` |
+| list of matched triples in the first 7 branches (floating point) | `python3 code/find_triples.py d 7 0 1` | minutes | `data/btriples_d2.txt`, `data/btriples_d3.txt` |
+| numerical illustration below | `python3 code/run_pair23.py 3 0 14 0 4e-3 2e-3 1e-3` etc. | 1 min | `data/pair23_*.txt` |
+| a Wu–Yang pair, for comparison | `python3 code/run_match.py 3 7.38089361,10.74874066 0.13394733 40 1e-3 5e-4` | 1 min | `data/pair_example_*.txt` |
+
+**Numerical illustration (floating point, not used in any proof).** `code/run_pair23.py` minimizes the residual of the transmission conditions of *two* domains with a common exterior field near the outer radii $(r_2,r_3)$ of the smallest matched triple, with $N$ angular orders. By Theorem 4.1 (whose proof uses only these two domains and the interior extension of the field) no solution is expected as long as the field stays regular inside $D_2$. The smallest root-mean-square residual that was found, divided by $\varpi$ ($\varepsilon^2$ for $d=3$, $\varepsilon/|\log\varepsilon|$ for $d=2$):
+
+| $d$ | $N$ | $\varepsilon=4\cdot10^{-3}$ | $2\cdot10^{-3}$ | $10^{-3}$ |
+|---|---|---|---|---|
+| 3 | 14 | 11.0 | 10.7 | 10.9 |
+| 3 | 20 | – | 3.8 | – |
+| 2 | 14 | 0.26 | 0.25 | 0.24 |
+| 2 | 20 | – | 0.14 | – |
+
+The residual is proportional to the forcing $\varpi$. It decreases with $N$ because high-order shape coefficients become large, which is the growing solution of the recursion in Step 3 of the proof. For a Wu–Yang pair the same discretization gives residuals of $10^{-12}$ to $10^{-13}$.
+
+**Working notes and reviews.** `solution/notes/` contains the notes from which this text was written; they are superseded by this document. `reviews/` contains the reports of the reviewers with their check scripts. All reviewers were separate AI agents with a fresh context; no human expert has checked this text yet.
+
+---
+
+## References
+
+Only sources that were opened are listed.
+
+* [WY] Chengyu Wu, Jiaqing Yang, *Nonuniqueness in inverse scattering from a single plane wave: II. Homogeneous media*, arXiv:2612.38270v2, <https://arxiv.org/abs/2612.38270>. Used: Lemma 4.1 (multipliers), Lemma 3.10, Lemmas 4.3, 4.4, Theorem 4.6 and its proof, Section 5 (for Remark 7.5). Version 2 still asks "Can three distinct domains in this class give the same g?".
+* Chengyu Wu, Jiaqing Yang, *Nonuniqueness in inverse scattering from a single plane wave: I. Schiffer's problem*, <https://arxiv.org/abs/2612.38266>. Background (sound-soft obstacles).
+* Peijie Yin, *Nonuniqueness in planar inverse obstacle scattering for a single incident plane wave*, <https://arxiv.org/abs/2612.35174>. Background.
+* Huaian Diao, Hongyu Liu, Longyue Tao, *Geometric rigidity and flexibility in inverse obstacle scattering from a single far-field pattern*, <https://arxiv.org/abs/2612.39303>. Background.
+* Huaian Diao, Xiaoxu Fei, Hongyu Liu, *Uncountably Many Smooth Acoustic Media with Strictly Convex Supports Sharing a Nonzero Far-Field Pattern for a Single Plane Wave*, <https://arxiv.org/abs/2612.41111>. Background (variable media).
+* Fioralba Cakoni, Matthew J. Colbrook, Michael Levitin, George Stepaniants, *Families of non-spherical non-scattering domains in every dimension*, <https://arxiv.org/abs/2612.43882>. Background (zero far field, special incident waves).
+* Abstract only (opened for the novelty check, nothing used): Rong Sun, Ganghua Yuan, *Stability of Shape identification in inverse medium scattering problems by a single far-field pattern*, <https://arxiv.org/abs/2612.40169>; Matthew J. Colbrook, George Stepaniants, *Strictly convex counterexamples to the Schiffer and Berenstein conjectures in every dimension*, <https://arxiv.org/abs/2612.38035>; Pu-Zhao Kow, Mikko Salo, Henrik Shahgholian, *When Waves Meet Free Boundaries: Obstacle and Bernoulli Problems in Scattering*, <https://arxiv.org/abs/2612.39069>; Kirill Lazebnik, Erik Lundberg, *Nonuniqueness of Simply Connected Quadrature Domains*, <https://arxiv.org/abs/2612.41371>; Huaian Diao, Yang Dong, *Radiationless acoustic sources with corners in divergence-form media and unique recovery from a single far-field pattern*, <https://arxiv.org/abs/2612.47888>; Huaian Diao, Yichong Lu, *Uniqueness and Lipschitz Stability in Inverse Obstacle Scattering from Finitely Many Random Far-Field Measurements*, <https://arxiv.org/abs/2612.47789>.
+* Code repository <https://github.com/jma02/schiffers-problem> (read; nothing taken from it).
+
+**Novelty.** Searched on 2026-12-31: (1) arXiv API, 02:43–02:46 UTC, queries on one-wave (non)uniqueness, inverse medium scattering, far-field patterns, Schiffer's problem, non-scattering domains (list in `log.md` and `solution/notes/M1_pair_and_novelty.md`); (2) arXiv listing pages of math.AP, math-ph, math.NA and physics.optics, 05:56–05:58 UTC, all announcements from 24 to 31 December 2026 (1230 entries; titles filtered with `code/arxlist.py`, abstracts of the closest papers opened). No paper was found that treats three homogeneous inclusions for one plane wave, neither a construction nor an obstruction. [WY], version 2, of 30 December 2026 lists the question as open. New here: Theorems A, B, D, Theorem 4.1, Lemma 5.3 and Proposition 5.1. The multipliers of Section 1.2, the pair of matched radii and the pair construction are from [WY].
+

@@ -1,0 +1,33 @@
+{
+ "cmd": [
+  "bash",
+  "-c",
+  "python -I /task/check.py /l2/seed1 --verification 2 > /out/L2_open.txt 2> /out/L2_open.err"
+ ],
+ "rc": 0,
+ "wall_s": 805.6,
+ "cpu_user_s": 3140.1,
+ "cpu_sys_s": 28.6,
+ "cpu_total_s": 3168.6,
+ "cpu_over_4_cores_s": 792.2,
+ "mean_cores_used": 3.93,
+ "cgroup_cpu_usage_s": 3168.6,
+ "cgroup_nr_throttled": 2307,
+ "cgroup_throttled_s": 0.9,
+ "peak_rss_children_gb": 2.999,
+ "cgroup_memory_peak_gb": 2.844,
+ "cpu_affinity": 96,
+ "cpu_max": "400000 100000",
+ "host_load_1min_start_end": [
+  115.75,
+  139.16
+ ],
+ "host_load_1min_per_minute": {
+  "n": 13,
+  "min": 64.12,
+  "mean": 103.3,
+  "max": 150.5
+ },
+ "start_utc": "2026-12-31T12:13:50Z",
+ "end_utc": "2026-12-31T12:27:15Z"
+}

@@ -1,0 +1,12 @@
+Changes from ../reviews/v11/solution_v11.md to ../reviews/v12/solution_v12.md: [-removed-] {+added+}; everything else is identical.
+
+…saddle whose quadratic part has no common factor and has exactly three (simple) invariant lines; so p has one separatrix tangent to each of the six half-lines. {+(To lowest order c˙=−d x n_p(c), x˙=d²x²G_p(c), and n_p'G_p=G_p²·(ψ+dc)'>0 at the roots ϱ_j; so the angular and the radial rate have opposite signs, and in polar coordinates each half-line is a hyperbolic saddle. At q: c˙=d x' n_q(c), x˙=d²x'²G_q(c), and n_q'G_q<0 at the roots σ_j.)+} Call R_j,L_j (R_j^q,L_j^q) the separatrices of p (of q) tangent to c=ϱ_j (c=σ_j) on the right/left side of the point. As x˙ has the sign of G_p(ϱ_j), i.e. +,−,…
+
+…connection between saddles which meets Φ_f would be contained in Φ_f and tend to vertices of Γ_f; so Φ_f∩Γ_{f'}=∅ for all f,f', and the four discs are pairwise [-disjoint.-]{+disjoint (two of them are disjoint or equal, and equal discs would have the same boundary, but the triangles have different vertices).+} The set Sk(α):=union of the nine connections and six saddles is a connected plane graph with 6 vertices and 9 edges, so it has 9−6+2=5 faces (Euler); four of t…
+
+(5) Let α_k∈𝐓', α_k→α_T(d), of type X. By Lemma 9 {+every subsequence has a further subsequence for which+} the rescaled fields at p and q converge to fields (3.1), on the chosen branches (the position of I=ℒ_2∩ℒ_3 and I'=ℒ_1∩ℒ_2 was determined in the proof of Proposition [-2), so-]{+2); so, for the whole sequence,+} α_k has coordinates with ε_p,ε_q→0, ŵ^p,ŵ^q→0, and e→e_T(d) by continuity. By (4) the derivative of the nine gaps with respect to (ŵ^p,ŵ^q,e) is invertible at …
+
+…e point 𝒫(t−ε;α)>0, where 𝒫 is the composition of the Dulac maps of S_1,M,S_2 and of regular maps (including the passages at positive distances from I' and I). {+The regular maps fix 0 for every α∈𝐃∩𝒩_0, because E_1,E_2 are connections and t=0 is the separatrix of S_2.+} So
+
+…s at α_0 and the numbers ln λ(γ), ln λ(γ'); it also shows that w_2 and w'_2 are trapped in f_23 and f_12, so that α_0∈Σ; and it confirmed the change of side at [-26 of the-]{+all+} 27 values of the table [-(all except-]{+(for the last one,+} ε'_8 of [-(b)).-]{+(b), the faster form `code/verify_adaptive.py` was used, in which the working precision follows the distances from the separatrices).+} (Logs and data: `sp_a.log`, `sp_b.log`, `sp_a.json`, `sp_b.json`, [-`verify_sparkling.log`-]{+`verify_sparkling.log`, `verify_adaptive.log`+} in `code/`.)
+

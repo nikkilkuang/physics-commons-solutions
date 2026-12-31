@@ -1,0 +1,16 @@
+== bt_mut1
+formulas: 3862
+written reviews/repro/scratch/typ/solution.pdf 1567770 bytes
+characters expected/found in the pdf: 93046 93046  differences {char:(expected,found)}: {'−': (289, 299), '-': (116, 106)}
+exit 0
+== bt_mut2
+formulas: 3862
+written reviews/repro/scratch/typ/solution.pdf 1567903 bytes
+characters expected/found in the pdf: 93046 93046  differences {char:(expected,found)}: {'-': (116, 106), '−': (289, 299)}
+exit 0
+== mf2_a
+AssertionError: (1, 'p', 'R1', 'a')
+exit 1
+== mf2_b
+AssertionError
+exit 1

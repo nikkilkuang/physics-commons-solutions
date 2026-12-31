@@ -1,0 +1,7 @@
+gaps g1..g4 and eps at alpha_0: -ln [163.8, 147.5, 151.9, 152.7, 141.1] 2.9
+Jacobian done 17.2
+it 0  -ln eps 27.0  ->  26.51143383  worst other gap/eps 2.7e-24  time 25.5
+it 1  -ln eps 26.51143383  ->  26.51146357  worst other gap/eps 7.1e-24  time 33.9
+it 2  -ln eps 26.51146357  ->  26.51146357  worst other gap/eps 7.1e-24  time 42.3
+it 3  -ln eps 26.51146357  ->  26.51146357  worst other gap/eps 7.1e-24  time 50.7
+RESULT w 1 -ln eps = 26.511463566564686  stored 26.511598437965194  difference -0.00013487140050827406

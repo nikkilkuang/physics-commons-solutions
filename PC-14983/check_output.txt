@@ -1,0 +1,23 @@
+$ bash solution/code/run_quick.sh
+check_algebra            exit 0   ALL CHECKS PASSED
+check_example            exit 0   PASS  p,q have multiplicity 4; two simple antisaddles (0, delta(-73+-19 sqrt(73))/304), one in each bounded face: 4+4+1+1=10
+check_three_parabolas    exit 0   PASS
+check_T_combos           exit 0   checked 108 cases; surviving 0
+check_graph              exit 0   ALL CHECKS PASSED
+check_melnikov           exit 0   max deviation: 3.5e-09
+check_dulac              exit 0   x=1e-09 D/x^l=1.000000  D_x/x^(l-1)=1.400000 (difference quotient 1.400000)  D_a/(x^l ln(1/x))=-0.333333
+all quick checks passed
+[exit code 0]
+
+Each of these seven scripts once more, alone, and the two checks of medium length; the output (stdout) is compared byte
+for byte with the log stored next to the script in solution/code/:
+$ python3 check_algebra.py           exit 0     9.3 s  output identical to check_algebra.log
+$ python3 check_example.py           exit 0     2.2 s  output identical to check_example.log
+$ python3 check_three_parabolas.py   exit 0     8.6 s  output identical to check_three_parabolas.log
+$ python3 check_T_combos.py          exit 0     0.1 s  output identical to check_T_combos.log
+$ python3 check_graph.py             exit 0     9.1 s  output identical to check_graph.log
+$ python3 check_melnikov.py          exit 0     6.2 s  output identical to check_melnikov.log
+$ python3 check_dulac.py             exit 0     2.6 s  output identical to check_dulac.log
+$ python3 check_double_eye.py        exit 0    54.6 s  output identical to double_eye.log
+$ python3 check_triangles.py 0.1     exit 0    25.8 s  output identical to tri_d0.1.log
+9 of 9 identical, exit code 0.

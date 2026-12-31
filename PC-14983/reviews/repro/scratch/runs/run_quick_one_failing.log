@@ -1,0 +1,13 @@
+check_algebra            exit 0   ALL CHECKS PASSED
+check_example            exit 0   x-coordinates of the other two singular points: {0: 2}
+check_three_parabolas    exit 0   PASS
+check_T_combos           exit 1   AssertionError
+check_graph              exit 0   ALL CHECKS PASSED
+check_melnikov           exit 0   max deviation: 3.5e-09
+check_dulac              exit 0   x=1e-09 D/x^l=1.000000  D_x/x^(l-1)=1.400000 (difference quotient 1.400000)  D_a/(x^l ln(1/x))=-0.333333
+SOME CHECK FAILED
+
+real	0m9.743s
+user	0m33.865s
+sys	0m1.152s
+exit code: 1

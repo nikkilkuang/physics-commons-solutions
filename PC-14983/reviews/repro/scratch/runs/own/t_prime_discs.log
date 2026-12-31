@@ -1,0 +1,11 @@
+X  (3, 1, 4) antisaddles 4 one per disc: {'f1': 1, 'f12': 1, 'f23': 1, 'f2': 1} OK
+X  (3, 1, 4) antisaddles 4 one per disc: {'f1': 1, 'f12': 1, 'f23': 1, 'f2': 1} OK
+X* (3, 1, 4) antisaddles 4 one per disc: {'f1': 1, 'f12': 1, 'f23': 1, 'f2': 1} OK
+X  (3/2, 1, 17/10) antisaddles 4 one per disc: {'f1': 1, 'f12': 1, 'f23': 1, 'f2': 1} OK
+X  (3/2, 1, 17/10) antisaddles 4 one per disc: {'f1': 1, 'f12': 1, 'f23': 1, 'f2': 1} OK
+X* (3/2, 1, 17/10) antisaddles 4 one per disc: {'f1': 1, 'f12': 1, 'f23': 1, 'f2': 1} OK
+X  (4, 1, 3) antisaddles 4 one per disc: {'f1': 1, 'f12': 1, 'f23': 1, 'f2': 1} OK
+X  (4, 1, 3) antisaddles 4 one per disc: {'f1': 1, 'f12': 1, 'f23': 1, 'f2': 1} OK
+X* (4, 1, 3) antisaddles 4 one per disc: {'f1': 1, 'f12': 1, 'f23': 1, 'f2': 1} OK
+X  (3, 1, 4) antisaddles 4 one per disc: {'f1': 1, 'f12': 1, 'f23': 1, 'f2': 1} OK
+examples: 10 all OK: True

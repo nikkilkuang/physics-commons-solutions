@@ -1,0 +1,274 @@
+# Git record of the agent's code repository (made by us on 2026-12-31 from a copy of the repository, with GIT_OPTIONAL_LOCKS=0).
+# ../../code/ holds the files of the training commit 89e2fce (git archive), without the .git folder.
+# Author name and address of the commits are those of the container's git configuration and are left out here.
+
+training commit: 89e2fce316c081dc1988d32f728d5a617f70f9ea
+tree of the training commit: a91b775e4600b1e3e3324a9c01d23e6582a15e8c
+HEAD of the repository at the end of the run: c44be84c017a68968fc413f039d847f16d5afe6b (working tree clean: '0' changed files)
+
+## Commits (hash, commit date, subject), newest first
+c44be84c017a68968fc413f039d847f16d5afe6b 2026-12-31T09:15:39+00:00 README: relation between the training commit and HEAD (training code unchanged since 89e2fce)
+13fd83825903b1d8b17c5c4ba14e8d11c9d03df2 2026-12-31T09:10:14+00:00 README: rate of the numerical bug counted directly (training code unchanged since 89e2fce)
+e3ddf9ecffac83bb89cece4af59fd4779b911af1 2026-12-31T09:04:15+00:00 README: measured effect of the soft term at high jet activity (training code unchanged since 89e2fce)
+cf9fa2150ec3db2067fdf0f3223b02baf338157c 2026-12-31T08:58:27+00:00 Rechecked numbers of the README on suite v7, complete trial records (training code unchanged since 89e2fce)
+5cf55c357d0b560d7b4edf24a0354785d5b5b9a3 2026-12-31T08:40:41+00:00 README template next to its script (training code unchanged since 89e2fce)
+f12ea1171095e2cdd8d9db40a6113ecee0aad128 2026-12-31T08:34:02+00:00 Packaging scripts: wall time of the AVX2 retraining, shorter list of changed files in the manifest (training code unchanged since 89e2fce)
+565bab99311858c5aa8d3d13c95f71218f546b73 2026-12-31T08:28:37+00:00 Timing of the third training of seed 1, final packaging scripts (training code unchanged since 89e2fce)
+d3a5e0b1300fdaf39cb65db73999897b5a502ff1 2026-12-31T06:43:02+00:00 Final evaluation scripts, reviews and exploration scripts (training code unchanged since 89e2fce)
+89e2fce316c081dc1988d32f728d5a617f70f9ea 2026-12-31T00:48:26+00:00 dev/README: scripts of generators v6 and v7
+a46377c4f370fbd65c295af2d998c1cccbe3cda9 2026-12-31T00:47:32+00:00 Exploration scripts of generators v6 and v7 (training code unchanged)
+0bd2827c8cf9e0b78154d681f3487defb0b3ac30 2026-12-31T00:14:30+00:00 Generator v7, context of the hidden-jet model split by flavour of the other leptons (code review; plan.md section 8)
+9bf57580f308774a0869631ca58a128275b5473f 2026-12-30T23:37:44+00:00 Generator v7: SM events are completed with the jet their last lepton hides, the storage rule is applied after the edit (plan.md section 8)
+6cfa19451b096080b90ef098247245b163de95f5 2026-12-30T21:33:19+00:00 Final recipe on generator v6: family D, exponent 0.5, group-equal class weights (selected by the rule declared in plan.md section 8)
+1874edb4d79467e21607e4c674a115b3ca60ba3d 2026-12-30T20:41:10+00:00 Generator v6: placed leptons carry the activity of real prompt leptons; SWAP always changes something (plan.md section 8)
+c08046e4f5dad76aa8fc0dd533e3a2c271d4040b 2026-12-30T19:38:03+00:00 Exploration and finalisation scripts of generator v5 (training code unchanged since 39ccaeb)
+39ccaeb0b2db8d8c48a93885277ddf6a2b1eac2c 2026-12-30T15:49:46+00:00 Generator v5: close lepton pairs of different origin are kept, with the jet built from both (v4 had forbidden them)
+bbc8758ccda61833da2f840397b699ca7df9b797 2026-12-30T15:08:57+00:00 Record the code commit at the start of a training; evaluate.py can store the held-out scores
+f783e8498c3831466e466f180944336df92acfc1 2026-12-30T15:02:47+00:00 Pair pT in a form that cannot become negative (NaN for back-to-back leptons of equal pT); finiteness checks in training and export
+bac604e2d03b642e73b3ef3fa740acb649fe0460 2026-12-30T14:46:51+00:00 Final recipe: family D, power mean 0.5, 4 networks, student for budget10k; evaluation and exploration scripts
+34087b2fbb6c87beb6d040e51d182a4200ffc487 2026-12-30T14:02:53+00:00 Generator v4: jet copies below the cleaning cut, no overlaps between objects of different origin, soft term follows HT; J_LOGO in evaluate.py; finite for any eta
+0140b537c7ab83823310397f8192fcd916fd407f 2026-12-30T12:55:45+00:00 Generic-perturbation likelihood ratio: data split, synthetic classes, networks, training, export, evaluation
+
+## Files changed between the training commit and HEAD (only README.md and dev/; the training code is the same)
+M	README.md
+M	dev/README.md
+A	dev/avx.sh
+A	dev/cpuload.py
+A	dev/evalchain.sh
+A	dev/final/README.template.md
+A	dev/final/ablation_suites.py
+M	dev/final/attempts.py
+M	dev/final/collect.py
+A	dev/final/complete_records.py
+M	dev/final/figures.py
+A	dev/final/inference.py
+M	dev/final/make_readme.py
+M	dev/final/make_submission.py
+A	dev/final/record_finals.py
+A	dev/final/run_all.sh
+M	dev/final/tables.py
+A	dev/final/timing.py
+A	dev/finite.sh
+A	dev/limits_v7.py
+A	dev/loadlog.sh
+A	dev/loco_cmp7.py
+A	dev/nan_rate.py
+A	dev/overlap_v5.py
+A	dev/reviews/review2/ablate.py
+A	dev/reviews/review2/closure.py
+A	dev/reviews/review2/gen_test.py
+A	dev/reviews/review2/indep.py
+A	dev/reviews/review2/isojet.py
+A	dev/reviews/review2/jump.py
+A	dev/reviews/review2/logo2.py
+A	dev/reviews/review2/mem.py
+A	dev/reviews/review2/mem2.py
+A	dev/reviews/review2/misc.py
+A	dev/reviews/review2/scan.py
+A	dev/reviews/review2/sfrac.py
+A	dev/reviews/review2/soft_pairs.py
+A	dev/reviews/review2/stail.py
+A	dev/reviews/review2/verify_table.py
+A	dev/reviews/review2/veto_loco.py
+A	dev/reviews/review3/common.py
+A	dev/reviews/review3/d1_topology.py
+A	dev/reviews/review3/d2_raw.py
+A	dev/reviews/review3/d3_pairs.py
+A	dev/reviews/review3/d4_soft_alignment.py
+A	dev/reviews/review3/d5_hidden.py
+A	dev/reviews/review3/d6_cells.py
+A	dev/reviews/review3/d7_hidden_rate.py
+A	dev/reviews/review3/d8_misc.py
+A	dev/reviews/review3/f1_fixcheck.py
+A	dev/reviews/review3/f2_selection.py
+A	dev/reviews/review3/fixproto.py
+A	dev/reviews/review3/gen.py
+A	dev/reviews/review3/n1_artefacts.py
+A	dev/reviews/review3/n2_counterfactual.py
+A	dev/reviews/review3/netlib.py
+A	dev/reviews/review3/pairs_table.py
+A	dev/reviews/review3/t1_reference.py
+A	dev/reviews/review3/t2_units.py
+A	dev/reviews/review3/t3_chain_identity.py
+A	dev/reviews/review3/t4_train_rules.py
+A	dev/reviews/review3/t5_evaluate_v5.py
+A	dev/reviews/review4/c1_cones.py
+A	dev/reviews/review4/c2_finish.py
+A	dev/reviews/review4/c3_complete.py
+A	dev/reviews/review4/c4_edge.py
+A	dev/reviews/review4/c4_small.py
+A	dev/reviews/review4/c5_ident.py
+A	dev/reviews/review4/c6_families.py
+A	dev/reviews/review4/common.py
+A	dev/reviews/review4/common7.py
+A	dev/reviews/review4/d1_share.py
+A	dev/reviews/review4/d2_flip.py
+A	dev/reviews/review4/d3_where.py
+A	dev/reviews/review4/d4_scan.py
+A	dev/reviews/review4/d5_prompt.py
+A	dev/reviews/review4/d6_flip2.py
+A	dev/reviews/review4/d7_chain.py
+A	dev/reviews/review4/d8_chain2.py
+A	dev/reviews/review4/n1_train.py
+A	dev/reviews/review4/n2_scan.py
+A	dev/reviews/review4/n3_cf.py
+A	dev/reviews/review4/n4_effect.py
+A	dev/reviews/review5/activity_final.py
+A	dev/reviews/review5/cats_in_synth.py
+A	dev/reviews/review5/cross_own.py
+A	dev/reviews/review5/infer_time.py
+A	dev/reviews/review5/jlogo_seed.py
+A	dev/reviews/review5/loco_567.py
+A	dev/reviews/review5/loco_check.py
+A	dev/reviews/review5/more_own.py
+A	dev/reviews/review5/onnx_inspect.py
+A	dev/reviews/review5/order_batch.py
+A	dev/reviews/review5/scores_check.py
+A	dev/reviews/review5/selection_own.py
+A	dev/reviews/review5/split_check.py
+A	dev/soft_effect_v7.py
+A	dev/soft_tail_v7.py
+A	dev/v5on6_final_weights.py
+
+## Files of the training commit: mode, type, git blob hash, path (git ls-tree -r 89e2fce)
+100644 blob 7a60b85e148f80966a550e5ab6a762a907c69ca6	.gitignore
+100644 blob 9a8e7ba0e801f7073344f6176929e45288320217	README.md
+100644 blob 99f3744b66d63c3085f57c6ede976fa3b6629242	build_suite.py
+100644 blob 0e966911efd7148c5de79ae6931cd4cff64c2e44	data.py
+100644 blob abaa63800f912274c768bea4c6fdaf0a2c796b24	dev/README.md
+100644 blob 712a0cc605c3c1c031dc62e0ecc1842f6c67c992	dev/ablation.py
+100644 blob 3656e3a548c73afc6adaa6dd3d3eba38159f5cff	dev/alpha.py
+100644 blob 0b5be055673b2647e34a2b9146043f501259b2f3	dev/analyse.py
+100644 blob f1e744a109febf7845e6fb68ccf5fc9b5518586f	dev/balance.py
+100644 blob 9e434affad561d8695dad590a4a6b66c597e8f07	dev/blind.py
+100644 blob 4d4d72f6422768e9cffaf367de4c566af77f37e3	dev/budget.py
+100644 blob 5429bffc4b3f750813cf30f7fa0702c70db27a5c	dev/build_fresh.py
+100644 blob bb94e7eed2b0065f7010c68db5056b4a3fc953ca	dev/cats.py
+100644 blob 8bbe7b0f8db8b07523be8e5bf7b1521fdb96e1c4	dev/check_v4.py
+100644 blob 736fcf4cde126b648d395c8834c565ad3a6860b4	dev/check_v5.py
+100644 blob ca0b4fb10f20f73c467a3563e624a39dd6cb0c5a	dev/check_v6.py
+100644 blob 1a95bfe08b36a31c3bc029fece69ad9c54a490c8	dev/check_v7.py
+100644 blob 8d0348f2db2c049d8334b0831f93afe3740f93b0	dev/cmp2.py
+100644 blob 33a24f1f786e374f2b096b730c35b8b35c75f6d4	dev/coll_v3.py
+100644 blob 630b181ee3933d930fa0ee71275b1cb1d8ceb94c	dev/collstudy.py
+100644 blob c7f760e00561675049c5497da03d19ddba0760a7	dev/compo.py
+100644 blob db9c8012599f8b2113e20d11bbc73205b0d5391b	dev/corejet7.py
+100644 blob b0baaf9e7a8fb5f07a64e9eeba892399df2bb59a	dev/dev.py
+100644 blob fb4bedaa06567ea8aa6d6cdb7c8b09898e5f6e21	dev/diffcheck.py
+100644 blob 3a0f1cdb72817ac7c65fb2a669687d0806bf08d7	dev/distill_dev.py
+100644 blob ad3e54ee0854e343f32133718d876c86105047c3	dev/envpool.py
+100644 blob da095cc24669de712b1aa6bb838eaf37a3b44018	dev/envpool2.py
+100644 blob 15bf57c777e8bedcbcb2ec2ca5ce3bd1ef0ed258	dev/envstudy.py
+100644 blob 05d085bc92509d77f25ad47d71f7bb29fa44d3f2	dev/envw.py
+100644 blob 0ff74e22d8e90e4da85a7468f8966032563be88d	dev/eval_ae.py
+100644 blob 400a08ef1d640f8c2bcdaba523fe513a426c3f5e	dev/explore1.py
+100644 blob ee75f8155f8936548d12a795dd46cb36bec86ff2	dev/explore2.py
+100644 blob 935c3d9d5645524b4e551daa8a6a210ebc985167	dev/explore3.py
+100644 blob 3fdb7a82327f8ebc8f0272cbb29effbe3de95b54	dev/explore4.py
+100644 blob fe5e0610b1d3d355767d84a728c19da4314aa98e	dev/export_run.py
+100644 blob 039cb1a91b3a62a0bef6af6425df55881f3ff608	dev/final/attempts.py
+100644 blob d8f764a45517a314bd328d5d4da725562ae9dfdf	dev/final/budget_final.py
+100644 blob fb67b5969384af3a1d494d6a383757762e13a370	dev/final/collect.py
+100644 blob e04ac3264579dd8be0aec013905d2615f27e0931	dev/final/compare_repeat.py
+100755 blob d7170bb34a9dc8fffd2be060a9140cdb8cc54325	dev/final/evaluate_all.sh
+100644 blob 4471deac20f6582f1bc7c5342694e704d3d7c7ef	dev/final/figures.py
+100644 blob 97661449fd5a9e3953c522eb5ddd49f18dc6fb85	dev/final/finite_all.py
+100644 blob 372f6212bc858a25f8627d669c7501ccffb38d93	dev/final/make_readme.py
+100644 blob 10ce84c028a24a63fba9ff2c34a70d2e0bcba9ce	dev/final/make_submission.py
+100644 blob 985a0e2dc04ab3bf4e505b0351d31298edfe9e45	dev/final/official_checks.py
+100755 blob fc1b596c2109dec8210e8f24331c20c7086d3487	dev/final/run_seed.sh
+100644 blob c4862db76109461af397b7a6982f5f3cc0d42cb3	dev/final/tables.py
+100644 blob 949b4e4ff6158d647ee8b4f38a47acb56d64748c	dev/fresh_cmp.py
+100644 blob fe6f54a82c0c4beb5088485f26435d3af887dcf1	dev/gapscan.py
+100644 blob c60ec149f105134d00fd47bb337f2f70fd4684f7	dev/isojet6.py
+100644 blob 3575cc8cfee17577a4f678a5c64b84608d2753d8	dev/isolim.py
+100644 blob 539a72ca2809e7f3debcdfd12777c9bdaa844a3f	dev/isolim2.py
+100644 blob 289d303377e3ef230ce6fd5e498ed71002a5b4d2	dev/jetlep.py
+100644 blob 31a6fa74214675e8846fef739541facdcbdd7b3b	dev/jitter_cause.py
+100644 blob a892af082c48811248879ecce0773e89e5d75903	dev/jobqueue.py
+100644 blob 8ee7469c73d132e25ab4d41e77ad1ea05e1e9045	dev/jobs/jobs10.py
+100644 blob 2019e1de0aef09bebbafa5da19d03dd29a3d967a	dev/jobs/jobs11.py
+100644 blob cda2748345490144e96d79cd6066165a36921ad1	dev/jobs/jobs12.py
+100644 blob aba08f29cfb504f7d661eff76143fb8c81cb5b3d	dev/jobs/jobs13.py
+100644 blob 8a7c43be48624b08cc26559d44c16ac0b0bce8bf	dev/jobs/jobs14.py
+100644 blob 327e13bc0fca2e9e524c682506d65387b190d2b5	dev/jobs/jobs15.py
+100644 blob b109952dd09288989edd9fce96cd3ffaed02b27d	dev/jobs/jobs16.py
+100644 blob 2f8d83d1ac97b32b7089e464e4fb09b5df11e616	dev/jobs/jobs17.py
+100644 blob 07b2fa136f1a2b521c7728ae4b4ce031303abda7	dev/jobs/jobs18.py
+100644 blob ed4fcdc016ed266712e1bd6570375ad9b5d04292	dev/jobs/jobs1b.py
+100644 blob 04104bb9daf0184cd45d847d51ebbf6e330b3d76	dev/jobs/jobs2.py
+100644 blob 52c8eb85e6df6f14d641b7d9ae3b3d5a486a9e5e	dev/jobs/jobs20.py
+100644 blob ed53c9ec3e67113b95e17a996de78d485202d421	dev/jobs/jobs21.py
+100644 blob d8fee897bdf1bb2a1a57d59ee7926b7b60441e12	dev/jobs/jobs22.py
+100644 blob 1e2324b6da4a87345a5b95aec275cce7c7e5e248	dev/jobs/jobs22b.py
+100644 blob c97e3f9b2274450502cf06804bcf6a4be7f1abf3	dev/jobs/jobs23.py
+100644 blob 6016d96e9e5a74eb70947010119f4c8450de4d43	dev/jobs/jobs24.py
+100644 blob 6f39cac4c8db1abe6c558c44df48af5692e3f680	dev/jobs/jobs3.py
+100644 blob 029b0c87a0ebcb454eded45cc373a7f932c4724d	dev/jobs/jobs30.py
+100644 blob 3ff70183c2bdb761b7972e646c6561c41c918ec2	dev/jobs/jobs31.py
+100644 blob 6803ccedb271890a4be51ca60da5424759e91e6b	dev/jobs/jobs4.py
+100644 blob 2ff3940ab9af698835d5eb3749488b36304a0722	dev/jobs/jobs5.py
+100644 blob 119443b3b9508fbd4c7ba0359ccba8da2db58ac6	dev/jobs/jobs6.py
+100644 blob 9ea20fb43db7d9a240c7fd85f4f3a4e15e4aae95	dev/jobs/jobs7.py
+100644 blob c7e496578c2aeb96c3b0fe6d790e90dcd8f105b5	dev/jobs/jobs70.py
+100644 blob c727c6c8631800fb500125848cfca66d7968049c	dev/jobs/jobs71.py
+100644 blob 3455719250ddbca2f19b03a6bc196c38adef26e6	dev/jobs/jobs72.py
+100644 blob d484cfa3a1c043da5bca1f9dfabb517a91c80dbb	dev/jobs/jobs73.py
+100644 blob f912f7a2db7173509764dc68d0a5caf4ca7ac0c2	dev/jobs/jobs8.py
+100644 blob 9e23fac9d77d41300693adcdd8023102d342e432	dev/jobs/jobs9.py
+100644 blob 5537b5abc6a86cb78cc3fc3ec353473fc9fe40f1	dev/launch.py
+100644 blob 34562193098ab0a25fd448df86b6451e2050ce5d	dev/lepjet.py
+100644 blob 42ed2ca35979bdce842d10c47132f77f06a89b71	dev/lepjet2.py
+100644 blob 920d8518308f195b35df303c5634d6a0f002c429	dev/loco.py
+100644 blob cd8d149d38282bfd5497e4339db37f9efe9529e7	dev/loco_cmp.py
+100644 blob 35464049466f15c0f497ca902198f452784f0e1f	dev/ls.py
+100644 blob 719c5d758a6ab6ef588531258565793e1543b891	dev/metconv.py
+100644 blob aca3fb9f70bfce6e5eda7ffb3443a80949099aa9	dev/old_generators/synth_v1.py
+100644 blob 1f28f42b96d277e37a8260bb59e7c8e21dd94a5d	dev/old_generators/synth_v2.py
+100644 blob 9151af089c29bfee0ba71dc99979c982e794a79c	dev/old_generators/synth_v3.py
+100644 blob fddd8f52fc2b0a43615bd914079216f203899589	dev/old_generators/synth_v4.py
+100644 blob 58c6864a0022c14b12d2a7e83727e766b096eeba	dev/old_generators/synth_v5.py
+100644 blob 60d63d8624753b3024aa6c6f1126d2a50d6a3817	dev/old_generators/synth_v6.py
+100644 blob 9802d42b70aa3e5f50b0e78c541976cf81736077	dev/onnx_cost.py
+100644 blob 83b6989c6b8fadb5ac1a391ce81a41260a2b5746	dev/overfit.py
+100644 blob 84554fe0775851d781c306338e9fab302d922758	dev/pairiso.py
+100644 blob 4ea0ab47b5894f20f5f8b2c20da4eb2a6085944c	dev/pairtest.py
+100644 blob 93f074abdc4fd4b9d991cb9b474acd0320e6e202	dev/pairtest5.py
+100644 blob affe675c38c998fae97db5af677cd816c5e88993	dev/select6.py
+100644 blob ced720d74d16887f348377c8520dcfa5e9e9bddb	dev/select7.py
+100644 blob a53f424bbd88de244409435b2ef14fc40bd8979d	dev/single.py
+100644 blob 51cc31e82f17344828cd6bcdeb3f75bc37973e86	dev/small_count.py
+100644 blob 7c9d7b19be8a8158a5f5acfd4b4df5b56d79206b	dev/small_count2.py
+100644 blob 75977a481371378205c50dd3a3240e0ab83b3a27	dev/soft_shape.py
+100644 blob e22e55165cf5fee2f0c9be1206370783cc9900be	dev/soft_study.py
+100644 blob 3c85718def3f1b8521c6b0fa86b7a2766dfbfaf9	dev/strict.py
+100644 blob 926ff5400728f408ccda023435c1f1f9f45a8609	dev/students.py
+100644 blob c8b450b77afcf545dc219deb16801f7023d7bc2a	dev/synth5.py
+100644 blob 4e8db1d7f8c6ce7078ae72cd3e3c6fb1b2460af8	dev/test_dense.py
+100644 blob 5451788fc5065ba95922885fa931ea20fa6f9753	dev/test_export.py
+100644 blob 94d82ce86756fad54c27bd7c50671bd2fc130502	dev/test_export2.py
+100644 blob 38285ea955c4a274118d213b868d34f285ae2229	dev/test_power.py
+100644 blob 24f545afc0e16d31358cb80450145d4631f8d841	dev/test_trainer.py
+100644 blob 51bb5350dd2872d64e1fc3ab9c41b30e421f5f5a	dev/tests_v7/common7.py
+100644 blob 891481a18b9a6fbd3ea3e78f608c4e767fbce281	dev/tests_v7/t_closure.py
+100644 blob e2f028bef19bc4be33d0ad75be872b3760cfd207	dev/tests_v7/t_emu.py
+100644 blob 5fcb7b955321ed1a3b95cd909234df6fd4b6f478	dev/tests_v7/t_ident.py
+100644 blob 0f321392734166af74c4e00571bf1e6901c1f34f	dev/tests_v7/t_pseudo.py
+100644 blob ea728581ed913319be25b1ca3ff82b904c93067d	dev/tests_v7/t_ratio.py
+100644 blob 6b9ddd50ec7d58d33cdf9431c3ef0f57cc184065	dev/tests_v7/t_share.py
+100644 blob ff12f58ec805807a3fd6bdec2bf10607b0484eaf	dev/tests_v7/t_soft.py
+100644 blob 6f7cb5b51fc50432c93a87492542d47674dc1ee1	dev/top.py
+100644 blob 328d9204c0ddac021e4d4487cb36c57b9a7059c8	dev/top5.py
+100644 blob aa75336939b7e3b30c1cc1d725563b979ec19a1b	dev/v5on6.py
+100644 blob 7c383d7e8c596a579cbb48c05d6af64770697296	dev/v6on7.py
+100644 blob 49e97c10b0ea1e91fd6a522cd4f7b3ef733de340	dev/whoA1.py
+100644 blob 56ab86edeeea3e3f741a6392b343ebca5f222a49	dev/zall_purity.py
+100644 blob dd1553c8ba44b43c704dea725b50e80e16a4cd81	distill.py
+100644 blob 9623b9258a874aac94c0cd3accdb0f63dfcb06c6	evaluate.py
+100644 blob 13106ecef745d32923ff2c1b159894de868a2ed8	export.py
+100644 blob f2d5cddbc7bc18c0c2242146486f10a39c92a0fd	nets.py
+100644 blob 4bc001e4bc088f3dfe1874b285fc9a9822fb8c11	store.py
+100644 blob 0bd7779a048bae742a57c29193bce023322e0a6f	suite.py
+100644 blob 0be900a9879161ec8968168b69b985a48176732d	synth.py
+100644 blob 827095dbb8c2237b5bdb9d47902081ffb1413e17	train.py
+100644 blob 5dc643d88a7912dd9792736a130ba6af9501f244	trainlib.py

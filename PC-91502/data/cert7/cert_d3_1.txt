@@ -1,0 +1,6 @@
+d=3 (1, 2, 4): verified boxes 2 (spread 8.4e-07) lambda=0.2751755 C=9.94076 r=(2.509122, 5.448240, 12.120497) | min rel dU 0.508 (n=6) rel dD2 0.907 g/r1 25.3 | boxes 50786 time 35.0
+d=3 (1, 3, 6): verified boxes 1 (spread 0.0e+00) lambda=0.1697805 C=12.36119 r=(2.701894, 8.653789, 18.438320) | min rel dU 0.0423 (n=11) rel dD2 0.582 g/r1 63.2 | boxes 31006 time 17.7
+d=3 (1, 5, 7): verified boxes 1 (spread 0.0e+00) lambda=0.1076929 C=13.95082 r=(2.845993, 15.044831, 21.498986) | min rel dU 0.224 (n=14) rel dD2 0.0781 g/r1 131 | boxes 20650 time 11.5
+d=3 (2, 4, 5): verified boxes 2 (spread 5.5e-06) lambda=0.1359568 C=71.62588 r=(5.720591, 11.919889, 15.159112) | min rel dU 0.143 (n=13) rel dD2 0.204 g/r1 13.8 | boxes 10060 time 5.4
+d=3 (3, 4, 5): verified boxes 4 (spread 7.5e-06) lambda=0.1227964 C=148.38888 r=(8.807597, 11.937563, 15.146717) | min rel dU 0.206 (n=13) rel dD2 0.205 g/r1 6.22 | boxes 5898 time 3.3
+d=3 (4, 5, 6): verified boxes 5 (spread 1.4e-05) lambda=0.0946859 C=304.08125 r=(11.963750, 15.102720, 18.290648) | min rel dU 0.239 (n=16) rel dD2 0.0381 g/r1 5.42 | boxes 3140 time 1.9

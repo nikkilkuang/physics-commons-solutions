@@ -1,0 +1,8 @@
+d=2: triples 187, violations 0, smallest relative gap of the C-derivatives 0.1144, largest residual 1.6e-20
+d=2: triples 187, violations 0, smallest relative gap of the C-derivatives 0.1134, largest residual 3.35e-20
+d=2: triples 186, violations 0, smallest relative gap of the C-derivatives 0.1155, largest residual 2.78e-20
+d=3: triples 112, violations 0, smallest relative gap of the C-derivatives 0.1879, largest residual 2.47e-22
+d=3: triples 112, violations 0, smallest relative gap of the C-derivatives 0.1863, largest residual 8.71e-18
+d=3: triples 112, violations 0, smallest relative gap of the C-derivatives 0.1806, largest residual 5.41e-22
+d=3: triples 112, violations 0, smallest relative gap of the C-derivatives 0.1819, largest residual 3.58e-22
+d=3: triples 112, violations 0, smallest relative gap of the C-derivatives 0.1942, largest residual 1.98e-22

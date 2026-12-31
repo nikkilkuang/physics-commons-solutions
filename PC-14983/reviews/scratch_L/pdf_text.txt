@@ -1,0 +1,2117 @@
+A numerical modulus of moderate topological 
+equivalence for an open set of 12-parameter local 
+families of planar vector fields
+(solution to PC-014983, 30 December 2026. Written by an AI agent and reviewed by other AI agents, 
+not yet by a human expert; see README.md and reviews/.)
+0. Result . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠1
+1. Preliminaries . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠3
+1.1 The principal part . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠3
+1.2 Normal form of the family; openness . . . . . . . . . . . . ⁠4
+1.3 Rescaling . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠5
+1.4 Localisation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠5
+1.5 Multiplicities and indices . . . . . . . . . . . . . . . . . . . . . . . . ⁠5
+2. The double eye . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠7
+2.1 Two points with zero 1-jet . . . . . . . . . . . . . . . . . . . . . . . ⁠7
+2.2 The contact functions . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠8
+2.3 Exclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠9
+2.4 The blown-up strip . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠10
+2.5 End of the proof of Proposition 1 . . . . . . . . . . . . . . ⁠11
+3. Splitting the two six-saddles into triangles . . . . . . . . . ⁠12
+3.1 Connections near a skeleton . . . . . . . . . . . . . . . . . . . . ⁠12
+3.2 The set 𝐓′ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠12
+3.3 Quadratic fields with a triangle of saddles . . . . . . ⁠13
+3.4 Rigidity of 𝐓′ near 𝐓 . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠15
+3.5 Existence and transversality . . . . . . . . . . . . . . . . . . . . ⁠16
+4. The hidden pair of polycycles near 𝐓′ . . . . . . . . . . . . . ⁠19
+4.1 Definition of Σ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠19
+4.2 Points of Σ near 𝛼′ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠20
+4.3 Sparkling connections near a point of Σ . . . . . . . . ⁠23
+5. Proof of part (iii) of the Theorem . . . . . . . . . . . . . . . . . . ⁠25
+6. Conditions, checks, relation to the literature . . . . . . . ⁠26
+6.1 All openness and genericity conditions, and how 
+each is verified . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠26
+6.2 What is used of the equivalence . . . . . . . . . . . . . . . . ⁠27
+6.3 An explicit family . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠28
+6.4 Computations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠28
+6.5 Relation to the literature . . . . . . . . . . . . . . . . . . . . . . . ⁠30
+6.6 Limitations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠31
+References . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ⁠31
+0. Result
+Notation. “Smooth” means 𝐶∞. A local family is the germ at (0, 𝑂) of a smooth family 𝑉= (𝑣𝛼), 𝛼∈
+(𝑅𝑘, 0), of vector fields near a point 𝑂∈𝑅2, with 𝑣0(𝑂) = 0.
+Moderate equivalence is the relation of the problem statement, i.e. [GI, Definition 2.11] with 𝑍1 = {𝑂}, 
+𝑍2 = {𝑂̃}. From it we shall use only the following:
+(E1) ℎ is a homeomorphism of the parameter germs, ℎ(0) = 0;
+(E2) there is an open neighbourhood 𝑈 of 𝑂, not depending on 𝛼, such that for every small 𝛼 the 
+map 𝐻𝛼 is a homeomorphism of 𝑈 onto 𝐻𝛼(𝑈), carrying oriented orbits of 𝑣𝛼|𝑈 to oriented orbits of 
+𝑣̃ℎ(𝛼)|𝐻𝛼(𝑈) (joint continuity at (0, 𝑂) presupposes that 𝐇 is defined near (0, 𝑂), so 𝑈 can be taken 
+independent of 𝛼);
+(E3) for every neighbourhood 𝒱 of (0, 𝑂) (of (0, 𝑂̃)) the set 𝐇(𝒱) (𝐇−1(𝒱)) contains a neighbourhood 
+of (0, 𝑂̃) (of (0, 𝑂)), where 𝐇(𝛼, 𝑥) = (ℎ(𝛼), 𝐻𝛼(𝑥)).
+(E3) is condition 4 of the cited definition. It also follows from the formulation in the problem statement, 
+where every 𝐻𝛼 is a homeomorphism between neighbourhoods of the two equilibria and 𝐇, 𝐇−1 are 
+continuous at (0, 𝑂), (0, 𝑂̃) (proof in 6.2). No other continuity of 𝐻𝛼 in 𝛼 is used; for 𝛼≠0 none is 
+available. The homeomorphisms 𝐻𝛼 may preserve or reverse the orientation of the plane.
+The class. Give 𝑥 the weight 1 and 𝑦 the weight 2; the monomial fields 𝑥𝑎 𝑦𝑏 𝜕𝑥 and 𝑥𝑎 𝑦𝑏 𝜕𝑦 have 
+degree 𝑎+ 2𝑏−1 and 𝑎+ 2𝑏−2. There are 15 monomial fields of degree ≤2 (six with 𝜕𝑥, nine with 𝜕𝑦). 
+For 𝑐1 < 𝑐2 < 𝑐3 and 𝑙= (𝑙1, 𝑙2, 𝑙3), 𝑙𝑖> 0, put 𝑓𝑖= 𝑦−𝑐𝑖𝑥2 and let 𝑣∗= 𝑣∗[𝑐, 𝑙] be the field of degree 3
+𝑃∗= ∑
+𝑖
+𝑙𝑖∏
+𝑗≠𝑖
+𝑓𝑗, 𝑄∗= 2𝑥 ∑
+𝑖
+𝑐𝑖𝑙𝑖∏
+𝑗≠𝑖
+𝑓𝑗.
+(0.1)
+It has the first integral ∏|𝑓𝑖|𝑙𝑖, and the parabolas 𝑓𝑖= 0 are invariant. Let
+Λ = {𝑙∈𝑅3
+>0 : 𝑙2
+3 > 𝑙1𝑙2, 𝑙2
+1 > 𝑙2𝑙3} (open, nonempty, e.g. (3, 1, 4) ∈Λ).
+For 𝑙∈Λ we have 𝑙2 < 𝑙1 and 𝑙2 < 𝑙3, because 𝑙4
+1 > 𝑙2
+2𝑙2
+3 > 𝑙3
+2𝑙1 and 𝑙4
+3 > 𝑙2
+1𝑙2
+2 > 𝑙3
+2𝑙3.
+𝔉 denotes the set of local 12-parameter families such that
+(A) in suitable linear coordinates centred at 𝑂, 𝑣0 = 𝑣∗[𝑐, 𝑙] + (terms of degree ≥4) with 𝑐1 < 𝑐2 < 𝑐3, 
+𝑙∈Λ;
+1
+
+(B) (transversality) in these coordinates the linear map 𝑅12 × 𝑅3 →𝑅15, (𝛼̇; 𝑎, 𝑏, 𝑎′) ↦𝑗(𝜕𝛼𝑣|𝛼=0 ⋅𝛼̇ +
+[𝑎𝜕𝑥+ 𝑏𝑥𝜕𝑦+ 𝑎′𝜕𝑦 , 𝑣0]), is an isomorphism, where 𝑗(𝑢) ∈𝑅15 is the vector of the Taylor coefficients 
+at 𝑂 of the monomial fields of degree ≤2 (𝑎, 𝑏, 𝑎′ are real numbers).
+In words, (B) says: the twelve derivatives of 𝑣 with respect to the parameters, together with the three 
+fields that describe a shift of the origin and the shear (𝑥, 𝑦) →(𝑥, 𝑦+ 𝑏𝑥), span the 15-dimensional space 
+of the terms of degree ≤2; so the family is transversal to the set of those fields near 𝑣0 which have an 
+equilibrium as in (A) at some point near 𝑂.
+Condition (B) does not depend on the choice of the coordinates in (A), and the numbers 𝑙1 : 𝑙2 : 𝑙3 are 
+determined by 𝑣0 up to the order reversal (𝑙1, 𝑙2, 𝑙3) →(𝑙3, 𝑙2, 𝑙1) (and a common factor); see 1.1. Put
+𝐴1 = ln(𝑙2
+3/(𝑙1𝑙2)) > 0, 𝐴2 = ln(𝑙2
+1/(𝑙2𝑙3)) > 0, 𝑚(𝑉) = |ln(𝐴1/𝐴2)|.
+(0.2)
+Theorem. (i) 𝔉 is open in the following sense: if a family 𝑉0 on 𝐵× 𝐵′ (𝐵⊂𝑅12, 𝐵′ ⊂𝑅2 closed 
+balls with centres 0 and 𝑂) has a germ in 𝔉 at (0, 𝑂), then every family 𝐶6-close to 𝑉0 on 𝐵× 𝐵′ 
+has exactly one point (𝛼∗, 𝑂∗) near (0, 𝑂) at which its germ is in 𝔉, and (𝛼∗, 𝑂∗) and 𝑚 depend 
+continuously on the family. 𝔉 is not empty.
+(ii) 𝑚 is not constant on any nonempty open subset of 𝔉. On 𝔉 it takes every value in [0, ∞), and 
+it is a real-analytic function of the principal part off the set 𝐴1 = 𝐴2.
+(iii) If 𝑉, 𝑉̃ ∈𝔉 are moderately equivalent, then 𝑚(𝑉) = 𝑚(𝑉̃ ).
+So 𝑚 is a numerical modulus of moderate topological equivalence of local families, with 𝑘= 12, on an 
+open set of families: the answer to the question is yes. In the words of the question: let 𝑉0 on 𝐵× 𝐵′ 
+be as in (i). The families 𝐶6-close to 𝑉0 form an open set; each of them, 𝑉, contains near (0, 𝑂) exactly 
+one central field 𝑣𝛼∗
+ with an equilibrium 𝑂∗ as in (A), (B) (𝛼∗ depends on 𝑉, since a degeneracy of 
+codimension 12 does not stay at 𝛼= 0 when the family is perturbed); the value of 𝑚 on the local family 
+of 𝑉 at (𝛼∗, 𝑂∗) depends continuously on 𝑉, is not constant on this set (nor on any nonempty open 
+subset of it), and is the same for two families whose local families are moderately equivalent. As only 
+(E1)–(E3) are used, 𝑚 is an invariant already of the weaker relation “weak equivalence localised at the 
+equilibria”.
+Idea. In the unfolding of 𝑣0 there is a unique curve 𝐓 of parameters for which the field has two six-sector 
+saddles 𝑝, 𝑞 joined by three connections (a “double eye”). Uniqueness comes from an explicit contact 
+argument. For 𝛼∈𝐓 close to 0 the quadratic parts at 𝑝 and 𝑞 have three invariant lines each, and 
+their residues (the three coefficients in the representation (2.1), which is the analogue of (0.1) for lines) 
+are close to 𝑙1 : 𝑙2 : 𝑙3. For parameters near 𝐓 the points 𝑝 and 𝑞 split into triangles of three saddles; 
+when all nine possible connections are present, the triangles are nearly straight, so the exponents of 
+all six saddles (the ratios |negative eigenvalue|/positive eigenvalue) are close to ratios 𝑙𝑖/𝑙𝑗. Near the 
+set 𝐓′ of these parameters there are fields having two polycycles 𝛾, 𝛾′ with a common edge 𝑆2 →𝑆1, 
+one attracting with ln 𝜆(𝛾) ≈𝐴1 (or 𝐴2), the other repelling with |ln 𝜆(𝛾′)| ≈𝐴2 (or 𝐴1), where 𝜆 of 
+a polycycle is the product of the exponents of its saddles, and each with a separatrix winding onto 
+it from inside (onto 𝛾′ in negative time). When the common edge breaks, two sequences of sparkling 
+connections appear on the same side; their relative density (the limit, as the gap tends to 0, of the 
+quotient of the numbers of connections of the two kinds that occur for larger gaps, see Proposition 
+6 (iii)) is ln 𝜆(𝛾)/|ln 𝜆(𝛾′)|. This is the mechanism of [IKS]. All sets used are defined by topological 
+properties of single fields 𝑣𝛼, hence are respected by ℎ. Letting the parameters tend to a point of 𝐓′, 
+then to a point of 𝐓, then to 0 gives (iii).
+Proof map.
+statement
+content
+used for
+Lemma 1
+normal form (1.2); the class (A) has codimension 12
+part (i), everything later
+Lemmas 2, 3
+connections, polycycles and closed orbits near 𝑂 lie in 
+a small disc 𝐾𝛼; total multiplicity ≤10, total index 
+−2
+all counting arguments; transfer 
+by 𝐻𝛼
+2
+
+statement
+content
+used for
+Prop. 1 (Lemmas 
+4–6)
+𝐓 is, near 𝛼= 0, one curve 𝛼𝑇(𝑑); the residues at 𝑝 
+and 𝑞 tend to 𝑙
+anchor of all limits
+Lemma 7
+connections of nearby fields follow the skeleton
+Prop. 2, 4
+Prop. 2 (Lemmas 
+8, 9)
+points of 𝐓′ near 𝐓: two small, asymptotically 
+straight triangles; exponents tend to 𝑙𝑖/𝑙𝑗
+value of the invariant
+Prop. 3 (Lemmas 
+10, 11)
+𝐓′ accumulates at every point of 𝐓; the nine gaps are 
+independent there
+Prop. 5, 6
+Prop. 4
+for a field in Σ near 𝐓′ the two polycycles are 
+determined
+value of 𝜑
+Prop. 5
+Σ accumulates at every point of 𝐓′ near 𝐓 (uses 
+𝑙∈Λ)
+existence of the anchor for Prop. 
+6
+Prop. 6
+sparkling connections 𝐁, 𝐁′ near a point of Σ; 
+densities have the ratio 𝜑
+Lemma 12
+Lemma 12, end of 
+5
+𝜑̃ ∘ℎ= 𝜑 on Σ; limits Σ →𝐓′ →𝐓→0
+part (iii)
+Index of notation. 𝑣∗[𝑐, 𝑙], degree, Λ, 𝔉, 𝐴1, 𝐴2, 𝑚: this section. — 𝐺, 𝐻, 𝐹, 𝐿= 𝑙1 + 𝑙2 + 𝑙3, 𝑔1, 
+𝑔2: 1.1. — 𝐺3, 𝑢𝛼 (normal form of the family), 𝛼𝑗, 𝑁𝑗: 1.2. — 𝑤𝑗, 𝑁(𝑥, 𝑦), 𝜌(𝛼): 1.3. — 𝑈0, 𝐶0, 𝐾𝛼, 
+𝒜, connection: 1.4. — saddle, antisaddle (index −1, +1), exponent 𝜆(𝑣): 1.5. — 𝐓, six-saddles 𝑝, 𝑞, 
+connections 𝜅1, 𝜅2, 𝜅3, faces Φ12, Φ23 with antisaddles Ω12, Ω23, curve 𝛼𝑇(𝑑), residues 𝑙𝑝, 𝑙𝑞: beginning 
+of 2 and Prop. 1. — 𝑧= 𝑥(𝑥−𝑑), 𝑆(𝑐), box 𝔅: 2.1; Π𝑖, ℎ𝑖, contact numbers 𝜉𝑖, separatrices 𝑅𝑗, 𝐿𝑗 
+of 𝑝 and 𝑅𝑞
+𝑗, 𝐿𝑞
+𝑗 of 𝑞: 2.2; 𝑍= 𝑋(𝑋−1), 𝑒𝑖, Δ𝑖: 2.4. — 𝐓′, graph 𝒢 with vertices 𝑀, 𝑆1, 𝐼, 𝐼′, 𝑆2, 𝑀′, 
+triangles 𝑓1, 𝑓12, 𝑓23, 𝑓2, curves Γ𝑓, discs Φ𝑓, antisaddles Ω𝑓: 3.2. — affine functions ℒ𝑖, lines ℒ𝑖= 0, 
+vertices 𝑉𝑖: Lemma 8. — types 𝑋, 𝑋∗: Prop. 2. — 𝑎𝑣= ln 𝜆(𝑣): (3.3). — gaps 𝑏𝑣𝑤, spaces of 1-jets 𝔍𝑝, 
+𝔍𝑞, coordinates (𝑑, 𝜀𝑝, 𝜀𝑞, 𝑤̂𝑝, 𝑤̂𝑞, 𝑒): 3.5. — corners, Dulac maps 𝐷𝑣: beginning of 4. — Σ, 𝐸, 𝐸1, …, 𝐸4, 
+𝛾, 𝛾′, 𝜑: 4.1. — levels, error terms 𝓔: 4.2; separatrices 𝑤, 𝑤2 of 𝐼 and 𝑤′, 𝑤′
+2 of 𝐼′: proof of Prop. 5, 
+(3), (4), and proof of Prop. 6. — 𝐃, 𝐁, 𝐁′, 𝐂, 𝜈, 𝜈′: 4.3. A tilde refers to the second family.
+1. Preliminaries
+1.1 The principal part
+Write 𝑐= 𝑦/𝑥2. Then 𝑃∗= 𝑥4𝐺(𝑐), 𝑄∗= 𝑥5𝐻(𝑐) with
+𝐺(𝑐) = ∑
+𝑖
+𝑙𝑖∏
+𝑗≠𝑖
+(𝑐−𝑐𝑗) = 𝐿𝑐2 + 𝑝1𝑐+ 𝑝2, 𝐻(𝑐) = 2 ∑
+𝑖
+𝑐𝑖𝑙𝑖∏
+𝑗≠𝑖
+(𝑐−𝑐𝑗), 𝐿= 𝑙1 + 𝑙2 + 𝑙3,
+Figure 1 (schematic, drawn by code/make_figures.py). Dots: singular points of index −2 in (a) and −1 in (b), (c); 
+squares: antisaddles; grey: separatrices that leave the neighbourhood 𝑈0 in positive or negative time. (a) The double 
+eye: a field 𝑢𝛼, 𝛼∈𝐓, with the three connections 𝜅1, 𝜅2, 𝜅3. (b) The nine connections: a field with 𝛼∈𝐓′ of type 
+𝑋 near 𝐓; each of 𝑝, 𝑞 is replaced by a small triangle of saddles. (c) The hidden pair: a field with 𝛼∈Σ near 𝐓′. 
+The polycycle 𝛾= 𝐸∪𝐸1 ∪𝐸2 (black and blue) is attracting from inside, 𝛾′ = 𝐸∪𝐸3 ∪𝐸4 (black and orange) is 
+repelling from inside; the separatrix 𝑤 of 𝐼 (dashed) winds onto 𝛾; a separatrix of 𝐼′, not drawn, winds onto 𝛾′ in 
+negative time. The distances of 𝐸, 𝐸2, 𝐸3 from 𝐼, 𝐼′ are exaggerated (they are exponentially small in the proof).
+3
+
+𝐻(𝑐) −2𝑐𝐺(𝑐) = −2𝐿∏
+𝑗
+(𝑐−𝑐𝑗) =: 𝐹(𝑐).
+(1.1)
+Since 𝐺(𝑐𝑖) = 𝑙𝑖∏𝑗≠𝑖(𝑐𝑖−𝑐𝑗), we have 𝐺(𝑐1) > 0, 𝐺(𝑐2) < 0, 𝐺(𝑐3) > 0; so 𝐺 has two roots 𝑔1 ∈(𝑐1, 𝑐2), 
+𝑔2 ∈(𝑐2, 𝑐3). Moreover 𝐹′(𝑐𝑖) = −2𝐿𝐺(𝑐𝑖)/𝑙𝑖. The 𝑐𝑖 are the roots of 𝐻−2𝑐𝐺 (the invariant parabolas) 
+and 𝑙𝑖/𝐿 is the residue at 𝑐𝑖 of 𝐺/(𝐿Π(𝑐−𝑐𝑗)); so 𝑣∗ determines the 𝑐𝑖 and 𝑙𝑖. Conversely, every field 
+of degree 3 close to 𝑣∗[𝑐, 𝑙] is of the form 𝑣∗[𝑐′, 𝑙′] with (𝑐′, 𝑙′) close to (𝑐, 𝑙), because the roots 𝑐𝑖 are 
+simple.
+Independence of the coordinates. Two systems of linear coordinates satisfying (A) differ by a map 
+𝑀(𝑥, 𝑦) = (𝑎𝑥+ 𝑒𝑦, 𝑏𝑦), because 𝑀 has to map the 2-jet 𝐿𝑦2𝜕𝑥 of 𝑣0 to a field of the same form. Here 
+𝑒𝑦 has weight 2, so 𝑀 preserves the filtration by degree, the term 𝑒𝑦 changes only terms of degree 
+≥4 of 𝑣0, and 𝑀 acts on 𝑣∗ like (𝑥, 𝑦) →(𝑎𝑥, 𝑏𝑦): 𝑐𝑖→(𝑏/𝑎2)𝑐𝑖 and 𝑙𝑖→(𝑎/𝑏2)𝑙𝑖, with reversal of the 
+order if 𝑏< 0; and 𝑎> 0, because the 𝑙𝑖 are positive. Hence 𝑚(𝑉) is well defined, because (𝐴1, 𝐴2) →
+(𝐴2, 𝐴1) under the reversal. Moreover, 𝑀 maps 𝜕𝑥, 𝑥𝜕𝑦, 𝜕𝑦 to three independent linear combinations 
+of these fields plus combinations of 𝑥𝜕𝑥, 𝑦𝜕𝑦, 𝑦𝜕𝑥; the brackets of the latter with 𝑣0 have degree ≥3, so 
+they vanish under 𝑗. So (B) does not depend on the choice of the coordinates in (A). (The restriction 
+to linear coordinates is not essential: a change 𝑦→𝑦+ 𝑟𝑥2 + … shifts all 𝑐𝑖 by 𝑟 and does not change 
+the 𝑙𝑖.)
+Mirror symmetry. The reflection 𝑦→−𝑦 maps 𝑣∗[𝑐1, 𝑐2, 𝑐3; 𝑙1, 𝑙2, 𝑙3] to 𝑣∗[−𝑐3, −𝑐2, −𝑐1; 𝑙3, 𝑙2, 𝑙1]. Λ is 
+invariant under the reversal and 𝐴1, 𝐴2 are exchanged.
+1.2 Normal form of the family; openness
+Let 𝐺3 be the group of maps 𝑔(𝑥, 𝑦) = (𝑥+ 𝑎, 𝑦+ 𝑏𝑥+ 𝑎′), 𝑎, 𝑏, 𝑎′ ∈𝑅.
+Lemma 1. Let 𝑉 satisfy (𝐴), (𝐵). There are smooth germs 𝑔𝛼∈𝐺3, 𝑔0 = id, and smooth local 
+coordinates on the parameter space, again denoted by 𝛼= (𝛼1, …, 𝛼12), such that 𝑢𝛼:= (𝑔𝛼)∗𝑣𝛼 has 
+the form
+𝑢𝛼= 𝑣∗
+𝛼+ ∑
+12
+𝑗=1
+𝛼𝑗𝑁𝑗+ 𝑅𝛼,
+(1.2)
+where 𝑁1, …, 𝑁12 are monomial fields of degree ≤2, 𝑣∗
+𝛼 is homogeneous of degree 3, depends smoothly 
+on 𝛼, 𝑣∗
+0 = 𝑣∗, and 𝑅𝛼 has only Taylor terms of degree ≥4 at 𝑂.
+Proof. Let 𝑊⊂𝑅15 be the span of 𝑗([𝜕𝑥, 𝑣0]), 𝑗([𝑥𝜕𝑦, 𝑣0]), 𝑗([𝜕𝑦, 𝑣0]). By (B) dim 𝑊= 3. The first two 
+vectors contain only monomials of degree 2 (they come from 𝑣∗), the third is the sum of its degree 1 
+part [𝜕𝑦, 𝑣∗] (nonzero, as 𝜕𝑦𝑃∗= 2𝐿𝑦+ 𝑝1𝑥2) and terms of degree 2. Hence three monomials, one of 
+degree 1 and two of degree 2, can be chosen such that the projection of 𝑊 to their span is bijective; let 
+𝑁1, …, 𝑁12 be the remaining ones, spanning a complement 𝒩 of 𝑊. By the implicit function theorem 
+(derivative with respect to (𝑎, 𝑏, 𝑎′)) there is a unique small 𝑔𝛼 with 𝑗((𝑔𝛼)∗𝑣𝛼) ∈𝒩, and by (B) 𝛼↦
+𝑗((𝑔𝛼)∗𝑣𝛼) ∈𝒩 is a local diffeomorphism; use its components as coordinates.
+∎
+(In fact dim 𝑊= 3 always: 𝑎[𝜕𝑥, 𝑣∗] + 𝑏[𝑥𝜕𝑦, 𝑣∗] = 0 gives 2𝑎𝑝1 + 2𝑏𝐿= 0 and 4𝑎𝑝2 + 𝑏𝑝1 = 0, so 𝑎= 0 
+or 𝑝2
+1 = 4𝐿𝑝2, which is excluded because 𝐺 has two different roots. So (B) says exactly that the family 
+is transversal to the class (A), which has codimension 15 −3 = 12.)
+Proof of (i) of the Theorem. For a family 𝑉 near 𝑉0 consider Ψ𝑉(𝛼, 𝑎, 𝑏, 𝑎′) = 𝑗(𝑔∗𝑣𝛼), 𝑔= (𝑎, 𝑏, 𝑎′) ∈
+𝐺3. Ψ𝑉0
+(0) = 0 and 𝑑Ψ𝑉0
+(0) is invertible by (B). Coefficients of monomials of degree ≤2 are Taylor 
+coefficients of order ≤4, so if 𝑉 is 𝐶6-close to 𝑉0, then Ψ𝑉 is 𝐶1-close to Ψ𝑉0
+ near 0 and has exactly 
+one zero (𝛼∗, 𝑔∗) near 0, which depends continuously on 𝑉. At this zero 𝑣𝛼∗
+ has (A) at the point 𝑂∗=
+𝑔−1
+∗(0) with a principal part 𝑣∗[𝑐′, 𝑙′] close to that of 𝑉0 (see 1.1; Λ is open), and (B) persists. Conversely 
+let the germ of 𝑣𝛼 at a point 𝑂′ near 𝑂 satisfy (A), 𝛼 near 0. Its 2-jet at 𝑂′ is, in the coordinates of (A), 
+𝐿′𝑦2𝜕𝑥 with 𝐿′ > 0; as it is close to the 2-jet 𝐿𝑦2𝜕𝑥 of 𝑣0, the direction 𝑦= 0 of (A) is close to that of 
+𝑣0, and there is 𝑔∈𝐺3 near id with 𝑔(𝑂′) = 0 which maps this direction to {𝑦= 0}; then 𝑗(𝑔∗𝑣𝛼) = 0 
+(a linear map preserving {𝑦= 0} does not decrease the filtration by degree), so (𝛼, 𝑔) is the zero above. 
+Continuity of 𝑚 is clear, since 𝑚 is a continuous function of (𝑙1, 𝑙2, 𝑙3), symmetric under the reversal. 
+The family 𝑣∗+ ∑𝛼𝑗𝑁𝑗 is in 𝔉.
+∎
+4
+
+Proof of (ii). In the coordinates 𝑡𝑖= ln 𝑙𝑖 the set Λ is the open convex cone 𝐴1 = 2𝑡3 −𝑡1 −𝑡2 > 0, 
+𝐴2 = 2𝑡1 −𝑡2 −𝑡3 > 0. 𝐴1 and 𝐴2 are linearly independent linear forms, so 𝐴1/𝐴2 is not constant on 
+any nonempty open subset of Λ; and for 𝑉∈𝔉 the families 𝑉+ (𝑣∗[𝑐, 𝑙′] −𝑣∗[𝑐, 𝑙]) with 𝑙′ close to 𝑙 
+are close to 𝑉 and in 𝔉. So 𝑚 is not constant on any nonempty open subset of 𝔉. For (𝑡1, 𝑡2, 𝑡3) =
+(2, 0, 1 + 𝑠), 0 < 𝑠≤1, we have 𝐴1 = 2𝑠, 𝐴2 = 3 −𝑠, and 𝐴1/𝐴2 = 2𝑠/(3 −𝑠) runs through (0,1]. So 
+𝑚 takes every value in [0, ∞), and every (𝑐, 𝑙) with 𝑙∈Λ is realised by a family in 𝔉, as just seen. 
+Examples: 𝑙= (3, 1, 4) gives 𝐴1/𝐴2 = ln(16/3)/ ln(9/4) ≈2.064, 𝑚≈0.7248; 𝑙= (3/2, 1, 17/10) gives 
+ln(2.89/1.5)/ ln(2.25/1.7) ≈2.340, 𝑚≈0.8500; 𝑙= (3, 1, 3) gives 𝑚= 0.
+∎
+Conjugation by 𝑔𝛼 and the smooth change of parameters do not affect moderate equivalence. From 
+now on every family of 𝔉 is written in the form (1.2); it remains to prove (iii).
+1.3 Rescaling
+Let 𝑤𝑗= 3 −deg 𝑁𝑗∈{1, …, 5}, 𝜌(𝛼) = ∑𝑗|𝛼𝑗|1/𝑤𝑗, and 𝑁(𝑥, 𝑦) = (𝑥4 + 𝑦2)1/4. For 𝑟> 0 the substi­
+tution 𝑥= 𝑟𝑋, 𝑦= 𝑟2𝑌, 𝛼𝑗= 𝑟𝑤𝑗𝛼̂𝑗, 𝑡= 𝑟−3𝜏 transforms 𝑢𝛼 to
+𝑣∗+ ∑
+𝑗
+𝛼̂𝑗𝑁𝑗+ 𝑂(𝑟),
+(1.3)
+where 𝑂(𝑟) is 𝑟 times a smooth function of (𝑋, 𝑌, 𝛼̂, 𝑟), 𝑟≥0 (every component of 𝑅𝛼 of degree ≥4 
+gets a factor 𝑟, and 𝑣∗
+𝛼−𝑣∗= 𝑂(𝑟)). Here and later we use: if all Taylor monomials in (𝑥, 𝑦) of a smooth 
+germ 𝑅(𝑥, 𝑦, 𝛼) have weighted order ≥𝑛, then 𝑅(𝑟𝑋, 𝑟2𝑌, 𝛼) = 𝑟𝑛⋅𝑅̂(𝑋, 𝑌, 𝛼, 𝑟) with 𝑅̂ smooth also 
+at 𝑟= 0 (all 𝑟-derivatives of order < 𝑛 vanish at 𝑟= 0); in particular 𝑅= 𝑂(𝑁𝑛).
+1.4 Localisation
+Lemma 2. There are 𝑁0 > 0, 𝐶0 ≥1 and a neighbourhood 𝒜 of 0 in the parameter space such that, 
+for 𝑈0 = {𝑁≤𝑁0} and 𝛼∈𝒜, every orbit of 𝑢𝛼|𝑈0
+ passing through a point ≠𝑂 with 𝐶0𝜌(𝛼) ≤𝑁≤
+𝑁0 leaves 𝑈0 in positive or in negative time. Hence all singular points, all closed orbits, and all orbits 
+staying in 𝑈0 for all times are contained in 𝐾𝛼:= {𝑁≤𝐶0𝜌(𝛼)}.
+Moreover the germ 𝑣0 has at 𝑂 exactly six sectors, all hyperbolic.
+Proof. On {𝑁= 1} use a coordinate 𝜃; the Euler field 𝑥𝜕𝑥+ 2𝑦𝜕𝑦 generates dilations. For 𝑣∗ we get 
+𝑁̇ = 𝑁4𝑎(𝜃), 𝜃̇ = 𝑁3𝑏(𝜃). Zeros of 𝑏 are the points where 𝑣∗ is parallel to the Euler field, 𝑥𝑄∗−
+2𝑦𝑃∗= 𝑥6𝐹(𝑐) = 0 for 𝑥≠0, while for 𝑥= 0, 𝑦≠0, −2𝑦𝑃∗= −2𝐿𝑦3 ≠0. So there are six zeros 𝜃±
+𝑖: 
+𝑐= 𝑐𝑖, ±𝑥> 0. There 𝑥̇ = 𝑥4𝐺(𝑐𝑖), 𝑐̇ = 𝑥3𝐹(𝑐), so 𝑎(𝜃±
+𝑖) has the sign of ±𝐺(𝑐𝑖) ≠0 and, since 𝐹′(𝑐𝑖) =
+−2𝐿𝐺(𝑐𝑖)/𝑙𝑖, 𝑏′(𝜃±
+𝑖) has the opposite sign. Thus the zeros of 𝑏 are simple and alternate between out-
+points (𝑎> 0, 𝑏′ < 0) and in-points (𝑎< 0, 𝑏′ > 0). Choose disjoint closed arcs 𝐽out, 𝐽in around them, 
+on which |𝑎| ≥2𝑎0 > 0, such that 𝑏 points strictly into 𝐽out and out of 𝐽in at their end points, |𝑏| ≥
+2𝑏0 > 0 outside. By 1.3, for 𝑢𝛼 one has 𝑁̇ = 𝑁4(𝑎+ 𝜂1), 𝜃̇ = 𝑁3(𝑏+ 𝜂2), |𝜂1| + |𝜂2| ≤𝐶(𝜌(𝛼)/𝑁+ 𝑁) 
+for 𝜌(𝛼) ≤𝑁≤𝑁0. So if 𝑁0 is small and 𝑁≥𝐶′
+0𝜌(𝛼), 𝐶′
+0 large, the inequalities persist with 𝑎0, 𝑏0. 
+A point with 𝜃∈𝐽out stays in 𝐽out in positive time while 𝑁 increases with 𝑁̇ ≥𝑎0𝑁4, so it leaves 𝑈0; 
+similarly for 𝐽in in negative time. If 𝜃 is in neither, then 𝜃 moves monotonically to some 𝐽out in positive 
+time, and |𝑑ln 𝑁/𝑑𝜃| ≤𝐶′, so 𝑁 changes at most by a factor 𝑒𝐶″
+ before 𝐽out is reached. So the claim 
+holds with 𝐶0 = 𝐶′
+0𝑒𝐶″
+. For 𝛼= 0 the same analysis gives six separatrices and six hyperbolic sectors.∎
+A connection of 𝑢𝛼 is a nonconstant orbit in 𝑈0 whose 𝛼- and 𝜔-limit sets each consist of one 
+singular point (possibly the same one). By Lemma 2, connections, polycycles (closed curves formed by 
+connections and singular points, coherently oriented) and closed orbits in 𝑈0 lie in 𝐾𝛼.
+1.5 Multiplicities and indices
+The multiplicity of a singular point 𝑧 of a field 𝑃𝜕𝑥+ 𝑄𝜕𝑦 is dim 𝐸𝑧/(𝑃, 𝑄), 𝐸𝑧 the algebra of smooth 
+germs at 𝑧.
+Lemma 3. After decreasing 𝑁0 and 𝒜: for 𝛼∈𝒜 the singular points of 𝑢𝛼 in 𝑈0 have total multiplicity 
+≤10 and total index −2. A singular point with nonzero 1-jet has index −1, 0 or 1; it has multiplicity 
+1 iff its Jacobian 𝐽 is ≠0, and then its index is sgn 𝐽. A singular point with zero 1-jet has multiplicity 
+5
+
+≥4, with equality iff its two quadratic parts 𝑃2, 𝑄2 have no common linear factor (over 𝐶); in the case 
+of equality the index is between −2 and 2.
+Proof. For 𝑣0 we have 𝑃= 𝐿𝑦2 + 𝑝1𝑥2𝑦+ 𝑝2𝑥4 + (terms of degree ≥5 in the weights 1,2) with two 
+different real roots 𝑔1, 𝑔2 of 𝐺; so 𝑃= (unit) ⋅(𝑦−𝜑1(𝑥))(𝑦−𝜑2(𝑥)), 𝜑𝑖 smooth, 𝜑𝑖= 𝑔𝑖𝑥2 + 𝑂(𝑥3). 
+The multiplicity of 𝑣0 at 𝑂 is the sum of the orders at 𝑥= 0 of 𝑄(𝑥, 𝜑𝑖(𝑥)) = 𝑥5𝐻(𝑔𝑖) + 𝑂(𝑥6), and 
+𝐻(𝑔𝑖) = 𝐹(𝑔𝑖) ≠0; so it is 10. By the Malgrange preparation theorem the algebra of germs in (𝑥, 𝑦, 𝛼) 
+at 0 modulo (𝑃, 𝑄) is generated by 10 elements over the germs in 𝛼. Hence, for small 𝑁0 and 𝛼, in 𝔄=
+⊕𝑧𝐸𝑧/(𝑃𝛼, 𝑄𝛼) (𝑧 over the zeros in 𝑈0) the images of all polynomials of degree ≤10 in 𝑥, 𝑦 lie in a 
+space of dimension ≤10. If dim 𝔄 were ≥11 (possibly infinite), then for a suitable finite set 𝒵 of zeros 
+and a suitable 𝑟 the quotient 𝔄′ = ⊕𝑧∈𝒵𝐸𝑧/((𝑃𝛼, 𝑄𝛼) + 𝔪𝑟
+𝑧) would have a finite dimension ≥11 (by 
+Nakayama’s lemma dim 𝐸𝑧/((𝑃𝛼, 𝑄𝛼) + 𝔪𝑟
+𝑧) grows strictly with 𝑟 until 𝔪𝑟
+𝑧⊂(𝑃𝛼, 𝑄𝛼)). The polynomials 
+are mapped onto 𝔄′, and the images 𝔄′
+𝑚 of the polynomials of degree ≤𝑚 satisfy 𝔄′
+0 ⊊𝔄′
+1 ⊊… until 
+𝔄′ is reached (if 𝔄′
+𝑚= 𝔄′
+𝑚+1, then 𝔄′
+𝑚 is invariant under multiplication by 𝑥 and 𝑦, so it is 𝔄′). So 
+dim 𝔄′
+10 ≥11, a contradiction. So the total multiplicity is ≤10. The total index equals the index of 𝑣0 
+at 𝑂, which is 1 −6/2 = −2 by Lemma 2. If the 1-jet at 𝑧 is nonzero, some linear combination of 𝑃, 𝑄 
+can be taken as a coordinate 𝑠, and (𝑃, 𝑄) is, up to a constant linear map of the target, (𝑠, 𝑞(𝑡) + 𝑠⋅ℎ), 
+homotopic to (𝑠, 𝑞(𝑡)) without new zeros; so the index is 0 or ±1; the statements on 𝐽≠0 are clear. If 
+𝑃, 𝑄∈𝔪2 then dim 𝐸/(𝑃, 𝑄) ≥dim 𝐸/((𝑃, 𝑄) + 𝔪3) ≥1 + 2 + 3 −2 = 4. If 𝑃2, 𝑄2 have no common 
+factor, the multiplicity is 4 and the index is the degree of the map (𝑃2, 𝑄2) on the unit circle; this is 
+also the degree of the self-map 𝑃2 : 𝑄2 of 𝑅𝑃1 (see 2.2, Directions at 𝑝), a rational function of degree 
+2, so the index is between −2 and 2; if they have one, then the products of 𝑃2, 𝑄2 with linear forms 
+span at most a 3-dimensional subspace of the 4-dimensional space of cubic forms, and dim 𝐸/((𝑃, 𝑄) +
+𝔪4) ≥10 −2 −3 = 5.
+∎
+The index is topological. The index of an isolated singular point 𝑧 of a planar field is the fixed point 
+index of 𝑧 for the time-𝑡 map of its flow, 𝑡> 0 small. If a homeomorphism maps oriented orbits to 
+oriented orbits, it carries this flow to a continuous flow with the same oriented orbits as the flow of the 
+second field, i.e. to a time change of it, and the two time-𝑡 maps are homotopic without fixed points on 
+small circles around the singular point (𝑡 small compared with the periods of closed orbits near it, which 
+are bounded below). So the index is invariant under topological equivalence, also if the homeomorphism 
+reverses the orientation of the plane.
+No elliptic sectors (used only in the proof of Lemma 9, for the case that two or three of four singular 
+points have the same limit). Let 𝑧 be a hyperbolic saddle, or a singular point with nonzero 1-jet which 
+has multiplicity 2 and index 0, or multiplicity 3 and index −1. Then 𝑧 has a neighbourhood such that 
+no orbit ≠𝑧 that stays in it tends to 𝑧 both for 𝑡→+∞ and for 𝑡→−∞; in particular 𝑧 has no elliptic 
+sector. (This is contained in the classification of semi-hyperbolic points and in Andreev’s classification 
+of nilpotent points; a direct proof is as follows.) For a hyperbolic saddle this is clear. If exactly one 
+eigenvalue is 0, we may assume that the other one is negative (reverse time). In coordinates in which 
+a centre manifold is {𝑦= 0} we have 𝑦̇ = −𝑦⋅ (positive function) near 𝑧; so an orbit tending to 𝑧 for 
+𝑡→−∞ lies in {𝑦= 0}, where it is monotone and does not return to 𝑧. Let the 1-jet be nilpotent. In 
+coordinates with 𝑥̇ = 𝑦 the field is 𝑦𝜕𝑥+ (𝑓(𝑥) + 𝑦𝑔(𝑥) + 𝑦2ℎ(𝑥, 𝑦))𝜕𝑦 with 𝑔(0) = 0 and 𝑓(𝑥) = 𝑎𝑥𝑚+
+𝑂(𝑥𝑚+1), 𝑎≠0, where 𝑚 is the multiplicity; the index is 0 for 𝑚= 2 and −sgn 𝑎 for 𝑚= 3, so 𝑎> 0 
+for 𝑚= 3. Near 𝑧 the axis {𝑦= 0} is crossed in the direction given by the sign of 𝑓, and 𝑥 increases for 
+𝑦> 0 and decreases for 𝑦< 0; hence an orbit that stays near 𝑧 crosses the axis at most once (for 𝑚= 2 
+all crossings have the same direction; for 𝑚= 3 the half-axis {𝑥> 0} is crossed only upwards, {𝑥< 0} 
+only downwards, and |𝑥| increases after the crossing). Therefore an orbit that tends to 𝑧 for 𝑡→−∞ 
+starts in {𝑥> 0, 𝑦> 0} or in {𝑥< 0, 𝑦< 0}, and one that tends to 𝑧 for 𝑡→+∞ ends in {𝑥< 0, 𝑦> 0} 
+or in {𝑥> 0, 𝑦< 0}. If an orbit does both, it crosses the positive half-axis downwards or the negative 
+one upwards, so 𝑓(𝑥) < 0 for some 𝑥> 0 or 𝑓(𝑥) > 0 for some 𝑥< 0. This is impossible for 𝑚= 3. For 
+𝑚= 2 we may assume 𝑎< 0 (otherwise replace (𝑥, 𝑦) by (−𝑥, −𝑦)); then the orbit starts in {𝑥> 0, 𝑦>
+0} as a graph 𝑦= 𝜑(𝑥) > 0 with 𝜑(0+) = 0, and 𝜑′ = 𝑓/𝜑+ 𝑔+ 𝜑ℎ≤𝐶(𝑥+ 𝜑). So 𝜑≤𝐶′𝑥2, hence 
+𝑓/𝜑≤−𝑐< 0 and 𝜑′ < 0 for small 𝑥: a contradiction.
+∎
+6
+
+In the sequel saddle means singular point of index −1 and antisaddle singular point of index +1. 
+A singular point with 𝐽< 0 is a hyperbolic saddle with eigenvalues −𝜇−< 0 < 𝜇+; its exponent is 
+𝜆= 𝜇−/𝜇+. If an orbit enters near the stable separatrix at distance 𝑥 and leaves near an unstable 
+separatrix, its exit distance is between two positive constants times 𝑥𝜆 (see (4.1)).
+2. The double eye
+Definition. A six-saddle is a singular point having exactly six sectors, all hyperbolic (index −2). Let 𝐓 
+be the set of 𝛼∈𝒜, 𝛼≠0, for which 𝑢𝛼 has in 𝑈0 two six-saddles 𝑝, 𝑞 and three connections 𝜅1, 𝜅2, 𝜅3, 
+each joining 𝑝 and 𝑞 (in one of the two directions), such that no orbit in the two bounded components 
+of the complement of Θ = 𝑝∪𝑞∪𝜅1 ∪𝜅2 ∪𝜅3 tends to 𝑝 or 𝑞 in positive or negative time.
+For a homogeneous quadratic field with three different real invariant lines ℓ𝑖= 0 (ℓ𝑖 linear forms) one 
+has a unique representation
+𝑄̄ = ∑
+𝑖
+𝑙𝑖(∏
+𝑗≠𝑖
+ℓ𝑗) ⋅𝐽∇ℓ𝑖, 𝐽∇ℓ= (ℓ𝑦, −ℓ𝑥)
+(2.1)
+(partial fractions; 𝑥𝑄̄2 −𝑦𝑄̄1 = −(∑𝑙𝑖) ∏ℓ𝑗), and we call 𝑙1 : 𝑙2 : 𝑙3 its residues (rescaling ℓ𝑖 does not 
+change 𝑙𝑖 up to a common factor). It has first integral ∏|ℓ𝑖|𝑙𝑖. In polar coordinates the invariant direction 
+ℓ𝑖= 0 is a hyperbolic point with ratio (angular eigenvalue)/(radial eigenvalue)= −(∑𝑙𝑗)/𝑙𝑖, so all six 
+sectors are hyperbolic iff the 𝑙𝑖 have the same sign.
+Proposition 1. There are 𝑑0 > 0 and a continuous injective curve 𝑑↦𝛼𝑇(𝑑) ∈𝐓, 0 < 𝑑< 𝑑0, with 
+𝛼𝑇(𝑑) →0 as 𝑑→0, such that 𝐓∩𝒜′ ⊂𝛼𝑇((0, 𝑑0)) for some neighbourhood 𝒜′ ⊂𝒜 of 0; and if 
+𝛼𝑇(𝑑𝑛) →0 then 𝑑𝑛→0. For 𝛼= 𝛼𝑇(𝑑):
+(a) 𝑢𝛼 has in 𝑈0 exactly four singular points: 𝑝, 𝑞 (multiplicity 4) and one simple antisaddle Ω12, Ω23 
+in each bounded component Φ12, Φ23 of the complement of Θ;
+(b) there are coordinates (𝑋, 𝑌), depending smoothly on 𝑑, 𝑥= 𝑑𝑋, 𝑦= 𝑑2𝑌 up to an element of 𝐺3, 
+in which 𝑝= (0, 0), 𝑞= (1, 0), and 𝜅𝑖 is 𝑂(𝑑)-close to the arc 𝑌= 𝑐𝑖𝑋(𝑋−1), 0 < 𝑋< 1; 𝜅1, 𝜅3 go 
+from 𝑝 to 𝑞, 𝜅2 from 𝑞 to 𝑝; Φ12 lies between 𝜅1 (above) and 𝜅2, Φ23 between 𝜅2 and 𝜅3 (below); the 
+six other separatrices of 𝑝 and 𝑞 leave 𝑈0 (in the other time direction);
+(c) the quadratic parts of 𝑢𝛼 at 𝑝 and 𝑞 have residues 𝑙𝑝(𝑑), 𝑙𝑞(𝑑), numbered so that ℓ𝑖= 0 is the tangent 
+of 𝜅𝑖; 𝑙𝑝(𝑑) →𝑙 and 𝑙𝑞(𝑑) →𝑙 (as ratios) when 𝑑→0.
+The proof occupies the rest of this section. Constants 𝐶, 𝐾, … do not depend on 𝛼∈𝒜. They are chosen 
+in this order: the family determines 𝑁0, 𝐶′
+0, 𝐶0 (Lemmas 2 and 3, and 𝜕2
+𝑦𝑃≥𝐿 in 2.1); then come 𝐶1 
+and the constants in (2.3), (2.4); then 𝐾 (2.2); then 𝒜 is made small, which gives 𝐶2, 𝐶3 in (2.9); then 
+𝑑1 (Lemma 5), 𝑋0 (2.5), 𝑑0 and finally 𝒜′.
+2.1 Two points with zero 1-jet
+Let 𝛼∈𝐓 (or, more generally, let 𝑢𝛼 have in 𝑈0 two singular points 𝑝, 𝑞 of index −2). By Lemma 3 
+both have zero 1-jet and multiplicity ≥4; the remaining singular points have total multiplicity ≤2 and 
+total index +2, so they are two simple antisaddles, and 𝑝, 𝑞 have multiplicity exactly 4: their quadratic 
+parts have no common factor.
+On 𝑈0 we have 𝜕2
+𝑦𝑃≥𝐿 (for small 𝑁0, 𝒜). A function of 𝑦 with this property cannot have double zeros 
+at two points; so 𝑥𝑝≠𝑥𝑞, and we let 𝑥𝑝< 𝑥𝑞, 𝑑:= 𝑥𝑞−𝑥𝑝≤2𝐶0𝜌, 𝜌= 𝜌(𝛼). Let 𝜍= (𝑦𝑞−𝑦𝑝)/𝑑. The 
+function 𝜏↦𝑃(𝑝+ 𝜏𝑑(1, 𝜍)) has double zeros at 𝜏= 0, 1, so 𝑃𝑥𝑥+ 2𝜍𝑃𝑥𝑦+ 𝜍2𝑃𝑦𝑦= 0 at some point of 
+the segment [𝑝, 𝑞] ⊂{|𝑥| ≤𝐶𝜌, |𝑦| ≤𝐶𝜌2}. There 𝑃𝑥𝑥= 𝑂(𝜌2), 𝑃𝑥𝑦= 𝑂(𝜌), 𝑃𝑦𝑦≥𝐿, whence |𝜍| ≤𝐶𝜌. 
+Let 𝑔∈𝐺3 be the map with 𝑔(𝑝) = (0, 0), 𝑔(𝑞) = (𝑑, 0); its coefficients 𝑎, 𝑏, 𝑎′ are 𝑂(𝜌), 𝑂(𝜌), 𝑂(𝜌2). 
+Write 𝑢̃ = 𝑔∗𝑢𝛼= 𝑃̃𝜕𝑥+ 𝑄̃𝜕𝑦. 𝐾𝛼 is mapped into the box 𝔅= {|𝑥| ≤𝐶1𝜌, |𝑦| ≤𝐶1𝜌2}. Put 𝑧= 𝑥(𝑥−
+𝑑).
+𝑃̃(⋅, 0) and 𝑄̃(⋅, 0) have double zeros at 0 and 𝑑, 𝜕𝑦𝑃̃(⋅, 0), 𝜕𝑦𝑄̃(⋅, 0) vanish at 0 and 𝑑. By Hadamard’s 
+lemma
+𝑃̃ = 𝑧2𝑎1(𝑥) + 𝑧𝑦 𝑏1(𝑥) + 𝑦2𝐵1(𝑥, 𝑦), 𝑄̃ = 𝑧2𝑎2(𝑥) + 𝑧𝑦 𝑏2(𝑥) + 𝑦2𝐵2(𝑥, 𝑦),
+(2.2)
+7
+
+with functions bounded in 𝐶𝑟 uniformly in 𝛼. Set 𝑆(𝑐) = 𝑠2 + 𝑠1𝑐+ 𝑠0𝑐2 with 𝑠2 = 𝑎2(0), 𝑠1 = 𝑏2(0), 
+𝑠0 = 𝐵2(0, 0), and |𝑠| = max|𝑠𝑖|. The degree 3 part of 𝑢̃ is 𝑣∗+ 𝑂(𝜌); comparing Taylor coefficients at 
+0 we get on 𝔅
+𝑎1 = 𝑝2 + 𝑂(𝜌), 𝑏1 = 𝑝1 + 𝑂(𝜌), 𝐵1 = 𝐿+ 𝑂(𝜌);
+𝑎2 + 𝑏2𝑐+ 𝐵2𝑐2 = 𝑆(𝑐) + 𝑥𝐻(𝑐) + 𝑂(𝜌2)(1 + 𝑐2) for bounded 𝑐.
+(2.3)
+(For instance the coefficient of 𝑥5 in 𝑄̃ is 𝑎′
+2(0) + 𝑂(𝑑).) A priori 𝑑 could be much smaller than 𝜌(𝛼). To 
+exclude this we estimate (𝛼, 𝑔) by the Taylor coefficients of 𝑢̃, which are controlled by 𝑑 and 𝑆; together 
+with Lemma 4 this will give 𝜌(𝛼) ≤𝐶2𝑑 in (2.9). The coefficients of the monomials of degree ≤2 of 𝑢̃ 
+are, by (2.2), polynomials in 𝑑 with coefficients such that the coefficient of a monomial of degree 3 −𝑤 
+is 𝑂((𝑑+ |𝑠|)𝑤) (e.g. −2𝑑𝑎1(0) + 𝑑2𝑎′
+1(0) for 𝑥3 in 𝑃̃, 𝑤= 1, and 𝑑2𝑠2 for 𝑥2 in 𝑄̃, 𝑤= 3). On the other 
+hand, let Ψ(𝛼, 𝑔) = 𝑗(𝑔∗𝑢𝛼) ∈𝑅15 (as in the proof of part (i) in 1.2), and let 𝛿𝑟 be the natural dilations 
+of 𝑅12 × 𝐺3 (weights 𝑤𝑗; 1,1,2 for 𝑎, 𝑏, 𝑎′) and of 𝑅15 (weight 3 −deg). By 1.3, 𝛿−1
+𝑟
+∘Ψ ∘𝛿𝑟→Ψ0 in 𝐶1 
+on compact sets for 𝑟→0, where Ψ0(𝛼, 𝑔) = 𝑗(𝑔∗(𝑣∗+ ∑𝛼𝑗𝑁𝑗)). Ψ0 commutes with the dilations, and 
+its derivative at 0 is invertible, because the three monomials omitted in 𝑁1, …, 𝑁12 (degrees 1,2,2) are 
+complementary also for 𝑣∗ in place of 𝑣0. (Of the three vectors in the proof of Lemma 1 only the third 
+one changes, and only in its components of degree 2; so the 3 × 3 matrix which has to be invertible 
+stays block triangular with respect to the degree, with the same diagonal blocks.) So Ψ0 is a global 
+diffeomorphism, and in the quasi-homogeneous norm |⋅|𝑤= ∑|⋅|1/ weight we have |Ψ0|𝑤≥𝑐> 0 on the 
+set |(𝛼, 𝑔)|𝑤= 1. Hence |(𝛼, 𝑔)|𝑤≤𝐶|Ψ(𝛼, 𝑔)|𝑤 near 0. Therefore
+𝜌(𝛼) ≤𝐶(𝑑+ |𝑠|), and conversely 𝑑+ |𝑠| ≤𝐶𝜌(𝛼).
+(2.4)
+(|𝑠| ≤𝐶𝜌 since 𝑠0, 𝑠1, 𝑠2 are, up to 𝑂(𝑑), coefficients of the monomials 𝑦2, 𝑥2𝑦, 𝑥4 in 𝑄̃, which have 
+degree 2.)
+2.2 The contact functions
+On the parabola Π𝑖= {𝑦= 𝑐𝑖𝑧} we have, exactly, 𝑃̃ = 𝑧2(𝑎1 + 𝑏1𝑐𝑖+ 𝐵1𝑐2
+𝑖), 𝑄̃ = 𝑧2(𝑎2 + 𝑏2𝑐𝑖+ 𝐵2𝑐2
+𝑖). 
+Since 𝐻(𝑐𝑖) = 2𝑐𝑖𝐺(𝑐𝑖), (2.3) gives for the derivative of ℎ𝑖:= 𝑦−𝑐𝑖𝑧 along the flow, at points of Π𝑖∩𝔅,
+ℎ̇𝑖= 𝑄̃ −𝑐𝑖(2𝑥−𝑑)𝑃̃ = 𝑧2( 𝜉𝑖+ 𝑂(𝜌2) ), 𝜉𝑖:= 𝑆(𝑐𝑖) + 𝑑 𝑐𝑖𝐺(𝑐𝑖).
+(2.5)
+Let 𝐾 be such that the 𝑂(𝜌2) in (2.5), and the similar terms in (2.6), (2.7) below, are < 𝐾𝜌2. So if 
+|𝜉𝑖| ≥𝐾𝜌2, the flow crosses Π𝑖∩𝔅∖{𝑝, 𝑞} in one direction only: upwards (from ℎ𝑖< 0 to ℎ𝑖> 0) if 
+𝜉𝑖> 0, downwards if 𝜉𝑖< 0.
+In the next two paragraphs 𝑐 stands for 𝑦/𝑧: since 𝑧≈−𝑑𝑥 near 𝑝 and 𝑧≈𝑑𝑥′, 𝑥′ = 𝑥−𝑑, near 𝑞, this 
+means 𝑐= −𝑦/(𝑑𝑥) at 𝑝 and 𝑐= 𝑦/(𝑑𝑥′) at 𝑞; so Π𝑖 has the direction 𝑐= 𝑐𝑖 at both points.
+Directions at 𝑝. In terms of 𝑐= −𝑦/(𝑑𝑥) the quadratic part at 𝑝= 0 is (𝑑2𝑥2𝐺𝑝(𝑐), 𝑑2𝑥2𝑆(𝑐)), 𝐺𝑝=
+𝐺+ 𝑂(𝜌). A line 𝑐= const is invariant for it iff
+𝑛𝑝(𝑐) := 𝑆(𝑐) + 𝑑𝑐 𝐺𝑝(𝑐) = 0, 𝑛𝑝(𝑐𝑖) = 𝜉𝑖+ 𝑂(𝜌2).
+(2.6)
+The leading coefficient of 𝑛𝑝 is positive. Consider the rational function 𝜓= 𝑆/𝐺𝑝; it has degree 2, since 
+𝑆 and 𝐺𝑝 have no common root. It gives the slope of the quadratic part as a function of the direction 
+𝑐= − (slope of the direction)/𝑑. The quadratic part is even, so the self-map of 𝑅𝑃1 (direction)↦
+(direction of the field) has the same degree as the field on the circle, i.e. the index −2. Since a value 
+of 𝜓 has at most two preimages, each value has exactly two, 𝜓 has no critical points, and 𝜓 is strictly 
+monotone on its intervals of continuity; as the degree is negative and 𝑐 is a decreasing function of the 
+slope of the direction, 𝜓 is increasing in 𝑐. So 𝐺𝑝 has two real roots 𝑔𝑝
+1 < 𝑔𝑝
+2, close to 𝑔1, 𝑔2, and 𝜓+ 𝑑𝑐 
+increases from −∞ to +∞ on each of (−∞, 𝑔𝑝
+1), (𝑔𝑝
+1, 𝑔𝑝
+2), (𝑔𝑝
+2, ∞). Hence 𝑛𝑝= 𝐺𝑝⋅(𝜓+ 𝑑𝑐) has exactly 
+three roots, and
+𝜚1 < 𝑔𝑝
+1 < 𝜚2 < 𝑔𝑝
+2 < 𝜚3; 𝑛𝑝< 0 on (−∞, 𝜚1), > 0 on (𝜚1, 𝜚2), < 0 on (𝜚2, 𝜚3), > 0 on (𝜚3, ∞).
+Since 𝑐1 < 𝑔𝑝
+1 < 𝑐2 < 𝑔𝑝
+2 < 𝑐3, for |𝜉𝑖| ≥𝐾𝜌2 we get: 𝜉1 > 0 ⇔𝜚1 < 𝑐1; 𝜉2 > 0 ⇔𝜚2 > 𝑐2; 𝜉3 > 0 ⇔𝜚3 <
+𝑐3, and 𝜚𝑗< 𝑐𝑖 for 𝑗< 𝑖, 𝜚𝑗> 𝑐𝑖 for 𝑗> 𝑖.
+Directions at 𝑞. With 𝑥= 𝑑+ 𝑥′, 𝑐= 𝑦/(𝑑𝑥′) the quadratic part at 𝑞 is 𝑑2𝑥′2(𝐺𝑞(𝑐), 𝑆𝑞(𝑐)), 𝐺𝑞=
+𝐺+ 𝑂(𝜌), 𝑆𝑞= 𝑆+ 𝑑𝐻+ 𝑂(𝜌2), and the invariant lines are the roots of
+8
+
+Figure 2. The separatrices of 𝑝 and 𝑞 and the contact curve Π𝑖, (a) for 𝜉1 > 0, (b) for 𝜉2 > 0. Blue: separatrices lying 
+above Π𝑖 near 𝑝 or 𝑞; orange: below Π𝑖. The arrow heads on them show whether they are outgoing or incoming, as 
+in (2.8). Short vertical arrows: the flow crosses Π𝑖 only upwards. (Drawn by code/make_figures2.py from an explicit 
+pair 𝑆, 𝐺; near 𝑝 and 𝑞 each separatrix is represented by an arc of the parabola through 𝑝 and 𝑞 that has the same 
+tangent; the program checks in/out against (2.8) and above/below against the table in the proof of Lemma 4.)
+𝑛𝑞(𝑐) := 𝑆𝑞(𝑐) −𝑑𝑐𝐺𝑞(𝑐), 𝑛𝑞(𝑐𝑖) = 𝜉𝑖+ 𝑂(𝜌2)
+(2.7)
+(again by 𝐻(𝑐𝑖) = 2𝑐𝑖𝐺(𝑐𝑖)), with negative leading coefficient. As 𝑐= 𝑦/(𝑑𝑥′) is an increasing function 
+of the slope of the direction, index −2 means now that 𝑆𝑞/𝐺𝑞 is decreasing, so 𝑆𝑞/𝐺𝑞−𝑑𝑐 decreases 
+from +∞ to −∞ on the three intervals, and there are three roots 𝜎1 < 𝑔𝑞
+1 < 𝜎2 < 𝑔𝑞
+2 < 𝜎3, 𝑛𝑞> 0 on 
+(−∞, 𝜎1), (𝜎2, 𝜎3) and < 0 on the other two intervals; for |𝜉𝑖| ≥𝐾𝜌2: 𝜉1 > 0 ⇔𝜎1 > 𝑐1; 𝜉2 > 0 ⇔𝜎2 <
+𝑐2; 𝜉3 > 0 ⇔𝜎3 > 𝑐3.
+Separatrices. 𝑝 is a six-saddle whose quadratic part has no common factor and has exactly three 
+(simple) invariant lines; so 𝑝 has one separatrix tangent to each of the six half-lines. Call 𝑅𝑗, 𝐿𝑗 (𝑅𝑞
+𝑗, 𝐿𝑞
+𝑗) 
+the separatrices of 𝑝 (of 𝑞) tangent to 𝑐= 𝜚𝑗 (𝑐= 𝜎𝑗) on the right/left side of the point. As 𝑥̇ has the 
+sign of 𝐺𝑝(𝜚𝑗), i.e. +, −, + for 𝑗= 1, 2, 3 (same at 𝑞):
+outgoing at 𝑝: 𝑅1, 𝑅3, 𝐿2; incoming at 𝑝: 𝑅2, 𝐿1, 𝐿3; incoming at 𝑞: 𝐿𝑞
+1, 𝐿𝑞
+3, 𝑅𝑞
+2; outgoing at 
+𝑞: 𝐿𝑞
+2, 𝑅𝑞
+1, 𝑅𝑞
+3.
+(2.8)
+Position with respect to Π𝑖 (“above”: ℎ𝑖> 0). Near 𝑝, ℎ𝑖≈−𝑑(𝜚𝑗−𝑐𝑖)𝑥: 𝑅𝑗 is above iff 𝜚𝑗< 𝑐𝑖, 𝐿𝑗 
+is above iff 𝜚𝑗> 𝑐𝑖. Near 𝑞, ℎ𝑖≈𝑑(𝜎𝑗−𝑐𝑖)𝑥′: 𝑅𝑞
+𝑗 is above iff 𝜎𝑗> 𝑐𝑖, 𝐿𝑞
+𝑗 is above iff 𝜎𝑗< 𝑐𝑖. The 
+counterclockwise order is 𝑅3, 𝑅2, 𝑅1, 𝐿3, 𝐿2, 𝐿1 at 𝑝, and 𝑅𝑞
+1, 𝑅𝑞
+2, 𝑅𝑞
+3, 𝐿𝑞
+1, 𝐿𝑞
+2, 𝐿𝑞
+3 at 𝑞.
+2.3 Exclusion
+Lemma 4. If 𝛼∈𝐓, then |𝜉𝑖| < 𝐾𝜌2 for 𝑖= 1, 2, 3.
+Proof. Suppose |𝜉𝑖| ≥𝐾𝜌2. The three connections lie in 𝐾𝛼, mapped into 𝔅, and do not pass through 
+𝑝, 𝑞; so along a connection the sign of ℎ𝑖 changes at most once, and only from − to + if 𝜉𝑖> 0. Θ is a 
+plane graph with two vertices and three edges; each of its two bounded faces has one corner at 𝑝 and 
+one at 𝑞, and by the last condition in the definition of 𝐓 no separatrix lies in these corners. So the three 
+connections are consecutive in the cyclic order of the six separatrices at 𝑝 and at 𝑞, the middle one, at 
+𝑝 and at 𝑞, being the common boundary of the two bounded faces; and their directions alternate. The 
+table contains the directions (2.8) and the positions with respect to Π𝑖 found in 2.2; (a) means above, 
+(b) below.
+𝑅1
+𝑅2
+𝑅3
+𝐿1
+𝐿2
+𝐿3
+𝑅𝑞
+1
+𝑅𝑞
+2
+𝑅𝑞
+3
+𝐿𝑞
+1
+𝐿𝑞
+2
+𝐿𝑞
+3
+(2.8)
+out
+in
+out
+in
+out
+in
+out
+in
+out
+in
+out
+in
+𝜉1 > 0
+(a)
+(b)
+(b)
+(b)
+(a)
+(a)
+(a)
+(a)
+(a)
+(b)
+(b)
+(b)
+𝜉2 > 0
+(a)
+(b)
+(b)
+(b)
+(a)
+(a)
+(b)
+(b)
+(a)
+(a)
+(a)
+(b)
+9
+
+If 𝜉𝑖> 0, a connection starting above Π𝑖 ends above Π𝑖.
+Case 𝜉1 > 0. 𝑅1 and 𝐿2 can only be connected to 𝑅𝑞
+2; and 𝑅𝑞
+1, 𝑅𝑞
+3 can only be connected to 𝐿3.
+– Two connections 𝑝→𝑞, the middle one 𝑞→𝑝. The two outgoing separatrices at 𝑝 are neighbours of 
+the middle one: {𝑅3, 𝑅1} (middle 𝑅2), {𝑅1, 𝐿2} (middle 𝐿3) or {𝐿2, 𝑅3} (middle 𝐿1). {𝑅1, 𝐿2} is 
+impossible (both would end in 𝑅𝑞
+2). In the other two cases one of the connections ends in 𝑅𝑞
+2, so the 
+middle one starts at a neighbour of 𝑅𝑞
+2, i.e. at 𝑅𝑞
+1 or 𝑅𝑞
+3 (a); it ends in 𝑅2(𝑏) or 𝐿1(𝑏): impossible.
+– Two connections 𝑞→𝑝, the middle one 𝑝→𝑞. If the middle one starts at 𝑅1 or 𝐿2, it ends in 
+𝑅𝑞
+2, and the other two start at its neighbours 𝑅𝑞
+1 and 𝑅𝑞
+3; both would end in 𝐿3: impossible. If it 
+starts at 𝑅3, the other two end in the neighbours 𝐿1(𝑏), 𝑅2(𝑏), so both start below; but only 𝐿𝑞
+2 is 
+outgoing and below: impossible.
+Case 𝜉2 > 0. 𝑅1 and 𝐿2 can only be connected to 𝐿𝑞
+1, and 𝐿𝑞
+2, 𝑅𝑞
+3 only to 𝐿3.
+– Two connections 𝑝→𝑞: {𝑅1, 𝐿2} is impossible. For {𝑅3, 𝑅1} and {𝐿2, 𝑅3} the middle one ends in 
+𝑅2(𝑏), resp. 𝐿1(𝑏), so it starts at 𝑅𝑞
+1, the only outgoing separatrix of 𝑞 below; but one of the other 
+connections ends in 𝐿𝑞
+1, which is not a neighbour of 𝑅𝑞
+1: impossible.
+– Two connections 𝑞→𝑝: if the middle one starts at 𝑅1 or 𝐿2 it ends in 𝐿𝑞
+1, whose neighbours 𝑅𝑞
+3, 𝐿𝑞
+2 
+are both above, so both would end in 𝐿3: impossible. If it starts at 𝑅3, the other two end in 
+𝐿1(𝑏), 𝑅2(𝑏), so both start below, but only 𝑅𝑞
+1 does: impossible.
+Other cases. The argument uses only the sign of ℎ̇𝑖 on Π𝑖∩𝔅∖{𝑝, 𝑞} and the signs of 𝑛𝑝(𝑐𝑖) and 𝑛𝑞(𝑐𝑖), 
+which are all equal to the sign of 𝜉𝑖. The transformation (𝑥, 𝑡) →(𝑑−𝑥, −𝑡) preserves 𝑧, the 𝑐𝑖 and 
+(up to 𝑂(𝜌)) 𝐺, exchanges 𝑝 and 𝑞, changes the sign of ℎ̇𝑖 and replaces (𝑛𝑝, 𝑛𝑞) by (−𝑛𝑞, −𝑛𝑝); so the 
+cases 𝜉1 < 0, 𝜉2 < 0 follow. The reflection 𝑦→−𝑦 replaces 𝑐𝑖 by −𝑐4−𝑖 and 𝑛𝑝(𝑐), 𝑛𝑞(𝑐) by −𝑛𝑝(−𝑐), 
+−𝑛𝑞(−𝑐), changes the sign of ℎ̇𝑖 and preserves the pattern of (2.8); it exchanges the indices 1 and 3, so 
+the cases 𝜉3 ≠0 follow.
+∎
+(The case analysis was also checked by the program code/check_T_combos.py: 108 combinations, none 
+survives.)
+Now 𝑆 is the quadratic polynomial with 𝑆(𝑐𝑖) = 𝜉𝑖−𝑑𝑐𝑖𝐺(𝑐𝑖), so Lemma 4 gives |𝑠| ≤𝐶(𝑑+ 𝜌2), and 
+by (2.4) we have 𝜌≤𝐶(𝑑+ 𝜌2), i.e. 𝜌≤𝐶2𝑑 for small 𝒜. Hence on 𝐓
+𝐶−1𝑑≤𝜌(𝛼) ≤𝐶2𝑑, |𝜉𝑖| ≤𝐶3𝑑2, 𝑖= 1, 2, 3.
+(2.9)
+2.4 The blown-up strip
+Rescale by 𝑥= 𝑑𝑋, 𝑦= 𝑑2𝑌, 𝑧= 𝑑2𝑍, 𝑍= 𝑋(𝑋−1), and put 𝑒𝑖= 𝜉𝑖/𝑑. Let 𝑒(𝑐) be the quadratic 
+polynomial with 𝑒(𝑐𝑖) = 𝑒𝑖. For 𝑑= 0 and arbitrary 𝑒∈𝑅3 consider the polynomial field 𝑣̂[𝑒] = 𝑃̂𝜕𝑋+
+𝑄̂𝜕𝑌 with
+𝑃̂ = 𝑍2𝐺(𝑌/𝑍), 𝑄̂ = 𝑍2( 𝑋𝐻(𝑌/𝑍) + 𝑆𝑒(𝑌/𝑍) ), 𝑆𝑒= 𝑒−𝑐𝐺−𝐹/2
+(2.10)
+(𝑆𝑒 is quadratic: the coefficient of 𝑐3 in −𝑐𝐺−𝐹/2 is −𝐿+ 𝐿= 0). These are exactly the polynomial 
+fields with principal part 𝑣∗ and all other terms of degree ≤2 which have zero 1-jets at (0,0) and (1,0). 
+Indeed, the 12 linear conditions are solvable and independent on the 15-dimensional space: the part 
+𝑎(𝑋) + 𝑌𝑏(𝑋), deg 𝑎≤3, deg 𝑏≤1, of 𝑃̂ is determined by the values of 𝑃̂, 𝑃̂𝑋, 𝑃̂𝑌 at the two points 
+(Hermite interpolation), and the part 𝑎(𝑋) + 𝑌𝑏(𝑋) + 𝑠0𝑌2, deg 𝑎≤4, deg 𝑏≤2, of 𝑄̂ is determined 
+up to three parameters.
+Lemma 5. There are 𝑑1 > 0 and a smooth map (𝑑, 𝑒) ↦𝛼̂(𝑑, 𝑒), 𝑑∈[0, 𝑑1), |𝑒| ≤1, such that, for 𝛼=
+(𝑑𝑤𝑗𝛼̂𝑗(𝑑, 𝑒)), 𝑑> 0, 𝑢𝛼 has two singular points 𝑝, 𝑞 with zero 1-jet, 𝑥𝑞−𝑥𝑝= 𝑑, and invariants 𝑒𝑖; 
+and every 𝛼∈𝒜 (𝒜 small) for which 𝑢𝛼 has two such points with (2.9) is of this form for a unique 
+(𝑑, 𝑒), |𝑒| ≤𝐶3𝑑. The rescaled field 𝑢̂ = 𝑢̂𝑑,𝑒 (principal coordinates 𝑋, 𝑌, 𝑝= (0, 0), 𝑞= (1, 0)) depends 
+smoothly on (𝑑, 𝑒), and 𝑢̂0,𝑒= 𝑣̂[𝑒].
+Proof. Unknowns: (𝛼̂, 𝑔̂) ∈𝑅12 × 𝐺3; equations: the rescaled field 𝑔̂∗(rescaled 𝑢𝛼) has zero 1-jets at (0,0),
+(1,0) (12 equations) and given 𝑒 (3 equations; 𝑒 is an affine function of the coefficients 𝑠𝑖 of 𝑆, and these 
+are, up to constant factors, the second derivatives of the second component at (0,0), so 𝑒 is defined 
+and smooth for all fields considered). For 𝑑= 0 the field 𝑔̂∗(𝑣∗+ ∑𝛼̂𝑗𝑁𝑗) runs through all polynomial 
+fields with principal part 𝑣∗ exactly once (quasi-homogeneous global diffeomorphism, see 2.1), and the 
+10
+
+15 equations are affine and independent on this space, as just seen. So for 𝑑= 0 there is a unique 
+nondegenerate solution, and the implicit function theorem applies, uniformly for |𝑒| ≤1. For the points 
+in 𝒜 with (2.9), 𝛼̂ and 𝑔̂ are bounded, so by compactness they are the solution given by the implicit 
+function theorem if 𝑑 is small.
+∎
+Write 𝑢̂ in the coordinates (𝑋, 𝑐), 𝑌= 𝑐𝑍, on the strip 0 < 𝑋< 1, and divide it by 𝑍 (which is negative; 
+the direction of time is then reversed):
+𝑋′ = 𝑍 𝐺̂(𝑋, 𝑐), 𝑐′ = 𝑁̂(𝑋, 𝑐), 𝐺̂ = 𝐺+ 𝑂(𝑑), 𝑁̂ = (𝑋−1
+2)𝐹(𝑐) + 𝑒(𝑐) + 𝑂(𝑑),
+(2.11)
+smooth in (𝑋, 𝑐, 𝑑, 𝑒) also for 𝑋= 0, 1 and 𝑑= 0 (by (2.2), 𝑃̂/𝑍2 and 𝑄̂/𝑍2 are smooth functions of 
+(𝑋, 𝑐, 𝑑, 𝑒); 𝑐′ = 𝑄̂/𝑍2 −𝑐(2𝑋−1)𝑃̂/𝑍2). On 𝑋= 0 and 𝑋= 1 the zeros of 𝑁̂ are the directions 𝜚𝑗 and 
+𝜎𝑗. For 𝑑= 0, 𝑒= 0 they are 𝑐1, 𝑐2, 𝑐3, the linearisation at (0, 𝑐𝑖) has eigenvalues −𝐺(𝑐𝑖) (𝑋-direction) 
+and −1
+2𝐹′(𝑐𝑖) = 𝐿𝐺(𝑐𝑖)/𝑙𝑖 (𝑐-direction), at (1, 𝑐𝑖) the eigenvalues 𝐺(𝑐𝑖) and −𝐿𝐺(𝑐𝑖)/𝑙𝑖: hyperbolic 
+saddles, and the lines 𝑐= 𝑐𝑖 are connections between them. For small (𝑑, 𝑒) let 𝑅𝑖 (𝐿𝑞
+𝑖) be the unique 
+separatrix of the saddle near (0, 𝑐𝑖) (near (1, 𝑐𝑖)) entering 0 < 𝑋< 1; it depends smoothly on (𝑑, 𝑒). Let 
+Δ𝑖(𝑑, 𝑒) be the difference of the 𝑐-coordinates of the intersections of 𝑅𝑖 and 𝐿𝑞
+𝑖 with {𝑋= 1
+2}.
+Lemma 6. Δ(0, 0) = 0 and 𝜕Δ/𝜕𝑒(0, 0) is invertible; more precisely 𝜕Δ𝑖/𝜕𝑒𝑗(0, 0) = 𝛿𝑖𝑗⋅𝑘𝑖, 𝑘𝑖≠0.
+Proof. For 𝑑= 0 the deviation 𝛿= 𝑐−𝑐𝑖 of a separatrix satisfies to first order 𝑑𝛿/𝑑𝑋= [(𝑋−
+1
+2)𝐹′(𝑐𝑖)𝛿+ 𝑒𝑖]/(𝑍𝐺(𝑐𝑖)). As 𝐹′(𝑐𝑖)/𝐺(𝑐𝑖) = −2𝐿/𝑙𝑖 and (𝑋−1
+2)/𝑍= 1
+2(1/𝑋+ 1/(𝑋−1)), |𝑍|𝐿/𝑙𝑖𝛿 
+has derivative −𝑒𝑖|𝑍|𝐿/𝑙𝑖−1/𝐺(𝑐𝑖). The separatrix 𝑅𝑖 corresponds to the solution bounded at 𝑋= 0, 
+𝐿𝑞
+𝑖 to the one bounded at 𝑋= 1. So the difference at 𝑋= 1
+2 is −(𝑒𝑖/𝐺(𝑐𝑖)) ⋅4𝐿/𝑙𝑖∫1
+0 |𝑍|𝐿/𝑙𝑖−1𝑑𝑋, a 
+convergent integral (𝐿/𝑙𝑖> 1).
+∎
+2.5 End of the proof of Proposition 1
+Consider (𝑑, 𝑒) small, |𝑒| ≤𝐶3𝑑. For 𝑑= 0, 𝑒= 0 the separatrices 𝐿𝑖 of 𝑝 and 𝑅𝑞
+𝑖 of 𝑞 are the half 
+parabolas 𝑌= 𝑐𝑖𝑍, 𝑋< 0, 𝑋> 1. For small 𝑑 they follow them up to |𝑋| = 𝑋0 with 𝑋0 large. 
+There, in the coordinates of 𝑢𝛼 (which differ from 𝑑𝑋, 𝑑2𝑌 by an element of 𝐺3 with coefficients 
+𝑂(𝑑), 𝑂(𝑑), 𝑂(𝑑2)), 𝑁≥𝐶0𝜌 and the direction is in one of the arcs 𝐽out or 𝐽in of Lemma 2; so they 
+leave 𝑈0.
+If Δ(𝑑, 𝑒) = 0, then 𝜅𝑖= 𝑅𝑖= 𝐿𝑞
+𝑖 are three connections close to 𝑌= 𝑐𝑖𝑍; 𝑝 and 𝑞 have zero 1-jets 
+and quadratic parts close to those of 𝑣̂[0], so they are six-saddles. The bounded faces contain no other 
+separatrices of 𝑝, 𝑞, so 𝛼∈𝐓.
+Conversely let 𝛼∈𝐓. By 2.1, (2.9) and Lemma 5 it corresponds to some (𝑑, 𝑒). The three connections 
+use only separatrices that do not leave 𝑈0: three at 𝑝, 𝑅1, 𝑅2, 𝑅3, and three at 𝑞. By (2.8), one of them, 
+𝜅2, is 𝐿𝑞
+2 = 𝑅2, from 𝑞 to 𝑝, and it is the middle one at both points. The other two are 𝑅1 and 𝑅3; 
+as three disjoint arcs joining 𝑝 and 𝑞 have opposite cyclic orders at 𝑝 and 𝑞, 𝑅1 = 𝐿𝑞
+1 =: 𝜅1 and 𝑅3 =
+𝐿𝑞
+3 =: 𝜅3. We claim that 𝜅𝑖 intersects {𝑋= 1
+2} near 𝑐= 𝑐𝑖 exactly once; then Δ𝑖= 0. Let 𝜎 be a short 
+transversal segment on {𝑋= 1
+2} around 𝑐= 𝑐𝑖. The first intersection of 𝜅𝑖 (following 𝑅𝑖 from 𝑝) and 
+the last one (following 𝐿𝑞
+𝑖 backwards from 𝑞) with {𝑋= 1
+2} lie on 𝜎 (for 𝑖= 2, where the motion starts 
+at 𝑞, the roles of 𝑅2 and 𝐿𝑞
+2 are exchanged). If they are different, let 𝐴, 𝐴′ ∈𝜎 be two consecutive 
+intersections of 𝜅𝑖 with 𝜎, 𝐴′ later than 𝐴. The closed curve 𝐽= 𝜅𝑖[𝐴, 𝐴′] ∪[𝐴′, 𝐴]𝜎 is a Jordan curve; 
+all orbits cross [𝐴, 𝐴′]𝜎 in the same direction, so the past of 𝜅𝑖 before 𝐴 and its future after 𝐴′ are 
+in different components of 𝑅2 ∖𝐽, and so 𝑝 and 𝑞 are in different components, say 𝒟𝑝, 𝒟𝑞 (the past 
+belongs to 𝒟𝑝 for 𝑖= 1, 3 and to 𝒟𝑞 for 𝑖= 2). Some 𝜅𝑗, 𝑗≠𝑖, goes in the opposite direction, from 𝑞 to 
+𝑝 if 𝑖= 1, 3 and from 𝑝 to 𝑞 if 𝑖= 2. It must cross 𝐽, hence the segment, and in the direction opposite 
+to that of 𝜅𝑖: a contradiction. So Δ𝑖= 0 for 𝑖= 1, 2, 3.
+Hence 𝐓 corresponds to the zeros of Δ with 𝑑∈(0, 𝑑0), |𝑒| ≤𝐶3𝑑. By Lemma 6 and the implicit function 
+theorem these are the points 𝑒= 𝑒𝑇(𝑑), 𝑒𝑇 smooth on [0, 𝑑0), 𝑒𝑇(0) = 0. Put 𝛼𝑇(𝑑) = (𝑑𝑤𝑗𝛼̂𝑗(𝑑, 𝑒𝑇(𝑑))). 
+It is injective, since 𝑑= 𝑥𝑞−𝑥𝑝, and by (2.9), 𝑑 is small if 𝛼𝑇(𝑑) is. (a),(b) follow from 2.1 and the above; 
+each bounded face contains exactly one of the two antisaddles, because its boundary is a coherently 
+oriented closed curve with hyperbolic corners, so the total index inside is 1 (index formula of 3.3). (c): 
+for 𝑑→0 the rescaled field tends to 𝑣̂[0] = ∑𝑖𝑙𝑖∏𝑗≠𝑖(𝑌−𝑐𝑗𝑍) ⋅𝐽∇(𝑌−𝑐𝑖𝑍) (this field has the three 
+11
+
+invariant parabolas and principal part 𝑣∗, so it is (2.10) with 𝑒= 0); since 𝑌−𝑐𝑖𝑍 vanishes at 𝑝 and 
+𝑞, its quadratic parts there are (2.1) with ℓ𝑖= 𝑌+ 𝑐𝑖𝑋, resp. ℓ𝑖= 𝑌−𝑐𝑖(𝑋−1), and residues exactly 
+𝑙𝑖. By continuity 𝑙𝑝(𝑑), 𝑙𝑞(𝑑) →𝑙.
+∎
+3. Splitting the two six-saddles into triangles
+3.1 Connections near a skeleton
+Let 𝛼0 ∈𝒜 and let Sk ⊂𝑈0 be a compact connected union of finitely many singular points and 
+connections of 𝑢𝛼0
+ such that
+(Sk1) every bounded component Φ of 𝑅2 ∖Sk contains exactly one singular point; it is a simple 
+antisaddle; 𝜕Φ is a coherently oriented polycycle, and each of its corners is, inside Φ, one hyperbolic 
+sector;
+(Sk2) the unbounded component contains no singular points of 𝑢𝛼0
+ in 𝑈0, and its boundary is not a 
+coherently oriented closed curve;
+(Sk3) all orbits of 𝑢𝛼0
+ which are not in Sk and tend to a singular point of Sk and are not in a bounded 
+component leave 𝑈0 in the other time direction.
+Lemma 7. Let 𝒲 be a neighbourhood of Sk whose closure does not contain the antisaddles in the 
+bounded components. For 𝛼 close to 𝛼0, every connection of 𝑢𝛼 joining singular points in 𝒲 is contained 
+in 𝒲. (The singular points of 𝑢𝛼 in 𝒲 are close to those of Sk.)
+Proof. Let 𝒴 be a compact subset of a bounded component Φ. Take a short segment 𝜏⊂Φ ∪𝜕Φ 
+transversal to 𝑢𝛼0
+, with coordinate 𝑡≥0, 𝑡= 0 on a connection in 𝜕Φ. By (Sk1) the first return map 
+𝒫 and its inverse are defined, continuous and positive for small 𝑡> 0, and tend to 0 as 𝑡→0. The arcs 
+of orbits from 𝑡 to 𝒫(𝑡), 0 < 𝑡≤𝑡0, fill, together with 𝜕Φ, a neighbourhood 𝒞(𝑡0) of 𝜕Φ in Φ ∪𝜕Φ. 
+Choose 𝑡0 with 𝒞(𝑡0) ∩𝒴= ∅ and then 𝑡0 > 𝑡1 > 𝑡2 > 𝑡3 =: 𝑡′ > 0 such that 𝒫(𝑡) < 𝑡𝑖 and 𝒫−1(𝑡) < 𝑡𝑖 
+for 0 < 𝑡≤𝑡𝑖+1, 𝑖= 0, 1, 2. For 𝛼 close to 𝛼0 the return map of 𝑢𝛼 on 𝜏 is close to 𝒫 on the compact set 
+of 𝑡 that are not in 𝒞(𝑡′). So, if an arc of an orbit of 𝑢𝛼 goes, forwards or backwards in time, from 𝒴 to 
+𝒞(𝑡′), then, followed back from its first point in 𝒞(𝑡′), it meets 𝜏 at coordinates < 𝑡2, < 𝑡1, < 𝑡0 before 
+it can leave 𝒞(𝑡0); thus it intersects 𝜏 at least twice between 𝒴 and 𝒞(𝑡′), and the coordinate 𝑡 decreases 
+while the arc is moving away from 𝒴 (the intersections with 𝜏 are monotone, and if 𝑡 increased, the arc 
+followed back would never leave 𝒞(𝑡0)). If an orbit through a point 𝑧 of 𝒴 reaches 𝒞(𝑡′) in both time 
+directions, then, ordered by time, it has intersections with 𝜏 at coordinates 𝑠2 < 𝑠1 and then, after 𝑧, 
+at coordinates 𝑠3 > 𝑠4. This is impossible, since successive intersections of an orbit with a transversal 
+segment are monotone. So for 𝛼 close to 𝛼0 every orbit meeting 𝒴 has a half-orbit staying in Φ ∖𝒞(𝑡′), 
+and it does not join two singular points close to Sk.
+Let 𝒴 be a compact subset of 𝑈0 in the unbounded component, and let 𝜎 be an orbit of 𝑢𝛼0
+ through 
+a point of 𝒴 which stays in 𝑈0 for 𝑡≥0. Its 𝜔-limit set is not a closed orbit (this would surround Sk, 
+hence all singular points, of total index −2, or no singular point). So it contains a singular point of Sk. 
+If it is not a single point, it is, by the Poincaré–Bendixson theorem, a coherently oriented closed curve 
+formed by singular points and connections, to which 𝜎 spirals. By (Sk3) these connections belong to 
+Sk. 𝜎 is in the unbounded component, hence outside this curve, and as 𝜎 spirals to it, no part of the 
+connected set Sk is attached to it from outside; so it is the boundary of the unbounded component, 
+contradicting (Sk2). So 𝜎 tends to a point of Sk for 𝑡→+∞, and by (Sk3) it leaves 𝑈0 for 𝑡< 0. So 
+every orbit through 𝒴 leaves 𝑈0 in some time direction; by compactness this remains true for 𝛼 close 
+to 𝛼0, uniformly on 𝒴.
+∎
+Lemma 7 applies to Sk = Θ, 𝛼0 = 𝛼𝑇(𝑑) (Proposition 1: the outer boundary 𝜅1 ∪𝜅3 is not coherently 
+oriented).
+3.2 The set 𝐓′
+Let 𝒢 be the directed graph with six vertices 𝑀, 𝑆1, 𝐼, 𝐼′, 𝑆2, 𝑀′ and nine arrows, forming four directed 
+triangles:
+12
+
+𝑓1: 𝐼→𝑆1 →𝑀→𝐼; 𝑓12: 𝐼′ →𝐼→𝑆1 →𝐼′; 𝑓23: 𝐼→𝑆2 →𝐼′ →𝐼; 𝑓2: 𝐼′ →𝑀′ →𝑆2 →𝐼′.
+(𝑓1, 𝑓12 have the common arrow 𝐼→𝑆1; 𝑓12, 𝑓23: 𝐼′ →𝐼; 𝑓23, 𝑓2: 𝑆2 →𝐼′. The remaining six arrows 
+𝑆1 →𝑀, 𝑀→𝐼, 𝑆1 →𝐼′, 𝐼→𝑆2, 𝐼′ →𝑀′, 𝑀′ →𝑆2 belong to one triangle each. The only two 
+triangles without common vertex are 𝑓1 and 𝑓2. A picture: a strip of four triangles with vertices in the 
+order 𝑀, 𝑆1, 𝐼, 𝐼′, 𝑆2, 𝑀′.)
+Definition. 𝐓′ is the set of 𝛼∈𝒜 such that 𝑢𝛼 has in 𝑈0 six singular points of index −1 and nine 
+connections between them realising 𝒢, such that for each of the four triangles 𝑓 the open disc Φ𝑓 bounded 
+by the closed curve Γ𝑓 of the three connections contains exactly one singular point, and no orbit in Φ𝑓 
+tends to a vertex of Γ𝑓.
+For 𝛼∈𝐓′ the remaining singular points have total multiplicity ≤4 and total index +4 (Lemma 3). 
+A singular point with nonzero 1-jet has index ≤1, one with zero 1-jet has multiplicity ≥4 and, if the 
+multiplicity is 4, index ≤2 (Lemma 3). So there are exactly four of them, simple antisaddles, and the 
+six points of index −1 are simple, i.e. hyperbolic saddles. The index inside Γ𝑓 is +1 by the index formula 
+of 3.3 (the vertices of Γ𝑓 are hyperbolic saddles, and ℎ𝑣= 1 because no orbit in Φ𝑓 tends to a vertex); 
+so each Φ𝑓 contains one antisaddle Ω𝑓 and no saddle. A connection between saddles which meets Φ𝑓 
+would be contained in Φ𝑓 and tend to vertices of Γ𝑓; so Φ𝑓∩Γ𝑓′ = ∅ for all 𝑓, 𝑓′, and the four discs are 
+pairwise disjoint. The set Sk(𝛼) := union of the nine connections and six saddles is a connected plane 
+graph with 6 vertices and 9 edges, so it has 9 −6 + 2 = 5 faces (Euler); four of them are the Φ𝑓, so 
+there are no other bounded faces.
+3.3 Quadratic fields with a triangle of saddles
+We use the following index formula. Let 𝐶 be a coherently oriented polycycle (Jordan curve) and 
+suppose that each of its vertices 𝑣 has finitely many sectors, none of them elliptic. Let ℎ𝑣 be the number 
+of hyperbolic sectors of 𝑣 in the interior corner; ℎ𝑣 is odd. Then the total index of the singular points 
+inside 𝐶 is 1 + 1
+2 ∑𝑣(ℎ𝑣−1). In particular it is ≥1. (𝐶 may have a single vertex.)
+(Proof. The corner starts with an incoming and ends with an outgoing separatrix; a hyperbolic sector 
+changes the type, a parabolic one does not; so ℎ𝑣 is odd. Let the flow run counterclockwise along 𝐶 
+(otherwise reverse time), let 𝜃𝑣 be the interior angle at 𝑣, and move 𝐶 slightly inwards. Along the edges 
+the field has the direction of the tangent of 𝐶, whose total rotation along the edges is 2𝜋−∑𝑣(𝜋−
+𝜃𝑣). At 𝑣 the moved curve runs clockwise through the interior corner. As in the proof of Bendixson’s 
+formula, when a curve runs counterclockwise around 𝑣 through a sector with angle 𝜃, the field turns by 
+𝜃−𝜋 if the sector is hyperbolic and by 𝜃 if it is parabolic. So at 𝑣 the field turns by −𝜃𝑣+ 𝜋ℎ𝑣, and 
+altogether 2𝜋⋅index = 2𝜋+ 𝜋∑𝑣(ℎ𝑣−1).)
+Lemma 8. Let 𝑞̂ be a quadratic vector field whose quadratic part 𝑄̄ is (2.1) with 𝑙𝑖> 0. Suppose 𝑞̂ has 
+three saddles 𝑉1, 𝑉2, 𝑉3 and one antisaddle Ω, all simple, and connections 𝑉1 →𝑉2 →𝑉3 →𝑉1 forming a 
+Jordan curve 𝐶. Then the three lines 𝑉𝑖𝑉𝑗 are invariant, 𝐶 is the boundary of the triangle 𝑉1𝑉2𝑉3, and
+𝑞̂ = ∑
+𝑖
+𝑙𝑖(∏
+𝑗≠𝑖
+ℒ𝑗)𝐽∇ℒ𝑖 with affine functions ℒ𝑖= ℓ𝑖+ ℎ𝑖.
+(3.1)
+If the connection arriving at a vertex lies on ℒ𝑖= 0 and the one leaving it on ℒ𝑗= 0, the exponent of 
+this saddle is 𝑙𝑖/𝑙𝑗.
+Proof. 𝑄̄ has no common factor, so 𝑃 and 𝑄 have no common component, 𝑞̂ has no further singular 
+points, and the 𝑉𝑖 are not collinear (a quadratic polynomial with three zeros on a line vanishes on it). 
+The index inside 𝐶 is ≥1; so Ω is inside, no 𝑉𝑖 is, and ℎ𝑣= 1 for all vertices: no orbit in the interior 𝐷 
+of 𝐶 tends to a vertex.
+Ω lies in the open triangle 𝑉1𝑉2𝑉3. Let 𝑢1, 𝑢2, 𝑢3 be barycentric coordinates. The components of 𝑞̂ are 
+𝑃= 𝑝12𝑢1𝑢2 + 𝑝13𝑢1𝑢3 + 𝑝23𝑢2𝑢3 and 𝑄= 𝑞12𝑢1𝑢2 + …, since they vanish at the vertices. Ω is not on 
+a side line 𝑢𝑖= 0 (on it 𝑃, 𝑄 would be multiples of one product 𝑢𝑗𝑢𝑘, vanishing only at vertices, or the 
+whole line would consist of zeros). Dividing by 𝑢1𝑢2𝑢3 we get that (1/𝑢3, 1/𝑢2, 1/𝑢1)(Ω) is proportional 
+to the vector product of (𝑝12, 𝑝13, 𝑝23) and (𝑞12, 𝑞13, 𝑞23), whose components are, up to one common 
+13
+
+factor, the Jacobians of 𝑞̂ at 𝑉3, 𝑉2, 𝑉1. These are all negative, so 𝑢1, 𝑢2, 𝑢3 have the same sign at Ω; 
+their sum is 1, so they are positive.
+𝐷 is convex. Let ℓ be a line without singular points on it and transversal to 𝐶 at all points of ℓ∩𝐶. 𝐶 
+is coherently oriented and is the boundary of 𝐷, so at consecutive points of ℓ∩𝐶 the field crosses ℓ in 
+opposite directions; hence the normal component of 𝑞̂ along ℓ, a polynomial of degree ≤2 which is not 
+identically zero if ℓ∩𝐶≠∅, has a zero between consecutive points. So ℓ∩𝐶 has at most 2 points (its 
+number is even). As this holds for almost all lines, 𝐷̄ is convex.
+The sides are straight. Let 𝑢 be an affine function vanishing on the line 𝑉1𝑉2. Along this line 𝑞̂ ⋅∇𝑢 
+is a quadratic polynomial vanishing at 𝑉1 and 𝑉2, so it is either identically 0, or of constant sign ≠0 
+between 𝑉1 and 𝑉2. Suppose the latter. The open segment (𝑉1𝑉2) lies in 𝐷̄ by convexity, and it does not 
+meet 𝐶: at a point of 𝐶 on it, 𝐶 would cross the segment transversally and the segment would leave 𝐷̄. 
+So it divides 𝐷 into two parts; let 𝐾 be the part bounded by the connection 𝑉1 →𝑉2 and the segment. 
+The field crosses the segment in one direction, so 𝐾 is positively or negatively invariant; reversing time 
+assume positively. The 𝜔-limit set of an orbit entering 𝐾 lies in 𝐾̄. It is not a vertex, as no orbit in 𝐷 
+tends to a vertex; it is not a closed orbit or polycycle unless 𝐾 contains a singular point (a polycycle 
+in 𝐾̄ would contain a connection inside 𝐷 tending to a vertex). So 𝐾 contains a singular point, which 
+must be Ω. But the triangle 𝑉1𝑉2𝑉3 lies in 𝐷̄ (convexity) on the other side of the segment; so Ω is not 
+in the open triangle, a contradiction. Hence the line 𝑉1𝑉2 is invariant; the segment is then a connection 
+between 𝑉1 and 𝑉2 in 𝐷̄, so it lies on 𝐶. The same holds for the other pairs.
+Formula. The directions of the three invariant lines are invariant for 𝑄̄, so they are parallel to ℓ𝑖= 0; 
+let ℒ𝑖= ℓ𝑖+ ℎ𝑖 vanish on them. The quadratic fields for which three given lines in general position 
+are invariant vanish at the three vertices and are determined by three further numbers (in barycentric 
+coordinates 𝑢̇𝑘= 0 on 𝑢𝑘= 0 leaves for each pair 𝑖< 𝑗 one free coefficient, as 𝑢̇1 + 𝑢̇2 + 𝑢̇3 = 0). The 
+fields (3.1) with arbitrary 𝑙𝑖 form such a 3-dimensional space. Comparing quadratic parts gives (3.1). 
+Near ℒ𝑖= ℒ𝑗= 0 there is the first integral |ℒ𝑖|𝑙𝑖|ℒ𝑗|𝑙𝑗⋅ (nonzero smooth function), so an orbit entering 
+at distance 𝑥 from {ℒ𝑖= 0} leaves at a distance between two constant multiples of 𝑥𝑙𝑖/𝑙𝑗 from {ℒ𝑗= 0}.∎
+Lemma 9. Let 𝑤𝑘 be smooth fields, depending smoothly on finitely many parameters converging to a 
+limit value, on a disc 𝒩 around 0 whose size is small in terms of 𝑤∞; let the limit field 𝑤∞ have at 0 
+a zero 1-jet with quadratic part 𝑄̄ as in (2.1), 𝑙𝑖> 0. Suppose that 𝑤𝑘 has in 𝒩 exactly four singular 
+points, three saddles 𝑉𝑘
+1 , 𝑉𝑘
+2 , 𝑉𝑘
+3 and an antisaddle Ω𝑘, all simple and converging to 0, and connections 
+𝑉𝑘
+1 →𝑉𝑘
+2 →𝑉𝑘
+3 →𝑉𝑘
+1 in 𝒩 forming a Jordan curve 𝐶𝑘. Let 𝜀𝑘 be the diameter of the set of the four 
+points. Then, along a subsequence, the fields 𝜀−2
+𝑘𝑤𝑘(𝑉𝑘
+1 + 𝜀𝑘𝜁) converge, smoothly on compact sets, to a 
+field 𝑞̂ as in Lemma 8, the points 𝜀−1
+𝑘(𝑉𝑘
+𝑖−𝑉𝑘
+1 ) converge to its vertices 𝑉𝑖, and the rescaled connections 
+converge to the sides 𝑉𝑖→𝑉𝑖+1.
+Proof. (1) Write 𝑤𝑘(𝑉𝑘
+1 + 𝑧) = 𝐵𝑘𝑧+ 𝑄̄𝑘(𝑧) + 𝑂(|𝑧|3), 𝑄̄𝑘→𝑄̄, 𝐵𝑘→0, and 𝑤̃𝑘(𝜁) = 𝜀−2
+𝑘𝑤𝑘(𝑉𝑘
+1 +
+𝜀𝑘𝜁) = 𝜀−1
+𝑘𝐵𝑘𝜁+ 𝑄̄𝑘(𝜁) + 𝑂(𝜀𝑘|𝜁|3). If 𝛽𝑘:= |𝜀−1
+𝑘𝐵𝑘| →∞ along a subsequence, then 𝛽−2
+𝑘𝑤̃𝑘(𝛽𝑘𝜂) =
+𝐵̂𝑘𝜂+ 𝑄̄𝑘(𝜂) + 𝑂(|𝐵𝑘||𝜂|3), |𝐵̂𝑘| = 1, and all four singular points tend to 𝜂= 0. The limit field 𝐵̂𝜂+
+𝑄̄(𝜂) has total index −2 and total multiplicity 4 (𝑄̄ dominates for large |𝜂| and has no common factor). 
+Four simple zeros of the fields converging to it tend to 𝜂= 0, so its multiplicity at 𝜂= 0 is ≥4 (by the 
+preparation theorem, as in the proof of Lemma 3), hence equal to 4. So 𝜂= 0 is its only zero, of index 
+−2, and 𝐵̂ = 0 by Lemma 3; a contradiction. So we may assume 𝑤̃𝑘→𝑞̂ = 𝐵̂𝜁+ 𝑄̄(𝜁).
+(2) As in Lemma 2 (𝑄̄ has six hyperbolic sectors; 𝒩 is small) there is 𝑅 such that orbits through points 
+with |𝜁| ≥𝑅 leave 𝒩 in one time direction. So the rescaled curves 𝐶𝑘 are in {|𝜁| ≤𝑅}.
+(3) 𝑞̂ has total multiplicity 4 and total index −2. The four rescaled points converge to zeros of 𝑞̂; a zero 
+to which 𝑚 of them converge has multiplicity 𝑚 and index equal to the sum of their indices. There are 
+at least two different zeros, so 𝑚≤3, all zeros of 𝑞̂ have nonzero 1-jet, and their index is in {−1, 0, 1}. 
+So the only possibilities are: (𝛼) four simple zeros; (𝛽) 𝑉𝑘
+𝑖 and Ω𝑘 have a common limit (index 0), the 
+other two saddles have simple limits; (𝛾) 𝑉𝑘
+𝑖, 𝑉𝑘
+𝑗, Ω𝑘 have a common limit (index −1, multiplicity 3), 
+the third saddle has a simple limit. In all cases the zeros other than simple antisaddles are hyperbolic 
+saddles, or have nonzero 1-jet and either multiplicity 2 and index 0 or multiplicity 3 and index −1. By 
+1.5 no orbit that stays near such a zero tends to it in both time directions, and it has no elliptic sectors.
+14
+
+Plan of (4), (5): the curves 𝐶𝑘 converge to a closed path of connections of 𝑞̂. It contains a polycycle, 
+inside which the total index is ≥1; this excludes (𝛽) and (𝛾). In the case (𝛼) every polycycle has 
+Ω = lim Ω𝑘 inside; so there is only one, and 𝐶𝑘 follows it exactly once.
+(4) The limit path. First we note:
+(∗) A segment transversal to 𝑤̃𝑘 has at most one point in common with 𝐶𝑘. Indeed 𝐶𝑘 is the coherently 
+oriented boundary of int 𝐶𝑘; so at two points of 𝐶𝑘 that are consecutive on the segment it would cross 
+the segment in opposite directions.
+Follow the closed curve 𝐶𝑘 periodically, starting at 𝑉𝑘
+1 , and let 𝑧0 = lim 𝑉𝑘
+1 . For small 𝛿 the only invariant 
+set of 𝑞̂ in the closed 𝛿-neighbourhood of a zero which is not an antisaddle, consisting of full orbits, is 
+the zero itself (by the Poincaré–Bendixson theorem, because by (3) no orbit that stays near it tends 
+to it in both time directions and, the index being ≤0, there are no closed orbits around it). 𝐶𝑘 leaves 
+the 𝛿-neighbourhood of 𝑧0 at a point which (for a subsequence) converges to a point 𝑒0; the backward 
+orbit of 𝑒0 stays in this neighbourhood, so 𝑒0 is on an orbit 𝜎0 of 𝑞̂ with 𝛼-limit set 𝑧0. The motion 
+along 𝐶𝑘 from the exit point to the next vertex takes an infinite time; so every point of the positive 
+half-orbit of 𝑒0 is a limit of points of 𝐶𝑘. Hence 𝜎0 ⊂{|𝜁| ≤𝑅}, and by (∗) 𝜎0 has at most one point in 
+common with each segment transversal to 𝑞̂. So 𝜔(𝜎0) contains no regular point, i.e. it is a zero 𝑧1 of 
+𝑞̂. 𝑧1 is not an antisaddle: a focus or a center-focus is excluded by (∗), and if it were a node, 𝐶𝑘 would 
+enter a small disc around it that is positively invariant for 𝑤̃𝑘 and contains no saddle. So 𝐶𝑘 enters the 
+𝛿-neighbourhood of 𝑧1, spends there an infinite time (if it passes through a saddle 𝑉𝑘
+𝑖 in it) or a time 
+tending to ∞ with 𝑘, and leaves it, since the saddles 𝑉𝑘
+𝑖 have at least two different limits [in case (𝛼) 
+three, in case (𝛽) three, in case (𝛾) two]. As before the exit points converge to a point of an orbit 𝜎1 
+with 𝛼-limit set 𝑧1, and so on. We get an infinite path 𝑧0 →𝑧1 →𝑧2 →… of connections of 𝑞̂, none of 
+the 𝑧𝑖 being an antisaddle.
+(5) As 𝑞̂ has finitely many zeros, this path contains a simple closed path, i.e. a coherently oriented 
+polycycle 𝐶′. By the index formula the zeros inside 𝐶′ have total index ≥1. In the cases (𝛽), (𝛾) all 
+zeros of 𝑞̂ have index ≤0, a contradiction. So we are in case (𝛼), and there are finitely many connections 
+between the three saddles 𝑉𝑖:= lim 𝑉𝑘
+𝑖. Every polycycle 𝐶′ of 𝑞̂ has Ω = lim Ω𝑘 inside; no saddle is 
+inside (otherwise the total index would be ≤0); so the total index is 1 and ℎ𝑣= 1 for all vertices, i.e. no 
+orbit in int 𝐶′ tends to a vertex. Therefore two polycycles 𝐶′, 𝐶″ coincide: no vertex of 𝐶″ is in int 𝐶′, 
+no connection of 𝐶″ is in int 𝐶′ (it would tend to vertices of 𝐶′), so 𝐶″ ∩int 𝐶′ = ∅, and conversely; 
+since both interiors contain Ω, they are equal.
+By (∗), applied to segments transversal to the connections, 𝐶𝑘 passes along each connection of 𝑞̂ at 
+most once during one turn. So, for a subsequence, one turn of 𝐶𝑘 corresponds to a closed path of length 
+≤6 in the directed graph of the connections of 𝑞̂, passing through 𝑉1, 𝑉2, 𝑉3. A closed path is composed 
+of simple closed paths; the only one is 𝐶′; so the path is 𝐶′, passed once. Hence 𝐶′ has the vertices 
+𝑉1, 𝑉2, 𝑉3, passed in this order, and its connections 𝑉1 →𝑉2 →𝑉3 →𝑉1 are the limits of those of 𝐶𝑘. Now 
+Lemma 8 applies to 𝑞̂ and 𝐶′.
+∎
+3.4 Rigidity of 𝐓′ near 𝐓
+Proposition 2. Let 0 < 𝑑< 𝑑0 and 𝛼𝑘∈𝐓′, 𝛼𝑘→𝛼𝑇(𝑑). Then for large 𝑘 the saddles 𝑀, 𝑆1, 𝐼 and 
+Ω𝑓1
+ are close to 𝑝, the saddles 𝐼′, 𝑆2, 𝑀′ and Ω𝑓2
+ are close to 𝑞, and (after passing to a subsequence) 
+either
+(𝑋) 𝑆1 →𝐼′ passes along 𝜅1, 𝐼′ →𝐼 along 𝜅2, 𝐼→𝑆2 along 𝜅3, and the exponents converge as follows:
+𝜆(𝐼) →𝑙𝑝
+2/𝑙𝑝
+3, 𝜆(𝑆1) →𝑙𝑝
+3/𝑙𝑝
+1, 𝜆(𝑀) →𝑙𝑝
+1/𝑙𝑝
+2, 𝜆(𝐼′) →𝑙𝑞
+1/𝑙𝑞
+2, 𝜆(𝑆2) →𝑙𝑞
+3/𝑙𝑞
+1, 𝜆(𝑀′) →𝑙𝑞
+2/𝑙𝑞
+3;
+(3.2)
+or (𝑋∗) the same with the indices 1 and 3 exchanged.
+Proof. By Proposition 1, 𝑢𝛼𝑘
+ has near Ω12, Ω23 one simple antisaddle each, and near 𝑝 and near 𝑞 
+points of total index −2 and total multiplicity ≤4. As there are six saddles and four antisaddles, all 
+simple, there are three saddles and one antisaddle near 𝑝, and the same near 𝑞. By Lemma 7 all nine 
+connections are in a thin neighbourhood 𝒲 of Θ, consisting of discs 𝒩𝑝, 𝒩𝑞 and strips along 𝜅1, 𝜅2, 𝜅3, 
+in which the orbits follow the 𝜅𝑖. For a closed curve Γ𝑓 let 𝑛𝑖 be the number of its passages along 𝜅𝑖. Ω12 
+15
+
+can be joined to infinity by an arc crossing 𝒲 only in the strip of 𝜅1, Ω23 by an arc crossing only the 
+strip of 𝜅3, and Ω12 to Ω23 by an arc crossing only the strip of 𝜅2. By the directions of 𝜅𝑖 the winding 
+numbers of Γ𝑓 around Ω12 and Ω23 are −𝑛1 and 𝑛3 (𝜅1 is above, 𝜅3 below, both directed to the right), 
+and 𝑛2 = 𝑛1 + 𝑛3. By 3.2 the four discs Φ𝑓 contain one antisaddle each. If Φ𝑓 contains the antisaddle 
+near 𝑝, then Ω12, Ω23 are not in Φ𝑓, so 𝑛1 = 𝑛3 = 𝑛2 = 0 and Γ𝑓 is contained in 𝒩𝑝. Similarly for 𝑞. 
+These two triangles have no common vertex, so they are 𝑓1 and 𝑓2. The other two, 𝑓12 and 𝑓23, contain 
+Ω12 and Ω23 in some order; so one of them has (𝑛1, 𝑛2, 𝑛3) = (1, 1, 0), the other (0,1,1).
+Suppose 𝑓1 is near 𝑞 and 𝑓2 near 𝑝. Then the common arrow 𝐼′ →𝐼 of 𝑓12 and 𝑓23 goes from 𝒩𝑝 to 
+𝒩𝑞, along 𝜅1 or 𝜅3, and the other arrows 𝑆1 →𝐼′, 𝐼→𝑆2 joining the two groups go from 𝒩𝑞 to 𝒩𝑝. 
+So the passage along 𝜅1 (for the triangle containing Ω12) and that along 𝜅3 (for the other one) would 
+both belong to the arrow 𝐼′ →𝐼, and 𝐼′ →𝐼 would occur with 𝑛3 = 0 in one triangle and 𝑛3 = 1 in 
+the other: a contradiction. So 𝑓1 is near 𝑝, 𝑓2 near 𝑞, 𝐼′ →𝐼 passes along 𝜅2, 𝑆1 →𝐼′ along 𝜅1 or 𝜅3 
+according to whether 𝑓12 contains Ω12 or Ω23, and 𝐼→𝑆2 along the other one.
+Consider the first case. By Lemma 9 the triangle Γ𝑓1
+, rescaled, converges to a triangle (3.1) with 𝑄̄ the 
+quadratic part of 𝑢𝛼𝑇(𝑑) at 𝑝. In the limit field the separatrices of the saddles lie on the lines ℒ𝑖= 0. 
+The connection 𝑆1 →𝐼′ leaves 𝒩𝑝 along 𝜅1; so in the limit it is a separatrix of 𝑆1 going to infinity in 
+the direction of 𝑅1 (by (2) in the proof of Lemma 9 the direction in which an orbit leaves is decided 
+at |𝜁| ≥𝑅), and it lies on ℒ1 = 0. In the same way 𝐼→𝑆2 leaves 𝐼 on ℒ3 = 0, and 𝐼′ →𝐼 arrives at 
+𝐼 on ℒ2 = 0. So 𝐼= ℒ2 ∩ℒ3. The connection 𝐼→𝑆1 leaves 𝐼, hence is on ℒ3 = 0 (ℒ2 is incoming at 
+𝐼), and 𝑆1 = ℒ1 ∩ℒ3; 𝑀= ℒ1 ∩ℒ2, 𝑆1 →𝑀 is on ℒ1, 𝑀→𝐼 on ℒ2. Lemma 8 gives the exponents at 
+𝑝. Similarly at 𝑞: 𝑆1 →𝐼′ arrives at 𝐼′ on ℒ1, 𝐼′ →𝐼 leaves on ℒ2, so 𝐼′ = ℒ1 ∩ℒ2; 𝐼→𝑆2 arrives on 
+ℒ3; 𝑆2 →𝐼′ arrives at 𝐼′ on ℒ1, so 𝑆2 = ℒ1 ∩ℒ3 and 𝑀′ = ℒ2 ∩ℒ3. This gives (3.2). The second case 
+is its mirror image.
+∎
+For 𝑑→0 the right hand sides of (3.2) tend to the same expressions in 𝑙1, 𝑙2, 𝑙3. So for 𝑑 small and 
+𝛼∈𝐓′ close to 𝛼𝑇(𝑑), of type 𝑋, the numbers
+𝑎𝑣:= ln 𝜆(𝑣), 𝑣∈{𝑀, 𝑆1, 𝐼, 𝐼′, 𝑆2, 𝑀′}
+(3.3)
+are as close as we like to ln(𝑙1/𝑙2), ln(𝑙3/𝑙1), ln(𝑙2/𝑙3), ln(𝑙1/𝑙2), ln(𝑙3/𝑙1), ln(𝑙2/𝑙3). In particular
+𝑎𝑆2
++ 𝑎𝑆1
++ 𝑎𝑀≈𝐴1 > 0, 𝑎𝑆2
++ 𝑎𝑆1
++ 𝑎𝑀′ ≈−𝐴2 < 0 (type 𝑋); ≈𝐴2 > 0, ≈−𝐴1 < 0 
+(type 𝑋∗).
+(3.4)
+Free separatrices. Of the 24 separatrices of the six saddles, 18 belong to the nine connections. The other 
+six are: in case (𝑋), near 𝑝, on the rays of the rescaled triangle going to infinity in the directions 𝐿1 
+(incoming, of 𝑀), 𝐿2 (outgoing, of 𝑀), 𝐿3 (incoming, of 𝑆1); near 𝑞 in the directions 𝑅𝑞
+1 (outgoing, 
+of 𝑆2), 𝑅𝑞
+2 (incoming, of 𝑀′), 𝑅𝑞
+3 (outgoing, of 𝑀′). For 𝛼∈𝐓′ close to 𝛼𝑇(𝑑) they leave 𝑈0. Indeed, 
+by Lemma 9 the free separatrices of the triangle near 𝑝 pass, in the rescaled variable, through |𝜁| = 𝑅 
+close to the directions 𝐿1, 𝐿2, 𝐿3, and by step (2) of its proof they stay in small sectors around these 
+directions until they leave 𝒩𝑝. The set 𝒴 of the points of 𝜕𝒩𝑝 in these closed sectors is a compact 
+subset of the unbounded component of 𝑅2 ∖Θ, because near 𝑝 the faces Φ12, Φ23 lie between 𝜅1 and 
+𝜅3, on the side of 𝑅1, 𝑅2, 𝑅3. By the second part of the proof of Lemma 7 (with Sk = Θ, 𝛼0 = 𝛼𝑇(𝑑)) 
+every orbit of 𝑢𝛼 meeting 𝒴 leaves 𝑈0 in one of the two time directions. In the other direction a free 
+separatrix tends to a saddle; so it leaves 𝑈0. The same holds at 𝑞. Consequently Sk(𝛼) satisfies (Sk1)–
+(Sk3): its outer boundary consists of the paths 𝑆1 →𝑀→𝐼→𝑆2 and 𝑆1 →𝐼′ →𝑀′ →𝑆2 and is not 
+coherently oriented.
+3.5 Existence and transversality
+For 𝛼 near a point 𝛼′ ∈𝐓′ and each of the nine arrows 𝑣→𝑤 choose a short transversal segment across 
+the connection, with a coordinate, and let the gap 𝑏𝑣𝑤(𝛼) be the coordinate of the separatrix of 𝑣 minus 
+that of 𝑤. These are smooth functions of 𝛼, 𝑏𝑣𝑤(𝛼′) = 0, and for another choice of the segments and 
+coordinates the differentials 𝑑𝑏𝑣𝑤(𝛼′) change only by nonzero factors.
+16
+
+Proposition 3. For every 𝑑∈(0, 𝑑0) (𝑑0 small) and every neighbourhood 𝒱 of 𝛼𝑇(𝑑) there is 𝛼∈𝐓′ ∩𝒱 
+of type 𝑋. Moreover 𝒱 can be chosen so small that at every 𝛼∈𝐓′ ∩𝒱 the nine differentials 𝑑𝑏𝑣𝑤(𝛼) 
+are linearly independent.
+Proof. (1) Coordinates near 𝛼𝑇(𝑑). The quadratic part of the first component 𝑃 of 𝑢𝛼 at 𝑝 is nonde­
+generate, because 𝐺𝑝 has two different real roots (2.2). Let 𝑝(𝛼) be the critical point of 𝑃 near 𝑝. The 
+1-jet of 𝑢𝛼 at 𝑝(𝛼) is given by 𝛽𝑝(𝛼) = (𝐴, 𝑏) ∈𝔍𝑝, the 4-dimensional space of pairs in which the first 
+row of the matrix 𝐴 is 0. In the same way define 𝑞(𝛼), 𝛽𝑞(𝛼) ∈𝔍𝑞. For 𝛼 in the set 𝛽𝑝= 𝛽𝑞= 0 we 
+have the coordinates (𝑑, 𝑒) of Lemma 5; extend 𝑑 and 𝑒 smoothly (𝑑= 𝑥𝑞(𝛼) −𝑥𝑝(𝛼)). We claim that 
+(𝑑, 𝛽𝑝, 𝛽𝑞, 𝑒) ∈𝑅1+4+4+3 are local coordinates at 𝛼𝑇(𝑑). In the scale 𝑑 the field is close to 𝑣̂[0]. Let 𝛼̂̇ be 
+a tangent vector of the space {𝑣∗+ ∑𝛼̂𝑗𝑁𝑗} at the point corresponding to 𝑣̂[0], along which 𝛽𝑝, 𝛽𝑞, 𝑒 
+and 𝑥𝑞−𝑥𝑝 do not change to first order. Composing with an infinitesimal motion in 𝐺3 we may assume 
+that 𝑝 and 𝑞 do not move. Then the 1-jets at (0,0),(1,0) and 𝑒 do not change, and the deformation in 
+the 15-dimensional space of Lemma 5 is zero; so 𝛼̂̇ = 0. By continuity the claim holds for small 𝑑.
+(2) Scaling at 𝑝. 𝑤𝛼(𝑧) = 𝑢𝛼(𝑝(𝛼) + 𝑧) = 𝑏+ 𝐴𝑧+ 𝑄̄𝛼(𝑧) + 𝑂(|𝑧|3). For 𝐴= 𝜀𝐴̂, 𝑏= 𝜀2𝑏̂ the field 
+𝜀−2𝑤𝛼(𝜀𝜁) = 𝑏̂ + 𝐴̂𝜁+ 𝑄̄𝛼(𝜁) + 𝑂(𝜀) depends smoothly on (𝜁; 𝐴̂, 𝑏̂, 𝜀) and the other parameters, 𝜀≥0. 
+Every quadratic field with quadratic part 𝑄̄𝛼 is, by a unique translation, equivalent to one of 𝑏̂ + 𝐴̂𝜁+
+𝑄̄𝛼, (𝐴̂, 𝑏̂) ∈𝔍𝑝. Among them the fields (3.1) form a curve, homogeneous under 𝜀, with two branches 
+𝜀> 0, 𝜀< 0 (two triangles, symmetric with respect to a point). On one of them the separatrix coming 
+from infinity in the direction 𝑅2 meets the vertex ℒ2 ∩ℒ3 first; choose this branch at 𝑝. At 𝑞 choose 
+the branch on which the separatrix coming from infinity in the direction 𝐿𝑞
+1 meets ℒ1 ∩ℒ2 first. (The 
+orientation of the triangles is then as in (𝑋). Indeed, the field (3.1) restricted to a line ℒ𝑖= 0 has the 
+same direction at both ends and the opposite direction between the two vertices on this line; so the 
+first vertex on the way of an orbit coming from infinity is attracting along the line and the other one 
+is repelling. Hence at 𝑝: ℒ2 is incoming at 𝐼:= ℒ2 ∩ℒ3; so ℒ3 is outgoing there, 𝐼 is the right one of 
+the two vertices on ℒ3 and 𝑆1 := ℒ1 ∩ℒ3 is attracting along ℒ3; so 𝑆1 is repelling along ℒ1, it is the 
+right vertex on ℒ1, and 𝑀:= ℒ1 ∩ℒ2 is the left one. The connections are 𝐼→𝑆1 →𝑀→𝐼, and the 
+separatrices 𝐼→∞ in the direction 𝑅3, 𝑆1 →∞ in the direction 𝑅1 and ∞→𝐼 from the direction 
+𝑅2 are as required in (𝑋). At 𝑞 the argument is the same, starting from 𝐼′ := ℒ1 ∩ℒ2.) Let 𝛽̂𝑝(𝛼) be 
+the point of this branch for which the sum of the squares of the sides of the triangle is 1 (it depends 
+smoothly on 𝛼, through 𝑄̄𝛼), and put 𝛿𝜀(𝐴, 𝑏) = (𝜀𝐴, 𝜀2𝑏); so the branch is {𝛿𝜀(𝛽̂𝑝(𝛼)) : 𝜀> 0}. Let 𝑤̂𝑝, 
+𝑤̂𝑞 be small vectors in fixed 3-dimensional subspaces that are complements of the tangents of the two 
+branches at 𝛽̂𝑝, 𝛽̂𝑞 for 𝛼= 𝛼𝑇(𝑑), and hence for all 𝛼 near 𝛼𝑇(𝑑), and consider the equations
+𝛽𝑝(𝛼) = 𝛿𝜀𝑝
+(𝛽̂𝑝(𝛼) + 𝑤̂𝑝), 𝛽𝑞(𝛼) = 𝛿𝜀𝑞
+(𝛽̂𝑞(𝛼) + 𝑤̂𝑞), 𝑑(𝛼) = 𝑑, 𝑒(𝛼) = 𝑒.
+(3.5)
+By (1) the left hand sides are coordinates, and the 𝛼-derivatives of the right hand sides are 𝑂(|𝜀𝑝| +
+|𝜀𝑞|). So (3.5) defines 𝛼 as a smooth function of (𝑑, 𝜀𝑝, 𝜀𝑞, 𝑤̂𝑝, 𝑤̂𝑞, 𝑒), also at 𝜀𝑝= 0 or 𝜀𝑞= 0, and
+𝜕𝛼/𝜕𝑤̂𝑝= 𝑂(𝜀𝑝), 𝜕𝛼/𝜕𝑤̂𝑞= 𝑂(𝜀𝑞).
+(3.6)
+For fixed 𝛼 the map (𝜀, 𝑤̂) ↦𝛿𝜀(𝛽̂𝑝(𝛼) + 𝑤̂), 𝜀> 0, is a diffeomorphism onto an open cone around 
+the branch. So on the open set of those 𝛼 near 𝛼𝑇(𝑑) for which 𝛽𝑝(𝛼), 𝛽𝑞(𝛼) are in these cones, 
+(𝑑, 𝜀𝑝, 𝜀𝑞, 𝑤̂𝑝, 𝑤̂𝑞, 𝑒), 𝜀𝑝, 𝜀𝑞> 0, are smooth coordinates (12 = 1 + 1 + 1 + 3 + 3 + 3). The points of 𝐓′ 
+will be parametrised by 𝑑, 𝜀𝑝, 𝜀𝑞; 𝑤̂𝑝 and 𝑤̂𝑞 control the sides of the two triangles, 𝑒 the connections 
+along 𝜅1, 𝜅2, 𝜅3. Let 𝑔𝑝∈𝑅3 (𝑔𝑞∈𝑅3) be the three gaps for the sides of the triangle at 𝑝 (at 𝑞) in the 
+rescaled variable 𝜁; they are smooth functions of these coordinates also at 𝜀𝑝= 0 (𝜀𝑞= 0).
+Lemma 10. For 𝜀𝑝= 0 the differential 𝜕𝑔𝑝/𝜕𝑤̂𝑝 at 𝑤̂𝑝= 0 is invertible.
+Proof. Let 𝑞̂ be (3.1) and 𝑞̂ + 𝜂𝑞̇ a perturbation by an affine field 𝑞̇ (6-dimensional space). Let ℒ𝜂
+𝑘=
+ℒ𝑘+ 𝜂𝑚𝑘+ 𝑂(𝜂2) be the affine function vanishing at the two saddles of the perturbed field near the 
+vertices on ℒ𝑘= 0. On ℒ𝜂
+𝑘= 0 the function (𝑞̂ + 𝜂𝑞̇) ⋅∇ℒ𝜂
+𝑘 is a quadratic polynomial vanishing at the 
+two saddles, so it is 𝜂𝜔𝑘(𝑞̇)𝑆𝑘+ 𝑂(𝜂2), where 𝑆𝑘> 0 is the product of the distances to the two vertices 
+on the open side. The deviation 𝑠= ℒ𝜂
+𝑘 of a separatrix satisfies 𝑠̇ = 𝐾𝑘𝑠+ 𝜂𝜔𝑘𝑆𝑘+ 𝑂(𝜂2) along the 
+side, 𝐾𝑘= (𝑞̂ ⋅∇ℒ𝑘)/ℒ𝑘 (the cofactor of the invariant line). Hence the gap is 𝜂𝜔𝑘𝑗𝑘+ 𝑂(𝜂2) with the 
+Melnikov integral 𝑗𝑘= ± ∫∞
+−∞𝑆𝑘exp(−∫𝑡
+0 𝐾𝑘)𝑑𝑡≠0; the integral converges, because at the final saddle 
+17
+
+𝑆𝑘∼𝑒−𝜇−𝑡, 𝐾𝑘→𝜇+, and at the initial saddle 𝑆𝑘∼𝑒𝜇+𝑡, 𝐾𝑘→−𝜇−. It remains to show that 𝜔=
+(𝜔1, 𝜔2, 𝜔3) has rank 3, i.e. that ker 𝜔 has dimension 3. Let 𝜔(𝑞̇) = 0. Then on ℒ𝑘= 0: 𝑞̇ ⋅∇ℒ𝑘= 𝐾𝑘𝑚𝑘−
+𝑞̂ ⋅∇𝑚𝑘. The left side is affine. Let 𝜇 be the derivative of 𝑚𝑘 along the line; the coefficient of the square 
+of the coordinate along the line on the right side is 𝜇(𝑟1 −𝑟2), where 𝑟1, 𝑟2 are the leading coefficients 
+(along the line) of 𝐾𝑘 and of the tangential component of 𝑞̂; 𝑟1 ≠𝑟2 because the direction of ℒ𝑘 is a 
+simple invariant direction of 𝑄̄. So 𝜇= 0, and as ℒ𝜂
+𝑘 is determined only up to a factor 1 + 𝑂(𝜂), we may 
+add to 𝑚𝑘 a multiple of ℒ𝑘 and take 𝑚𝑘 constant, 𝑘= 1, 2, 3 (the relation is not affected: on ℒ𝑘= 0 
+both 𝐾𝑘ℒ𝑘 and 𝑞̂ ⋅∇ℒ𝑘 vanish). The derivative 𝑞̇1 of (3.1) in the direction ℎ̇𝑖= 𝑚𝑖 satisfies the same 
+relations, so 𝑞̇ −𝑞̇1 is an affine field with (𝑞̇ −𝑞̇1) ⋅∇ℒ𝑘= 0 on ℒ𝑘= 0 for all 𝑘; it vanishes at the three 
+vertices, hence identically. So ker 𝜔= {derivatives of (3.1) with respect to ℎ}, of dimension 3. It contains 
+the two translations and the tangent of the curve of the fields (3.1).
+∎
+(3) Gaps along 𝜅𝑖. Let Δ𝜀
+1, Δ𝜀
+2, Δ𝜀
+3 be the gaps for 𝑆1 →𝐼′, 𝐼′ →𝐼, 𝐼→𝑆2 along 𝜅1, 𝜅2, 𝜅3, measured 
+on {𝑋= 1
+2} by the coordinate 𝑐 (coordinates (𝑋, 𝑐) as in 2.4, with 𝑝(𝛼), 𝑞(𝛼) of step (1) in the place 
+of 𝑝, 𝑞) and always taken as (separatrix of the saddle near 𝑝) minus (separatrix of the saddle near 𝑞), 
+like Δ1, Δ2, Δ3 in 2.4.
+Lemma 11. For (𝜀𝑝, 𝜀𝑞) →0 the functions (𝑤̂𝑝, 𝑤̂𝑞, 𝑒) ↦Δ𝜀(𝑑, 𝑤̂𝑝, 𝑤̂𝑞, 𝑒) converge, together with their 
+first derivatives, uniformly near (0, 0, 𝑒𝑇(𝑑)), to Δ(𝑑, 𝑒).
+Proof. Consider the outgoing separatrix along 𝑅1 at 𝑝; the others are similar (incoming ones after time 
+reversal). Let 𝑥> 0 be the horizontal distance to 𝑝(𝛼), 𝜗 the slope (𝑦−𝑦𝑝(𝛼))/𝑥. For 𝑥≥𝐾0𝜀𝑝, 𝜗 near 
+the slope 𝜗1 of ℒ1 (there 𝑥̇ ≠0, because the roots 𝜚𝑗 of 𝑛𝑝 are not roots of 𝐺𝑝, see 2.2), the field gives
+𝑑𝜗/𝑑 ln 𝑥= Ξ(𝜗) + 𝑎(𝜗, 𝜀𝑝/𝑥, 𝑥; 𝑤̂𝑝), Ξ(𝜗1) = 0, Ξ′(𝜗1) = −𝜒, 𝜒= (∑𝑙𝑝
+𝑗)/𝑙𝑝
+1 > 1,
+where Ξ, 𝜗1, 𝜒 and 𝑎 depend smoothly also on 𝛼, 𝑎 is smooth, 𝑎(𝜗, 0, 0; ⋅) = 0, and 𝑤̂𝑝 enters explicitly 
+only through (𝐴̂, 𝑏̂), so 𝜕𝑎/𝜕𝑤̂𝑝= 𝑂(𝜀𝑝/𝑥). At 𝑥= 𝐾0𝜀𝑝 the separatrix of the rescaled field has 𝜗−𝜗1 
+small (𝐾0 large, 𝑤̂𝑝 small) and bounded derivatives with respect to all parameters. The derivative 𝑣 
+of 𝜗 with respect to one of the parameters 𝑤̂𝑝, 𝑤̂𝑞, 𝑒 satisfies 𝑑𝑣/𝑑 ln 𝑥= (−𝜒+ small)𝑣+ 𝜑. Here, by 
+(3.6), 𝜑= 𝑂(𝜀𝑝/𝑥) + 𝑂(𝜀𝑝) for the parameters 𝑤̂𝑝 and 𝜑= 𝑂(𝜀𝑞) for 𝑤̂𝑞; for the parameters 𝑒, 𝜑=
+𝜑0 + 𝑂(𝜀𝑝/𝑥+ 𝜀𝑝+ 𝜀𝑞), 𝜑0 the term for 𝜀𝑝= 𝜀𝑞= 0. With 1 < 𝜒′ < 𝜒: the initial value contributes 
+𝑂((𝜀𝑝/𝑥)𝜒′
+), a term 𝑂(𝜀𝑝/𝑥) of 𝜑 contributes 𝑂(∫(𝑥′/𝑥)𝜒′
+(𝜀𝑝/𝑥′)𝑑ln 𝑥′) = 𝑂(𝜀𝑝/𝑥), and a term 𝑂(𝜀𝑝+
+𝜀𝑞) contributes 𝑂(𝜀𝑝+ 𝜀𝑞). In the same way 𝜗 itself differs by 𝑂(𝜀𝑝/𝑥+ 𝜀𝑝+ 𝜀𝑞) from the separatrix 
+𝑅1 of the field with 𝜀𝑝= 𝜀𝑞= 0. So at a fixed 𝑥= 𝑥0 > 0, 𝑣= 𝑂(𝜀𝑝+ 𝜀𝑞) for 𝑤̂𝑝 and 𝑤̂𝑞, and for 𝑒 it 
+differs by 𝑂(𝜀𝑝+ 𝜀𝑞) from the derivative of that separatrix. From 𝑥0 to 𝑋= 1
+2 everything is smooth.∎
+(4) At a point of 𝐓′ the nine gaps 𝑏𝑣𝑤 may be replaced by (𝑔𝑝, 𝑔𝑞, Δ𝜀), see the beginning of 3.5. For 
+𝜀𝑝, 𝜀𝑞→0 the matrix of derivatives of (𝑔𝑝, 𝑔𝑞, Δ𝜀) with respect to (𝑤̂𝑝, 𝑤̂𝑞, 𝑒) at (0, 0, 𝑒𝑇(𝑑)) tends to 
+the block diagonal matrix with blocks 𝜕𝑔𝑝/𝜕𝑤̂𝑝, 𝜕𝑔𝑞/𝜕𝑤̂𝑞 (Lemma 10), 𝜕Δ/𝜕𝑒 (Lemma 6, small 𝑑); 
+indeed for 𝜀𝑝= 0 the rescaled field at 𝑝 is 𝑏̂ + 𝐴̂𝜁+ 𝑄̄𝛼(𝜁) with (𝐴̂, 𝑏̂) = 𝛽̂𝑝(𝛼) + 𝑤̂𝑝, so 𝑔𝑝 depends only 
+on 𝑄̄𝛼 and 𝑤̂𝑝 and vanishes identically for 𝑤̂𝑝= 0 (here it is used that the base point 𝛽̂𝑝(𝛼) moves with 
+𝑄̄𝛼), so 𝜕𝑔𝑝/𝜕𝑒→0 and 𝜕𝑔𝑝/𝜕𝑤̂𝑞→0. The values at (0, 0, 𝑒𝑇(𝑑)) tend to 0. All this is uniform in a 
+neighbourhood. Hence for all small 𝜀𝑝, 𝜀𝑞> 0 there is a solution (𝑤̂𝑝, 𝑤̂𝑞, 𝑒) of 𝑔𝑝= 0, 𝑔𝑞= 0, Δ𝜀= 0, 
+tending to (0, 0, 𝑒𝑇(𝑑)), and it is nondegenerate. For it all nine arrows of 𝒢 are realised as in (𝑋), the 
+four discs Φ𝑓 are the two triangles and the two regions between 𝜅1, 𝜅2 and between 𝜅2, 𝜅3, each with 
+one antisaddle and without free separatrices. So 𝛼∈𝐓′ is of type 𝑋, and 𝛼→𝛼𝑇(𝑑) for 𝜀𝑝, 𝜀𝑞→0.
+(5) Let 𝛼𝑘∈𝐓′, 𝛼𝑘→𝛼𝑇(𝑑), of type 𝑋. By Lemma 9 the rescaled fields at 𝑝 and 𝑞 converge to fields 
+(3.1), on the chosen branches (the position of 𝐼= ℒ2 ∩ℒ3 and 𝐼′ = ℒ1 ∩ℒ2 was determined in the proof 
+of Proposition 2), so 𝛼𝑘 has coordinates with 𝜀𝑝, 𝜀𝑞→0, 𝑤̂𝑝, 𝑤̂𝑞→0, and 𝑒→𝑒𝑇(𝑑) by continuity. By 
+(4) the derivative of the nine gaps with respect to (𝑤̂𝑝, 𝑤̂𝑞, 𝑒) is invertible at 𝛼𝑘 for large 𝑘. Type 𝑋∗ 
+follows by the mirror symmetry.
+∎
+By the mirror symmetry (section 1.1) it is enough in the next section to consider points of type 𝑋, for 
+families with arbitrary 𝑙∈Λ (Λ is symmetric under the reversal).
+18
+
+4. The hidden pair of polycycles near 𝐓′
+In this section 𝛼′ ∈𝐓′ is a fixed point of type 𝑋, close to 𝛼𝑇(𝑑), 𝑑 small, as in Propositions 2, 3; so 
+the exponents satisfy (3.4), Sk(𝛼′) satisfies (Sk1)–(Sk3), the six free separatrices leave 𝑈0 for 𝛼 near 𝛼′, 
+and the nine gaps 𝑏𝑣𝑤 are independent at 𝛼′.
+Corners. The separatrices alternate (incoming/outgoing) around each saddle. Their cyclic orders (each 
+up to orientation) are
+– 𝑆1: from 𝐼, to 𝑀, free (in), to 𝐼′; 𝑆2: from 𝐼, to 𝐼′, from 𝑀′, free (out); 𝑀: from 𝑆1, to 𝐼, free 
+(in), free (out); 𝑀′: from 𝐼′, to 𝑆2, free (in), free (out);
+– 𝐼: from 𝐼′, to 𝑆1, from 𝑀, to 𝑆2; 𝐼′: from 𝑆2, to 𝐼, from 𝑆1, to 𝑀′.
+The corners at 𝑆1 are 𝑓1 (from 𝐼, to 𝑀), 𝑓12 (to 𝐼′, from 𝐼) and two outer ones, (to 𝑀, free) and (free, 
+to 𝐼′); at 𝑆2: 𝑓23 (from 𝐼, to 𝐼′), 𝑓2 (to 𝐼′, from 𝑀′) and two outer ones, (from 𝑀′, free) and (free, 
+from 𝐼); at 𝑀: 𝑓1 (from 𝑆1, to 𝐼) and three outer ones; at 𝑀′: 𝑓2 (from 𝐼′, to 𝑆2) and three outer ones. 
+The corners at 𝐼 are, in this order: 𝑓12 (from 𝐼′, to 𝑆1), 𝑓1 (to 𝑆1, from 𝑀), outer (from 𝑀, to 𝑆2), 
+𝑓23 (to 𝑆2, from 𝐼′). At 𝐼′: 𝑓23 (from 𝑆2, to 𝐼), 𝑓12 (to 𝐼, from 𝑆1), outer (from 𝑆1, to 𝑀′), 𝑓2 (to 𝑀′, 
+from 𝑆2).
+Dulac maps. For a saddle 𝑣 and a corner between an incoming and an outgoing separatrix, let 𝐷𝑣(𝑥; 𝛼) 
+be the distance to the outgoing separatrix of the exit point of the orbit entering at distance 𝑥 from the 
+incoming one. By [IKS, Lemma 5], uniformly in 𝛼 and with 𝜆= 𝜆(𝑣, 𝛼):
+𝐷𝑣(𝑥) = Θ(𝑥𝜆), 𝜕𝑥𝐷𝑣(𝑥) = Θ(𝑥𝜆−1), 𝜕𝛼𝐷𝑣(𝑥) = 𝑂(𝑥𝜆|ln 𝑥|)
+(4.1)
+(Θ: between two positive constants times). The same holds for the inverse maps, with 𝜆−1. The constants 
+depend on 𝛼′ and on the choice of the sections, not on 𝛼 near 𝛼′.
+Proof of (4.1) (included so that the text does not depend on the reference). Choose coordinates (𝑥, 𝑦), 
+smooth in 𝛼, in which the saddle is 0, the outgoing separatrix lies on 𝑦= 0, the incoming one on 𝑥= 0, 
+and the corner is {𝑥> 0, 𝑦> 0}. After division by a positive function the field is 𝑥̇ = 𝑥, 𝑦̇ = −𝑦(𝜆+
+𝑔(𝑥, 𝑦, 𝛼)), 𝑔(0, 0, 𝛼) = 0. Put 𝑋= 𝑥𝑒𝐵(𝑦,𝛼), 𝑌= 𝑦𝑒𝐴(𝑥,𝛼), where 𝐴, 𝐵 vanish at 0, 𝑥𝐴′(𝑥) = 𝑔(𝑥, 0, 𝛼) 
+and 𝑦𝐵′(𝑦) = −𝑔(0, 𝑦, 𝛼)/(𝜆(𝜆+ 𝑔(0, 𝑦, 𝛼))). Then 𝜆+ 𝑑 ln 𝑌/𝑑 ln 𝑋= (𝑥𝐴′ −𝑔−𝜆𝑦𝐵′ ⋅(𝜆+ 𝑔))/(1 −
+𝑦𝐵′ ⋅(𝜆+ 𝑔)) vanishes for 𝑥= 0 and for 𝑦= 0. So in the coordinates 𝑋, 𝑌, after another division by a 
+positive function, the field is 𝑋̇ = 𝑋, 𝑌̇ = −𝑌(𝜆+ 𝑋𝑌𝑘(𝑋, 𝑌, 𝛼)) with a smooth function 𝑘. By scaling 
+𝑋 and 𝑌 we may assume that 𝑘, 𝜕𝑌𝑘, 𝜕𝛼𝑘 are small on [0, 3]2 and that the sections are {𝑌= 1} and 
+{𝑋= 1}; another choice of the sections and of the coordinates on them changes 𝐷𝑣 by composition 
+with diffeomorphisms depending smoothly on 𝛼 and fixing 0, which does not affect (4.1). The orbit 
+through (𝑥, 1), 0 < 𝑥< 1, is 𝑋= 𝑥𝑒𝑡, 𝑌= 𝑒𝑢(𝑡)−𝜆𝑡, 0 ≤𝑡≤𝑡1 := ln(1/𝑥), with 𝑢(0) = 0, 𝑢̇ = −𝑋𝑌𝑘. 
+As long as |𝑢| ≤1 we have 𝑋𝑌≤𝑒1−𝜆𝑡, because 𝑋≤1; so |𝑢| ≤𝑒⋅max|𝑘|/𝜆< 1 for all 𝑡≤𝑡1, and 
+∫𝑡1
+0 (1 + 𝑡)𝑋𝑌𝑑𝑡≤𝐶. Hence 𝐷𝑣(𝑥) = 𝑥𝜆𝑒𝑢(𝑡1) = Θ(𝑥𝜆). The divergence of the field is 1 −𝜆+ 𝑂(𝑋𝑌); so 
+𝜕𝑥𝐷𝑣(𝑥) = (𝜆+ 𝑥𝑘(𝑥, 1, 𝛼)) ⋅exp(∫𝑡1
+0 div 𝑑𝑡) = Θ(𝑥𝜆−1). The derivative of 𝑢 with respect to a parameter 
+satisfies |(𝜕𝛼𝑢)•| ≤𝐶⋅𝑋𝑌⋅(|𝜕𝛼𝑢| + 𝑡+ 1), so it is bounded, and 𝜕𝛼 ln 𝐷𝑣(𝑥) = −𝑡1𝜕𝛼𝜆+ 𝜕𝛼𝑢(𝑡1) =
+𝑂(|ln 𝑥|). The inverse of 𝐷𝑣 is the map of the same corner for the reversed field, which has the exponent 
+𝜆−1; so the estimates hold for it as well.
+∎
+4.1 Definition of Σ
+Definition. Σ is the set of 𝛼∈𝒜 with the following properties, all singular points, connections and 
+limit sets being those of 𝑢𝛼 in 𝑈0.
+(S0) There are four different singular points 𝑠1, 𝑠2, 𝑚, 𝑚′ of index −1 and connections 𝐸: 𝑠2 →𝑠1, 𝐸1: 
+𝑠1 →𝑚, 𝐸2: 𝑚→𝑠2, 𝐸3: 𝑠1 →𝑚′, 𝐸4: 𝑚′ →𝑠2. Let 𝛾= 𝐸∪𝐸1 ∪𝐸2 and 𝛾′ = 𝐸∪𝐸3 ∪𝐸4 (with the 
+vertices).
+(S1) int 𝛾 contains exactly one singular point 𝑖 of index −1, and int 𝛾′ exactly one, 𝑖′; both have exactly 
+four sectors, all hyperbolic (so each has two outgoing and two incoming separatrices).
+(S2) One of the two outgoing separatrices of 𝑖 has the 𝜔-limit set 𝛾. The 𝜔-limit set of the other one is 
+an antisaddle or a closed orbit that does not surround 𝑖.
+19
+
+(S3) One of the two incoming separatrices of 𝑖′ has the 𝛼-limit set 𝛾′. The 𝛼-limit set of the other one 
+is an antisaddle or a closed orbit that does not surround 𝑖′.
+For 𝛼∈Σ with hyperbolic 𝑠1, 𝑠2, 𝑚, 𝑚′ let 𝜆(𝛾), 𝜆(𝛾′) be the products of the exponents of the vertices, 
+and 𝜑(𝛼) := ln 𝜆(𝛾)/|ln 𝜆(𝛾′)|.
+Proposition 4. Let 𝛼∈Σ be sufficiently close to 𝛼′. Then 𝑠1 = 𝑆1, 𝑠2 = 𝑆2, 𝑚= 𝑀, 𝑚′ = 𝑀′, 𝑖= 𝐼, 
+𝑖′ = 𝐼′. In particular 𝜆(𝛾) > 1 > 𝜆(𝛾′) and 𝜑(𝛼) = (𝑎𝑆1
++ 𝑎𝑆2
++ 𝑎𝑀)/|𝑎𝑆1
++ 𝑎𝑆2
++ 𝑎𝑀′|, evaluated at 𝛼.
+Proof. For 𝛼 near 𝛼′ the ten simple singular points of 𝑢𝛼′ persist, and by Lemma 3 there are no others 
+in 𝑈0. So the points of index −1 are the six hyperbolic saddles, and there are four antisaddles, one near 
+each Ω𝑓, denoted again by Ω𝑓. By Lemma 7 all connections between saddles are in a thin neighbourhood 
+𝒲 of Sk(𝛼′) and follow directed walks in 𝒢. Let Γ be a polycycle of 𝑢𝛼 (a Jordan curve formed by 
+such connections), 𝑛𝑎≥0 the number of its passages along the arrow 𝑎, and 𝑜𝑓= ±1 the orientation 
+of Γ𝑓. If 𝑎 belongs to the triangle 𝑓 only, Ω𝑓 can be joined to infinity crossing 𝒲 only at 𝑎, so the 
+winding number of Γ around Ω𝑓 is 𝑜𝑓𝜒𝑓 with 𝜒𝑓:= 𝑛𝑎≥0. Two triangles with a common arrow have 
+opposite orientations, so 𝑜𝑓1
+= 𝑜𝑓23
+= −𝑜𝑓12
+= −𝑜𝑓2
+, and for the common arrow 𝑎 of 𝑓 and 𝑓′ we have 
+𝑛𝑎= 𝜒𝑓+ 𝜒𝑓′. As Γ is a Jordan curve, all nonzero winding numbers are equal to 1 or all to −1. So 
+𝜒𝑓∈{0, 1}, and {𝑓: 𝜒𝑓= 1} is contained in {𝑓1, 𝑓23} or in {𝑓12, 𝑓2}.
+By (S1) and the index formula of 3.3 int 𝛾 contains at least two antisaddles; these are points Ω𝑓 with 
+𝜒𝑓= 1. So {𝑓: 𝜒𝑓= 1} is {𝑓1, 𝑓23} or {𝑓12, 𝑓2} for Γ = 𝛾; the same for 𝛾′.
+Suppose that it is {𝑓1, 𝑓23} for Γ. Then Γ passes once along each of the arrows of 𝑓1 and 𝑓23, and not 
+along the other three. So it follows the closed walk
+𝐼→𝑆1 →𝑀→𝐼→𝑆2 →𝐼′ →𝐼.
+(4.2)
+None of 𝑆1, 𝑀, 𝑆2, 𝐼′ is inside Γ: near such a vertex 𝑣, Γ passes exactly once, either through 𝑣 or in the 
+corner of 𝑓∈{𝑓1, 𝑓23} at 𝑣; in the second case an arc from 𝑣 through this corner to Ω𝑓 crosses Γ once, 
+so the winding number around 𝑣 is 0. 𝑀′ is not inside either, since Γ does not pass near 𝑀′, which 
+is on the boundary of the unbounded component. So the only saddle that can be inside Γ is 𝐼. In the 
+same way, if the set is {𝑓12, 𝑓2}, Γ follows
+𝐼′ →𝐼→𝑆1 →𝐼′ →𝑀′ →𝑆2 →𝐼′,
+(4.3)
+and only 𝐼′ can be inside Γ.
+𝛾 and 𝛾′ cannot both follow (4.2): then 𝑖= 𝑖′ = 𝐼 is not on them, 𝑠1 is one of 𝑆1, 𝑀, 𝑆2, 𝐼′, and both 
+curves leave 𝑠1 near the same arrow, i.e. along the same separatrix, whereas 𝐸1 ≠𝐸3. Similarly for 
+(4.3). So one of them follows (4.2), the other (4.3); 𝑠1, 𝑠2 are on both, hence different from 𝐼 and 𝐼′, 
+and so {𝑠1, 𝑠2} = {𝑆1, 𝑆2}. The connection 𝐸: 𝑠2 →𝑠1 follows both walks; from 𝑆1 to 𝑆2 the walks 
+are different (via 𝑀, 𝐼 and via 𝐼′, 𝑀′), from 𝑆2 to 𝑆1 they coincide: 𝑆2 →𝐼′ →𝐼→𝑆1. So 𝑠2 = 𝑆2, 
+𝑠1 = 𝑆1. The rest of the curve following (4.2) is near 𝑆1 →𝑀→𝐼→𝑆2 and has one vertex, different 
+from 𝐼: it is 𝑀. The rest of the other one is near 𝑆1 →𝐼′ →𝑀′ →𝑆2, with vertex 𝑀′.
+Finally, by (3.4), the polycycle with vertices 𝑆2, 𝑆1, 𝑀′ has 𝜆< 1, so its first return map from inside 
+is ≥𝐶𝑡𝜆> 𝑡 for small 𝑡, and no orbit inside has it as 𝜔-limit set. So by (S2) 𝛾 is the one with vertices 
+𝑆2, 𝑆1, 𝑀.
+∎
+4.2 Points of Σ near 𝛼′
+Proposition 5. There is 𝛿0 > 0, depending only on 𝑙, such that the following holds for every 𝛼′ as at 
+the beginning of this section: if |𝜆(𝑣) −𝑙𝑖/𝑙𝑗| < 𝛿0 for the six exponents at 𝛼′ and their limit values in 
+(3.2) (with 𝑙 in place of 𝑙𝑝, 𝑙𝑞), then 𝛼′ is a limit of points of Σ.
+Proof. (1) Choice of the parameters. 𝐸 has to pass near 𝐼′ in the corner 𝑓23 and near 𝐼 in the corner 
+𝑓12; 𝐸2 near 𝐼 in the outer corner; 𝐸3 near 𝐼′ in the outer corner. For large 𝜂 put
+𝑥1 = 𝑒−𝜂/𝑙1, 𝑥2 = 𝑒−𝜂/𝑙2, 𝑦1 = 𝑒−𝜂/(2𝑙2), 𝑧1 = 𝑒−𝜂/(2𝑙1).
+We look for 𝛼 near 𝛼′ (on a 9-dimensional slice through 𝛼′ on which the gaps are coordinates) such 
+that, on the sections across the arrows,
+– 𝑆2 →𝐼′: the separatrix of 𝑆2 is at distance 𝑥1 from that of 𝐼′, on the side of 𝑓23;
+20
+
+– 𝐼′ →𝐼: the point at distance 𝐷𝐼′(𝑥1) from the separatrix of 𝐼′ on the side of 𝑓23 is at distance 𝑥2 
+from the separatrix of 𝐼 on the side of 𝑓12;
+– 𝐼→𝑆1: the point at distance 𝐷𝐼(𝑥2) from the separatrix of 𝐼 on the side of 𝑓12 is on the separatrix 
+of 𝑆1;
+– 𝑆1 →𝑀: the gap is 0;
+– 𝑀→𝐼: the separatrix of 𝑀 is at distance 𝑦1 from that of 𝐼 on the outer side;
+– 𝐼→𝑆2: the point at distance 𝐷𝐼(𝑦1) from the separatrix of 𝐼 on the outer side is on the separatrix 
+of 𝑆2;
+– 𝑆1 →𝐼′: the separatrix of 𝑆1 is at distance 𝑧1 from that of 𝐼′ on the outer side;
+– 𝐼′ →𝑀′: the point at distance 𝐷𝐼′(𝑧1) from the separatrix of 𝐼′ on the outer side is on the separatrix 
+of 𝑀′;
+– 𝑀′ →𝑆2: the gap is 0.
+(𝐷𝐼, 𝐷𝐼′ denote the Dulac maps of the respective corners.) These conditions prescribe the nine gaps as 
+continuous functions of 𝛼, which tend to 0 uniformly for 𝜂→∞. Let 𝑏 be the vector of the nine gaps, as 
+a function on the slice, and 𝐹𝜂(𝛼) the vector of the prescribed values. For every small closed ball around 
+𝛼′ and all large 𝜂 the map 𝑏−1 ∘𝐹𝜂 is a continuous map of this ball into itself; by Brouwer’s fixed point 
+theorem there is a solution 𝛼𝜂, and 𝛼𝜂→𝛼′. For 𝛼𝜂 we have (S0) with 𝑠1 = 𝑆1, 𝑠2 = 𝑆2, 𝑚= 𝑀, 𝑚′ =
+𝑀′; 𝛾 follows (4.2), 𝛾′ follows (4.3). 𝐼 is inside 𝛾: 𝐸 and 𝐸2 pass 𝐼 in the corners 𝑓12 and outer, so 𝐼 
+can be joined to Ω𝑓23
+∈int 𝛾 through the corner 𝑓23 without crossing 𝛾. In the same way 𝐼′ is inside 
+𝛾′, since it can be joined to Ω𝑓12
+ through the corner 𝑓12. As seen in the proof of Proposition 4, no 
+other saddle can be inside 𝛾 or 𝛾′; and 𝐼, 𝐼′ are hyperbolic saddles, so each has exactly four sectors, all 
+hyperbolic. So (S1) holds.
+(2) Levels. Associate to the arrows the numbers of the lines on which they lie for the limit triangles:
+– 1: 𝑆1 →𝑀, 𝑆1 →𝐼′, 𝑆2 →𝐼′; 2: 𝑀→𝐼, 𝐼′ →𝐼, 𝐼′ →𝑀′; 3: 𝐼→𝑆1, 𝐼→𝑆2, 𝑀′ →𝑆2.
+Figure 3 (schematic, drawn by code/make_figures2.py). The passages of 𝐸, 𝐸2, 𝐸3 and of the outgoing separatrices 
+𝑤, 𝑤2 of 𝐼 near 𝐼 and 𝐼′. Grey: separatrices of 𝐼 and 𝐼′. 𝑤 (1), 𝑤 (2), 𝑤 (3) are the first three arcs of the same 
+separatrix 𝑤 (dashed blue), which winds onto 𝛾. In the terms of the steps (2) and (3) below, 𝑥1, 𝑥2 have the level 𝜂 
+and 𝑦1, 𝑧1 the level 𝜂/2; the other separatrix 𝑤2 (dashed grey) comes back into the region ℛ around the antisaddle 
+of 𝑓23 (square) and stays there. The orbits leaving the picture at the top left come back at the left side after passing 
+𝑆1 and 𝑀; those leaving it at the bottom left come back at the bottom right after passing 𝑆2.
+21
+
+For 𝛼 near 𝛼′, at each vertex a corner with incoming arrow on line 𝑖 and outgoing arrow on line 𝑗 has 
+𝜆= (𝑙𝑖/𝑙𝑗)(1 + 𝜃), |𝜃| ≤𝛿0 ⋅max𝑖,𝑗𝑙𝑖/𝑙𝑗. For a point at distance 𝑡 from a reference orbit on a section 
+across an arrow on line 𝑖 call 𝑙𝑖 ln(1/t) its level. By (4.1), with 𝑂(1) depending on 𝛼′ but not on 𝜂:
+(a) if the reference orbit is a separatrix ending in 𝑣 and continued by the separatrix starting in 𝑣, a 
+passage near 𝑣 changes the level 𝜂in to (1 + 𝜃)𝜂in + 𝑂(1);
+(b) if the reference orbit passes 𝑣 at distance 𝑥0 from the incoming separatrix, of level 𝜂0, and the orbit 
+considered passes in the same corner on the side away from 𝑣, the distance 𝑡 becomes 𝑇= 𝐷𝑣(𝑥0 + 𝑡) −
+𝐷𝑣(𝑥0); 𝑇= Θ(𝑥𝜆−1
+0
+𝑡) for 𝑡≤𝑥0, 𝑇= Θ(𝑡𝜆) for 𝑡≥𝑥0; so
+𝜂out = (𝑙𝑗/𝑙𝑖)(𝜂in −𝜂0) + (1 + 𝜃)𝜂0 + 𝑂(1) if 𝜂in ≥𝜂0, 𝜂out = (1 + 𝜃)𝜂in + 𝑂(1) if 𝜂in ≤𝜂0;
+(c) if it passes in the same corner between the reference orbit and 𝑣, i.e. 0 < 𝑡< 𝑥0, then 𝑇= 𝐷𝑣(𝑥0) −
+𝐷𝑣(𝑥0 −𝑡), 𝑇= Θ(𝑥𝜆−1
+0
+𝑡) for 𝑡≤𝑥0/2 and Θ(𝑥𝜆
+0) for 𝑡≥𝑥0/2; so 𝜂out = (𝑙𝑗/𝑙𝑖)(𝜂in −𝜂0) + (1 + 𝜃)𝜂0 +
+𝑂(1), and 𝜂in ≥𝜂0.
+(3) The return map inside 𝛾. Let 𝑡> 0 be the distance from 𝐸 on the section 𝑆2 →𝐼′, measured into 
+int 𝛾, i.e. away from 𝐼′; let 𝜂𝑎 be its level (line 1). Passing 𝐼′ (reference 𝐸, case (b) with 𝜂0 = 𝜂), then 
+𝐼 (case (c), 𝜂0 = 𝜂; the orbit stays near 𝐸 iff it passes between 𝐸 and 𝐼, i.e. its level 𝜂𝑏 on 𝐼′ →𝐼 is 
+> 𝜂), then 𝑆1 and 𝑀 (case (a)), 𝐼 in the outer corner between 𝐸2 and 𝐼 (case (c), 𝜂0 = 𝜂/2, possible 
+iff the level 𝜂𝑑 is > 𝜂/2), 𝑆2 (case (a)), we get back to the section with the level 𝜂𝑔. Write 𝓔 for terms 
+of absolute value ≤𝐶𝑙𝛿0(𝜂𝑎+ 𝜂) + 𝐶𝛼′, where 𝐶𝑙 depends only on 𝑙 and 𝐶𝛼′ depends on 𝛼′, but not on 
+𝜂: in (a)–(c) and in their compositions the terms containing some 𝜃 are multiplied only by ratios 𝑙𝑖/𝑙𝑗, 
+and 𝐶𝛼′ collects the 𝑂(1). (𝐶𝑙, 𝐶𝛼′ may change from line to line.) If the orbit passes between 𝐸 and 𝐼, 
+then 𝜂𝑎≥𝜂−𝓔 (because 𝜂< 𝜂𝑏= (1 + 𝜃)𝜂𝑎+ 𝑂(1) if 𝜂𝑎≤𝜂), and
+𝜂𝑏≥𝜂+ (𝑙2/𝑙1)(𝜂𝑎−𝜂) −𝓔, 𝜂𝑐≥𝜂+ (𝑙3/𝑙1)(𝜂𝑎−𝜂) −𝓔 (after 𝐼), 𝜂𝑑≥𝜂+ (𝑙3/𝑙1)(𝜂𝑎−𝜂) −𝓔 
+(after 𝑆1, 𝑀),
+so 𝜂𝑑> 𝜂/2, and after 𝐼 and 𝑆2
+𝜂𝑔≥𝜂/2 + (𝑙3/𝑙2)[𝜂/2 + (𝑙3/𝑙1)(𝜂𝑎−𝜂)] −𝓔,
+𝜂𝑔−𝜂𝑎≥1
+2(𝑙3/𝑙2 −1)𝜂+ (𝑙2
+3/(𝑙1𝑙2) −1)(𝜂𝑎−𝜂) −𝓔.
+(4.4)
+Both coefficients are positive because 𝑙∈Λ. Now choose 𝛿0 so small that 𝐶𝑙𝛿0 is small in comparison 
+with these two coefficients (and with those in (4) below); this choice depends only on 𝑙. Then, for the 
+given 𝛼′, let 𝜂 be large in terms of 𝐶𝛼′. It follows that 𝜂𝑔−𝜂𝑎≥𝑐0𝜂> 0, 𝑐0 = 𝑐0(𝑙), for all 𝑡 in the 
+domain (0, 𝑡max) of the return map, 𝑡max being given by the incoming separatrix of 𝐼. So the return map 
+is defined on (0, 𝑡max) and satisfies 𝑅(𝑡) < 𝑡; all orbits entering this region tend to 𝛾.
+Separatrices of 𝐼. The outgoing separatrix 𝑤 of 𝐼 along 𝐼→𝑆1 has on this section the distance 𝐷𝐼(𝑥2) 
+from 𝐸, i.e. level 𝜂+ 𝓔 (now with 𝜂𝑎 replaced by 𝜂 in the bound for 𝓔), on the side of int 𝛾; after 𝑆1 
+and 𝑀 it has level 𝜂+ 𝓔> 𝜂/2, so it passes 𝐼 in the outer corner between 𝐸2 and 𝐼, and after 𝐼 and 𝑆2 
+its level is ≥𝜂+ 1
+2(𝑙3/𝑙2 −1)𝜂−𝓔 on 𝑆2 →𝐼′. Then 𝜂𝑏> 𝜂, so it is in the domain of 𝑅, and 𝜔(𝑤) = 𝛾. 
+The other outgoing separatrix 𝑤2, along 𝐼→𝑆2, has distance 𝐷𝐼(𝑦1) from 𝐸2, level 𝜂/2 + 𝓔; after 𝑆2 
+it has level 𝜂/2 + 𝓔< 𝜂, after 𝐼′ level 𝜂/2 + 𝓔< 𝜂 (case (b), second line). So on the section 𝐼′ →𝐼 it 
+arrives at a distance from 𝐸 larger than 𝑥2, i.e. on the side of 𝑓23 of the incoming separatrix of 𝐼. The 
+arc of 𝑤2 from 𝐼 to this point, the segment of the section up to the incoming separatrix of 𝐼, and the 
+arc of the latter to 𝐼 form a closed curve bounding a disc ℛ close to Φ𝑓23
+, containing Ω𝑓23
+ and no other 
+singular point. The orbits cross the segment into ℛ; so ℛ is positively invariant and 𝑤2 stays in ℛ after 
+this point. Inside ℛ there is near 𝐼 only a part of the corner 𝑓23, a hyperbolic sector, so no orbit in the 
+interior of ℛ tends to 𝐼 for 𝑡→+∞; hence 𝐼∉𝜔(𝑤2) (if 𝐼∈𝜔(𝑤2) ≠{𝐼}, then 𝜔(𝑤2) would contain 
+an orbit tending to 𝐼 and an orbit starting in 𝐼, both in ℛ; the latter would be 𝑤2 or 𝑤, but 𝑤2 is not 
+recurrent and 𝑤⊄ℛ). By the Poincaré–Bendixson theorem 𝜔(𝑤2) is Ω𝑓23
+ or a closed orbit in ℛ, which 
+does not surround 𝐼. So (S2) holds.
+Example. For 𝑙= (3, 1, 4) the levels of 𝑤 are, up to 𝓔: 𝜂 on 𝐼→𝑆1, 𝑆1 →𝑀, 𝑀→𝐼 (this is > 𝜂/2), 
+then 5𝜂/2 on 𝐼→𝑆2, 𝑆2 →𝐼′, then 3𝜂/2 on 𝐼′ →𝐼 (this is > 𝜂), and 3𝜂 at the second passage of 
+𝐼→𝑆1; 𝑤2 has the level 𝜂/2 on 𝐼→𝑆2, 𝑆2 →𝐼′ and 𝐼′ →𝐼 (this is < 𝜂).
+22
+
+(4) (S3) by time reversal. The bijection 𝐼↔𝐼′, 𝑆1 ↔𝑆2, 𝑀↔𝑀′ maps 𝒢 to 𝒢 with all arrows reversed. 
+It exchanges the lines 1 and 3, the walks (4.2) and (4.3), and the corners 𝑓1 ↔𝑓2, 𝑓12 ↔𝑓23, outer↔
+outer. After time reversal the exponents are 𝜆−1, i.e. again (𝑙𝑖/𝑙𝑗)(1 + 𝜃) with the new incoming line 𝑖 
+and outgoing line 𝑗. In reversed time 𝐸 passes first 𝐼 at the level 𝜂+ 𝓔 (distance 𝐷𝐼(𝑥2) on 𝐼→𝑆1, line 
+3), then 𝐼′ at the level 𝜂+ 𝓔 (distance 𝐷𝐼′(𝑥1) on 𝐼′ →𝐼, line 2), and 𝐸3 passes 𝐼′ at the level 𝜂/2 + 𝓔 
+(distance 𝐷𝐼′(𝑧1) on 𝐼′ →𝑀′, line 2). In (b) and (c) 𝜂out is, up to 𝑂(1), a Lipschitz function of (𝜂in, 𝜂0) 
+with a constant depending only on 𝑙; so replacing the reference levels 𝜂, 𝜂/2 by 𝜂+ 𝓔, 𝜂/2 + 𝓔 changes 
+the results only by terms 𝓔 (with a larger 𝐶𝑙). So all estimates of (3) hold with 𝑙1 and 𝑙3 exchanged: 
+an orbit at the level 𝜂𝑎 from 𝐸 on 𝐼→𝑆1, on the side of int 𝛾′, has in reversed time the levels 𝜂+
+(𝑙2/𝑙3)(𝜂𝑎−𝜂) after 𝐼, 𝜂+ (𝑙1/𝑙3)(𝜂𝑎−𝜂) after 𝐼′, 𝑆2 and 𝑀′, and 𝜂/2 + (𝑙1/𝑙2)[𝜂/2 + (𝑙1/𝑙3)(𝜂𝑎−𝜂)] 
+after the second passage near 𝐼′ and after 𝑆1, all up to 𝓔; the coefficients 1
+2(𝑙1/𝑙2 −1) and 𝑙2
+1/(𝑙2𝑙3) −
+1 are positive as 𝑙∈Λ. (Example 𝑙= (3, 1, 4), reversed time, up to 𝓔: the incoming separatrix 𝑤′ of 𝐼′ 
+along 𝑆2 →𝐼′ has the levels 𝜂 on 𝑆2 →𝐼′, 𝑀′ →𝑆2, 𝐼′ →𝑀′ (> 𝜂/2), 2𝜂 on 𝑆1 →𝐼′, 𝐼→𝑆1, 5𝜂/4 
+on 𝐼′ →𝐼 (> 𝜂), 7𝜂/4 at the second passage of 𝑆2 →𝐼′; the other one, 𝑤′
+2 along 𝑆1 →𝐼′, has the level 
+𝜂/2 on 𝑆1 →𝐼′, 𝐼→𝑆1, 𝐼′ →𝐼 (< 𝜂).)
+∎
+4.3 Sparkling connections near a point of Σ
+Let 𝐃 be the set of 𝛼∈𝒜 such that 𝑢𝛼 has in 𝑈0 four different points 𝑠1, 𝑠2, 𝑚, 𝑚′ of index −1 with 
+connections 𝑠1 →𝑚→𝑠2, 𝑠1 →𝑚′ →𝑠2. Let 𝐁⊂𝐃 (𝐁′ ⊂𝐃, 𝐂⊂𝐃) be the subset of those 𝛼 for 
+which such a quadruple can be chosen so that there is in addition, in 𝑈0, a connection from a further 
+point of index −1 to 𝑠1 (from 𝑠2 to a further point of index −1; from 𝑠2 to 𝑠1); “further” means different 
+from 𝑠1, 𝑠2, 𝑚, 𝑚′. (Near the points considered below the quadruple is unique up to the exchange of 𝑚 
+and 𝑚′.)
+Proposition 6. Let 𝛼0 ∈Σ be sufficiently close to 𝛼′. There are arbitrarily small neighbourhoods 𝒩0 
+of 𝛼0 with the following properties.
+(i) 𝐃∩𝒩0 is a smooth submanifold of codimension 4 with coordinates (𝛽, 𝜀) ∈𝑅7 × 𝑅, |𝛽| < 𝑟1, |𝜀| < 𝑟, 
+𝛼0 = (0, 0); and 𝐂∩𝒩0 = {𝜀= 0}.
+(ii) There are continuous functions 𝑟> 𝜀1(𝛽) > 𝜀2(𝛽) > … > 0 and 𝑟> 𝜀′
+1(𝛽) > 𝜀′
+2(𝛽) > … > 0, tending 
+to 0 uniformly in 𝛽, such that 𝐁∩𝒩0 = ∪𝑛{𝜀= 𝜀𝑛(𝛽)}, 𝐁′ ∩𝒩0 = ∪𝑛{𝜀= 𝜀′
+𝑛(𝛽)}.
+(iii) For 𝛼= (𝛽, 𝜀), 𝜀> 0, let 𝜈(𝛼) = #{𝑛: 𝜀𝑛(𝛽) > 𝜀}, 𝜈′(𝛼) = #{𝑛: 𝜀′
+𝑛(𝛽) > 𝜀}. Then 𝜈(𝛼) →∞ and 
+𝜈′(𝛼)/𝜈(𝛼) →𝜑(𝛼0) for 𝛼→𝛼0, 𝛼∈𝐃, 𝜀(𝛼) > 0.
+Proof. As in Proposition 4, 𝑢𝛼 has near 𝛼0 exactly six points of index −1, the hyperbolic saddles 
+𝑆1, 𝑆2, 𝑀, 𝑀′, 𝐼, 𝐼′. In this proof connection means a connection between two of them. By Proposition 
+4 we have the notation 𝑆1, 𝑆2, 𝑀, 𝑀′, 𝐼, 𝐼′, 𝛾 (attracting), 𝛾′ (repelling). Let 𝑤 (𝑤2) be the outgoing 
+separatrix of 𝐼 with 𝜔(𝑤) = 𝛾 (the other one), and 𝑤′ (𝑤′
+2) the incoming separatrix of 𝐼′ with 𝛼(𝑤′) =
+𝛾′ (the other one).
+(1) Which connections are possible for 𝛼 near 𝛼0.
+(F1) 𝛾 is attracting from inside; so there is a closed curve 𝒦⊂int 𝛾 near 𝛾, transversal to 𝑢𝛼0
+, crossed 
+outwards (towards 𝛾), with 𝐼 inside. It persists for 𝛼 near 𝛼0. Inside 𝒦 the only saddle is 𝐼, and orbits 
+cannot enter int 𝒦 from outside. So a connection ending in 𝐼 starts in 𝐼.
+(F2) At 𝛼0, 𝑤2 tends to an antisaddle Ω or to a closed orbit not surrounding 𝐼. In both cases, for 𝛼= 𝛼0 
+and for all 𝛼 near 𝛼0, 𝑤2 enters a positively invariant closed disc ℛ0(𝛼) ⊂int 𝒦 not containing 𝐼: in 
+the case of a closed orbit 𝜁 of 𝑢𝛼0
+, 𝑤2 spirals to 𝜁 from outside, and ℛ0(𝛼) is bounded by the arc of the 
+separatrix 𝑤2 of 𝑢𝛼 between two consecutive intersections with a fixed transversal segment and by the 
+piece of the segment between them; similarly if Ω is a focus or has purely imaginary eigenvalues; if Ω 
+is a node, ℛ0(𝛼) is a fixed small disc with transversal boundary. (ℛ0(𝛼) ⊂int 𝒦, because at 𝛼0 every 
+orbit crossing 𝒦 tends to 𝛾, while 𝜔(𝑤2) ≠𝛾; so 𝑤2 and Ω, resp. 𝜁, lie in int 𝒦, and hence ℛ0(𝛼) does 
+for 𝛼 near 𝛼0.) So for 𝛼 near 𝛼0 a connection from 𝐼 to another saddle can only be 𝑤.
+(F3) By time reversal: a connection starting in 𝐼′ ends in 𝐼′; a connection from another saddle to 𝐼′ 
+can only be 𝑤′.
+23
+
+(F4) The six free separatrices leave 𝑈0. So for connections there remain: outgoing separatrices of 𝑆1: 
+two; of 𝑆2, 𝑀, 𝑀′: one each; incoming ones of 𝑆2: two; of 𝑆1, 𝑀, 𝑀′: one each.
+Let 𝛼∈𝐃 be near 𝛼0. 𝑠1 has connections to two different points other than 𝑠1. By (F2)–(F4) 𝑠1 = 𝑆1. 
+𝑠2 has connections from two different points other than 𝑠2, so 𝑠2 = 𝑆2 by (F1),(F3),(F4). 𝑚 and 𝑚′ 
+receive a connection from 𝑆1, so they are not 𝐼; they have a connection to 𝑆2, so they are not 𝐼′. Hence 
+{𝑚, 𝑚′} = {𝑀, 𝑀′}.
+Consider small sections across 𝐸1, …, 𝐸4 and 𝐸 at 𝛼0, and let 𝑔1, …, 𝑔4, 𝜀 be the gaps between the 
+corresponding separatrices of the end points (outgoing separatrix of the initial point minus incoming 
+separatrix of the final point). We claim: for 𝛼∈𝐃 near 𝛼0, 𝑔1 = 𝑔2 = 𝑔3 = 𝑔4 = 0. Suppose 𝑔1 ≠0. If 
+the outgoing separatrix 𝑢 of 𝑆1 passes 𝑀 on the side of int 𝛾, then on the section the incoming separatrix 
+of 𝑀 lies on the outer side of 𝑢; followed backwards it passes 𝑆1 in the corner (to 𝑀, free (in)), so it 
+leaves 𝑈0 with the free incoming separatrix of 𝑆1, and 𝑀 has no incoming connection: impossible. If 
+𝑢 passes 𝑀 on the outer side, in the corner (from 𝑆1, free (out)), it leaves 𝑈0, and 𝑆1 has only one 
+outgoing connection left: impossible. The same argument applies to 𝐸3 (corners (free (in), to 𝐼′) at 𝑆1 
+and (from 𝐼′, free (out)) at 𝑀′). Suppose 𝑔2 ≠0. If the outgoing separatrix of 𝑀 passes 𝑆2 on the 
+outer side (corner (free (out), from 𝐼)), it leaves 𝑈0, and 𝑀 has no outgoing connection: impossible. If 
+it passes on the inner side, the incoming separatrix of 𝑆2 followed backwards passes 𝑀 in the corner 
+(to 𝐼, free (in)) and leaves 𝑈0, so 𝑆2 has only one incoming connection: impossible. Similarly for 𝐸4 
+(corners (from 𝑀′, free (out)) at 𝑆2, (to 𝑆2, free (in)) at 𝑀′). This proves the claim; conversely 𝑔1 =
+… = 𝑔4 = 0 implies 𝛼∈𝐃.
+The differentials of 𝑔1, 𝑔2, 𝑔3, 𝑔4, 𝜀 at 𝛼0 are independent if 𝛼0 is close to 𝛼′. The connections 𝐸, 𝐸2, 𝐸3 
+at 𝛼0 pass near 𝐼′, 𝐼. Up to nonvanishing factors, measuring the gap of 𝐸 on the section 𝐼′ →𝐼, that 
+of 𝐸2 on 𝐼→𝑆2 and that of 𝐸3 on 𝐼′ →𝑀′, we have, with signs ± and the distances 𝑥1, 𝑥′
+2, 𝑦1, 𝑧1 at 
+which they pass (all tending to 0 for 𝛼0 →𝛼′),
+𝑔1 = 𝑏𝑆1𝑀, 𝑔4 = 𝑏𝑀′𝑆2
+, 𝜀= 𝑏𝐼′𝐼± 𝐷𝐼′(|𝑏𝑆2𝐼′|; 𝛼) ± 𝐷−1
+𝐼(|𝑏𝐼𝑆1
+|; 𝛼), 𝑔2 = 𝑏𝐼𝑆2
+± 𝐷𝐼(|𝑏𝑀𝐼|; 𝛼), 𝑔3 =
+𝑏𝐼′𝑀′ ± 𝐷𝐼′(|𝑏𝑆1𝐼′|; 𝛼).
+By (4.1) the derivatives of the 𝐷-terms with respect to the five variables 𝑏𝑆1𝑀, 𝑏𝑀′𝑆2
+, 𝑏𝐼′𝐼, 𝑏𝐼𝑆2
+, 𝑏𝐼′𝑀′ 
+tend to 0 for 𝛼0 →𝛼′ (these variables do not occur in the arguments of the respective 𝐷, only as 
+parameters). So the matrix of derivatives of (𝑔1, 𝑔4, 𝜀, 𝑔2, 𝑔3) with respect to them tends to the unit 
+matrix.
+So 𝐃 is near 𝛼0 a submanifold of codimension 4, on which 𝜀 is a coordinate. Choose the section 𝜏 across 
+𝐸 with coordinate 𝑡, 𝑡= 0 on the outgoing separatrix of 𝑆2, 𝑡> 0 on the side of int 𝛾, and normalise 
+𝜀 to be the coordinate 𝑡 of the incoming separatrix of 𝑆1 (this may change the sign and size of 𝜀 by a 
+nonvanishing factor). So for 𝜀> 0 the incoming separatrix of 𝑆1 is on the int 𝛾 side of the outgoing one 
+of 𝑆2: orbits near 𝛾 can pass to 𝛾′ in positive time, and orbits near 𝛾′ to 𝛾 in negative time; this is the 
+reason why both sequences in (ii) belong to 𝜀> 0. Take 𝒩0 such that 𝐃∩𝒩0 is a box in coordinates 
+(𝛽, 𝜀). All neighbourhoods and constants in (2)–(5) are chosen after 𝛼0; in particular they are small 
+compared with the distances at which 𝐸, 𝐸2, 𝐸3 pass 𝐼 and 𝐼′.
+(2) Return maps on 𝐃. Let 𝛼∈𝐃∩𝒩0. An orbit through 𝑡> 𝜀 (𝑡 small) passes 𝑆1 on the side of 
+𝑀 and, since 𝐸1, 𝐸2 are connections, comes back to 𝜏 at the point 𝒫(𝑡−𝜀; 𝛼) > 0, where 𝒫 is the 
+composition of the Dulac maps of 𝑆1, 𝑀, 𝑆2 and of regular maps (including the passages at positive 
+distances from 𝐼′ and 𝐼). So
+𝒫(𝑠) = Θ(𝑠𝜆), 𝜕𝑠𝒫= Θ(𝑠𝜆−1), 𝜕𝛼𝒫= 𝑂(𝑠𝜆|ln 𝑠|), 𝜆= 𝜆(𝑆1)𝜆(𝑆2)𝜆(𝑀) > 1.
+(4.5)
+An orbit through 𝑡< 𝜀 passes 𝑆1 on the side of 𝑀′ and comes back at a point 𝑡< 0. If 𝜀< 0, then the 
+orbit of the outgoing separatrix of 𝑆2 (𝑡= 0 > 𝜀) has on 𝜏 only points 𝑡≥0 > 𝜀, as long as it stays near 
+𝛾, and it does stay there or near the attractor between 𝛾 and 𝒦; if 𝜀> 0, it (𝑡= 0 < 𝜀) comes back with 
+𝑡< 0, again and again, or leaves the neighbourhood of 𝛾′ inwards through the curve corresponding to 
+𝒦 by time reversal, which it cannot recross. In both cases it does not meet the incoming separatrix of 
+𝑆1 (𝑡= 𝜀). So 𝐂∩𝒩0 = {𝜀= 0}, and (i) is proved.
+24
+
+(3) 𝐁. By (1) a further point with a connection to 𝑆1 is 𝐼, and the connection is 𝑤. For 𝛼 near 𝛼0 the 
+separatrix 𝑤 crosses 𝒦 and then 𝜏. Choose 𝑡0 > 0 so small that 𝒫(𝑠) ≤𝑠/2, 𝜕𝑠𝒫(𝑠) ≤1/16, |𝜕𝛼𝒫| ≤
+1/16 for 0 < 𝑠≤𝑡0, and let 𝑥0(𝛼) ∈(0, 𝑡0) be one of the first intersections of 𝑤 with 𝜏. Define 𝑥𝑗+1 =
+𝒫(𝑥𝑗−𝜀; 𝛼) as long as 𝑥𝑗> 𝜀. We have |𝜕𝜀𝑥𝑗+1| ≤(1/16)(|𝜕𝜀𝑥𝑗| + 1) + 1/16; so, replacing 𝑥0 by a later 
+intersection 𝑥𝑘, 𝑘 fixed, and 𝒩0 by a smaller neighbourhood, we may assume |𝜕𝜀𝑥𝑗| ≤1/4 for all 𝑗≥0. 
+If 𝑥𝑗< 𝜀, then 𝑤 passes 𝑆1 on the other side and has afterwards only intersections 𝑡< 0 with 𝜏 near 𝐸. 
+So 𝛼∈𝐁 iff 𝑥𝑛(𝛼) = 𝜀 for some 𝑛 (𝑛≥1 if 𝒩0 is small); for 𝜀≤0 this does not happen, as 𝑥𝑛> 0.
+Fix 𝛽. On the set 𝐽𝑛 of 𝜀∈(0, 𝑟) with 𝑥𝑗> 𝜀 for all 𝑗< 𝑛 the function 𝑥𝑛−𝜀 is defined, and its 
+derivative is ≤−3/4. 𝐽1 = (0, 𝑟) for small 𝑟. If 𝑥𝑛−𝜀 has a zero 𝜀(𝑛) in 𝐽𝑛, it is unique and 𝐽𝑛+1 =
+(0, 𝜀(𝑛)); otherwise 𝐽𝑛+1 = 𝐽𝑛. Near 𝜀= 0 we have 𝑥𝑛−𝜀> 0. If 𝜀(𝑛) exists, then 𝑥𝑛+1 = 𝒫(𝑥𝑛−𝜀) →
+0 for 𝜀→𝜀(𝑛), so 𝑥𝑛+1 −𝜀 has a zero in 𝐽𝑛+1. As 𝑥𝑗+1 ≤𝑥𝑗/2, the zeros exist from some 𝑛 on, and they 
+tend to 0. By the implicit function theorem they are continuous in 𝛽. The zeros for 𝛽= 0, and those for 
+𝐁′ in (5) below, form discrete subsets of (0, 𝑟); replace 𝑟 by a smaller value which is not in these two 
+sets, and then decrease 𝑟1. Then the zeros with 𝜀< 𝑟 are graphs over the whole ball |𝛽| < 𝑟1 (the first 
+one, and with it all the following ones, exists for all these 𝛽). Numbering them gives (ii) for 𝐁, and in 
+the same way for 𝐁′.
+(4) Asymptotics. Let 𝛼= (𝛽, 𝜀), 𝜀> 0 and let 𝑛 be the number with 𝑥𝑗> 𝜀 for 𝑗≤𝑛, 𝑥𝑛+1 ≤𝜀. Then 
+𝑛−𝜈(𝛼) is bounded. For 𝑗≤𝑛−1 we have 𝑥𝑗−𝜀≥𝑥𝑗−𝑥𝑗+1 ≥𝑥𝑗/2, so ln(1/𝑥𝑗+1) = 𝜆 ln(1/𝑥𝑗) +
+𝑂(1), and if 𝑡0 is small, ln(1/𝑥𝑛) = 𝜆𝑛Θ(1). From 𝜀< 𝑥𝑛 we get ln(1/𝜀) ≥𝑐𝜆𝑛. If 𝑥𝑛≥2𝜀, then 𝜀≥
+𝑥𝑛+1 = 𝒫(𝑥𝑛−𝜀) ≥𝑐𝑥𝜆
+𝑛; so in any case ln(1/𝜀) ≤𝐶𝜆𝑛+1. Hence
+ln ln(1/𝜀) = 𝜈(𝛼) ⋅ln 𝜆(𝛼) + 𝑂(1), 𝜆(𝛼) = 𝜆(𝛾)(𝛼) →𝜆(𝛾)(𝛼0).
+(4.6)
+(5) 𝐁′. Reverse time. 𝛾′ is attracting from inside for the reversed flow (𝜆(𝛾′)−1 > 1), the coordinate 
+𝑦= 𝜀−𝑡 on 𝜏 is positive on the side of int 𝛾′, the incoming separatrix of 𝑆1 is at 𝑦= 0, and the outgoing 
+one of 𝑆2 at 𝑦= 𝜀. So the situation is the same, with the same sign of 𝜀, 𝐼′ instead of 𝐼 and 𝑤′ instead 
+of 𝑤; the result is (ii) for 𝐁′ and
+ln ln(1/𝜀) = 𝜈′(𝛼) ⋅|ln 𝜆(𝛾′)(𝛼)| + 𝑂(1).
+(4.7)
+(4.6),(4.7) give (iii).
+∎
+5. Proof of part (iii) of the Theorem
+Let 𝑉, 𝑉̃ ∈𝔉 be moderately equivalent, in the form (1.2); objects belonging to 𝑉̃ carry a tilde. By (E3) 
+there are closed discs 𝔻= {𝑁≤𝑁∗} ⊂𝑈∩𝑈0 (𝑁∗> 0 small) and 𝔻̃ ⊂𝑈̃0 around 𝑂, 𝑂̃ such that for 
+small 𝛼: 𝐻𝛼(𝔻) ⊂𝑈̃0, 𝐻−1
+𝛼(𝔻̃) ⊂𝑈0 (defined there), 𝐾𝛼⊂int 𝔻, 𝐾̃ℎ(𝛼) ⊂int 𝔻̃. 𝐻𝛼(𝑈) is open, and an 
+orbit of 𝑢𝛼 which stays in 𝔻 for all times is mapped to an orbit staying in the compact set 𝐻𝛼(𝔻) ⊂
+𝐻𝛼(𝑈), hence to a complete orbit of 𝑢̃ℎ(𝛼) in 𝑈̃0; the same holds for half-orbits, and for 𝐻−1
+𝛼. By Lemma 
+2 all singular points, connections, polycycles, closed orbits of 𝑢𝛼 in 𝑈0, and the bounded domains 
+surrounded by them, are in 𝐾𝛼; so 𝐻𝛼 maps them to objects of the same kind of 𝑢̃ℎ(𝛼) in 𝑈̃0, and 
+conversely 𝐻−1
+𝛼 maps those of 𝑢̃ℎ(𝛼) to those of 𝑢𝛼. 𝐻𝛼 also preserves the number and type of sectors 
+of singular points, their index (see 1.5), the 𝜔- and 𝛼-limit sets of half-orbits in 𝔻, and the interiors of 
+Jordan curves in 𝔻. The sets 𝐓, 𝐓′, Σ, 𝐃, 𝐁, 𝐁′, 𝐂 are defined in these terms (the half-orbits in (S2), 
+(S3) lie in the interiors of 𝛾, 𝛾′). Therefore, near 𝛼= 0,
+ℎ(𝐓) = 𝐓̃, ℎ(𝐓′) = 𝐓̃′, ℎ(Σ) = Σ̃, ℎ(𝐃) = 𝐃̃, ℎ(𝐁) = 𝐁̃, ℎ(𝐁′) = 𝐁̃′, ℎ(𝐂) = 𝐂̃.
+(5.1)
+Lemma 12. Let 𝑑 be small, let 𝛼′ ∈𝐓′ be sufficiently close to 𝛼𝑇(𝑑) and 𝛼0 ∈Σ sufficiently close to 
+𝛼′, so that Propositions 2, 4 and 6 apply to 𝛼′, 𝛼0 for the family 𝑉 and, by the continuity of ℎ, to 
+ℎ(𝛼′), ℎ(𝛼0) for 𝑉̃ . Then 𝜑̃(ℎ(𝛼0)) = 𝜑(𝛼0).
+Proof. Let 𝛼̃0 = ℎ(𝛼0). (If 𝛼′ or ℎ(𝛼′) is of type 𝑋∗, we use the mirror images of the propositions.) 
+Choose a box 𝒩̃ for 𝛼̃0 as in Proposition 6, and a box 𝒩 for 𝛼0 with ℎ(𝐃∩𝒩) ⊂𝐃̃ ∩𝒩̃. Let 𝒩+ =
+𝐃∩𝒩∩{𝜀> 0}, similarly 𝒩̃ +. 𝒩+ is connected and does not meet 𝐂; so 𝜀̃ ∘ℎ has constant sign on it, 
+and since 𝐁∩𝒩+ ≠∅ and 𝐁̃ ∩𝒩̃ ⊂{𝜀̃ > 0}, ℎ(𝒩+) ⊂𝒩̃ +. Fix 𝛼∗∈𝒩+. Every 𝛼∈𝒩+ can be joined 
+to 𝛼∗ in 𝒩+ by a path that meets 𝐁 at most |𝜈(𝛼) −𝜈(𝛼∗)| + 2 times (the hypersurfaces 𝜀= 𝜀𝑛(𝛽) are 
+25
+
+disjoint graphs). Its image in 𝒩̃ + meets 𝐁̃ equally often, and 𝜈̃ changes by at most 1 (counting a point 
+of 𝐁̃ itself) at each meeting; so 𝜈̃(ℎ(𝛼)) ≤𝜈(𝛼) + 𝐶. Applying this to ℎ−1 and a box 𝒩̃1 ⊂𝒩̃ for 𝛼̃0 
+with ℎ−1(𝐃̃ ∩𝒩̃1) ⊂𝐃∩𝒩 we get 𝜈(𝛼) ≤𝜈̃(ℎ(𝛼)) + 𝐶 for 𝛼∈𝒩+ close to 𝛼0 (replacing a box by a 
+smaller one changes the counting function near 𝛼̃0 by a bounded amount). So 𝜈̃ ∘ℎ−𝜈 is bounded near 
+𝛼0, likewise 𝜈̃′ ∘ℎ−𝜈′, and since 𝜈, 𝜈′ →∞, Proposition 6 (iii) gives 𝜑(𝛼0) = lim 𝜈′/𝜈= lim 𝜈̃′ ∘ℎ/𝜈̃ ∘
+ℎ= 𝜑̃(𝛼̃0).
+∎
+End of the proof. For small 𝑑 let 𝛼𝑇(𝑑) ∈𝐓 be the point of Proposition 1. By (5.1) and Proposition 
+1, ℎ(𝛼𝑇(𝑑)) = 𝛼̃𝑇(𝑑̃) with 𝑑̃ = 𝑑̃(𝑑) →0 for 𝑑→0. By Proposition 3 there are 𝛼𝑗∈𝐓′ of type 𝑋 with 
+𝛼𝑗→𝛼𝑇(𝑑), 𝑗→∞. Then ℎ(𝛼𝑗) ∈𝐓̃′, ℎ(𝛼𝑗) →𝛼̃𝑇(𝑑̃), and after passing to a subsequence all ℎ(𝛼𝑗) are 
+of type 𝑋, or all of type 𝑋∗. By Proposition 5 (its hypothesis holds for small 𝑑 and 𝑗≥𝑗(𝑑), because 
+𝛿0 depends only on 𝑙) there are 𝛼𝑗𝑘∈Σ, 𝛼𝑗𝑘→𝛼𝑗 for 𝑘→∞; then ℎ(𝛼𝑗𝑘) ∈Σ̃ converges to ℎ(𝛼𝑗), and 
+by Lemma 12, 𝜑(𝛼𝑗𝑘) = 𝜑̃(ℎ(𝛼𝑗𝑘)) for 𝑘≥𝑘(𝑗). (The order of the choices is: 𝑑, and neighbourhoods of 
+𝛼𝑇(𝑑) and 𝛼̃𝑇(𝑑̃) in which Propositions 2–5 apply; then 𝑗≥𝑗(𝑑), so that 𝛼𝑗 and ℎ(𝛼𝑗) lie in them; then 
+𝑘≥𝑘(𝑗), so that Propositions 4 and 6 apply at 𝛼𝑗𝑘 and ℎ(𝛼𝑗𝑘).) By Proposition 4 and continuity of the 
+exponents, for 𝑘→∞ the left side tends to (𝑎𝑆1
++ 𝑎𝑆2
++ 𝑎𝑀)/|𝑎𝑆1
++ 𝑎𝑆2
++ 𝑎𝑀′| at 𝛼𝑗, and the right 
+side to the same expression for 𝑢̃ at ℎ(𝛼𝑗). Now let 𝑗→∞ and then 𝑑→0. By (3.2) the left side tends 
+to 𝐴1/𝐴2, and the right side to 𝐴̃1/𝐴̃2 in the case of type 𝑋 and to 𝐴̃2/𝐴̃1 in the case of type 𝑋∗ (for 
+a sequence 𝑑→0 one of the cases occurs infinitely often). So 𝐴1/𝐴2 ∈{𝐴̃1/𝐴̃2, 𝐴̃2/𝐴̃1}, i.e. 𝑚(𝑉) =
+𝑚(𝑉̃ ).
+∎
+6. Conditions, checks, relation to the literature
+6.1 All openness and genericity conditions, and how each is verified
+Assumptions on the family (they define 𝔉; there are no others):
+condition
+type
+verification
+𝑐1 < 𝑐2 < 𝑐3 (three different invariant 
+parabolas of the principal part), 𝑙𝑖> 0
+open condition on the 
+principal part of 𝑣0
+read off from 𝑣0; for the example 
+below 𝑐= (0, 1, 3), 𝑙= (3, 1, 4)
+𝑙∈Λ: 𝑙2
+3 > 𝑙1𝑙2, 𝑙2
+1 > 𝑙2𝑙3
+two strict inequalities (they 
+imply 𝑙2 < 𝑙1, 𝑙2 < 𝑙3)
+for 𝑙= (3, 1, 4): 16 > 3, 9 > 4 
+(integers)
+(B): transversality of the family to the 
+class (A)
+a 15 × 15 determinant ≠0
+for the example: determinant ±2774, 
+computed exactly; the sign depends 
+on the order of rows and columns 
+(code/check_algebra.py)
+Transversality and nondegeneracy statements used in the proof, roughly in the order of the text. They are 
+proved for every family in 𝔉; none of them is an additional hypothesis and none is verified numerically:
+statement
+where proved
+the group directions 𝜕𝑥, 𝑥𝜕𝑦, 𝜕𝑦 act with rank 3 
+modulo degree ≥3 (so the codimension is 12)
+1.2: equivalent to 𝑝2
+1 ≠4𝐿𝑝2, true because 𝐺(𝑐1) > 0 >
+𝐺(𝑐2) and 𝐺(𝑐3) > 0
+the three monomials omitted in 𝑁1, …, 𝑁12 (degrees 
+1,2,2) can be chosen complementary, for 𝑣0 and also for 
+𝑣∗
+Lemma 1; 2.1 (triangular form with respect to the 
+degree)
+𝐺 has two different real roots 𝑔1, 𝑔2, and 𝐻(𝑔𝑖) ≠0 (so 
+the multiplicity of 𝑣0 at 𝑂 is 10)
+1.1: 𝐺(𝑐1) > 0 > 𝐺(𝑐2) and 𝐺(𝑐3) > 0; 𝐻(𝑔𝑖) =
+𝐹(𝑔𝑖) ≠0, because 𝑔𝑖 is none of the 𝑐𝑗 (Lemma 3)
+zeros of the angular equation are simple, radial and 
+angular rates have opposite signs; the direction 𝑥= 0 
+is not characteristic
+Lemma 2: 𝐹′(𝑐𝑖) = −2𝐿𝐺(𝑐𝑖)/𝑙𝑖; −2𝑦𝑃∗= −2𝐿𝑦3 on 
+𝑥= 0
+𝜕2
+𝑦𝑃≥𝐿 on 𝑈0 (so the two points 𝑝, 𝑞 have different 
+abscissae)
+2.1: 𝐿> 0, 𝑁0 and 𝒜 small
+Ψ0 is a global diffeomorphism
+2.1: derivative at 0 invertible, compatible with 
+dilations
+26
+
+statement
+where proved
+the quadratic parts at 𝑝 and 𝑞 have no common factor, 
+three simple invariant lines and six hyperbolic sectors
+2.1 (multiplicity exactly 4), 2.2 (𝜓 has no critical 
+points because the index is −2; three simple roots of 
+𝑛𝑝, 𝑛𝑞, which alternate with those of 𝐺𝑝, 𝐺𝑞), Prop. 1 
+(c): residues close to 𝑙𝑖> 0
+the 15 interpolation conditions at (0,0), (1,0) are 
+independent
+2.4, Lemma 5
+the zeros (0, 𝑐𝑖), (1, 𝑐𝑖) of the strip system (2.11) are 
+hyperbolic saddles
+2.4: 𝐺(𝑐𝑖) ≠0, 𝐹′(𝑐𝑖) ≠0
+the three gaps Δ𝑖 of the double eye have independent 
+derivatives
+Lemma 6: 𝑘𝑖= −4𝐿/𝑙𝑖∫1
+0 |𝑍|𝐿/𝑙𝑖−1𝑑𝑋/𝐺(𝑐𝑖) ≠0, 
+convergent because 𝐿/𝑙𝑖> 1
+(Sk1)–(Sk3) hold for Θ and for Sk(𝛼), 𝛼∈𝐓′ near 𝐓
+Prop. 1; 3.2 and 3.4
+the saddles are hyperbolic, the antisaddles simple
+index and multiplicity count (Lemma 3, 2.1, 3.2)
+the vertices of a limit triangle are not collinear and the 
+antisaddle lies in the open triangle
+Lemma 8
+the zeros of the limit fields that are not antisaddles 
+have no elliptic sectors
+1.5 (No elliptic sectors), Lemma 9 (3): nonzero 1-jet, 
+multiplicity ≤3 and index ≤0
+in the limit of small triangles the sides are straight, the 
+saddles are hyperbolic with exponents 𝑙𝑖/𝑙𝑗
+Lemmas 8, 9
+the six free separatrices of points of 𝐓′ near 𝐓 leave 𝑈0
+3.4, from Lemmas 7 and 9
+the critical points 𝑝(𝛼), 𝑞(𝛼) of the first component of 
+𝑢𝛼, 𝛼 near 𝛼𝑇(𝑑), are nondegenerate
+Prop. 3 (1), from 2.2: 𝐺𝑝 and 𝐺𝑞 have two different 
+real roots
+(𝑑, 𝛽𝑝, 𝛽𝑞, 𝑒) are coordinates near 𝛼𝑇(𝑑); 
+(𝑑, 𝜀𝑝, 𝜀𝑞, 𝑤̂𝑝, 𝑤̂𝑞, 𝑒) are coordinates near points of 𝐓′ 
+close to 𝛼𝑇(𝑑)
+Prop. 3 (1): 15 independent interpolation conditions; 
+Prop. 3 (2): implicit function theorem for (3.5)
+𝑟1 ≠𝑟2 and 𝑗𝑘≠0 in Lemma 10, 𝜒> 1 in Lemma 11
+there: simple invariant directions, integrand of constant 
+sign, 𝑙𝑖> 0
+the nine gaps at points of 𝐓′ near 𝐓 are independent
+Lemmas 10, 11, Prop. 3 (4),(5)
+the six exponents differ from 𝑙𝑖/𝑙𝑗 by less than 𝛿0(𝑙)
+Prop. 2 and Prop. 1 (c), for small 𝑑 and 𝛼′ ∈𝐓′ close 
+to 𝛼𝑇(𝑑)
+𝜆(𝛾) > 1 > 𝜆(𝛾′) and one winding separatrix for each 
+of 𝛾, 𝛾′
+(3.4) and Prop. 5, from 𝑙∈Λ
+the five gaps 𝑔1, …, 𝑔4, 𝜀 at points of Σ near 𝐓′ are 
+independent
+Prop. 6 (1)
+The antisaddles may be nodes, foci or of centre type, and the closed orbits in (S2), (S3) may be non-
+hyperbolic; no condition is needed for them.
+Since the only numerical conditions are the ones of the first table, no interval arithmetic is needed.
+Smallness conditions. The words “small”, “close” and “large” are used in this order of choices: 𝑙 
+determines 𝛿0 (Proposition 5), the family determines 𝑁0, 𝐶0, 𝒜, 𝑑0 (section 2); then 𝑑< 𝑑0, small also 
+in terms of 𝛿0; then 𝛼′ ∈𝐓′ close to 𝛼𝑇(𝑑); then 𝜂 large, which gives points of Σ close to 𝛼′; then 
+𝛼0 ∈Σ close to 𝛼′; then the box 𝒩0 at 𝛼0 (with 𝑟 outside two discrete sets, Prop. 6 (3)). Each choice 
+depends on the previous ones. No uniformity with respect to 𝑑, 𝛼′ or 𝛼0 is needed, because the limits 
+at the end of section 5 are iterated (first 𝛼0 →𝛼′, then 𝛼′ →𝛼𝑇(𝑑), then 𝑑→0). The only constant 
+that must not depend on 𝑑 and 𝛼′ is 𝛿0 in Proposition 5; it depends only on 𝑙.
+6.2 What is used of the equivalence
+Only (E1)–(E3), i.e. items 2 and 4 of [GI, Definition 2.11]. The joint continuity of 𝐇 on separatrices, 
+cycles and on the boundary of the limit sets (item 5) is not needed, and no continuity of 𝐻𝛼 with respect 
+to 𝛼 at 𝛼≠0 is used: at the points 𝛼𝑇(𝑑), 𝛼′, 𝛼0 ≠0 only the topological structure of the single fields 
+and the continuity of ℎ enter. So the invariant is forced already by the weaker relation.
+27
+
+Proof of (E3) from the formulation in the problem statement, where every 𝐻𝛼 is a homeomorphism 
+between neighbourhoods of the two equilibria and 𝐇, 𝐇−1 are continuous at (0, 𝑂), (0, 𝑂̃). First, 
+𝐻0(𝑂) = 𝑂̃: this is item 3 of the cited definition. (It is automatic if the representative of the germ 𝑉 is 
+defined on a neighbourhood of 𝑂 in which 𝑂 is the only singular point of 𝑣0, which exists by Lemma 
+2 for 𝛼= 0: 𝐻0 maps singular points to singular points, and its image contains 𝑂̃.) So continuity of 𝐇 
+at (0, 𝑂) gives the statement on 𝐇−1(𝒱). Shrinking 𝑈 we may assume that 𝑈 is open; let 𝒰𝛼= 𝐻𝛼(𝑈). 
+𝒰𝛼 is open by invariance of domain, and 𝑂̃ ∈𝒰𝛼 for small 𝛼, because 𝐻−1
+𝛼(𝑂̃), which is defined by 
+assumption, tends to 𝑂. Suppose that points (𝛼̃𝑛, 𝑥̃𝑛) →(0, 𝑂̃) are outside 𝐇(𝒱), and let 𝛼𝑛= ℎ−1(𝛼̃𝑛). 
+For large 𝑛 we have 𝑥̃𝑛∉𝒰𝛼𝑛
+, since otherwise 𝐻−1
+𝛼𝑛
+(𝑥̃𝑛) →𝑂 by the continuity of 𝐇−1 at (0, 𝑂̃), and 
+(𝛼̃𝑛, 𝑥̃𝑛) ∈𝐇(𝒱). When a point runs along the segment from 𝑂̃ to 𝑥̃𝑛 towards the first point outside 
+𝒰𝛼𝑛
+, its image under 𝐻−1
+𝛼𝑛
+ leaves every compact subset of 𝑈. So there are 𝑦𝑛∈𝒰𝛼𝑛
+ on these segments 
+such that 𝐻−1
+𝛼𝑛
+(𝑦𝑛) is outside a fixed neighbourhood of 𝑂; but 𝑦𝑛→𝑂̃, which contradicts the continuity 
+of 𝐇−1 at (0, 𝑂̃).
+6.3 An explicit family
+𝑐= (0, 1, 3), 𝑙= (3, 1, 4):
+𝑥̇ = 8𝑦2 −19𝑥2𝑦+ 9𝑥4 + 𝛼1 + 𝛼2𝑥+ 𝛼3𝑦,
+𝑦̇ = 26𝑥𝑦2 −30𝑥3𝑦+ 𝛼4 + 𝛼5𝑥+ 𝛼6𝑥2 + 𝛼7𝑥3 + 𝛼8𝑥4 + 𝛼9𝑦+ 𝛼10𝑥𝑦+ 𝛼11𝑥2𝑦+ 𝛼12𝑦2.
+The local family at (0, 𝑂) belongs to 𝔉 (check of (B): determinant ±2774); 𝑚= |ln(ln(16/3)/ ln(9/4))| =
+0.724775…. For this family the curve 𝐓 of Proposition 1 is explicit (code/check_example.py, exact): for 
+𝛿= (𝑑/2)2 > 0
+𝛼1 = −657𝛿2/361, 𝛼3 = 73𝛿/19, 𝛼5 = −1836𝛿2/361, 𝛼7 = 540𝛿/19, 𝛼10 = −366𝛿/19, all other 
+𝛼𝑗= 0;
+the field then has the invariant parabolas 𝑦= 18𝛿/19 + 𝑐𝑖(𝑥2 −𝛿), 𝑖= 1, 2, 3, which meet in the two 
+points 𝑝, 𝑞= (∓
+√
+𝛿, 18𝛿/19) with zero 1-jet and with residues exactly 3:1:4, and the two simple anti­
+saddles (0, (−73 ± 19
+√
+73)𝛿/304), one in each bounded face (multiplicities 4 + 4 + 1 + 1 = 10). Points of 
+𝐓′ are obtained, e.g., from the fields ∑𝑖𝑙𝑖∏𝑗≠𝑖(𝑦−𝑔𝑗(𝑥)) ⋅(1, 𝑔′
+𝑖(𝑥)) with three invariant parabolas 𝑦=
+𝑔𝑖(𝑥), 𝑔″
+𝑖= 2𝑐𝑖, for which 𝑔1 −𝑔2 and 𝑔2 −𝑔3 have two real roots each and these interlace. The parabolas 
+then meet pairwise in six points; these are the six saddles, and the nine arcs between neighbouring 
+ones on the parabolas are the connections (type 𝑋 if the smallest of the four roots belongs to 𝑔1 −𝑔2, 
+otherwise type 𝑋∗; these fields have the first integral ∏|𝑦−𝑔𝑖(𝑥)|𝑙𝑖, so the exponents of the six saddles 
+are exactly the right hand sides of (3.2), for type 𝑋∗ with 1 and 3 exchanged, with 𝑙 in place of 𝑙𝑝, 𝑙𝑞; 
+check for ten examples, including the position of the four antisaddles: code/check_three_parabolas.py). 
+By part (i) of the Theorem every family 𝐶6-close to it has exactly one nearby point of the same class; 
+𝑚 varies continuously and is not constant: e.g. replacing 𝑙 by (3,1,3) gives 𝑚= 0 and 𝑙= (3/2, 1, 17/10) 
+gives 𝑚= 0.849975….
+6.4 Computations
+1. code/check_example.py (exact, sympy): the closed form of 𝐓 for the example in 6.3, residues, 
+multiplicities and antisaddles; code/check_three_parabolas.py (identities exact, signs of algebraic 
+numbers decided with 30 to 40 digits): the remark on points of 𝐓′ in 6.3. code/check_graph.py (signs 
+and orders decided with 30 digits): the combinatorial data of 3.2, 3.4 and 4 (cyclic orders of the 
+separatrices, corners, faces and their orientations, free separatrices, computed from explicit fields; 
+the closed walks (4.2), (4.3) as the only ones with the given winding numbers; the corners used 
+in Proposition 6 (1); the time-reversal symmetry used in Proposition 5 (4)). code/check_algebra.py 
+(exact, sympy, about 10 s): the algebraic identities (1.1), (2.1), (2.5)–(2.7), (2.10), (2.11), (3.1)–
+(3.4), (4.4) and those in the proofs of Lemmas 4, 6, 8, 10, 11, of (4.1) and of the level formulas 
+(a)–(c) in Proposition 5; the levels in the example 𝑙= (3, 1, 4) there; the rank statements of Lemma 
+1, Lemma 5 and Lemma 10 (symbolically, for all 𝑙𝑖> 0); condition (B) and the multiplicity 10 in 
+Lemma 3 for the example; the table (3.2) from the graph 𝒢.
+28
+
+2. code/check_T_combos.py: the case analysis of Lemma 4 by enumeration (108 combinations, none 
+survives).
+3. Numerical illustration of Propositions 1–3 with terms of higher degree (not part of the proof). code/
+check_double_eye.py and code/check_triangles.py use the rescaled field 𝑢𝑑= 𝑣∗+ ∑𝛽𝑘𝑁𝑘+ 𝑑𝑅1 +
+𝑑2𝑅2 (𝑐= (−1, 0.3, 1.4), 𝑙= (3, 1, 4), 𝑑 playing the role of the scale in (1.3); here 𝑁𝑘 runs through 
+all 15 monomial fields of degree ≤2, because 𝑝= (0, 0), 𝑞= (1, 0) are fixed instead of using the 
+group 𝐺3; 𝑅1 = (0.7𝑥5 −1.1𝑥3𝑦+ 0.9𝑥𝑦2)𝜕𝑥+ (−0.8𝑥6 + 0.6𝑥4𝑦+ 1.2𝑥2𝑦2 −0.7𝑦3)𝜕𝑦 of degree 4, 
+𝑅2 = (−0.5𝑥6 + 0.4𝑥2𝑦2 + 0.8𝑦3)𝜕𝑥+ (0.9𝑥7 + 0.5𝑥3𝑦2 −0.6𝑥𝑦3)𝜕𝑦 of degree 5). First the double 
+eye is computed (12 affine conditions and Δ = 0; max|Δ𝑖| < 10−13, |𝑒|/𝑑 between 0.88 and 1.06); 
+then, near it, points of 𝐓′ with triangles of size ∼𝜀 (all nine gaps < 3 ⋅10−12). The exponents at 
+𝐓′ differ from the limits (3.2) by 𝑂(𝜀); the ratio (𝑎𝑆1
++ 𝑎𝑆2
++ 𝑎𝑀)/|𝑎𝑆1
++ 𝑎𝑆2
++ 𝑎𝑀′| behaves as 
+the proof says:
+𝑑
+residues at 𝑝 
+(𝑙2 = 1)
+residues at 𝑞 
+(𝑙2 = 1)
+ratio at 𝐓′, 𝜀= 0.04 / 0.02 / 
+0.01
+limit 𝜀→0 from 
+(3.2)
+0.10
+3.284, 4.372
+3.397, 4.492
+1.8741 / 1.8737 / 1.8735
+1.8732
+0.05
+3.147, 4.194
+3.210, 4.264
+1.9543 / 1.9542 / 1.9541
+1.9541
+0.02
+3.060, 4.079
+3.086, 4.109
+2.0162 / 2.0162 / 2.0162
+2.0162
+0
+3, 4
+3, 4
+—
+𝐴1/𝐴2 = 2.0643
+code/check_melnikov.py compares the formula of Lemma 6 for 𝜕Δ𝑖/𝜕𝑒𝑗 with difference quotients 
+(all nine entries agree within 4 ⋅10−9); code/check_dulac.py tests the normal form and the estimates 
+in the proof of (4.1) in an example.
+4. Numerical illustration of Proposition 5 (not part of the proof). code/run_hidden_pair.py integrates, 
+with 200-bit Taylor arithmetic, the field ∑𝑖𝑙𝑖∏𝑗≠𝑖(𝑦−𝑔𝑗(𝑥)) ⋅(1, 𝑔′
+𝑖(𝑥)) with 𝑔1 = 0, 𝑔2 = 𝑥2 −
+3𝑥, 𝑔3 = 2𝑥2 −10𝑥+ 10 (a point of 𝐓′, see 6.3), to whose second component a combination of the 
+nine monomials 1, 𝑥, 𝑥2, 𝑥3, 𝑥4, 𝑦, 𝑥𝑦, 𝑥2𝑦, 𝑦2 is added; its coefficients (final values in code/hp_a.json, 
+hp_b.json, hp_c.json) are found by a Newton–Broyden iteration such that the nine gaps have the 
+values prescribed in the proof of Proposition 5. Then the separatrices of 𝐼 and 𝐼′ are followed. The 
+table gives −ln(distance to 𝐸) on the sections 𝑆2 →𝐼′ and 𝐼′ →𝐼 for the winding separatrix 𝑤 
+after its first turn, and the prediction of the level formulas (which neglects bounded terms); the 
+number on 𝐼′ →𝐼 has to be larger than the bound 𝜂/𝑙2, for then 𝑤 passes between 𝐸 and 𝐼, as it 
+must (condition 𝜂𝑏> 𝜂 in the proof of Proposition 5; 𝑙2 = 1 in the table).
+𝑙
+𝜂
+residual of the 
+nine gaps
+𝑤 on 𝑆2 →𝐼′ 
+(predicted)
+𝑤 on 𝐼′ →𝐼 
+(predicted)
+bound 
+𝜂/𝑙2
+other 
+separatrix
+(3,1,4)
+40
+10−45.9
+41.2 (33.3)
+67.8 (60)
+40
+trapped
+(4,1,3)
+40
+10−44.0
+23.3 (20)
+52.8 (50)
+40
+trapped
+(3/2,1,17/10)
+80
+10−44.4
+73.6 (72)
+100.2 (98.7)
+80
+trapped
+In all three cases of the table the same holds for the incoming separatrices of 𝐼′ in reversed time 
+(logs code/hp_a.log, hp_b.log, hp_c.log).
+5. Numerical illustration of Propositions 5 and 6 (not part of the proof). code/run_sparkling.py 
+computes, as in item 4, a point 𝛼0 at which the nine gaps have the values prescribed in the proof of 
+Proposition 5, and follows 𝑤 and 𝑤′. Then it keeps 𝐸1, …, 𝐸4, breaks 𝐸 by a gap 𝜀 on the section 
+𝐼→𝑆1 (sign as in Proposition 6) and computes the values 𝜀𝑛 and 𝜀′
+𝑛 for which 𝑤, resp. 𝑤′, is a 
+connection after 𝑛 turns along 𝛾, resp. 𝛾′. Examples, both with 𝑙= (3/2, 1, 17/10): (a) the field 
+of item 4, 𝜂= 30; (b) the family of item 3 with its 𝑐, 𝑅1, 𝑅2, hence with terms of higher degree, 
+for 𝑑= 0.05, near a point of 𝐓′ with triangles of size 0.1 (found by code/local_model.py), 𝜂= 60; 
+here the nine parameters are coordinates along nine orthonormal directions in the space of the 15 
+coefficients 𝛽𝑘. The computation uses at most 620 and 800 bits; the residuals of the nine gaps are 
+10−179 and 10−231. In both cases 𝑤 follows the walk of 𝛾 and, in reversed time, 𝑤′ the one of 𝛾′ for 
+all computed turns. For each value found, 𝑤 (𝑤′) passes 𝑆1 (𝑆2) on different sides for 𝜀𝑛(1 ± 10−6) 
+(for 𝜀′
+𝑛(1 ± 10−6)); for 𝜀= −𝜀1 both separatrices keep their walks during the first four turns, as 
+29
+
+they should. In the approximation ln(1/𝒫(𝑠)) = 𝜆 ln(1/𝑠) + const, and if 𝜀 is neglected against the 
+distances from 𝐸 at the earlier turns, the differences of successive values ln(1/𝜀𝑛) form a geometric 
+progression with ratio 𝜆(𝛾), those of ln(1/𝜀′
+𝑛) one with ratio 𝜆(𝛾′)−1; this is what one sees:
+example
+sequence
+values for 𝑛= 1, 2, …
+ratios of successive differences
+𝜆(𝛾), resp. 
+𝜆(𝛾′)−1, at 
+𝛼0
+(a)
+ln(1/𝜀𝑛)
+26.51, 44.07, 77.91, 143.11, 
+268.73
+1.9267, 1.9267, 1.9267
+1.9267
+ln(1/𝜀′
+𝑛)
+22.89, 29.47, 38.18, 49.70, 64.96, 
+85.15, 111.88, 147.25, 194.07, 
+256.04
+1.3236, 1.3238, 1.3236, 1.3236, 
+1.3236, 1.3236, 1.3236, 1.3236
+1.3236
+(b)
+ln(1/𝜀𝑛)
+49.10, 83.38, 152.30, 290.87
+2.0106, 2.0106
+2.0106
+ln(1/𝜀′
+𝑛)
+48.79, 61.49, 79.54, 105.20, 
+141.66, 193.50, 267.18, 371.90
+1.4214, 1.4214, 1.4214, 1.4214, 
+1.4214, 1.4214
+1.4214
+The exponents at 𝛼0 give 𝜑(𝛼0) = 2.3395 in (a), where 𝐴1/𝐴2 = 2.3396, and 1.9863 in (b), where 
+the limit from (3.2) for this 𝑑 is 1.9865 (it tends to 𝐴1/𝐴2 only for 𝑑→0). (The numbers 𝜈, 𝜈′ 
+themselves have the ratio 𝜑 only in the limit ln ln(1/𝜀) →∞, which is approached very slowly.) 
+A second, independent program (code/verify_sparkling.py: other arithmetic, own integrator, own 
+treatment of the saddles and separatrices) confirmed in both examples the nine gaps at 𝛼0 and the 
+numbers ln 𝜆(𝛾), ln 𝜆(𝛾′); it also shows that 𝑤2 and 𝑤′
+2 are trapped in 𝑓23 and 𝑓12, so that 𝛼0 ∈Σ; 
+and it confirmed the change of side at the values 𝜀1, 𝜀2, 𝜀3, 𝜀5, 𝜀′
+1, 𝜀′
+2, 𝜀′
+4 of (a) and 𝜀1, 𝜀2, 𝜀′
+1, 𝜀′
+2 
+of (b). (Logs and data: sp_a.log, sp_b.log, sp_a.json, sp_b.json, verify_sparkling.log in code/.)
+6. code/make_figures.py draws Figure 1, code/make_figures2.py Figures 2 and 3.
+6.5 Relation to the literature
+The question is the last “Problem” of [IKS, subsection “Numeric and functional invariants in local 
+and semilocal bifurcations”]: “may numeric or functional invariants occur in the moderate topological 
+classification of families of vector fields in a neighborhood of a singular point?” The authors expect 
+“hidden” sparkling saddle connections to appear in unfoldings of complex singular points. The theorem 
+confirms this for numerical invariants, with 12 parameters. (For strong equivalence, where 𝐇 has to be 
+a homeomorphism in (𝛼, 𝑥), it is known that already “families with very simple bifurcations may have 
+numerical … and functional … invariants”, see the remark after the definition of moderate equivalence 
+in [GI] and the references there; the question concerns the weaker moderate equivalence.)
+Taken from the literature: the invariance mechanism — a broken connection common to an attracting 
+and a repelling polycycle, each with a winding separatrix, produces two sequences of sparkling connec­
+tions whose relative density is a ratio of logarithms of characteristic numbers — and the estimates (4.1) 
+are from [IKS] (a short proof of (4.1) is included in section 4). That such connections may be “hidden”, 
+i.e. appear between saddles born from the degenerate object itself, is an expectation stated in [IKS] after 
+the Problem quoted above. For semilocal families it has been confirmed: according to the abstract of [I], 
+Dukov and Ilyashenko [DI] constructed a hyperbolic polycycle with five vertices whose bifurcations in 
+an arbitrarily narrow neighbourhood have a numeric invariant, and [I] constructs one with nine edges 
+having a functional invariant in an open set of nine-parameter families. (I could read only the abstracts 
+and the reference lists of [I] and [DI]; I do not know how close their polycycles are to the pair 𝛾, 𝛾′ 
+used here.)
+New here, as far as I know: the treatment of the difficulty specific to local families, where the charac­
+teristic numbers of the saddles are functions of the parameters and have a limit only along suitable 
+strata. This comprises the class 𝔉, the rigid stratum 𝐓 on which the vertices are determined by the 
+principal part, the rigidity and transversality of 𝐓′, and the hidden pair near it.
+Search for newer work (30 December 2026): arXiv listings of math.DS (the 300 most recent entries) 
+and math.CA (the 200 most recent) filtered by keywords, and author/phrase searches (Ilyashenko, 
+Goncharuk, Kudryashov, Minkov, Shilin, Dukov; “local families”, “moderate equivalence”, “numeric 
+30
+
+invariants”, “sparkling”). The lists of the 19 papers citing [IKS] and of the 12 papers citing [GI] in 
+Semantic Scholar were also looked through by title; no paper citing [I] is listed there. The recent 
+papers found, arXiv:2511.03062, arXiv:2603.05753, arXiv:2605.12636, arXiv:2510.07036, concern global 
+or semilocal families; none treats moduli of local families at an equilibrium. The survey [GI2] compares 
+the definitions of equivalence by many examples; only its abstract and reference list were accessible to 
+me, and they do not mention local families.
+6.6 Limitations
+– 𝑘= 12 is what this construction needs; nothing is claimed about the smallest possible 𝑘.
+– One numerical modulus is obtained; functional invariants are not discussed. (By Proposition 3 and 
+the mirror symmetry there are points of 𝐓′ of both types, 𝑋 and 𝑋∗, arbitrarily close to 𝛼𝑇(𝑑). 
+For fixed small 𝑑 let 𝑟(𝑑), resp. 𝑠(𝑑), be the limit of 𝜑 which one gets as at the end of section 5 by 
+passing through points of type 𝑋, resp. 𝑋∗. The argument given there suggests that ℎ respects the 
+pair {𝑟(𝑑), 𝑠(𝑑)} up to a change of the parameter 𝑑; whether the plane curve 𝑑↦(𝑟(𝑑), 𝑠(𝑑)) gives 
+a functional invariant is not investigated here.)
+– The condition 𝑙∈Λ is used in Proposition 5 and, through (3.4), in Propositions 4 and 6; for all 
+inequalities reversed the same method should work, but this is not claimed.
+– 𝑚= |ln(𝐴1/𝐴2)| is not a complete invariant, and only the unordered pair {𝐴1/𝐴2, 𝐴2/𝐴1} is shown 
+to be invariant.
+References
+[GI] N. Goncharuk, Yu. Ilyashenko, Large bifurcation supports, arXiv:1804.04596v3, https://arxiv.org/
+abs/1804.04596 (Definition 2.11: moderate equivalence in neighbourhoods of closed sets).
+[IKS] Yu. Ilyashenko, Yu. Kudryashov, I. Schurov, Global bifurcations in the two-sphere: a new 
+perspective, arXiv:1506.06797v2, https://arxiv.org/abs/1506.06797; Invent. Math. 213 (2018), 461–506 
+(the question; Lemma 5; the mechanism of the common broken edge). The numbers of definitions and 
+lemmas refer to these arXiv versions.
+[I] Yu. Ilyashenko, Functional invariants in semilocal bifurcations, Regul. Chaotic Dyn. 30 (2025), 618–
+627, https://doi.org/10.1134/S1560354725040112 (abstract and reference list only).
+[DI] A. Dukov, Yu. Ilyashenko, Numeric invariants in semilocal bifurcations, J. Fixed Point Theory 
+Appl. 23 (2021), article 3, https://doi.org/10.1007/s11784-020-00837-x (abstract and reference list only).
+[GI2] N. B. Goncharuk, Yu. S. Ilyashenko, Various equivalence relations in global bifurcation theory, 
+Proc. Steklov Inst. Math. 310 (2020), 78–97, https://doi.org/10.1134/S0081543820050065 (abstract and 
+reference list only).
+Also opened (context, not used in the proof): N. Goncharuk, Yu. Kudryashov, N. Solodovnikov, 
+New structurally unstable families of planar vector fields, arXiv:1908.02693v1; N. Goncharuk, Yu. 
+Kudryashov, Families of vector fields with many numerical invariants, arXiv:2003.01269v2; the 
+same authors, Bifurcations of the polycycle “tears of the heart”: multiple numerical invariants, 
+arXiv:1808.07459v3; Yu. Ilyashenko, S. Minkov, I. Shilin, New numerical invariants of an unfolding 
+of a polycycle “Tears of the Heart”, arXiv:2511.03062v2; the same authors, Diophantine “Tears of 
+the Heart”, arXiv:2603.05753v1; A. Dorovskiy, Bifurcations and structural stability of generic PC-HC 
+families, arXiv:2605.12636v1; T. Bakiev, Yu. Ilyashenko, Disconnected large bifurcation supports and 
+Cartesian products of bifurcations, arXiv:2510.07036v1.
+Standard facts. For the following ones the statement used here was compared with the Wikipedia 
+article (opened 30 December 2026): Malgrange’s preparation theorem, algebraic version (https://
+en.wikipedia.org/wiki/Malgrange_preparation_theorem); Hadamard’s lemma (https://en.wikipedia.org/
+wiki/Hadamard%27s_lemma); the Poincaré–Bendixson theorem (https://en.wikipedia.org/wiki/Poincar%
+C3%A9%E2%80%93Bendixson_theorem); Brouwer’s fixed point theorem (https://en.wikipedia.org/
+wiki/Brouwer_fixed-point_theorem); invariance of domain (https://en.wikipedia.org/wiki/Invariance_of_
+domain); the definition of the fixed point index (https://en.wikipedia.org/wiki/Fixed-point_index); 
+31
+
+Bézout’s theorem in the affine form with multiplicities, for two quadratic polynomials without 
+common factor (https://en.wikipedia.org/wiki/B%C3%A9zout%27s_theorem); the implicit function theo­
+rem (https://en.wikipedia.org/wiki/Implicit_function_theorem); Nakayama’s lemma, used in Lemma 3 
+together with the preparation theorem (https://en.wikipedia.org/wiki/Nakayama%27s_lemma); Sard’s 
+theorem, used in the form that almost every line is transversal to a given smooth curve (https://
+en.wikipedia.org/wiki/Sard%27s_theorem); existence of a 𝐶𝑟 centre manifold (https://en.wikipedia.org/
+wiki/Center_manifold); Euler’s formula for plane graphs (https://en.wikipedia.org/wiki/Planar_graph); 
+Liouville’s formula and Grönwall’s inequality, used in the proof of (4.1) (https://en.wikipedia.org/wiki/
+Liouville%27s_formula, https://en.wikipedia.org/wiki/Gr%C3%B6nwall%27s_inequality).
+Used as textbook facts without a source that was opened: smooth dependence of hyperbolic saddles 
+and of their separatrices on parameters; the monotonicity of successive intersections of an orbit with a 
+transversal; the decomposition of a neighbourhood of an isolated singular point of a polynomial field, 
+to which some orbit tends with a definite direction, into finitely many sectors (needed for the quadratic 
+fields in Lemma 9); Bendixson’s index formula 1 + (𝑒−ℎ)/2 and the rotation of a field in a hyperbolic 
+or parabolic sector used in its proof; the rotation 2𝜋 of the tangent of a simple closed curve; invariance 
+of the fixed point index under homotopies and conjugation.
+32

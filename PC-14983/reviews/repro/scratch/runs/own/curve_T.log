@@ -1,0 +1,14 @@
+P-equations: [{a1: -657*s**4/361, a2: 0, a3: 73*s**2/19, h: 18*s**2/19}]
+Q-equations leave the free parameters [a11, a12, a8]
+text values satisfy all 12 jet equations at (-+sqrt(delta), 18 delta/19)
+three parabolas invariant
+  x-velocity on parabola c=0: 9*(-delta + x**2)**2
+  x-velocity on parabola c=1: -2*(-delta + x**2)**2
+  x-velocity on parabola c=3: 24*(-delta + x**2)**2
+  at x0=-sqrt(delta): invariant slopes and residues {-6*sqrt(delta): 4, -2*sqrt(delta): 1, 0: 3}
+  at x0=sqrt(delta): invariant slopes and residues {2*sqrt(delta): 1, 6*sqrt(delta): 4, 0: 3}
+Res_y = -13824*x**2*(-delta + x**2)**4
+  singular point (0,delta*(-73 + 19*sqrt(73))/304): Q=0, Jacobian=delta**3*(9271 - 541*sqrt(73))/64
+  singular point (0,-delta*(73 + 19*sqrt(73))/304): Q=0, Jacobian=delta**3*(541*sqrt(73) + 9271)/64
+  resultant of the quadratic parts at x0=-sqrt(delta): -221184*delta**3
+  resultant of the quadratic parts at x0=sqrt(delta): -221184*delta**3

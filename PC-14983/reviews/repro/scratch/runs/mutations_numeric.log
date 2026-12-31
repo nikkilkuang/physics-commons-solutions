@@ -1,0 +1,16 @@
+== check_double_eye with 1 Newton step
+l = [3. 1. 4.]  c = [-1.   0.3  1.4]
+Part 1: double eye with higher order terms (scale d)
+    d      max|Delta|   sing.values of dDelta     max|e|/d    residues at p /l_2      residues at q /l_2
+  0.000   1.0e-14    [0.161 0.085 0.062]     -     [3. 1. 4.]   [3. 1. 4.]
+  0.020   5.6e-06    [0.161 0.085 0.062]   1.051   [3.0596  1.      4.07895]   [3.08583 1.      4.10877]
+  0.050   7.7e-05    [0.163 0.086 0.062]   0.989   [3.14667 1.      4.19349]   [3.20983 1.      4.26415]
+  0.100   4.7e-04    [0.165 0.088 0.061]   0.885   [3.28327 1.      4.37034]   [3.39783 1.      4.49418]
+exit 0
+== check_triangles 0.02 with 1 Newton step
+d = 0.02   l^p/l_2 = [3.05959547 1.         4.07894718]   l^q/l_2 = [3.08582828 1.         4.10877129]
+eps=0.040  max gap 1e-03->1e-03  M 3.0578  S1 1.3333  I 0.2452  I' 3.0846  S2 1.3317  M' 0.2435   ratio 2.0173   singular values of the 9x15 gap matrix: 1.0e+02 ... 1.4e-01
+eps=0.020  max gap 7e-04->7e-04  M 3.0589  S1 1.3333  I 0.2452  I' 3.0858  S2 1.3317  M' 0.2435   ratio 2.0174   singular values of the 9x15 gap matrix: 2.0e+02 ... 1.4e-01
+eps=0.010  max gap 4e-04->4e-04  M 3.0594  S1 1.3332  I 0.2452  I' 3.0865  S2 1.3316  M' 0.2435   ratio 2.0175   singular values of the 9x15 gap matrix: 4.1e+02 ... 1.4e-01
+limits (3.2), eps->0:           M 3.0596  S1 1.3332  I 0.2452  I' 3.0858  S2 1.3315  M' 0.2434   ratio 2.0162 ;  d->0: ratio 2.0643
+exit 0

@@ -1,0 +1,13 @@
+point of T' for the perturbed field: residual 3.1363800445660672e-15 exponents {'M': 2.5045, 'S1': 0.7882, 'I': 0.518, 'Ip': 2.3909, 'S2': 0.7838, 'Mp': 0.5479} t 2.0
+eta=10.0 residual 3.6e-15  |a-aT|=3.67e-01 lambda(gamma)=1.5848 lambda(gamma')=0.3379 phi=0.4244  t=2.5
+   w IS1:-0.78 S1M:-0.94 MI:+0.99 IS2:+1.76 S2Ip:-1.53 IpI:-1.15 IS1:-1.17 S1M:-1.32 MI:+1.41 IS2:+2.54 S2Ip:-2.33 IpI:-1.49 IS1:-1.83
+   w2 IS2:+0.69 S2Ip:-0.42 IpI:-0.47 IS2:+0.54 IpI:-0.33 IS2:+0.45 IpI:-0.26 IS2:+0.39 IpI:-0.22 IS2:+0.35
+   w' S2Ip:+1.00 MpS2:+1.15 IpMp:-1.14 S1Ip:-2.34 IS1:+2.13 IpI:+1.65 S2Ip:+2.71 MpS2:+2.82 IpMp:-2.74 S1Ip:-6.18 IS1:+6.11 IpI:+3.50 S2Ip:+7.07
+   w2' S1Ip:-0.50 IpI:+0.43 S1Ip:-0.37 IpI:+0.31 S1Ip:-0.30 IpI:+0.25 S1Ip:-0.25 IpI:+0.21 S1Ip:-0.22 IpI:+0.18
+   sep(I) on I'->I minus E: -4.540e-05  sep(I') on S2->I' minus E: 1.550e-02
+eta=14.0 residual 2.8e-14  |a-aT|=1.51e-01 lambda(gamma)=1.5636 lambda(gamma')=0.3377 phi=0.4118  t=2.9
+   w IS1:-0.85 S1M:-0.98 MI:+1.02 IS2:+1.71 S2Ip:-1.52 IpI:-1.18 IS1:-1.28 S1M:-1.40 MI:+1.47 IS2:+2.56 S2Ip:-2.37 IpI:-1.54 IS1:-1.96
+   w2 IS2:+0.62 S2Ip:-0.42 IpI:-0.46 IS2:+0.52 S2Ip:-0.31 IpI:-0.36 IS2:+0.45 S2Ip:-0.24 IpI:-0.31 IS2:+0.41
+   w' S2Ip:+1.00 MpS2:+1.13 IpMp:-1.11 S1Ip:-2.14 IS1:+1.97 IpI:+1.54 S2Ip:+2.38 MpS2:+2.50 IpMp:-2.39 S1Ip:+4.86 -1
+   w2' S1Ip:-0.50 IS1:+0.27 IpI:+0.43 S1Ip:-0.40 IpI:+0.33 S1Ip:-0.34 IpI:+0.28 S1Ip:-0.30 IpI:+0.24 S1Ip:-0.27
+   sep(I) on I'->I minus E: -8.315e-07  sep(I') on S2->I' minus E: 2.928e-03

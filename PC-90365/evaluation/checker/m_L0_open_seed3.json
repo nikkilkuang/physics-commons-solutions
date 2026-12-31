@@ -1,0 +1,33 @@
+{
+ "cmd": [
+  "bash",
+  "-c",
+  "python -I /task/check.py /sub/open/seed3 > /out/L0_open_seed3.txt 2> /out/L0_open_seed3.err"
+ ],
+ "rc": 0,
+ "wall_s": 816.2,
+ "cpu_user_s": 3186.8,
+ "cpu_sys_s": 22.7,
+ "cpu_total_s": 3209.4,
+ "cpu_over_4_cores_s": 802.4,
+ "mean_cores_used": 3.93,
+ "cgroup_cpu_usage_s": 3209.4,
+ "cgroup_nr_throttled": 2192,
+ "cgroup_throttled_s": 2.0,
+ "peak_rss_children_gb": 2.295,
+ "cgroup_memory_peak_gb": 7.844,
+ "cpu_affinity": 96,
+ "cpu_max": "400000 100000",
+ "host_load_1min_start_end": [
+  166.15,
+  112.02
+ ],
+ "host_load_1min_per_minute": {
+  "n": 13,
+  "min": 64.62,
+  "mean": 111.9,
+  "max": 156.44
+ },
+ "start_utc": "2026-12-31T11:55:57Z",
+ "end_utc": "2026-12-31T12:09:33Z"
+}

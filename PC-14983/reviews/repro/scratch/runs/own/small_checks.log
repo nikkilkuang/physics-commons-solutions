@@ -1,0 +1,11 @@
+k_1 = -0.24298953  (G(c_i)=9.36, L/l_i=2.6667>1)
+k_2 = 0.89023641  (G(c_i)=-1.43, L/l_i=8.0>1)
+k_3 = -0.25252525  (G(c_i)=10.56, L/l_i=2.0>1)
+level formula for eta_in>=eta_0 exact: True ; for eta_in<=eta_0: True
+1.2 (ii): A1,A2 on (2,0,1+s): 2*s 3 - s
+d=0.10 limit from (3.2) with the printed residues: 1.8732
+d=0.05 limit from (3.2) with the printed residues: 1.9541
+d=0.02 limit from (3.2) with the printed residues: 2.0162
+d=0.10 lambda(M)-limit: [-0.0127, -0.0064, -0.0032]
+d=0.05 lambda(M)-limit: [-0.0056, -0.0028, -0.0014]
+d=0.02 lambda(M)-limit: [-0.0021, -0.0011, -0.0005]

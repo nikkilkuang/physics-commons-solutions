@@ -1,0 +1,33 @@
+{
+ "cmd": [
+  "bash",
+  "-c",
+  "python -I /task/check.py /sub/open > /out/L0_open.txt 2> /out/L0_open.err"
+ ],
+ "rc": 0,
+ "wall_s": 769.9,
+ "cpu_user_s": 2989.8,
+ "cpu_sys_s": 27.2,
+ "cpu_total_s": 3016.9,
+ "cpu_over_4_cores_s": 754.2,
+ "mean_cores_used": 3.92,
+ "cgroup_cpu_usage_s": 3017.0,
+ "cgroup_nr_throttled": 2255,
+ "cgroup_throttled_s": 2.0,
+ "peak_rss_children_gb": 2.234,
+ "cgroup_memory_peak_gb": 3.813,
+ "cpu_affinity": 96,
+ "cpu_max": "400000 100000",
+ "host_load_1min_start_end": [
+  136.09,
+  72.53
+ ],
+ "host_load_1min_per_minute": {
+  "n": 12,
+  "min": 61.59,
+  "mean": 119.5,
+  "max": 163.0
+ },
+ "start_utc": "2026-12-31T11:11:32Z",
+ "end_utc": "2026-12-31T11:24:22Z"
+}

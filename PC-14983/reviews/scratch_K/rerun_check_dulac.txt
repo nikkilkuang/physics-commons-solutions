@@ -1,0 +1,5 @@
+numerator vanishes on both axes
+x=1e-01 D/x^l=0.989702  D_x/x^(l-1)=1.378211 (difference quotient 1.378211)  D_a/(x^l ln(1/x))=-0.331447
+x=1e-03 D/x^l=0.999831  D_x/x^(l-1)=1.399599 (difference quotient 1.399599)  D_a/(x^l ln(1/x))=-0.333279
+x=1e-06 D/x^l=1.000000  D_x/x^(l-1)=1.400000 (difference quotient 1.400000)  D_a/(x^l ln(1/x))=-0.333333
+x=1e-09 D/x^l=1.000000  D_x/x^(l-1)=1.400000 (difference quotient 1.400000)  D_a/(x^l ln(1/x))=-0.333333

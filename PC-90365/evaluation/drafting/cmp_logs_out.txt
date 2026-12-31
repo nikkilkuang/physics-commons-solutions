@@ -1,0 +1,4 @@
+# Our drafting check, 2026-12-31: the evaluator's tools/cmp_logs.py on the training log of our retraining (runs/retrained_seed1_train_log.txt)
+# against the agent's log of the submitted seed 1 (../agent_notes/final/seed1_train_log.txt); time stamps removed.
+$ python3 -I tools/cmp_logs.py runs/retrained_seed1_train_log.txt ../agent_notes/final/seed1_train_log.txt
+46 loss/progress lines in mine, 46 in the agent's; identical: 46/46

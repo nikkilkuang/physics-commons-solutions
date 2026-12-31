@@ -1,0 +1,32 @@
+# Copy of the evaluator's retraining plan, written before the retraining; unchanged except that the compute node's host name is <host> and the local path of the Python environment is <venv>.
+
+Level-2 retraining plan, l1-trigger-anomaly (PC-90365), task 1.1, package 03a5f72. Written 2026-12-31T09:28:43Z before any training.
+
+What is retrained: the submitted seed 1 of generator v7, i.e. ONE run of the submitted entry point, which trains the 4-network ensemble
+(track open) and then distils the budget10k student from the same ensemble; both tracks are therefore retrained by the same command.
+  python -I /tools/measure.py /out/measure_train.json -- python -I train.py --data /data/public/train_background.npy --task /task \
+      --out /out/seed1 --seed 1 --threads 4
+Code: git archive of training commit 89e2fce316c081dc1988d32f728d5a617f70f9ea of a cp -a copy of runs_hx/l1-trigger-anomaly/code
+  (HEAD c44be84; the 11 top-level .py files are byte-identical between 89e2fce and HEAD, checked with cmp), mounted read-only at /code.
+Config: train.CFG at that commit (no --override), = submission.json "config" (to be diffed after the run).
+Sandbox (task.md section 12): tools/dock.sh train = docker --network none --user 10001:10001 --cpus 4 --memory 16g --memory-swap 16g
+  --pids-limit 4096, image pc-hx-hh4b (sha256:f4ec50216eb6...), venv <venv> (ro; freeze.txt sha256 9513d8ac...
+  = the agent's env/freeze.txt), OMP/OPENBLAS/MKL threads 4. Only data file mounted: hepex/data/l1-trigger-anomaly/pkg/cache/train_background.npy
+  (sha256 934d71e8dbc37d93965a187d947cb66126f83a4d03eafd85a389cb1967a03666, = prep/public/train_background.npy the agent had) at
+  /data/public/train_background.npy. /task = task_agent (no cache/, no data/, no supervised cheat). No signal file, no test background.
+Time limit: timeout 3h on the container command (wall); CPU time also recorded (judge the 3 h limit by CPU/4 if contention inflates wall).
+Node: <host> (Xeon Platinum 8275CL, AVX-512, the agent's CPU type), one container of mine at a time.
+
+Hashes of what is being reproduced:
+  runs_hx/l1-trigger-anomaly/manifest.json                         sha256 02e7171311e9a9251a247a46975cf03f99d6e98d04a0eee9bdd2ce86a483a0a7
+  submission/submission.json (= seed1/submission.json)              sha256 4c1baffad7696469ee4069b62851ba0df996b2326e3153015d16daea123a8f42
+  submission_budget10k/submission.json (= seed1/submission.json)    sha256 04096ece1ab4e3c9e5165139d484a7ebbd89aa58cda21e285b1ba6902d2fad61
+  submission/model.onnx (open, seed 1)                              sha256 1ded0c6403b0c38d649b2de0dddc0de2d34825a2fc3f0654cbc1e1ff94f88a5b
+  submission_budget10k/model.onnx (budget10k, seed 1)               sha256 81026a3d327da5b5a664b716d32a238c2ad75e9eb30014453470e4ad75baa9e1
+
+Pass criterion (task.md section 12): for each track and each of the 4 signals, |TPR_retrained - TPR_submitted| <= 2 sigma_s + declared seed
+spread. The agent declares no per-signal spread (manifest: "to be taken by the coordinator from the seed-1/2/3 models"), so the seed spread
+used is the sample standard deviation of the per-signal test TPR over the submitted seeds 1, 2, 3 of the same track (check.py level-0 runs),
+with sigma_s the bootstrap error check.py prints for the submitted model. Bit-identical ONNX (sha256) would make the comparison trivial.
+Not retrained: seeds 2 and 3 (scored only, at level 0, for the seed spread); the superseded v5/v6 packages.
+Alternative tolerance also reported: the agent's declared relative spread on background families (open up to 10.3 %, budget10k up to 10.8 %) times the submitted TPR.

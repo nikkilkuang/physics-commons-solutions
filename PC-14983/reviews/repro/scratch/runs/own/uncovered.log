@@ -1,0 +1,8 @@
+Lemma 1: 3x3 minor of W on (xy,x^3,y)d_x = 4*(l1 + l2 + l3)*(c1**2*l2**2 + 2*c1**2*l2*l3 + c1**2*l3**2 + 2*c1*c2*l1*l2 - 2*c1*c2*l1*l3 - 2*c1*c2*l2*l3 - 2*c1*c2*l3**2 - 2*c1*c3*l1*l2 + 2*c1*c3*l1*l3 - 2*c1*c3*l2**2 - 2*c1*c3*l2*l3 + c2**2*l1**2 + 2*c2**2*l1*l3 + c2**2*l3**2 - 2*c2*c3*l1**2 - 2*c2*c3*l1*l2 - 2*c2*c3*l1*l3 + 2*c2*c3*l2*l3 + c3**2*l1**2 + 2*c3**2*l1*l2 + c3**2*l2**2)
+disc(G)=(2L c2+p1)^2-4L G(c2), G(c2)=l2(c2-c1)(c2-c3)<0 -> disc>0 for all l_i>0: Lemma 1 rank statement TRUE
+Lemma 1: the two linear equations confirmed
+(2.6),(2.7): c=const invariant iff n_p=S+dcG=0 resp. n_q=S_q-dcG=0: TRUE (not asserted by check_algebra.py)
+leading coefficients of n_p, n_q: +dL, -dL (text: positive / negative): TRUE
+(2.1): angular/radial eigenvalue = -(sum l)/l_i: TRUE
+1.4 xQ-2yP=x^6F and 2.4 eigenvalues -+G, +-LG/l_i at (0,c_i),(1,c_i): TRUE
+(3.4) from (3.2): TRUE

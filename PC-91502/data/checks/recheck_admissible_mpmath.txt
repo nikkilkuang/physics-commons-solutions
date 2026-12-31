@@ -1,0 +1,22 @@
+d=2 lam=0.25 minT=-0.513872 at 400 low=-1077.92 M=60.374675 OK min|mu_n|=0.4
+d=2 lam=0.25 minT=-0.891689 at 400 low=-6865.37 M=113.1958 OK min|mu_n|=0.197
+d=2 lam=0.5 minT=-0.194301 at 400 low=-504.82 M=52.654932 OK min|mu_n|=0.123
+d=2 lam=0.5 minT=-0.389437 at 400 low=-5836.69 M=106.06243 OK min|mu_n|=0.161
+d=2 lam=1 beta*=1387.673 2/rho=5.461867 sup=3.30658 M=49.230326 OK min|mu_n|=0.296
+d=2 lam=1 beta*=20152.29 2/rho=8.2333 sup=5.965451 M=103.50165 OK min|mu_n|=0.124
+d=2 lam=1 beta*=794.4971 2/rho=3.526753 sup=35.96702 M=103.53023 OK min|mu_n|=0.761
+d=2 lam=2 minT=0.000461929 at 118 low=-5335.43 M=48.762897 OK min|mu_n|=0.226
+d=2 lam=2 minT=-0.00142216 at 15 low=-1.43283 M=13.161113 OK min|mu_n|=0.533
+d=2 lam=4 minT=-0.0081382 at 14 low=-88.5194 M=13.943809 OK min|mu_n|=1.02
+d=2 lam=4 minT=-0.000549863 at 115 low=-5476.68 M=102.8959 OK min|mu_n|=0.798
+d=3 lam=0.25 minT=-0.191526 at 400 low=-471.671 M=532.0283 OK min|mu_n|=0.43
+d=3 lam=0.25 minT=-0.428601 at 400 low=-5301.08 M=1362.7459 OK min|mu_n|=0.148
+d=3 lam=0.5 minT=-0.150833 at 400 low=-545.449 M=487.41479 OK min|mu_n|=0.344
+d=3 lam=0.5 minT=-0.035546 at 6 low=-8729.37 M=1318.6779 OK min|mu_n|=0.112
+d=3 lam=1 beta*=4034.774 2/rho=4.753731 sup=4.699448 M=461.0833 OK min|mu_n|=0.232
+d=3 lam=1 beta*=107282.8 2/rho=6.866507 sup=10.53024 M=1296.5048 OK min|mu_n|=0.0752
+d=3 lam=1 beta*=1486.277 2/rho=3.368099 sup=21.93804 M=1296.7467 OK min|mu_n|=0.76
+d=3 lam=2 minT=-0.000188365 at 217 low=-8889.05 M=457.41955 OK min|mu_n|=0.0347
+d=3 lam=2 minT=-0.000949339 at 24 low=-4.55879 M=81.450795 OK min|mu_n|=0.652
+d=3 lam=4 minT=0.00230311 at 24 low=-210.672 M=86.746377 OK min|mu_n|=0.733
+d=3 lam=4 minT=6.49149e-5 at 170 low=-57689.6 M=458.78468 OK min|mu_n|=0.103

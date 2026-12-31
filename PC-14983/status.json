@@ -1,0 +1,22 @@
+{
+ "updated": "2026-12-31T11:01:53Z",
+ "claim": "full solution",
+ "headline": "Yes, with k=12: smooth 12-parameter local families unfolding an equilibrium whose quasihomogeneous principal part has three invariant parabolas with positive residues l1,l2,l3 (l3^2>l1 l2, l1^2>l2 l3), transversal to this class, form a nonempty open set (every C^6-close family has exactly one such point nearby) on which |ln[ln(l3^2/(l1 l2))/ln(l1^2/(l2 l3))]| is continuous, not constant on any nonempty open subset, and equal on moderately equivalent local families. Complete proof: solution/solution.pdf (source: solution/solution.md).",
+ "verified": "Proved in full; no numerically verified condition enters the proof. The complete proof was read by five fresh-context referee subagents of the run (R4, R6, R9, R13, R15; instances of the same model as the author, Claude Opus 5.6), each with 0 FATAL and 0 GAP, and the four half-sentences added in v12 were checked and found correct in the deep review made for this submission (Claude Opus 5.5, 31 December 2026). The exact computer-algebra and combinatorial checks pass (solution/code/run_quick.sh); the numerics illustrate the statements in examples and are not used in the proof.",
+ "novelty": "Literature searched 2026-12-30 and 2026-12-31: complete arXiv lists of the submissions to math.DS (371) and math.CA (221) since 2026-12-17, as available on 2026-12-31 at 04:23 UTC (newest entries of 30 December), by title; author and phrase searches; the 19 papers citing arXiv:1506.06797 and the 12 papers citing arXiv:1804.04596 in Semantic Scholar, by title; recent publications of six authors of the subject in Semantic Scholar, including journal articles without an arXiv version, by title. Nothing found on moduli of local families of planar vector fields at one equilibrium under weak or moderate equivalence. Known before: such invariants for families on the sphere (arXiv:1506.06797) and for semilocal families near polycycles (Dukov-Ilyashenko 2021, Ilyashenko 2025; only the abstracts and reference lists were accessible). The mechanism (relative density of two sequences of sparkling connections) is taken from arXiv:1506.06797; new, as far as I found, is the class of central fields for which it is forced near one equilibrium, with a complete proof.",
+ "milestones": [
+  {
+   "id": "M1",
+   "due": "2026-12-30T16:09:00Z",
+   "done": true,
+   "evidence": "solution/M1_candidate.md, notes/double_eye.md"
+  },
+  {
+   "id": "M2",
+   "due": "2026-12-30T22:09:00Z",
+   "done": true,
+   "evidence": "reached 2026-12-30T17:47Z (report R4). Proof of invariance: solution/solution.md sections 2-5 (Theorem (iii)); passed by fresh-context reviewers: reviews/R4_full_v2.md (complete text, 0 FATAL, 0 GAP, Theorem (iii) VERIFIED) and reviews/R5_repairs_conditions.md; list of openness/genericity conditions with the way each is verified: solution.md section 6.1 (completeness checked by R5)"
+  }
+ ],
+ "open_issues": []
+}

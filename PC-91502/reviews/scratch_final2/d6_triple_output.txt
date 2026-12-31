@@ -1,0 +1,8 @@
+d=2 triple r=[1.6595, 4.7101, 8.0801] N=14 eps=1e-05 exact rms/varpi 3.224 (steps 34) | linear defect 2.559 * 1.2507 = 3.2
+d=2 triple r=[1.6595, 4.7101, 8.0801] N=14 eps=1e-06 exact rms/varpi 5.06 (steps 6) | linear defect 2.559 * 1.2005 = 3.072
+d=2 triple r=[1.6595, 4.7101, 8.0801] N=20 eps=1e-06 exact rms/varpi 3.074 (steps 150) | linear defect 2.559 * 1.2005 = 3.072
+d=2 triple r=[1.6595, 4.7101, 8.0801] N=14 eps=0.002 exact rms/varpi 5.954 (steps 47) | linear defect 2.559 * 1.5906 = 4.07
+d=2 triple r=[1.6595, 4.7101, 8.0801] N=20 eps=0.002 exact rms/varpi 5.836 (steps 82) | linear defect 2.559 * 1.5906 = 4.07
+d=3 triple r=[2.4809, 5.4868, 8.8702] N=14 eps=1e-05 exact rms/varpi 38.15 (steps 17) | linear defect 38.01 * 1.0000 = 38.01
+d=3 triple r=[2.4809, 5.4868, 8.8702] N=14 eps=3e-06 exact rms/varpi 38.15 (steps 16) | linear defect 38.01 * 1.0000 = 38.01
+d=3 triple r=[2.4809, 5.4868, 8.8702] N=20 eps=1e-05 exact rms/varpi 38.14 (steps 17) | linear defect 38 * 1.0000 = 38

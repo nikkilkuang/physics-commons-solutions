@@ -1,0 +1,6 @@
+numerical matrix dDelta_i/de_j:
+ [[-0.24299  -0.       -0.      ]
+ [ 0.        0.890236 -0.      ]
+ [ 0.       -0.       -0.252525]] 
+formula diag: [-0.24299   0.890236 -0.252525] 
+max deviation: 3.5e-09

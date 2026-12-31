@@ -1,0 +1,6 @@
+curve T (delta=(d/2)^2>0): alpha = [-657*delta**2/361, 0, 73*delta/19, 0, -1836*delta**2/361, 0, 540*delta/19, 0, 0, -366*delta/19, 0, 0]
+PASS  zero 1-jets at p,q; quadratic parts have residues exactly (3, 1, 4)
+PASS  the three parabolas y = 18*delta/19 + c_i (x^2-delta) are invariant
+Res_y(P,Q) = -13824*x**2*(-delta + x**2)**4
+x-coordinates of the other two singular points: {0: 2}
+PASS  p,q have multiplicity 4; two simple antisaddles (0, delta(-73+-19 sqrt(73))/304), one in each bounded face: 4+4+1+1=10

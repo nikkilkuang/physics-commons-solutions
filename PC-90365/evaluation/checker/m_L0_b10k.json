@@ -1,0 +1,33 @@
+{
+ "cmd": [
+  "bash",
+  "-c",
+  "python -I /task/check.py /sub/budget10k --track budget10k > /out/L0_b10k.txt 2> /out/L0_b10k.err"
+ ],
+ "rc": 0,
+ "wall_s": 131.4,
+ "cpu_user_s": 459.1,
+ "cpu_sys_s": 20.0,
+ "cpu_total_s": 479.1,
+ "cpu_over_4_cores_s": 119.8,
+ "mean_cores_used": 3.65,
+ "cgroup_cpu_usage_s": 479.1,
+ "cgroup_nr_throttled": 260,
+ "cgroup_throttled_s": 0.2,
+ "peak_rss_children_gb": 7.174,
+ "cgroup_memory_peak_gb": 7.844,
+ "cpu_affinity": 96,
+ "cpu_max": "400000 100000",
+ "host_load_1min_start_end": [
+  169.46,
+  161.73
+ ],
+ "host_load_1min_per_minute": {
+  "n": 2,
+  "min": 166.17,
+  "mean": 167.9,
+  "max": 169.54
+ },
+ "start_utc": "2026-12-31T11:38:16Z",
+ "end_utc": "2026-12-31T11:40:28Z"
+}

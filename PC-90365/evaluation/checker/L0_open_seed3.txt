@@ -1,0 +1,39 @@
+{
+ "per_signal": {
+  "Ato4l": {
+   "tpr_at_1e-5_percent": 4.977755543247155,
+   "tpr_at_1e-4_percent": 18.190426843431183,
+   "n_signal": 55969,
+   "auc": 0.9137124463232102,
+   "tpr_at_1e-5_sigma_percent": 0.4349672637482368
+  },
+  "leptoquark": {
+   "tpr_at_1e-5_percent": 0.10365767712835934,
+   "tpr_at_1e-4_percent": 0.8841735576019545,
+   "n_signal": 340544,
+   "auc": 0.7927131386040769,
+   "tpr_at_1e-5_sigma_percent": 0.01170184371751886
+  },
+  "hToTauTau": {
+   "tpr_at_1e-5_percent": 0.21221410044800754,
+   "tpr_at_1e-4_percent": 1.2742972125743002,
+   "n_signal": 691283,
+   "auc": 0.7624009115417356,
+   "tpr_at_1e-5_sigma_percent": 0.020643291105325288
+  },
+  "hChToTauNu": {
+   "tpr_at_1e-5_percent": 0.2788475703432456,
+   "tpr_at_1e-4_percent": 2.2184165667024436,
+   "n_signal": 760272,
+   "auc": 0.8898093066217662,
+   "tpr_at_1e-5_sigma_percent": 0.029380425680890884
+  }
+ },
+ "n_test_background": 6728420,
+ "threshold": 7.523683071136475,
+ "k_background_above": 67,
+ "gm_tpr_percent": 0.4180170872116206,
+ "gm_tpr_sigma_percent": 0.040507365631960134,
+ "params": 708057
+}
+{"valid": true, "level": null, "verification": 0, "milestone": null, "score": {"Ato4l": 4.977, "leptoquark": 0.103, "hToTauTau": 0.212, "hChToTauNu": 0.278}, "improves_record": false, "message": "track open; TPR@FPR=1e-5 in %: Ato4l 4.978 +- 0.435 (line 5.691); leptoquark 0.104 +- 0.012 (line 0.073); hToTauTau 0.212 +- 0.021 (line 0.1); hChToTauNu 0.279 +- 0.029 (line 0.063); significant gains none, losses none; secondary GM 0.418 +- 0.041 %; stored numbers 708057 [would be milestone=at_or_above_line_on_2_signal(s), improves_record=False if reproduced at verification level 2; withheld at level 0]"}
