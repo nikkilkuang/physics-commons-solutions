@@ -1,0 +1,2 @@
+points 1740  max |x-xbar|/E = 0.6192 (cell 347)  max |dx/domega-vbar|/rho = 0.3650 (cell 307)  max imaginary part of tau, s 1.7e-15
+own Fourier-Newton against own time integration, 1392 frequencies: max |difference of alpha| 4.9e-15, of alpha' 5.2e-13

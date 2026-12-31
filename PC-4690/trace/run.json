@@ -1,0 +1,80 @@
+{
+  "problem": "PC-4690",
+  "problem_title": "Absence of folds on the rapidly oscillating branches of Wright’s equation",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-4690",
+  "run": "autonomous run on PC-4690, on folds and isolas of the branches of periodic orbits of Wright's equation, without Jaquette's uniqueness theorem",
+  "model": "Claude Opus 5.6",
+  "harness": "Claude Code 2.1.358",
+  "effort": "max",
+  "mode": "autonomous, single agent with its own fresh-context referee subagents, no human input during the run, in a container with internet access (scholarly sources and PyPI)",
+  "starting_point": "the run was given the output of an earlier run of ours on PC-4690 (Claude Opus 5.6, 2026-12-31T01:51:14Z to 13:40:57Z, not submitted) and a short note from us summarising an independent review of it; see ../README.md",
+  "budget_h": 24,
+  "start_utc": "2026-12-31T20:20:38Z",
+  "end_utc": null,
+  "end_note": "the run was still going when this record was cut at 2026-12-31T22:14:35Z, on a separate optional question (a class of nonlinearities, floating point only, nothing claimed); its deadline is 2027-01-01T20:20:38Z",
+  "trace_cut_utc": "2026-12-31T22:14:35Z",
+  "wall_clock_h_to_cut": 1.9,
+  "resumes": 0,
+  "api_cost_usd": null,
+  "api_cost_estimate_usd": 38.26,
+  "api_cost_note": "estimated from token counts at list prices; the run was still going: 38.26 USD up to the cut, from the token usage of the main session and the 2 subagent sessions (assistant records deduplicated by message id) at Claude Opus 5.6 list prices (4 USD/M input, 20 USD/M output, 0.20 USD/M cache read, 5 USD/M 5-minute cache write; with these rates Claude Code's own total of the earlier run is reproduced). The earlier run cost 390.87 USD (Claude Code's own total_cost_usd).",
+  "subagents": {
+    "started": 2,
+    "role": "fresh-context referees of the same model (reports in ../reviews/)",
+    "events_in_trace": true,
+    "folder": "subagents/"
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "4f84de6dafa84b138d5be45c47a61003f0d13c5ac4dc213d9a45980e1232d0a0",
+    "bytes_gz": 126522,
+    "sha256_uncompressed": "b6a918b752d3d801a95cc90cc518385532034a2e709b5226a717f6dfb24f53bb",
+    "bytes_uncompressed": 393377,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": false,
+    "complete_note": "cut at 2026-12-31T22:14:35Z while the run was still going (after the result and both reviews); the runner prompt and our note to the run are removed (see README.md); long tool outputs and inputs are cut; the subagents are in subagents/",
+    "events": 385,
+    "t_first_utc": "2026-12-31T20:20:42Z",
+    "t_last_utc": "2026-12-31T22:14:35Z",
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "subagent_traces": [
+    {
+      "referee": "analysis",
+      "description": "Referee: topology and analysis",
+      "report": "reviews/review1_analysis.md",
+      "agent_id": "af506a9253b63df50",
+      "folder": "subagents/analysis-af506a9253b63df50/",
+      "events": 149,
+      "t_first_utc": "2026-12-31T21:15:48Z",
+      "t_last_utc": "2026-12-31T21:45:24Z",
+      "sha256_gz": "2bfc7635c525f498f36a8c79aeaf4372f12f2520646581df1c9a2e44af6a74fd",
+      "bytes_gz": 44879,
+      "sha256_uncompressed": "fb6ca5b92c97d6597e35882970978d1d31aa604db5ee54428425b9335d9e9f8d",
+      "bytes_uncompressed": 140821,
+      "check": "OK {'message': 8, 'tool_call': 64, 'tool_result': 64, 'reasoning': 13}"
+    },
+    {
+      "referee": "computer",
+      "description": "Referee: computer-assisted part",
+      "report": "reviews/review1_computer.md",
+      "agent_id": "a47e7078c35a8f0f7",
+      "folder": "subagents/computer-a47e7078c35a8f0f7/",
+      "events": 101,
+      "t_first_utc": "2026-12-31T21:16:05Z",
+      "t_last_utc": "2026-12-31T21:45:34Z",
+      "sha256_gz": "b43c41ac23b8c976c64cd1965884a6c6f9200a9d825b170346dd0e3f7bf53fe4",
+      "bytes_gz": 31836,
+      "sha256_uncompressed": "a439bc8ff41775500cb5eface757424f32375b4c65f5beb34fd619ca6ca8fc1c",
+      "bytes_uncompressed": 106014,
+      "check": "OK {'message': 13, 'tool_call': 39, 'tool_result': 39, 'reasoning': 10}"
+    }
+  ],
+  "check": "OK {'message': 41, 'tool_call': 150, 'tool_result': 150, 'reasoning': 36, 'note': 8}"
+}

@@ -1,0 +1,15 @@
+original                                                                 all pass
+junction: y(theta_0+omega) instead of y(theta_0-omega)                   fail: J: x(-a) + a < 0.0495
+junction: downward zero proposed instead of the upward one               fail: J: upward zero
+junction: even modes scaled with sqrt(s)                                 fail: J: 1 + y > 0
+junction: a = om*tau                                                     fail: J: alpha(omega_0) > 3
+junction: enclosure of the zero shifted by 1e-3                          fail: J: upward zero
+(vii): exact z_2 with the wrong sign of the imaginary part               fail: 347: (4.6) lies in the ball
+(vii): Q with e^{+ij omega}                                              all pass
+(vii): sign test Q.real > 0                                              fail: 347: Re Q < 0
+(4.11): slope with the wrong sign                                        fail: 0: omega tau' > tau; 86: omega tau' > tau; 200: omega tau' > tau; 346: omega tau' > tau; 347: omega tau' > tau
+(4.11): slope reduced by a quarter                                       fail: 86: omega tau' > tau
+(4.11): rho doubled                                                      all pass
+(4.11): rho five times                                                   fail: 86: omega tau' > tau; 200: omega tau' > tau
+E twice as large in the sign tests (v)                                   all pass
+D_mid from the left node instead of the midpoint (A slightly worse)      all pass

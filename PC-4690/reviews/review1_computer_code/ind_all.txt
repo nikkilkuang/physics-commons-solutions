@@ -1,0 +1,7 @@
+cells 0 .. 347 verified: 348 of 348
+failed: []
+max Z 0.3344  max r 1.480e-03  max M 86.91  max rho 2.359  min rel. margin of (4.11) 0.2966
+
+real	0m59.394s
+user	5m46.150s
+sys	0m7.709s

@@ -1,0 +1,39 @@
+# Our re-runs of the two proof programs
+
+Two re-runs, each from an empty copy, in the same fresh virtual environment: the first with 8 BLAS threads, the
+second with 1. Both give the printed outputs of the run byte for byte. The certificate file, whose numbers also
+depend on the floating-point proposal of the approximate inverse, is byte-identical with 1 thread.
+
+## 1. thread variables 8, the setting of our work order
+
+Re-run of the two proof programs from an empty copy (2026-12-31T22:53:53Z to 2026-12-31T22:54:39Z, 46 s in all; job of 8 cores).
+Python 3.12.16 in a fresh virtual environment from solution/code/requirements.txt (numpy==2.2.6, python-flint==0.9.0); each program run
+as `python -I`; thread variables OMP_NUM_THREADS = OPENBLAS_NUM_THREADS = MKL_NUM_THREADS = 8. The copy held only
+code/certify_curve.py, code/check_tail.py and data/centers.json; the outputs were compared with the stored files in solution/data/.
+
+$ cd code && python -I certify_curve.py ../data/centers.json 8 0 348 <out>/curve_certificate.json
+JUNCTION VERIFIED: alpha(omega_0) = [3.007631340 +/- 5.60e-10], E = 2.2e-10, upward zero in [5.549305390, 5.549305399], x(-a)+a = [0.04941 +/- 4.88e-6] < 0.0495
+ALL 348 CELLS VERIFIED on [0.885, pi/2]: max Z = 0.3401, max E = 1.85e-03, max |A| = 86.9, max rho = 5.693, alpha'(omega) in [-4.290, -0.869]
+    exit 0, 44.6 s: printed output byte-identical to data/curve_output.txt
+    certificate: not byte-identical to data/curve_certificate.json; same structure, all 1046 integers equal, 821 of 3480 floats differ, by at most 1.0e-08 relative
+
+$ cd code && python -I check_tail.py
+    exit 0, 0.5 s, 42 lines: byte-identical to data/tail_output.txt; its last line:
+    ALL INEQUALITIES OF SECTION 5 VERIFIED
+
+## 2. thread variables 1, the setting of the run's README
+
+Re-run of the two proof programs from an empty copy (2026-12-31T22:54:48Z to 2026-12-31T22:55:30Z, 42 s in all; job of 8 cores).
+Python 3.12.16 in a fresh virtual environment from solution/code/requirements.txt (numpy==2.2.6, python-flint==0.9.0); each program run
+as `python -I`; thread variables OMP_NUM_THREADS = OPENBLAS_NUM_THREADS = MKL_NUM_THREADS = 1. The copy held only
+code/certify_curve.py, code/check_tail.py and data/centers.json; the outputs were compared with the stored files in solution/data/.
+
+$ cd code && python -I certify_curve.py ../data/centers.json 8 0 348 <out>/curve_certificate.json
+JUNCTION VERIFIED: alpha(omega_0) = [3.007631340 +/- 5.60e-10], E = 2.2e-10, upward zero in [5.549305390, 5.549305399], x(-a)+a = [0.04941 +/- 4.88e-6] < 0.0495
+ALL 348 CELLS VERIFIED on [0.885, pi/2]: max Z = 0.3401, max E = 1.85e-03, max |A| = 86.9, max rho = 5.693, alpha'(omega) in [-4.290, -0.869]
+    exit 0, 40.3 s: printed output byte-identical to data/curve_output.txt
+    certificate: byte-identical to data/curve_certificate.json
+
+$ cd code && python -I check_tail.py
+    exit 0, 0.5 s, 42 lines: byte-identical to data/tail_output.txt; its last line:
+    ALL INEQUALITIES OF SECTION 5 VERIFIED

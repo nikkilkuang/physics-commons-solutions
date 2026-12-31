@@ -1,0 +1,6 @@
+ODE tau y' = -y(theta-omega)(1+y) with tau = omega/alpha: True
+(4.2) = Fourier coefficient / sqrt(s) (odd), / s (even), |k| <= 8: True
+(4.4): True
+(4.5): True
+(4.6) solves H = 0 at omega = pi/2: True  (H_0 component not required; value of the k = 0 coefficient / s: 0 )
+tangent at the Hopf point: tau' = 3  s' = -5  z_2' = -63/50 + 9*I/50  z_3' = -1/4 + 3*I/4  z_4' = 13/85 + 16*I/85 ; alpha'(pi/2) = -3.71238898038469

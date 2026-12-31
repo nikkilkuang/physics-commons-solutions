@@ -1,0 +1,53 @@
+CODE  original                                                           NOT NOTICED (9 of 9 passed)
+CODE  H: sign of the odd-odd sum                                         noticed: 9 of 9 fail: DH against the derivative of H   passed: []
+CODE  H: sign of the s-term                                              noticed: 9 of 9 fail: DH against the derivative of H   passed: []
+CODE  H and DH: e^{+ik omega}                                            noticed: 9 of 9 fail: criterion (4.7)   passed: []
+CODE  H: factor s on odd-odd instead of on the rest                      noticed: 9 of 9 fail: DH against the derivative of H   passed: []
+CODE  H: linear term without e^{-ik omega}                               noticed: 9 of 9 fail: DH against the derivative of H   passed: []
+CODE  DH: minus in (ph_j+ph_l)                                           noticed: 9 of 9 fail: DH against the derivative of H   passed: []
+CODE  DH: minus in (ph_j+ph_l), self-test off                            NOT NOTICED (9 of 9 passed)
+CODE  DH: only one of the two phases, self-test off                      NOT NOTICED (9 of 9 passed)
+CODE  DH: diagonal sign                                                  noticed: 9 of 9 fail: DH against the derivative of H   passed: []
+CODE  DH: s-column with wrong parity                                     noticed: 9 of 9 fail: DH against the derivative of H   passed: []
+CODE  DH: s forgotten in c_jl, self-test off                             NOT NOTICED (9 of 9 passed)
+CODE  parity wrong for negative odd numbers (j%2==1 and j>0)             noticed: 9 of 9 fail: DH against the derivative of H   passed: []
+CODE  A: tail with the wrong sign                                        noticed: 9 of 9 fail: Z_0 < 1   passed: []
+CODE  A: mirrored columns not conjugated                                 noticed: 9 of 9 fail: Z_0 < 1   passed: []
+CODE  A: tail with tau_m forgotten                                       noticed: 5 of 9 fail: criterion (4.7); omega tau' > tau   passed: ['J', 300, 346, 347]
+CODE  radius E = 0.99 Y0/(1-Z0)                                          noticed: 9 of 9 fail: criterion (4.7)   passed: []
+CODE  radius E = 1.0001 Y0/(1-Z0)                                        noticed: 8 of 9 fail: criterion (4.7)   passed: ['J']
+CODE  frequency shifted by 2^-12 in every cell                           noticed: 9 of 9 fail: criterion (4.7)   passed: []
+CODE  frequency shifted by 2^-9 in every cell                            noticed: 9 of 9 fail: criterion (4.7)   passed: []
+CODE  cell end points: omega runs only to 0.9 d                          noticed: 8 of 9 fail: criterion (4.7)   passed: ['J']
+CODE  norm weight of tau 1 instead of 16                                 noticed: 5 of 9 fail: omega tau' > tau   passed: ['J', 300, 346, 347]
+CODE  norm weight of s 1 instead of 8                                    noticed: 4 of 9 fail: omega tau' > tau   passed: ['J', 0, 300, 346, 347]
+CODE  weight 1 instead of |k|                                            NOT NOTICED (9 of 9 passed)
+CODE  bound (i) without |Ah''|/8                                         NOT NOTICED (9 of 9 passed)
+CODE  bound (ii) without the drift                                       NOT NOTICED (9 of 9 passed)
+CODE  bound (iii) dropped                                                NOT NOTICED (9 of 9 passed)
+CODE  M replaced by 1/tau_m                                              NOT NOTICED (9 of 9 passed)
+CODE  second derivative without the factor 2                             NOT NOTICED (9 of 9 passed)
+DATA  node 200: Re z_2 + 0.01                                            noticed: 2 of 3 fail: criterion (4.7)   passed: ['mesh']
+DATA  node 200: Re z_2 + 0.001                                           noticed: 2 of 3 fail: criterion (4.7)   passed: ['mesh']
+DATA  node 200: Re z_2 + 0.0001                                          NOT NOTICED (3 of 3 passed)
+DATA  node 200: Re z_2 + 1e-06                                           NOT NOTICED (3 of 3 passed)
+DATA  node 200: tau + 0.01                                               noticed: 2 of 3 fail: criterion (4.7)   passed: ['mesh']
+DATA  node 200: tau + 0.001                                              noticed: 2 of 3 fail: criterion (4.7)   passed: ['mesh']
+DATA  node 200: tau + 0.0001                                             noticed: 2 of 3 fail: omega tau' > tau   passed: ['mesh']
+DATA  node 200: omega + 1e-3 (cell 200 shorter, 199 longer)              noticed: 2 of 3 fail: criterion (4.7)   passed: ['mesh']
+DATA  node 200: omega + 1e-4                                             noticed: 2 of 3 fail: criterion (4.7)   passed: ['mesh']
+DATA  all nodes: omega + 1e-3                                            noticed: 7 of 7 fail: criterion (4.7); mesh from the double 0.885 to pi/2   passed: []
+DATA  node 200: z replaced by its complex conjugate                      noticed: 2 of 3 fail: Z_0 < 1   passed: ['mesh']
+DATA  nodes 200 and 201 exchanged                                        noticed: 3 of 4 fail: cutoffs or mesh; omega tau' > tau   passed: ['mesh']
+DATA  node 200: z_1 = 1 + 2^-52                                          noticed: 3 of 3 fail: ArithmeticError('z_1 = 1'); z_1 = 1   passed: []
+DATA  last node: s = 1e-3                                                noticed: 1 of 2 fail: criterion (4.7)   passed: ['mesh']
+DATA  last node: wrong sign of Im z_2                                    noticed: 1 of 2 fail: Z_0 < 1   passed: ['mesh']
+DATA  N[0] = 40 < n                                                      noticed: 2 of 3 fail: cutoffs or mesh   passed: ['mesh']
+DATA  N[0] = 56                                                          NOT NOTICED (3 of 3 passed)
+DATA  2 cells merged into one (nodes removed)                            noticed: 1 of 2 fail: omega tau' > tau   passed: ['mesh']
+DATA  4 cells merged into one (nodes removed)                            noticed: 1 of 2 fail: criterion (4.7)   passed: ['mesh']
+DATA  10 cells merged into one (nodes removed)                           noticed: 1 of 2 fail: Z_0 < 1   passed: ['mesh']
+
+real	0m26.180s
+user	2m30.590s
+sys	0m1.430s

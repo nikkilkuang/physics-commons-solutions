@@ -1,0 +1,2 @@
+N + 6: verified 17 of 17; max Z 0.3229, min margin 0.265
+N + 20: verified 17 of 17; max Z 0.2987, min margin 0.274

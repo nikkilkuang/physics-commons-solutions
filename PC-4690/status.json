@@ -1,0 +1,22 @@
+{
+ "updated": "2026-12-31T21:46:07Z",
+ "claim": "full solution",
+ "headline": "Proved (computer-assisted), without Jaquette's uniqueness theorem, #148 or #11278: all periodic orbits of Wright's equation lie on the C^1 curves from the Hopf points mu = pi/2 + 2k pi; each curve is parametrised by mu, has no fold (dmu/dalpha >= 4k+1), and there are no isolas.",
+ "verified": "Two fresh-context referees, subagents of the same model and so not independent (reviews/review1_analysis.md, reviews/review1_computer.md): verdict yes, no gap; the second one verified all 348 cells with an own program without Arb and Proposition 4.6 with an own proof, and compared 1740 points with an own time integration. Own checks before: every step re-derived by hand, certificate and tail inequalities re-run, 15 planted errors rejected.",
+ "novelty": "#148 and #11278 give L' > 0 for the slow orbit and use the uniqueness theorem to identify it. New: no folds AND no isolas without that theorem, hence a new proof of Jones' conjecture. Searches 2026-12-31 20:23-21:22 UTC (solution/notes/novelty_check.md): no Commons issue on PC-4690, no newer paper on this question.",
+ "milestones": [
+  {
+   "id": "M1",
+   "due": "2027-01-01T02:20:00Z",
+   "done": true,
+   "evidence": "plan.md sections 1 and 2; solution/notes/novelty_check.md"
+  },
+  {
+   "id": "M2",
+   "due": "2027-01-01T08:20:00Z",
+   "done": true,
+   "evidence": "solution/solution.md; reviews/review1_analysis.md and reviews/review1_computer.md (both written by 21:46 UTC on 2026-12-31)"
+  }
+ ],
+ "open_issues": []
+}
