@@ -1,0 +1,37 @@
+trial q = 0.2596946526
+alpha 8
+  field_sq          0.0465851   SE 0.0002793   limit 0.0468750
+  field_w           0.0000213   SE 0.0001340   limit 0.0000000
+  w_sq              0.0271549   SE 0.0001269   limit 0.0275077
+  w_prev_w          0.0224209   SE 0.0001539   limit 0.0227516
+  root_mean_sq      0.2554977   SE 0.0008677   limit 0.2596947
+  root_energy       0.1191082   SE 0.0004829   limit 0.1332806
+  b1_sq             0.0437795   SE 0.0003704   limit 0.0443197
+  b1_b0             0.0251274   SE 0.0002118   limit 0.0254565
+  last_mean_sq      0.5264240   SE 0.0013280   limit 0.5313730
+  soft_energy       0.1588770   SE 0.0006116   limit 0.1802670
+  rounded_energy    0.1596033   SE 0.0006846   limit 0.1802670
+alpha 32
+  field_sq          0.0467927   SE 0.0001979   limit 0.0468750
+  field_w           0.0002160   SE 0.0001098   limit 0.0000000
+  w_sq              0.0277411   SE 0.0002011   limit 0.0275077
+  w_prev_w          0.0229683   SE 0.0001482   limit 0.0227516
+  root_mean_sq      0.2608214   SE 0.0010555   limit 0.2596947
+  root_energy       0.1275069   SE 0.0005558   limit 0.1332806
+  b1_sq             0.0451275   SE 0.0002035   limit 0.0443197
+  b1_b0             0.0259672   SE 0.0001913   limit 0.0254565
+  last_mean_sq      0.5339008   SE 0.0010910   limit 0.5313730
+  soft_energy       0.1724355   SE 0.0003685   limit 0.1802670
+  rounded_energy    0.1731784   SE 0.0007338   limit 0.1802670
+alpha 128
+  field_sq          0.0467057   SE 0.0002242   limit 0.0468750
+  field_w           0.0000792   SE 0.0001419   limit 0.0000000
+  w_sq              0.0276199   SE 0.0002664   limit 0.0275077
+  w_prev_w          0.0228894   SE 0.0002115   limit 0.0227516
+  root_mean_sq      0.2600367   SE 0.0013625   limit 0.2596947
+  root_energy       0.1302950   SE 0.0006684   limit 0.1332806
+  b1_sq             0.0444785   SE 0.0004440   limit 0.0443197
+  b1_b0             0.0256005   SE 0.0003636   limit 0.0254565
+  last_mean_sq      0.5311966   SE 0.0018870   limit 0.5313730
+  soft_energy       0.1756317   SE 0.0010430   limit 0.1802670
+  rounded_energy    0.1771705   SE 0.0010263   limit 0.1802670

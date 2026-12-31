@@ -1,0 +1,25 @@
+{
+  "note": "Added for this submission: the run's status file, with the edits listed in EDITS.md (the headline carries the hypothesis and the quantifiers of the theorem; the reviews are labelled as self-reviews by the authoring model; the description of the nonzero-drift check is corrected; the last sentence of novelty is replaced; the pending-review item is removed). Otherwise it records the state of the run at the time of updated; M1 and M2 are internal checkpoints set by the run's prompt. After the run the checks were reproduced and the package audited; see README.md.",
+  "updated": "2026-12-31T19:53:55Z",
+  "claim": "full solution",
+  "headline": "Finite-depth clause message passing reaches E[f] + (ALG_{xi_f} - eps)/sqrt(alpha), for every eps > 0 and every sufficiently large fixed clause density alpha, for every predicate with positive linear Fourier weight, assuming that the external-field extended Parisi infimum ALG_{xi_f} (mixture xi_f - b_1 t, Gaussian field N(0, b_1)) is attained.",
+  "verified": "Full proof in solution/solution.md §§1–6 passed the run's written self-reviews in reviews/M2.md and reviews/full.md (self-reviews by the authoring model, not independent). Exact sign and coefficient algebra, a second implementation recomputing the 36 random 3-SAT graphs, Gaussian quadrature, a nonzero-drift code-consistency check on a 5-vertex toy graph and an exhaustive pure-linear check on that graph all passed.",
+  "novelty": "The clause-excluded field and higher-order histories have a joint sparse state evolution. A finite one-step-delayed diffusion handoff and the marked-clause energy identity give the external-field coefficient for the original clauses. The run's arXiv and Semantic Scholar searches (sources/novelty.md) found no matching theorem; as far as we found after the run, the sparse random Max-CSP statement for predicates with linear Fourier weight is new. A dense analogue without minimizer hypotheses, allowing deterministic external fields, is announced in an unrefereed Zenodo record by Daniil Demin published one day before the run (doi:10.5281/zenodo.25771198; its full text was read after the run; it treats dense Gaussian models only, not sparse random graphs, hypergraphs or Max-CSPs; the run did not see it). The proof is self-contained and does not use it; no priority is claimed for the delayed handoff.",
+  "milestones": [
+    {
+      "id": "M1",
+      "due": "2027-01-01T01:37:00Z",
+      "done": true,
+      "evidence": "sources/milestone1.md and sources/novelty.md"
+    },
+    {
+      "id": "M2",
+      "due": "2027-01-01T07:37:00Z",
+      "done": true,
+      "evidence": "solution/solution.md §§1–3, (5)–(9), and reviews/M2.md"
+    }
+  ],
+  "open_issues": [
+    "The nonlinear theorem assumes attainment of the extended external-field functional as requested. The 3-SAT experiments use a specified trial control."
+  ]
+}

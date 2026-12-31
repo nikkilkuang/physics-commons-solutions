@@ -1,0 +1,2 @@
+3-SAT mean 7/8, weights (3,3,1)/64; 26 coefficient labels checked
+Equal-variance handoff: exact driver covariance and terminal variance 2*delta

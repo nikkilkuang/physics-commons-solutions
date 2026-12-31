@@ -1,0 +1,3 @@
+36 independent graph recomputations; max absolute discrepancy 1.01e-13
+All predictions, replicate means and standard errors verified, including the manuscript table.
+Separate scalar nonzero-drift recursion and exhaustive pure-linear check passed.

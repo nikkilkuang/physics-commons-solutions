@@ -1,0 +1,2 @@
+# Python 3.12; the version used for this check (the reviewer's environment and our re-runs)
+numpy==2.2.6
