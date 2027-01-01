@@ -1,0 +1,7 @@
+E5 at x_p=0.14: in use row -0.0077 diag 2.1886;  here (26 points, theta 0.42, 8 Gauss points) row 1.0751 diag 3.2715, coefficient of 1/r^2 5.7e-03
+xi=2.2  x_t/4x_p 1.00006(0.00039), with the value in use 0.99999(0.00040), difference +0.00008; chi2 14.6 instead of 4.9; lnE -472.1 instead of -466.3
+xi=2.6  x_t/4x_p 1.00006(0.00067), with the value in use 0.99994(0.00068), difference +0.00013; chi2 14.3 instead of 6.2; lnE -493.2 instead of -488.8
+xi=3.0  x_t/4x_p 1.00010(0.00117), with the value in use 0.99984(0.00119), difference +0.00026; chi2 15.3 instead of 8.4; lnE -512.7 instead of -509.1
+xi=3.2  x_t/4x_p 1.00018(0.00148), with the value in use 0.99979(0.00152), difference +0.00038; chi2 18.0 instead of 11.0; lnE -521.6 instead of -518.1
+xi=3.4  x_t/4x_p 1.00035(0.00182), with the value in use 0.99981(0.00187), difference +0.00054; chi2 21.2 instead of 13.9; lnE -532.9 instead of -529.4
+xi=3.5  x_t/4x_p 1.00048(0.00197), with the value in use 0.99985(0.00203), difference +0.00064; chi2 24.4 instead of 16.8; lnE -538.7 instead of -535.1

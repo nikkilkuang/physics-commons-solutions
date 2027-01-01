@@ -1,0 +1,6 @@
+N=7 xi=3.4 T=0.316746: 843 states, 123 with K=0;  ln|q| stored - dense: two largest positive (pb, tb) +0.0e+00 +1.8e-15;  largest negative (plb) +1.8e-15
+N=7 xi=1.0 T=0.479209: 843 states, 123 with K=0;  ln|q| stored - dense: two largest positive (pb, tb) -3.6e-15 -1.8e-15;  largest negative (plb) -2.7e-15
+N=7 xi=0.2 T=0.612135: 843 states, 123 with K=0;  ln|q| stored - dense: two largest positive (pb, tb) +0.0e+00 +1.8e-15;  largest negative (plb) -1.8e-15
+N=7 xi=0.02 T=0.654779: 843 states, 123 with K=0;  ln|q| stored - dense: two largest positive (pb, tb) +1.8e-15 +0.0e+00;  largest negative (plb) +8.9e-16
+N=9 xi=3.4 T=0.316746: 5778 states, 648 with K=0;  ln|q| stored - dense: two largest positive (pb, tb) -1.8e-15 -3.6e-15;  largest negative (plb) -1.8e-15
+N=9 xi=0.2 T=0.612135: 5778 states, 648 with K=0;  ln|q| stored - dense: two largest positive (pb, tb) +3.6e-15 -8.9e-16;  largest negative (plb) +0.0e+00

@@ -1,0 +1,9 @@
+weight 1, odd under J->-J: 1 quasi-primary field(s); weight 2, even under J->-J: 1 quasi-primary field(s); weight 3, odd under J->-J: 1 quasi-primary field(s); L_1 {(1, 1, 1): 1} = 0; weight 4, even under J->-J: 2 quasi-primary field(s); weight 5, odd under J->-J: 2 quasi-primary field(s); L_1 {(1, 1, 1, 1, 1): 1} = 0; L_1 {(3, 1, 1): 4, (2, 2, 1): -3} = 0; weight 6, odd under J->-J: 1 quasi-primary field(s); weight 6, even under J->-J: 3 quasi-primary field(s); 
+g^2 coefficient, residue at w=2, level p : -0.00000   (4/9) Z(kL)Z(kR) = +0.00000
+g^2 coefficient, residue at w=2, level t : +0.25009   (4/9) Z(kL)Z(kR) = +0.25000
+g^2 coefficient, residue at w=2, level pl: -0.24999   (4/9) Z(kL)Z(kR) = -0.25000
+g^2 coefficient, residue at w=2, level h : +0.00000   (4/9) Z(kL)Z(kR) = -0.00000
+                                 sigma, ground state: 0.0 0.0
+g^2 x T^2: residues at w=1 (p,t,plaq,h) [ 0.000618 -0.        0.054688 -0.001953]  two-parameter fit [ 0.000618 -0.        0.054688 -0.001953]  coefficients [-0.05625 -0.00352]  sigma, ground state -9.5e-12 2.6e-12
+g^2 x W4 : residues at w=1 (p,t,plaq,h) [-0.030899 -0.       -2.734375  0.097656]  two-parameter fit [-0.030899 -0.       -2.734375  0.097656]  coefficients [2.8125  0.17578]  sigma, ground state -8.7e-11 -5.6e-11
+at7.W6(k,x) at x=.3: {'p': (0.00075, -0.096, 0.6), 't': (1.083, 1.056, 2.4), 'pl': (-0.283565, -0.0, -1.666667), 's': (0.0, 0.0, 0.0)}

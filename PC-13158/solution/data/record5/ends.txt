@@ -1,0 +1,6 @@
+T_c(0) [1,x,x^2,x^3] = 0.65986(4)  chi2 0.7 for 4 degrees of freedom
+T_c(0) [1,x,x^2,x^3,x^4] = 0.65992(9)  chi2 0.2 for 3 degrees of freedom
+T_c(0) [1,x,x^1.5,x^2,x^3] = 0.65995(13)  chi2 0.2 for 3 degrees of freedom
+(1/x_p-2)^2 [x,x^1.5,x^2,x^2.5] : coefficients [  2.964  13.365 -15.429   5.747] errors [0.139 0.761 1.35  0.775] chi2 2.4 for 4 degrees of freedom
+(1/x_p-2)^2 [1,x,x^1.5,x^2,x^2.5] : coefficients [ 9.0000e-03  2.4570e+00  1.5504e+01 -1.8643e+01  7.3880e+00] errors [0.006 0.367 1.624 2.543 1.346] chi2 0.2 for 3 degrees of freedom
+(1/x_p-2)^2/xi : 0.02:4.752(168) 0.05:5.262(51) 0.1:5.828(18) 0.15:6.155(8) 0.2:6.370(5) 0.3:6.602(3) 0.4:6.698(3) 0.6:6.730(3)

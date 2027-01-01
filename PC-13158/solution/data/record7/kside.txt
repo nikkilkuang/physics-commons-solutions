@@ -1,0 +1,118 @@
+xi=0.001 free chi2 8.1 (stored 8.1) = data 1.0 + priors 7.1; largest residuals/3e-7: diag 18 t -0.42, row 22 t -0.39, diag 16 t +0.32; largest (amplitude-mean)/width: gam -1.35, E_g3 +1.11, E_12gg +0.77
+xi=0.001 AT   chi2 8.6 (stored 8.6) = data 1.1 + priors 7.4; largest residuals/3e-7: diag 18 t -0.56, diag 16 t +0.41, diag 20 t +0.40; largest (amplitude-mean)/width: gam -1.34, E_g3 +1.12, E_12gg +0.76
+xi=0.005 free chi2 7.0 (stored 7.0) = data 0.4 + priors 6.6; largest residuals/3e-7: row 22 t -0.25, row 22 pl +0.22, row 20 pl -0.21; largest (amplitude-mean)/width: E_g3 +1.38, gam -1.23, mix2 -0.91
+xi=0.005 AT   chi2 8.7 (stored 8.7) = data 0.6 + priors 8.1; largest residuals/3e-7: row 22 pl +0.29, row 20 pl -0.22, row 20 sp +0.19; largest (amplitude-mean)/width: E_g3 +1.38, gam -1.24, mix2 -1.08
+xi=0.02  free chi2 11.1 (stored 11.1) = data 1.6 + priors 9.6; largest residuals/3e-7: diag 16 pl -0.49, diag 16 t +0.47, diag 20 pl +0.42; largest (amplitude-mean)/width: gam -1.36, E_g3 +1.34, E_12gg +0.97
+xi=0.02  AT   chi2 11.8 (stored 11.8) = data 1.6 + priors 10.2; largest residuals/3e-7: diag 16 t +0.61, diag 20 t -0.42, diag 22 t +0.33; largest (amplitude-mean)/width: E_g3 +1.60, gam -1.30, E_12gg +0.82
+xi=0.05  free chi2 9.1 (stored 9.1) = data 1.6 + priors 7.5; largest residuals/3e-7: row 22 t +0.55, diag 16 pl -0.47, diag 20 pl +0.41; largest (amplitude-mean)/width: A_row_t_4 -1.24, gam -1.03, E_g3 +0.84
+xi=0.05  AT   chi2 9.4 (stored 9.4) = data 1.7 + priors 7.7; largest residuals/3e-7: row 22 t +0.49, diag 20 t -0.43, diag 16 t +0.43; largest (amplitude-mean)/width: A_row_t_4 -1.19, gam -1.03, E_g3 +0.92
+xi=0.1   free chi2 4.7 (stored 4.7) = data 1.0 + priors 3.7; largest residuals/3e-7: row 22 t +0.52, row 20 t -0.37, row 18 sp +0.31; largest (amplitude-mean)/width: A_diag_p_G12g -0.70, gam -0.66, A_odd_p_G12g +0.63
+xi=0.1   AT   chi2 5.3 (stored 5.3) = data 1.2 + priors 4.1; largest residuals/3e-7: row 22 t +0.60, row 20 t -0.43, row 18 sp +0.30; largest (amplitude-mean)/width: A_diag_p_G12g -0.73, A_odd_p_G12g +0.68, gam -0.66
+xi=0.15  free chi2 5.7 (stored 5.7) = data 2.0 + priors 3.6; largest residuals/3e-7: odd 15 pb -0.56, odd 17 pb +0.50, odd 21 pb -0.49; largest (amplitude-mean)/width: A_diag_t_4 -0.89, dv_row0 +0.69, dv_diag0 +0.48
+xi=0.15  AT   chi2 6.6 (stored 6.6) = data 2.3 + priors 4.3; largest residuals/3e-7: diag 22 p +0.53, diag 14 p +0.49, diag 18 p -0.49; largest (amplitude-mean)/width: A_diag_t_4 -1.09, dv_row0 +0.58, dv_diag0 +0.48
+xi=0.2   free chi2 2.7 (stored 2.7) = data 0.5 + priors 2.2; largest residuals/3e-7: odd 17 tb -0.23, odd 15 pb -0.22, odd 21 tb +0.21; largest (amplitude-mean)/width: dv_row0 +0.44, dv_row1 +0.44, A_diag_t_4 -0.40
+xi=0.2   AT   chi2 3.2 (stored 3.2) = data 0.5 + priors 2.6; largest residuals/3e-7: odd 17 tb -0.24, odd 21 tb +0.22, odd 15 pb -0.21; largest (amplitude-mean)/width: o22 -0.49, v0 +0.48, A_pl_g5 +0.43
+xi=0.3   free chi2 6.3 (stored 6.3) = data 0.7 + priors 5.6; largest residuals/3e-7: odd 15 plb +0.27, row 18 pl -0.22, row 22 pl +0.20; largest (amplitude-mean)/width: dv_row1 +1.00, A_diag_pl_bG12 -0.86, A_pl_g5 +0.75
+xi=0.3   AT   chi2 6.5 (stored 6.5) = data 0.8 + priors 5.7; largest residuals/3e-7: odd 15 plb +0.30, row 18 pl -0.24, odd 17 plb -0.23; largest (amplitude-mean)/width: dv_row1 +1.00, A_diag_pl_bG12 -0.88, A_pl_g5 +0.74
+xi=0.4   free chi2 11.0 (stored 11.0) = data 1.7 + priors 9.3; largest residuals/3e-7: row 18 pl -0.43, row 24 pl -0.39, row 20 pl +0.38; largest (amplitude-mean)/width: E_ir -1.22, A_diag_t_4 -1.11, dv_row1 +1.01
+xi=0.4   AT   chi2 12.4 (stored 12.4) = data 2.6 + priors 9.8; largest residuals/3e-7: row 18 pl -0.55, row 24 pl -0.51, row 20 pl +0.49; largest (amplitude-mean)/width: E_ir -1.53, A_diag_t_4 -1.17, dv_row1 +0.93
+xi=0.6   free chi2 13.6 (stored 13.6) = data 4.3 + priors 9.3; largest residuals/3e-7: odd 15 plb -0.75, odd 21 plb -0.73, odd 17 plb +0.71; largest (amplitude-mean)/width: A_diag_pl_G12g +1.61, A_diag_pl_Ggg -1.31, c3 +0.88
+xi=0.6   AT   chi2 15.2 (stored 15.2) = data 5.5 + priors 9.7; largest residuals/3e-7: odd 15 tb +0.80, odd 17 tb -0.75, odd 21 tb +0.70; largest (amplitude-mean)/width: A_diag_pl_G12g +1.45, A_diag_pl_Ggg -1.17, A_diag_t_G12g -1.09
+xi=0.8   free chi2 13.0 (stored 13.0) = data 1.1 + priors 11.9; largest residuals/3e-7: diag 14 t -0.42, diag 18 t +0.35, diag 22 t -0.34; largest (amplitude-mean)/width: c3 +1.62, A_diag_pl_bG4 +1.45, A_odd_t_bG4 -1.23
+xi=0.8   AT   chi2 13.5 (stored 13.5) = data 1.1 + priors 12.5; largest residuals/3e-7: diag 14 t -0.30, diag 14 pl +0.30, diag 16 pl -0.28; largest (amplitude-mean)/width: A_diag_pl_bG4 +1.65, c3 +1.62, A_diag_pl_4 +1.16
+xi=1.0   free chi2 5.4 (stored 5.4) = data 0.4 + priors 5.0; largest residuals/3e-7: row 18 sp -0.20, odd 15 plb -0.19, odd 15 tb +0.18; largest (amplitude-mean)/width: c3 +1.28, A_diag_pl_6 +0.70, E_ir -0.63
+xi=1.0   AT   chi2 5.4 (stored 5.4) = data 0.4 + priors 5.0; largest residuals/3e-7: row 18 sp -0.20, odd 15 tb +0.18, odd 15 plb -0.18; largest (amplitude-mean)/width: c3 +1.27, A_diag_pl_6 +0.69, E_ir -0.64
+xi=1.4   free chi2 4.5 (stored 4.5) = data 0.4 + priors 4.1; largest residuals/3e-7: row 18 sp -0.29, row 22 sp +0.22, row 22 c +0.21; largest (amplitude-mean)/width: c3 +0.96, E_g3 +0.58, A_diag_pl_bG4 +0.56
+xi=1.4   AT   chi2 4.6 (stored 4.6) = data 0.4 + priors 4.2; largest residuals/3e-7: row 18 sp -0.30, row 22 sp +0.22, row 22 c +0.22; largest (amplitude-mean)/width: c3 +0.95, E_g3 +0.57, A_diag_pl_bG4 +0.52
+xi=1.8   free chi2 4.0 (stored 4.0) = data 0.5 + priors 3.6; largest residuals/3e-7: row 18 sp -0.38, row 22 sp +0.29, row 22 c +0.21; largest (amplitude-mean)/width: c3 +0.78, gam +0.64, E_ir4 +0.64
+xi=1.8   AT   chi2 4.2 (stored 4.2) = data 0.5 + priors 3.7; largest residuals/3e-7: row 18 sp -0.39, row 22 sp +0.30, row 22 c +0.23; largest (amplitude-mean)/width: c3 +0.79, gam +0.64, E_ir4 +0.62
+xi=2.2   free chi2 4.9 (stored 4.9) = data 0.7 + priors 4.2; largest residuals/3e-7: row 18 sp -0.47, row 22 sp +0.42, row 24 sp -0.27; largest (amplitude-mean)/width: E_ir4 +0.95, c3 +0.78, gam +0.76
+xi=2.2   AT   chi2 5.1 (stored 5.1) = data 0.7 + priors 4.3; largest residuals/3e-7: row 18 sp -0.48, row 22 sp +0.43, row 24 sp -0.28; largest (amplitude-mean)/width: E_ir4 +0.92, c3 +0.79, gam +0.76
+xi=2.6   free chi2 6.2 (stored 6.2) = data 0.9 + priors 5.3; largest residuals/3e-7: row 22 sp +0.52, row 18 sp -0.46, row 24 sp -0.32; largest (amplitude-mean)/width: E_ir4 +1.09, gam +0.86, c3 +0.78
+xi=2.6   AT   chi2 6.5 (stored 6.5) = data 1.0 + priors 5.6; largest residuals/3e-7: row 22 sp +0.52, row 18 sp -0.46, row 24 sp -0.32; largest (amplitude-mean)/width: E_ir4 +1.09, gam +0.86, c3 +0.76
+xi=3.0   free chi2 8.4 (stored 8.4) = data 1.2 + priors 7.2; largest residuals/3e-7: row 22 sp +0.49, row 20 s -0.48, row 22 s +0.42; largest (amplitude-mean)/width: A_row_c_4 +1.00, gam +0.95, E_ir4 +0.91
+xi=3.0   AT   chi2 8.9 (stored 8.9) = data 1.2 + priors 7.7; largest residuals/3e-7: row 22 sp +0.49, row 20 s -0.43, row 22 s +0.35; largest (amplitude-mean)/width: A_row_c_4 +1.01, gam +0.95, E_ir4 +0.93
+xi=3.2   free chi2 11.0 (stored 11.0) = data 1.6 + priors 9.4; largest residuals/3e-7: row 20 s -0.61, row 22 s +0.55, row 22 sp +0.44; largest (amplitude-mean)/width: A_row_c_4 +1.22, gam +0.99, dv_diag0 +0.95
+xi=3.2   AT   chi2 11.8 (stored 11.8) = data 1.6 + priors 10.2; largest residuals/3e-7: row 20 s -0.55, row 22 s +0.46, row 22 sp +0.43; largest (amplitude-mean)/width: A_row_c_4 +1.23, gam +0.99, dv_diag0 +0.95
+xi=3.4   free chi2 14.0 (stored 14.0) = data 2.2 + priors 11.8; largest residuals/3e-7: row 20 s -0.70, row 22 s +0.64, row 20 sp -0.46; largest (amplitude-mean)/width: A_row_c_4 +1.26, dv_diag0 +1.10, gam +1.03
+xi=3.4   AT   chi2 15.0 (stored 15.0) = data 2.0 + priors 12.9; largest residuals/3e-7: row 20 s -0.61, row 22 s +0.53, row 20 sp -0.47; largest (amplitude-mean)/width: A_row_c_4 +1.27, dv_diag0 +1.11, gam +1.03
+xi=3.5   free chi2 16.9 (stored 16.9) = data 2.7 + priors 14.2; largest residuals/3e-7: row 20 s -0.74, row 22 s +0.68, row 20 sp -0.56; largest (amplitude-mean)/width: A_row_c_4 +1.29, dv_diag3 -1.26, dv_diag0 +1.22
+xi=3.5   AT   chi2 18.1 (stored 18.1) = data 2.5 + priors 15.6; largest residuals/3e-7: row 20 s -0.64, row 20 sp -0.57, row 22 s +0.55; largest (amplitude-mean)/width: dv_diag3 -1.31, A_row_c_4 +1.30, dv_diag0 +1.24
+r6   :    +0.0    -5.0   -10.0   -15.0   -20.0   -25.0   -30.0   -35.0
+xi=0.001 free chi2   11.4     9.9     8.9     8.3     8.0     8.2     8.8     9.8    r6 of highest evidence -22.6(9.5)
+xi=0.001 AT   chi2   28.5    20.1    13.7     9.4     8.3    10.5    16.4    26.1    r6 of highest evidence -19.9(3.6)
+xi=0.001 x_t/4x_p-1 [1e-5] -29.3(7.8) -22.2(7.8) -15.1(7.8) -7.9(7.7) -0.2(7.7) +7.7(7.7) +15.8(7.7) +24.0(7.7)
+xi=0.005 free chi2   11.4     9.5     8.1     7.3     6.8     6.8     7.4     8.7    r6 of highest evidence -25.3(7.1)
+xi=0.005 AT   chi2   30.5    22.5    15.7    10.5     7.2     7.7    12.0    20.3    r6 of highest evidence -22.4(3.3)
+xi=0.005 x_t/4x_p-1 [1e-5] -24.4(6.2) -19.1(6.1) -13.8(6.0) -8.7(5.9) -3.4(5.9) +1.8(5.8) +7.1(5.8) +12.3(5.7)
+xi=0.02  free chi2   18.3    15.4    13.2    11.6    10.7    10.5    10.9    11.9    r6 of highest evidence -29.0(8.2)
+xi=0.02  AT   chi2   43.7    28.2    17.3    12.1    12.4    16.1    19.1    24.1    r6 of highest evidence -18.5(3.3)
+xi=0.02  x_t/4x_p-1 [1e-5] -8.4(2.6) -4.3(2.6) -0.6(3.0) +1.7(3.2) +3.0(3.1) +4.3(2.9) +5.4(2.6) +6.7(2.3)
+xi=0.05  free chi2    9.2     9.0     8.9     9.0     9.2     9.6    10.1    10.8    r6 of highest evidence -12.7(17.9)
+xi=0.05  AT   chi2    9.7     9.4     9.3     9.3     9.6    10.1    10.7    11.6    r6 of highest evidence -14.8(15.8)
+xi=0.05  x_t/4x_p-1 [1e-5] +1.0(2.1) +1.0(2.1) +0.9(2.1) +0.9(2.1) +0.8(2.1) +0.8(2.1) +0.7(2.1) +0.6(2.0)
+xi=0.1   free chi2    4.6     4.6     4.6     4.7     4.8     5.0     5.2     5.5    r6 of highest evidence -6.3(32.4)
+xi=0.1   AT   chi2    5.0     5.0     5.1     5.2     5.4     5.6     5.9     6.3    r6 of highest evidence -1.7(31.3)
+xi=0.1   x_t/4x_p-1 [1e-5] -1.0(1.6) -1.1(1.6) -1.1(1.6) -1.2(1.6) -1.2(1.6) -1.3(1.6) -1.3(1.6) -1.4(1.6)
+free sum over xi: ln E relative to r6=0:   +0.0   +4.2   +7.5  +10.5  +12.4  +12.8  +12.1  +10.3   -> r6 = -24.3 +- 4.8   (exact -17.10)
+AT   sum over xi: ln E relative to r6=0:   +0.0  +19.9  +36.3  +49.1  +52.6  +49.5  +40.6  +25.9   -> r6 = -20.2 +- 1.9   (exact -17.10)
+constants of the flow (a: k5,r4; b: + r6; c: all):
+xi=0.001 a: x_t/4x_p-1 -25.9(8.1)e-5, chi2 12.5 -> 26.8 | b: x_t/4x_p-1 +0.2(8.1)e-5, chi2 8.2 -> 8.4 | c: x_t/4x_p-1 -4.6(7.7)e-5, chi2 8.1 -> 8.6
+xi=0.005 a: x_t/4x_p-1 -21.8(6.3)e-5, chi2 12.3 -> 27.3 | b: x_t/4x_p-1 -3.6(6.1)e-5, chi2 7.4 -> 7.8 | c: x_t/4x_p-1 -6.4(5.9)e-5, chi2 7.0 -> 8.7
+xi=0.02  a: x_t/4x_p-1 -7.2(2.3)e-5, chi2 18.7 -> 32.2 | b: x_t/4x_p-1 +1.8(3.0)e-5, chi2 11.7 -> 12.2 | c: x_t/4x_p-1 +2.3(3.1)e-5, chi2 11.1 -> 11.8
+xi=0.05  a: x_t/4x_p-1 +0.7(2.1)e-5, chi2 9.5 -> 10.0 | b: x_t/4x_p-1 +0.6(2.0)e-5, chi2 9.6 -> 9.8 | c: x_t/4x_p-1 +0.9(2.1)e-5, chi2 9.1 -> 9.4
+xi=0.1   a: x_t/4x_p-1 -1.0(1.6)e-5, chi2 4.7 -> 5.1 | b: x_t/4x_p-1 -1.2(1.6)e-5, chi2 5.0 -> 5.5 | c: x_t/4x_p-1 -1.2(1.6)e-5, chi2 4.7 -> 5.3
+prior width 2 instead of 10 of the g^6 amplitude of x_t:
+xi=0.001 x_t/4x_p-1 -4.7(7.7)e-5, chi2 8.1 -> 8.6   (width 10: -4.6(7.7)e-5, 8.1 -> 8.6)
+xi=0.005 x_t/4x_p-1 -6.4(5.9)e-5, chi2 7.0 -> 8.7   (width 10: -6.4(5.9)e-5, 7.0 -> 8.7)
+xi=0.02  x_t/4x_p-1 +2.1(3.1)e-5, chi2 11.7 -> 12.3   (width 10: +2.3(3.1)e-5, 11.1 -> 11.8)
+xi=0.05  x_t/4x_p-1 +0.7(2.0)e-5, chi2 9.4 -> 9.7   (width 10: +0.9(2.1)e-5, 9.1 -> 9.4)
+xi=0.1   x_t/4x_p-1 -1.2(1.6)e-5, chi2 4.7 -> 5.3   (width 10: -1.2(1.6)e-5, 4.7 -> 5.3)
+xi=0.15  x_t/4x_p-1 -1.1(1.0)e-5, chi2 6.3 -> 7.6   (width 10: -0.8(1.1)e-5, 5.7 -> 6.6)
+xi=0.2   x_t/4x_p-1 -0.6(0.7)e-5, chi2 4.0 -> 4.9   (width 10: -0.1(0.8)e-5, 2.7 -> 3.2)
+xi=0.3   x_t/4x_p-1 -0.4(0.7)e-5, chi2 6.6 -> 7.0   (width 10: -0.2(0.8)e-5, 6.3 -> 6.5)
+xi=0.4   x_t/4x_p-1 -0.6(0.8)e-5, chi2 11.0 -> 12.4   (width 10: -0.6(0.8)e-5, 11.0 -> 12.4)
+xi=0.6   x_t/4x_p-1 -0.5(0.9)e-5, chi2 13.6 -> 15.2   (width 10: -0.5(0.9)e-5, 13.6 -> 15.2)
+prior width of gamma(20):
+xi=0.001 free width 0.1  chi2   8.1  gamma -0.1348(155)  x_t/4x_p-1 -4.6(7.7)e-5  4x_p*x_plaq-1 +2.6(8.1)e-5
+xi=0.001 free width 0.3  chi2   6.4  gamma -0.1375(142)  x_t/4x_p-1 -4.8(7.7)e-5  4x_p*x_plaq-1 +2.7(8.1)e-5
+xi=0.001 free width 1.0  chi2   6.3  gamma -0.1377(141)  x_t/4x_p-1 -4.8(7.7)e-5  4x_p*x_plaq-1 +2.7(8.1)e-5
+xi=0.001 AT   width 0.1  chi2   8.6  gamma -0.1343(158)
+xi=0.001 AT   width 0.3  chi2   6.9  gamma -0.1367(147)
+xi=0.001 AT   width 1.0  chi2   6.7  gamma -0.1369(145)
+xi=0.005 free width 0.1  chi2   7.0  gamma -0.1229(186)  x_t/4x_p-1 -6.4(5.9)e-5  4x_p*x_plaq-1 +1.8(6.9)e-5
+xi=0.005 free width 0.3  chi2   5.6  gamma -0.1262(189)  x_t/4x_p-1 -6.4(5.9)e-5  4x_p*x_plaq-1 +1.9(6.9)e-5
+xi=0.005 free width 1.0  chi2   5.5  gamma -0.1265(189)  x_t/4x_p-1 -6.5(5.9)e-5  4x_p*x_plaq-1 +1.9(6.8)e-5
+xi=0.005 AT   width 0.1  chi2   8.7  gamma -0.1245(173)
+xi=0.005 AT   width 0.3  chi2   7.3  gamma -0.1277(165)
+xi=0.005 AT   width 1.0  chi2   7.1  gamma -0.1280(163)
+xi=0.02  free width 0.1  chi2  11.1  gamma -0.1364(70)  x_t/4x_p-1 +2.3(3.1)e-5  4x_p*x_plaq-1 +0.0(1.3)e-5
+xi=0.02  free width 0.3  chi2   9.5  gamma -0.1377(68)  x_t/4x_p-1 +2.7(3.2)e-5  4x_p*x_plaq-1 -0.0(1.4)e-5
+xi=0.02  free width 1.0  chi2   9.3  gamma -0.1378(67)  x_t/4x_p-1 +2.8(3.2)e-5  4x_p*x_plaq-1 -0.0(1.4)e-5
+xi=0.02  AT   width 0.1  chi2  11.8  gamma -0.1303(50)
+xi=0.02  AT   width 0.3  chi2  10.3  gamma -0.1303(50)
+xi=0.02  AT   width 1.0  chi2  10.1  gamma -0.1303(50)
+xi=0.05  free width 0.1  chi2   9.1  gamma -0.1028(21)  x_t/4x_p-1 +0.9(2.1)e-5  4x_p*x_plaq-1 -0.0(1.7)e-5
+xi=0.05  free width 0.3  chi2   8.1  gamma -0.1029(21)  x_t/4x_p-1 +0.9(2.1)e-5  4x_p*x_plaq-1 -0.0(1.7)e-5
+xi=0.05  free width 1.0  chi2   8.0  gamma -0.1029(21)  x_t/4x_p-1 +0.9(2.1)e-5  4x_p*x_plaq-1 -0.0(1.7)e-5
+xi=0.05  AT   width 0.1  chi2   9.4  gamma -0.1027(20)
+xi=0.05  AT   width 0.3  chi2   8.5  gamma -0.1027(20)
+xi=0.05  AT   width 1.0  chi2   8.4  gamma -0.1027(20)
+xi=0.1   free width 0.1  chi2   4.7  gamma -0.0660(8)  x_t/4x_p-1 -1.2(1.6)e-5  4x_p*x_plaq-1 -0.0(1.0)e-5
+xi=0.1   free width 0.3  chi2   4.3  gamma -0.0660(8)  x_t/4x_p-1 -1.2(1.6)e-5  4x_p*x_plaq-1 -0.0(1.0)e-5
+xi=0.1   free width 1.0  chi2   4.3  gamma -0.0660(8)  x_t/4x_p-1 -1.2(1.6)e-5  4x_p*x_plaq-1 -0.0(1.0)e-5
+xi=0.1   AT   width 0.1  chi2   5.3  gamma -0.0661(8)
+xi=0.1   AT   width 0.3  chi2   4.9  gamma -0.0661(8)
+xi=0.1   AT   width 1.0  chi2   4.9  gamma -0.0661(8)
+xi=0.15  free width 0.1  chi2   5.7  gamma -0.0407(4)  x_t/4x_p-1 -0.8(1.1)e-5  4x_p*x_plaq-1 +0.6(0.8)e-5
+xi=0.15  free width 0.3  chi2   5.5  gamma -0.0407(4)  x_t/4x_p-1 -0.8(1.1)e-5  4x_p*x_plaq-1 +0.6(0.8)e-5
+xi=0.15  free width 1.0  chi2   5.5  gamma -0.0407(4)  x_t/4x_p-1 -0.8(1.1)e-5  4x_p*x_plaq-1 +0.6(0.8)e-5
+xi=0.15  AT   width 0.1  chi2   6.6  gamma -0.0407(4)
+xi=0.15  AT   width 0.3  chi2   6.4  gamma -0.0407(4)
+xi=0.15  AT   width 1.0  chi2   6.4  gamma -0.0407(4)
+xi=0.2   free width 0.1  chi2   2.7  gamma -0.0198(3)  x_t/4x_p-1 -0.1(0.8)e-5  4x_p*x_plaq-1 +0.3(0.7)e-5
+xi=0.2   free width 0.3  chi2   2.7  gamma -0.0198(3)  x_t/4x_p-1 -0.1(0.8)e-5  4x_p*x_plaq-1 +0.3(0.7)e-5
+xi=0.2   free width 1.0  chi2   2.7  gamma -0.0198(3)  x_t/4x_p-1 -0.1(0.8)e-5  4x_p*x_plaq-1 +0.3(0.7)e-5
+xi=0.2   AT   width 0.1  chi2   3.2  gamma -0.0198(3)
+xi=0.2   AT   width 0.3  chi2   3.1  gamma -0.0198(3)
+xi=0.2   AT   width 1.0  chi2   3.1  gamma -0.0198(3)

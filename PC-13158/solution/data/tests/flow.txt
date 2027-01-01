@@ -1,0 +1,7 @@
+(i) KT point, SU(2)
+  order g   : [[-0.35355, 1.22474], [1.22474, 1.06066]]  eigenvalues [-1.06066  1.76777]  ratio -0.60000 (exact -3/5)
+  order g^2 : [[0.91667, 0.72169], [0.72169, 1.75]]
+  commutator of the two matrices: largest element 8.6e-09;  off-diagonal/(difference of the diagonal): 0.86603, 0.86603
+(ii) four-state Potts point, S4
+  x_sigma : 1/8 +0.0883883 g -0.144967 g^2
+  x_p     : 1/8 +0.0883883 g -0.144964 g^2

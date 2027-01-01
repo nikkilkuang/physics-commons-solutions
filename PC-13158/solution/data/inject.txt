@@ -1,0 +1,7 @@
+xi=0.2 | inject s 0.002: recovered 1.000 of it, delta=+0.00205(4) = 47 sigma | inject t 0.01: recovered 1.000 of it, delta=+0.00953(50) = 19 sigma | inject c 0.01: recovered 1.000 of it, delta=+0.00999(30) = 34 sigma 
+xi=0.4 | inject s 0.002: recovered 1.000 of it, delta=+0.00200(4) = 53 sigma | inject t 0.01: recovered 1.000 of it, delta=+0.00997(33) = 30 sigma | inject c 0.01: recovered 1.000 of it, delta=+0.01001(29) = 35 sigma 
+xi=0.6 | inject s 0.002: recovered 1.000 of it, delta=+0.00201(1) = 171 sigma | inject t 0.01: recovered 1.000 of it, delta=+0.00999(10) = 95 sigma | inject c 0.01: recovered 1.000 of it, delta=+0.01006(10) = 104 sigma 
+xi=0.8 | inject s 0.002: recovered 1.000 of it, delta=+0.00200(4) = 50 sigma | inject t 0.01: recovered 1.000 of it, delta=+0.01002(28) = 36 sigma | inject c 0.01: recovered 1.000 of it, delta=+0.01003(40) = 25 sigma 
+xi=1.0 | inject s 0.002: recovered 1.000 of it, delta=+0.00201(10) = 20 sigma | inject t 0.01: recovered 1.000 of it, delta=+0.00995(61) = 16 sigma | inject c 0.01: recovered 1.000 of it, delta=+0.01003(112) = 9 sigma 
+xi=1.4 | inject s 0.002: recovered 1.000 of it, delta=+0.00202(33) = 6 sigma | inject t 0.01: recovered 1.000 of it, delta=+0.00969(175) = 6 sigma | inject c 0.01: recovered 1.000 of it, delta=+0.01001(331) = 3 sigma 
+xi=1.8 | inject s 0.002: recovered 1.000 of it, delta=+0.00207(59) = 4 sigma | inject t 0.01: recovered 1.000 of it, delta=+0.00871(292) = 3 sigma | inject c 0.01: recovered 1.000 of it, delta=+0.00986(617) = 2 sigma 

@@ -1,0 +1,12 @@
+diag open n 16 5702887 serial/par rel diff 0.0 symmetry 1.1812459935992941e-14 t 0.071 0.023
+diag open n 17 14930352 serial/par rel diff 0.0 symmetry 1.2745181132923762e-14 t 0.22 0.054
+diag open n 18 39088169 serial/par rel diff 0.0 symmetry 4.7616630790207394e-14 t 0.654 0.138
+row open n 17 2744210 serial/par 0.0 symmetry 1.41183533840162e-15
+row open n 18 6625109 serial/par 0.0 symmetry 2.6287415893275335e-14
+row open n 19 15994428 serial/par 0.0 symmetry 1.4954381017853013e-15
+row reduced L 20 K 0 symmetry 9.51067387259582e-19
+row reduced L 20 K 1 symmetry 3.2189780199989505e-18
+diag reduced N 18 0 1 symmetry 5.442147834776965e-19
+diag reduced N 18 0 -1 symmetry 1.003026599087173e-18
+diag reduced N 18 1 1 symmetry 1.9832060748068223e-18
+diag reduced N 18 1 -1 symmetry 9.276029749671632e-19

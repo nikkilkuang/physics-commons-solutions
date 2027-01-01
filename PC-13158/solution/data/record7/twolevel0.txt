@@ -1,0 +1,30 @@
+xi=0.001 d 12: gap0=2105  M=911 (two-level fit 910)  delta=-670 (-642)  S=1305.9 (fit 1293.8 +- 57.2)  difference/error +0.2
+xi=0.001 d 14: gap0=1489  M=645 (two-level fit 644)  delta=-319 (-311)  S=823.6 (fit 819.9 +- 34.3)  difference/error +0.1
+xi=0.001 d 16: gap0=1100  M=476 (two-level fit 477)  delta=-79 (-90)  S=517.3 (fit 522.8 +- 23.8)  difference/error -0.2
+xi=0.001 d 18: gap0=842  M=364 (two-level fit 365)  delta=+52 (+67)  S=339.4 (fit 332.1 +- 20.6)  difference/error +0.4
+xi=0.001 d 20: gap0=663  M=287 (two-level fit 288)  delta=+183 (+184)  S=209.6 (fit 209.6 +- 18.3)  difference/error +0.0
+xi=0.001 r 16: gap0=268  M=116 (two-level fit 113)  delta=+213 (+224)  S=51.1 (fit 46.6 +- 10.5)  difference/error +0.4
+xi=0.001 r 18: gap0=129  M=56 (two-level fit 61)  delta=+314 (+318)  S=9.7 (fit 11.0 +- 6.5)  difference/error -0.2
+xi=0.001 r 20: gap0=37  M=16 (two-level fit 29)  delta=+389 (+387)  S=0.7 (fit 2.1 +- 2.4)  difference/error -0.6
+xi=0.005 d 12: gap0=2105  M=911 (two-level fit 900)  delta=+830 (+863)  S=586.5 (fit 568.3 +- 36.3)  difference/error +0.5
+xi=0.005 d 14: gap0=1489  M=645 (two-level fit 637)  delta=+1342 (+1357)  S=259.5 (fit 252.0 +- 19.0)  difference/error +0.4
+xi=0.005 d 16: gap0=1100  M=476 (two-level fit 471)  delta=+1716 (+1721)  S=123.3 (fit 120.6 +- 11.3)  difference/error +0.2
+xi=0.005 d 18: gap0=842  M=364 (two-level fit 361)  delta=+2006 (+2007)  S=64.2 (fit 63.1 +- 7.3)  difference/error +0.1
+xi=0.005 d 20: gap0=663  M=287 (two-level fit 284)  delta=+2240 (+2240)  S=36.2 (fit 35.6 +- 4.9)  difference/error +0.1
+xi=0.005 r 16: gap0=268  M=116 (two-level fit 112)  delta=+1587 (+1596)  S=8.5 (fit 7.7 +- 1.9)  difference/error +0.4
+xi=0.005 r 18: gap0=129  M=56 (two-level fit 60)  delta=+1815 (+1822)  S=1.7 (fit 2.0 +- 1.1)  difference/error -0.2
+xi=0.005 r 20: gap0=37  M=16 (two-level fit 28)  delta=+2006 (+2011)  S=0.1 (fit 0.4 +- 0.5)  difference/error -0.6
+xi=0, d 8: the two levels cross at T=None
+xi=0, d 10: the two levels cross at T=None
+xi=0, d 12: the two levels cross at T=0.6570614829302283
+xi=0, d 14: the two levels cross at T=0.6580838820063757
+xi=0, d 16: the two levels cross at T=0.6586636682931064
+xi=0, d 18: the two levels cross at T=0.6590166105394035
+xi=0, d 20: the two levels cross at T=0.659243844037805
+xi=0, r 8: the two levels cross at T=None
+xi=0, r 10: the two levels cross at T=0.6569344434662638
+xi=0, r 12: the two levels cross at T=0.658352525271669
+xi=0, r 14: the two levels cross at T=0.6590918526993079
+xi=0, r 16: the two levels cross at T=0.6594951525062757
+xi=0, r 18: the two levels cross at T=0.6597221100692892
+xi=0, r 20: the two levels cross at T=0.6598522096018229

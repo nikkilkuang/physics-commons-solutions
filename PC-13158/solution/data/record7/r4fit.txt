@@ -1,0 +1,5 @@
+0   5 fits with error below .003: weighted mean 8.00973, range 8.0093...8.0116
+t   18 fits with error below .003: weighted mean 8.00997, range 8.0090...8.0120
+pl  20 fits with error below .003: weighted mean 8.00998, range 8.0099...8.0108
+h   19 fits with error below .003: weighted mean 8.00998, range 8.0094...8.0125
+all: weighted mean 8.00998, median 8.00998 (exact 8.00998)

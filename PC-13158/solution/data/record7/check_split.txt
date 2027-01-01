@@ -1,0 +1,20 @@
+xi=0.001 not done (x_t is not split by g)
+xi=0.005 not done (x_t is not split by g)
+xi=0.02 not done (x_t is not split by g)
+xi=0.05 not done (x_t is not split by g)
+xi=0.1  not done (x_t is not split by g)
+xi=0.15 not done (x_t is not split by g)
+xi=0.2  not done (x_t is not split by g)
+xi=0.3  not done (x_t is not split by g)
+xi=0.4  not done (x_t is not split by g)
+xi=0.6  not done (x_t is not split by g)
+xi=0.8  g(20)=0.0102 w(20)=1.706 g(N=11)=0.0159 g(N=21)=0.0051 seven free: chi2 12.3 pair means 0.999997(9) | run +0.2: pair means +1.07e-04, x_t/4x_p +9.93e-05, chi2 +561.5 | run -0.2: pair means -9.72e-05, x_t/4x_p -8.86e-05, chi2 +376.0 | pow +0.2: pair means +1.13e-04, x_t/4x_p +1.08e-04, chi2 +570.4 | pow -0.2: pair means -1.04e-04, x_t/4x_p -9.57e-05, chi2 +384.6
+xi=1.0  g(20)=0.0141 w(20)=1.485 g(N=11)=0.0209 g(N=21)=0.0077 seven free: chi2 5.1 pair means 0.999998(20) | run +0.2: pair means +1.74e-04, x_t/4x_p +1.44e-04, chi2 +158.4 | run -0.2: pair means -1.65e-04, x_t/4x_p -1.72e-04, chi2 +176.2 | pow +0.2: pair means +1.91e-04, x_t/4x_p +1.55e-04, chi2 +162.6 | pow -0.2: pair means -1.80e-04, x_t/4x_p -1.83e-04, chi2 +184.0
+xi=1.4  g(20)=0.0236 w(20)=1.140 g(N=11)=0.0325 g(N=21)=0.0144 seven free: chi2 4.3 pair means 0.999998(86) | run +0.2: pair means +4.29e-04, x_t/4x_p +1.47e-04, chi2 +109.3 | run -0.2: pair means -3.02e-04, x_t/4x_p -1.96e-04, chi2 +223.6 | pow +0.2: pair means +5.05e-04, x_t/4x_p +1.55e-04, chi2 +117.5 | pow -0.2: pair means -3.68e-04, x_t/4x_p -2.14e-04, chi2 +248.9
+xi=1.8  g(20)=0.0346 w(20)=0.865 g(N=11)=0.0452 g(N=21)=0.0230 seven free: chi2 4.0 pair means 0.999997(223) | run +0.2: pair means +4.19e-04, x_t/4x_p +6.62e-05, chi2 +93.5 | run -0.2: pair means -4.39e-04, x_t/4x_p -1.40e-04, chi2 +99.2 | pow +0.2: pair means +6.27e-04, x_t/4x_p +8.99e-05, chi2 +103.0 | pow -0.2: pair means -6.52e-04, x_t/4x_p -1.65e-04, chi2 +109.1
+xi=2.2  g(20)=0.0456 w(20)=0.630 g(N=11)=0.0569 g(N=21)=0.0325 seven free: chi2 4.8 pair means 0.999976(402) | run +0.2: pair means +5.33e-04, x_t/4x_p +1.24e-04, chi2 +46.3 | run -0.2: pair means -6.20e-04, x_t/4x_p -2.71e-04, chi2 +50.9 | pow +0.2: pair means +1.10e-03, x_t/4x_p +1.51e-04, chi2 +45.6 | pow -0.2: pair means -1.19e-03, x_t/4x_p -2.88e-04, chi2 +50.5
+xi=2.6  g(20)=0.0554 w(20)=0.423 g(N=11)=0.0664 g(N=21)=0.0422 seven free: chi2 6.0 pair means 0.999952(698) | run +0.2: pair means +1.19e-03, x_t/4x_p -7.05e-06, chi2 +17.3 | run -0.2: pair means -1.26e-03, x_t/4x_p -2.77e-04, chi2 +17.5 | pow +0.2: pair means +2.45e-03, x_t/4x_p +1.70e-04, chi2 +14.0 | pow -0.2: pair means -2.52e-03, x_t/4x_p -3.70e-04, chi2 +14.2
+xi=3.0  g(20)=0.0630 w(20)=0.238 g(N=11)=0.0727 g(N=21)=0.0509 seven free: chi2 7.7 pair means 0.999963(1226) | run +0.2: pair means +2.41e-03, x_t/4x_p +1.97e-04, chi2 +6.6 | run -0.2: pair means -2.46e-03, x_t/4x_p -5.72e-04, chi2 +4.7 | pow +0.2: pair means +4.78e-03, x_t/4x_p +5.34e-04, chi2 +3.9 | pow -0.2: pair means -4.81e-03, x_t/4x_p -6.83e-04, chi2 +2.3
+xi=3.2  g(20)=0.0658 w(20)=0.153 g(N=11)=0.0745 g(N=21)=0.0547 seven free: chi2 9.6 pair means 0.999965(1564) | run +0.2: pair means +3.23e-03, x_t/4x_p +2.94e-04, chi2 +4.2 | run -0.2: pair means -3.25e-03, x_t/4x_p -6.25e-04, chi2 +2.1 | pow +0.2: pair means +6.32e-03, x_t/4x_p +5.91e-04, chi2 +1.9 | pow -0.2: pair means -6.32e-03, x_t/4x_p -6.14e-04, chi2 +0.5
+xi=3.4  g(20)=0.0678 w(20)=0.072 g(N=11)=0.0755 g(N=21)=0.0579 seven free: chi2 11.4 pair means 0.999918(1923) | run +0.2: pair means +4.14e-03, x_t/4x_p +1.99e-04, chi2 +2.5 | run -0.2: pair means -4.17e-03, x_t/4x_p -5.93e-04, chi2 +0.8 | pow +0.2: pair means +8.09e-03, x_t/4x_p +3.86e-04, chi2 +0.6 | pow -0.2: pair means -8.09e-03, x_t/4x_p -4.17e-04, chi2 -0.1
+xi=3.5  g(20)=0.0685 w(20)=0.032 g(N=11)=0.0756 g(N=21)=0.0593 seven free: chi2 13.3 pair means 0.999818(2071) | run +0.2: pair means +4.55e-03, x_t/4x_p +4.31e-05, chi2 +1.9 | run -0.2: pair means -4.58e-03, x_t/4x_p -4.20e-04, chi2 +0.4 | pow +0.2: pair means +8.92e-03, x_t/4x_p +1.77e-04, chi2 +0.2 | pow -0.2: pair means -8.92e-03, x_t/4x_p -1.86e-04, chi2 -0.1

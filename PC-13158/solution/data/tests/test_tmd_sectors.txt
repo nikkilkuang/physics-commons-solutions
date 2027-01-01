@@ -1,0 +1,21 @@
+N 2 dim 7 V sym 0.0 [V,S2] 0.0 [V,P] 0.0
+  K=0 P=+1 dim 3 V-spectrum diff 8.9e-16 asym 0.0e+00 Q/M-spectrum diff 2.2e-16  max|Im| 0.00e+00
+  K=0 P=-1 dim 2 V-spectrum diff 8.9e-16 asym 0.0e+00 Q/M-spectrum diff 8.9e-16  max|Im| 0.00e+00
+  K=1 P=+1 dim 1 V-spectrum diff 8.9e-16 asym 0.0e+00 Q/M-spectrum diff 1.8e-15  max|Im| 0.00e+00
+  K=1 P=-1 dim 1 V-spectrum diff 8.9e-16 asym 0.0e+00
+N 3 dim 18 V sym 0.0 [V,S2] 0.0 [V,P] 0.0
+  K=0 P=+1 dim 5 V-spectrum diff 2.7e-15 asym 8.9e-16 Q/M-spectrum diff 7.1e-15  max|Im| 0.00e+00
+  K=0 P=-1 dim 3 V-spectrum diff 4.4e-16 asym 0.0e+00 Q/M-spectrum diff 2.2e-16  max|Im| 0.00e+00
+N 4 dim 47 V sym 0.0 [V,S2] 2.220446049250313e-16 [V,P] 2.220446049250313e-16
+  K=0 P=+1 dim 9 V-spectrum diff 2.3e-14 asym 8.9e-16 Q/M-spectrum diff 2.8e-14  max|Im| 0.00e+00
+  K=0 P=-1 dim 6 V-spectrum diff 4.4e-15 asym 4.4e-16 Q/M-spectrum diff 1.6e-14  max|Im| 0.00e+00
+  K=1 P=+1 dim 6 V-spectrum diff 1.1e-14 asym 4.4e-16 Q/M-spectrum diff 8.5e-14  max|Im| 2.71e+00
+  K=1 P=-1 dim 6 V-spectrum diff 1.1e-14 asym 8.9e-16
+N 5 dim 123 V sym 0.0 [V,S2] 2.220446049250313e-16 [V,P] 2.220446049250313e-16
+  K=0 P=+1 dim 16 V-spectrum diff 7.1e-14 asym 1.8e-15 Q/M-spectrum diff 5.0e-14  max|Im| 1.25e+00
+  K=0 P=-1 dim 11 V-spectrum diff 7.1e-15 asym 1.2e-16 Q/M-spectrum diff 3.4e-14  max|Im| 1.45e-16
+N 6 dim 322 V sym 0.0 [V,S2] 8.881784197001252e-16 [V,P] 8.881784197001252e-16
+  K=0 P=+1 dim 34 V-spectrum diff 7.1e-14 asym 3.6e-15 Q/M-spectrum diff 1.3e-13  max|Im| 3.83e+00
+  K=0 P=-1 dim 26 V-spectrum diff 4.3e-14 asym 3.6e-15 Q/M-spectrum diff 9.2e-14  max|Im| 3.71e+00
+  K=1 P=+1 dim 26 V-spectrum diff 5.7e-14 asym 3.6e-15 Q/M-spectrum diff 5.5e-12  max|Im| 6.49e+01
+  K=1 P=-1 dim 26 V-spectrum diff 8.5e-14 asym 3.6e-15

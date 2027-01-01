@@ -1,0 +1,32 @@
+== taboovv.py .109,.2 7
+112 values, 68 parameters, x in (0.109,0.2), degree 7; weighted rms 0.75
+HA,RU,RT,RW = ['+2.54058(0.00022)', '-24.04277(0.00381)', '-0.81627(0.00188)', '+0.28712(0.00049)']
+== taboovv.py .109,.2 6
+112 values, 60 parameters, x in (0.109,0.2), degree 6; weighted rms 0.81
+HA,RU,RT,RW = ['+2.54052(0.00022)', '-24.04499(0.00302)', '-0.81608(0.00120)', '+0.28768(0.00031)']
+== taboovv.py .109,.185 5
+104 values, 52 parameters, x in (0.109,0.185), degree 5; weighted rms 0.98
+HA,RU,RT,RW = ['+2.54052(0.00027)', '-24.04628(0.00558)', '-0.81440(0.00268)', '+0.28589(0.00074)']
+== taboovv.py .113,.2 6
+104 values, 60 parameters, x in (0.113,0.2), degree 6; weighted rms 0.74
+HA,RU,RT,RW = ['+2.54069(0.00028)', '-24.04394(0.00293)', '-0.81620(0.00125)', '+0.28756(0.00031)']
+== taboovv.py .109,.2 7 p   (one level: only HA and RU are separately determined)
+28 values, 20 parameters, x in (0.109,0.2), degree 7; weighted rms 1.14
+HA,RU,RT,RW = ['+2.54372(0.00103)', '-24.07935(0.04157)', '+0.01845(0.00006)', '+0.21543(0.00074)']
+== taboovv.py .109,.2 7 pl   (one level: only HA and RU are separately determined)
+28 values, 20 parameters, x in (0.109,0.2), degree 7; weighted rms 0.04
+HA,RU,RT,RW = ['+2.54016(0.00002)', '-24.05092(0.00039)', '+252.29622(0.00002)', '-64.81792(0.00006)']
+== taboovv.py .109,.2 7 t   (one level: only HA and RU are separately determined)
+28 values, 20 parameters, x in (0.109,0.2), degree 7; weighted rms 0.02
+HA,RU,RT,RW = ['+2.54015(0.00001)', '-24.03948(0.00013)', '-0.01624(0.00001)', '+0.03581(0.00004)']
+== taboovv.py .109,.2 7
+112 values, 68 parameters, x in (0.109,0.2), degree 7; weighted rms 0.75
+HA,RU,RT,RW = ['+2.54058(0.00022)', '-24.04277(0.00381)', '-0.81627(0.00188)', '+0.28712(0.00049)']
+  0  diag largest residual 3.5e-05   smooth part at x=.125,.135,.145,.155,.165: [-0.0101, -0.0274, -0.0333, -0.0338, -0.0318]
+  0  row  largest residual 2.6e-05   smooth part at x=.125,.135,.145,.155,.165: [-0.0045, -0.0283, -0.0381, -0.0408, -0.0403]
+  p  diag largest residual 1.6e-02   smooth part at x=.125,.135,.145,.155,.165: [-0.5707, -0.5104, -0.4528, -0.4002, -0.3515]
+  p  row  largest residual 1.5e-02   smooth part at x=.125,.135,.145,.155,.165: [-0.5699, -0.5223, -0.4773, -0.4385, -0.409]
+  pl diag largest residual 2.6e-02   smooth part at x=.125,.135,.145,.155,.165: [4.1279, 3.8583, 3.7067, 3.6633, 3.7266]
+  pl row  largest residual 2.4e-02   smooth part at x=.125,.135,.145,.155,.165: [3.8506, 3.6525, 3.5649, 3.5874, 3.7282]
+  t  diag largest residual 6.0e-03   smooth part at x=.125,.135,.145,.155,.165: [2.6012, 2.3681, 2.1708, 1.9956, 1.8333]
+  t  row  largest residual 5.4e-03   smooth part at x=.125,.135,.145,.155,.165: [0.5122, 0.2071, -0.0659, -0.325, -0.5853]

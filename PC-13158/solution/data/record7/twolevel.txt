@@ -1,0 +1,97 @@
+60 distances (.0032...0.2416), 18 parameters: rms relative difference 0.0069, largest 0.0269
+parameters: D10=0.98(0.06) D11=0.73(0.08) D12=0.01(0.03) D20=-1.95(0.16) D21=-1.99(0.49) D30=3.48(0.38) D31=3.71(1.35) rd=0.21(0.28) ud=0.16(0.07) vd=-0.86(0.09) Ad=2.54(0.04) Bd=-0.63(0.08) rr=0.07(0.26) ur=0.31(0.03) vr=-0.32(0.04) Ar=0.12(0.03) Br=-0.79(0.07) mu=-0.14(0.18)
+check with the temperature derivatives (not fitted): 60 values between -2.62 and 1.60, 7 parameters: rms difference 0.065, largest 0.168
+xi=0.001 diag  8: E2-E1=0.04944 cos=-0.431 M=+0.02247 S=E_t-E1=3538.2(78.5;208.5)e-5 | derivative -2.486, from psi -2.486 | largest variation: c^1.5 term, derivatives
+xi=0.001 diag 10: E2-E1=0.02995 cos=-0.395 M=+0.01368 S=E_t-E1=2089.1(42.6;104.9)e-5 | derivative -2.570, from psi -2.569 | largest variation: c^1.5 term, derivatives
+xi=0.001 diag 12: E2-E1=0.01942 cos=-0.332 M=+0.00910 S=E_t-E1=1293.8(24.8;57.2)e-5 | derivative -2.622, from psi -2.618 | largest variation: c^1.5 term, derivatives
+xi=0.001 diag 14: E2-E1=0.01328 cos=-0.235 M=+0.00644 S=E_t-E1=819.9(15.4;34.3)e-5 | derivative -2.623, from psi -2.618 | largest variation: c^1.5 term, derivatives
+xi=0.001 diag 16: E2-E1=0.00956 cos=-0.094 M=+0.00477 S=E_t-E1=522.8(10.4;23.8)e-5 | derivative -2.535, from psi -2.537 | largest variation: c^1.5 term, derivatives
+xi=0.001 diag 18: E2-E1=0.00731 cos=+0.091 M=+0.00365 S=E_t-E1=332.1(7.9;20.6)e-5 | derivative -2.310, from psi -2.327 | largest variation: temperature derivatives fitted too
+xi=0.001 diag 20: E2-E1=0.00602 cos=+0.304 M=+0.00288 S=E_t-E1=209.6(6.4;18.3)e-5 | derivative -1.920, from psi -1.957 | largest variation: c^1.5 term, derivatives
+xi=0.001 diag 22: E2-E1=0.00539 cos=+0.509 M=+0.00232 S=E_t-E1=132.2(5.1;16.8)e-5 | derivative -1.408, from psi -1.462 | largest variation: c^1.5 term, derivatives
+xi=0.001 row  12: E2-E1=0.00711 cos=-0.153 M=+0.00358 S=E_t-E1=409.6(18.0;46.4)e-5 | derivative -2.181, from psi -2.343 | largest variation: c^1.5 term, derivatives
+xi=0.001 row  14: E2-E1=0.00424 cos=+0.221 M=+0.00201 S=E_t-E1=165.0(10.9;21.3)e-5 | derivative -1.859, from psi -1.891 | largest variation: c^1.5 term, derivatives
+xi=0.001 row  16: E2-E1=0.00315 cos=+0.704 M=+0.00113 S=E_t-E1=46.6(5.9;10.5)e-5 | derivative -0.765, from psi -0.695 | largest variation: temperature derivatives fitted too
+xi=0.001 row  18: E2-E1=0.00333 cos=+0.934 M=+0.00061 S=E_t-E1=11.0(2.8;6.5)e-5 | derivative +0.451, from psi +0.414 | largest variation: M quadratic in ln l
+xi=0.001 row  20: E2-E1=0.00390 cos=+0.989 M=+0.00029 S=E_t-E1=2.1(1.2;2.4)e-5 | derivative +1.108, from psi +0.991 | largest variation: M quadratic, derivatives
+xi=0.001 row  22: E2-E1=0.00446 cos=+0.999 M=+0.00008 S=E_t-E1=0.2(0.3;2.5)e-5 | derivative +1.429, from psi +1.277 | largest variation: M quadratic in ln l
+xi=0.001 row  24: E2-E1=0.00493 cos=+1.000 M=-0.00005 S=E_t-E1=0.1(0.2;6.1)e-5 | derivative +1.599, from psi +1.431 | largest variation: M quadratic in ln l
+xi=0.005 diag  8: E2-E1=0.04541 cos=-0.233 M=+0.02221 S=E_t-E1=2798.6(69.0;162.3)e-5 | derivative -2.409, from psi -2.376 | largest variation: c^1.5 term, derivatives
+xi=0.005 diag 10: E2-E1=0.02725 cos=+0.051 M=+0.01352 S=E_t-E1=1293.0(36.7;75.5)e-5 | derivative -2.210, from psi -2.149 | largest variation: c^1.5 term, derivatives
+xi=0.005 diag 12: E2-E1=0.02003 cos=+0.433 M=+0.00900 S=E_t-E1=568.3(18.3;36.3)e-5 | derivative -1.561, from psi -1.477 | largest variation: c^1.5 term, derivatives
+xi=0.005 diag 14: E2-E1=0.01861 cos=+0.729 M=+0.00637 S=E_t-E1=252.0(8.5;19.0)e-5 | derivative -0.676, from psi -0.600 | largest variation: c^1.5 term, derivatives
+xi=0.005 diag 16: E2-E1=0.01962 cos=+0.877 M=+0.00471 S=E_t-E1=120.6(4.3;11.3)e-5 | derivative +0.019, from psi +0.077 | largest variation: c^1.5 term, derivatives
+xi=0.005 diag 18: E2-E1=0.02134 cos=+0.941 M=+0.00361 S=E_t-E1=63.1(2.5;7.3)e-5 | derivative +0.461, from psi +0.508 | largest variation: c^1.5 term, derivatives
+xi=0.005 diag 20: E2-E1=0.02313 cos=+0.969 M=+0.00284 S=E_t-E1=35.6(1.6;4.9)e-5 | derivative +0.738, from psi +0.781 | largest variation: c^1.5 term, derivatives
+xi=0.005 diag 22: E2-E1=0.02480 cos=+0.983 M=+0.00229 S=E_t-E1=21.3(1.1;3.4)e-5 | derivative +0.920, from psi +0.961 | largest variation: c^1.5 term, derivatives
+xi=0.005 row  12: E2-E1=0.01185 cos=+0.799 M=+0.00353 S=E_t-E1=118.8(4.5;7.2)e-5 | derivative -0.280, from psi -0.254 | largest variation: c^1.5 term, derivatives
+xi=0.005 row  14: E2-E1=0.01373 cos=+0.957 M=+0.00199 S=E_t-E1=29.4(1.5;2.9)e-5 | derivative +0.483, from psi +0.629 | largest variation: c^1.5 term, derivatives
+xi=0.005 row  16: E2-E1=0.01604 cos=+0.990 M=+0.00112 S=E_t-E1=7.7(0.9;1.9)e-5 | derivative +0.889, from psi +1.021 | largest variation: c^1.5 term, derivatives
+xi=0.005 row  18: E2-E1=0.01818 cos=+0.998 M=+0.00060 S=E_t-E1=2.0(0.5;1.1)e-5 | derivative +1.112, from psi +1.211 | largest variation: M quadratic in ln l
+xi=0.005 row  20: E2-E1=0.02006 cos=+1.000 M=+0.00028 S=E_t-E1=0.4(0.2;0.5)e-5 | derivative +1.243, from psi +1.316 | largest variation: M quadratic, derivatives
+xi=0.005 row  22: E2-E1=0.02169 cos=+1.000 M=+0.00008 S=E_t-E1=0.0(0.1;0.5)e-5 | derivative +1.326, from psi +1.380 | largest variation: M quadratic in ln l
+xi=0.005 row  24: E2-E1=0.02312 cos=+1.000 M=-0.00005 S=E_t-E1=0.0(0.0;1.3)e-5 | derivative +1.380, from psi +1.422 | largest variation: M quadratic in ln l
+xi=0.02  diag  8: E2-E1=0.05317 cos=+0.579 M=+0.02169 S=E_t-E1=1120.0(75.1;171.9)e-5 | derivative -0.990, from psi -0.987 | largest variation: c^1.5 term, derivatives
+xi=0.02  diag 10: E2-E1=0.05669 cos=+0.885 M=+0.01321 S=E_t-E1=324.6(23.8;59.1)e-5 | derivative +0.186, from psi +0.124 | largest variation: c^1.5 term, derivatives
+xi=0.02  diag 12: E2-E1=0.06620 cos=+0.964 M=+0.00879 S=E_t-E1=118.6(9.1;23.7)e-5 | derivative +0.749, from psi +0.670 | largest variation: c^1.5 term, derivatives
+xi=0.02  diag 14: E2-E1=0.07542 cos=+0.986 M=+0.00622 S=E_t-E1=51.8(4.2;11.2)e-5 | derivative +1.019, from psi +0.939 | largest variation: c^1.5 term, derivatives
+xi=0.02  diag 16: E2-E1=0.08349 cos=+0.994 M=+0.00460 S=E_t-E1=25.6(2.3;6.0)e-5 | derivative +1.165, from psi +1.090 | largest variation: c^1.5 term, derivatives
+xi=0.02  diag 18: E2-E1=0.09048 cos=+0.997 M=+0.00353 S=E_t-E1=13.9(1.3;3.5)e-5 | derivative +1.254, from psi +1.186 | largest variation: c^1.5 term, derivatives
+xi=0.02  diag 20: E2-E1=0.09659 cos=+0.998 M=+0.00278 S=E_t-E1=8.0(0.8;2.1)e-5 | derivative +1.311, from psi +1.252 | largest variation: c^1.5 term, derivatives
+xi=0.02  diag 22: E2-E1=0.10199 cos=+0.999 M=+0.00224 S=E_t-E1=4.9(0.5;1.4)e-5 | derivative +1.349, from psi +1.300 | largest variation: c^1.5 term, derivatives
+xi=0.02  row  12: E2-E1=0.05000 cos=+0.990 M=+0.00345 S=E_t-E1=24.3(2.3;4.5)e-5 | derivative +0.946, from psi +0.954 | largest variation: xi<=.02 only, derivatives
+xi=0.02  row  14: E2-E1=0.05872 cos=+0.998 M=+0.00194 S=E_t-E1=6.4(0.7;1.7)e-5 | derivative +1.121, from psi +1.138 | largest variation: c^1.5 term, derivatives
+xi=0.02  row  16: E2-E1=0.06636 cos=+0.999 M=+0.00109 S=E_t-E1=1.8(0.3;0.7)e-5 | derivative +1.226, from psi +1.232 | largest variation: c^1.5 term, derivatives
+xi=0.02  row  18: E2-E1=0.07308 cos=+1.000 M=+0.00059 S=E_t-E1=0.5(0.1;0.3)e-5 | derivative +1.294, from psi +1.288 | largest variation: c^1.5 term, derivatives
+xi=0.02  row  20: E2-E1=0.07903 cos=+1.000 M=+0.00028 S=E_t-E1=0.1(0.1;0.1)e-5 | derivative +1.340, from psi +1.325 | largest variation: M quadratic, derivatives
+xi=0.02  row  22: E2-E1=0.08436 cos=+1.000 M=+0.00008 S=E_t-E1=0.0(0.0;0.1)e-5 | derivative +1.373, from psi +1.351 | largest variation: M quadratic in ln l
+xi=0.02  row  24: E2-E1=0.08916 cos=+1.000 M=-0.00005 S=E_t-E1=0.0(0.0;0.3)e-5 | derivative +1.397, from psi +1.372 | largest variation: M quadratic in ln l
+xi=0.05  diag  8: E2-E1=0.11942 cos=+0.937 M=+0.02104 S=E_t-E1=378.5(55.1;131.5)e-5 | derivative +0.258, from psi +0.221 | largest variation: c^1.5 term, derivatives
+xi=0.05  diag 10: E2-E1=0.14661 cos=+0.985 M=+0.01281 S=E_t-E1=113.0(16.7;41.7)e-5 | derivative +0.706, from psi +0.649 | largest variation: c^1.5 term, derivatives
+xi=0.05  diag 12: E2-E1=0.16992 cos=+0.995 M=+0.00852 S=E_t-E1=43.3(6.7;16.8)e-5 | derivative +0.885, from psi +0.839 | largest variation: c^1.5 term, derivatives
+xi=0.05  diag 14: E2-E1=0.18923 cos=+0.998 M=+0.00603 S=E_t-E1=19.5(3.2;7.9)e-5 | derivative +0.964, from psi +0.944 | largest variation: c^1.5 term, derivatives
+xi=0.05  diag 16: E2-E1=0.20543 cos=+0.999 M=+0.00447 S=E_t-E1=9.8(1.7;4.1)e-5 | derivative +1.000, from psi +1.010 | largest variation: c^1.5 term, derivatives
+xi=0.05  diag 18: E2-E1=0.21923 cos=+1.000 M=+0.00342 S=E_t-E1=5.4(0.9;2.3)e-5 | derivative +1.013, from psi +1.057 | largest variation: c^1.5 term, derivatives
+xi=0.05  diag 20: E2-E1=0.23115 cos=+1.000 M=+0.00269 S=E_t-E1=3.1(0.6;1.4)e-5 | derivative +1.015, from psi +1.091 | largest variation: c^1.5 term, derivatives
+xi=0.05  diag 22: E2-E1=0.24158 cos=+1.000 M=+0.00217 S=E_t-E1=1.9(0.4;0.9)e-5 | derivative +1.009, from psi +1.119 | largest variation: c^1.5 term, derivatives
+xi=0.05  row  12: E2-E1=0.12727 cos=+0.999 M=+0.00335 S=E_t-E1=8.8(1.5;3.3)e-5 | derivative +0.934, from psi +0.902 | largest variation: c^1.5 term, derivatives
+xi=0.05  row  14: E2-E1=0.14613 cos=+1.000 M=+0.00188 S=E_t-E1=2.4(0.5;1.1)e-5 | derivative +1.004, from psi +0.982 | largest variation: c^1.5 term, derivatives
+xi=0.05  row  16: E2-E1=0.16253 cos=+1.000 M=+0.00106 S=E_t-E1=0.7(0.2;0.4)e-5 | derivative +1.042, from psi +1.029 | largest variation: c^1.5 term, derivatives
+xi=0.05  row  18: E2-E1=0.17691 cos=+1.000 M=+0.00057 S=E_t-E1=0.2(0.1;0.1)e-5 | derivative +1.062, from psi +1.062 | largest variation: c^1.5 term, derivatives
+xi=0.05  row  20: E2-E1=0.18962 cos=+1.000 M=+0.00027 S=E_t-E1=0.0(0.0;0.0)e-5 | derivative +1.071, from psi +1.087 | largest variation: M quadratic, derivatives
+xi=0.05  row  22: E2-E1=0.20094 cos=+1.000 M=+0.00008 S=E_t-E1=0.0(0.0;0.1)e-5 | derivative +1.073, from psi +1.106 | largest variation: M quadratic in ln l
+xi=0.05  row  24: E2-E1=0.21110 cos=+1.000 M=-0.00005 S=E_t-E1=0.0(0.0;0.2)e-5 | derivative +1.070, from psi +1.123 | largest variation: M quadratic in ln l
+xi=0.1   diag  8: E2-E1=0.24234 M=+0.02025 S=E_t-E1=170.4(102.9)e-5  (M extrapolated)
+xi=0.1   diag 10: E2-E1=0.28938 M=+0.01233 S=E_t-E1=52.6(32.3)e-5  (M extrapolated)
+xi=0.1   diag 12: E2-E1=0.32604 M=+0.00821 S=E_t-E1=20.7(12.9)e-5  (M extrapolated)
+xi=0.1   diag 14: E2-E1=0.35506 M=+0.00581 S=E_t-E1=9.5(6.0)e-5  (M extrapolated)
+xi=0.1   diag 16: E2-E1=0.37848 M=+0.00430 S=E_t-E1=4.9(3.1)e-5  (M extrapolated)
+xi=0.1   diag 18: E2-E1=0.39772 M=+0.00329 S=E_t-E1=2.7(1.8)e-5  (M extrapolated)
+xi=0.1   diag 20: E2-E1=0.41374 M=+0.00259 S=E_t-E1=1.6(1.1)e-5  (M extrapolated)
+xi=0.1   diag 22: E2-E1=0.42724 M=+0.00209 S=E_t-E1=1.0(0.7)e-5  (M extrapolated)
+xi=0.1   row  12: E2-E1=0.24744 M=+0.00322 S=E_t-E1=4.2(2.6)e-5  (M extrapolated)
+xi=0.1   row  14: E2-E1=0.27932 M=+0.00181 S=E_t-E1=1.2(0.8)e-5  (M extrapolated)
+xi=0.1   row  16: E2-E1=0.30636 M=+0.00102 S=E_t-E1=0.3(0.2)e-5  (M extrapolated)
+xi=0.1   row  18: E2-E1=0.32945 M=+0.00055 S=E_t-E1=0.1(0.1)e-5  (M extrapolated)
+xi=0.1   row  20: E2-E1=0.34933 M=+0.00026 S=E_t-E1=0.0(0.0)e-5  (M extrapolated)
+xi=0.1   row  22: E2-E1=0.36657 M=+0.00007 S=E_t-E1=0.0(0.0)e-5  (M extrapolated)
+xi=0.1   row  24: E2-E1=0.38160 M=-0.00004 S=E_t-E1=0.0(0.1)e-5  (M extrapolated)
+xi=0.001: 10 error modes; total error of S (1e-5): d10:1.4e+02 d12:76 d14:47 d16:35 d18:31 d20:31 d22:28 r14:32 r16:17 r18:11 r20:4.1 r22:2.9 r24:7.7
+xi=0.005: 9 error modes; total error of S (1e-5): d10:1.2e+02 d12:58 d14:29 d16:17 d18:11 d20:7.2 d22:5.1 r14:4.3 r16:2.7 r18:1.9 r20:0.77 r22:0.6 r24:1.6
+xi=0.02: 7 error modes; total error of S (1e-5): d10:92 d12:36 d14:17 d16:9 d18:5.1 d20:3.2 d22:2 r14:2.5 r16:0.93 r18:0.5 r20:0.19 r22:0.15 r24:0.42
+xi=0.05: 6 error modes; total error of S (1e-5): d10:56 d12:23 d14:11 d16:5.6 d18:3.1 d20:1.8 d22:1.2 r14:1.5 r16:0.48 r18:0.21 r20:0.075 r22:0.066 r24:0.18
+xi=0.1: 5 error modes; total error of S (1e-5): d10:50 d12:20 d14:9.4 d16:4.9 d18:2.8 d20:1.6 d22:1 r14:1.2 r16:0.35 r18:0.12 r20:0.038 r22:0.037 r24:0.1
+variation temperature derivatives fitted too: 206.9/120
+variation xi<=.02 only: 17.1/45
+variation xi<=.02 only, derivatives: 97.1/90
+variation M quadratic in ln l: 2.6/60
+variation M quadratic, derivatives: 95.4/120
+variation D1 per geometry: 20.0/60
+variation c(1+nu w): 17.2/60
+variation c^1.5 term: 12.9/60
+variation c^1.5 term, derivatives: 179.5/120
+variation M independent of xi: 21.1/60
+variation x_p(.001)+.0004: 26.3/60
+variation x_p(.001)-.0004: 15.7/60
+variation x_p(.005)+.0002: 19.1/60
+variation x_p(.005)-.0002: 22.2/60

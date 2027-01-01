@@ -1,0 +1,6 @@
+AOLL1600 both regions perm done 67
+AOLL1600 both regions perm done 132
+AOLL1600 time 150
+AOLR1600 both regions perm done 33
+AOLR1600 both regions perm done 63
+AOLR1600 time 77

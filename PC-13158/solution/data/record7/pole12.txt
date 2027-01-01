@@ -1,0 +1,53 @@
+residues of S12 (spin-4 part) at x+1/x=3, in brackets -(5/8 T_j+5/48 W_j): 0 -0.01172 [-0.01172], s -0.00195 [-0.00195], p +0.01176 [+0.01176], t -0.82965 [-0.82965], pl -0.06438 [-0.06439]
+at x+1/x=4, in brackets from the zero modes of the dimension-6 operators (fitted to p and t): p -0.00562 [-0.00562], t +0.20419 [+0.20419], pl -0.09814 [-0.09894]
+at 2/x-2x=6 (scalar part): p -0.00781, s -0.00073
+xi=0.001  x_p(20)=0.4136  missing part of S12 (row), (1) pole at x+1/x=3: p -0.029 t -1.048 pl +0.117; (2) pole term at x+1/x=4: p +0.005 t -0.175 pl +0.085
+    reference old: chi2/70 free   7.5 imposed   7.9 rise   0.4  lnE -446.1 -413.2  1e5*(x_t/4x_p-1) -4.14(7.69) (4x_p x_plaq-1) +3.56(8.17) (x_s-1/8) +0.71(2.23) (c-1) +3.69(25.10)
+    reference new: chi2/70 free   7.3 imposed   7.8 rise   0.4  lnE -446.2 -413.2  1e5*(x_t/4x_p-1) -4.26(7.74) (4x_p x_plaq-1) +2.54(8.22) (x_s-1/8) +0.71(2.24) (c-1) +4.31(24.81)
+xi=0.005  x_p(20)=0.4105  missing part of S12 (row), (1) pole at x+1/x=3: p -0.028 t -1.034 pl +0.118; (2) pole term at x+1/x=4: p +0.005 t -0.177 pl +0.086
+    reference old: chi2/70 free   7.2 imposed   8.9 rise   1.7  lnE -440.4 -407.1  1e5*(x_t/4x_p-1) -7.09(5.88) (4x_p x_plaq-1) +3.29(7.00) (x_s-1/8) +0.63(1.90) (c-1) +2.53(20.21)
+    reference new: chi2/70 free   6.8 imposed   8.6 rise   1.8  lnE -440.9 -407.8  1e5*(x_t/4x_p-1) -6.62(5.85) (4x_p x_plaq-1) +1.80(7.04) (x_s-1/8) +0.66(1.95) (c-1) +2.82(20.01)
+xi=0.02  x_p(20)=0.3998  missing part of S12 (row), (1) pole at x+1/x=3: p -0.026 t -0.986 pl +0.120; (2) pole term at x+1/x=4: p +0.005 t -0.186 pl +0.090
+    reference old: chi2/70 free  11.6 imposed  11.2 rise  -0.4  lnE -430.8 -393.3  1e5*(x_t/4x_p-1) -2.27(2.52) (4x_p x_plaq-1) +1.42(2.58) (x_s-1/8) +0.27(0.86) (c-1) +0.82(8.29)
+    reference new: chi2/70 free  12.8 imposed  11.2 rise  -1.6  lnE -431.6 -393.4  1e5*(x_t/4x_p-1) -2.31(2.57) (4x_p x_plaq-1) +0.55(2.63) (x_s-1/8) +0.24(0.90) (c-1) +0.89(8.26)
+xi=0.05  x_p(20)=0.3807  missing part of S12 (row), (1) pole at x+1/x=3: p -0.023 t -0.904 pl +0.124; (2) pole term at x+1/x=4: p +0.006 t -0.206 pl +0.100
+    reference old: chi2/70 free  11.5 imposed  12.1 rise   0.6  lnE -418.7 -380.9  1e5*(x_t/4x_p-1) +1.31(2.06) (4x_p x_plaq-1) -0.18(1.59) (x_s-1/8) -0.45(1.03) (c-1) +0.34(8.93)
+    reference new: chi2/70 free   9.2 imposed   9.4 rise   0.3  lnE -417.5 -379.8  1e5*(x_t/4x_p-1) +0.63(2.08) (4x_p x_plaq-1) -0.01(1.67) (x_s-1/8) -0.41(1.06) (c-1) +0.14(9.01)
+    narrow    old: chi2/70 free  24.1 imposed  25.4 rise   1.3  lnE -401.2 -362.3  1e5*(x_t/4x_p-1) +1.45(1.65) (4x_p x_plaq-1) -0.07(1.17) (x_s-1/8) -0.42(0.65) (c-1) -0.42(4.85)
+    narrow    new: chi2/70 free  19.1 imposed  19.7 rise   0.6  lnE -398.7 -359.5  1e5*(x_t/4x_p-1) +0.66(1.66) (4x_p x_plaq-1) +0.09(1.20) (x_s-1/8) -0.38(0.66) (c-1) -0.27(4.89)
+xi=0.1  x_p(20)=0.3549  missing part of S12 (row), (1) pole at x+1/x=3: p -0.019 t -0.799 pl +0.129; (2) pole term at x+1/x=4: p +0.007 t -0.247 pl +0.120
+    reference old: chi2/70 free   6.1 imposed   6.1 rise   0.1  lnE -396.1 -356.3  1e5*(x_t/4x_p-1) -0.40(1.62) (4x_p x_plaq-1) +0.01(1.01) (x_s-1/8) -0.01(0.51) (c-1) +0.21(5.17)
+    reference new: chi2/70 free   4.6 imposed   5.3 rise   0.7  lnE -395.3 -355.8  1e5*(x_t/4x_p-1) -1.36(1.63) (4x_p x_plaq-1) -0.01(1.01) (x_s-1/8) -0.01(0.51) (c-1) +0.24(5.17)
+    narrow    old: chi2/70 free  12.0 imposed  12.5 rise   0.5  lnE -376.3 -335.7  1e5*(x_t/4x_p-1) -0.50(1.40) (4x_p x_plaq-1) +0.58(0.88) (x_s-1/8) +0.08(0.35) (c-1) +0.27(3.27)
+    narrow    new: chi2/70 free   9.6 imposed  10.7 rise   1.1  lnE -375.1 -334.7  1e5*(x_t/4x_p-1) -1.28(1.40) (4x_p x_plaq-1) +0.58(0.88) (x_s-1/8) +0.08(0.35) (c-1) +0.45(3.27)
+    shift of S12 of x_t preferred by the data (narrow, imposed): old -1.76(1.42), new -0.10(1.41)
+xi=0.15  x_p(20)=0.3345  missing part of S12 (row), (1) pole at x+1/x=3: p -0.017 t -0.722 pl +0.135; (2) pole term at x+1/x=4: p +0.008 t -0.302 pl +0.146
+    reference old: chi2/75 free   8.1 imposed  10.3 rise   2.2  lnE -400.4 -360.5  1e5*(x_t/4x_p-1) +0.27(1.08) (4x_p x_plaq-1) +1.00(0.84) (x_s-1/8) +0.12(0.29) (c-1) +0.03(4.61)
+    reference new: chi2/75 free   5.0 imposed   5.9 rise   0.9  lnE -398.9 -358.2  1e5*(x_t/4x_p-1) -0.88(1.09) (4x_p x_plaq-1) +0.57(0.84) (x_s-1/8) +0.10(0.29) (c-1) +0.13(4.61)
+    narrow    old: chi2/75 free  18.2 imposed  22.5 rise   4.3  lnE -383.2 -342.7  1e5*(x_t/4x_p-1) -0.10(0.75) (4x_p x_plaq-1) +1.18(0.70) (x_s-1/8) +0.12(0.20) (c-1) +0.12(2.79)
+    narrow    new: chi2/75 free  10.0 imposed  14.3 rise   4.3  lnE -379.1 -338.6  1e5*(x_t/4x_p-1) -1.52(0.75) (4x_p x_plaq-1) +0.75(0.70) (x_s-1/8) +0.10(0.20) (c-1) +0.29(2.79)
+    shift of S12 of x_t preferred by the data (narrow, imposed): old -1.07(0.38), new +0.54(0.37)
+xi=0.2  x_p(20)=0.3180  missing part of S12 (row), (1) pole at x+1/x=3: p -0.014 t -0.662 pl +0.139; (2) pole term at x+1/x=4: p +0.010 t -0.380 pl +0.184
+    reference old: chi2/75 free  21.7 imposed  30.9 rise   9.2  lnE -392.9 -354.3  1e5*(x_t/4x_p-1) -0.82(0.85) (4x_p x_plaq-1) +2.06(0.69) (x_s-1/8) +0.08(0.14) (c-1) -0.28(1.97)
+    reference new: chi2/75 free   2.4 imposed   2.8 rise   0.4  lnE -383.8 -340.9  1e5*(x_t/4x_p-1) -0.08(0.80) (4x_p x_plaq-1) +0.29(0.71) (x_s-1/8) +0.06(0.14) (c-1) -0.01(1.86)
+    narrow    old: chi2/75 free  73.6 imposed  99.7 rise  26.1  lnE -397.4 -365.6  1e5*(x_t/4x_p-1) -0.91(0.56) (4x_p x_plaq-1) +2.51(0.50) (x_s-1/8) +0.09(0.10) (c-1) -0.29(1.15)
+    narrow    new: chi2/75 free   4.5 imposed   5.2 rise   0.7  lnE -363.2 -318.7  1e5*(x_t/4x_p-1) -0.05(0.53) (4x_p x_plaq-1) +0.26(0.49) (x_s-1/8) +0.06(0.10) (c-1) -0.02(1.08)
+    shift of S12 of x_t preferred by the data (narrow, imposed): old -2.14(0.25), new -0.07(0.23)
+xi=0.3  x_p(20)=0.2930  missing part of S12 (row), (1) pole at x+1/x=3: p -0.011 t -0.578 pl +0.148; (2) pole term at x+1/x=4: p +0.019 t -0.694 pl +0.336
+    reference old: chi2/75 free  30.3 imposed  39.8 rise   9.5  lnE -392.7 -354.9  1e5*(x_t/4x_p-1) +0.65(0.76) (4x_p x_plaq-1) +1.26(0.75) (x_s-1/8) +0.10(0.22) (c-1) -0.12(1.64)
+    reference new: chi2/75 free   6.2 imposed   6.5 rise   0.3  lnE -381.8 -339.2  1e5*(x_t/4x_p-1) -0.02(0.76) (4x_p x_plaq-1) +0.25(0.79) (x_s-1/8) +0.08(0.22) (c-1) -0.12(1.71)
+    narrow    old: chi2/75 free  69.1 imposed  98.9 rise  29.8  lnE -390.1 -361.4  1e5*(x_t/4x_p-1) +1.02(0.55) (4x_p x_plaq-1) +1.82(0.54) (x_s-1/8) +0.10(0.18) (c-1) -0.31(1.05)
+    narrow    new: chi2/75 free  16.5 imposed  18.6 rise   2.1  lnE -364.8 -322.1  1e5*(x_t/4x_p-1) +0.54(0.56) (4x_p x_plaq-1) +0.27(0.58) (x_s-1/8) +0.08(0.18) (c-1) -0.23(1.08)
+    shift of S12 of x_t preferred by the data (narrow, imposed): old -2.00(0.29), new -0.39(0.23)
+xi=0.4  x_p(20)=0.2748  missing part of S12 (row), (1) pole at x+1/x=3: p -0.010 t -0.520 pl +0.155; (2) pole term at x+1/x=4: p +0.065 t -2.367 pl +1.147
+    reference old: chi2/75 free  28.5 imposed  31.4 rise   2.8  lnE -393.2 -350.9  1e5*(x_t/4x_p-1) +0.69(0.85) (4x_p x_plaq-1) +0.11(0.91) (x_s-1/8) +0.07(0.26) (c-1) +0.19(1.08)
+    reference new: chi2/75 free   5.2 imposed   5.3 rise   0.1  lnE -382.6 -339.3  1e5*(x_t/4x_p-1) -0.08(0.86) (4x_p x_plaq-1) -0.01(0.94) (x_s-1/8) +0.07(0.26) (c-1) -0.05(1.10)
+    narrow    old: chi2/75 free  50.5 imposed  55.2 rise   4.7  lnE -380.8 -338.3  1e5*(x_t/4x_p-1) +0.25(0.60) (4x_p x_plaq-1) +0.67(0.64) (x_s-1/8) +0.08(0.21) (c-1) +0.14(0.64)
+    narrow    new: chi2/75 free  13.1 imposed  13.3 rise   0.2  lnE -363.1 -318.6  1e5*(x_t/4x_p-1) -0.04(0.60) (4x_p x_plaq-1) +0.13(0.66) (x_s-1/8) +0.08(0.21) (c-1) -0.00(0.64)
+    shift of S12 of x_t preferred by the data (narrow, imposed): old -2.03(0.36), new -0.26(0.34)
+xi=0.6  x_p(20)=0.2494  missing part of S12 (row), (1) pole at x+1/x=3: p -0.007 t -0.444 pl +0.167; (2) pole term at x+1/x=4: p -0.022 t +0.787 pl -0.382
+    reference old: chi2/75 free  13.6 imposed  15.2 rise   1.6  lnE -410.5 -368.7  1e5*(x_t/4x_p-1) -0.50(0.87) (4x_p x_plaq-1) +1.02(0.91) (x_s-1/8) -0.03(0.40) (c-1) +0.13(1.65)
+    reference new: chi2/75 free   6.1 imposed   7.1 rise   1.0  lnE -407.0 -365.2  1e5*(x_t/4x_p-1) -0.60(0.88) (4x_p x_plaq-1) +0.91(0.92) (x_s-1/8) +0.02(0.40) (c-1) -0.15(1.64)
+    narrow    old: chi2/75 free  28.2 imposed  31.1 rise   2.9  lnE -394.4 -352.3  1e5*(x_t/4x_p-1) -0.99(0.72) (4x_p x_plaq-1) +1.23(0.76) (x_s-1/8) +0.00(0.28) (c-1) +0.07(1.09)
+    narrow    new: chi2/75 free  14.9 imposed  17.2 rise   2.3  lnE -388.3 -346.0  1e5*(x_t/4x_p-1) -0.72(0.73) (4x_p x_plaq-1) +1.12(0.77) (x_s-1/8) +0.03(0.28) (c-1) -0.04(1.12)
+    shift of S12 of x_t preferred by the data (narrow, imposed): old no maximum, new +0.43(0.81)

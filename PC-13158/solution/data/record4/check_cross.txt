@@ -1,0 +1,16 @@
+xi=0.02 reference 36/54 | AT values: 40 | values of 14+: 55 | values of 17+: 90 | values of 17: 70
+xi=0.05 reference 9/59 | AT values: 11 | values of 14+: 47 | values of 17+: 17 | values of 17: 91
+xi=0.1  reference 6/59 | AT values: 7 | values of 14+: 34 | values of 17+: 13 | values of 17: 154
+xi=0.15 reference 5/54 | AT values: 6 | values of 14+: 54 | values of 17+: 10 | values of 17: 150
+xi=0.2  reference 15/59 | AT values: 17 | values of 14+: 309 | values of 17+: 401 | values of 17: 124
+xi=0.3  reference 14/59 | AT values: 16 | values of 14+: 264 | values of 17+: 101 | values of 17: 63
+xi=0.4  reference 9/59 | AT values: 11 | values of 14+: 70 | values of 17+: 177 | values of 17: 147
+xi=0.6  reference 16/59 | AT values: 17 | values of 14+: 119 | values of 17+: 34 | values of 17: 89
+xi=0.8  reference 6/59 | AT values: 7 | values of 14+: 107 | values of 17+: 14 | values of 17: 18
+xi=1.0  reference 5/59 | AT values: 5 | values of 14+: 47 | values of 17+: 7 | values of 17: 20
+xi=1.4  reference 6/59 | AT values: 6 | values of 14+: 40 | values of 17+: 8 | values of 17: 24
+xi=1.8  reference 8/59 | AT values: 9 | values of 14+: 47 | values of 17+: 15 | values of 17: 87
+xi=2.2  reference 12/59 | AT values: 14 | values of 14+: 54 | values of 17+: 16 | values of 17: 88
+xi=2.6  reference 18/59 | AT values: 20 | values of 14+: 216 | values of 17+: 37 | values of 17: 236
+xi=3.0  reference 26/59 | AT values: 30 | values of 14+: 338 | values of 17+: 90
+xi=3.2  reference 27/54 | AT values: 32 | values of 14+: 153 | values of 17+: 60

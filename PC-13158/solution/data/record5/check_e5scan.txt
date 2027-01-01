@@ -1,0 +1,18 @@
+xi=0.02 (E5 not used)
+xi=0.05 (E5 not used)
+xi=0.1  (E5 not used)
+xi=0.15 (E5 not used)
+xi=0.2  (E5 not used)
+xi=0.3  (E5 not used)
+xi=0.4  (E5 not used)
+xi=0.6  (E5 not used)
+xi=0.8  (E5 not used)
+xi=1.0  (E5 not used)
+xi=1.4  (E5 not used)
+xi=1.8  (E5 not used)
+xi=2.2  | x 0.0: rt=0.9996(13) chi2 3.1 lnE -375.4; AT imposed: chi2 3.4 lnE -350.5 | x 1.0: rt=0.9998(13) chi2 3.0 lnE -376.0; AT imposed: chi2 3.1 lnE -351.0 | x 2.0: rt=1.0000(13) chi2 3.5 lnE -377.0; AT imposed: chi2 3.8 lnE -352.2
+xi=2.6  | x 0.0: rt=0.9988(21) chi2 4.3 lnE -391.7; AT imposed: chi2 5.2 lnE -369.4 | x 1.0: rt=0.9995(21) chi2 3.8 lnE -392.1; AT imposed: chi2 4.0 lnE -369.5 | x 2.0: rt=1.0002(21) chi2 4.3 lnE -393.0; AT imposed: chi2 4.7 lnE -370.6
+xi=3.0  | x 0.0: rt=0.9975(34) chi2 4.5 lnE -406.1; AT imposed: chi2 6.1 lnE -386.2 | x 1.0: rt=0.9990(34) chi2 3.7 lnE -406.1; AT imposed: chi2 4.3 lnE -385.6 | x 2.0: rt=1.0006(34) chi2 4.4 lnE -406.8; AT imposed: chi2 4.9 lnE -386.3
+xi=3.2  | x 0.0: rt=0.9965(43) chi2 4.2 lnE -412.3; AT imposed: chi2 6.3 lnE -393.5 | x 1.0: rt=0.9987(43) chi2 3.6 lnE -412.2; AT imposed: chi2 4.3 lnE -392.7 | x 2.0: rt=1.0008(43) chi2 4.3 lnE -412.8; AT imposed: chi2 4.9 lnE -393.2
+xi=3.4  | x 0.0: rt=0.9951(54) chi2 4.2 lnE -418.2; AT imposed: chi2 7.0 lnE -400.6 | x 1.0: rt=0.9980(54) chi2 3.7 lnE -418.0; AT imposed: chi2 4.9 lnE -399.6 | x 2.0: rt=1.0009(53) chi2 4.7 lnE -418.6; AT imposed: chi2 5.4 lnE -400.0
+xi=3.5  | x 0.0: rt=0.9941(59) chi2 4.4 lnE -421.0; AT imposed: chi2 7.7 lnE -404.3 | x 1.0: rt=0.9975(59) chi2 4.0 lnE -420.9; AT imposed: chi2 5.5 lnE -403.1 | x 2.0: rt=1.0007(59) chi2 5.2 lnE -421.6; AT imposed: chi2 6.0 lnE -403.4

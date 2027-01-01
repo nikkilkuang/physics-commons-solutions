@@ -1,0 +1,20 @@
+1. second order
+  x_p=0.14 O,O row -0.016966440 diag 0.014976850; closed form -0.016966440 0.014976850
+  x_p=0.14 V,V -0.011925033; closed form -0.011925033
+  x_p=0.18 O,O row -0.012552752 diag 0.010746760; closed form -0.012552752 0.010746760
+  x_p=0.18 V,V 0.008019163; closed form 0.008019163
+  x_p=0.3 O,O row -0.004077479 diag 0.003221040; closed form -0.004077479 0.003221040
+  x_p=0.3 V,V 0.000013207; closed form 0.000013207
+2. free massive fermion, twisted boundary condition
+  third order, h=(1+-0.01)/2: -7.437e-03 +7.437e-03, mean +1.1e-08 (exact 0)
+  third order, h=(1+-0.02)/2: -1.487e-02 +1.487e-02, mean +1.8e-07 (exact 0)
+  fourth order, h=(1+-0.01)/2: 0.3023925 0.2982230, mean 0.3003077
+  fourth order, h=(1+-0.02)/2: 0.3038654 0.2955162, mean 0.2996908
+  fourth order, h=(1+-0.04)/2: 0.3056143 0.2888112, mean 0.2972127
+  fourth order extrapolated 0.3005132; exact zeta(3)/4 = 0.3005142
+3. regulator directions, x_p=.14
+  OOV directions (1.0, 0.55): row 0.1609389278 diag 0.0652119501, largest coefficient of 1/r^k 4e-10
+  OOV directions (1.0, 1.0): row 0.1609389278 diag 0.0652119501, largest coefficient of 1/r^k 3e-10
+  OOV directions (1.0, -0.4): row 0.1609389281 diag 0.0652119499, largest coefficient of 1/r^k 2e-10
+  OOO directions (1.0, 0.55): row 0.0101068056 diag 0.0000000000, largest coefficient of 1/r^k 5e-11
+  OOO directions (1.0, 1.0): row 0.0101068056 diag 0.0000000000, largest coefficient of 1/r^k 4e-11

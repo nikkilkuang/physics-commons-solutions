@@ -1,0 +1,5 @@
+predictions of 2026-12-31T12:52:40Z ; pull of the reference fit (data - prediction in 1e-7; same for the polynomial in 1/size)
+xi=0.3  diag 22 s:-0.25 (-1.2; +0.1) p:+0.41 (+4.8; +0.0) t:+0.08 (+0.5; -0.1) pl:-0.61 (-3.9; +2.0) c:+0.23 (+2.3; +0.3)
+xi=0.6  diag 22 s:-0.05 (-0.4; +0.0) p:+0.10 (+1.4; +0.0) t:+2.43 (+12.3; +0.1) pl:-0.42 (-3.0; +0.0) c:+0.45 (+4.6; +0.2)
+xi=0.8  diag 22 s:-0.00 (-0.0; +0.1) p:+0.11 (+1.5; -0.0) t:-0.64 (-4.1; +0.2) pl:+0.25 (+1.7; -0.1) c:+0.08 (+0.8; +0.3)
+15 numbers: rms pull 0.71, largest 2.43; rms difference 4.1e-07 (theory), 5.3e-08 (polynomial)
