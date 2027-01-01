@@ -1,0 +1,3 @@
+$ python3 convergence.py 10 E 115000 3,1,4 4,1,5 1.0
+d=10 E k=115000 width 1: prod (3, 1, 4) 67 zeros (1s), better (4, 1, 5) 67 zeros (6s); matched 67, |dk| median 3.8e-05 max 5.4e-05; counts prod/better C=0.288:5/5 C=0.317:16/16 C=0.346:33/33 C=0.403:42/42 C=0.461:60/60
+# exit code 0, 9 s

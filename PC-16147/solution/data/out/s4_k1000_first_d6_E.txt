@@ -1,0 +1,8 @@
+$ python3 first_correction.py exact 6 E 4,1,4 900 1100 100 --save ../data/k1000/first_d6_E_1000.npz --folder ../data/k1000
+d/R=6 E (4, 1, 4): 10 exact poles, 0 without semiclassical zero within 3/k []; residual of the rays 6e-15; 8 s
+| k | poles | observed k*(k_exact-k_GV): median, range of the real part; range of the imaginary part | predicted: median, range; range | k*abs(observed-predicted): median, largest | k^2*abs(observed-predicted): median, largest |
+|---|---|---|---|---|---|
+| 900-1100 | 10 | -0.1797, -0.1888 to -0.1490; -0.0217 to +0.0245 | -0.1797, -0.1887 to -0.1492; -0.0223 to +0.0241 | 5.6e-04, 6.9e-04 | 0.56, 0.69 |
+smallest distance of two semiclassical zeros used: 0.048
+largest k^2*abs(observed-predicted): 0.69 at 1001.3048-0.6926j (nearest other pole at distance 0.240, k*observed -0.180-0.006j, k*predicted -0.180-0.006j); 0.62 at 1001.3520-0.4345j (nearest other pole at distance 0.048, k*observed -0.189-0.022j, k*predicted -0.189-0.022j); 0.62 at 1000.2104-0.4921j (nearest other pole at distance 0.056, k*observed -0.186+0.002j, k*predicted -0.186+0.001j); 0.57 at 1000.8294-0.4719j (nearest other pole at distance 0.067, k*observed -0.181-0.001j, k*predicted -0.181-0.001j)
+# exit code 0, 9 s

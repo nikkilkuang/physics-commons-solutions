@@ -1,0 +1,7 @@
+$ python3 sector_sums.py 10
+d/R=10: prediction 1.3788; sums of two sectors, no additive constant
+| sum | 1+s | stat | syst | total | range of the 18 fits | K range |
+|---|---|---|---|---|---|---|
+| T1+T2 | 1.3785 | 0.0021 | 0.0012 | 0.0024 | 1.3764-1.3802 | 332-1.15e+06 |
+| A2+T2 | 1.3785 | 0.0020 | 0.0013 | 0.0024 | 1.3761-1.3804 | 332-1.15e+06 |
+# exit code 0, 28 s

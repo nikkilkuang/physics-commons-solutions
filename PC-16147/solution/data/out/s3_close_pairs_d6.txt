@@ -1,0 +1,35 @@
+$ python3 close_pairs.py 6 1e-3
+d/R=6: pairs of listed zeros closer than 0.0001, 0.0002, 0.0003, 0.0005, 0.001
+d6_A1_full_1e4.npz: 84293 zeros, pairs [0, 0, 0, 0, 0], closest 4.51e-03
+d6_A2_full_1e4.npz: 77605 zeros, pairs [0, 0, 0, 0, 0], closest 1.73e-03
+d6_E_full_1e4.npz: 161777 zeros, pairs [0, 0, 0, 0, 0], closest 2.17e-03
+d6_T1_full_1e4.npz: 239010 zeros, pairs [0, 0, 0, 0, 0], closest 1.27e-03
+d6_T2_full_1e4.npz: 245441 zeros, pairs [0, 0, 0, 0, 1], closest 7.42e-04
+wide/d6_A2_full_1e4.npz: 139474 zeros, pairs [0, 0, 0, 0, 0], closest 1.73e-03
+wide/d6_E_full_1e4.npz: 286559 zeros, pairs [0, 0, 0, 0, 0], closest 2.17e-03
+d6_A1_log_4_6.npz: 102469 zeros, pairs [0, 0, 0, 0, 1], closest 9.50e-04
+d6_A2_log_4_6.npz: 100870 zeros, pairs [0, 0, 0, 0, 0], closest 1.20e-03
+d6_E_log_4_6.npz: 103758 zeros, pairs [0, 0, 0, 0, 0], closest 1.13e-03
+d6_T1_log_4_6.npz: 104824 zeros, pairs [0, 0, 0, 1, 3], closest 4.05e-04
+d6_T2_log_4_6.npz: 105500 zeros, pairs [0, 0, 0, 0, 1], closest 5.49e-04
+wide/d6_A2_log_4_6.npz: 151517 zeros, pairs [0, 0, 0, 0, 0], closest 1.20e-03
+wide/d6_E_log_4_6.npz: 155649 zeros, pairs [0, 0, 0, 0, 0], closest 1.13e-03
+d6_A2_ext_6_7.npz: 35866 zeros, pairs [0, 0, 0, 0, 0], closest 1.11e-03
+d6_E_ext_6_7.npz: 31913 zeros, pairs [0, 0, 0, 0, 1], closest 8.75e-04
+d6_T1_ext_61_67.npz: 23276 zeros, pairs [0, 0, 0, 0, 2], closest 8.12e-04
+d6_T2_ext_61_65.npz: 14118 zeros, pairs [0, 0, 0, 0, 0], closest 1.26e-03
+d6_T2_ext_65_67.npz: 7306 zeros, pairs [0, 0, 0, 0, 1], closest 5.83e-04
+wide/d6_A2_ext_6_7.npz: 34099 zeros, pairs [0, 0, 0, 0, 0], closest 1.22e-03
+all lists: 2205324 zeros, pairs [0, 0, 0, 1, 10], closest 4.05e-04; 10 pairs closer than 0.001
+   d6_T2_full_1e4.npz: k=8287.710227-0.433257i, listed distance 7.42e-04, winding number 2, computed distance 7.43e-04, positions differ by at most 2.4e-06; (3, 1, 4), 42 eigenvalues, 4 s
+   d6_A1_log_4_6.npz: k=114977.419079-0.429048i, listed distance 9.50e-04, winding number 2, computed distance 9.50e-04, positions differ by at most 7.2e-09; (4, 1, 4), 52 eigenvalues, 5 s
+   d6_T1_log_4_6.npz: k=862380.340615-0.433539i, listed distance 4.05e-04, winding number 2, computed distance 4.05e-04, positions differ by at most 9.0e-07; (5, 1, 4), 365 eigenvalues, 121 s
+   d6_T2_log_4_6.npz: k=1044792.359313-0.437935i, listed distance 5.49e-04, winding number 2, computed distance 5.49e-04, positions differ by at most 1.8e-06; (5, 1, 4), 373 eigenvalues, 204 s
+   d6_T1_log_4_6.npz: k=862379.341412-0.426698i, listed distance 5.83e-04, winding number 2, computed distance 5.83e-04, positions differ by at most 5.0e-07; (5, 1, 4), 364 eigenvalues, 257 s
+   d6_T2_ext_65_67.npz: k=4849232.169569-0.488908i, listed distance 5.83e-04, winding number 2, computed distance 5.83e-04, positions differ by at most 2.0e-07; (5, 1, 4), 1095 eigenvalues, 731 s
+   d6_T1_log_4_6.npz: k=300163.776575-0.594389i, listed distance 6.85e-04, winding number 2, computed distance 6.85e-04, positions differ by at most 2.2e-07; (5, 1, 4), 364 eigenvalues, 766 s
+   d6_T1_ext_61_67.npz: k=3636410.621047-0.516153i, listed distance 8.12e-04, winding number 2, computed distance 8.17e-04, positions differ by at most 8.4e-06; (5, 1, 4), 1086 eigenvalues, 1038 s
+   d6_T1_ext_61_67.npz: k=3636412.525533-0.559240i, listed distance 8.82e-04, winding number 2, computed distance 8.75e-04, positions differ by at most 4.6e-06; (5, 1, 4), 1093 eigenvalues, 1663 s
+   d6_E_ext_6_7.npz: k=1687884.971182-0.482666i, listed distance 8.75e-04, winding number 2, computed distance 8.75e-04, positions differ by at most 7.8e-08; (6, 1, 4), 295 eigenvalues, 1803 s
+10 pairs tested: 0 with less than two zeros; largest difference between listed and computed position 8.4e-06
+# exit code 0, 1805 s

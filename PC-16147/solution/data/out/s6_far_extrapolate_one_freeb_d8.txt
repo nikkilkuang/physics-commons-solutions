@@ -1,0 +1,9 @@
+$ python3 extrapolate.py 8 --irr A2 --fit 1.2e7 --new 1.2e7,1.2e8 --freeb
+d/R=8: observed/predicted density for 1.2e7 < K < 1.2e8, fits on K <= 1.15e7, constant free in all fits
+| sector | exponent fitted | 1+s = 1.4140 (1+d_H) | 1.394 | 1.434 | 1.2063 (posing paper) | scatter of the single points | new points, zeros, largest K |
+|---|---|---|---|---|---|---|---|
+| A2 | 1.002 (0.970-1.039) | 1.010 (0.996-1.021) | 1.090 (1.072-1.097) | 0.935 (0.915-0.957) | 2.070 (1.782-2.210) | 3.6 % | 24, 26490, 1.15e8 |
+single windows, exponent 1.4140 (1+d_H), median of the 18 fits:
+A2: 11 of 24 windows below the prediction, lowest -3.3 %, highest +7.7 %; mean of the lower half of the new range -0.3 %, of the upper half +2.0 %; mean by strip, C = 0.48: +0.9 %, 0.52: +1.1 %, 0.56: +1.0 %
+   deviation of every window in %, K: 1.27e7: -3.3, 1.39e7: -0.5, 1.53e7: +0.4, 1.69e7: +2.0, 1.86e7: +1.9, 2.04e7: -0.6, 2.25e7: +0.1, 2.48e7: -0.8, 2.73e7: -0.5, 3e7: -1.0, 3.3e7: -1.2, 3.64e7: -0.1, 4e7: +0.4, 4.41e7: +0.5, 4.85e7: +0.6, 5.34e7: -0.0, 5.88e7: -0.9, 6.47e7: -0.5, 7.12e7: +1.9, 7.83e7: +5.1, 8.62e7: +7.7, 9.49e7: +6.7, 1.04e8: +2.6, 1.15e8: +0.4
+# exit code 0, 1 s

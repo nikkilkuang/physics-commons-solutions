@@ -1,0 +1,108 @@
+Re-run of the fit reproduction command of materials/README.md, by the packager of this submission
+when: start 2027-01-01T08:15:47Z, end 2027-01-01T08:17:22Z (date -u)
+where: an empty copy of the shipped solution/ (no data/out/, no data/exponents_*.json, no data/second/), one node, 8 processes
+env: fresh venv, Python 3.12.16, requirements.txt of this package (numpy 2.2.6, scipy 1.15.3, numba 0.61.2, llvmlite 0.44.0, python-flint 0.9.0, mpmath 1.3.0, sympy 1.14.0, matplotlib 3.11.2)
+command (in solution/code): python3 run_all_checks.py --np 8 --force --only '^(s2_classical|s4_exact_vs_semiclassical|s6_(ext|far)(_freeb|_nocorr|_sums)?)_d(6|8|10)$'
+jobs: 24; outputs written: 39 (24 text outputs in data/out, 15 JSON files data/exponents_*.json)
+byte-identical to the stored files: 15
+identical up to the run time on the last line ("# exit code 0, <n> s"): 24
+different: 0
+without a stored file: 0
+last line of every text output (time removed): {'# exit code 0': 24}
+
+== identical (15)
+  exponents_ext_d10.json
+  exponents_ext_d6.json
+  exponents_ext_d8.json
+  exponents_ext_freeb_d10.json
+  exponents_ext_freeb_d6.json
+  exponents_ext_freeb_d8.json
+  exponents_ext_nocorr_d10.json
+  exponents_ext_nocorr_d6.json
+  exponents_ext_nocorr_d8.json
+  exponents_far_d10.json
+  exponents_far_d8.json
+  exponents_far_freeb_d10.json
+  exponents_far_freeb_d8.json
+  exponents_far_nocorr_d10.json
+  exponents_far_nocorr_d8.json
+== time_only (24)
+  out/s2_classical_d10.txt
+  out/s2_classical_d6.txt
+  out/s2_classical_d8.txt
+  out/s4_exact_vs_semiclassical_d10.txt
+  out/s4_exact_vs_semiclassical_d6.txt
+  out/s4_exact_vs_semiclassical_d8.txt
+  out/s6_ext_d10.txt
+  out/s6_ext_d6.txt
+  out/s6_ext_d8.txt
+  out/s6_ext_freeb_d10.txt
+  out/s6_ext_freeb_d6.txt
+  out/s6_ext_freeb_d8.txt
+  out/s6_ext_nocorr_d10.txt
+  out/s6_ext_nocorr_d6.txt
+  out/s6_ext_nocorr_d8.txt
+  out/s6_ext_sums_d10.txt
+  out/s6_ext_sums_d6.txt
+  out/s6_ext_sums_d8.txt
+  out/s6_far_d10.txt
+  out/s6_far_d8.txt
+  out/s6_far_freeb_d10.txt
+  out/s6_far_freeb_d8.txt
+  out/s6_far_nocorr_d10.txt
+  out/s6_far_nocorr_d8.txt
+== different (0)
+== missing_stored (0)
+
+== jobs (run_all_checks.py --list)
+s2_classical_d6: python3 classical.py 6
+s2_classical_d8: python3 classical.py 8
+s2_classical_d10: python3 classical.py 10
+s4_exact_vs_semiclassical_d6: python3 exact_vs_sc.py 6
+s4_exact_vs_semiclassical_d8: python3 exact_vs_sc.py 8
+s4_exact_vs_semiclassical_d10: python3 exact_vs_sc.py 10
+s6_ext_d6: python3 final_exponents.py 6 1.2e7 --ext --irr A2,E,T1,T2 --json ../data/exponents_ext_d6.json
+s6_ext_freeb_d6: python3 final_exponents.py 6 1.2e7 --ext --freeb --irr A2,E,T1,T2 --json ../data/exponents_ext_freeb_d6.json
+s6_ext_nocorr_d6: python3 final_exponents.py 6 1.2e7 --ext --nocorr --irr A2,E,T1,T2 --json ../data/exponents_ext_nocorr_d6.json
+s6_ext_d8: python3 final_exponents.py 8 1.2e7 --ext --irr A2,E,T1,T2 --json ../data/exponents_ext_d8.json
+s6_ext_freeb_d8: python3 final_exponents.py 8 1.2e7 --ext --freeb --irr A2,E,T1,T2 --json ../data/exponents_ext_freeb_d8.json
+s6_ext_nocorr_d8: python3 final_exponents.py 8 1.2e7 --ext --nocorr --irr A2,E,T1,T2 --json ../data/exponents_ext_nocorr_d8.json
+s6_ext_d10: python3 final_exponents.py 10 1.2e7 --ext --irr A2,E,T1,T2 --json ../data/exponents_ext_d10.json
+s6_ext_freeb_d10: python3 final_exponents.py 10 1.2e7 --ext --freeb --irr A2,E,T1,T2 --json ../data/exponents_ext_freeb_d10.json
+s6_ext_nocorr_d10: python3 final_exponents.py 10 1.2e7 --ext --nocorr --irr A2,E,T1,T2 --json ../data/exponents_ext_nocorr_d10.json
+s6_ext_sums_d6: python3 sector_sums.py 6 5e6 --ext
+s6_ext_sums_d8: python3 sector_sums.py 8 1.2e7 --ext
+s6_ext_sums_d10: python3 sector_sums.py 10 1.2e7 --ext
+s6_far_d8: python3 final_exponents.py 8 1.2e8 --ext --irr A2 --json ../data/exponents_far_d8.json
+s6_far_freeb_d8: python3 final_exponents.py 8 1.2e8 --ext --freeb --irr A2 --json ../data/exponents_far_freeb_d8.json
+s6_far_nocorr_d8: python3 final_exponents.py 8 1.2e8 --ext --nocorr --irr A2 --json ../data/exponents_far_nocorr_d8.json
+s6_far_d10: python3 final_exponents.py 10 1.2e8 --ext --irr A2 --json ../data/exponents_far_d10.json
+s6_far_freeb_d10: python3 final_exponents.py 10 1.2e8 --ext --freeb --irr A2 --json ../data/exponents_far_freeb_d10.json
+s6_far_nocorr_d10: python3 final_exponents.py 10 1.2e8 --ext --nocorr --irr A2 --json ../data/exponents_far_nocorr_d10.json
+
+== log of run_all_checks.py (stdout and stderr; completion order)
+s4_exact_vs_semiclassical_d8: exit code 0, 4 s
+s4_exact_vs_semiclassical_d6: exit code 0, 4 s
+s4_exact_vs_semiclassical_d10: exit code 0, 4 s
+s6_ext_nocorr_d6: exit code 0, 38 s
+s6_ext_d8: exit code 0, 38 s
+s6_ext_d6: exit code 0, 44 s
+s6_ext_freeb_d6: exit code 0, 44 s
+s6_ext_freeb_d8: exit code 0, 43 s
+s2_classical_d8: exit code 0, 57 s
+s2_classical_d6: exit code 0, 58 s
+s2_classical_d10: exit code 0, 68 s
+s6_ext_sums_d6: exit code 0, 22 s
+s6_ext_sums_d10: exit code 0, 21 s
+s6_far_d8: exit code 0, 13 s
+s6_far_freeb_d8: exit code 0, 13 s
+s6_ext_sums_d8: exit code 0, 25 s
+s6_ext_nocorr_d10: exit code 0, 38 s
+s6_ext_nocorr_d8: exit code 0, 41 s
+s6_ext_d10: exit code 0, 44 s
+s6_far_nocorr_d8: exit code 0, 12 s
+s6_far_d10: exit code 0, 10 s
+s6_far_nocorr_d10: exit code 0, 10 s
+s6_far_freeb_d10: exit code 0, 12 s
+s6_ext_freeb_d10: exit code 0, 50 s
+24 runs, 0 with an error

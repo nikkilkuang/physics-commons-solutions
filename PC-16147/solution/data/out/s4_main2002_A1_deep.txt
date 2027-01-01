@@ -1,0 +1,7 @@
+$ python3 cmp_main2002.py ../data/wide/exact_d6_A1_0_50.npz ../data/wide/d6_A1_0_60.npz 0.94
+one unit of the figure is 0.0086 in Re k and 0.00026 in Im k; range 0.3 < Re k < 49.9, Im k > -0.94
+exact: published 90, with a partner here 90; differences: Re largest 0.0053, Im median 0.00009, largest 0.0003; published without partner []
+   here 90, without a published partner: []
+cycle_expansion: published 82, with a partner here 82; differences: Re largest 0.0054, Im median 0.00007, largest 0.0004; published without partner []
+   here 82, without a published partner: []
+# exit code 0, 1 s

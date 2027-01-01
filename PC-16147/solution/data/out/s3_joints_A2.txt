@@ -1,0 +1,3 @@
+$ python3 test_joints.py 6 A2 1000 12
+d=6 A2 k~1000: 12 zeros at a joint; listed by both windows 3, by none 9, by one 0; after the comparison of the two windows every zero is counted once: True (0 wrong); largest distance of the two positions 1.3e-05
+# exit code 0, 8 s

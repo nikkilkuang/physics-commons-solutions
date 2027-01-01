@@ -1,0 +1,4 @@
+$ python3 test_zeros.py A2 1500
+A2 1500.0 n zeros 9 time 1.3 max |window-Newton| 2.5e-07 max|m=3 - m=4| 3.4e-05
+   argument principle count 9.0000 max phase step 0.91
+# exit code 0, 11 s

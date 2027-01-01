@@ -1,0 +1,3 @@
+$ python3 first_correction.py count 6 T1 ../data/d6_T1_full_1e4.npz 1000 1000.6 4,1,4
+d/R=6 T1 (4, 1, 4) [1000,1000.6] Im k > -0.69: zeros in the list 4, of det(1-L) 4.0000, of det(1-L-L1/(ik)) 4.0000; largest |ratio-1| on the boundary 0.0238; 77 points, 248 s
+# exit code 0, 249 s

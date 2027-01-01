@@ -1,0 +1,8 @@
+$ LISTS=../data/wide/ python3 final_exponents.py 6 1.2e6 --freeb --C 0.80,0.875,0.95 --irr A2,E,T1,T2 --json ../data/exponents_wide_freeb_d6.json
+additive constant b FREE in every fit
+d/R=6: prediction 1+D_H=1.4726; posing paper's value 1.2354
+| sector | 1+s | stat | syst | total | range of the 18 fits | (1+s-1-D_H)/total | period averages (C: value+-half range) | zeros, K range at the largest C |
+|---|---|---|---|---|---|---|---|---|
+| A2 | 1.4701 | 0.0022 | 0.0014 | 0.0026 | 1.4675-1.4726 (18) | -1.0 | 0.8: 1.4735+-0.0007 (j=2), 0.875: 1.4726+-0.0019 (j=2), 0.95: 1.4696+-0.0008 (j=2) | 290289, 332-1.15e+06 (85 pts) | b: median -0.380 (-0.477 to +0.035) |
+| E | 1.4690 | 0.0024 | 0.0021 | 0.0032 | 1.4667-1.4732 (18) | -1.1 | 0.8: 1.4702+-0.0013 (j=2), 0.875: 1.4701+-0.0010 (j=2), 0.95: 1.4696+-0.0007 (j=2) | 440575, 332-1.15e+06 (85 pts) | b: median -0.031 (-0.528 to +0.400) |
+# exit code 0, 19 s

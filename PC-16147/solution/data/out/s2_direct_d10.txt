@@ -1,0 +1,9 @@
+$ python3 dimension_direct.py 10 9 11
+d/R=10 B: T=3,4 regions 27: area exponent 0.18882 (x2 = 0.37765)  diameter exponent 0.37858
+d/R=10 B: T=4,5 regions 81: area exponent 0.18884 (x2 = 0.37768)  diameter exponent 0.37887
+d/R=10 B: T=5,6 regions 243: area exponent 0.18884 (x2 = 0.37768)  diameter exponent 0.37864
+d/R=10 B: T=6,7 regions 729: area exponent 0.18884 (x2 = 0.37768)  diameter exponent 0.37867
+d/R=10 B: T=7,8 regions 2187: area exponent 0.18884 (x2 = 0.37768)  diameter exponent 0.37869
+d/R=10 B: T=8,9 regions 6561: area exponent 0.18884 (x2 = 0.37768)  diameter exponent 0.37873
+d/R=10 C: box counting, 59049 points, 6 factors of Lambda=17.94, boxes 9.3e-11..3.1e-03: end-to-end slope 0.3744, least squares 0.3727
+# exit code 0, 170 s

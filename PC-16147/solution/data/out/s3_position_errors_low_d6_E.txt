@@ -1,0 +1,7 @@
+$ python3 test_position_errors.py 6 E ../data/d6_E_full_1e4.npz ../data/second/d6_E_full_1e4.npz 3,1,6 3 0 300
+d/R=6 E, (3, 1, 6), 0 < k < 300: the 3 zeros with the largest differences between the two lists (1114 zeros; 1 differ by more than 1e-3, 4 by more than 3e-4)
+   8.689303-0.389799j: positions differ by 1.2e-03; error in the first list 1.2e-05, in the second 1.2e-03
+   2.676506-0.603339j: positions differ by 9.2e-04; error in the first list 5.0e-04, in the second 6.5e-04
+   4.170597-0.508263j: positions differ by 6.1e-04; error in the first list 1.8e-04, in the second 7.7e-04
+largest error in the first list 5.0e-04, in the second 1.2e-03
+# exit code 0, 6 s

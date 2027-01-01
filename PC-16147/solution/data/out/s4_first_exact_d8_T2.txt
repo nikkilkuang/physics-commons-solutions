@@ -1,0 +1,12 @@
+$ python3 first_correction.py exact 8 T2 3,1,6 2 200 100000 --save ../data/first_d8_T2_0_200.npz
+d/R=8 T2 (3, 1, 6): 1015 exact poles, 0 without semiclassical zero within 3/k []; residual of the rays 2e-15; 647 s
+| k | poles | observed k*(k_exact-k_GV): median, range of the real part; range of the imaginary part | predicted: median, range; range | k*abs(observed-predicted): median, largest | k^2*abs(observed-predicted): median, largest |
+|---|---|---|---|---|---|
+| 2-10 | 16 | -0.0993, -0.1239 to -0.0635; +0.0061 to +0.0452 | -0.1159, -0.1309 to -0.1029; -0.0262 to +0.0078 | 3.7e-02, 6.2e-02 | 0.22, 0.33 |
+| 10-20 | 23 | -0.1131, -0.1362 to -0.0827; +0.0051 to +0.0527 | -0.1193, -0.1511 to -0.0992; -0.0258 to +0.0445 | 1.8e-02, 4.0e-02 | 0.30, 0.45 |
+| 20-50 | 141 | -0.1118, -0.1770 to -0.0398; -0.0401 to +0.0622 | -0.1142, -0.1782 to -0.0447; -0.0462 to +0.0564 | 8.2e-03, 2.3e-02 | 0.30, 0.75 |
+| 50-100 | 245 | -0.1137, -0.1280 to -0.0950; -0.0083 to +0.0311 | -0.1139, -0.1279 to -0.0971; -0.0139 to +0.0259 | 4.0e-03, 6.8e-03 | 0.31, 0.39 |
+| 100-200 | 590 | -0.1172, -0.1364 to -0.0876; -0.0390 to +0.0398 | -0.1173, -0.1368 to -0.0864; -0.0403 to +0.0382 | 2.2e-03, 3.5e-03 | 0.33, 0.48 |
+smallest distance of two semiclassical zeros used: 0.040
+largest k^2*abs(observed-predicted): 0.75 at 33.2066-0.3876j (nearest other pole at distance 0.057, k*observed -0.177+0.011j, k*predicted -0.178-0.011j); 0.48 at 154.1873-0.4499j (nearest other pole at distance 0.077, k*observed -0.134+0.007j, k*predicted -0.135+0.004j); 0.48 at 22.2264-0.3894j (nearest other pole at distance 0.314, k*observed -0.144+0.013j, k*predicted -0.148-0.008j); 0.46 at 168.9077-0.4215j (nearest other pole at distance 0.098, k*observed -0.136+0.010j, k*predicted -0.137+0.007j)
+# exit code 0, 648 s

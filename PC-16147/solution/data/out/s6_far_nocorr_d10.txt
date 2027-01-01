@@ -1,0 +1,7 @@
+$ python3 final_exponents.py 10 1.2e8 --ext --nocorr --irr A2 --json ../data/exponents_far_nocorr_d10.json
+WITHOUT the sector correction
+d/R=10: prediction 1+D_H=1.3788; posing paper's value 1.1888
+| sector | 1+s | stat | syst | total | range of the 18 fits | (1+s-1-D_H)/total | period averages (C: value+-half range) | zeros, K range at the largest C |
+|---|---|---|---|---|---|---|---|---|
+| A2 | 1.3875 | 0.0019 | 0.0026 | 0.0032 | 1.3843-1.3932 (18) | +2.7 | 0.405: 1.3924+-0.0042 (j=3), 0.44: 1.3905+-0.0028 (j=3), 0.47: 1.3899+-0.0022 (j=3) | 236959, 332-1.15e+08 (133 pts) |
+# exit code 0, 17 s

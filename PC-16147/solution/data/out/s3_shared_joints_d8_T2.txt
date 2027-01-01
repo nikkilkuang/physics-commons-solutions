@@ -1,0 +1,8 @@
+$ python3 shared_joints.py --np 3 --only d8_T2_
+| list | joints of the first list | common joints | zeros compared with the first list | unequal clusters | zeros compared with the second list | unequal clusters | zeros within 2e-3 of a common joint: third computation / first list / second list | expected from the density | failed windows |
+|---|---|---|---|---|---|---|---|---|---|
+| d8_T2_full_1e4.npz | 6666 | 303 | 3609 | 0 | 3609 | 0 | 38 / 38 / 38 | 37.1 | 0 |
+| d8_T2_log_4_5.npz | 380 | 7 | 145 | 0 | 145 | 0 | 4 / 4 / 4 | 1.5 | 0 |
+| d8_T2_log_5_6.npz | 113 | 6 | 286 | 0 | 286 | 0 | 3 / 3 / 3 | 2.9 | 0 |
+all: 316 common joints of 7159; compared 4040 zeros of the first lists (0 unequal clusters) and 4040 of the second ones (0); 45 zeros within 2e-3 of a common joint; largest distance of two positions 1.7e-04; failed windows 0
+# exit code 0, 90 s

@@ -1,0 +1,10 @@
+$ python3 same_phase.py 6 A2 ../data/d6_A2_ext_6_7.npz --fit 1.2e6 --from 9e6 --to 1.2e7
+d/R=6 A2: 3 points, 9.49e+06 <= K <= 1.15e+07; observed/fitted density at the same phase, mean over the points, fits on K <= 1.15e+06
+| C | 3 periods earlier | 2 | 1 | now | density now / expected from the period before, no fit |
+|---|---|---|---|---|---|
+| 0.6 | 0.991 | 0.994 | 1.013 | 1.014 | 1.001 |
+| 0.65 | 0.982 | 0.994 | 1.012 | 1.028 | 1.016 |
+| 0.7 | 1.000 | 1.018 | 1.029 | 1.044 | 1.012 |
+| all | 0.991 | 1.002 | 1.018 | 1.028 | 1.010 |
+position in the modulation: (rho - b)/K^d_H at these points is -23 to -9 % from its mean over a period
+# exit code 0, 1 s

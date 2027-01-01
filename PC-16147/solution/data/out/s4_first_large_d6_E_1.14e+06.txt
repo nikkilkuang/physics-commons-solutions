@@ -1,0 +1,3 @@
+$ python3 first_correction.py large 6 E ../data/d6_E_log_4_6.npz 1.14e+06 7,1,4 6
+d/R=6 E (7, 1, 4): 6 zeros 1149996 <= k <= 1149996 (interval 0.02), -0.665 <= Im k <= -0.425; predicted k*dk: real part median -0.1769, range -0.1804 to -0.1647; imaginary part median -0.0006, rms 0.0044, range -0.0058 to +0.0078; k*abs(dk): rms 0.1755, largest 0.1804; finite-memory term (estimate) 2.3e-04; 0 zeros missed; 3119 s
+# exit code 0, 3120 s

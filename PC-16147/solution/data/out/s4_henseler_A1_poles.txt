@@ -1,0 +1,14 @@
+$ python3 cmp_henseler.py ../data/henseler_check_A1_0_20.npz
+published A1 poles with Im k>-1.44: 67; computed with Im k>-1.45: 114; one plot unit is 0.0035 in Re k, 0.00041 in Im k
+   Im k in (-0.75,0.00]: 23 published, within 1 unit in both coordinates 23, within 3 units 23; largest differences Re 0.0018, Im 0.0002
+   Im k in (-1.00,-0.75]: 10 published, within 1 unit in both coordinates 10, within 3 units 10; largest differences Re 0.0015, Im 0.0002
+   Im k in (-1.45,-1.00]: 34 published, within 1 unit in both coordinates 34, within 3 units 34; largest differences Re 0.0017, Im 0.0002
+   largest: published 13.6037 -0.6128i  computed 13.60541 -0.61297i
+   largest: published 10.8092 -1.2399i  computed 10.80750 -1.23981i
+   largest: published 8.1517 -0.4072i  computed 8.14996 -0.40726i
+   largest: published 4.4690 -1.0010i  computed 4.47070 -1.00105i
+   largest: published 3.2298 -1.3603i  computed 3.23141 -1.36037i
+   largest: published 9.3172 -1.2293i  computed 9.31557 -1.22914i
+computed but not in the figure: 47 [18.731-1.041j 17.251-1.065j 15.775-1.075j 14.307-1.079j 11.357-1.081j
+ 12.838-1.082j 11.943-1.093j  9.702-1.12j  13.458-1.125j 14.974-1.147j]
+# exit code 0, 2 s

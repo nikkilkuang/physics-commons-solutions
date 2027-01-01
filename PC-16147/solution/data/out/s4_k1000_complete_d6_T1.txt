@@ -1,0 +1,4 @@
+$ python3 test_complete_k1000.py 6 T1 0.5 1000.5 22 50
+d/R=6 T1 k0=1000.5-0.35i: 22 eigenvalues, smallest 0.154 (needed below 0.226: yes); stored poles in (1000,1001] 10, without prediction []; predictions without stored pole: inside [], next to an edge (within 0.03) [(999.994-0.41j), (1001.008-0.44j), (1000.133-0.702j)]; largest distance 0.008; 192 s
+RESULT d/R=6 T1: 10 of 10 stored poles covered, 0 disagreements, largest distance 0.008; predictions next to an edge, not counted: 3; a stored pole taken out of the list is noticed in 8 of 10 cases, not for [(1000.61-0.682j), (1000.821-0.677j)]
+# exit code 0, 192 s

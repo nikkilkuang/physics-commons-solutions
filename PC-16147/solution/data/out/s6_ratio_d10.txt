@@ -1,0 +1,21 @@
+$ python3 fit_ratio.py 10 0.405,0.44,0.47 300,3000,30000 1.2e6 --irr A2,E,T1,T2
+d/R=10: s_a - s_ref (residual error)[block bootstrap], mean ratio, rms scatter; with and without the sector correction b_a
+ C=0.405 K=332..1.15e+06 85 pts corrected  : A2 +0.0001(31)[35] ratio 0.9951 rms 6.8% | E -0.0035(12)[18] ratio 1.0044 rms 2.6% | T1 +0.0032(15)[18] ratio 0.9938 rms 3.3% | T2 -0.0006(18)[14] ratio 1.0036 rms 4.0%
+ C=0.405 K=332..1.15e+06 85 pts uncorrected: A2 +0.0264(38)[51] ratio 0.9216 rms 8.4% | E -0.0047(12)[20] ratio 1.0082 rms 2.7% | T1 +0.0148(20)[35] ratio 0.9600 rms 4.4% | T2 -0.0152(21)[27] ratio 1.0487 rms 4.5%
+ C=0.405 K=3.32e+03..1.15e+06 61 pts corrected  : A2 -0.0010(25)[23] ratio 0.9969 rms 3.3% | E -0.0006(8)[8] ratio 0.9996 rms 1.1% | T1 +0.0010(12)[11] ratio 0.9978 rms 1.6% | T2 -0.0004(13)[13] ratio 1.0028 rms 1.8%
+ C=0.405 K=3.32e+03..1.15e+06 61 pts uncorrected: A2 +0.0154(27)[28] ratio 0.9565 rms 3.6% | E -0.0014(8)[9] ratio 1.0017 rms 1.1% | T1 +0.0085(13)[15] ratio 0.9788 rms 1.7% | T2 -0.0100(14)[17] ratio 1.0279 rms 1.8%
+ C=0.405 K=3e+04..1.15e+06 39 pts corrected  : A2 -0.0017(30)[26] ratio 0.9972 rms 1.9% | E +0.0009(14)[19] ratio 0.9983 rms 0.9% | T1 +0.0002(13)[9] ratio 0.9995 rms 0.9% | T2 -0.0005(12)[14] ratio 1.0020 rms 0.8%
+ C=0.405 K=3e+04..1.15e+06 39 pts uncorrected: A2 +0.0079(30)[23] ratio 0.9739 rms 2.0% | E +0.0004(15)[19] ratio 0.9995 rms 1.0% | T1 +0.0048(14)[15] ratio 0.9885 rms 0.9% | T2 -0.0063(12)[16] ratio 1.0165 rms 0.8%
+ C=0.440 K=332..1.15e+06 85 pts corrected  : A2 +0.0028(30)[31] ratio 0.9966 rms 6.6% | E +0.0014(6)[7] ratio 0.9981 rms 1.3% | T1 -0.0001(12)[7] ratio 1.0029 rms 2.7% | T2 -0.0009(16)[12] ratio 0.9983 rms 3.5%
+ C=0.440 K=332..1.15e+06 85 pts uncorrected: A2 +0.0235(34)[44] ratio 0.9344 rms 7.4% | E +0.0004(6)[6] ratio 1.0013 rms 1.3% | T1 +0.0089(13)[13] ratio 0.9741 rms 2.8% | T2 -0.0124(16)[18] ratio 1.0364 rms 3.5%
+ C=0.440 K=3.32e+03..1.15e+06 61 pts corrected  : A2 -0.0025(29)[34] ratio 1.0031 rms 3.8% | E +0.0009(5)[5] ratio 0.9996 rms 0.7% | T1 -0.0008(12)[8] ratio 1.0034 rms 1.5% | T2 +0.0009(16)[15] ratio 0.9961 rms 2.2%
+ C=0.440 K=3.32e+03..1.15e+06 61 pts uncorrected: A2 +0.0116(28)[24] ratio 0.9672 rms 3.6% | E +0.0002(5)[5] ratio 1.0015 rms 0.7% | T1 +0.0057(12)[13] ratio 0.9864 rms 1.6% | T2 -0.0076(16)[15] ratio 1.0184 rms 2.1%
+ C=0.440 K=3e+04..1.15e+06 39 pts corrected  : A2 -0.0035(33)[38] ratio 1.0027 rms 2.2% | E +0.0006(7)[5] ratio 1.0008 rms 0.5% | T1 -0.0015(16)[12] ratio 1.0031 rms 1.1% | T2 +0.0018(23)[17] ratio 0.9959 rms 1.5%
+ C=0.440 K=3e+04..1.15e+06 39 pts uncorrected: A2 +0.0057(31)[30] ratio 0.9813 rms 2.0% | E +0.0001(7)[6] ratio 1.0019 rms 0.5% | T1 +0.0028(17)[15] ratio 0.9929 rms 1.1% | T2 -0.0038(22)[17] ratio 1.0092 rms 1.4%
+ C=0.470 K=332..1.15e+06 85 pts corrected  : A2 +0.0005(17)[18] ratio 1.0043 rms 3.7% | E +0.0018(8)[14] ratio 0.9991 rms 1.7% | T1 -0.0032(11)[17] ratio 1.0043 rms 2.3% | T2 +0.0021(10)[12] ratio 0.9952 rms 2.1%
+ C=0.470 K=332..1.15e+06 85 pts uncorrected: A2 +0.0185(18)[31] ratio 0.9479 rms 4.0% | E +0.0009(8)[14] ratio 1.0020 rms 1.7% | T1 +0.0049(11)[17] ratio 0.9780 rms 2.3% | T2 -0.0083(10)[16] ratio 1.0299 rms 2.1%
+ C=0.470 K=3.32e+03..1.15e+06 61 pts corrected  : A2 -0.0035(22)[25] ratio 1.0077 rms 2.9% | E -0.0017(6)[8] ratio 1.0028 rms 0.8% | T1 -0.0009(14)[10] ratio 1.0002 rms 1.8% | T2 +0.0026(16)[14] ratio 0.9966 rms 2.1%
+ C=0.470 K=3.32e+03..1.15e+06 61 pts uncorrected: A2 +0.0085(22)[22] ratio 0.9756 rms 2.9% | E -0.0024(7)[9] ratio 1.0045 rms 0.9% | T1 +0.0048(15)[14] ratio 0.9850 rms 2.0% | T2 -0.0047(16)[13] ratio 1.0166 rms 2.1%
+ C=0.470 K=3e+04..1.15e+06 39 pts corrected  : A2 -0.0038(39)[42] ratio 1.0054 rms 2.5% | E -0.0013(13)[9] ratio 1.0015 rms 0.8% | T1 +0.0007(26)[12] ratio 0.9986 rms 1.7% | T2 +0.0008(25)[9] ratio 0.9995 rms 1.7%
+ C=0.470 K=3e+04..1.15e+06 39 pts uncorrected: A2 +0.0046(38)[42] ratio 0.9856 rms 2.5% | E -0.0017(13)[9] ratio 1.0025 rms 0.8% | T1 +0.0047(27)[15] ratio 0.9892 rms 1.8% | T2 -0.0043(26)[15] ratio 1.0118 rms 1.7%
+# exit code 0, 6 s

@@ -1,0 +1,24 @@
+$ LISTS=../data/wide/ python3 absolute_count.py 6 --C 0.80,0.875,0.95
+d/R=6: mean flight length <l> from closed sequences of length 7 to 11: 4.1966669, 4.1966669, 4.1966669, 4.1966669, 4.1966669; density of the leading term per dimension: <l>/(12 pi) = 0.111320 times 3^m
+| sector | lists | runs or intervals (of) | m | zeros listed | zeros calculated | largest difference in one of them | rms | constant term measured (standard error), predicted |
+|---|---|---|---|---|---|---|---|---|
+| A2 | complete, K <= 1e4 | 2 | 3, 4 | 18853 | 18853.3 | 0.5 | 0.3 | -0.3184 (0.0002), -0.3183 |
+| A2 | windows, K <= 1.2e6 | 17 (49) | 5, 6 | 48141 | 48137.6 | 2.7 | 1.2 | -0.3155 (0.0039), -0.3183 |
+| A2 | windows, K > 1.2e6 | 7 (24) | 7 | 8267 | 8266.7 | 4.4 | 2.3 | -0.3099 (0.1818), -0.3183 |
+| E | complete, K <= 1e4 | 2 | 3, 4 | 39017 | 39019.5 | 1.7 | 1.3 | -0.0011 (0.0008), +0.0000 |
+| E | windows, K <= 1.2e6 | 19 (49) | 5, 6 | 55179 | 55183.6 | 2.9 | 1.1 | -0.0065 (0.0068), +0.0000 |
+
+per sector, all lists together
+| d/R | sector | stretches | m | zeros listed | zeros calculated | largest difference in one stretch | constant from complete lists | constant from windows | predicted constant |
+|---|---|---|---|---|---|---|---|---|---|
+| 6 | A2 | 26 | 3-7 | 75261 | 75257.6 | 4.4 | -0.3184(2) | -0.3154(62) | -0.3183 |
+| 6 | E | 21 | 3-6 | 94196 | 94203.1 | 2.9 | -0.0011(8) | -0.0065(68) | +0.0000 |
+A2, E, T1, T2: 47 runs or intervals, 169457 zeros listed, 169460.6 calculated, largest difference 4.4, rms 1.37
+
+exponent 1+s from the positions of the steps (1+d_H = 1.4726); strips C = 0.8, 0.875, 0.95
+| sector | C = 0.8: steps at K = ..; 1+s | C = 0.875: steps at K = ..; 1+s | C = 0.95: steps at K = ..; 1+s | mean |
+|---|---|---|---|---|
+| A2 | 978.3, 9823, 1.01e5, 1.032e6; 1.4735 | 773.7, 7728, 7.952e4, 8.251e5; 1.4727 | 586.5, 6043, 6.257e4, 6.534e5; 1.4698 | 1.4720 |
+| E | 933.9, 9723, 1.009e5; 1.4692 | 735.3, 7693, 7.953e4; 1.4691 | 577.6, 6032, 6.265e4; 1.4688 | 1.4691 |
+step at the crossing of the level m + 1/2, exponents for these strips; mean: A2 1.4715, 1.4742, 1.4698; 1.4718; E 1.4707, 1.4718, 1.4727; 1.4717
+# exit code 0, 8 s

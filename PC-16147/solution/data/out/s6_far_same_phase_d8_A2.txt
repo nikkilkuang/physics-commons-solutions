@@ -1,0 +1,9 @@
+$ python3 same_phase.py 8 A2 ../data/d8_A2_far_7_8.npz
+d/R=8 A2: 24 points, 1.27e+07 <= K <= 1.15e+08; observed/fitted density at the same phase, mean over the points, fits on K <= 1.15e+07
+| C | 3 periods earlier | 2 | 1 | now | density now / expected from the period before, no fit |
+|---|---|---|---|---|---|
+| 0.48 | 0.991 | 0.998 | 0.999 | 1.006 | 1.007 |
+| 0.52 | 0.996 | 1.001 | 1.007 | 1.010 | 1.003 |
+| 0.56 | 0.999 | 1.000 | 1.011 | 1.016 | 1.005 |
+| all | 0.996 | 1.000 | 1.006 | 1.010 | 1.005 |
+# exit code 0, 1 s

@@ -1,0 +1,9 @@
+$ python3 test_full_matrix.py 0.1 4.9 0.69 ../data/exact_d6_A1_0_60.npz ../data/exact_d6_A2_0_200.npz ../data/exact_d6_E_0_200.npz ../data/exact_d6_T1_0_200.npz ../data/exact_d6_T2_0_200.npz
+d/R=6, full matrix of the four spheres, L=16, dimension 1156
+  A1: 5 poles, number of vanishing singular values [1] (expected 1); largest vanishing one 4.0e-15, smallest of the others 3.1e-02
+  A2: 0 poles, number of vanishing singular values [] (expected 1); largest vanishing one 0.0e+00, smallest of the others 0.0e+00
+  E: 4 poles, number of vanishing singular values [2] (expected 2); largest vanishing one 3.5e-15, smallest of the others 3.9e-02
+  T1: 5 poles, number of vanishing singular values [3] (expected 3); largest vanishing one 2.4e-14, smallest of the others 5.3e-02
+  T2: 9 poles, number of vanishing singular values [3] (expected 3); largest vanishing one 1.3e-14, smallest of the others 4.1e-02
+  winding number of det M in 0.1<Re k<4.9, Im k>-0.69: 55.0000 (834 points); sum of dimension*(listed poles) = 55
+# exit code 0, 359 s

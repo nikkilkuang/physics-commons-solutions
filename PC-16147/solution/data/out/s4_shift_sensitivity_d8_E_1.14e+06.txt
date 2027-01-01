@@ -1,0 +1,8 @@
+$ python3 shift_sensitivity.py 8 E ../data/d8_E_log_5_6.npz 1.14e+06 4,1,4 12
+d/R=8 E (4, 1, 4): 12 zeros 1.15e+06 <= k <= 1.15e+06
+   c = 1                        k*Re: mean -0.161, rms 0.161, max |.| 0.163;   k*Im: mean -0.000, rms 0.001, max |.| 0.004;   k*|shift|: rms 0.161, max 0.163   (failed 0)
+   c = (theta-mean)/sd          k*Re: mean -0.004, rms 0.039, max |.| 0.065;   k*Im: mean +0.013, rms 0.057, max |.| 0.169;   k*|shift|: rms 0.069, max 0.177   (failed 0)
+   c = (amplitude-mean)/sd      k*Re: mean +0.001, rms 0.048, max |.| 0.074;   k*Im: mean -0.016, rms 0.072, max |.| 0.212;   k*|shift|: rms 0.087, max 0.224   (failed 0)
+   c = cos(40 theta)*sqrt2      k*Re: mean -0.136, rms 0.137, max |.| 0.169;   k*Im: mean +0.006, rms 0.015, max |.| 0.042;   k*|shift|: rms 0.138, max 0.169   (failed 0)
+   80 s
+# exit code 0, 82 s

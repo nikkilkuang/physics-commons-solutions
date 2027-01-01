@@ -1,0 +1,8 @@
+$ python3 first_correction.py two 6
+d/R=6 two-sphere orbit, (2, 1, 4), 12 points per flight, h=0.01: k=20: |mu^2-1|=2.6e-04, k*dk=-0.12427-0.00365i; k=100: |mu^2-1|=1.3e-03, k*dk=-0.10884-0.00074i; k=1000: |mu^2-1|=1.3e-02, k*dk=+1.49811-0.00027i   0 s
+d/R=6 two-sphere orbit, (2, 1, 4), 20 points per flight, h=0.005: k=20: |mu^2-1|=2.6e-04, k*dk=-0.12427-0.00365i; k=100: |mu^2-1|=1.3e-03, k*dk=-0.10884-0.00074i; k=1000: |mu^2-1|=1.3e-02, k*dk=+1.49811-0.00027i   1 s
+d/R=6 two-sphere orbit, (3, 1, 4), 12 points per flight, h=0.01: k=20: |mu^2-1|=2.6e-06, k*dk=-0.12489-0.00365i; k=100: |mu^2-1|=1.3e-05, k*dk=-0.12483-0.00072i; k=1000: |mu^2-1|=1.3e-04, k*dk=-0.10844-0.00009i   2 s
+d/R=6 two-sphere orbit, (3, 1, 4), 20 points per flight, h=0.005: k=20: |mu^2-1|=2.6e-06, k*dk=-0.12489-0.00365i; k=100: |mu^2-1|=1.3e-05, k*dk=-0.12483-0.00072i; k=1000: |mu^2-1|=1.3e-04, k*dk=-0.10844-0.00009i   3 s
+d/R=6 two-sphere orbit, (3, 1, 6), 12 points per flight, h=0.01: k=20: |mu^2-1|=2.6e-06, k*dk=-0.12489-0.00365i; k=100: |mu^2-1|=1.3e-05, k*dk=-0.12483-0.00072i; k=1000: |mu^2-1|=1.3e-04, k*dk=-0.10844-0.00009i   5 s
+d/R=6 two-sphere orbit, (3, 1, 6), 20 points per flight, h=0.005: k=20: |mu^2-1|=2.6e-06, k*dk=-0.12489-0.00365i; k=100: |mu^2-1|=1.3e-05, k*dk=-0.12483-0.00072i; k=1000: |mu^2-1|=1.3e-04, k*dk=-0.10844-0.00009i   8 s
+# exit code 0, 9 s

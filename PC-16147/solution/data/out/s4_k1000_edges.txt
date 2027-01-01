@@ -1,0 +1,17 @@
+$ python3 edge_predictions.py
+d/R=6 E prediction 1000.727-0.696j: semiclassical zero 1000.7285-0.7049j, with the first correction 1000.7283-0.7049j, distance 0.0090; outside of 1000 < Re k <= 1001.5, Im k > -0.7 by 0.0049 (Im k); nearest stored pole at 0.254
+d/R=6 E prediction 1000.033-0.711j: semiclassical zero 1000.0323-0.7083j, with the first correction 1000.0321-0.7083j, distance 0.0029; outside of 1000 < Re k <= 1001.5, Im k > -0.7 by 0.0083 (Im k); nearest stored pole at 0.280
+d/R=6 E prediction 1000.741-0.705j: semiclassical zero 1000.7285-0.7049j, with the first correction 1000.7283-0.7049j, distance 0.0127; outside of 1000 < Re k <= 1001.5, Im k > -0.7 by 0.0049 (Im k); nearest stored pole at 0.254
+d/R=6 E prediction 1001.510-0.716j: semiclassical zero 1001.5057-0.7177j, with the first correction 1001.5055-0.7177j, distance 0.0048; outside of 1000 < Re k <= 1001.5, Im k > -0.7 by 0.0185 (Re k and Im k); nearest stored pole at 0.202
+d/R=6 E prediction 1000.754-0.728j: semiclassical zero 1000.7649-0.7300j, with the first correction 1000.7647-0.7300j, distance 0.0108; outside of 1000 < Re k <= 1001.5, Im k > -0.7 by 0.0300 (Im k); nearest stored pole at 0.266
+d/R=6 T1 prediction 999.994-0.410j: semiclassical zero 999.9905-0.4125j, with the first correction 999.9903-0.4125j, distance 0.0044; outside of 1000 < Re k <= 1001, Im k > -0.7 by 0.0097 (Re k); nearest stored pole at 0.146
+d/R=6 T1 prediction 1001.008-0.440j: semiclassical zero 1001.0144-0.4395j, with the first correction 1001.0142-0.4395j, distance 0.0063; outside of 1000 < Re k <= 1001, Im k > -0.7 by 0.0142 (Re k); nearest stored pole at 0.052
+d/R=6 T1 prediction 1000.133-0.702j: semiclassical zero 1000.1297-0.7086j, with the first correction 1000.1295-0.7086j, distance 0.0075; outside of 1000 < Re k <= 1001, Im k > -0.7 by 0.0086 (Im k); nearest stored pole at 0.259
+d/R=6 T2 prediction 999.972-0.419j: semiclassical zero 999.9674-0.4235j, with the first correction 999.9672-0.4235j, distance 0.0066; outside of 1000 < Re k <= 1001, Im k > -0.7 by 0.0328 (Re k); nearest stored pole at 0.205
+d/R=6 T2 prediction 999.990-0.701j: semiclassical zero 999.9829-0.7008j, with the first correction 999.9827-0.7008j, distance 0.0073; outside of 1000 < Re k <= 1001, Im k > -0.7 by 0.0173 (Re k and Im k); nearest stored pole at 0.321
+d/R=8 T1 prediction 999.983-0.345j: semiclassical zero 999.9800-0.3443j, with the first correction 999.9799-0.3443j, distance 0.0031; outside of 1000 < Re k <= 1001, Im k > -0.56 by 0.0201 (Re k); nearest stored pole at 0.104
+d/R=8 T2 prediction 1001.017-0.331j: semiclassical zero 1001.0149-0.3326j, with the first correction 1001.0147-0.3326j, distance 0.0028; outside of 1000 < Re k <= 1001, Im k > -0.56 by 0.0147 (Re k); nearest stored pole at 0.109
+d/R=10 E prediction 999.978-0.355j: semiclassical zero 999.9799-0.3503j, with the first correction 999.9799-0.3503j, distance 0.0050; outside of 1000 < Re k <= 1001.5, Im k > -0.47 by 0.0201 (Re k); nearest stored pole at 0.071
+d/R=10 E prediction 1001.514-0.361j: semiclassical zero 1001.5100-0.3623j, with the first correction 1001.5099-0.3623j, distance 0.0043; outside of 1000 < Re k <= 1001.5, Im k > -0.47 by 0.0099 (Re k); nearest stored pole at 0.102
+RESULT 14 predictions, 0 belong to a pole inside; smallest distance from the region 0.0049, largest distance of prediction and pole 0.0127; beyond the ends in Re k only 7, below the strip 7
+# exit code 0, 26 s

@@ -1,0 +1,21 @@
+$ python3 fit_ratio.py 6 0.60,0.65,0.70 300,3000,30000 1.2e7 --irr A2,E,T1,T2 --ext
+d/R=6: s_a - s_ref (residual error)[block bootstrap], mean ratio, rms scatter; with and without the sector correction b_a
+ C=0.600 K=332..4.85e+06 100 pts corrected  : A2 +0.0012(10)[12] ratio 0.9944 rms 2.8% | E -0.0005(3)[4] ratio 1.0004 rms 1.0% | T1 -0.0002(4)[4] ratio 0.9997 rms 1.1% | T2 +0.0003(5)[5] ratio 1.0009 rms 1.4%
+ C=0.600 K=332..4.85e+06 100 pts uncorrected: A2 +0.0135(11)[20] ratio 0.9606 rms 3.2% | E -0.0011(3)[5] ratio 1.0021 rms 1.0% | T1 +0.0054(4)[8] ratio 0.9840 rms 1.2% | T2 -0.0069(5)[10] ratio 1.0216 rms 1.5%
+ C=0.600 K=3.32e+03..4.85e+06 76 pts corrected  : A2 +0.0011(8)[8] ratio 0.9959 rms 1.5% | E -0.0009(4)[4] ratio 1.0006 rms 0.7% | T1 +0.0005(4)[5] ratio 0.9987 rms 0.7% | T2 -0.0002(5)[5] ratio 1.0016 rms 0.8%
+ C=0.600 K=3.32e+03..4.85e+06 76 pts uncorrected: A2 +0.0067(8)[9] ratio 0.9817 rms 1.5% | E -0.0012(4)[4] ratio 1.0013 rms 0.7% | T1 +0.0031(4)[5] ratio 0.9921 rms 0.7% | T2 -0.0035(4)[5] ratio 1.0103 rms 0.8%
+ C=0.600 K=3e+04..4.85e+06 54 pts corrected  : A2 +0.0013(9)[8] ratio 0.9974 rms 1.0% | E -0.0004(6)[4] ratio 0.9990 rms 0.6% | T1 +0.0005(4)[3] ratio 0.9997 rms 0.5% | T2 -0.0005(5)[4] ratio 1.0013 rms 0.6%
+ C=0.600 K=3e+04..4.85e+06 54 pts uncorrected: A2 +0.0039(9)[7] ratio 0.9907 rms 0.9% | E -0.0005(6)[4] ratio 0.9994 rms 0.6% | T1 +0.0018(4)[4] ratio 0.9966 rms 0.5% | T2 -0.0021(5)[5] ratio 1.0054 rms 0.6%
+ C=0.650 K=332..4.85e+06 100 pts corrected  : A2 -0.0010(7)[9] ratio 1.0026 rms 1.9% | E -0.0005(2)[2] ratio 1.0003 rms 0.6% | T1 -0.0001(4)[4] ratio 1.0019 rms 1.2% | T2 +0.0006(5)[5] ratio 0.9975 rms 1.3%
+ C=0.650 K=332..4.85e+06 100 pts uncorrected: A2 +0.0105(9)[20] ratio 0.9714 rms 2.5% | E -0.0011(2)[3] ratio 1.0019 rms 0.6% | T1 +0.0052(5)[10] ratio 0.9872 rms 1.5% | T2 -0.0062(6)[12] ratio 1.0166 rms 1.7%
+ C=0.650 K=3.32e+03..4.85e+06 76 pts corrected  : A2 -0.0004(6)[7] ratio 1.0007 rms 1.2% | E -0.0001(2)[2] ratio 0.9993 rms 0.4% | T1 +0.0002(5)[3] ratio 1.0012 rms 0.9% | T2 -0.0000(5)[3] ratio 0.9990 rms 1.0%
+ C=0.650 K=3.32e+03..4.85e+06 76 pts uncorrected: A2 +0.0048(6)[8] ratio 0.9877 rms 1.2% | E -0.0004(2)[2] ratio 1.0000 rms 0.4% | T1 +0.0026(5)[4] ratio 0.9950 rms 0.9% | T2 -0.0032(6)[5] ratio 1.0071 rms 1.0%
+ C=0.650 K=3e+04..4.85e+06 54 pts corrected  : A2 -0.0001(9)[10] ratio 1.0000 rms 0.9% | E -0.0005(3)[4] ratio 0.9995 rms 0.4% | T1 +0.0004(5)[4] ratio 1.0011 rms 0.5% | T2 -0.0001(5)[3] ratio 0.9991 rms 0.6%
+ C=0.650 K=3e+04..4.85e+06 54 pts uncorrected: A2 +0.0025(8)[9] ratio 0.9938 rms 0.9% | E -0.0007(3)[4] ratio 0.9998 rms 0.4% | T1 +0.0016(5)[3] ratio 0.9982 rms 0.5% | T2 -0.0017(5)[3] ratio 1.0030 rms 0.5%
+ C=0.700 K=332..4.85e+06 100 pts corrected  : A2 +0.0009(6)[7] ratio 0.9980 rms 1.8% | E -0.0006(3)[3] ratio 1.0016 rms 0.7% | T1 +0.0010(5)[7] ratio 0.9981 rms 1.5% | T2 -0.0008(5)[6] ratio 1.0012 rms 1.5%
+ C=0.700 K=332..4.85e+06 100 pts uncorrected: A2 +0.0118(10)[24] ratio 0.9693 rms 2.9% | E -0.0012(3)[4] ratio 1.0031 rms 0.7% | T1 +0.0060(7)[13] ratio 0.9848 rms 1.9% | T2 -0.0071(7)[15] ratio 1.0186 rms 2.0%
+ C=0.700 K=3.32e+03..4.85e+06 76 pts corrected  : A2 -0.0004(5)[4] ratio 1.0004 rms 0.9% | E +0.0000(2)[2] ratio 1.0003 rms 0.4% | T1 +0.0003(3)[2] ratio 0.9999 rms 0.5% | T2 -0.0002(3)[2] ratio 0.9998 rms 0.6%
+ C=0.700 K=3.32e+03..4.85e+06 76 pts uncorrected: A2 +0.0045(5)[9] ratio 0.9886 rms 1.0% | E -0.0003(2)[2] ratio 1.0009 rms 0.4% | T1 +0.0026(3)[4] ratio 0.9943 rms 0.6% | T2 -0.0032(4)[5] ratio 1.0072 rms 0.7%
+ C=0.700 K=3e+04..4.85e+06 54 pts corrected  : A2 -0.0005(6)[4] ratio 1.0001 rms 0.6% | E -0.0002(3)[3] ratio 1.0004 rms 0.3% | T1 +0.0006(4)[3] ratio 1.0000 rms 0.4% | T2 -0.0004(4)[3] ratio 0.9998 rms 0.4%
+ C=0.700 K=3e+04..4.85e+06 54 pts uncorrected: A2 +0.0020(6)[6] ratio 0.9944 rms 0.6% | E -0.0003(3)[3] ratio 1.0007 rms 0.3% | T1 +0.0018(4)[3] ratio 0.9973 rms 0.4% | T2 -0.0020(4)[3] ratio 1.0032 rms 0.4%
+# exit code 0, 9 s

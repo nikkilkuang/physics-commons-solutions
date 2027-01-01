@@ -1,0 +1,16 @@
+$ python3 test_position_errors.py 6 A2 ../data/d6_A2_full_1e4.npz ../data/second/d6_A2_full_1e4.npz 3,1,4 12
+d/R=6 A2, (3, 1, 4), 300 < k < 9990: the 12 zeros with the largest differences between the two lists (76744 zeros; 5 differ by more than 1e-3, 85 by more than 3e-4)
+   1097.930495-0.644829j: positions differ by 2.3e-03; error in the first list 1.0e-03, in the second 1.3e-03
+   1097.982270-0.615829j: positions differ by 1.6e-03; error in the first list 7.8e-04, in the second 8.1e-04
+   1174.697511-0.694743j: positions differ by 1.3e-03; error in the first list 4.3e-04, in the second 1.1e-03
+   9101.586089-0.688989j: positions differ by 1.1e-03; error in the first list 2.0e-04, in the second 9.9e-04
+   1124.302811-0.677725j: positions differ by 1.0e-03; error in the first list 1.3e-04, in the second 8.8e-04
+   8888.162012-0.692524j: positions differ by 8.9e-04; error in the first list 1.1e-04, in the second 8.3e-04
+   9658.005476-0.678490j: positions differ by 8.3e-04; error in the first list 1.5e-04, in the second 7.2e-04
+   9838.482437-0.683607j: positions differ by 8.2e-04; error in the first list 2.0e-04, in the second 8.1e-04
+   1196.649401-0.695871j: positions differ by 7.4e-04; error in the first list 2.3e-04, in the second 9.1e-04
+   9078.086224-0.685698j: positions differ by 7.3e-04; error in the first list 6.5e-04, in the second 2.1e-04
+   1049.605481-0.687336j: positions differ by 7.2e-04; error in the first list 1.5e-04, in the second 6.6e-04
+   9530.333960-0.667928j: positions differ by 7.1e-04; error in the first list 6.0e-05, in the second 6.9e-04
+largest error in the first list 1.0e-03, in the second 1.3e-03
+# exit code 0, 3 s

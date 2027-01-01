@@ -1,0 +1,34 @@
+$ python3 exact_vs_sc.py 8
+exact_d8_A2_0_200.npz: 204 exact, matched 204, median k|diff|=0.127; unmatched exact [], semiclassical []  [d8_A2_full_1e4.npz]
+        5<k<=20   n=  4  k*Re diff: median -0.112 [-0.116,-0.107]   k*Im diff: median +0.031, median |.| 0.031, max |.| 0.039
+       20<k<=50   n= 30  k*Re diff: median -0.123 [-0.128,-0.113]   k*Im diff: median +0.021, median |.| 0.021, max |.| 0.027
+       50<k<=100  n= 50  k*Re diff: median -0.127 [-0.130,-0.125]   k*Im diff: median +0.009, median |.| 0.009, max |.| 0.015
+      100<k<=200  n=120  k*Re diff: median -0.127 [-0.150,-0.077]   k*Im diff: median +0.003, median |.| 0.003, max |.| 0.063
+exact_d8_A2_500.npz: 16 exact, matched 16, median k|diff|=0.117; unmatched exact [], semiclassical []  [scref_d8_A2_500.npz]
+      400<k<=3000 n= 16  k*Re diff: median -0.117 [-0.132,-0.113]   k*Im diff: median +0.002, median |.| 0.003, max |.| 0.005
+exact_d8_E_0_200.npz: 600 exact, matched 598, median k|diff|=0.118; unmatched exact [(0.239-0.5j), (0.845-0.449j)], semiclassical []  [d8_E_full_1e4.npz]
+        0<k<=5    n=  4  k*Re diff: median -0.078 [-0.080,+0.027]   k*Im diff: median +0.047, median |.| 0.047, max |.| 0.053
+        5<k<=20   n= 21  k*Re diff: median -0.102 [-0.135,-0.089]   k*Im diff: median +0.022, median |.| 0.022, max |.| 0.063
+       20<k<=50   n= 89  k*Re diff: median -0.114 [-0.132,-0.083]   k*Im diff: median +0.015, median |.| 0.015, max |.| 0.043
+       50<k<=100  n=148  k*Re diff: median -0.117 [-0.126,-0.097]   k*Im diff: median +0.005, median |.| 0.005, max |.| 0.023
+      100<k<=200  n=336  k*Re diff: median -0.120 [-0.137,-0.088]   k*Im diff: median +0.000, median |.| 0.004, max |.| 0.025
+exact_d8_E_500.npz: 18 exact, matched 18, median k|diff|=0.119; unmatched exact [], semiclassical []  [scref_d8_E_500.npz]
+      400<k<=3000 n= 18  k*Re diff: median -0.119 [-0.155,-0.076]   k*Im diff: median +0.000, median |.| 0.004, max |.| 0.037
+exact_d8_T1_0_200.npz: 769 exact, matched 766, median k|diff|=0.122; unmatched exact [(0.444-0.523j), (1.152-0.481j), (14.409-0.56j)], semiclassical []  [d8_T1_full_1e4.npz]
+        0<k<=5    n=  3  k*Re diff: median -0.071 [-0.073,-0.049]   k*Im diff: median +0.063, median |.| 0.063, max |.| 0.119
+        5<k<=20   n= 24  k*Re diff: median -0.104 [-0.123,-0.088]   k*Im diff: median +0.026, median |.| 0.026, max |.| 0.050
+       20<k<=50   n=116  k*Re diff: median -0.120 [-0.150,-0.080]   k*Im diff: median +0.015, median |.| 0.015, max |.| 0.050
+       50<k<=100  n=198  k*Re diff: median -0.121 [-0.128,-0.100]   k*Im diff: median +0.006, median |.| 0.006, max |.| 0.025
+      100<k<=200  n=425  k*Re diff: median -0.122 [-0.141,-0.059]   k*Im diff: median +0.001, median |.| 0.003, max |.| 0.065
+exact_d8_T1_500.npz: 26 exact, matched 26, median k|diff|=0.119; unmatched exact [], semiclassical []  [scref_d8_T1_500.npz]
+      400<k<=3000 n= 26  k*Re diff: median -0.119 [-0.132,-0.087]   k*Im diff: median +0.000, median |.| 0.003, max |.| 0.026
+exact_d8_T2_0_200.npz: 1019 exact, matched 1018, median k|diff|=0.116; unmatched exact [(0.226-0.464j)], semiclassical []  [d8_T2_full_1e4.npz]
+        0<k<=5    n=  9  k*Re diff: median -0.071 [-0.092,-0.016]   k*Im diff: median +0.036, median |.| 0.036, max |.| 0.113
+        5<k<=20   n= 33  k*Re diff: median -0.112 [-0.136,-0.083]   k*Im diff: median +0.023, median |.| 0.023, max |.| 0.053
+       20<k<=50   n=141  k*Re diff: median -0.112 [-0.177,-0.040]   k*Im diff: median +0.012, median |.| 0.013, max |.| 0.064
+       50<k<=100  n=245  k*Re diff: median -0.113 [-0.128,-0.095]   k*Im diff: median +0.004, median |.| 0.005, max |.| 0.032
+      100<k<=200  n=590  k*Re diff: median -0.117 [-0.189,-0.011]   k*Im diff: median +0.002, median |.| 0.004, max |.| 0.130
+exact_d8_T2_500.npz: 28 exact, matched 28, median k|diff|=0.115; unmatched exact [], semiclassical []  [scref_d8_T2_500.npz]
+      400<k<=3000 n= 28  k*Re diff: median -0.115 [-0.127,-0.099]   k*Im diff: median +0.001, median |.| 0.004, max |.| 0.012
+total exact poles 2680 matched 2674
+# exit code 0, 2 s

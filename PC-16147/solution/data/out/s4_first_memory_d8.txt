@@ -1,0 +1,7 @@
+$ python3 first_correction.py memory 8 A2 ../data/d8_A2_log_5_6.npz 1.14e+06 5 8
+d/R=8 A2 k=1149993, 8 zeros, m=4: median of k*Re(dk) +12.5755; 4 s
+d/R=8 A2 k=1149993, 8 zeros, m=5: median of k*Re(dk) -0.0590; 26 s
+d/R=8 A2 k=1149993, 8 zeros, m=6: median of k*Re(dk) -0.1140; 141 s
+factor per letter |c_4-c_5|/|c_5-c_6|: median 225, range 203 to 249; |c_5-c_6|: median 0.0551, largest 0.0689; remaining term at m=6: about 2.5e-04
+k*|position of the corrected zero with m=5 minus that with m=6|: median 2.3e-03, largest 5.3e-03
+# exit code 0, 142 s

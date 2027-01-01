@@ -1,0 +1,5 @@
+$ python3 test_shrink.py A2 3,1,6 100,500,1500 0.75
+A2 (3, 1, 6) 100.0 eig dense/block 2 2 max diff 2.7e-13 zeros dense/block 1 1 max diff 1.1e-05 tries 3 r 11 t 0.1 0.1
+A2 (3, 1, 6) 500.0 eig dense/block 4 4 max diff 2.9e-15 zeros dense/block 4 4 max diff 3.6e-06 tries 1 r 17 t 0.0 0.1
+A2 (3, 1, 6) 1500.0 eig dense/block 12 12 max diff 7.2e-13 zeros dense/block 7 7 max diff 7.3e-09 tries 1 r 22 t 0.1 0.1
+# exit code 0, 2 s

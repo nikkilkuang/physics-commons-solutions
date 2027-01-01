@@ -1,0 +1,11 @@
+$ python3 first_correction.py exact 6 A2 4,1,4 2 200 100000 --save ../data/first_d6_A2_0_200.npz
+d/R=6 A2 (4, 1, 4): 212 exact poles, 0 without semiclassical zero within 3/k []; residual of the rays 6e-15; 32 s
+| k | poles | observed k*(k_exact-k_GV): median, range of the real part; range of the imaginary part | predicted: median, range; range | k*abs(observed-predicted): median, largest | k^2*abs(observed-predicted): median, largest |
+|---|---|---|---|---|---|
+| 10-20 | 3 | -0.1631, -0.1654 to -0.1598; +0.0422 to +0.0473 | -0.1817, -0.1833 to -0.1802; +0.0236 to +0.0323 | 2.5e-02, 2.6e-02 | 0.43, 0.48 |
+| 20-50 | 21 | -0.1833, -0.1892 to -0.1689; +0.0177 to +0.0410 | -0.1884, -0.1966 to -0.1848; +0.0062 to +0.0206 | 1.7e-02, 2.6e-02 | 0.57, 0.58 |
+| 50-100 | 34 | -0.1884, -0.1932 to -0.1864; +0.0051 to +0.0197 | -0.1895, -0.1945 to -0.1880; -0.0009 to +0.0098 | 7.9e-03, 1.2e-02 | 0.60, 0.63 |
+| 100-200 | 154 | -0.1807, -0.1993 to -0.1660; -0.0074 to +0.0214 | -0.1815, -0.1991 to -0.1665; -0.0112 to +0.0173 | 3.6e-03, 6.0e-03 | 0.57, 0.68 |
+smallest distance of two semiclassical zeros used: 0.180
+largest k^2*abs(observed-predicted): 0.68 at 178.5750-0.5012j (nearest other pole at distance 0.361, k*observed -0.199-0.004j, k*predicted -0.199-0.008j); 0.68 at 199.0637-0.5307j (nearest other pole at distance 0.389, k*observed -0.198-0.006j, k*predicted -0.198-0.009j); 0.68 at 177.1156-0.4917j (nearest other pole at distance 0.334, k*observed -0.199-0.006j, k*predicted -0.199-0.010j); 0.67 at 191.7148-0.5165j (nearest other pole at distance 0.186, k*observed -0.198-0.002j, k*predicted -0.198-0.006j)
+# exit code 0, 32 s

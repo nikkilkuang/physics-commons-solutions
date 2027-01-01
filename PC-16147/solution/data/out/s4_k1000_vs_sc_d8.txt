@@ -1,0 +1,11 @@
+$ python3 exact_vs_sc.py 8 ../data/k1000
+exact_d8_A2_1000.npz: 12 exact, matched 12, median k|diff|=0.120; unmatched exact [], semiclassical []  [scref_d8_A2_1000.npz]
+      400<k<=3000 n= 12  k*Re diff: median -0.120 [-0.125,-0.114]   k*Im diff: median +0.001, median |.| 0.001, max |.| 0.003
+exact_d8_E_1000.npz: 14 exact, matched 14, median k|diff|=0.118; unmatched exact [], semiclassical []  [scref_d8_E_1000.npz]
+      400<k<=3000 n= 14  k*Re diff: median -0.118 [-0.127,-0.096]   k*Im diff: median +0.000, median |.| 0.002, max |.| 0.013
+exact_d8_T1_1000.npz: 13 exact, matched 13, median k|diff|=0.120; unmatched exact [], semiclassical []  [scref_d8_T1_1000.npz]
+      400<k<=3000 n= 13  k*Re diff: median -0.120 [-0.125,-0.103]   k*Im diff: median +0.001, median |.| 0.003, max |.| 0.010
+exact_d8_T2_1000.npz: 14 exact, matched 14, median k|diff|=0.114; unmatched exact [], semiclassical []  [scref_d8_T2_1000.npz]
+      400<k<=3000 n= 14  k*Re diff: median -0.114 [-0.128,-0.102]   k*Im diff: median -0.000, median |.| 0.002, max |.| 0.009
+total exact poles 53 matched 53
+# exit code 0, 1 s

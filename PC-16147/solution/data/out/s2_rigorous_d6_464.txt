@@ -1,0 +1,4 @@
+$ python3 dimension_rigorous.py 6 4 6 4 3
+d/R=6, m=4, b=6, q=4: 797162 words, 1094 states; largest hi/lo - 1 = 4.524; 7811s
+   0.46121 <= Hausdorff dimension <= box dimension <= 0.48254     check: spectral radius of M_lo at the lower value >= 1.000000000, of M_hi at the upper value <= 1.000000000
+# exit code 0, 7826 s

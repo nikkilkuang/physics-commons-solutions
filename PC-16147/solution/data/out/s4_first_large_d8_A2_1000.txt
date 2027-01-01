@@ -1,0 +1,3 @@
+$ python3 first_correction.py large 8 A2 ../data/d8_A2_full_1e4.npz 1000 4,1,4 20 --dense
+d/R=8 A2 (4, 1, 4): 20 zeros 1000.087 <= k <= 1004.912 (interval 4.8), -0.412 <= Im k <= -0.304; predicted k*dk: real part median -0.1203, range -0.1257 to -0.1143; imaginary part median +0.0009, rms 0.0013, range -0.0016 to +0.0024; k*abs(dk): rms 0.1202, largest 0.1257; finite-memory term (estimate) 9.4e-06; 0 zeros missed; 5 s
+# exit code 0, 6 s

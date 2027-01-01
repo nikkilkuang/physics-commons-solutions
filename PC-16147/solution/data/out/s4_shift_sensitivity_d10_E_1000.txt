@@ -1,0 +1,8 @@
+$ python3 shift_sensitivity.py 10 E ../data/d10_E_full_1e4.npz 1000 3,1,4 20
+d/R=10 E (3, 1, 4): 20 zeros 1000.04 <= k <= 1001.67
+   c = 1                        k*Re: mean -0.122, rms 0.122, max |.| 0.124;   k*Im: mean +0.000, rms 0.000, max |.| 0.001;   k*|shift|: rms 0.122, max 0.124   (failed 0)
+   c = (theta-mean)/sd          k*Re: mean -0.001, rms 0.046, max |.| 0.096;   k*Im: mean +0.004, rms 0.032, max |.| 0.060;   k*|shift|: rms 0.056, max 0.097   (failed 0)
+   c = (amplitude-mean)/sd      k*Re: mean +0.004, rms 0.056, max |.| 0.117;   k*Im: mean -0.005, rms 0.038, max |.| 0.072;   k*|shift|: rms 0.068, max 0.118   (failed 0)
+   c = cos(40 theta)*sqrt2      k*Re: mean -0.027, rms 0.060, max |.| 0.111;   k*Im: mean -0.001, rms 0.038, max |.| 0.067;   k*|shift|: rms 0.071, max 0.111   (failed 0)
+   10 s
+# exit code 0, 11 s

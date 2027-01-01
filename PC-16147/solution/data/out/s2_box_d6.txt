@@ -1,0 +1,11 @@
+$ python3 box_counting.py 6 14
+d/R=6: 1594323 points, extent 1.745, 381s
+   boxes 1.7e-11 .. 1.7e-03, N(eps) 61 .. 350793
+   1 periods: from the largest boxes 0.4675 (scatter over the phase 0.0108), from the smallest 0.4704 (0.0004)
+   2 periods: from the largest boxes 0.4662 (scatter over the phase 0.0038), from the smallest 0.4703 (0.0004)
+   3 periods: from the largest boxes 0.4670 (scatter over the phase 0.0028), from the smallest 0.4698 (0.0004)
+   4 periods: from the largest boxes 0.4672 (scatter over the phase 0.0020), from the smallest 0.4693 (0.0005)
+   5 periods: from the largest boxes 0.4676 (scatter over the phase 0.0016), from the smallest 0.4692 (0.0007)
+   6 periods: from the largest boxes 0.4680 (scatter over the phase 0.0014), from the smallest 0.4685 (0.0009)
+   7 periods: from the largest boxes 0.4683 (scatter over the phase 0.0012), from the smallest 0.4683 (0.0012)
+# exit code 0, 431 s

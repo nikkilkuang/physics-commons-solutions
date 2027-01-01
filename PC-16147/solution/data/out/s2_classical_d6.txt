@@ -1,0 +1,8 @@
+$ python3 classical.py 6
+d/R=6 m=2 q=1 n=3 nphi=16: gamma0=0.84973652  s_A=0.23545272  2 s_A=0.47090545  s_1=0.47255767  s_2=0.46989437  sv ratio max/min over one step 1.382
+d/R=6 m=2 q=2 n=3 nphi=16: gamma0=0.84973651  s_A=0.23545273  2 s_A=0.47090545  s_1=0.47255767  s_2=0.46989441  sv ratio max/min over one step 1.332
+d/R=6 m=3 q=1 n=3 nphi=16: gamma0=0.84974193  s_A=0.23545266  2 s_A=0.47090531  s_1=0.47255507  s_2=0.46989249  sv ratio max/min over one step 1.384
+d/R=6 m=3 q=1 n=4 nphi=24: gamma0=0.84974192  s_A=0.23545266  2 s_A=0.47090531  s_1=0.47255502  s_2=0.46989256  sv ratio max/min over one step 1.389
+d/R=6 m=3 q=2 n=3 nphi=24: gamma0=0.84974192  s_A=0.23545266  2 s_A=0.47090531  s_1=0.47255503  s_2=0.46989256  sv ratio max/min over one step 1.335
+d/R=6 m=4 q=1 n=3 nphi=24: gamma0=0.84974213  s_A=0.23545263  2 s_A=0.47090527  s_1=0.47255481  s_2=0.46989246  sv ratio max/min over one step 1.386
+# exit code 0, 117 s

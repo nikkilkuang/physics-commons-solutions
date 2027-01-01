@@ -1,0 +1,6 @@
+$ python3 test_block.py A2 1e5 4,1,4
+A2 100000.0 (4, 1, 4) block half=0.25: 94 zeros, 1.4s per window
+A2 100000.0 (4, 1, 4) block half=0.75: 94 zeros, 1.5s per window
+   0.25 max/median distance to half=0.25 list 0.0e+00 0.0e+00
+   0.75 max/median distance to half=0.25 list 2.6e-06 1.0e-07
+# exit code 0, 13 s

@@ -1,0 +1,8 @@
+$ python3 joint_risk.py
+d8_A2_ext_6_7: 31344 zeros computed twice, positions differ by more than 0.0001: 2; near the joints (4928 zeros) median 2.5e-07, 99 % 1.2e-05, largest 1.5e-04
+d8_E_ext_6_7: 31419 zeros computed twice, positions differ by more than 0.0001: 0; near the joints (9482 zeros) median 8.4e-08, 99 % 6.6e-06, largest 5.0e-05
+d8_T1_ext_6_7: 31373 zeros computed twice, positions differ by more than 0.0001: 0; near the joints (9080 zeros) median 1.3e-07, 99 % 7.7e-06, largest 3.9e-05
+differences times 1: expected number of lost or doubled zeros at the 1232 joints of the seven lists 1.6e-03 (without any comparison 1.2e-01)
+differences times 2: expected number of lost or doubled zeros at the 1232 joints of the seven lists 1.4e-02 (without any comparison 2.3e-01)
+differences times 3: expected number of lost or doubled zeros at the 1232 joints of the seven lists 3.6e-02 (without any comparison 3.5e-01)
+# exit code 0, 1 s

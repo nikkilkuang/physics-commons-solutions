@@ -1,0 +1,4 @@
+$ python3 test_one_zero.py 6 T1 94927.4812272-0.6794397j 4,1,4 5,1,4
+d/R=6 T1 (4, 1, 4): full matrix, zero at 94927.4812438-0.6795625i, distance from the start 1.2e-04   (1 s)
+d/R=6 T1 (5, 1, 4): full matrix, zero at 94927.4812576-0.6795648i, distance from the start 1.3e-04   (18 s)
+# exit code 0, 21 s

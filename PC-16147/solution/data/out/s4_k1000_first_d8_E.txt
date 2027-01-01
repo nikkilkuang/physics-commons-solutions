@@ -1,0 +1,8 @@
+$ python3 first_correction.py exact 8 E 4,1,4 900 1100 100 --save ../data/k1000/first_d8_E_1000.npz --folder ../data/k1000
+d/R=8 E (4, 1, 4): 14 exact poles, 0 without semiclassical zero within 3/k []; residual of the rays 2e-15; 9 s
+| k | poles | observed k*(k_exact-k_GV): median, range of the real part; range of the imaginary part | predicted: median, range; range | k*abs(observed-predicted): median, largest | k^2*abs(observed-predicted): median, largest |
+|---|---|---|---|---|---|
+| 900-1100 | 14 | -0.1178, -0.1270 to -0.0960; -0.0068 to +0.0127 | -0.1178, -0.1270 to -0.0960; -0.0070 to +0.0124 | 3.6e-04, 4.3e-04 | 0.36, 0.43 |
+smallest distance of two semiclassical zeros used: 0.052
+largest k^2*abs(observed-predicted): 0.43 at 1000.4827-0.3941j (nearest other pole at distance 0.076, k*observed -0.118+0.001j, k*predicted -0.117+0.001j); 0.38 at 1001.0708-0.3512j (nearest other pole at distance 0.092, k*observed -0.127-0.001j, k*predicted -0.127-0.001j); 0.38 at 1000.0656-0.3505j (nearest other pole at distance 0.093, k*observed -0.126-0.001j, k*predicted -0.126-0.001j); 0.37 at 1000.7073-0.3605j (nearest other pole at distance 0.052, k*observed -0.124+0.013j, k*predicted -0.125+0.012j)
+# exit code 0, 10 s

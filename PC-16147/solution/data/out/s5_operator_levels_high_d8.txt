@@ -1,0 +1,11 @@
+$ python3 operator_levels.py 8 --block 6
+d/R=8, Im k = -0.28, operator (5,1,4)
+| sector | m | predicted number | eigenvalues above the widest gap | |mu| above, below the gap | k | dimension | largest residual | seconds |
+|---|---|---|---|---|---|---|---|---|
+| A2 | 6 | 121 | 121 | 0.168, < 0.068 | 1.268e+06 | 1830 | 3e-11 | 4 |
+| E | 6 | 243 | 243 | 0.175, 0.069 | 1.268e+06 | 3660 | 2e-08 | 18 |
+| T1 | 6 | 364 | 364 | 0.169, < 0.068 | 1.268e+06 | 5490 | 3e-12 | 70 |
+| T2 | 6 | 365 | 365 | 0.162, < 0.068 | 1.268e+06 | 5490 | 4e-12 | 73 |
+| A1 | 6 | 122 | 122 | 0.161, < 0.068 | 1.268e+06 | 1830 | 1e-11 | 4 |
+5 of 5 numbers as predicted
+# exit code 0, 170 s

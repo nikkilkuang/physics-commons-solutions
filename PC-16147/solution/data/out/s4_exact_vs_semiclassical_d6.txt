@@ -1,0 +1,39 @@
+$ python3 exact_vs_sc.py 6
+exact_d6_A1_0_60.npz: 68 exact, matched 66, median k|diff|=0.170; unmatched exact [(0.708-0.592j), (1.365-0.68j)], semiclassical []  [d6_A1_full_1e4.npz]
+        0<k<=5    n=  3  k*Re diff: median -0.112 [-0.138,-0.059]   k*Im diff: median +0.055, median |.| 0.055, max |.| 0.058
+        5<k<=20   n= 14  k*Re diff: median -0.165 [-0.188,-0.094]   k*Im diff: median +0.033, median |.| 0.033, max |.| 0.091
+       20<k<=50   n= 36  k*Re diff: median -0.169 [-0.195,-0.114]   k*Im diff: median +0.014, median |.| 0.014, max |.| 0.059
+       50<k<=100  n= 13  k*Re diff: median -0.183 [-0.189,-0.151]   k*Im diff: median -0.001, median |.| 0.007, max |.| 0.029
+exact_d6_A2_0_200.npz: 212 exact, matched 212, median k|diff|=0.187; unmatched exact [], semiclassical []  [d6_A2_full_1e4.npz]
+        5<k<=20   n=  3  k*Re diff: median -0.163 [-0.165,-0.159]   k*Im diff: median +0.043, median |.| 0.043, max |.| 0.047
+       20<k<=50   n= 21  k*Re diff: median -0.184 [-0.194,-0.169]   k*Im diff: median +0.030, median |.| 0.030, max |.| 0.041
+       50<k<=100  n= 34  k*Re diff: median -0.188 [-0.198,-0.183]   k*Im diff: median +0.011, median |.| 0.011, max |.| 0.024
+      100<k<=200  n=154  k*Re diff: median -0.178 [-0.197,-0.162]   k*Im diff: median +0.006, median |.| 0.007, max |.| 0.020
+exact_d6_A2_500.npz: 10 exact, matched 10, median k|diff|=0.179; unmatched exact [], semiclassical []  [scref_d6_A2_500.npz]
+      400<k<=3000 n= 10  k*Re diff: median -0.179 [-0.195,-0.174]   k*Im diff: median +0.002, median |.| 0.002, max |.| 0.007
+exact_d6_E_0_200.npz: 543 exact, matched 541, median k|diff|=0.178; unmatched exact [(0.29-0.571j), (1.097-0.552j)], semiclassical []  [d6_E_full_1e4.npz]
+        0<k<=5    n=  2  k*Re diff: median -0.141 [-0.162,-0.119]   k*Im diff: median +0.062, median |.| 0.062, max |.| 0.063
+        5<k<=20   n= 17  k*Re diff: median -0.157 [-0.192,-0.133]   k*Im diff: median +0.035, median |.| 0.035, max |.| 0.083
+       20<k<=50   n= 60  k*Re diff: median -0.174 [-0.189,-0.132]   k*Im diff: median +0.022, median |.| 0.022, max |.| 0.055
+       50<k<=100  n=102  k*Re diff: median -0.179 [-0.189,-0.154]   k*Im diff: median +0.006, median |.| 0.006, max |.| 0.026
+      100<k<=200  n=360  k*Re diff: median -0.179 [-0.225,-0.121]   k*Im diff: median +0.002, median |.| 0.006, max |.| 0.052
+exact_d6_E_500.npz: 13 exact, matched 13, median k|diff|=0.175; unmatched exact [], semiclassical []  [scref_d6_E_500.npz]
+      400<k<=3000 n= 13  k*Re diff: median -0.175 [-0.188,-0.159]   k*Im diff: median +0.001, median |.| 0.002, max |.| 0.015
+exact_d6_T1_0_200.npz: 755 exact, matched 750, median k|diff|=0.179; unmatched exact [(0.537-0.608j), (1.409-0.674j), (1.914-0.637j), (12.318-0.699j), (141.124-0.7j)], semiclassical []  [d6_T1_full_1e4.npz]
+        0<k<=5    n=  2  k*Re diff: median -0.111 [-0.129,-0.092]   k*Im diff: median +0.093, median |.| 0.093, max |.| 0.119
+        5<k<=20   n= 18  k*Re diff: median -0.161 [-0.183,-0.122]   k*Im diff: median +0.042, median |.| 0.042, max |.| 0.086
+       20<k<=50   n= 80  k*Re diff: median -0.180 [-0.195,-0.141]   k*Im diff: median +0.023, median |.| 0.023, max |.| 0.065
+       50<k<=100  n=134  k*Re diff: median -0.182 [-0.191,-0.157]   k*Im diff: median +0.008, median |.| 0.009, max |.| 0.025
+      100<k<=200  n=516  k*Re diff: median -0.178 [-0.236,-0.129]   k*Im diff: median +0.005, median |.| 0.007, max |.| 0.064
+exact_d6_T1_500.npz: 17 exact, matched 17, median k|diff|=0.179; unmatched exact [], semiclassical []  [scref_d6_T1_500.npz]
+      400<k<=3000 n= 17  k*Re diff: median -0.179 [-0.198,-0.159]   k*Im diff: median +0.001, median |.| 0.003, max |.| 0.047
+exact_d6_T2_0_200.npz: 883 exact, matched 878, median k|diff|=0.176; unmatched exact [(0.275-0.534j), (0.893-0.49j), (1.346-0.688j), (18.635-0.7j), (148.163-0.7j)], semiclassical []  [d6_T2_full_1e4.npz]
+        0<k<=5    n=  6  k*Re diff: median -0.122 [-0.151,-0.018]   k*Im diff: median +0.045, median |.| 0.045, max |.| 0.070
+        5<k<=20   n= 30  k*Re diff: median -0.166 [-0.217,-0.102]   k*Im diff: median +0.039, median |.| 0.039, max |.| 0.097
+       20<k<=50   n= 97  k*Re diff: median -0.170 [-0.217,-0.097]   k*Im diff: median +0.018, median |.| 0.018, max |.| 0.065
+       50<k<=100  n=175  k*Re diff: median -0.174 [-0.210,-0.150]   k*Im diff: median +0.005, median |.| 0.006, max |.| 0.076
+      100<k<=200  n=570  k*Re diff: median -0.176 [-0.248,-0.085]   k*Im diff: median +0.006, median |.| 0.008, max |.| 0.067
+exact_d6_T2_500.npz: 19 exact, matched 19, median k|diff|=0.175; unmatched exact [], semiclassical []  [scref_d6_T2_500.npz]
+      400<k<=3000 n= 19  k*Re diff: median -0.174 [-0.188,-0.166]   k*Im diff: median -0.001, median |.| 0.003, max |.| 0.022
+total exact poles 2520 matched 2506
+# exit code 0, 3 s

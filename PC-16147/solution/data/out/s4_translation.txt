@@ -1,0 +1,9 @@
+$ python3 test_translation.py
+k=60 m=0: max abs error 3.0e-13, largest element 6.0e-01, max|T_m| 7.80e-01
+k=60 m=7: max abs error 6.8e-15, largest element 6.6e-01, max|T_m| 7.91e-01
+k=60 m=20: max abs error 5.0e-20, largest element 2.9e-06, max|T_m| 1.45e-05
+k=300 m=3: max abs error 7.9e-14, largest element 2.3e-01, max|T_m| 5.26e-01
+k=300 m=30: max abs error 1.7e-14, largest element 1.3e-01, max|T_m| 6.67e-01
+k=300 m=60: max abs error 1.0e-17, largest element 2.7e-05, max|T_m| 1.30e-03
+Wigner d(120 deg) orthogonality up to l=240: 1.4e-12
+# exit code 0, 12 s

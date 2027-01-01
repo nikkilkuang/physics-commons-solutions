@@ -1,0 +1,6 @@
+$ python3 test_audit_edge.py 6 T2 4849000.5 4849000.4997,-0.4675 5,1,4
+d/R=6 T2 (5, 1, 4): 42 zeros with |Re k - 4849000.5| < 0.03, Im k > -0.7 (691 s); the nearest ones to 4849000.4997-0.4675j:
+   4849000.50107-0.46706i, distance 0.0014, right of 4849000.5 by 0.00107
+   4849000.50049-0.46559i, distance 0.0021, right of 4849000.5 by 0.00049
+   4849000.49334-0.47369i, distance 0.0089, left of 4849000.5 by 0.00666
+# exit code 0, 692 s

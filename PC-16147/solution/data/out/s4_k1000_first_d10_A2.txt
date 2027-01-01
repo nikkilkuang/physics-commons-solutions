@@ -1,0 +1,8 @@
+$ python3 first_correction.py exact 10 A2 4,1,4 900 1100 100 --save ../data/k1000/first_d10_A2_1000.npz --folder ../data/k1000
+d/R=10 A2 (4, 1, 4): 16 exact poles, 0 without semiclassical zero within 3/k []; residual of the rays 9e-16; 5 s
+| k | poles | observed k*(k_exact-k_GV): median, range of the real part; range of the imaginary part | predicted: median, range; range | k*abs(observed-predicted): median, largest | k^2*abs(observed-predicted): median, largest |
+|---|---|---|---|---|---|
+| 900-1100 | 16 | -0.0874, -0.0987 to -0.0849; -0.0028 to +0.0043 | -0.0874, -0.0986 to -0.0849; -0.0031 to +0.0040 | 2.3e-04, 2.9e-04 | 0.23, 0.29 |
+smallest distance of two semiclassical zeros used: 0.098
+largest k^2*abs(observed-predicted): 0.29 at 1002.6327-0.2963j (nearest other pole at distance 0.098, k*observed -0.099-0.002j, k*predicted -0.099-0.002j); 0.29 at 1001.8750-0.2947j (nearest other pole at distance 0.098, k*observed -0.098-0.002j, k*predicted -0.098-0.003j); 0.29 at 1001.1170-0.2929j (nearest other pole at distance 0.099, k*observed -0.098-0.003j, k*predicted -0.098-0.003j); 0.29 at 1000.3587-0.2908j (nearest other pole at distance 0.101, k*observed -0.098-0.003j, k*predicted -0.098-0.003j)
+# exit code 0, 5 s

@@ -1,0 +1,11 @@
+$ python3 truncation_effect.py 1.1e-3 5.9e-3
+d/R=6, rule of section 6.1, zeros with K > 1.2e6 moved down by D*(k/4.85e6)^4 (medians of the 18 fits; changes in units of 1e-5)
+| sector | D | constant fixed: median | change of the median | largest change of a fit | constant free: median | change of the median | largest change of a fit | largest and median change of a density in the new range |
+|---|---|---|---|---|---|---|---|---|
+| T1 | 0 | 1.47305 | | | 1.47163 | | | |
+| T1 | 1.1e-03 | 1.47304 | -1 | -6 | 1.47153 | -10 | -19 | 0.3 %, 0.00 % |
+| T1 | 5.9e-03 | 1.47300 | -5 | -25 | 1.47128 | -35 | -88 | 0.7 %, 0.05 % |
+| T2 | 0 | 1.47364 | | | 1.47090 | | | |
+| T2 | 1.1e-03 | 1.47363 | -1 | -4 | 1.47088 | -2 | -16 | 0.2 %, 0.00 % |
+| T2 | 5.9e-03 | 1.47356 | -8 | -26 | 1.47071 | -18 | -91 | 0.7 %, 0.07 % |
+# exit code 0, 5 s

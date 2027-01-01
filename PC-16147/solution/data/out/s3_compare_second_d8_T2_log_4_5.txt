@@ -1,0 +1,6 @@
+$ python3 compare_lists.py ../data/d8_T2_log_4_5.npz ../data/second/d8_T2_log_4_5.npz --test
+data/d8_T2_log_4_5.npz (C=0.56, half=0.75) against second/d8_T2_log_4_5.npz (C=0.56, half=1.1): 36579 zeros of the first list with Im k > -0.56 compared, 36579 of the second; median distance 4.5e-07, 99.9 % 1.3e-05, largest 3.8e-05; farther apart than 1e-3: 0, than 2e-3: 0
+   one to one in all clusters except 0; more zeros in the first list: 0; more zeros in the second list: 0; clusters with several zeros of both lists: 34; left out at the edges: 513 zeros
+   test 1: 233 zeros removed from the second list (34 of them from pairs closer than 0.004): found 233
+   test 2: 200 double entries added to the first list at distances up to 1.5e-3: found 200
+# exit code 0, 1 s

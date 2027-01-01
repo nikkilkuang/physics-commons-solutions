@@ -1,0 +1,10 @@
+$ python3 two_sphere_shift.py 10 10,20,50,100,200,500,1000
+d/R=10: l0=8, L0=17.944272, depth ln(L0)/l0=0.360909
+   k=    9.811251 -0.360324404i  semiclassical     9.817477 -0.360908869i   k*diff = -0.06108 +0.00573i    k^2*Im diff +0.0563   k^2*|diff+1/(2 l0 k)| 0.0798   (change with 12 more partial waves 2e-14, mu=-1.000+0.000j)
+   k=   20.024550 -0.360746891i  semiclassical    20.027653 -0.360908869i   k*diff = -0.06213 +0.00324i    k^2*Im diff +0.0650   k^2*|diff+1/(2 l0 k)| 0.0878   (change with 12 more partial waves 3e-14, mu=-1.000-0.000j)
+   k=   49.871532 -0.360882205i  semiclassical    49.872783 -0.360908869i   k*diff = -0.06243 +0.00133i    k^2*Im diff +0.0663   k^2*|diff+1/(2 l0 k)| 0.0889   (change with 12 more partial waves 4e-13, mu=-1.000-0.000j)
+   k=  100.137642 -0.360902231i  semiclassical   100.138266 -0.360908869i   k*diff = -0.06248 +0.00066i    k^2*Im diff +0.0666   k^2*|diff+1/(2 l0 k)| 0.0891   (change with 12 more partial waves 5e-12, mu=-1.000-0.000j)
+   k=  199.883520 -0.360907201i  semiclassical   199.883833 -0.360908869i   k*diff = -0.06250 +0.00033i    k^2*Im diff +0.0666   k^2*|diff+1/(2 l0 k)| 0.0892   (change with 12 more partial waves 7e-12, mu=-1.000+0.000j)
+   k=  499.905806 -0.360908602i  semiclassical   499.905931 -0.360908869i   k*diff = -0.06250 +0.00013i    k^2*Im diff +0.0666   k^2*|diff+1/(2 l0 k)| 0.0892   (change with 12 more partial waves 5e-11, mu=-1.000-0.000j)
+   k=  999.811799 -0.360908802i  semiclassical   999.811862 -0.360908869i   k*diff = -0.06250 +0.00007i    k^2*Im diff +0.0666   k^2*|diff+1/(2 l0 k)| 0.0892   (change with 12 more partial waves 1e-10, mu=1.000+0.000j)
+# exit code 0, 16 s

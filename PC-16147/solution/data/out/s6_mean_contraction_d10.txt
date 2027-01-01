@@ -1,0 +1,8 @@
+$ python3 mean_contraction.py 10
+d/R = 10
+| size of a cell | pressure at 0 (ln 3 = 1.098612) | zero of the pressure | mean log contraction lambda | ln 3/lambda | zero minus ln 3/lambda | variance of the log per reflection |
+|---|---|---|---|---|---|---|
+| larger diameter | 1.098612 | 0.381028 | 2.883857 | 0.380952 | 0.000075 | 0.002912 |
+| square root of the area | 1.098612 | 0.377677 | 2.908909 | 0.377672 | 0.000005 | 0.000207 |
+| smaller diameter | 1.098612 | 0.374521 | 2.933961 | 0.374447 | 0.000074 | 0.003182 |
+# exit code 0, 4 s

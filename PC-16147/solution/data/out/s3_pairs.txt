@@ -1,0 +1,10 @@
+$ python3 test_pairs.py
+right / wrong, noticed by the count / wrong, not noticed; 60 trials each (half of them with double entries)
+| list | k | distance of the pair | eigenvalues | errors up to 0.0001 | errors up to 0.0003 | errors up to 0.001 |
+|---|---|---|---|---|---|---|
+| d10_T2_ext_6_7 | 5875211.3749 | 2.78e-04 | 364 | 60/0/0 | 60/0/0 | 41/19/0 |
+| d10_T2_log_5_6 | 783475.1740 | 6.11e-04 | 123 | 60/0/0 | 60/0/0 | 60/0/0 |
+| d10_A2_ext_6_7 | 3303826.2339 | 7.64e-04 | 121 | 60/0/0 | 60/0/0 | 57/3/0 |
+| d8_E_log_5_6 | 272691.9375 | 1.01e-03 | 81 | 60/0/0 | 60/0/0 | 60/0/0 |
+| all | | | | 240/0/0 | 240/0/0 | 218/22/0 |
+# exit code 0, 316 s

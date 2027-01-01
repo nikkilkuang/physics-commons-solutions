@@ -1,0 +1,7 @@
+$ LISTS=../data/wide/ python3 final_exponents.py 6 1.2e7 --ext --nocorr --C 0.80,0.875,0.95 --irr A2 --json ../data/exponents_wide_ext_nocorr_d6.json
+WITHOUT the sector correction
+d/R=6: prediction 1+D_H=1.4726; posing paper's value 1.2354
+| sector | 1+s | stat | syst | total | range of the 18 fits | (1+s-1-D_H)/total | period averages (C: value+-half range) | zeros, K range at the largest C |
+|---|---|---|---|---|---|---|---|---|
+| A2 | 1.4756 | 0.0010 | 0.0028 | 0.0029 | 1.4718-1.4813 (18) | +1.0 | 0.8: 1.4802+-0.0028 (j=3), 0.875: 1.4779+-0.0030 (j=3), 0.95: 1.4754+-0.0014 (j=3) | 324388, 332-1.15e+07 (109 pts) |
+# exit code 0, 11 s

@@ -1,0 +1,6 @@
+$ python3 strip_ratio.py 8 0.48,0.56 --irr A2 --kmin 300,3000,30000,300000 --ext --kmax 1.2e8
+d/R=8, C=0.48 -> 0.56: exponent(C2) - exponent(C1) (residual error, last digits x 1e-4)
+| sector | K > 300 | K > 3000 | K > 30000 | K > 300000 | period averages of the log ratio, low to high K |
+|---|---|---|---|---|---|
+| A2 | -0.0001(14) | +0.0029(15) | +0.0027(17) | +0.0057(23) | 0.210, 0.214, 0.227, 0.229 | (K=332..1.15e+08)
+# exit code 0, 1 s

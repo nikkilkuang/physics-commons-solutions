@@ -1,0 +1,9 @@
+$ python3 strip_steps.py 10 0.335,0.37,0.405,0.47 0.44
+d/R=10, reference strip C0 = 0.44: K_m = 389 (m=2), 7138 (m=3), 1.322e5 (m=4), 2.413e6 (m=5)
+| C | sectors | step 2 to 3 | step 3 to 4 | step 4 to 5 | step 5 to 6 | change per level (least squares, weights from the scatter) | difference of the exponents that follows |
+|---|---|---|---|---|---|---|---|
+| 0.335 | A2, E, T1, T2 | +1257(25) | +1301(18) | +1285(18) | . | +10(19) | -0.0013(25) |
+| 0.37 | A2, E, T1, T2 | +694(28) | +661(9) | +641(3) | +658(3) | +7(9) | -0.0009(12) |
+| 0.405 | A2, E, T1, T2 | +326(14) | +287(7) | +294(6) | +299(3) | +1(6) | -0.0002(7) |
+| 0.47 | A2, E, T1, T2 | -205(8) | -223(6) | -237(4) | -246(3) | -12(2) | +0.0016(3) |
+# exit code 0, 6 s

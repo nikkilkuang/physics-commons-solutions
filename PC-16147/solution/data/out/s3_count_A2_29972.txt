@@ -1,0 +1,3 @@
+$ python3 test_count_full.py 6 A2 29972 4 0.69 4,1,4 ../data/d6_A2_log_4_6.npz
+d=6 A2 k in [29972,29976] C=0.69 (4, 1, 4): winding number of the full determinant 109.000000, zeros in the list 109   (199 points, 38s)
+# exit code 0, 41 s

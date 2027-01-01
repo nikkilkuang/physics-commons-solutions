@@ -1,0 +1,6 @@
+$ python3 final_exponents.py 8 1.2e8 --ext --irr A2 --json ../data/exponents_far_d8.json
+d/R=8: prediction 1+D_H=1.4140; posing paper's value 1.2063
+| sector | 1+s | stat | syst | total | range of the 18 fits | (1+s-1-D_H)/total | period averages (C: value+-half range) | zeros, K range at the largest C |
+|---|---|---|---|---|---|---|---|---|
+| A2 | 1.4160 | 0.0011 | 0.0016 | 0.0020 | 1.4124-1.4170 (18) | +1.0 | 0.48: 1.4137+-0.0014 (j=3), 0.52: 1.4135+-0.0012 (j=3), 0.56: 1.4162+-0.0003 (j=3) | 219211, 332-1.15e+08 (133 pts) |
+# exit code 0, 9 s

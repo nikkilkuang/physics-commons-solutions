@@ -1,0 +1,7 @@
+$ python3 shared_joints.py --np 3 --only d6_A2_
+| list | joints of the first list | common joints | zeros compared with the first list | unequal clusters | zeros compared with the second list | unequal clusters | zeros within 2e-3 of a common joint: third computation / first list / second list | expected from the density | failed windows |
+|---|---|---|---|---|---|---|---|---|---|
+| d6_A2_full_1e4.npz | 6666 | 303 | 908 | 0 | 908 | 0 | 12 / 12 / 12 | 9.3 | 0 |
+| d6_A2_log_4_6.npz | 1892 | 31 | 441 | 0 | 441 | 0 | 3 / 3 / 3 | 4.5 | 0 |
+all: 334 common joints of 8558; compared 1349 zeros of the first lists (0 unequal clusters) and 1349 of the second ones (0); 15 zeros within 2e-3 of a common joint; largest distance of two positions 5.2e-04; failed windows 0
+# exit code 0, 39 s

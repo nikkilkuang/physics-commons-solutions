@@ -1,0 +1,34 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-16147",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-31T23:41:37Z",
+  "ended": "2027-01-01T01:00:17Z",
+  "events": 328,
+  "events_with_time": 328,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of one subagent of the run, the referee of review9 (agent id ae51598d3a3b27dc3), a fresh-context instance of the same model, from its brief (written by the main agent) to its last event; its final message is its report (the run's copy, reviews/review9_far_decade.md, is not part of these materials). The main session is ../../session.jsonl.gz.",
+    "5 sentence(s) of its brief (and of the compaction summaries that copy it) that restate the rules of the run on network use and publication were replaced by a marker.",
+    "The due times of the run's milestones (2 places), the lines of the run's log that record a milestone as reached (0 places) and statements that nothing was published or uploaded (0 places) were replaced by markers.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (84 outputs, 554,565 characters), outputs that are mostly numbers (tables) to 400 characters (64 outputs, 244,549 characters), and string fields of tool inputs (commands, code) to 2000 characters (12 inputs, 53,319 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (1,508 replacements in 529 records of the session file), before the other steps.",
+    "Dropped before conversion: 228 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 0 status records of type system (stop-hook summaries, notices of the tool environment and similar) are not converted by pc_trace.py; the messages themselves are kept.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 109 reasoning blocks of the session file, 109 are stored without text and do not appear; the other 0 are included."
+  ],
+  "removed": {
+    "home directory": 4
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "76e61566c1ea8dc17c82534ccf9739c5eb87e8bfc286470ebe3c92a4f026d2fe",
+      "records": 437
+    }
+  ]
+}

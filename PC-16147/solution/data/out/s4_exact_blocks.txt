@@ -1,0 +1,10 @@
+$ python3 test_exact.py
+l 0 rel err j 8.1e-16 h 2.5e-16
+l 1 rel err j 1.6e-17 h 4.1e-17
+l 20 rel err j 7.2e-16 h 4.7e-16
+l 37 rel err j 3.4e-16 h 7.8e-16
+l 60 rel err j 5.3e-16 h 6.7e-16
+translation (production), addition theorem at |r'|=0.8, k=12: worst relative error 9.3e-14
+translation (production), addition theorem at |r'|=0.8, k=60: worst relative error 6.0e-12
+rotation of real harmonics, worst error 4.3e-15 angles [-144.73561032  120.          144.73561032]
+# exit code 0, 2 s

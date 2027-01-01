@@ -1,0 +1,4 @@
+$ python3 convergence.py 6 T2 4.849e6 5,1,4 6,1,4 .5
+d=6 T2 k=4.849e+06 width 0.5: prod (5, 1, 4) 365 zeros (1582s), better (6, 1, 4) 366 zeros (2411s); matched 365, |dk| median 1.3e-03 max 5.9e-03; counts prod/better C=0.425:9/8 C=0.467:147/145 C=0.510:300/298 C=0.595:364/365 C=0.680:365/366
+only in the second list: 4849000.4997-0.4675i, 0.0003 from the side of the window, 0.2325 from its lower edge
+# exit code 0, 3997 s

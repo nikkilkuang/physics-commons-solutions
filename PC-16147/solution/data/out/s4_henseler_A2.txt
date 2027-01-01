@@ -1,0 +1,9 @@
+$ python3 test_henseler.py A2 13 22 0.69 ../data/exact_d6_A2_0_200.npz
+3j symbols vs sympy: 5.6e-17.  A2 g0=0.7071 L=39 n=247: 5 poles of the list in (13,22), Im k>-0.69; winding number of the printed determinant 5.0000 (301 points)
+largest distance between a listed pole and the zero of the printed determinant: 2.4e-10, median 5.7e-11
+   list 15.68930248 -0.68156108i   printed matrix 15.68930248 -0.68156108i
+   list 17.17670968 -0.66335229i   printed matrix 17.17670968 -0.66335229i
+   list 18.66147513 -0.65003265i   printed matrix 18.66147513 -0.65003265i
+   list 20.14321109 -0.64073893i   printed matrix 20.14321109 -0.64073893i
+   list 21.62179080 -0.63467958i   printed matrix 21.62179080 -0.63467958i
+# exit code 0, 15 s

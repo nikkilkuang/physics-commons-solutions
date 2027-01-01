@@ -1,0 +1,12 @@
+$ python3 absolute_count.py 10 --layers 0.02,0.03,0.045,0.06,0.08,0.10,0.15
+d/R=10, sectors A2, E, T1, T2, all lists: stretches without a zero in the lowest layer of the strip
+| layer | stretches | zeros listed | listed minus calculated: sum (standard error) | rms | largest in one stretch, where | the largest without this stretch |
+|---|---|---|---|---|---|---|
+| 0.02 | 172 | 380921 | +74.2 (71.7) | 5.47 | +70.3, A2, k = 58726.2 - 58780.2, 986 zeros | +4.0 |
+| 0.03 | 157 | 350386 | +67.0 (71.5) | 5.71 | +70.3, A2, k = 58726.2 - 58780.2, 986 zeros | +4.0 |
+| 0.045 | 140 | 316922 | +60.7 (71.3) | 6.03 | +70.3, A2, k = 58726.2 - 58780.2, 986 zeros | +3.6 |
+| 0.06 | 130 | 290083 | -10.3 (11.3) | 0.99 | +3.6, T1, k = 1.04479e+07 - 1.04479e+07, 1664 zeros | -2.3 |
+| 0.08 | 105 | 239136 | -6.2 (10.2) | 1.00 | +3.6, T1, k = 1.04479e+07 - 1.04479e+07, 1664 zeros | -2.3 |
+| 0.1 | 80 | 193440 | -2.5 (8.9) | 0.99 | +3.6, T1, k = 1.04479e+07 - 1.04479e+07, 1664 zeros | -2.3 |
+| 0.15 | 21 | 43040 | -18.3 (5.6) | 1.22 | -2.3, E, k = 2167.47 - 2642.11, 5565 zeros | -1.9 |
+# exit code 0, 8 s

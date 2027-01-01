@@ -1,0 +1,8 @@
+$ python3 dimension_bounds.py 10
+d/R=10 m=2 n=3 blocks of 1: s_low=0.368229  s_up=0.387719  width 0.019490
+d/R=10 m=2 n=3 blocks of 2: s_low=0.369442  s_up=0.386402  width 0.016961
+d/R=10 m=2 n=3 blocks of 3: s_low=0.370710  s_up=0.385056  width 0.014346
+d/R=10 m=2 n=3 blocks of 4: s_low=0.371508  s_up=0.384210  width 0.012702
+d/R=10 m=2 n=3 blocks of 5: s_low=0.372038  s_up=0.383642  width 0.011605
+d/R=10 m=2 n=3 blocks of 6: s_low=0.372449  s_up=0.383204  width 0.010755
+# exit code 0, 11 s

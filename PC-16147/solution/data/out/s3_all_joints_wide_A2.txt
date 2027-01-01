@@ -1,0 +1,4 @@
+$ python3 shared_joints.py --all wide/d6_A2_log_4_6 --np 8
+wide/d6_A2_log_4_6: 1892 joints, 0 failed windows; 37913 zeros of the list and 37913 of the new computation compared within 0.2 of a joint, 0 unequal clusters, largest distance of two positions 4.5e-04
+with Im k < -0.7: 12886 zeros of the list and 12889 of the new computation; within 2e-3 of a joint 135 and 136 (128.9 expected from the density)
+# exit code 0, 480 s

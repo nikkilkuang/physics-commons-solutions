@@ -1,0 +1,15 @@
+$ python3 selfsim.py 6 0.60,0.65,0.70 --irr A2,E,T1,T2 --ext
+d/R=6: self-similarity estimate; compare 1+D_H=1.4726, ln3/D_H=2.3248
+  A2 C=0.600 K=332..1.15e+07: 1+s=1.4724+-0.0017  period P=2.331+-0.008 (factor 10.28)  s*P/ln3=1.0022  scatter 3.8%
+  A2 C=0.650 K=332..1.15e+07: 1+s=1.4722+-0.0015  period P=2.336+-0.010 (factor 10.34)  s*P/ln3=1.0042  scatter 2.8%
+  A2 C=0.700 K=332..1.15e+07: 1+s=1.4764+-0.0010  period P=2.307+-0.005 (factor 10.05)  s*P/ln3=1.0005  scatter 2.4%
+  E C=0.600 K=332..1.15e+07: 1+s=1.4708+-0.0006  period P=2.336+-0.004 (factor 10.34)  s*P/ln3=1.0012  scatter 2.0%
+  E C=0.650 K=332..1.15e+07: 1+s=1.4729+-0.0013  period P=2.331+-0.007 (factor 10.28)  s*P/ln3=1.0032  scatter 2.2%
+  E C=0.700 K=332..1.15e+07: 1+s=1.4746+-0.0004  period P=2.313+-0.003 (factor 10.11)  s*P/ln3=0.9994  scatter 1.4%
+  T1 C=0.600 K=332..4.85e+06: 1+s=1.4708+-0.0009  period P=2.336+-0.006 (factor 10.34)  s*P/ln3=1.0013  scatter 2.6%
+  T1 C=0.650 K=332..4.85e+06: 1+s=1.4729+-0.0013  period P=2.336+-0.007 (factor 10.34)  s*P/ln3=1.0057  scatter 2.5%
+  T1 C=0.700 K=332..4.85e+06: 1+s=1.4756+-0.0007  period P=2.313+-0.004 (factor 10.11)  s*P/ln3=1.0013  scatter 1.6%
+  T2 C=0.600 K=332..4.85e+06: 1+s=1.4709+-0.0006  period P=2.342+-0.004 (factor 10.40)  s*P/ln3=1.0040  scatter 2.0%
+  T2 C=0.650 K=332..4.85e+06: 1+s=1.4736+-0.0013  period P=2.331+-0.005 (factor 10.28)  s*P/ln3=1.0047  scatter 2.4%
+  T2 C=0.700 K=332..4.85e+06: 1+s=1.4745+-0.0008  period P=2.313+-0.004 (factor 10.11)  s*P/ln3=0.9991  scatter 1.6%
+# exit code 0, 15 s

@@ -1,0 +1,12 @@
+$ python3 test_position_errors.py 6 E ../data/d6_E_full_1e4.npz ../data/second/d6_E_full_1e4.npz 3,1,4 8
+d/R=6 E, (3, 1, 4), 300 < k < 9990: the 8 zeros with the largest differences between the two lists (159807 zeros; 7 differ by more than 1e-3, 210 by more than 3e-4)
+   9972.415849-0.695059j: positions differ by 1.5e-03; error in the first list 2.4e-04, in the second 1.4e-03
+   1105.379847-0.667574j: positions differ by 1.2e-03; error in the first list 9.0e-04, in the second 3.0e-04
+   910.691214-0.687247j: positions differ by 1.2e-03; error in the first list 6.3e-04, in the second 1.3e-03
+   877.890272-0.694697j: positions differ by 1.1e-03; error in the first list 2.1e-04, in the second 1.2e-03
+   932.584338-0.670567j: positions differ by 1.1e-03; error in the first list 5.0e-04, in the second 1.5e-03
+   9389.809625-0.688618j: positions differ by 1.1e-03; error in the first list 2.5e-04, in the second 9.1e-04
+   9539.221361-0.683814j: positions differ by 1.1e-03; error in the first list 6.5e-05, in the second 1.0e-03
+   1210.632080-0.682587j: positions differ by 9.8e-04; error in the first list 1.0e-03, in the second 6.9e-05
+largest error in the first list 1.0e-03, in the second 1.5e-03
+# exit code 0, 5 s
