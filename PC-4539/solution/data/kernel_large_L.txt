@@ -1,0 +1,20 @@
+sup over rho<=0.278 | rho<=sqrt2 pi:
+  j=0: A0 1.05 | 1.05   A1 2.10 | 4.92   A2 16.9 | 130.9
+  j=1: A0 2.10 | 4.66   A1 8.45 | 65.47   A2 67.2 | 1415.5
+  j=2: A0 8.45 | 65.47   A1 33.60 | 725.94   A2 275.5 | 29555.9
+bounds of |T_L-T_512| for L>=257 (columns m in B, last S; rows: value, first, second psi-derivative)
+ [[0.00163 0.00175 0.00175 0.00193 0.00193 0.00224 0.00224 0.00046]
+ [0.00624 0.00662 0.00662 0.00727 0.00727 0.00827 0.00827 0.00185]
+ [0.02762 0.02923 0.02923 0.03197 0.03197 0.0364  0.0364  0.01083]]
+largest true difference / bound at L=257: 0.011
+|delta gamma| <= 0.0107, |delta gamma'| <= 0.0445, |delta gamma''| <= 0.253; rounding of psi: kappa changes by < 0.0009 between nodes
+(K1) alpha in [0.8552,1.0160] for every L>=257
+(K2) kappa >= 0.3451, Gamma <= 8.677
+(K3) 1-alpha can vanish only on 2 arcs; there |alpha'| >= 0.207, so there are exactly two simple zeros
+(K0) <alpha> >= 0.9108, <|g|^2> <= 1.1120 (L=512: 1.0589), ||Gbar|| <= 0.1022: c >= 0.5051
+(K4) max |phi|/w = 2.0000
+   L=64: F=27.222, sum|Lap Uhat|^2=1033.2, fraction >= 0.179
+   L=128: F=27.242, sum|Lap Uhat|^2=1038.5, fraction >= 0.179
+   L=256: F=27.247, sum|Lap Uhat|^2=1040.1, fraction >= 0.178
+   L=512: F=27.248, sum|Lap Uhat|^2=1040.6, fraction >= 0.178
+   all L>=257: F >= 27.249-0.056, sum |Lap Uhat|^2 <= 1109.5 (|n|<=10) + 139.0 + 370.4, fraction >= 0.114

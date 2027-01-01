@@ -1,0 +1,2 @@
+L=6 asym 4.2e-17 eigenvalues [-2.662, 1.2e-15] on-site (-1.000,0.000,-1.000) Phi/N=2.270 max deviation of the identity 1.2e-13
+L=8 asym 0.0e+00 eigenvalues [-2.709, 1.5e-15] on-site (-1.000,0.000,-1.000) Phi/N=2.279 max deviation of the identity 9.9e-14

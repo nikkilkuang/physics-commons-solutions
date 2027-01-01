@@ -1,0 +1,35 @@
+# output of code/mf_theorem_check.py (K = 3)
+
+## consts
+spectral elements: b=0.1573734 kappa=0.019462 S0=0.879495 S1=1.084063
+finite differences (Richardson): b=0.1573733 kappa=0.019462 S0=0.879496 S1=1.084065
+identities: int phi^2=1; int phi'^2=0.176703 against 2 kappa/J2=0.176703;  b<|x|>_K=1.742625 against <x^2>+int|x|phi'^2-phi(0)^2 (see text)
+second order in h: int phi^(2)^2=0.174649, gamma=(3/4)(int phi^(2)^2-P^2)=0.107569 (P=int phi^(1)^2)
+
+## value: growth rate at rho = rho_loc
+T=None h=0.2: at rho_loc value/(1.5 eps^2)=0.862 (S0+S1/T=0.879) at eps=9.0e-04;  max value=0.0269 at v/h=2.00e-02
+T=None h=0.05: at rho_loc value/(1.5 eps^2)=0.878 (S0+S1/T=0.879) at eps=9.0e-04;  max value=0.0271 at v/h=2.00e-02
+T=None h=0.01: at rho_loc value/(1.5 eps^2)=0.882 (S0+S1/T=0.879) at eps=9.0e-04;  max value=0.0272 at v/h=2.00e-02
+T=3.0 h=0.2: at rho_loc value/(1.5 eps^2)=1.224 (S0+S1/T=1.241) at eps=9.0e-04;  max value=0.0360 at v/h=2.00e-02
+T=3.0 h=0.05: at rho_loc value/(1.5 eps^2)=1.240 (S0+S1/T=1.241) at eps=9.0e-04;  max value=0.0362 at v/h=2.00e-02
+T=3.0 h=0.01: at rho_loc value/(1.5 eps^2)=1.244 (S0+S1/T=1.241) at eps=9.0e-04;  max value=0.0363 at v/h=2.00e-02
+T=1.0 h=0.2: at rho_loc value/(1.5 eps^2)=1.948 (S0+S1/T=1.964) at eps=9.0e-04;  max value=0.0561 at v/h=2.00e-02
+T=1.0 h=0.05: at rho_loc value/(1.5 eps^2)=1.964 (S0+S1/T=1.964) at eps=9.0e-04;  max value=0.0564 at v/h=2.00e-02
+T=1.0 h=0.01: at rho_loc value/(1.5 eps^2)=1.969 (S0+S1/T=1.964) at eps=9.0e-04;  max value=0.0564 at v/h=2.00e-02
+T=0.3 h=0.02: at rho_loc value/(1.5 eps^2)=4.507 (S0+S1/T=4.493) at eps=9.0e-04;  max value=0.1537 at v/h=2.00e-02
+T=0.3 h=0.005: at rho_loc value/(1.5 eps^2)=4.508 (S0+S1/T=4.493) at eps=9.0e-04;  max value=0.1537 at v/h=2.00e-02
+T=0.15 h=5e-05: at rho_loc value/(1.5 eps^2)=8.148 (S0+S1/T=8.107) at eps=9.0e-04;  max value=0.4710 at v/h=2.00e-02
+
+## norm: L2 norm of a quiet step at rho = exp(0.05) rho_loc, divided by 1.5 eps h (limit F)
+T=None h=0.2 ln rho=ln rho_loc+0.05, F=-0.0498:  eps=4.2e-04: -0.0494  eps=1.1e-03: -0.0489  eps=2.6e-03: -0.0476  eps=6.6e-03: -0.0441  eps=1.7e-02: -0.0347  eps=4.2e-02: -0.0065
+T=None h=0.02 ln rho=ln rho_loc+0.05, F=-0.0498:  eps=4.2e-04: -0.0494  eps=1.1e-03: -0.0489  eps=2.6e-03: -0.0475  eps=6.6e-03: -0.0440  eps=1.7e-02: -0.0344  eps=4.2e-02: -0.0057
+T=1.0 h=0.2 ln rho=ln rho_loc+0.05, F=-0.0498:  eps=4.2e-04: -0.0490  eps=1.1e-03: -0.0478  eps=2.6e-03: -0.0449  eps=6.6e-03: -0.0372  eps=1.7e-02: -0.0170  eps=4.2e-02: 0.0413
+T=1.0 h=0.02 ln rho=ln rho_loc+0.05, F=-0.0498:  eps=4.2e-04: -0.0490  eps=1.1e-03: -0.0478  eps=2.6e-03: -0.0448  eps=6.6e-03: -0.0371  eps=1.7e-02: -0.0166  eps=4.2e-02: 0.0422
+T=0.3 h=0.02 ln rho=ln rho_loc+0.05, F=-0.0498:  eps=4.2e-04: -0.0480  eps=1.1e-03: -0.0453  eps=2.6e-03: -0.0384  eps=6.6e-03: -0.0204  eps=1.7e-02: 0.0290  eps=4.2e-02: 0.1810
+
+## star: threshold of the discrete model
+T=None h=0.2 K=3: ln rho_loc=0.4622  ln rho*=0.6365  v*/h=0.0649
+T=None h=0.05 K=3: ln rho_loc=0.4622  ln rho*=0.6384  v*/h=0.0649
+T=1.0 h=0.1 K=3: ln rho_loc=0.4622  ln rho*=0.8298  v*/h=0.1617
+T=1.0 h=0.02 K=3: ln rho_loc=0.4622  ln rho*=0.8310  v*/h=0.1617
+T=0.3 h=0.02 K=3: ln rho_loc=0.4622  ln rho*=1.3190  v*/h=1.7668

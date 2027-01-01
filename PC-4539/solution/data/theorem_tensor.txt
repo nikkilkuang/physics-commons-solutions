@@ -1,0 +1,9 @@
+Thu Dec 31 16:39:00 UTC 2026
+L=8 on-site block [[-1.0000,0.0000],[.,-1.0000]]; G(1,0) singular values [0.2576 0.1799]; max eigenvalue of -Ghat 2.709
+L=8 q=2.35 e3=0.15 cap S=1000, 3000 states: sup W1/l(V_x): near 15.50 far 7.61 ; sup W2/l(V_y): near 24.30 far 929.5 ; C=18.8+58.8, ln(2C+1)=5.05 (sampled near maximum 12.21)
+L=64 on-site block [[-1.0000,0.0000],[.,-1.0000]]; G(1,0) singular values [0.2482 0.1422]; max eigenvalue of -Ghat 2.751
+L=64 q=2.35 e3=0.15 cap S=1000, 3000 states: sup W1/l(V_x): near 15.50 far 8.14 ; sup W2/l(V_y): near 29.28 far 929.5 ; C=20.3+61.1, ln(2C+1)=5.10 (sampled near maximum 11.30)
+L=64 on-site block [[-1.0000,0.0000],[.,-1.0000]]; G(1,0) singular values [0.2482 0.1422]; max eigenvalue of -Ghat 2.751
+L=64 q=2.25 e3=0.15 cap S=1000, 3000 states: sup W1/l(V_x): near 19.45 far 11.96 ; sup W2/l(V_y): near 14.36 far 929.5 ; C=17.0+82.8, ln(2C+1)=5.30 (sampled near maximum 12.97)
+L=64 on-site block [[-1.0000,0.0000],[.,-1.0000]]; G(1,0) singular values [0.2482 0.1422]; max eigenvalue of -Ghat 2.751
+L=64 q=2.35 e3=0.15 cap S=1e+06, 3000 states: sup W1/l(V_x): near 15.50 far 8.14 ; sup W2/l(V_y): near 29.28 far 930415.7 ; C=20.3+1156.2, ln(2C+1)=7.76 (sampled near maximum 11.30)

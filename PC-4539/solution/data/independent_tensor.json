@@ -1,0 +1,50 @@
+{
+ "source": "internal AI check (report not included), table 1: separately written program of an internal AI reviewer (same model) who was given only sections 1.1, 1.2, 2, 4.1 and 6.1",
+ "rows": [
+  {
+   "L": 6,
+   "T": 0.3,
+   "lnrho": 1.3664,
+   "err": 0.0001,
+   "kT": 1.1,
+   "ekT": 0.007,
+   "Mmax": 64000
+  },
+  {
+   "L": 6,
+   "T": 0.5,
+   "lnrho": 1.1062,
+   "err": 0.0003,
+   "kT": 0.622,
+   "ekT": 0.005,
+   "Mmax": 64000
+  },
+  {
+   "L": 6,
+   "T": 1.0,
+   "lnrho": 0.9039,
+   "err": 0.0003,
+   "kT": 0.413,
+   "ekT": 0.003,
+   "Mmax": 64000
+  },
+  {
+   "L": 8,
+   "T": 1.0,
+   "lnrho": 0.9065,
+   "err": 0.0006,
+   "kT": 0.416,
+   "ekT": 0.009,
+   "Mmax": 40000
+  },
+  {
+   "L": 8,
+   "T": null,
+   "lnrho": 0.7067,
+   "err": 0.001,
+   "kT": 0.288,
+   "ekT": 0.004,
+   "Mmax": 128000
+  }
+ ]
+}
