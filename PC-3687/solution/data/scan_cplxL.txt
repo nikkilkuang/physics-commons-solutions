@@ -1,0 +1,1 @@
+M_II Im t=0.24 t in [12.2,24.3] (5 values): 135 zeros (40 with Re s>1/2), not converged 0, cells with |winding|>1: 0, t-values where the boundary count differs from the number of zeros found: 0 (grid shifted for 0 values), max phase step on the boundary 0.04, max|f'|=1.238, max regularised speed=1.238, for Re s>1/2: max|f'|=1.005; min Re s+Re t=1.10

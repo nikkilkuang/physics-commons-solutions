@@ -1,0 +1,4 @@
+branch points (discriminant zeros): [ 1.94697+0.j      -1.08612+1.04898j -1.08612-1.04898j  0.22527+0.j     ]
+zeros at t0=-1: [2.+0.j 0.+0.j]
+germ with f(t0)=(2+0j): direct path to t=-0.001: |f|=1000.999 ; path around the branch point 0.2253 first: |f|=0.998
+germ with f(t0)=0j: direct path to t=-0.001: |f|=0.998 ; path around the branch point 0.2253 first: |f|=1000.999

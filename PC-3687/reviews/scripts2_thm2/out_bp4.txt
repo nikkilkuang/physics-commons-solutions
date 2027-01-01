@@ -1,0 +1,4 @@
+T0=42 starts 165 -> 1
+branch points found in D': 10 ; in D: 10, of these real: 10; min|Phi_ss| 13.19 ; max c=0.306
+non-real ones: []
+real ones: ['41.7557', '43.7564', '45.7582', '47.7608', '49.7642', '51.7680', '53.7721', '55.7761', '57.7799', '59.7834']

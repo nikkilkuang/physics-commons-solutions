@@ -1,0 +1,2 @@
+that_k increasing for k=3..60: True  last: -0.5159895152642966
+Step 3 failures for k=4..60: [(4, 'no sign change'), (5, 'no sign change'), (6, 'no sign change'), (7, 'no sign change'), (8, 'no sign change'), (9, 'no sign change'), (10, 'no sign change'), (11, 'no sign change'), (12, 'no sign change')]

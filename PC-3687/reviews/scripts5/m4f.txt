@@ -1,0 +1,13 @@
+fast against direct form, 80 random points: max relative difference 2.1e-46
+dps=30 T=2.7: 354 us, relative radius 9e-29
+dps=30 T=30.3: 457 us, relative radius 3e-28
+dps=30 T=300.3: 1189 us, relative radius nan
+dps=30 T=3000.3: 1455 us, relative radius nan
+dps=40 T=2.7: 511 us, relative radius 9e-39
+dps=40 T=30.3: 623 us, relative radius 3e-38
+dps=40 T=300.3: 1465 us, relative radius nan
+dps=40 T=3000.3: 3215 us, relative radius nan
+
+real	0m2.947s
+user	0m2.933s
+sys	0m0.012s

@@ -1,0 +1,140 @@
+
+== Section 1: Introduction and outlook}
+
+== Section 2: Classical S-matrix: generalities}\label{general}
+     definition 1 : [Physical S-matrix in $d$-dimensions]\label{physicalS} A function ${\cal M}(s,t)$ is called a physical S-matrix in $d$-d
+     remark 1 : A $d$-dimensional physical S-matrix is also a $d'$-dimensional physical S-matrix for $d'<d$. \end{remark} \end{framed} \
+     remark 2 : \label{convexity} If $\CM_1(s,t)$ and $\CM_2(s,t)$ are physical S-matrices, then $p_1 \CM_1(s,t) + p_2 \CM_2(s,t)$, with
+     remark 3 : \label{convexity1} If $\CM_1(s,t)$ is a physical S-matrix, then so is $\CM_1(s,t) + c \CB(s,t)$, where $c \in \mathbb{R}
+  -- 2.1: Motivation from Extremality}
+     definition 2 : [Extremality] A physical S-matrix $\CM(s,t)$ is extremal if it cannot be expressed as $p_1 \CM_1(s,t) + p_2 \CM_2(s,t)$,
+     prop 1 : \label{extremal1} An extremal physical S-matrix has exactly one pole. \end{prop} \end{framed} \begin{proof} Assume that 
+  -- 2.2: Positive S-matrix}
+     definition 3 : [Positive S-matrix]\label{positiveS} A function $\CM(s,t)$ is called a positive S-matrix if it satisfies properties $1$,
+     remark 4 : Positive S-matrices form a convex cone. \end{remark} \end{framed} \begin{framed} \begin{remark}\label{scale} If \(\CM(s,
+     remark 5 : \label{scale} If \(\CM(s,t)\) is a positive S-matrix, then so is \(\CM(4m_\phi^2+\alpha(s-4m_\phi^2), 4m_\phi^2+\alpha(t
+     remark 6 : \label{translation} If \(\CM(s,t)\) is a positive S-matrix, then so is \(\CM(s-\beta ,t-\beta)\) for \(\beta > 0\). \end
+     remark 7 : \label{const-zero} If \(\CM(s,t)\) is a positive S-matrix, then so is \(\CB(s,t)\CM(s,t)\), where \(\CB(s,t)\) is an ent
+     prop 2 : \label{weaker} The function \begin{align} \tilde \CM(s,t) \equiv \CM(s,t) \prod_{m_i^2< 4 m_\phi^2} (s-m_i^2)(t-m_i^2), 
+  -- 2.3: Zeros of the S-matrix}\label{zeross}
+     remark 8 : $f_i(t^*)=f_j^*(t)$ for some $j$. \end{remark} \end{framed} \noindent Let us note another property of the zero functions
+     remark 9 : \label{fjisinverse} $f_{j}(f_i(t))=t$ for some $j$. \end{remark} \end{framed} \section{Key notions and results}\label{de
+
+== Section 3: Key notions and results}\label{def-res}
+  -- 3.1: No recombination: outline}
+     definition 4 : [No recombintation] If no zero of $\tilde S_i$ undergoes recombintation as $t$ moves from $m_i^2$ to $m_{i+1}^2$ for all
+  -- 3.2: Intrinsic Extremality}
+     definition 5 : [Intrinsic Extremality] An S-matrix is called intrinsically extremal (\ie) in a domain \(\cal D\) if \(|f_i'(t)|\) is bo
+     restatable 1 : {thm}{iefinite}\label{ie-finite} \ie\ S-matrices with finitely many poles must \begin{enumerate} \item either be entire 
+     restatable 2 : {thm}{connection}\label{connection} Let \(\CM_\alpha(s,t)\), for \(i=\alpha,\ldots,n\), be \ie\ S-matrices satisfying th
+  -- 3.3: Enhanced Crossing Symmetry: outline}
+     definition 6 : [Enhanced Crossing Symmetry] An S-matrix is said to be enhanced crossing symmetric if its canonical form satisfies: \beg
+  -- 3.4: Results}
+     restatable 3 : {thm}{maintheorem}\label{main-theorem} An S-matrix that is \ie\ and \ec\ must have a spectrum of poles that is equidista
+     restatable 4 : {thm}{maintheoremtwo}\label{main-theorem2} If the poles of an {\tt NIR}, \ec, partially \ie\ S-matrix accumulate, then t
+     restatable 5 : {thm}{reggetheorem}\label{regge-theorem} If \(\CM(s,t)\) is \ie\ and if \(\log|\CM_t(s)|/\log|s|\) is finite for \(t > m
+     figure 1 : [h] \centering \includegraphics[scale=0.35]{regge1} \caption{A sample Regge trajectory for an S-matrix obeying the condi
+
+== Section 4: Analysis of Zeros}\label{zero-property}
+     remark 10 : All complex $s$-zeros of $\CM_t(s)$ come in complex conjugate pairs. \end{remark} \end{framed} \noindent This is due to 
+     remark 11 : \label{oddzeros} For $t>4m_\phi^2$, there have to be an odd number of $s$-zeros between any two neighboring $s$-poles. \
+     figure 2 : [h] \centering \includegraphics[scale=0.30]{no-even-zero.pdf} \caption{The S-matrix $\CM_{t_0}(s)$ has a single zero bet
+     remark 12 : \label{poly} As $t$ approaches $m_i^2$, all $s$-poles are canceled by $s$-zeros such that there are only finitely many $
+     remark 13 : \label{onlyatpoles} If for some value $t=t_0 > 4m_\phi^2$, one of the s-zeros coincides with s-pole then $t_0=m_i^2$. Th
+     prop 3 : \label{leftmove} As $t$ crosses $m_i^2$ towards right, the zero functions in the set $S_i$ must cross the $s$-poles towa
+     figure 3 : \centering \includegraphics[width=1.04\textwidth]{recomb1.pdf} \caption{Recombination of three zeros (crosses) in the co
+  -- 4.1: Observations about {\tt NR} S-Matrices}
+     prop 4 : If the S-matrix is {\tt NR}, then $S_{i+1} = \tilde S_i$. \end{prop} \end{framed} \noindent This result establishes a tr
+     prop 5 : \label{trainlike} For an {\tt NR} S-matrix, $f_j(m_i^2) = m_{j-i+1}^2$ for $j - i \geq 0$. \end{prop} \end{framed} \noin
+     remark 14 : \label{self-inverse} For an {\tt NR} S-matrix, $f_i(f_i(t)) = t$ for $4m_\phi^2 <t< m_i^2$. \end{remark} \end{framed} \n
+     lemma 1 : \label{monotonic-train} For an {\tt NR} S-matrix, the zero function $f_i(t)$ is monotonically decreasing from $m_i^2$ to
+  -- 4.2: {\tt NIR} and {\tt PIE}}
+     lemma 2 : \label{train-ie} For an {\tt NIR} S-matrix, there exists an integer $N_{i}$ such that $f_{i+j}(m_i^2) = m_{j+1}^2$ for $
+     lemma 3 : \label{pie-nir} A {\tt PIE} S-matrix without accumulating poles is {\tt NIR}. \end{lemma} \end{framed} \begin{proof} A p
+     figure 4 : [ht] \centering \includegraphics[width=0.8\textwidth]{Infi-Comb.png} \caption{A possible Infinite recombination of zeros
+     lemma 4 : \label{degree-increase} For {\tt PIE} S-matrices without accumulating poles, $d_{i+1} = d_i + 1$ for all $i$. \end{lemma
+     lemma 5 : \label{NIR-degree-increase} For {\tt PIE} and {\tt NIR} S-matrices, $d_{i+1} = d_i + 1$ for all $i$. \end{lemma} \end{fr
+
+== Section 5: Intrinsically extremal S-matrices}\label{intrinsicS}
+     remark 15 : \label{no-const-zero} If $\CM(s,t)$ is an \ie\ S-matrix then so is $\CB(s,t) \CM(s,t)$ where $\CB(s,t)$ obeys the condit
+  -- 5.1: \ie\ S-matrices with infinitely many zeros}
+     figure 5 : [h] \centering \includegraphics[scale=0.30]{degincrease.pdf} \caption{Degrees $d_i^{(\alpha)}$ of the residue polyno
+     figure 6 : [h] \centering \includegraphics[scale=0.3]{sing-features.pdf} \caption{Singular features of $f(s,t)$. The branch cut
+
+== Section 6: Enhanced crossing symmetry}\label{enhanced}
+     eq (6.1..1) line 896  : \frac{1}{\Gamma(1-z)}\stackrel{?}{=}\prod_{n=1}^{\infty}(1-\frac{z}{n})=\exp(-\sum_{n=1}^{
+     eq (6.2..2) line 900  : \prod_{n=1}^\infty (1-\frac{z}{n}) e^{\frac{z}{n}}.
+     eq (6.3..3) line 906  : f(z)=\prod_{n=1}^\infty (1-\frac{z}{z_n}) E_p(\frac{z}{z_n}), \qquad {\rm where}\quad E_{p
+  -- 6.1: Possible singularities of the zero functions}\label{f-sing}
+     remark 16 : If $f_n(t)$ has a branch point with infinitely many sheets then there must be a singularity at this branch point. \end{r
+     remark 17 : \label{no-essential} $f_n(t)$ can not have an essential singularity. \end{remark} \end{framed} \noindent We will show th
+  -- 6.2: Canonical form of the S-matrix}
+     eq (6.4..4) line 945  : \CM(s,t)=\frac{N(s,t)}{\prod_{n=1}^{\infty}(1-\frac{s}{m_n^2}) C_n(s) \prod_{n=1}^{\infty}
+     eq (6.5..5) line 949  : N(s,t)=\prod_{n=1}^{\infty} (1-\frac{s}{f_n(t)}) B_n(s,t).
+     eq (6.6..6) line 955  : N(s,t)=\prod_{n=1}^{\infty}(s-f_n(t)){\hat B}_n(s,t),\qquad {\hat B}_n(s,t)=-B_n(s,t)/f_n(
+     eq (6.7..7) line 963 best-form : \label{best-form} N(s,t)=\prod_{n=1}^{\infty}(s-f_n(t))A_n(t){\tilde B}_n(s,t).
+     definition 6 : [Enhanced crossing symmetry] An S-matrix is called enhanced crossing symmetric if its canonical form satisfies \begin{al
+     eq (6.8..8) line 971  : \lim_{N\to \infty} \prod_{n=1}^{N} \frac{\tilde B_n(s,t)}{\tilde B_n(t,s)}\equiv 1.
+     eq (6.9..9) line 979  : \prod_{n=1}^{\infty} \frac{A_n(t)(s-f_n(t))}{A_n(s)(t-f_n(s))} =1.
+     prop 6 : The Veneziano amplitude is \ec. \end{prop} \end{framed} \begin{proof} The Veneziano amplitude is \begin{align} \CM_V(s,t
+     eq (6.10..10) line 991  : \CM_V(s,t)=\frac{\Gamma(-1-s)\Gamma(-1-t)}{\Gamma(-2-s-t)}.
+     eq (6.11..11) line 995  : N(s,t)=\prod_{n=1}^{\infty} (1-\frac{s}{-t+n-3}) B_n(s,t),\qquad B_n(s,t)= (1 - \frac{t}{n
+     eq (6.12..12) line 999  : N(s,t)= \prod_{n=1}^\infty(s+t-n+3) {\tilde B}_n(s,t), \qquad {\tilde B}_n(s,t)= -\frac{1}
+     eq (6.13..13) line 1003  : \prod_{n=1}^{\infty}\frac{s-f_n(t)}{t-f_n(s)} = \prod_{n=1}^{\infty}\frac{s+t-n+3}{t+s-n+3
+     prop 7 : The Coon amplitude is \ec. \end{prop} \end{framed} \begin{proof} The Coon amplitude is given by \begin{align} \CM_C(s,t
+     eq (6.14..14) line 1015  : \CM_C(s,t) &\propto \prod_{n=0}^{\infty} \frac{\sigma \tau - q^n}{(\sigma - q^n)(\tau - q^
+     eq (6.15..15) line 1038  : f_n(t) &= s - m^2 - \frac{1}{1 - q} + \frac{q^n}{(1 - (t - m^2)(1 - q))(1 - q)}, \notag \\
+     prop 8 : An S-matrix with finitely many zeros is \ec. \end{prop} \end{framed} \begin{proof} Consider the canonical form of the nu
+     eq (6.16..16) line 1054  : N(s,t)=\prod_{i=1}^n A_i(t)(s-f_i(t))B_i(s,t)= F(s,t) B(s,t),
+     eq (6.17..17) line 1065 linear-ansatz : \label{linear-ansatz} A(s, t) = {\tilde B}(s, t) \frac{1}{st} \prod_{n \geq 1} \frac{1 - A
+     prop 9 : \label{poly-form} Consider an \ie\ S-matrix that admits a canonical form can be written as: \begin{align} \CM(s,t) = \ti
+     eq (6.18..18) line 1072  : \CM(s,t) = \tilde{B}(s,t) \frac{\prod_{n=1}^\infty P_n(s,t)}{\prod_{n=1}^{\infty} \left( 1
+     eq (6.19..19) line 1080  : \prod_{i=1}^{N} \frac{s - f_i(t)}{t - f_i(s)}
+     eq (6.20..20) line 1085  : \prod_{i=1}^{N} \frac{s - f_i(t)}{t - f_i(s)} = \prod_n \frac{P_n(s,t)}{P_n(t,s)}\times \p
+     eq (6.21..21) line 1089  : \prod_{i=1}^{N} \frac{s - f_i(t)}{t - f_i(s)}|_{(s,t)=(m_1^2,m_2^2)}= \prod_{i\in L} \frac
+     conj 1 : Any S-matrix is \ec. \end{conj} \end{framed} \noindent It would interesting to explore this conjecture further. We will 
+  -- 6.3: Main theorems}
+     eq (6.22..22) line 1113  : \prod_{n=1}^\infty \frac{s-f_n(t)}{t-f_n(s)}=1.
+     eq (6.23..23) line 1118  : \prod_{n=n'}^\infty \frac{s-f_n(t)}{t-f_n(s)}|_{(s,t)=(m_i^2,m_j^2)}\equiv g_{n'}(m_i^2,m_
+     eq (6.24..24) line 1122  : g_{n'}(m_i^2,m_j^2)=\prod_{n=n'}^\infty\frac{m_i^2-f_n(m_j^2)}{m_j^2-f_n(m_i^2)}=\prod_{n=
+     eq (6.25..25) line 1128  : g(m_1^2,m_2^2)=\prod_{n}^\infty\frac{m_1^2-m_{n-1}^2}{m_2^2-m_{n}^2},\qquad \tilde g(m_1^2
+     eq (6.26..26) line 1132  : \notag \frac{g(m_1^2,m_3^2)}{g(m_1^2,m_2^2)\tilde g(m_1^2,m_2^2)}&=\prod_{n}^\infty\frac{m
+     eq (6.27..27) line 1137  : \hat g &\equiv \prod_{n}^\infty\frac{\Big(1-\frac{m_2^2}{m_{n}^2}\Big)^2}{\Big(1-\frac{m_1
+     eq (6.28..28) line 1142  : \log(\hat g)= (m_1^2+m_3^2-2m_2^2)\Big(\sum_{n}^\infty\frac{1}{m_n^2}\Big)-\frac12(m_1^4+m
+     eq (6.29..29) line 1148  : \prod_n(s-f_n(t))B_n(s,t)= \prod_n(t-f_n(s))B_n(t,s).
+     eq (6.30..30) line 1152  : \prod_n (1-\frac{s}{m_n^2})(-m_n^2 B_n(s,m_1^2)).
+     eq (6.31..31) line 1156  : \alpha(s,t)\equiv \prod_{n} \frac{m_n^2 B_n(s,m_1^2)}{m_{n-1}^2 B_n(m_2^2,t)}
+     eq (6.32..32) line 1160  : \beta\equiv \prod_n \frac{B_n(m_2^2,m_1^2)}{B_n(m_1^2,m_2^2)},
+     eq (6.33..33) line 1164  : \prod_n \frac{m_n^2}{m_{n-1}^2} = \lim_{N\to \infty}\prod_{n}^{N}\frac{m_n^2}{m_{n-1}^2}=\
+     eq (6.34..34) line 1174  : \CM(s,t)&=\frac{\prod_{n=1}^\infty A_n(t)(s-f_n(t))B_n(s,t)}{\prod_{n=1} (s-m_n^2) \CC_n(s
+     eq (6.-..-) line 1180  : {\rm Res}_{t=m_i^2} \CM(s,t)=\kappa \prod_{n=1}^\infty\frac{(s-m_{n-i+1}^2)}{(s-m_n^2)}K_n
+     eq (6.35..35) line 1184  : \prod_{n=1}^\infty\frac{(s-m_{n-i+1}^2)}{(s-m_n^2)} = \frac{\prod_{n=0}^{i-1}(s-m_{n-i}^2)
+     eq (6.36..36) line 1188  : \prod_{n=1}^\infty K_n(s,m_i^2)=y(m_i^2) (s-m_\infty^2)^i.
+     eq (6.37..37) line 1192 ec-cross : \label{ec-cross} \prod_{n=1}^\infty \frac{K_n(m_j^2,m_i^2)}{K_n(m_i^2,m_j^2)} =\frac{y(m_i
+     eq (6.38..38) line 1196  : \frac{y(m_i^2)(m_1^2-m_\infty^2)^i}{y(m_1^2)(m_i^2-m_\infty^2)}=1.
+     eq (6.39..39) line 1200  : \frac{1}{(m_i^2-m_\infty^2)^{j-1}(m_1^2-m_\infty^2)^i}&=\frac{1}{(m_j^2-m_\infty^2)^{i-1}(
+     eq (6.40..40) line 1205  : \frac{(m_1^2-m_\infty^2)^{1/(i-1)}}{(m_i^2-m_\infty^2)^{1/(i-1)}}
+
+== Section 7: Some instructive examples}\label{examples}
+  -- 7.1: Exchange of infinitely many scalars}\label{sec-inf-scalars}
+     eq (7.1..1) line 1220 inf-scalars : \label{inf-scalars} \CM(s,t)=\sum_{i=1}^\infty c_i\Big(\frac{1}{s-m_i^2}+\frac{1}{t-m_i^2}
+     eq (7.2..2) line 1229  : \alpha+\sum_{i=1}^\infty c_i\Big(\frac{1}{s-m_i^2}\Big)=0, \qquad \alpha\in {\mathbb R}
+     eq (7.3..3) line 1240  : \CM(s,t)=\sum_{i=1}^\infty \Big(\frac{1}{s-i^2}+\frac{1}{t-i^2}\Big) =\frac{\pi \sqrt{s} \
+     eq (7.4..4) line 1245  : \CM(s,t)=\sum_{i=1}^\infty \frac{1}{i^2}\Big(\frac{1}{s-(1-\frac{1}{i})}+\frac{1}{t-(1-\fr
+  -- 7.2: Sum of Veneziano-type amplitudes}
+     eq (7.5..5) line 1253  : \CM_{ij}(s,t)=\frac{\Gamma(i-s)\Gamma(i-t)}{\Gamma(j-s-t)}.
+     eq (7.6..6) line 1257  : \CM(s,t)=\CM_{0,0}(s,t)+\CM_{\frac12,1}(s,t).
+     eq (7.7..7) line 1263 near-half : \label{near-half} \CM(-|s|,\frac12-\epsilon)= \Gamma(-\frac12) (|s|^\frac12)+\frac1\epsilo
+  -- 7.3: Bespoke Amplitudes}
+     eq (7.8..8) line 1280  : \CM_{\rm bespoke}(s,t)= \sum_{\alpha(s), \alpha(t)} \CM(\alpha(s),\alpha(t)),
+     eq (7.9..9) line 1284  : x=\frac{P(\alpha)}{Q(\alpha)}, \qquad \qquad P(\alpha),Q(\alpha): {\rm polynomials}.
+     eq (7.10..10) line 1290  : \CM(s, t) = \frac{\Gamma(-\sqrt{s})\Gamma(-\sqrt{t})}{\Gamma(-\sqrt{s} - \sqrt{t})} + \fra
+     eq (7.11..11) line 1296  : \frac{\Gamma(-\sqrt{s})}{\Gamma(-\sqrt{s} - \sqrt{t})} + \frac{\Gamma(\sqrt{s})}{\Gamma(\s
+     eq (7.12..12) line 1303  : \alpha_\pm (s)=s\pm \sqrt{s(s+2)}.
+     eq (7.13..13) line 1307  : \CM(s,-\epsilon)&=\frac{\Gamma(-2s)\Gamma(-i\sqrt{2\epsilon})}{\Gamma(-2s-i\sqrt{2\epsilon
+     eq (7.14..14) line 1311  : \CM(s,t)\to \frac{-i}{\sqrt{2\epsilon}}((2s)^{-i\sqrt{2\epsilon}}-(2s)^{i\sqrt{2\epsilon}}
+     eq (7.15..15) line 1315  : \tan(\sqrt{2\epsilon} \log(2s))=-2\sqrt{2\epsilon}\gamma\qquad \Rightarrow \qquad \log(2s)
+  -- 7.4: S-matrix with increasing degree of the residue polynomial}
+     eq (7.16..16) line 1324  : \CM(s,t)= \frac{1}{t} + \frac{1}{s} + \sum_{i=1}^{n} \left( \frac{P_{i}(t)}{s - i^2} + \fr
+     eq (7.17..17) line 1328  : \CM(s, -\epsilon) = \frac{1}{-\epsilon} + \frac{1}{s} + \sum_{i=1}^{n} \left( \frac{1}{s -
+     eq (7.18..18) line 1332  : \CM(s, -\epsilon) = \frac{1}{-\epsilon} - \left( 1 + s \right) \, _5F_4\left(\begin{array}

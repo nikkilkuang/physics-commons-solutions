@@ -1,0 +1,13 @@
+flintA 1.22e-48
+flintB 1.18e-48
+mpA 1.45e-48
+mpB 1.24e-48
+eulA 5.69e-14
+eulB 2.43e-26
+R1 1.65e-48
+R2 1.71e-48
+R3 1.58e-48
+--- (2.6),(2.8),(2.13)
+L-form of (2.6): 4.55e-48  <g,psi>=2/3 N_B: 1.43e-48
+dG/ds = 3/4<chi,C chi>: 3.53e-48  dG/dt = 3/4|chi|^2: 3.32e-48
+exit 0

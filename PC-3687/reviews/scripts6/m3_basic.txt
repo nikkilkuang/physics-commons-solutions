@@ -1,0 +1,22 @@
+(a) residue at s=n by contour integral versus R_n(t), n=1..8, random complex t: max rel. error 5.69e-33
+    coefficient of (s-n)^(-2) relative to R_n: 7.73e-33
+    |M(s,t)-M(t,s)|/|M|= 9.6e-42  |M(s*,t*)-M*|/|M|= 0.0
+(b) R_1 = T*(44*T**2 + 12*T + 27)/32 ; claimed form: True
+    zeros of R_1/t: [(-0.13636363636363635-0.7713892158398701j), (-0.13636363636363635+0.7713892158398701j)] ; R_2 there: [(-5.191525510552559+6.384752607026228j), (-5.191525510552559-6.384752607026228j)] ; formula t(t+1/2)^2(7t+232)/16: [(-5.191525510552559+6.384752607026228j), (-5.191525510552559-6.384752607026228j)]
+    degree R_n = n+2 for n<=12: True ; M_III(s,0)-[9/4 (s-3/2)^2+1/2 (s+1/2)^2] at a random point: (0.0 + 1.84e-40j)
+    leading coefficients check: True
+(c) three formulas before (6.1), 60 random complex points: max rel. errors ['4.73e-41', '3.45e-41', '5.74e-41']
+(d) Z through the exact formulas versus definition: 1.04e-40
+    (6.1), t=0.6: sup error/e^{pi|Im s|} at |s|=1e2..1e5: ['0.158', '0.0772', '0.0385', '0.0193']; observed decay exponents ['0.312', '0.302', '0.300']; claimed c=min(1,Re t/2)=0.3
+    (6.1), t=1.0: sup error/e^{pi|Im s|} at |s|=1e2..1e5: ['0.00351', '0.000345', '3.44e-5', '3.44e-6']; observed decay exponents ['1.007', '1.001', '1.000']; claimed c=min(1,Re t/2)=0.5
+    (6.1), t=1.5: sup error/e^{pi|Im s|} at |s|=1e2..1e5: ['0.142', '0.0222', '0.00398', '0.00071']; observed decay exponents ['0.806', '0.746', '0.748']; claimed c=min(1,Re t/2)=0.75
+    (6.1), t=(1.5 + 0.4j): sup error/e^{pi|Im s|} at |s|=1e2..1e5: ['0.275', '0.0438', '0.00736', '0.00128']; observed decay exponents ['0.798', '0.775', '0.758']; claimed c=min(1,Re t/2)=0.75
+    (6.1), t=(2.7 - 0.8j): sup error/e^{pi|Im s|} at |s|=1e2..1e5: ['1.11', '0.0968', '0.00981', '0.00101']; observed decay exponents ['1.061', '0.994', '0.986']; claimed c=min(1,Re t/2)=1.0
+    (6.1), t=4.3: sup error/e^{pi|Im s|} at |s|=1e2..1e5: ['0.602', '0.0575', '0.00573', '0.000573']; observed decay exponents ['1.019', '1.002', '1.000']; claimed c=min(1,Re t/2)=1.0
+    W versus definition: 1.72e-40
+    limit for Re s<=0, t=0.6: sup|M/(..)-p| at |s|=1e2..1e5: ['0.196', '0.091', '0.0449', '0.0224']
+    limit for Re s<=0, t=1.0: sup|M/(..)-p| at |s|=1e2..1e5: ['0.00375', '0.000375', '3.75e-5', '3.75e-6']
+    limit for Re s<=0, t=1.5: sup|M/(..)-p| at |s|=1e2..1e5: ['0.153', '0.0255', '0.00434', '0.000752']
+    limit for Re s<=0, t=(2.7 - 0.8j): sup|M/(..)-p| at |s|=1e2..1e5: ['0.158', '0.00748', '0.00086', '8.37e-5']
+(e) Phi: order 0: 0 , order 1: 0 , order 2 minus claimed: 0
+    q(3/2)-sqrt2 = 0 ; Phi(x,0)+2 sqrt2 sin^2(pi x/2) = 0

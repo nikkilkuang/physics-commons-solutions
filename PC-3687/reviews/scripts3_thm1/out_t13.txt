@@ -1,0 +1,8 @@
+t=-0.46: zeros in |s|<35.96: winding 36.000000 (steps with |dphase|>1.5: 0); real zeros found: 36; f_0=-26.38344 < -1/2-1/tau=-25.50000: True; f_0'=627.441 <= 2062.500
+t=-0.4: zeros in |s|<14.90: winding 15.000000 (steps with |dphase|>1.5: 0); real zeros found: 15; f_0=-11.26496 < -1/2-1/tau=-10.50000: True; f_0'=101.607 <= 347.434
+t=-0.3: zeros in |s|<14.80: winding 15.000000 (steps with |dphase|>1.5: 0); real zeros found: 15; f_0=-6.14143 < -1/2-1/tau=-5.50000: True; f_0'=25.953 <= 91.771
+t=-0.1: zeros in |s|<14.60: winding 15.000000 (steps with |dphase|>1.5: 0); real zeros found: 15; f_0=-3.51084 < -1/2-1/tau=-3.00000: True; f_0'=6.694 <= 24.679
+resultant 185895/131072
+R_1 matches: True
+R_2 matches: True
+exit 0

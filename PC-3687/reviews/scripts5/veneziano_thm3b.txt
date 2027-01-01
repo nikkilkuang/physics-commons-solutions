@@ -1,0 +1,19 @@
+zeros found 2755  t values with a gap not containing exactly one zero: 0
+|slopes| in [1.0, 1.0]; smallest distance of neighbouring zeros 1.0 (Theorem: >= L/C = 1)
+i=1 t=1.0: zeros ['2.999999999999', '3.999999999999', '4.999999999999', '5.999999999999']
+i=1 t=2.0: zeros ['3.000000000001', '4.000000000001', '5.000000000001', '6.000000000001']
+i=2 t=2.0: zeros ['2.999999999999', '3.999999999999', '4.999999999999', '5.999999999999']
+i=2 t=3.0: zeros ['3.000000000001', '4.000000000001', '5.000000000001', '6.000000000001']
+i=3 t=3.0: zeros ['2.999999999999', '3.999999999999', '4.999999999999', '5.999999999999']
+i=3 t=4.0: zeros ['3.000000000001', '4.000000000001', '5.000000000001', '6.000000000001']
+(S2): -R_j(i)/R_i(j) = -1 for all 1<=i,j<=11, max deviation 0.0 ; against implicit differentiation of N, i,j<=6: 0.0
+i=1 t=1.5 winding of N(.,t) on |s-15.2|=9.37: 19.0 ; zeros k-t inside: 19
+i=1 t=(1.5 + 0.24j) winding of N(.,t) on |s-15.2|=9.37: 19.0 ; zeros k-t inside: 19
+i=1 t=(1.9 + 0.2j) winding of N(.,t) on |s-15.2|=9.37: 19.0 ; zeros k-t inside: 19
+i=3 t=3.5 winding of N(.,t) on |s-15.2|=9.37: 19.0 ; zeros k-t inside: 19
+i=3 t=(3.5 + 0.24j) winding of N(.,t) on |s-15.2|=9.37: 19.0 ; zeros k-t inside: 19
+i=3 t=(3.9 + 0.2j) winding of N(.,t) on |s-15.2|=9.37: 19.0 ; zeros k-t inside: 19
+
+real	0m8.823s
+user	0m8.813s
+sys	0m0.010s

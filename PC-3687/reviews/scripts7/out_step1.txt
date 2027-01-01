@@ -1,0 +1,15 @@
+T=1e+04 seed 1: 150 zeros (|s| up to 475), windows with count mismatch: 0, 0 zeros with |f'|>1.5, max |f'|=0.47; (M17),(M14): max rel. dev. 0.411; max |w_1|e^{pi y/4}/max(1,|w_2|)^{1/4}=0.626
+T=1e+04 seed 1: 220 starts, 13 different branch points with |Im t*|<.13, |Re s*|<.5, |s*|<3T^.55=475
+    limit of |f'| r^(1/2) at them: max 0.2849, median 0.2469, min 0.1869;  |W_ss|/log(T)^2: 0.134..0.304;  Re s* in [0.139,0.201]
+      s*=0.1847+16.2731i t*=T+32.5960-0.1185i: 0.2849
+      s*=0.1837+16.2609i t*=T+82.5921-0.1146i: 0.2832
+      s*=0.1386+5.3192i t*=T+41.8144+0.1225i: 0.1869
+T=1e+06 seed 2: 189 zeros (|s| up to 5986), windows with count mismatch: 0, 0 zeros with |f'|>1.5, max |f'|=1.17; (M17),(M14): max rel. dev. 0.137; max |w_1|e^{pi y/4}/max(1,|w_2|)^{1/4}=0.699
+T=1e+06 seed 2: 133 starts, 3 different branch points with |Im t*|<.13, |Re s*|<.5, |s*|<3T^.55=5986
+    limit of |f'| r^(1/2) at them: max 0.2101, median 0.2066, min 0.1590;  |W_ss|/log(T)^2: 0.148..0.216;  Re s* in [0.106,0.126]
+      s*=0.1254+25.3453i t*=T+78.5819-0.0287i: 0.2101
+      s*=0.1264+60.4447i t*=T+97.4463+0.0033i: 0.2066
+      s*=0.1064+5.9297i t*=T+76.3474+0.1162i: 0.1590
+T=1e+08 seed 3: 199 zeros (|s| up to 75357), windows with count mismatch: 0, 1 zeros with |f'|>1.5, max |f'|=1.59; (M17),(M14): max rel. dev. 0.010; max |w_1|e^{pi y/4}/max(1,|w_2|)^{1/4}=0.699
+    |f'|r^(1/2)=0.717 |f'|=1.590 r=0.20312 s=0.4623+105.9165i t=T+9.6012-0.0912i, distance to next zero*log T=8.42
+T=1e+08 seed 3: 152 starts, 0 different branch points with |Im t*|<.13, |Re s*|<.5, |s*|<3T^.55=75357

@@ -1,0 +1,35 @@
+g_n from the recurrence = Taylor coefficients of ((1+x)/(1-x))^t, n<=6: True; coefficients of g_n non-negative, degree n, n<=24: True
+deg R_n=n+4: True; R_n>0 on [1/2,infinity) (no real root there), n<=24: True
+R_1=(9/8)t[P+(9/4)Q]: True; R_2=(t/64)[16tP+625(t+10)Q]: True; resultant of R_1/t, R_2/t: True; M_III(s,0)=(225/16)P(s)+Q(s)/8: True
+t0=3/2: expansion of Phi to second order: True; c_0=0.101321
+t0=5/2: expansion of Phi to second order: True; c_0=0.080056
+n=1 residue: relative error 2.59e-21
+n=2 residue: relative error 2.6e-21
+n=3 residue: relative error 2.61e-21
+n=6 residue: relative error 3.92e-19
+|s|=50: max|M/(G(1-t)(-s)^t s^4)-p|*|s|^0.65 = 36.33 for Re s<=0; max|Z-p sin pi(s+t)-q sin pi t|*|s|^0.65 = 58.29 near the positive axis
+|s|=200: max|M/(G(1-t)(-s)^t s^4)-p|*|s|^0.65 = 19.68 for Re s<=0; max|Z-p sin pi(s+t)-q sin pi t|*|s|^0.65 = 31.56 near the positive axis
+|s|=800: max|M/(G(1-t)(-s)^t s^4)-p|*|s|^0.65 = 11.41 for Re s<=0; max|Z-p sin pi(s+t)-q sin pi t|*|s|^0.65 = 17.82 near the positive axis
+|s|=3200: max|M/(G(1-t)(-s)^t s^4)-p|*|s|^0.65 = 8.883 for Re s<=0; max|Z-p sin pi(s+t)-q sin pi t|*|s|^0.65 = 10.31 near the positive axis
+n=   5, t0=1.5: zeros at t0: n-0.401584, n+0.180787; branch point t=(1.32057222 + 0.291752619j), |t-t0|=0.34251, |t-t0| n^(t0/4)=0.62631, s-n=(0.0060667 - 0.31029j); loop exchanges the two zeros: True
+n=   9, t0=1.5: zeros at t0: n-0.334942, n+0.165499; branch point t=(1.38268388 + 0.255607061j), |t-t0|=0.28124, |t-t0| n^(t0/4)=0.6411, s-n=(-0.0016172 - 0.25852j); loop exchanges the two zeros: True
+n=  17, t0=1.5: zeros at t0: n-0.267385, n+0.146721; branch point t=(1.42994125 + 0.211099598j), |t-t0|=0.22242, |t-t0| n^(t0/4)=0.64357, s-n=(-0.0064668 - 0.208j); loop exchanges the two zeros: True
+n=  33, t0=1.5: zeros at t0: n-0.206919, n+0.126151; branch point t=(1.46082152 + 0.167845969j), |t-t0|=0.17236, |t-t0| n^(t0/4)=0.63955, s-n=(-0.008031 - 0.16386j); loop exchanges the two zeros: True
+n=  65, t0=1.5: zeros at t0: n-0.157354, n+0.105658; branch point t=(1.4790439 + 0.130734464j), |t-t0|=0.1324, |t-t0| n^(t0/4)=0.63349, s-n=(-0.0075221 - 0.12764j); loop exchanges the two zeros: True
+n= 129, t0=1.5: zeros at t0: n-0.118801, n+0.086670; branch point t=(1.48914889 + 0.100883156j), |t-t0|=0.10147, |t-t0| n^(t0/4)=0.62775, s-n=(-0.0061605 - 0.098877j); loop exchanges the two zeros: True
+n= 257, t0=1.5: zeros at t0: n-0.089589, n+0.069977; branch point t=(1.49454747 + 0.0775918296j), |t-t0|=0.077783, |t-t0| n^(t0/4)=0.62318, s-n=(-0.0046743 - 0.076404j); loop exchanges the two zeros: True
+n= 513, t0=1.5: zeros at t0: n-0.067680, n+0.055839; branch point t=(1.49735775 + 0.0596436716j), |t-t0|=0.059702, |t-t0| n^(t0/4)=0.61985, s-n=(-0.003381 - 0.058977j); loop exchanges the two zeros: True
+n=   5, t0=2.5: zeros at t0: n-0.189556, n+0.411637; branch point t=(2.69873012 + 0.376722336j), |t-t0|=0.42593, |t-t0| n^(t0/4)=1.1646, s-n=(0.010915 - 0.34057j); loop exchanges the two zeros: True
+n=   9, t0=2.5: zeros at t0: n-0.168525, n+0.331992; branch point t=(2.61487901 + 0.272714665j), |t-t0|=0.29592, |t-t0| n^(t0/4)=1.1684, s-n=(0.0042233 - 0.26425j); loop exchanges the two zeros: True
+n=  17, t0=2.5: zeros at t0: n-0.140146, n+0.241905; branch point t=(2.56203975 + 0.192020667j), |t-t0|=0.20179, |t-t0| n^(t0/4)=1.1856, s-n=(-0.00047565 - 0.19182j); loop exchanges the two zeros: True
+n=  33, t0=2.5: zeros at t0: n-0.108599, n+0.162756; branch point t=(2.53162324 + 0.131615451j), |t-t0|=0.13536, |t-t0| n^(t0/4)=1.2038, s-n=(-0.0022092 - 0.13268j); loop exchanges the two zeros: True
+n=  65, t0=2.5: zeros at t0: n-0.079238, n+0.105065; branch point t=(2.51543392 + 0.0884207656j), |t-t0|=0.089758, |t-t0| n^(t0/4)=1.2194, s-n=(-0.0021114 - 0.089122j); loop exchanges the two zeros: True
+n= 129, t0=2.5: zeros at t0: n-0.055350, n+0.066916; branch point t=(2.50730663 + 0.0585728628j), |t-t0|=0.059027, |t-t0| n^(t0/4)=1.2307, s-n=(-0.0014658 - 0.058891j); loop exchanges the two zeros: True
+n= 257, t0=2.5: zeros at t0: n-0.037579, n+0.042593; branch point t=(2.50338782 + 0.0384472719j), |t-t0|=0.038596, |t-t0| n^(t0/4)=1.2381, s-n=(-0.00087496 - 0.03857j); loop exchanges the two zeros: True
+n= 513, t0=2.5: zeros at t0: n-0.025065, n+0.027205; branch point t=(2.50154872 + 0.0250977012j), |t-t0|=0.025145, |t-t0| n^(t0/4)=1.2425, s-n=(-0.00047903 - 0.025141j); loop exchanges the two zeros: True
+g_8(t)-8 at t=1.5,1.6,...,2.5: 0.6651 0.5387 0.4049 0.2692 0.1340 0.0000 -0.1324 -0.2631 -0.3914 -0.5156 -0.6325; decreasing: True
+g_9(t)-9 at t=1.5,1.6,...,2.5: 0.1655 0.1103 0.0730 0.0450 0.0216 0.0000 -0.0217 -0.0455 -0.0743 -0.1126 -0.1685; decreasing: True
+g_10(t)-10 at t=1.5,1.6,...,2.5: 0.6872 0.5593 0.4217 0.2811 0.1403 0.0000 -0.1393 -0.2775 -0.4136 -0.5455 -0.6680; decreasing: True
+g_11(t)-11 at t=1.5,1.6,...,2.5: 0.1598 0.1042 0.0680 0.0415 0.0198 0.0000 -0.0197 -0.0414 -0.0679 -0.1043 -0.1601; decreasing: True
+g_40(t)-40 at t=1.5,1.6,...,2.5: 0.8103 0.6748 0.5145 0.3458 0.1739 0.0000 -0.1758 -0.3534 -0.5317 -0.7054 -0.8536; decreasing: True
+g_41(t)-41 at t=1.5,1.6,...,2.5: 0.1195 0.0638 0.0372 0.0214 0.0098 0.0000 -0.0091 -0.0183 -0.0297 -0.0491 -0.0987; decreasing: True

@@ -1,0 +1,6 @@
+M_I degree of R_n = n+1 for n<=40: True ; all coefficients of R_n(1/2+x) > 0: True ; min R_n(1/2): 0.1875
+M_II degree of R_n = n+1 for n<=40: True ; all coefficients of R_n(1/2+x) > 0: True ; min R_n(1/2): 0.365
+M_I : R_1 = 3*(6*t**2 + 7*t - 4)/16 ; R_2 = 3*(30*t**3 + 77*t**2 + 33*t - 4)/64 ; resultant = 185895/131072
+M_II: R_1 = 3*t**2/2 + 3*t/8 - 79/400 ; R_2 = 5*t**3/2 + 15*t**2/4 + 15*t/8 + 23/80 ; resultant = -461057/5120000
+R_n^I(1/2) >= b_n(1/2)/4: True
+max |kappa_n|/n^(5/4), 2<=n<=3000 (ball arithmetic): 1.051120519067143 at n = 2 ; kappa_1..5 = ['1', '5/2', '31/8', '223/48', '1745/384']

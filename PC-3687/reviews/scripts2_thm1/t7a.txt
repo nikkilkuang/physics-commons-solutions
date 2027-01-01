@@ -1,0 +1,3 @@
+r=0.3000: f_0=-4.39718 ; after 1,2,... turns: [ 2.342 -4.397] ; returns after 2 turns ; time 3
+r=0.1200: f_0=-9.56800 ; after 1,2,... turns: [ 4.399 -9.568] ; returns after 2 turns ; time 7
+r=0.1005: f_0=-11.21440 ; after 1,2,... turns: [  7.4   -11.214] ; returns after 2 turns ; time 12

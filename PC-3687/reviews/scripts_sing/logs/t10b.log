@@ -1,0 +1,5 @@
+M_I: zeros of S~_i, i=1..20, j=2..20: max|Im s| along the way=0.0e+00; end point minus (j-1): max 1.0e-06; smallest s reached 1.0000
+M_II: zeros of S~_i, i=1..20, j=2..20: max|Im s| along the way=0.0e+00; end point minus (j-1): max 1.0e-06; smallest s reached 1.0000
+M_I real recombination points (s,t), 0.5<=t<=12: []
+M_II real recombination points (s,t), 0.5<=t<=12: []
+time 10.603348970413208

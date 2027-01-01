@@ -1,0 +1,2 @@
+largest relative difference between G and ball arithmetic at 60 points: 1.6e-07
+t in [79.9,80.9], 4 values: 178 zeros, unreliable counts: []; max |f'|min(1,d)=1.597 at t=80.7750, s=2.672+0.998i; max |f'| for |s|>=t^.55: 0.966 at t=80.7750, s=0.000+72.886i

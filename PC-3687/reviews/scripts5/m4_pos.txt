@@ -1,0 +1,4 @@
+(8, 2, 1) n<=1500, 1/2<=t<=60: min of R_n/(n a_n)/n = -16.4866 at n=3 t=6.083 ; number of non-positive values 64767
+(12, 2, 1) n<=1500, 1/2<=t<=60: min of R_n/(n a_n)/n = 1.7804 at n=6 t=2.540 ; number of non-positive values 0
+(16, 3, 2) n<=1500, 1/2<=t<=60: min of R_n/(n a_n)/n = 9.6386 at n=1500 t=1.502 ; number of non-positive values 0
+(20, 4, 4) n<=1500, 1/2<=t<=60: min of R_n/(n a_n)/n = 15.6088 at n=4 t=0.500 ; number of non-positive values 0

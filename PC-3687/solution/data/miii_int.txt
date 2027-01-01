@@ -1,0 +1,28 @@
+s=0, t=    6: |f'| = 13.30692   (difference quotient 13.30692)
+s=0, t=   16: |f'| = 47.32756   (difference quotient 47.32756)
+s=0, t=   50: |f'| = 74.24254   (difference quotient 74.24254)
+s=0, t= 1000: |f'| = 89.90377   (difference quotient 89.90377)
+s=0, t=10000: |f'| = 90.71004
+s=2, t=    7: |f'| = 4.22205   (difference quotient 4.22205)
+s=2, t=   15: |f'| = 6.01259   (difference quotient 6.01259)
+s=2, t=   41: |f'| = 10.75435   (difference quotient 10.75435)
+s=2, t=  101: |f'| = 17.87697   (difference quotient 17.87697)
+s=2, t= 1001: |f'| = 35.28590   (difference quotient 35.28590)
+s=2, t=10001: |f'| = 39.52258
+closed forms 90P/Q+4/5 (s=0, n even; limit 90.8) and (16nP+625(n+10)Q)/(16nP+2500Q) (s=2, n odd; limit 641/16=40.0625): True
+s=0: max |f'(n)| over 3<=n<=120: even n 83.557, odd n 1.300
+s=1: max |f'(n)| over 3<=n<=120: even n 0.561, odd n 2.752
+s=2: max |f'(n)| over 3<=n<=120: even n 0.875, odd n 19.384
+s=3: max |f'(n)| over 3<=n<=120: even n 0.544, odd n 5.440
+s=4: max |f'(n)| over 3<=n<=120: even n 1.000, odd n 2.880
+s=5: max |f'(n)| over 3<=n<=120: even n 0.985, odd n 1.098
+s=6: max |f'(n)| over 3<=n<=120: even n 1.112, odd n 2.563
+7<=s<=40, 3<=n<=120: max |f'(n)| = 2.401; largest values for n=1, 2: 2.749, 1.748
+next to s=0, t=   6: branch point t*-n = (0.000218 + 2.277e-45j), s*-0 = (-0.005754 - 5.636e-47j), |f'(n)| |t*-n|^(1/2) = 0.196
+next to s=0, t=  16: branch point t*-n = (1.366e-5 - 4.14e-52j), s*-0 = (-0.00129 + 2.271e-52j), |f'(n)| |t*-n|^(1/2) = 0.175
+next to s=0, t=  50: branch point t*-n = (4.361e-6 - 4.403e-57j), s*-0 = (-0.0006465 - 4.017e-58j), |f'(n)| |t*-n|^(1/2) = 0.155
+next to s=0, t=1000: branch point t*-n = (1.892e-6 - 2.234e-53j), s*-0 = (-0.0003398 + 2.733e-52j), |f'(n)| |t*-n|^(1/2) = 0.124
+next to s=2, t=  15: branch point t*-n = (-0.02281 + 0.06154j), s*-2 = (0.3558 - 0.5018j), |f'(n)| |t*-n|^(1/2) = 1.540
+next to s=2, t=  41: branch point t*-n = (-0.02003 + 0.02192j), s*-2 = (0.3375 - 0.3003j), |f'(n)| |t*-n|^(1/2) = 1.853
+next to s=2, t= 101: branch point t*-n = (-0.01368 + 0.007037j), s*-2 = (0.3392 - 0.1935j), |f'(n)| |t*-n|^(1/2) = 2.217
+next to s=2, t= 401: branch point t*-n = (-0.00708 + 0.0003623j), s*-2 = (0.3544 - 0.06806j), |f'(n)| |t*-n|^(1/2) = 2.530

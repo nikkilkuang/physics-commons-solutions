@@ -1,0 +1,4 @@
+k=110: |tau*|=0.00892525 (<1/100: True); order hat t_(k-1)<t1*<t2*<hat t_k: True; gap=4.800e-35 (gap 2^k k=6.854); middle of the pair: s=sigma_k-ish 110.508925 + 1.507e-31 i (complex: True); hat s_k-S=-0.01898 (-2/S=-0.01802), dF/ds=-0.00880<0, s'=12665.2>0  [3.9s]
+k=150: |tau*|=0.00657763 (<1/100: True); order hat t_(k-1)<t1*<t2*<hat t_k: True; gap=3.198e-47 (gap 2^k k=6.848); middle of the pair: s=sigma_k-ish 150.506578 + 1.849e-43 i (complex: True); hat s_k-S=-0.01376 (-2/S=-0.01324), dF/ds=-0.00651<0, s'=23265.1>0  [6.1s]
+k=200: |tau*|=0.00494994 (<1/100: True); order hat t_(k-1)<t1*<t2*<hat t_k: True; gap=2.128e-62 (gap 2^k k=6.839); middle of the pair: s=sigma_k-ish 200.504950 + 2.171e-58 i (complex: True); hat s_k-S=-0.01024 (-2/S=-0.00995), dF/ds=-0.00491<0, s'=41015.0>0  [9.7s]
+exit 0

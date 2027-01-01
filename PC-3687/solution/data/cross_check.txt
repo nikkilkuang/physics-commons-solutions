@@ -1,0 +1,5 @@
+(1) Arb against mpmath at 200 random points: N_I max rel. difference 2.6e-15 (max relative ball radius 2.7e-86), N_II 2.8e-15 (9.1e-84)
+(2) fast double precision formulas for N_II at 300 random points: max error 9.1e-15
+(3) sup of |M_I|/|s|^(1+t) and |M_II|/|s|^max(1,1+t) over |s|=50,200,600 (0<=arg s<=pi, distance >=1/4 from the poles):
+    M_I  t=-1.45: 1.95, 1.87, 1.86; t=-0.8: 0.363, 0.355, 0.353; t=-0.3: 0.218, 0.201, 0.198; t=-0.05: 0.468, 0.45, 0.446; t=0.35: 1.1, 1.07, 1.07; t=1.6: 5.07, 4.94, 4.91; t=3.3: 2.44, 2.2, 2.15
+    M_II t=-1.45: 0.806, 0.778, 0.816; t=-0.8: 0.245, 0.231, 0.272; t=-0.3: 0.23, 0.234, 0.187; t=-0.05: 0.809, 0.791, 0.731; t=0.35: 1.23, 1.21, 1.2; t=1.6: 7.92, 7.8, 7.78; t=3.3: 5.98, 5.62, 5.54

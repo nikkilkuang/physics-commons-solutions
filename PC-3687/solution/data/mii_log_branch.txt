@@ -1,0 +1,17 @@
+real zero f_0(t):   t+1/2      f_0(t)      -zeta^2 from (5.4), omega=0     -(1/4)log^2(t+1/2)
+        1.0   -0.5231676827                       0.0
+        0.5   -0.5471291777                -0.1201133
+        0.1    -0.715131845                 -1.325475
+       0.01    -2.039503527    -2.7169325   -5.301898
+     0.0001    -13.24654947    -15.640344   -21.20759
+     1.0e-6    -35.93056978    -39.155196   -47.71708
+     1.0e-8    -69.53985794    -73.273545   -84.83037
+    1.0e-12    -168.9809764    -173.32162   -190.8683
+    1.0e-16    -311.0897137    -315.78488   -339.3215
+    1.0e-24    -722.8614973    -727.95696   -763.4733
+radius 1.0e-12, 5 turns counter-clockwise: s after 0,1,2,... turns: (-168.981 + 0.0j), (-159.059 + 82.4241j), (-129.311 + 164.899j), (-79.7789 + 247.447j), (-10.4992 + 330.066j), (78.5057 + 412.739j);  min distance between these values 83.02;  max |d zeta/d log(t+1/2)+1/2| = 0.00452;  zeta from (5.4) after 5 turns: (13.1652 - 15.708j), numerically (13.0697 - 15.7899j)
+radius 1.0e-12, 5 turns clockwise: s after 0,1,2,... turns: (-168.981 + 0.0j), (-159.059 - 82.4241j), (-129.311 - 164.899j), (-79.7789 - 247.447j), (-10.4992 - 330.066j), (78.5057 - 412.739j);  min distance between these values 83.02;  max |d zeta/d log(t+1/2)+1/2| = 0.00452;  zeta from (5.4) after 5 turns: (13.1652 + 15.708j), numerically (13.0697 + 15.7899j)
+radius 1.0e-6, 5 turns counter-clockwise: s after 0,1,2,... turns: (-35.9306 + 0.0j), (-25.8151 + 38.5448j), (4.2956 + 77.4195j), (54.1283 + 116.578j), (123.6 + 155.89j), (212.711 + 195.269j);  min distance between these values 39.85;  max |d zeta/d log(t+1/2)+1/2| = 0.011;  zeta from (5.4) after 5 turns: (6.25741 - 15.708j), numerically (6.16596 - 15.8345j)
+radius 0.001, 5 turns counter-clockwise: s after 0,1,2,... turns: (-6.13753 + 0.0j), (4.66359 + 15.9952j), (35.3645 + 33.2198j), (85.4601 + 50.8727j), (155.03 + 68.6499j), (244.17 + 86.445j);  min distance between these values 19.3;  max |d zeta/d log(t+1/2)+1/2| = 0.032;  zeta from (5.4) after 5 turns: (2.80314 - 15.708j), numerically (2.72495 - 15.8618j)
+radius 0.001, 5 turns clockwise: s after 0,1,2,... turns: (-6.13753 + 0.0j), (4.66359 - 15.9952j), (35.3645 - 33.2198j), (85.4601 - 50.8727j), (155.03 - 68.6499j), (244.17 - 86.445j);  min distance between these values 19.3;  max |d zeta/d log(t+1/2)+1/2| = 0.032;  zeta from (5.4) after 5 turns: (2.80314 + 15.708j), numerically (2.72495 + 15.8618j)
+radius 0.02, 4 turns counter-clockwise: s after 0,1,2,... turns: (-1.40363 + 0.0j), (10.433 + 5.63071j), (41.5432 + 13.4472j), (91.8521 + 21.6769j), (161.564 + 30.0132j);  min distance between these values 13.11;  max |d zeta/d log(t+1/2)+1/2| = 0.682;  zeta from (5.4) after 4 turns: (1.29778 - 12.5664j), numerically (1.1756 - 12.7651j)

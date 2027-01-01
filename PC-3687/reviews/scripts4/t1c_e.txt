@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "reviews/scripts4/t1_circles.py", line 58, in <module>
+    j,s0,out=turns(r)
+             ^^^^^^^^
+  File "reviews/scripts4/t1_circles.py", line 49, in turns
+    s,n1=follow(s,r,0.0,math.pi)   # phi = pi: closest double; the real point is approached to 1e-16
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "reviews/scripts4/t1_circles.py", line 31, in follow
+    if s2 is None: raise RuntimeError('newton')
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: newton

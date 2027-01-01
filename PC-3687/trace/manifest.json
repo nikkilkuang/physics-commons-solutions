@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-3687",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-31T08:34:23Z",
+  "ended": "2027-01-01T02:54:24Z",
+  "events": 1851,
+  "events_with_time": 1851,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The session of the main agent of the run is included, from its first message (2026-12-31T08:34Z) to its last event (2027-01-01T02:54Z), when the run stopped by itself. The runner restarted the session automatically after API errors 4 times; the runner's message at each restart is replaced by a marker. The runner prompt (the first user message of the session file, 9,648 characters) is not included as a record. Each of the 16 compaction summaries had a section that copies the user messages of the session (the runner prompt, the restart messages and the Stop-hook messages); its body was replaced by a marker (142,279 characters in all), and so was the opening paragraph of the section \"Primary Request and Intent\", which restates the prompt (19,787 characters in all). In the rest of the summaries the deadline, the due times of the milestones, the prescribed cadence of status.json and the names of two rules of the prompt, where the summaries quote them, are replaced by short markers (23 places). Every remaining run of words of the runner's instructions (9 or more consecutive words that also occur in them but not in the public task.md), and the quotation it stands in, is replaced by a marker (20 places, 564 words: quotations of the prompt in the summaries, and the target question of the prompt where the agent copied it into a referee brief). In 2 tool outputs (process listings) the command line of the runner process, which holds the runner's message, was replaced by a marker (2,184 characters removed). The focus note that the stop hook appends to its \"Time remaining\" message (a part of the runner instructions) was replaced by a marker in each of its 27 occurrences in the session file (4 Stop-hook messages and the hook's status records); the generic text of the hook messages is kept. The bodies of the two memory notes that the run wrote near its end, which restate the runner instructions, are replaced by markers (8 copies). Messages of the tool environment (output-token limits, notices that a response was stopped) are kept as they are. The 12 subagents that the main agent launched (its referees, reports in reviews/) are converted separately, in subagents/ of this folder; their prompts and final reports are also part of this session as tool calls and results.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (412 outputs, 3,152,610 characters), outputs that are mostly numbers (tables) to 400 characters (95 outputs, 166,620 characters), and string fields of tool inputs (commands, code) to 2000 characters (160 inputs, 516,864 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (7,951 replacements in 3,733 records of the session file), before the other steps.",
+    "Dropped before conversion: 3,961 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 13 status records of type system (stop-hook summaries, notices of the tool environment and similar) are not converted by pc_trace.py; the messages themselves are kept.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 623 reasoning blocks of the session file, 510 are stored without text and do not appear; the other 113 are included."
+  ],
+  "removed": {
+    "home directory": 44
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "b5c93bdf9d256c01e6b4d82149da893a10c1d97212ce7f2a5a6f60cb09d76aed",
+      "records": 2374
+    }
+  ]
+}

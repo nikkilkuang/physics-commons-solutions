@@ -1,0 +1,1 @@
+seed 1: 186 t-values, 1919 zeros with Re s>0.26, max|f'|=1.528 at t=(1.4861-0.2953j) s=(0.4292+0.4241j), max dist(w,Z)=0.259, mismatches 0

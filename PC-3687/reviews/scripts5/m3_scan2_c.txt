@@ -1,0 +1,5 @@
+Im t=0, Re t in [6,9] (40 values), box Re s in [-2T-6,6.3], |Im s|<11: 611 zeros, count mismatches: []
+   largest |f'|min(1,gap)=235.571 at t=9.0000, s=-6.000+0.000i (|f'|=235.571, gap=1.0011)
+   largest |f'|min(1,gap)=40.568 at t=7.0000, s=-4.000+0.000i (|f'|=41.202, gap=0.9846)
+   largest |f'|min(1,gap)=7.883 at t=8.9231, s=-3.430-0.898i (|f'|=8.552, gap=0.9218)
+   largest |f'|min(1,gap)=7.141 at t=7.0769, s=-4.591-1.270i (|f'|=7.141, gap=2.2056)

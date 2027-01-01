@@ -1,0 +1,3 @@
+r=0.05 eps=0.3: 56 zeros k-t (12<=k<60) tested, not converged or Im s>=0: 0; max|s-(k-t)|=8.9e-06, max|s'+1|=5.3e-04, max Im s/Im t=-1.0000
+r=0.025 eps=0.3: 62 zeros k-t (12<=k<120) tested, not converged or Im s>=0: 0; max|s-(k-t)|=3.3e-06, max|s'+1|=9.6e-05, max Im s/Im t=-1.0000
+exit 0

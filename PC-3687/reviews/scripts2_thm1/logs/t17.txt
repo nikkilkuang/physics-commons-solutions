@@ -1,0 +1,2 @@
+max |G|: 0.650 over 1495 points off the half line, 0.560 over 300 points between lattice zeros (k>=3); bound in the text 24
+time 0.8987998962402344

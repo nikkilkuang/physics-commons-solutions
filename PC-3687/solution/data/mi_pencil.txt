@@ -1,0 +1,4 @@
+zeros with s<12 at t=0.7,2.3,5.2,7.41,9.83,12.6: [13, 15, 18, 20, 22, 25] ; max difference between pencil and series: 2.2891988521678282e-14
+4001 values of t in [1/2,60], all 223047 zeros with s<25: max speed 2.9058, max speed/bound(2.9) 0.9676; largest change of a zero or of its speed when the truncation 100+t is replaced by 160+t: 2.3e-07
+smallest gap on [k,k+1]:
+  1: 0.58, 2: 0.615, 3: 0.333, 4: 0.18, 5: 0.0969, 6: 0.0511, 7: 0.0265, 8: 0.0136, 9: 0.0069, 10: 0.00349, 11: 0.00176, 12: 0.000882, 13: 0.000442, 14: 0.000222, 15: 0.000111, 16: 5.55e-05, 17: 2.78e-05, 18: 1.39e-05, 19: 6.94e-06, 20: 3.47e-06, 21: 1.74e-06, 22: 8.75e-07, 23: 4.37e-07, 24: 2.19e-07

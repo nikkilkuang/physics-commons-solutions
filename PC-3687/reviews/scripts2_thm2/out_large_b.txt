@@ -1,0 +1,4 @@
+T~10^5.0: 1290 zeros, max|f'|=2.387, max |f'| sqrt(min(1,d_bp))=0.2951 (6 zeros with |f'|>1.25), inconsistent counts 1, duplicates 0, time 14s
+      worst: T0=159872 tp=(-0.21414-0.01371j) s=(0.19731+0.01808j) v=1.307 tp*=(-0.16503+0j) s*=(0.08943-0j)
+T~10^6.0: 1807 zeros, max|f'|=1.601, max |f'| sqrt(min(1,d_bp))=0.2354 (4 zeros with |f'|>1.25), inconsistent counts 2, duplicates 0, time 30s
+      worst: T0=1447872 tp=(-0.16529-0.01605j) s=(0.13974+0.02808j) v=1.601 tp*=(-0.1508+0j) s*=(0.08565+0j)

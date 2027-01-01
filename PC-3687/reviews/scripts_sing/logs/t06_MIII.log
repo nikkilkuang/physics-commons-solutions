@@ -1,0 +1,22 @@
+real zero f_0(t) of M_III:  tau, f_0, f_0*tau^2/(-c^2)
+   0.5 -0.5216392173206391 1024.236208099281
+   0.1 -0.6350311592119587 49.87523061452251
+   0.03 -1.0157554317242765 7.17995205483506
+   0.01 -2.602225089849987 2.0437828063149395
+   0.003 -15.76643839828057 1.114463858519571
+   0.001 -128.08172141344878 1.005951487629063
+m=3: branch point tau=0.000348+0.003704j |tau|=0.003721 arg/(pi/2)=0.9404  s=6.4492+1.5080j (pred s=6.395+1.425j, tau=0.000585+0.004349j)
+      f_0(real tau=|tau_m|)=-10.8273 --arc--> near tau_m: s=6.4294+1.7870j --loop--> 6.4606+1.2915j --loop--> 6.4294+1.7870j;  other sheet back on the real axis: s=6.4814+0.0000j
+m=5: branch point tau=0.000255+0.003105j |tau|=0.003115 arg/(pi/2)=0.9479  s=10.4492+1.7046j (pred s=10.425+1.653j, tau=0.000324+0.003451j)
+      f_0(real tau=|tau_m|)=-14.7454 --arc--> near tau_m: s=10.4276+1.9596j --loop--> 10.4628+1.5030j --loop--> 10.4276+1.9596j;  other sheet back on the real axis: s=10.6042-0.0000j
+m=8: branch point tau=0.000168+0.002579j |tau|=0.002584 arg/(pi/2)=0.9586  s=16.4593+1.8977j (pred s=16.446+1.868j, tau=0.000183+0.002765j)
+      f_0(real tau=|tau_m|)=-20.6519 --arc--> near tau_m: s=16.4420+2.1376j --loop--> 16.4706+1.7057j --loop--> 16.4420+2.1376j;  other sheet back on the real axis: s=16.7442+0.1775j
+m=12: branch point tau=0.000111+0.002167j |tau|=0.002169 arg/(pi/2)=0.9675  s=24.4692+2.0746j (pred s=24.460+2.056j, tau=0.000110+0.002274j)
+      f_0(real tau=|tau_m|)=-28.5806 --arc--> near tau_m: s=24.4561+2.3067j --loop--> 24.4779+1.8878j --loop--> 24.4561+2.3067j;  other sheet back on the real axis: s=24.7456+0.2847j
+m=20: branch point tau=0.000063+0.001718j |tau|=0.001719 arg/(pi/2)=0.9766  s=40.4793+2.3060j (pred s=40.473+2.296j, tau=0.000057+0.001771j)
+      f_0(real tau=|tau_m|)=-44.4833 --arc--> near tau_m: s=40.4704+2.5322j --loop--> 40.4853+2.1230j --loop--> 40.4704+2.5322j;  other sheet back on the real axis: s=40.7469+0.3901j
+m=30: branch point tau=0.000040+0.001419j |tau|=0.001420 arg/(pi/2)=0.9821  s=60.4853+2.4936j (pred s=60.480+2.487j, tau=0.000034+0.001450j)
+      f_0(real tau=|tau_m|)=-64.3847 --arc--> near tau_m: s=60.4788+2.7170j --loop--> 60.4897+2.3124j --loop--> 60.4788+2.7170j;  other sheet back on the real axis: s=60.7477+0.4649j
+m=45: branch point tau=0.000025+0.001168j |tau|=0.001168 arg/(pi/2)=0.9864  s=90.4897+2.6833j (pred s=90.486+2.679j, tau=0.000020+0.001186j)
+      f_0(real tau=|tau_m|)=-94.2544 --arc--> near tau_m: s=90.4850+2.9048j --loop--> 90.4929+2.5033j --loop--> 90.4850+2.9048j;  other sheet back on the real axis: s=90.7483+0.5358j
+time 36.69060158729553

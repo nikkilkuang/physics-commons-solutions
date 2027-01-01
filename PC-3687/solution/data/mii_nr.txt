@@ -1,0 +1,1 @@
+NR for M_II: 2052 boxes, numbers of zeros found: [1] ; sign change between the ends in every box: True ; max phase step 0.16

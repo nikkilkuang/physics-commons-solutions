@@ -1,0 +1,2 @@
+eta=0.050: 20 points (incomplete zero lists: 14), max |f'| over 71 zeros = 386.7 at t=(-0.449+0j), 1/eta^2=400; second largest |f'| at a point: 1.80
+eta=0.020: 20 points (incomplete zero lists: 13), max |f'| over 71 zeros = 2405.8 at t=(-0.4796+0j), 1/eta^2=2500; second largest |f'| at a point: 2.03

@@ -1,0 +1,8 @@
+generic   1560 germs, r from 8.9e-04: max |f'|r^(4/3)=0.446, max |f'|r=0.521, max |f'|r^(1/2)=2.27;  only |s|<=3: max |f'|r^(1/2)=2.270
+t*        2429 germs, r from 4.0e-08: max |f'|r^(4/3)=0.161, max |f'|r=16.8, max |f'|r^(1/2)=8.42e+04;  only |s|<=3: max |f'|r^(1/2)=61.015
+m          463 germs, r from 2.3e-08: max |f'|r^(4/3)=0.006, max |f'|r=0.0379, max |f'|r^(1/2)=0.98;  only |s|<=3: max |f'|r^(1/2)=0.980
+one        894 germs, r from 3.0e-05: max |f'|r^(4/3)=0.080, max |f'|r=0.178, max |f'|r^(1/2)=2.22;  only |s|<=3: max |f'|r^(1/2)=2.220
+
+real	0m32.146s
+user	0m31.923s
+sys	0m0.220s

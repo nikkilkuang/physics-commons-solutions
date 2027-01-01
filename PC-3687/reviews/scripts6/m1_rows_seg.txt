@@ -1,0 +1,5 @@
+M_I: 63 values of t in (1,13): exactly one sign change of N_I(.,t) in every (j-1,j), 2<=j<=40: True []; speeds in [0.998209,1.001845]; smallest gap 0.999439
+
+real	0m33.912s
+user	0m33.890s
+sys	0m0.020s

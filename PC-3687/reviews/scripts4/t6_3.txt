@@ -1,0 +1,4 @@
+r=1.4500 real zeros at t=-1/2+r: ['-1.603', '0.479', '1.050', '2.050', '3.050', '4.050'] ... f_K+t-K=0.0000
+  phi=+1.3000 t=-0.1121+1.3972i: max_k<=5|f_k+t-k|=2.375, |f_K+t-K|=0.0000 (K*dev=0.000), min dist of zeros 0.828, (PF) rel.dev.(Richardson, 260 factors) 3.8e-50
+  phi=+2.6000 t=-1.7425+0.7475i: max_k<=5|f_k+t-k|=2.006, |f_K+t-K|=0.0000 (K*dev=0.000), min dist of zeros 0.999, (PF) rel.dev.(Richardson, 260 factors) 8.0e-50
+  phi=-2.9500 t=-1.9235-0.2761i: max_k<=5|f_k+t-k|=1.596, |f_K+t-K|=0.0000 (K*dev=0.000), min dist of zeros 1.000, (PF) rel.dev.(Richardson, 260 factors) 1.2e-49

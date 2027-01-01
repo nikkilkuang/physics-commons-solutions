@@ -1,0 +1,2 @@
+monotonicity violations: 0 ; t-values with exactly one sign change: 8 of 9; max P= 0.9042 <=4/3 ; M_III>0 on s<-1/2 for t<-1/2: 4 of 4
+proof's n_0 for t*=0, r=1/4: need log n >= 64.3  i.e. n_0 ~ 9e+27

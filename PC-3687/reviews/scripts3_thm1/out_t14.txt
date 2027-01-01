@@ -1,0 +1,34 @@
+k=7: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.6016868921631 s*=7.4350998040  box radii s:6.6e-08 t:4.3e-09  tail bound 3e-128
+k=7: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5973722662365 s*=7.7553453097  box radii s:6.6e-08 t:4.3e-09  tail bound 5e-129
+      boxes disjoint: True
+k=8: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5933775090774 s*=8.5116469124  box radii s:4.7e-08 t:2.2e-09  tail bound 7e-132
+k=8: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5911324029233 s*=8.6724530502  box radii s:4.7e-08 t:2.2e-09  tail bound 2e-132
+      boxes disjoint: True
+k=9: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5860269124348 s*=9.5430735484  box radii s:3.3e-08 t:1.1e-09  tail bound 2e-135
+k=9: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5849267399277 s*=9.6279099641  box radii s:3.3e-08 t:1.1e-09  tail bound 4e-136
+      boxes disjoint: True
+k=10: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5796330645959 s*=10.5567269006  box radii s:2.3e-08 t:5.3e-10  tail bound 5e-139
+k=10: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5791059151625 s*=10.6020351284  box radii s:2.3e-08 t:5.3e-10  tail bound 4e-139
+      boxes disjoint: True
+k=12: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5691772870707 s*=12.5626443910  box radii s:1.1e-08 t:1.2e-10  tail bound 3e-146
+k=12: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5690587789578 s*=12.5755941505  box radii s:1.1e-08 t:1.2e-10  tail bound 3e-146
+      boxes disjoint: True
+k=14: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5610440492946 s*=14.5591997895  box radii s:5.2e-09 t:2.7e-11  tail bound 2e-153
+k=14: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5610175011948 s*=14.5628619599  box radii s:5.2e-09 t:2.7e-11  tail bound 2e-153
+      boxes disjoint: True
+k=16: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5545649645442 s*=16.5540505048  box radii s:2.4e-09 t:6.0e-12  tail bound 1e-160
+k=16: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5545589873289 s*=16.5550734620  box radii s:2.4e-09 t:6.0e-12  tail bound 1e-160
+      boxes disjoint: True
+k=18: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5492969685346 s*=18.5491549639  box radii s:1.2e-09 t:1.4e-12  tail bound 8e-168
+k=18: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5492956135344 s*=18.5494376193  box radii s:1.2e-09 t:1.4e-12  tail bound 8e-168
+      boxes disjoint: True
+k=20: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5449379269804 s*=20.5448990782  box radii s:5.6e-10 t:3.1e-13  tail bound 5e-175
+k=20: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5449376176882 s*=20.5449764665  box radii s:5.6e-10 t:3.1e-13  tail bound 5e-175
+      boxes disjoint: True
+k=24: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5381589115998 s*=24.5381560659  box radii s:1.3e-10 t:1.6e-14  tail bound 2e-189
+k=24: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5381588951829 s*=24.5381617409  box radii s:1.3e-10 t:1.6e-14  tail bound 2e-189
+      boxes disjoint: True
+k=28: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5331410096428 s*=28.5331408058  box radii s:3.0e-11 t:8.9e-16  tail bound 7e-204
+k=28: unique real double zero in box: True, N_ss!=0 and N_t!=0 on the box: True;  t*=-0.5331410087531 s*=28.5331412126  box radii s:3.0e-11 t:8.9e-16  tail bound 7e-204
+      boxes disjoint: True
+exit 0

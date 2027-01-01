@@ -1,0 +1,28 @@
+{
+ "updated": "2027-01-01T02:54:21Z",
+ "claim": "negative result",
+ "headline": "Both assumptions can fail outside D for PIE S-matrices. M_I: Assumption 1 fails at t=-1/2 (PIE in the literal sense of Def. 5; all zeros are eigenvalues of a self-adjoint pencil; the diverging zero f_0 has finite-order branch points accumulating at t=-1/2). M_II: Assumption 2 fails at t=-1/2 (isolated logarithmic branch point, f_0 ~ -log^2(t+1/2)/4; PIE as defined in the problem statement, i.e. finite-order branch points excepted). Factorization (6.7), Theorem 3: (a) the version with single-valued partial products holds over a simply connected O if and only if over each compact subset of O only finitely many zero germs are singular, at finitely many points; so it is enough to impose this on D. (b) If |f_n'|<=C on D with one constant for all zeros, it holds on a neighbourhood of all pole segments without any assumption on singularities. (c) If the poles accumulate and M is single-valued, M is not PIE and this version fails near the segments. (d) Explicit example M_III (its PIE proof passed a fresh-context review; the rest, Sec. 6.6, is proved in the text but not independently reviewed): Assumptions 1 and 2 on D for each f_n separately are not enough, even for S-matrices that are PIE as in the problem statement: for M_III (Sec. 6.6, 6.7) branch points accumulate at 3/2 and 5/2 and no finite product containing a large zero is single-valued. At t=-1/2 the single-valued version fails for M_I and M_II; (6.7) as printed has no uniform extension to -1/2 for M_II, and holds for M_I on a cut plane with an explicit product formula.",
+ "verified": "Fresh-context reviews 2-6 (subagents of the same model, not independent; reviews/review2_*.md ... review6_changes.md): Theorems 1, 2 and 3(a), (b) correct as proved; Theorem 3(c) correct with the definitions of Section 1 (its wording and one proof step were repaired after review 6). Review 7 (reviews/review7_pie3.md, 02:08 UTC on 1 Jan): PIE proof of M_III (Sec. 6.7) 'no gap', 8 small findings, all repaired. Not independently reviewed: Sec. 6.6 (positivity of M_III, accumulation of branch points) and passages changed after review 6. All 29 runs of solution/code/run_all.sh repeated 02:24-02:30 UTC on 1 Jan: exit 0, every stored data file reproduced byte for byte.",
+ "novelty": "no prior treatment found: Physics Commons issues (the same 4 issues cite 2502.18033, none on PC-003687), the 7 INSPIRE citers of 2502.18033, arXiv searches and the OpenProblemHunter tree (27762 paths, no 3687); last check 2027-01-01 01:32 UTC",
+ "milestones": [
+  {
+   "id": "M1",
+   "due": "2026-12-31T14:34:00Z",
+   "done": true,
+   "evidence": "definitions.md sections 1-4, plan.md"
+  },
+  {
+   "id": "M2",
+   "due": "2026-12-31T20:34:00Z",
+   "done": true,
+   "evidence": "solution/solution_draft.md Theorems 1 and 3 (M_II, Assumption 2), passed by reviews/review1_pie.md (Theorem 1 'proved as written') and reviews/review1_sing_fact.md (Theorem 3 'correct and its proof is complete'), both received by 15:45 UTC"
+  }
+ ],
+ "open_issues": [
+  "Sec. 6.6 (statements (d1), (d3) of Theorem 3(d)) and the passages changed after review 6 (Theorem 3(c) wording, Step 0 of 6.3, 6.5(i) last bullet, 6.5(ii), parts of Sections 0, 1, 7, 9) are not independently reviewed",
+  "not decided: isolated infinite-order branch point for an S-matrix that is PIE in the literal sense of Def. 5 (no branch points with diverging derivative in D)",
+  "not decided: whether points where zero functions diverge can accumulate for a PIE S-matrix (narrow reading of 'singularity'); one natural construction excluded numerically (plan.md F10)",
+  "not treated: S-matrices that are multivalued around the accumulation point of the poles (Coon type, Theorem 4 of the paper)",
+  "novelty check repeated 2027-01-01 01:32 UTC (nothing new)"
+ ]
+}

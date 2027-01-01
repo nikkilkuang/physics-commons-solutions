@@ -1,0 +1,8 @@
+(a) zeros of kappa in the strip: 2.0 ; in |t-3/2|<0.05: 2.0 ; zeros of p in the strip: -4.81312e-22
+    max |q/p sin(pi t)| on the boundary for Re t>=3: 0.3713
+(b) k=10: t=-0.09091, followed zero s=1.20838 (~ (1/2)log k=1.15129)
+(b) k=100: t=-0.009901, followed zero s=2.31707 (~ (1/2)log k=2.30259)
+(b) k=1000: t=-0.000999, followed zero s=3.46389 (~ (1/2)log k=3.45388)
+(b) k=20000: t=-5.0e-5, followed zero s=4.96128 (~ (1/2)log k=4.95174)
+    continuity at the points a_k: 3.39e-21
+    max |f'| r^(1/2) over random points: 0.73959

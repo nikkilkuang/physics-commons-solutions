@@ -1,0 +1,12 @@
+limit function L, seed 1: 3595 zeros, 367 bad windows; max |f'|=51.53; largest |f'|r^(1/2) among 20 zeros (the 8 fastest and 12 random ones with |f'|>1.5): 1.214
+    |f'|r^.5=1.214 |f'|=9.157 r=0.01758 s=1.6324+0.3851i t=1.02304+0.0000i
+    |f'|r^.5=1.095 |f'|=3.655 r=0.08984 s=1.6375+0.8065i t=1.07376-0.0621i
+    |f'|r^.5=1.046 |f'|=31.548 r=0.00110 s=2.7681-0.0000i t=1.01254+0.0000i
+limit function L, seed 2: 2955 zeros, 321 bad windows; max |f'|=46.69; largest |f'|r^(1/2) among 20 zeros (the 8 fastest and 12 random ones with |f'|>1.5): 1.449
+    |f'|r^.5=1.449 |f'|=21.280 r=0.00464 s=1.6854-0.2176i t=1.00976+0.0000i
+    |f'|r^.5=1.449 |f'|=21.280 r=0.00464 s=1.6854+0.2176i t=1.00976+0.0000i
+    |f'|r^.5=1.440 |f'|=19.214 r=0.00562 s=1.6811-0.2352i t=1.01066+0.0000i
+limit function L, seed 3: 2965 zeros, 344 bad windows; max |f'|=124.45; largest |f'|r^(1/2) among 20 zeros (the 8 fastest and 12 random ones with |f'|>1.5): 1.278
+    |f'|r^.5=1.278 |f'|=11.134 r=0.01318 s=1.6486+0.3421i t=1.01847+0.0000i
+    |f'|r^.5=1.087 |f'|=5.966 r=0.03320 s=1.5862+0.4872i t=1.03840+0.0000i
+    |f'|r^.5=1.085 |f'|=27.238 r=0.00159 s=2.7530+0.0000i t=1.01202+0.0000i

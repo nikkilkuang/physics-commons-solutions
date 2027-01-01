@@ -1,0 +1,21 @@
+degree n+4: True ; both summands of R_n are >=0 for t>0 and the second one is >0 (obvious)
+gcd of R_1/t, R_2/t: 1 ; resultant != 0: True
+M'(s,0)=(s-3/2)^2(s-5/2)^2*225/16+(s+1/2)^4/8, not identically 0
+max of q/p*|sin(pi t)| on [1,6] minus {3/2,5/2} neighbourhoods (radius .05): 0.984917 (<1: no other contact point on the real axis)
+n=257: t=3/2: x1=-0.0895889, x2=0.0699773 ; continued along the real axis to t=5/2: x1 -> n-1.95719, x2 -> n-0.03758
+      branch points: near 3/2: t*=(1.49460718 + 0.0799882168j) (s*-n=(-0.004728 - 0.07876j));  near 5/2: t*=(2.50349759 + 0.0396144157j) (s*-n=(-0.0009853 - 0.03974j)); residuals 1.0e-23
+      loop around the branch point near 5/2 exchanges the two zeros next to n at t=5/2: True
+      loop around the branch point near 3/2 exchanges the two zeros next to n at t=3/2: True
+n=1025: t=3/2: x1=-0.0512757, x2=0.0441718 ; continued along the real axis to t=5/2: x1 -> n-1.98253, x2 -> n-0.01654
+      branch points: near 3/2: t*=(1.49885017 + 0.0472950694j) (s*-n=(-0.002431 - 0.04692j));  near 5/2: t*=(2.50072737 + 0.0168469428j) (s*-n=(-0.0002747 - 0.01686j)); residuals 1.1e-23
+      loop around the branch point near 5/2 exchanges the two zeros next to n at t=5/2: True
+      loop around the branch point near 3/2 exchanges the two zeros next to n at t=3/2: True
+n=4097: t=3/2: x1=-0.029695, x2=0.0271625 ; continued along the real axis to t=5/2: x1 -> n-1.99276, x2 -> n-0.00708
+      branch points: near 3/2: t*=(1.49986101 + 0.0280248981j) (s*-n=(-0.001128 - 0.02792j));  near 5/2: t*=(2.5001467 + 0.00710525664j) (s*-n=(-6.626e-5 - 0.007107j)); residuals 7.4e-24
+      loop around the branch point near 5/2 exchanges the two zeros next to n at t=5/2: True
+      loop around the branch point near 3/2 exchanges the two zeros next to n at t=3/2: True
+=> at t=5/2 the pair next to n consists of x2(n) and x1(n+2): every monodromy orbit of a large zero over a neighbourhood of [3/2,5/2] is infinite
+
+real	0m31.208s
+user	0m31.161s
+sys	0m0.041s

@@ -1,0 +1,34 @@
+changes of the number of complex pairs on [-1.6,-0.545] (between t, t', pairs before, after, Re s of the pair):
+    (np.float64(-1.547), np.float64(-1.5465), 0, 1, np.float64(1.2691854318854419))
+    (np.float64(-0.603206), np.float64(-0.603201), 1, 0, np.float64(6.929648169616839))
+    (np.float64(-0.60169), np.float64(-0.601684), 0, 1, np.float64(7.435320612027715))
+    (np.float64(-0.597375), np.float64(-0.59737), 1, 0, np.float64(7.755168915376354))
+    (np.float64(-0.593379), np.float64(-0.593374), 0, 1, np.float64(8.511910733804646))
+    (np.float64(-0.591135), np.float64(-0.59113), 1, 0, np.float64(8.672238345519023))
+    (np.float64(-0.586031), np.float64(-0.586026), 0, 1, np.float64(9.543167887139038))
+    (np.float64(-0.584927), np.float64(-0.584922), 1, 0, np.float64(9.627860222118791))
+    (np.float64(-0.579635), np.float64(-0.579629), 0, 1, np.float64(10.557041107993602))
+    (np.float64(-0.579106), np.float64(-0.579101), 1, 0, np.float64(10.601994102641283))
+    (np.float64(-0.574065), np.float64(-0.574059), 0, 1, np.float64(11.56198970439834))
+    (np.float64(-0.573814), np.float64(-0.573808), 1, 0, np.float64(11.585793718290374))
+    (np.float64(-0.56918), np.float64(-0.569175), 0, 1, np.float64(12.562935384733963))
+    (np.float64(-0.56906), np.float64(-0.569054), 1, 0, np.float64(12.575508670642254))
+    (np.float64(-0.56487), np.float64(-0.564865), 0, 1, np.float64(13.561832137240557))
+    (np.float64(-0.564813), np.float64(-0.564808), 1, 0, np.float64(13.568266091546267))
+    (np.float64(-0.561047), np.float64(-0.561042), 0, 1, np.float64(14.559486507609662))
+    (np.float64(-0.561021), np.float64(-0.561016), 1, 0, np.float64(14.562372245115636))
+    (np.float64(-0.557632), np.float64(-0.557627), 0, 1, np.float64(15.557076124972216))
+    (np.float64(-0.557622), np.float64(-0.557616), 1, 0, np.float64(15.557881521146825))
+    (np.float64(-0.554567), np.float64(-0.554562), 0, 1, np.float64(16.554557837852702))
+    (np.float64(-0.554562), np.float64(-0.554557), 1, 0, np.float64(16.554557837852702))
+    (np.float64(-0.551806), np.float64(-0.551801), 0, 1, np.float64(17.551622356901866))
+    (np.float64(-0.551801), np.float64(-0.551795), 1, 0, np.float64(17.551622356901866))
+t=-1.60 complex zeros with Im s>0: []
+t=-1.20 complex zeros with Im s>0: [1.4645+0.85j]
+t=-0.90 complex zeros with Im s>0: [2.0605+1.3496j]
+t=-0.70 complex zeros with Im s>0: [3.5043+1.7012j]
+t=-0.61 complex zeros with Im s>0: [6.2808+0.4164j]
+
+real	1m40.740s
+user	1m38.154s
+sys	0m2.580s

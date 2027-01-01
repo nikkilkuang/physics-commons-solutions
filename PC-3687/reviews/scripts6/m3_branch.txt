@@ -1,0 +1,17 @@
+predicted: Z=Phi+2.8928182 n^(-3/4)+..., t*_n = 3/2 +- i*0.60212968*n^(-3/8)(1+o(1))
+n=      5: two zeros in |x|<R on the whole circle |tau|=0.527: False, winding number of Delta_n: 2.0; t*=(1.51822272 + 0.3580106648j), x*=(0.027781 - 0.065973j); |Z|=0.79,|Z_x|=11.0; Delta_n'(t*)=(-2.739 - 0.1633j); |t*-3/2|n^(3/8)=0.6554983
+n=     17: two zeros in |x|<R on the whole circle |tau|=0.333: False, winding number of Delta_n: 1.0; t*=(1.435430073 + 0.20792056j), x*=(-0.011874 - 0.20492j); |Z|=4.5e-31,|Z_x|=7.4e-30; Delta_n'(t*)=(0.1967 + 1.548j); |t*-3/2|n^(3/8)=0.6299536
+n=     65: two zeros in |x|<R on the whole circle |tau|=0.201: True, winding number of Delta_n: 2.0; t*=(1.481359978 + 0.1284386515j), x*=(-0.0097918 - 0.12541j); |Z|=1.8e-30,|Z_x|=1.0e-30; Delta_n'(t*)=(0.02928 + 1.062j); |t*-3/2|n^(3/8)=0.620961
+n=    257: two zeros in |x|<R on the whole circle |tau|=0.12: True, winding number of Delta_n: 2.0; t*=(1.4953277 + 0.07614962344j), x*=(-0.0054455 - 0.074985j); |Z|=3.6e-30,|Z_x|=8.4e-30; Delta_n'(t*)=(0.004071 + 0.6677j); |t*-3/2|n^(3/8)=0.6112356
+n=   1025: two zeros in |x|<R on the whole circle |tau|=0.0716: True, winding number of Delta_n: 2.0; t*=(1.499034623 + 0.04500862415j), x*=(-0.0026159 - 0.044654j); |Z|=1.5e-29,|Z_x|=1.0e-29; Delta_n'(t*)=(0.0007933 + 0.405j); |t*-3/2|n^(3/8)=0.6059225
+n=   4097: two zeros in |x|<R on the whole circle |tau|=0.0426: True, winding number of Delta_n: 2.0; t*=(1.49990094 + 0.02667173194j), x*=(-0.0011687 - 0.026574j); |Z|=7.5e-30,|Z_x|=9.6e-30; Delta_n'(t*)=(0.0002353 + 0.2425j); |t*-3/2|n^(3/8)=0.6035718
+n=  16385: two zeros in |x|<R on the whole circle |tau|=0.0253: True, winding number of Delta_n: 2.0; t*=(1.500050902 + 0.01583571361j), x*=(-0.00049966 - 0.01581j); |Z|=3.3e-29,|Z_x|=1.2e-28; Delta_n'(t*)=(8.309e-5 + 0.1445j); |t*-3/2|n^(3/8)=0.6026391
+n=  65537: two zeros in |x|<R on the whole circle |tau|=0.0151: True, winding number of Delta_n: 2.0; t*=(1.500048501 + 0.009410706741j), x*=(-0.0002073 - 0.0094043j); |Z|=5.7e-29,|Z_x|=1.9e-28; Delta_n'(t*)=(3.012e-5 + 0.08601j); |t*-3/2|n^(3/8)=0.6022967
+n= 262145: two zeros in |x|<R on the whole circle |tau|=0.00895: True, winding number of Delta_n: 2.0; t*=(1.500027963 + 0.005594579474j), x*=(-8.4135e-5 - 0.005593j); |Z|=1.3e-30,|Z_x|=2.6e-29; Delta_n'(t*)=(1.084e-5 + 0.05116j); |t*-3/2|n^(3/8)=0.6021795
+sign argument, real tau: min over tau of Z(n,t), max of Z(n+-1/4,t), min of Delta_n
+  n=65, |tau|<=0.05: min Z(n,t)=0.1257, max Z(n+1/4)=-0.2397, max Z(n-1/4)=-0.07193, min Delta_n=0.06802
+  n=257, |tau|<=0.05: min Z(n,t)=0.04431, max Z(n+1/4)=-0.2434, max Z(n-1/4)=-0.1917, min Delta_n=0.02538
+  n=1025, |tau|<=0.05: min Z(n,t)=0.01574, max Z(n+1/4)=-0.2453, max Z(n-1/4)=-0.2328, min Delta_n=0.00911
+  n=16385, |tau|<=0.05: min Z(n,t)=0.00199, max Z(n+1/4)=-0.2464, max Z(n-1/4)=-0.2519, min Delta_n=0.001144
+  n=65: one turn around t* (radius 0.0315): |x1'-x2|=1.4e-31, |x2'-x1|=5.5e-32, |x1-x2|=0.1829 -> the two zeros are exchanged: True
+  n=1025: one turn around t* (radius 0.0112): |x1'-x2|=6.6e-32, |x2'-x1|=3.5e-31, |x1-x2|=0.06754 -> the two zeros are exchanged: True

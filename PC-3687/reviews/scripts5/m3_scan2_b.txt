@@ -1,0 +1,15 @@
+Im t=0.05, Re t in [0.51,3] (60 values), box Re s in [-2T-6,6.3], |Im s|<9: 585 zeros, count mismatches: []
+   largest |f'|min(1,gap)=7.018 at t=2.1137, s=0.462+6.334i (|f'|=7.018, gap=6.1978)
+   largest |f'|min(1,gap)=7.008 at t=2.1559, s=0.758+6.331i (|f'|=7.008, gap=6.1965)
+   largest |f'|min(1,gap)=6.996 at t=2.0715, s=0.167+6.313i (|f'|=6.996, gap=6.1999)
+   largest |f'|min(1,gap)=6.962 at t=2.1981, s=1.052+6.306i (|f'|=6.962, gap=6.1972)
+Im t=0.1, Re t in [0.51,3] (60 values), box Re s in [-2T-6,6.3], |Im s|<9: 586 zeros, count mismatches: []
+   largest |f'|min(1,gap)=7.758 at t=2.0715, s=0.125+6.680i (|f'|=7.758, gap=6.5790)
+   largest |f'|min(1,gap)=7.748 at t=2.0293, s=-0.198+6.628i (|f'|=7.748, gap=6.5503)
+   largest |f'|min(1,gap)=7.737 at t=2.1137, s=0.452+6.702i (|f'|=7.737, gap=6.5947)
+   largest |f'|min(1,gap)=7.710 at t=1.9871, s=-0.513+6.546i (|f'|=7.710, gap=6.5012)
+Im t=0, Re t in [3,6] (50 values), box Re s in [-2T-6,6.3], |Im s|<10: 616 zeros, count mismatches: []
+   largest |f'|min(1,gap)=8.538 at t=5.0204, s=-3.253+0.000i (|f'|=13.435, gap=0.6355)
+   largest |f'|min(1,gap)=5.840 at t=5.0816, s=-3.739-0.512i (|f'|=5.840, gap=1.0233)
+   largest |f'|min(1,gap)=5.828 at t=4.9592, s=-2.541+0.000i (|f'|=15.481, gap=0.3764)
+   largest |f'|min(1,gap)=4.099 at t=4.8980, s=-2.163-0.444i (|f'|=4.619, gap=0.8874)

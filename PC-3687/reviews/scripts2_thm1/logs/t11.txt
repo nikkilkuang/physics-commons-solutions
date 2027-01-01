@@ -1,0 +1,3 @@
+n=1..40: degree n+1, n+1 simple REAL roots (certified), all <1/2, coefficients of R_n(1/2+y) positive: True
+n<=20: spectrum of the pencil at t=n vs {roots of R_n} U N : max difference 7.5e-14
+time 0.40458154678344727

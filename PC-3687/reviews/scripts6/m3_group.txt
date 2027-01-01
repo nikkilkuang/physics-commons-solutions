@@ -1,0 +1,6 @@
+|s|=  20, |t-3/2|<=0.2: min |Z|e^{-pi|Im s|} on Re s>=0: 0.3066 ; min |M/(Gamma(1-t)(-s)^t s^2)| on Re s<=0: 0.7904
+|s|=  40, |t-3/2|<=0.2: min |Z|e^{-pi|Im s|} on Re s>=0: 0.3296 ; min |M/(Gamma(1-t)(-s)^t s^2)| on Re s<=0: 1.039
+|s|=  80, |t-3/2|<=0.2: min |Z|e^{-pi|Im s|} on Re s>=0: 0.3469 ; min |M/(Gamma(1-t)(-s)^t s^2)| on Re s<=0: 1.177
+|s|= 160, |t-3/2|<=0.2: min |Z|e^{-pi|Im s|} on Re s>=0: 0.3576 ; min |M/(Gamma(1-t)(-s)^t s^2)| on Re s<=0: 1.25
+|s|= 320, |t-3/2|<=0.2: min |Z|e^{-pi|Im s|} on Re s>=0: 0.3637 ; min |M/(Gamma(1-t)(-s)^t s^2)| on Re s<=0: 1.293
+|s|= 640, |t-3/2|<=0.2: min |Z|e^{-pi|Im s|} on Re s>=0: 0.3671 ; min |M/(Gamma(1-t)(-s)^t s^2)| on Re s<=0: 1.319

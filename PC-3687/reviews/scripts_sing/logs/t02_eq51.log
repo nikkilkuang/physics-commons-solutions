@@ -1,0 +1,20 @@
+== (5.1): LHS from series (2.1) ; RHS from quadrature of rho_+(t,s)
+(7.3 + 0.4j) (-0.6 + 0.9j) LHS (25.3017462704 - 16.141521203j) RHS (25.3017462704 - 16.141521203j) rel 1.51e-29
+      sigma=-: rel 1.5e-29
+(20.2 - 0.7j) (0.3 - 0.2j) LHS (8.49660173658 - 0.0562871146959j) RHS (8.49660173658 - 0.0562871146959j) rel 1.86e-30
+      sigma=-: rel 1.7e-30
+      (3.4) rel 6.49e-11
+(41.7 + 0.3j) (-1.4 + 0.5j) LHS (33.9608226306 + 105.86016099j) RHS (33.9608226306 + 105.86016099j) rel 2.82e-30
+      sigma=-: rel 2.71e-30
+(3.3 + 0.9j) (2.6 - 1.1j) LHS (-0.378035353304 - 0.65645438212j) RHS (-0.378035353304 - 0.65645438212j) rel 3.59e-29
+      sigma=-: rel 3.6e-29
+      (3.4) rel 3.6e-29
+(60.1 + 0.1j) (0.05 + 3.0j) LHS (3856.28548247 + 7577.84549396j) RHS (3856.28548247 + 7577.84549396j) rel 1.87e-29
+      sigma=-: rel 1.88e-29
+      (3.4) rel 3.59e-6
+worst rel (5.1): 3.59e-29
+== eta in (5.2): eta := sin(pi w)w^t/A(t)-1 on the zero set is measured through the identity; here the coefficient functions
+x= 20  max|eta|= 0.03967  max|eta|*sqrt(x)= 0.1774
+x= 80  max|eta|= 0.00998  max|eta|*sqrt(x)= 0.08926
+x= 320  max|eta|= 0.0025  max|eta|*sqrt(x)= 0.04471
+x= 1280  max|eta|= 0.0006252  max|eta|*sqrt(x)= 0.02237

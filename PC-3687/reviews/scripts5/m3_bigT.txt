@@ -1,0 +1,9 @@
+T=20..22 Im t=0 (24 values): 423 zeros, mismatches []
+   largest |f'|min(1,gap)=1147.326 at t=21.0000, s=-8.971+0.000i (|f'|=1181.710, gap=0.9709)
+   largest |f'|min(1,gap)=14.178 at t=20.9167, s=-4.907-1.690i (|f'|=14.178, gap=1.7286)
+T=100..102 Im t=0 (24 values): 415 zeros, mismatches []
+   largest |f'|min(1,gap)=19.799 at t=100.9167, s=-6.386-2.614i (|f'|=19.799, gap=2.6337)
+   largest |f'|min(1,gap)=12.562 at t=101.0000, s=-7.359-1.001i (|f'|=12.562, gap=1.1881)
+T=1000..1002 Im t=0 (24 values): 462 zeros, mismatches []
+   largest |f'|min(1,gap)=12.498 at t=1000.8333, s=-5.837-2.716i (|f'|=58.017, gap=0.2154)
+   largest |f'|min(1,gap)=9.791 at t=1001.0000, s=-8.530-5.777i (|f'|=9.791, gap=2.6342)

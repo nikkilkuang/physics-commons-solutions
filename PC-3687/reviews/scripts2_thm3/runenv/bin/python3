@@ -1,0 +1,9 @@
+#!/bin/bash
+# referee's wrapper: one script at a time (flock), pools capped at 4 workers
+export PYTHONPATH=reviews/scripts2_thm3/runenv/site OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+S=$SECONDS
+exec 9>reviews/scripts2_thm3/runenv/lock; flock 9
+T=$SECONDS
+/usr/local/bin/python3 "$@"; r=$?
+echo "$* : waited $((T-S)) s, ran $((SECONDS-T)) s, exit $r" >> reviews/scripts2_thm3/runenv/times.txt
+exit $r

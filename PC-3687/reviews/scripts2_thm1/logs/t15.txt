@@ -1,0 +1,4 @@
+number of eigenvalues with Im s>0 for 1500 random t in U_+ (one third within 1e-6..1e-1 rad of the negative real axis): {1: 1500} []
+Newton correction with N_I at the upper zero, max over 4 points: 5.3e-13
+real t in (-1,-0.54): number of non-real pairs: {1: 1323, 0: 177}
+time 76.57903933525085

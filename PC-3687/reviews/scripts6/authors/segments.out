@@ -1,0 +1,8 @@
+M_I, t in [1,13] (492 values), zeros 1<=s<40: exactly one zero in every (j-1,j]: True; at integer t all zeros are integers up to 7.2e-12
+largest speed C=1.0018, smallest speed 0.9982 (1/C=0.9982); smallest gap 0.9994 >= 1/C
+  segment [1,2]: speeds 0.9982...1.0018, smallest gap 0.9994
+  segment [2,3]: speeds 0.9999...1.0001, smallest gap 1.0000
+  segment [4,5]: speeds 1.0000...1.0000, smallest gap 1.0000
+  segment [8,9]: speeds 1.0000...1.0000, smallest gap 1.0000
+  segment [12,13]: speeds 1.0000...1.0000, smallest gap 1.0000
+complex t at distance r=1/(4C^2)=0.2491 from the segments: largest displacement of a zero 2<=s<25 (from its position at the nearest real t): 0.2499 < 0.4997 = half of the smallest gap: True

@@ -1,0 +1,12 @@
+== Step 1: real zero f_0(t), monotone M_II(.,t) on s<-1/2, value at s=-1/2
+  monotonicity violations: 0  M(-1/2,t)-f(t)/100 = 0.0
+== real f_0
+   tau=1e-24 f_0=-722.861497  -(log(1/tau)+c0)^2/4=-727.9570  2zeta-log(1/tau)-c0=-0.1892
+   tau=1e-40 f_0=-2055.825950  -(log(1/tau)+c0)^2/4=-2061.2833  2zeta-log(1/tau)-c0=-0.1203
+   tau=1e-80 f_0=-8357.903093  -(log(1/tau)+c0)^2/4=-8363.6622  2zeta-log(1/tau)-c0=-0.0630
+== (5.2): sup over |zeta|=R, Re zeta>=1, |tau|=1/8 or small, of |K0/(-zeta^2 beta(t)/4)-1| R^{3/4}
+== continuation of f_0 around t=-1/2
+   |tau|=1e-24 sign +1: zeta after j turns: 26.886+0.000i 26.887-3.151i 26.890-6.301i 26.894-9.450i 26.899-12.598i  min|s_j-s_0|=169.716 max step 0.079
+   |tau|=1e-24 sign -1: zeta after j turns: 26.886+0.000i 26.887+3.151i 26.890+6.301i 26.894+9.450i 26.899+12.598i  min|s_j-s_0|=169.716 max step 0.079
+   |tau|=1e-80 sign +1: zeta after j turns: 91.422+0.000i 91.422-3.143i 91.422-6.285i 91.422-9.428i  min|s_j-s_0|=574.690 max step 0.079
+   |tau|=1e-80 sign -1: zeta after j turns: 91.422+0.000i 91.422+3.143i 91.422+6.285i 91.422+9.428i  min|s_j-s_0|=574.690 max step 0.079

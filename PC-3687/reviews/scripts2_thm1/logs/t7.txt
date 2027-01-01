@@ -1,0 +1,7 @@
+r=0.3000: f_0=-4.39718 ; after 1,2,... turns: [ 2.342 -4.397] ; returns after 2 turns ; time 2
+r=0.1200: f_0=-9.56800 ; after 1,2,... turns: [ 4.399 -9.568] ; returns after 2 turns ; time 7
+r=0.1005: f_0=-11.21440 ; after 1,2,... turns: [  7.4   -11.214] ; returns after 2 turns ; time 12
+r=0.0925: f_0=-12.08810 ; after 1,2,... turns: [  8.408 -12.088] ; returns after 2 turns ; time 17
+r=0.0885: f_0=-12.58354 ; after 1,2,... turns: [-12.584] ; returns after 1 turns ; time 21
+r=0.0855: f_0=-12.98524 ; after 1,2,... turns: [  9.415 -12.985] ; returns after 2 turns ; time 26
+r=0.0825: f_0=-13.41588 ; after 1,2,... turns: [-13.416] ; returns after 1 turns ; time 30

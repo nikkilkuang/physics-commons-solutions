@@ -1,0 +1,6 @@
+n=    8 t*=1.5029038+0.3515582i  max |f'| r^(1/2) over the strip near 3/2: 0.8194 at t=1.3500+0.0000i ; loop around t* exchanges the two zeros: True
+n=   32 t*=1.5099227+0.1506848i  max |f'| r^(1/2) over the strip near 3/2: 0.9541 at t=1.6500+0.3014i ; loop around t* exchanges the two zeros: True
+n=  128 t*=1.5030871+0.0710891i  max |f'| r^(1/2) over the strip near 3/2: 0.8063 at t=1.3590+0.1422i ; loop around t* exchanges the two zeros: True
+n=  512 t*=1.5008090+0.0349837i  max |f'| r^(1/2) over the strip near 3/2: 0.5866 at t=1.5450+0.1000i ; loop around t* exchanges the two zeros: True
+n= 2048 t*=1.5002046+0.0174208i  max |f'| r^(1/2) over the strip near 3/2: 0.4079 at t=1.4805+0.0500i ; loop around t* exchanges the two zeros: True
+n= 8192 t*=1.5000513+0.0087015i  max |f'| r^(1/2) over the strip near 3/2: 0.2830 at t=1.4850+0.0200i ; loop around t* exchanges the two zeros: True

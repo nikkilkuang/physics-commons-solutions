@@ -1,0 +1,6 @@
+max rel. deviation from the integral definitions: N_I 7.9e-17, beta 0.0e+00, f 0.0e+00, N_II 0.0e+00
+N(s,n) against (-1)^n (n-1)! R_n(s)/Gamma(1-s), n=1..4: max rel. dev. 6.7e-27
+R1_I = 3*(6*x**2 + 7*x - 4)/16 ; R2_I = 3*(30*x**3 + 77*x**2 + 33*x - 4)/64 ; resultant 185895/131072
+R1_II = 3*x**2/2 + 3*x/8 - 79/400 ; R2_II = 5*x**3/2 + 15*x**2/4 + 15*x/8 + 23/80 ; resultant -461057/5120000  R1_II==3/2(x+1/2)(x-1/4)-1/100: True  R2_II==5/2(x+1/2)^3-1/40: True
+zeros of R1_II [0.25878596, -0.50878596]  real zeros of R2_II [-0.28455653]
+exit code 0, wall time 3 s

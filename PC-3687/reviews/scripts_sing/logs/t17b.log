@@ -1,0 +1,9 @@
+t=-0.499: M_II(-1/2,t)=0.0222 (delta f(t)=0.0222), sign changes: [(-7.0523, -5.9603)], strictly monotone: True, grid down to s=-49.2
+t=-0.45: M_II(-1/2,t)=0.0228 (delta f(t)=0.0228), sign changes: [(-1.1124, -1.0103)], strictly monotone: True, grid down to s=-49.2
+t=-0.3: M_II(-1/2,t)=0.0250 (delta f(t)=0.0250), sign changes: [(-0.6709, -0.6424)], strictly monotone: True, grid down to s=-49.2
+t=-0.1: M_II(-1/2,t)=0.0286 (delta f(t)=0.0286), sign changes: [(-0.5824, -0.5687)], strictly monotone: True, grid down to s=-49.2
+t=0.0: M_II(-1/2,t)=0.0307 (delta f(t)=0.0307), sign changes: [(-0.5687, -0.5572)], strictly monotone: True, grid down to s=-49.2
+t=0.2: M_II(-1/2,t)=0.0360 (delta f(t)=0.0360), sign changes: [(-0.5477, -0.5397)], strictly monotone: True, grid down to s=-49.2
+t=0.5: M_II(-1/2,t)=0.0487 (delta f(t)=0.0487), sign changes: [(-0.5397, -0.5331)], strictly monotone: True, grid down to s=-49.2
+t=0.8: M_II(-1/2,t)=0.0861 (delta f(t)=0.0861), sign changes: [(-0.5276, -0.523)], strictly monotone: True, grid down to s=-49.2
+t=0.97: M_II(-1/2,t)=0.3751 (delta f(t)=0.3751), sign changes: [(-0.5192, -0.516)], strictly monotone: True, grid down to s=-49.2

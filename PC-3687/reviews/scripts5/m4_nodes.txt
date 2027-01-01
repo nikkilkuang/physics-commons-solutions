@@ -1,0 +1,11 @@
+time per evaluation of N at moderate arguments: 425 us
+n=    8  s*-n=0.198693-0.682623i  t*=1.2906704+0.6811199i  |t*-3/2|sqrt(n)=2.0154 ; max |f'|r^(1/2)=0.9774 at t=1.6500+0.0000i ; loop exchanges the two zeros: True
+n=   16  s*-n=0.107881-0.519424i  t*=1.3877862+0.5178110i  |t*-3/2|sqrt(n)=2.1193 ; max |f'|r^(1/2)=0.9195 at t=1.6500+0.0000i ; loop exchanges the two zeros: True
+n=   32  s*-n=0.053576-0.379448i  t*=1.4447312+0.3788236i  |t*-3/2|sqrt(n)=2.1656 ; max |f'|r^(1/2)=0.8787 at t=1.6500+0.0000i ; loop exchanges the two zeros: True
+n=   64  s*-n=0.025933-0.271171i  t*=1.4734980+0.2710020i  |t*-3/2|sqrt(n)=2.1784 ; max |f'|r^(1/2)=0.9495 at t=1.6500+0.2981i ; loop exchanges the two zeros: True
+n=  128  s*-n=0.012639-0.192301i  t*=1.4871920+0.1922635i  |t*-3/2|sqrt(n)=2.1800 ; max |f'|r^(1/2)=0.8958 at t=1.6500+0.2115i ; loop exchanges the two zeros: True
+n=  256  s*-n=0.006225-0.136078i  t*=1.4937280+0.1360705i  |t*-3/2|sqrt(n)=2.1794 ; max |f'|r^(1/2)=1.1715 at t=1.6500+0.2721i ; loop exchanges the two zeros: True
+
+real	0m12.679s
+user	0m30.549s
+sys	0m0.112s

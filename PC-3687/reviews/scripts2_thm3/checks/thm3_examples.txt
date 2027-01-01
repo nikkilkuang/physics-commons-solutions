@@ -1,0 +1,11 @@
+(a) product/sinh form-1 = 5.26e-5 (tail ~ x/J=5.26e-5) ; factor identity (t-a)(s-f_j)/j^2=1+x/j^2: True ; B(a,t)= 1.0
+(b) residues at s=n / [c (t)_n/(n-1)!] -1 : ['2.6e-21', '2.6e-21', '3.9e-19']
+    paired partial products K=50,200,800 against sin(pi s)-u, ratio/(ratio at K=800):
+     K=50: ratio on 8 points of |t-t1|=0.07: spread 0.00177, value (-4.9394247 - 0.012009486j) (single-valued, constant -pi^2/2=-4.9348022)
+     K=200: ratio on 8 points of |t-t1|=0.07: spread 0.000445, value (-4.9359688 - 0.0030228254j) (single-valued, constant -pi^2/2=-4.9348022)
+     K=800: ratio on 8 points of |t-t1|=0.07: spread 0.000112, value (-4.9350946 - 0.00075699003j) (single-valued, constant -pi^2/2=-4.9348022)
+    theta after one turn / theta before = (-1.0 + 0.0j)  -> every pair 1/2+2m +- theta is exchanged at t1=-1/6 (infinitely many germs singular at one point of O)
+
+real	0m1.507s
+user	0m1.437s
+sys	0m0.070s

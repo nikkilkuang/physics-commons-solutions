@@ -1,0 +1,2 @@
+  count mismatch t=(17.678799374005187+0j) N=11.00 found 10 (max step 3.13)
+seed 3: 161 t-values, 1634 zeros with Re s>0.26, max|f'|=1.360 at t=(21.6795+0.0875j) s=(0.2719-0.1261j), max dist(w,Z)=0.255, mismatches 1

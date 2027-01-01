@@ -1,0 +1,41 @@
+my series vs Arb library 2F1 (N_I), max rel diff 1.0753811820981673e-54
+(2.1) 5.55e-32  (2.2) 1.25e-31
+   definition of A in Sec.0: 1.99e-31
+(2.1) 1.98e-31  (2.2) 1.67e-32
+   definition of A in Sec.0: 1.98e-31
+(2.1) 1.97e-31  (2.2) 5.24e-32
+   definition of A in Sec.0: 0.0
+(R1),(R2),(R3) max rel residual: [3.901240695559434e-57, 4.9169866194698324e-57, 2.0646466694914616e-57]
+crossing N_I(s,t)=N_I(t,s): 8.481998036955622e-56
+(2.3): |t|*|Ahat/(-3t/4)^s -1| for Re t=-20,-80,-320,-1280, various s
+   s= (-1.5+0.3j) 2.763 3.084 3.177 3.202
+   s= (0.5+1j) 1.051 1.045 1.042 1.042
+   s= (3.3-2j) 9.914 9.835 9.81 9.803
+   s= (6+0j) 15.97 22.4 24.33 24.83
+   s= (9.7+1j) 20.13 50.24 65.16 69.61
+(2.4) |s|*err_A, |s|^2*err_B ; (2.5) |s|^2*|N_B/N_A+1/s| ; (2.10) |s|*err   (max over a grid of t in [-1,2]+i[-1,1], Im s in [-2,2])
+   Re s=  20 : 9971  3.739e+04   3.615   1.583e+04
+   Re s=  40 : 9341  3.436e+04   3.26   1.535e+04
+   Re s=  80 : 9021  3.285e+04   3.113   1.511e+04
+   Re s= 160 : 8863  3.211e+04   3.045   1.499e+04
+   Re s= 320 : 8785  3.175e+04   3.013   1.494e+04
+R1: 3*(6*t**2 + 7*t - 4)/16   R2: 3*(30*t**3 + 77*t**2 + 33*t - 4)/64
+resultant(R1,R2) = 185895/131072  claimed 185895/131072 = 185895/131072
+degrees [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] all coefficients in (t-1/2) positive: True
+n a_n - t b_n has non-negative coefficients: True
+   Res_{s=1} at t=(0.5+0j): numeric 0.1875-2.19e-60i exact 0.1875+0i  rel 1.2e-59
+   Res_{s=1} at t=(2.3+0.4j): numeric 8.04+2.6i exact 8.04+2.59i  rel 5.3e-17
+   Res_{s=1} at t=(-1.7+1j): numeric -0.855-2.51i exact -0.855-2.51i  rel 8.4e-17
+   Res_{s=2} at t=(0.5+0j): numeric 1.6640625-2.87e-61i exact 1.6640625+0i  rel 1.7e-61
+   Res_{s=2} at t=(2.3+0.4j): numeric 37.44375+16.1i exact 37.44375+16.1i  rel 8.7e-17
+   Res_{s=2} at t=(-1.7+1j): numeric 4.2675+0.0609i exact 4.2675+0.0609i  rel 0.0e+00
+   Res_{s=3} at t=(0.5+0j): numeric 3.174316406+1.68e-60i exact 3.174316406+0i  rel 5.3e-61
+   Res_{s=3} at t=(2.3+0.4j): numeric 100.7037937+53i exact 100.7037937+53i  rel 0.0e+00
+   Res_{s=3} at t=(-1.7+1j): numeric 2.684048438+4.63i exact 2.684048438+4.63i  rel 0.0e+00
+   Res_{s=6} at t=(0.5+0j): numeric 8.436173201+2.86e-60i exact 8.436173201+0i  rel 3.4e-61
+   Res_{s=6} at t=(2.3+0.4j): numeric 612.4626875+469i exact 612.4626875+469i  rel 0.0e+00
+   Res_{s=6} at t=(-1.7+1j): numeric -4.223590332+2.13i exact -4.223590332+2.13i  rel 0.0e+00
+   Res_{s=9} at t=(0.5+0j): numeric 14.85523325+1.93e-59i exact 14.85523325+0i  rel 1.3e-60
+   Res_{s=9} at t=(2.3+0.4j): numeric 1826.352246+1.78e+03i exact 1826.352246+1.78e+03i  rel 0.0e+00
+   Res_{s=9} at t=(-1.7+1j): numeric -3.242824821-1.29i exact -3.242824821-1.29i  rel 2.5e-16
+time 13.810060977935791

@@ -1,0 +1,21 @@
+q=0.5 i=0: residue/formula constant in sigma up to 2.6e-39 ; constant=(3.4627466 + 1.1819321e-39j)
+q=0.5 i=1: residue/formula constant in sigma up to 9.4e-39 ; constant=(-3.4627466 - 2.3063521e-39j)
+q=0.5 i=2: residue/formula constant in sigma up to 3.5e-38 ; constant=(4.6169955 + 6.1654446e-39j)
+q=0.5 i=3: residue/formula constant in sigma up to 1.4e-37 ; constant=(-10.553133 - 3.4279285e-38j)
+q=0.5 i=4: residue/formula constant in sigma up to 5.5e-37 ; constant=(45.026699 + 4.0828651e-37j)
+q=0.7 i=0: residue/formula constant in sigma up to 1.2e-38 ; constant=(23.631781 + 3.966754e-38j)
+q=0.7 i=1: residue/formula constant in sigma up to 1.9e-38 ; constant=(-55.140821 - 1.1651899e-37j)
+q=0.7 i=2: residue/formula constant in sigma up to 3.7e-38 ; constant=(108.11926 + 3.0720523e-37j)
+q=0.7 i=3: residue/formula constant in sigma up to 7.3e-38 ; constant=(-235.09297 - 9.399718e-37j)
+q=0.7 i=4: residue/formula constant in sigma up to 1.5e-37 ; constant=(631.37462 + 3.676077e-36j)
+i=0: winding number of the residue around sigma=0: 0.0
+i=1: winding number of the residue around sigma=0: -1.0
+i=2: winding number of the residue around sigma=0: -2.0
+i=3: winding number of the residue around sigma=0: -3.0
+M1 closed form against the sum: 0.0
+M1 i=1 ['0.48340238', '0.46983213', '0.43791685', '0.39838322', '0.36844286']
+M1 i=2 ['0.65960739', '0.65427317', '0.64295965', '0.63047291', '0.62148267']
+M1 i=3 ['0.74613233', '0.74333893', '0.73771772', '0.73183632', '0.72769392']
+M2 i=1 ['0.69420059', '0.6940744', '0.68429796', '0.64129969', '0.52720532']
+M2 i=2 ['0.86551092', '0.86548646', '0.86349589', '0.85174211', '0.78998777']
+M2 i=3 ['0.93631876', '0.93631504', '0.93599447', '0.93347945', '0.90921473']

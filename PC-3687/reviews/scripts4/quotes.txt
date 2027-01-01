@@ -1,0 +1,22 @@
+53 FOUND  'isolated'
+59 FOUND  'defined as values of a function on a given sheet of a multi-valued function'
+59 FOUND  'singularity'
+59 FOUND  'isolated'
+63 FOUND  "An S-matrix is called intrinsically extremal (IE) in a domain $\\mathcal D$ if $|f_i'(t)|$ is bounded within $\\mathcal D$ for all $i$. If $\\mathcal D$ is the entire complex plane (excluding branch poin"
+63 NOT-IN "bounded derivative $|f_n'(t)|$ away from finite-order algebraic branch points"
+63 FOUND  'The exclusion of branch points from the IE condition allows S-matrices whose zeros have branch points of the type $f(t)=(t-t_0)^\\alpha$ where $\\alpha$ is a rational number to be IE, even though at $t_'
+63 FOUND  'also NR'
+192 FOUND  'singularity'
+192 FOUND  'isolated'
+192 FOUND  "doesn't have a singularity at this branch point"
+192 FOUND  'isolated'
+194 FOUND  '$f_n(t)$ only has singularities of the type $(t-t_i)^{-\\alpha_i}$'
+194 FOUND  '$A_n(t)(s-f_n(t))$ does not have any singularities'
+196 FOUND  'stuck'
+424 NOT-IN 'single-valued and holomorphic near $K$'
+461 FOUND  'the Assumption 1 has a bearing only on the proof of theorem 4'
+564 FOUND  'isolated'
+565 FOUND  'PIE'
+565 NOT-IN 'away from finite-order branch points'
+566 FOUND  'singularity'
+574 FOUND  'It would be good to prove these assumptions for partially IE S-matrices'

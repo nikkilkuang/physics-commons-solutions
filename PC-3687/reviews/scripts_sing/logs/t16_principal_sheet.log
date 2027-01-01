@@ -1,0 +1,4 @@
+f_12: max|f_n(t)-n| on the rectangle = 4.36; max|Im w|=1.26; jumps (Im t, Re t where first seen): [(1.0, -0.3), (1.96, 0.05)]; expected number of branch points ~ 2*3 L/(2pi)=2.4
+f_13: max|f_n(t)-n| on the rectangle = 4.72; max|Im w|=1.45; jumps (Im t, Re t where first seen): [(0.94, -0.3), (1.96, 0.05), (2.92, 0.6)]; expected number of branch points ~ 2*3 L/(2pi)=2.5
+f_30: max|f_n(t)-n| on the rectangle = 3.88; max|Im w|=1.75; jumps (Im t, Re t where first seen): [(0.76, -0.3), (1.48, -0.1), (2.32, 0.2)]; expected number of branch points ~ 2*3 L/(2pi)=3.3
+time 12.084838390350342

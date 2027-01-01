@@ -1,0 +1,5 @@
+T~10^9.0: 2152 zeros, max|f'|=1.256, max |f'| sqrt(min(1,d_bp))=0.2369 (1 zeros with |f'|>1.25), inconsistent counts 0, duplicates 0, time 13s
+      worst: T0=1780811092 tp=(-0.15236+0j) s=(0.14351-0j) v=1.256 tp*=(-0.11681-0j) s*=(0.07174+0j)
+   no bp found for 133078148968 (0.8725498833388461+0.10831040690201493j) (0.11683759587475495-0.10209734521528807j) 1.3249627924169054
+T~10^11.0: 2615 zeros, max|f'|=1.406, max |f'| sqrt(min(1,d_bp))=0.2130 (2 zeros with |f'|>1.25), inconsistent counts 7, duplicates 0, time 31s
+      worst: T0=101870391378 tp=(-0.13511+0j) s=(0.12684-0j) v=1.291 tp*=(-0.10789+0j) s*=(0.06988+0j)

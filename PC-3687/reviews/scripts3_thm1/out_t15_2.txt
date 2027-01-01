@@ -1,0 +1,1 @@
+tau=0.01*exp(-2.0i): zeros in 20<|s|<120: 101.000000 (bad steps 0); lattice zeros 100, max |s-(k-t)|=4.95e-11;  -1/tau=41.61-90.93j inside: yes

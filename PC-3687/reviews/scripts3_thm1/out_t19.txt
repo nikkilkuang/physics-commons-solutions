@@ -1,0 +1,21 @@
+(a) at the k=6 #1 point: N/N_s = 0.43537234400875596  N_s/N_ss = 0.6435850448254623 -> not a double zero; f_0(t) there = -34.574133232050116
+(b) k=6: s*=6.929868223749 t*=-0.6032033729986 iterations 4, scaled residuals 7.0e-91 8.4e-90, scaled N_ss=-0.3179 N_t=8.3096, ds^2/dt=52.2716
+(c) k=7 scaled residuals |N|,|N_s|: 5e-61 2e-60 ; 2e-61 8e-61
+(c) k=8 scaled residuals |N|,|N_s|: 4e-63 6e-62 ; 6e-63 1e-61
+(c) k=9 scaled residuals |N|,|N_s|: 1e-65 5e-64 ; 2e-64 2e-64
+(c) k=10 scaled residuals |N|,|N_s|: 2e-66 2e-65 ; 2e-67 9e-66
+(c) k=11 scaled residuals |N|,|N_s|: 1e-69 1e-67 ; 4e-69 5e-67
+(c) k=12 scaled residuals |N|,|N_s|: 1e-71 2e-69 ; 8e-72 1e-69
+(c) k=13 scaled residuals |N|,|N_s|: 2e-73 6e-71 ; 3e-73 1e-70
+(c) k=14 scaled residuals |N|,|N_s|: 4e-75 2e-72 ; 3e-75 2e-72
+(c) k=15 scaled residuals |N|,|N_s|: 1e-77 1e-74 ; 9e-78 1e-74
+(c) k=16 scaled residuals |N|,|N_s|: 1e-79 4e-76 ; 2e-79 5e-76
+(c) k=17 scaled residuals |N|,|N_s|: 2e-81 9e-78 ; 9e-81 3e-77
+(c) k=18 scaled residuals |N|,|N_s|: 8e-81 1e-79 ; 8e-84 7e-80
+(c) k=19 scaled residuals |N|,|N_s|: 1e-85 2e-81 ; 2e-85 3e-81
+(c) k=20 scaled residuals |N|,|N_s|: 1e-87 3e-83 ; 2e-87 8e-84
+(c) k=24 scaled residuals |N|,|N_s|: 1e-96 8e-91 ; 5e-96 2e-90
+(c) k=28 scaled residuals |N|,|N_s|: 3e-104 1e-97 ; 3e-104 2e-97
+(c) k=32 scaled residuals |N|,|N_s|: 9e-113 8e-105 ; 1e-112 9e-105
+(c) k=40 scaled residuals |N|,|N_s|: 1e-128 1e-118 ; 2e-129 8e-119
+exit 0

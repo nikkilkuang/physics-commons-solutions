@@ -1,0 +1,19 @@
+6 t*=-0.574061211733 s*=11.56181863 | t*=-0.603203372999 s*=6.92986822  dist*k*2^k=-11.19059  rho/lead=1.16441  between that_{k-1},that_k: (True, False, False)  s1<sigma<s2: False
+7 t*=-0.601686892163 s*=7.43509980 | t*=-0.597372266236 s*=7.75534531  dist*k*2^k=3.86590  rho/lead=1.19506  between that_{k-1},that_k: (True, True, False)  s1<sigma<s2: True
+8 t*=-0.593377509077 s*=8.51164691 | t*=-0.591132402923 s*=8.67245305  dist*k*2^k=4.59798  rho/lead=1.21035  between that_{k-1},that_k: (True, True, False)  s1<sigma<s2: True
+9 t*=-0.586026912435 s*=9.54307355 | t*=-0.584926739928 s*=9.62790996  dist*k*2^k=5.06959  rho/lead=1.22792  between that_{k-1},that_k: (True, True, False)  s1<sigma<s2: True
+10 t*=-0.579633064596 s*=10.55672690 | t*=-0.579105915163 s*=10.60203513  dist*k*2^k=5.39801  rho/lead=1.23749  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+12 t*=-0.569177287071 s*=12.56264439 | t*=-0.569058778958 s*=12.57559415  dist*k*2^k=5.82491  rho/lead=1.24321  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+14 t*=-0.561044049295 s*=14.55919979 | t*=-0.561017501195 s*=14.56286196  dist*k*2^k=6.08950  rho/lead=1.24003  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+16 t*=-0.554564964544 s*=16.55405050 | t*=-0.554558987329 s*=16.55507346  dist*k*2^k=6.26756  rho/lead=1.23312  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+20 t*=-0.544937926980 s*=20.54489908 | t*=-0.544937617688 s*=20.54497647  dist*k*2^k=6.48633  rho/lead=1.21602  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+25 t*=-0.536768618599 s*=25.53676714 | t*=-0.536768610692 s*=25.53677009  dist*k*2^k=6.63274  rho/lead=1.19519  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+30 t*=-0.531093041673 s*=30.53109299 | t*=-0.531093041465 s*=30.53109310  dist*k*2^k=6.71400  rho/lead=1.17721  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+40 t*=-0.523742387167 s*=40.52374239 | t*=-0.523742387167 s*=40.52374239  dist*k*2^k=6.79385  rho/lead=1.14935  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+50 t*=-0.519196095416 s*=50.51919610 | t*=-0.519196095416 s*=50.51919610  dist*k*2^k=6.82803  rho/lead=1.12927  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+60 t*=-0.516108846599 s*=60.51610885 | t*=-0.516108846599 s*=60.51610885  dist*k*2^k=6.84398  rho/lead=1.11421  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+80 t*=-0.512186541017 s*=80.51218654 | t*=-0.512186541017 s*=80.51218654  dist*k*2^k=6.85476  rho/lead=1.09315  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+100 t*=-0.509799507603 s*=100.50979951 | t*=-0.509799507603 s*=100.50979951  dist*k*2^k=6.85538  rho/lead=1.07908  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+110 t*=-0.508925249469 s*=110.50892525 | t*=-0.508925249469 s*=110.50892525  dist*k*2^k=6.85432  rho/lead=1.07364  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+120 t*=-0.508194158887 s*=120.50819416 | t*=-0.508194158887 s*=120.50819416  dist*k*2^k=6.85285  rho/lead=1.06896  between that_{k-1},that_k: (True, True, True)  s1<sigma<s2: True
+12/sqrt(pi)= 6.770275002573076

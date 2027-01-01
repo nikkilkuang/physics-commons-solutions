@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-3687",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-31T18:28:50Z",
+  "ended": "2026-12-31T19:24:56Z",
+  "events": 183,
+  "events_with_time": 183,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of one subagent of the run, the referee of reviews/review3_fact.md (agent id a3eb93df3534ba2d1), from its brief (written by the main agent) to its last event; the main session is ../../session.jsonl.gz.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (37 outputs, 470,943 characters), outputs that are mostly numbers (tables) to 400 characters (23 outputs, 42,314 characters), and string fields of tool inputs (commands, code) to 2000 characters (14 inputs, 50,068 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (574 replacements in 302 records of the session file), before the other steps.",
+    "Dropped before conversion: 140 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 0 status records of type system (stop-hook summaries, notices of the tool environment and similar) are not converted by pc_trace.py; the messages themselves are kept.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 50 reasoning blocks of the session file, 39 are stored without text and do not appear; the other 11 are included."
+  ],
+  "removed": {
+    "home directory": 3
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "89e638606ef7a0776077288f3ba2baa92c22262557294b7972d89466b05da3e3",
+      "records": 222
+    }
+  ]
+}

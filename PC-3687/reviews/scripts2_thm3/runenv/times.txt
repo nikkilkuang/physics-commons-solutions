@@ -1,0 +1,15 @@
+exact_checks.py : waited 0 s, ran 2 s, exit 0
+check_formulas.py : waited 2 s, ran 7 s, exit 0
+cross_check.py : waited 9 s, ran 2 s, exit 0
+mi_pencil.py : waited 0 s, ran 19 s, exit 0
+mi_branch.py : waited 0 s, ran 97 s, exit 0
+mii_real_bp.py : waited 0 s, ran 22 s, exit 0
+mii_log_branch.py : waited 22 s, ran 16 s, exit 0
+mii_large_t.py : waited 0 s, ran 44 s, exit 0
+mii_nr.py : waited 0 s, ran 41 s, exit 0
+pie_scan.py 0 1 12 45 14 ../data/scan_real.npy : waited 0 s, ran 7 s, exit 0
+pie_scan.py 0 13.1 40.3 5 5 ../data/scan_realL.npy : waited 0 s, ran 3 s, exit 0
+pie_scan.py 0.24 12.2 24.3 5 5 ../data/scan_cplxL.npy : waited 3 s, ran 5 s, exit 0
+pie_scan.py -0.24 0.6 9.0 24 12 ../data/scan_cplx.npy : waited 0 s, ran 5 s, exit 0
+pie_scan.py 0.12 0.55 9.1 24 12 ../data/scan_cplx2.npy : waited 0 s, ran 5 s, exit 0
+figure.py : waited 0 s, ran 30 s, exit 0

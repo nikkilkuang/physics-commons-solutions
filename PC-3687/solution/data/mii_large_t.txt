@@ -1,0 +1,9 @@
+coefficients a_1..a_8 of T_-: [2.1667j, (-1.1597+0j), 0.0465j, (-0.0114+0j), -0.0038j, (-0.0036+0j), -0.0036j, (0.0025+0j)]
+large-t formulas against the exact evaluation at Re t=400...1001: sin(pi t)f(t) rel.err 2.2e-13, N_II rel.err 8.6e-11
+M_II T=1e+03: branch points in the window 1; 991 zeros at 143 values of t (values where the two grids disagree: 0); max|f'| r^(1/2)=0.557; max|f'| for r>=0.05: 1.437
+M_II T=1e+04: branch points in the window 1; 1267 zeros at 147 values of t (values where the two grids disagree: 0); max|f'| r^(1/2)=0.485; max|f'| for r>=0.05: 1.339
+M_II T=1e+05: branch points in the window 1; 1581 zeros at 153 values of t (values where the two grids disagree: 0); max|f'| r^(1/2)=0.456; max|f'| for r>=0.05: 1.297
+M_II T=1e+06: branch points in the window 3; 2169 zeros at 179 values of t (values where the two grids disagree: 0); max|f'| r^(1/2)=0.450; max|f'| for r>=0.05: 1.225
+M_II T=1e+07: branch points in the window 3; 2572 zeros at 188 values of t (values where the two grids disagree: 0); max|f'| r^(1/2)=0.441; max|f'| for r>=0.05: 1.181
+M_II T=1e+08: branch points in the window 3; 2967 zeros at 192 values of t (values where the two grids disagree: 0); max|f'| r^(1/2)=0.441; max|f'| for r>=0.05: 1.151
+total number of zeros 11547

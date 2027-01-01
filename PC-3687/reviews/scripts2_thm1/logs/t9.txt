@@ -1,0 +1,5 @@
+certified sign pattern (-inf,+,-,+inf) in I_k for some t_a: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]  not found on this coarse grid: [4, 5]
+time 5.051540374755859
+Krawczyk: s0=9.62790996411958396 t0=-0.584926739927740354 ; |K| < eps=1e-12: True  (radii 2.5e-20 1.5e-22)
+   N_ss != 0 on the box: True, N_t != 0 on the box: True  (series truncated at 260 terms: tail < 4^-200, not included in the balls)
+time 5.807741165161133

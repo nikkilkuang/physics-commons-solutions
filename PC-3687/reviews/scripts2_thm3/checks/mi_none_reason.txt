@@ -1,0 +1,16 @@
+1 -1 no sign change of T' at the start or in the whole range
+1 1 no sign change of T' at the start or in the whole range
+2 -1 no sign change of T' at the start or in the whole range
+2 1 no sign change of T' at the start or in the whole range
+3 -1 no sign change of T' at the start or in the whole range
+3 1 no sign change of T' at the start or in the whole range
+4 -1 no sign change of T' at the start or in the whole range
+4 1 no sign change of T' at the start or in the whole range
+5 -1 no sign change of T' at the start or in the whole range
+5 1 no sign change of T' at the start or in the whole range
+6 -1 no sign change of T' at the start or in the whole range
+6 1 critical point -0.603203373
+
+real	0m2.457s
+user	0m2.397s
+sys	0m0.060s

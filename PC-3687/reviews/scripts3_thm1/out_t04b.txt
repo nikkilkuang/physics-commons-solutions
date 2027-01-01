@@ -1,0 +1,17 @@
+k=13:
+   #1 t*=-0.564868678411: |f_+(t*+i eta)-s*|=1.09e-03, sqrt law rel.err 1e-01, min(Im s/Im t) on the way 239.67, 1 turn: moves 1.97e-03 (2|s-s*|=1.97e-03), 2 turns: 1e-69
+   #2 t*=-0.564812608061: |f_+(t*+i eta)-s*|=1.09e-03, sqrt law rel.err 1e-01, min(Im s/Im t) on the way 240.08, 1 turn: moves 1.97e-03 (2|s-s*|=1.97e-03), 2 turns: 1e-69
+   f_+(hat t_13) = 13.83057054+2.0e-15i,  S=14.063781, f_+-S=-0.23321  [7.2s]
+k=14:
+   #1 t*=-0.561044049295: |f_+(t*+i eta)-s*|=5.76e-04, sqrt law rel.err 1e-01, min(Im s/Im t) on the way 270.44, 1 turn: moves 1.04e-03 (2|s-s*|=1.04e-03), 2 turns: 2e-71
+   #2 t*=-0.561017501195: |f_+(t*+i eta)-s*|=5.76e-04, sqrt law rel.err 1e-01, min(Im s/Im t) on the way 270.67, 1 turn: moves 1.04e-03 (2|s-s*|=1.04e-03), 2 turns: 2e-71
+   f_+(hat t_14) = 14.85110677+2.1e-15i,  S=15.060000, f_+-S=-0.20889  [7.6s]
+k=16:
+   #1 t*=-0.554564964544: |f_+(t*+i eta)-s*|=1.61e-04, sqrt law rel.err 1e-01, min(Im s/Im t) on the way 338.05, 1 turn: moves 2.91e-04 (2|s-s*|=2.91e-04), 2 turns: 6e-75
+   #2 t*=-0.554558987329: |f_+(t*+i eta)-s*|=1.61e-04, sqrt law rel.err 1e-01, min(Im s/Im t) on the way 338.12, 1 turn: moves 2.91e-04 (2|s-s*|=2.91e-04), 2 turns: 6e-75
+   f_+(hat t_16) = 16.88067562+2.3e-15i,  S=17.053628, f_+-S=-0.17295  [8.2s]
+k=18:
+   #1 t*=-0.549296968535: |f_+(t*+i eta)-s*|=4.44e-05, sqrt law rel.err 1e-01, min(Im s/Im t) on the way 413.76, 1 turn: moves 8.03e-05 (2|s-s*|=8.03e-05), 2 turns: 2e-78
+   #2 t*=-0.549295613534: |f_+(t*+i eta)-s*|=4.44e-05, sqrt law rel.err 1e-01, min(Im s/Im t) on the way 413.78, 1 turn: moves 8.03e-05 (2|s-s*|=8.03e-05), 2 turns: 2e-78
+   f_+(hat t_18) = 18.90087553+2.6e-15i,  S=19.048469, f_+-S=-0.14759  [8.8s]
+exit 0

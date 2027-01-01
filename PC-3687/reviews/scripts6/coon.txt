@@ -1,0 +1,14 @@
+(1) residue at tau=q^i versus formula, i=0..5: max rel. error 1.4e-25
+(2) winding numbers of the residue around sigma=0, i=0..5: ['0.0', '-1.0', '-2.0', '-3.0', '-4.0', '-5.0']
+(3) P(q^n/tau,tau)= 1.96e-30  d(sigma)/d(tau)= (-0.2002492 + 0.1245995j)  -q^n/tau^2= (-0.2002492 + 0.1245995j)
+(4) exp(log s log t/log q) at tau=q^i divided by sigma^i: ['(1.0 + 0.0j)', '(1.0 - 4.5746e-32j)', '(1.0 - 1.4358e-31j)', '(1.0 - 6.0374e-31j)']  ; after one turn of sigma around 0 at tau=0.3+0.2i the factor changes by (-203.2 + 36.507j)
+(5) size of l_i at x=0.05:  ['1.7e+2', '13.0', '0.00012', '6.6e-13', '9.2e-24', '2.6e-37'] (superexponential decay in i: the series converge on (C minus 0)^2)
+    F(sigma,q^i)/sigma^i-1, i=0..6, sigma=(0.4 + 0.9j): ['0.0', '9.1e-32', '9.9e-32', '0.0', '2.0e-31', '5.3e-32', '6.4e-32']
+    F(sigma,q^i)/sigma^i-1, i=0..6, sigma=(-1.3 + 0.2j): ['0.0', '2.0e-31', '2.0e-31', '0.0', '0.0', '1.2e-31', '6.0e-32']
+    F(sigma,q^i)/sigma^i-1, i=0..6, sigma=(0.11 - 0.07j): ['0.0', '4.3e-30', '3.4e-29', '5.7e-28', '5.9e-27', '6.2e-26', '3.3e-25']
+    symmetric: 0.0  real on real points: -0.59364435
+    i=1: residue of F*P at tau=q^i is a polynomial of degree i in sigma (test at 2 other points): 4.8e-18; equals sigma^i*res_i: 9.5e-18; values at sigma=.9,.3,0.01,-1,-5: ['1.905', '2.943', '3.445', '5.194', '12.12']
+    i=2: residue of F*P at tau=q^i is a polynomial of degree i in sigma (test at 2 other points): 2.5e-14; equals sigma^i*res_i: 8.8e-18; values at sigma=.9,.3,0.01,-1,-5: ['0.984', '1.815', '2.291', '4.328', '18.18']
+    i=3: residue of F*P at tau=q^i is a polynomial of degree i in sigma (test at 2 other points): 1.3e-11; equals sigma^i*res_i: 8.5e-18; values at sigma=.9,.3,0.01,-1,-5: ['0.499', '0.9983', '1.307', '2.783', '16.88']
+    i=4: residue of F*P at tau=q^i is a polynomial of degree i in sigma (test at 2 other points): 5.4e-9; equals sigma^i*res_i: 5.4e-18; values at sigma=.9,.3,0.01,-1,-5: ['0.2512', '0.5224', '1.638', '1.577', '11.82']
+    winding numbers of F(.,q^i) on |sigma|=0.5, i=0..4: ['0.0', '1.0', '2.0', '3.0', '4.0']  -> F has zeros

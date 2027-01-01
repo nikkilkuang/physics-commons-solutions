@@ -1,0 +1,191 @@
+t=8.1370+0.2551i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.08) mindist=0.244 max|f'|=1.261
+t=2.1776-0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.05) mindist=0.359 max|f'|=0.845
+t=8.0861-0.1862i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.09) mindist=0.225 max|f'|=1.242
+t=5.4841-0.2815i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.08) mindist=0.409 max|f'|=1.182
+t=0.6303-0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.027
+t=8.6073-0.2996i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.667 max|f'|=1.210
+t=0.6805-0.0618i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.026
+t=8.8802-0.0000i zeros=10 (cells 10, boundary 10.00, bdry phase step 0.40) mindist=0.689 max|f'|=1.146
+t=1.8071-0.1815i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.11) mindist=0.362 max|f'|=1.459 [s=-0.055+0.254i v=1.46 d_bp=0.268 v*sqrt(d)=0.756]
+t=3.4951+0.0000i zeros=4 (cells 4, boundary 4.00, bdry phase step 0.05) mindist=0.347 max|f'|=1.082
+t=4.6168-0.1461i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.05) mindist=0.644 max|f'|=1.104
+t=2.0754+0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.07) mindist=0.354 max|f'|=0.881
+t=6.6849+0.1656i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.06) mindist=0.684 max|f'|=1.142
+t=0.8271+0.1652i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.026
+t=0.9876+0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.035
+t=4.3425+0.1300i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.06) mindist=0.517 max|f'|=1.150
+t=3.1525-0.0000i zeros=4 (cells 4, boundary 4.00, bdry phase step 0.12) mindist=0.496 max|f'|=1.081
+t=8.4939-0.0000i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.06) mindist=0.690 max|f'|=1.169
+t=5.8063-0.0000i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.14) mindist=0.248 max|f'|=1.871 [s=-0.101+0.124i v=1.87 d_bp=0.0396 v*sqrt(d)=0.372] [s=-0.101-0.124i v=1.87 d_bp=0.0396 v*sqrt(d)=0.372]
+t=3.8015+0.2201i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.14) mindist=0.261 max|f'|=1.586 [s=0.062-0.409i v=1.59 d_bp=0.215 v*sqrt(d)=0.735]
+t=7.9288+0.0464i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.12) mindist=0.402 max|f'|=1.252
+t=8.4401-0.0469i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.635 max|f'|=1.184
+t=6.7032+0.0809i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.06) mindist=0.683 max|f'|=1.134
+t=5.3206-0.0352i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.08) mindist=0.500 max|f'|=1.145
+t=8.0720-0.0000i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.09) mindist=0.455 max|f'|=1.201
+t=0.5193-0.2658i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.02) mindist=9.000 max|f'|=0.024
+t=5.8348-0.0000i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.13) mindist=0.330 max|f'|=1.598 [s=-0.127+0.165i v=1.60 d_bp=0.0681 v*sqrt(d)=0.417] [s=-0.127-0.165i v=1.60 d_bp=0.0681 v*sqrt(d)=0.417]
+t=6.2472+0.0000i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.07) mindist=0.527 max|f'|=1.165
+t=1.7649+0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.13) mindist=0.303 max|f'|=1.393 [s=0.015+0.000i v=1.39 d_bp=nan v*sqrt(d)=1.393]
+t=8.6294+0.1143i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.690 max|f'|=1.177
+t=0.9344-0.2856i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.02) mindist=9.000 max|f'|=0.025
+t=4.7907+0.0314i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.04) mindist=0.644 max|f'|=1.075
+t=2.8789+0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.03) mindist=0.444 max|f'|=1.074
+t=5.3624-0.2989i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.08) mindist=0.477 max|f'|=1.175
+t=0.9070-0.2332i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.02) mindist=9.000 max|f'|=0.026
+t=2.4187-0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.04) mindist=0.386 max|f'|=1.037
+t=3.7255+0.0481i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.18) mindist=0.168 max|f'|=1.824 [s=0.102-0.089i v=1.82 d_bp=0.139 v*sqrt(d)=0.680]
+t=7.6006-0.1247i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.09) mindist=0.404 max|f'|=1.172
+t=6.9179-0.0000i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.31) mindist=0.682 max|f'|=1.119
+t=5.9881+0.0000i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.10) mindist=0.371 max|f'|=1.303 [s=-0.274+0.323i v=1.30 d_bp=0.178 v*sqrt(d)=0.550] [s=-0.274-0.323i v=1.30 d_bp=0.178 v*sqrt(d)=0.550]
+t=5.6503+0.1792i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.10) mindist=0.337 max|f'|=1.202
+t=2.8573-0.1034i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.03) mindist=0.440 max|f'|=1.082
+t=3.0229+0.0000i zeros=4 (cells 4, boundary 4.00, bdry phase step 0.20) mindist=0.471 max|f'|=1.078
+t=1.7887+0.2447i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.11) mindist=0.385 max|f'|=1.519 [s=-0.035-0.349i v=1.52 d_bp=0.263 v*sqrt(d)=0.780]
+t=8.6164+0.0000i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.06) mindist=0.690 max|f'|=1.159
+t=0.4611+0.0478i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.030
+t=4.8986+0.2331i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.05) mindist=0.643 max|f'|=1.081
+t=4.3477-0.1846i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.06) mindist=0.499 max|f'|=1.183
+t=8.5673+0.0161i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.06) mindist=0.690 max|f'|=1.166
+t=7.0752-0.0360i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.16) mindist=0.628 max|f'|=1.120
+t=0.9464-0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.033
+t=7.5996-0.0000i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.07) mindist=0.422 max|f'|=1.167
+t=8.4633-0.0000i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.06) mindist=0.684 max|f'|=1.172
+t=5.3868+0.0000i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.06) mindist=0.465 max|f'|=1.154
+t=6.2445+0.0000i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.07) mindist=0.525 max|f'|=1.165
+t=2.6631+0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.03) mindist=0.410 max|f'|=1.069
+t=7.6315+0.1535i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.10) mindist=0.391 max|f'|=1.180
+t=4.4574+0.1687i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.06) mindist=0.584 max|f'|=1.142
+t=2.2054+0.2205i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.05) mindist=0.206 max|f'|=1.254
+t=0.9511-0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.033
+t=7.3661+0.3007i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.09) mindist=0.451 max|f'|=1.152
+t=7.0996-0.0632i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.15) mindist=0.613 max|f'|=1.121
+t=6.3752-0.1026i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.06) mindist=0.565 max|f'|=1.169
+t=3.8307-0.1966i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.12) mindist=0.252 max|f'|=1.631 [s=0.003+0.394i v=1.63 d_bp=0.185 v*sqrt(d)=0.702]
+t=6.8703+0.1380i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.05) mindist=0.682 max|f'|=1.126
+t=3.6150+0.0000i zeros=4 (cells 4, boundary 4.00, bdry phase step 0.06) mindist=0.255 max|f'|=1.080
+t=5.5699-0.0000i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.07) mindist=0.384 max|f'|=1.177
+t=2.7157+0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.03) mindist=0.418 max|f'|=1.071
+t=5.6642+0.2307i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.10) mindist=0.325 max|f'|=1.213
+t=1.9976-0.1871i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.07) mindist=0.269 max|f'|=1.363 [s=-0.323+0.214i v=1.36 d_bp=0.128 v*sqrt(d)=0.487]
+t=0.7612-0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.027
+t=5.0409+0.1702i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.17) mindist=0.645 max|f'|=1.102
+t=2.6942+0.2180i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.04) mindist=0.411 max|f'|=1.096
+t=8.6552-0.1749i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.691 max|f'|=1.183
+t=8.4259+0.0285i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.637 max|f'|=1.181
+t=0.8332-0.3080i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.03) mindist=9.000 max|f'|=0.021
+t=3.7039+0.0000i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.20) mindist=0.174 max|f'|=1.770 [s=0.136+0.000i v=1.77 d_bp=0.0815 v*sqrt(d)=0.505]
+t=1.7195-0.1008i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.14) mindist=0.301 max|f'|=1.434 [s=0.077+0.143i v=1.43 d_bp=0.385 v*sqrt(d)=0.889]
+t=2.8627-0.2823i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.04) mindist=0.437 max|f'|=1.096
+t=2.7290+0.2362i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.04) mindist=0.415 max|f'|=1.097
+t=7.6514-0.0000i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.42) mindist=0.370 max|f'|=1.694 [s=0.248+0.000i v=1.69 d_bp=0.0937 v*sqrt(d)=0.519]
+t=7.7090-0.0000i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.23) mindist=0.234 max|f'|=2.357 [s=0.136+0.000i v=2.36 d_bp=0.0361 v*sqrt(d)=0.448]
+t=1.0454-0.1675i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.03) mindist=9.000 max|f'|=0.036
+t=6.0029+0.0593i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.10) mindist=0.295 max|f'|=1.305 [s=-0.236-0.393i v=1.30 d_bp=0.239 v*sqrt(d)=0.638]
+t=5.7110+0.0000i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.21) mindist=0.284 max|f'|=2.114 [s=0.128+0.000i v=2.11 d_bp=0.0557 v*sqrt(d)=0.499]
+t=7.6361+0.0000i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.62) mindist=0.398 max|f'|=1.612 [s=0.274+0.000i v=1.61 d_bp=0.109 v*sqrt(d)=0.532]
+t=4.0733-0.2128i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.08) mindist=0.334 max|f'|=1.374 [s=-0.306+0.593i v=1.37 d_bp=0.292 v*sqrt(d)=0.742]
+t=8.6621-0.1776i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.691 max|f'|=1.183
+t=1.6203-0.1887i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.28) mindist=0.331 max|f'|=1.483 [s=0.220+0.273i v=1.48 d_bp=0.441 v*sqrt(d)=0.984]
+t=0.6646-0.3057i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.02) mindist=9.000 max|f'|=0.021
+t=1.2728-0.0000i zeros=2 (cells 2, boundary 2.00, bdry phase step 0.06) mindist=0.483 max|f'|=1.009
+t=3.7672+0.0832i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.15) mindist=0.175 max|f'|=1.902 [s=0.037-0.167i v=1.90 d_bp=0.116 v*sqrt(d)=0.648]
+t=7.5423-0.1934i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.09) mindist=0.402 max|f'|=1.171
+t=1.7375-0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.14) mindist=0.288 max|f'|=1.406 [s=0.053+0.000i v=1.41 d_bp=nan v*sqrt(d)=1.406]
+t=6.8606-0.0000i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.05) mindist=0.682 max|f'|=1.120
+t=3.9095+0.0465i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.11) mindist=0.216 max|f'|=1.869 [s=-0.261-0.246i v=1.87 d_bp=0.0593 v*sqrt(d)=0.455]
+t=0.6910+0.2220i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.02) mindist=9.000 max|f'|=0.023
+t=8.3164-0.0000i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.578 max|f'|=1.185
+t=5.4034+0.1743i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.08) mindist=0.454 max|f'|=1.165
+t=2.7283+0.0166i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.03) mindist=0.420 max|f'|=1.073
+t=0.6924+0.0955i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.026
+t=5.6284+0.2962i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.09) mindist=0.338 max|f'|=1.219
+t=0.7718-0.2967i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.02) mindist=9.000 max|f'|=0.021
+t=6.2142+0.0000i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.07) mindist=0.503 max|f'|=1.168
+t=8.1310-0.0000i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.08) mindist=0.473 max|f'|=1.199
+t=4.2639+0.0000i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.06) mindist=0.519 max|f'|=1.065
+t=5.2163-0.0574i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.10) mindist=0.562 max|f'|=1.129
+t=2.8180-0.1956i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.04) mindist=0.431 max|f'|=1.090
+t=2.5831-0.2724i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.04) mindist=0.392 max|f'|=1.111
+t=0.9566+0.0492i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.033
+t=8.3741-0.0386i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.590 max|f'|=1.188
+t=0.8385-0.1145i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.028
+t=3.6948-0.0000i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.21) mindist=0.183 max|f'|=1.736 [s=0.152+0.000i v=1.74 d_bp=0.0905 v*sqrt(d)=0.522]
+t=0.6755-0.2884i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.02) mindist=9.000 max|f'|=0.021
+t=4.7576+0.1695i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.05) mindist=0.644 max|f'|=1.092
+t=3.6460-0.1698i zeros=4 (cells 4, boundary 4.00, bdry phase step 0.08) mindist=0.280 max|f'|=1.097
+t=0.6846-0.2842i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.02) mindist=9.000 max|f'|=0.021
+t=1.9951+0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.08) mindist=0.372 max|f'|=1.091
+t=4.8052-0.2966i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.05) mindist=0.643 max|f'|=1.089
+t=3.3434+0.1470i zeros=4 (cells 4, boundary 4.00, bdry phase step 0.07) mindist=0.470 max|f'|=1.091
+t=0.5898+0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.027
+t=3.1510-0.0857i zeros=4 (cells 4, boundary 4.00, bdry phase step 0.12) mindist=0.496 max|f'|=1.081
+t=7.6030-0.2570i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.10) mindist=0.369 max|f'|=1.188
+t=5.9445-0.2268i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.11) mindist=0.159 max|f'|=1.339 [s=-0.038+0.522i v=1.34 d_bp=0.399 v*sqrt(d)=0.846]
+t=0.7288-0.0961i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.026
+t=6.9078-0.2954i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.29) mindist=0.682 max|f'|=1.122
+t=8.8976+0.2532i zeros=10 (cells 10, boundary 10.00, bdry phase step 0.31) mindist=0.690 max|f'|=1.161
+t=7.2625+0.0000i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.10) mindist=0.524 max|f'|=1.126
+t=8.3476-0.0259i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.580 max|f'|=1.188
+t=4.2271+0.0364i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.06) mindist=0.475 max|f'|=1.108
+t=0.7737-0.2112i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.02) mindist=9.000 max|f'|=0.024
+t=0.5249+0.2077i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.02) mindist=9.000 max|f'|=0.025
+t=7.7844-0.0000i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.16) mindist=0.250 max|f'|=1.812 [s=-0.040-0.125i v=1.81 d_bp=0.0393 v*sqrt(d)=0.359] [s=-0.040+0.125i v=1.81 d_bp=0.0393 v*sqrt(d)=0.359]
+t=0.6178-0.0599i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.027
+t=0.7147+0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.027
+t=8.7832-0.2797i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.691 max|f'|=1.177
+t=3.4858-0.0566i zeros=4 (cells 4, boundary 4.00, bdry phase step 0.06) mindist=0.356 max|f'|=1.087
+t=1.4792+0.1746i zeros=2 (cells 2, boundary 2.00, bdry phase step 0.05) mindist=0.355 max|f'|=0.972
+t=7.1850-0.1728i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.11) mindist=0.562 max|f'|=1.122
+t=1.5295+0.0000i zeros=2 (cells 2, boundary 2.00, bdry phase step 0.04) mindist=0.135 max|f'|=1.631 [s=-0.304+0.000i v=1.63 d_bp=0.03 v*sqrt(d)=0.283]
+t=4.5635-0.0931i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.05) mindist=0.644 max|f'|=1.093
+t=0.7156+0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.027
+t=4.8627-0.0342i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.04) mindist=0.644 max|f'|=1.080
+t=2.9418-0.2215i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.04) mindist=0.454 max|f'|=1.089
+t=7.6625+0.1120i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.48) mindist=0.399 max|f'|=1.474 [s=0.261-0.180i v=1.47 d_bp=0.139 v*sqrt(d)=0.550]
+t=7.9310-0.2974i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.14) mindist=0.221 max|f'|=1.270
+t=8.1655+0.0000i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.08) mindist=0.488 max|f'|=1.197
+t=7.7241-0.2952i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.11) mindist=0.324 max|f'|=1.230
+t=7.6128-0.0000i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.07) mindist=0.421 max|f'|=1.170
+t=4.8037+0.0000i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.04) mindist=0.644 max|f'|=1.072
+t=0.4747-0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.030
+t=2.6752+0.0542i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.04) mindist=0.412 max|f'|=1.076
+t=0.5719-0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.027
+t=8.5786-0.2416i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.659 max|f'|=1.205
+t=1.4361-0.0540i zeros=2 (cells 2, boundary 2.00, bdry phase step 0.04) mindist=0.303 max|f'|=1.103
+t=1.9466-0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.08) mindist=0.364 max|f'|=1.191
+t=1.6096-0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.33) mindist=0.166 max|f'|=1.427 [s=0.235+0.000i v=1.43 d_bp=nan v*sqrt(d)=1.427]
+t=4.9651+0.0945i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.25) mindist=0.645 max|f'|=1.088
+t=5.8116+0.0000i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.14) mindist=0.265 max|f'|=1.797 [s=-0.105+0.132i v=1.80 d_bp=0.0449 v*sqrt(d)=0.381] [s=-0.105-0.132i v=1.80 d_bp=0.0449 v*sqrt(d)=0.381]
+t=0.9092-0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.031
+t=5.5509-0.2019i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.08) mindist=0.380 max|f'|=1.188
+t=8.4463-0.1061i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.07) mindist=0.606 max|f'|=1.195
+t=2.5293-0.0402i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.04) mindist=0.395 max|f'|=1.067
+t=4.8329-0.0917i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.05) mindist=0.644 max|f'|=1.082
+t=5.8508+0.0000i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.13) mindist=0.369 max|f'|=1.522 [s=-0.143+0.185i v=1.52 d_bp=0.0841 v*sqrt(d)=0.441] [s=-0.143-0.185i v=1.52 d_bp=0.0841 v*sqrt(d)=0.441]
+t=2.9845-0.2467i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.04) mindist=0.462 max|f'|=1.090
+t=4.5117+0.0000i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.05) mindist=0.643 max|f'|=1.057
+t=4.3058+0.0000i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.06) mindist=0.550 max|f'|=1.060
+t=6.4631+0.1347i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.06) mindist=0.620 max|f'|=1.164
+t=4.6062+0.2250i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.06) mindist=0.645 max|f'|=1.127
+t=1.3974-0.1429i zeros=2 (cells 2, boundary 2.00, bdry phase step 0.05) mindist=0.394 max|f'|=1.005
+t=2.5930-0.0037i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.03) mindist=0.402 max|f'|=1.066
+t=2.0155-0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.07) mindist=0.368 max|f'|=1.042
+t=8.7216+0.0523i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.06) mindist=0.690 max|f'|=1.159
+t=2.8854-0.2036i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.04) mindist=0.443 max|f'|=1.089
+t=0.7033+0.1461i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.025
+t=6.3606+0.2158i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.07) mindist=0.510 max|f'|=1.191
+t=8.3193+0.3005i zeros=9 (cells 9, boundary 9.00, bdry phase step 0.08) mindist=0.427 max|f'|=1.258
+t=7.5526-0.3125i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.09) mindist=0.371 max|f'|=1.194
+t=0.6847-0.1415i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.025
+t=6.8008+0.0000i zeros=7 (cells 7, boundary 7.00, bdry phase step 0.05) mindist=0.683 max|f'|=1.122
+t=4.9900-0.2998i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.20) mindist=0.642 max|f'|=1.091
+t=5.4720+0.0000i zeros=6 (cells 6, boundary 6.00, bdry phase step 0.06) mindist=0.423 max|f'|=1.166
+t=4.3463-0.0000i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.05) mindist=0.580 max|f'|=1.058
+t=1.1122-0.1782i zeros=2 (cells 2, boundary 2.00, bdry phase step 0.14) mindist=0.680 max|f'|=0.974
+t=3.4334+0.2022i zeros=4 (cells 4, boundary 4.00, bdry phase step 0.07) mindist=0.417 max|f'|=1.099
+t=7.5097+0.2675i zeros=8 (cells 8, boundary 8.00, bdry phase step 0.09) mindist=0.396 max|f'|=1.178
+t=2.8381-0.0000i zeros=3 (cells 3, boundary 3.00, bdry phase step 0.03) mindist=0.437 max|f'|=1.073
+t=0.4380+0.0000i zeros=1 (cells 1, boundary 1.00, bdry phase step 0.01) mindist=9.000 max|f'|=0.031
+t=3.9417+0.1130i zeros=5 (cells 5, boundary 5.00, bdry phase step 0.10) mindist=0.259 max|f'|=1.604 [s=-0.225-0.367i v=1.60 d_bp=0.129 v*sqrt(d)=0.575]
+SUMMARY seed 33 t-values 190 zeros 954 max|f'| 2.357 max |f'| sqrt(min(1,d_bp)) 0.984 flagged 0

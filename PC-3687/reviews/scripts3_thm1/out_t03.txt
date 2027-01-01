@@ -1,0 +1,78 @@
+k=3: tauhat=-0.1629411972 S=4.16294 shat-S=+0.30829 (S*(shat-S)=+1.283) sign changes=0 dF/ds<0:False dF/dt>0:True s'=-4.125 in I_k:True
+k=4: tauhat=-0.1427585151 S=5.14276 shat-S=+0.41266 (S*(shat-S)=+2.122) sign changes=0 dF/ds<0:False dF/dt>0:True s'=-3.645 in I_k:True
+k=5: tauhat=-0.1262803223 S=6.12628 shat-S=-1.89911 (S*(shat-S)=-11.634) sign changes=0 dF/ds<0:False dF/dt>0:True s'=-8.955 in I_k:False
+k=6: tauhat=-0.1128888343 S=7.11289 shat-S=-1.98396 (S*(shat-S)=-14.112) sign changes=0 dF/ds<0:False dF/dt>0:True s'=-26.915 in I_k:False
+k=7: tauhat=-0.1019044371 S=8.10190 shat-S=-0.76551 (S*(shat-S)=-6.202) sign changes=0 dF/ds<0:True dF/dt>0:True s'=285.399 in I_k:False
+k=8: tauhat=-0.0927804657 S=9.09278 shat-S=-5.12923 (S*(shat-S)=-46.639) sign changes=0 dF/ds<0:True dF/dt>0:True s'=-6.118 in I_k:False
+k=9: tauhat=-0.0851048600 S=10.08510 shat-S=-0.47475 (S*(shat-S)=-4.788) sign changes=0 dF/ds<0:True dF/dt>0:True s'=-84.007 in I_k:True
+k=10: tauhat=-0.0785706351 S=11.07857 shat-S=-0.36395 (S*(shat-S)=-4.032) sign changes=0 dF/ds<0:True dF/dt>0:True s'=180.847 in I_k:True
+k=11: tauhat=-0.0729479033 S=12.07295 shat-S=-0.30518 (S*(shat-S)=-3.684) sign changes=0 dF/ds<0:True dF/dt>0:True s'=200.098 in I_k:True
+k=12: tauhat=-0.0680625960 S=13.06806 shat-S=-0.26414 (S*(shat-S)=-3.452) sign changes=0 dF/ds<0:True dF/dt>0:True s'=225.977 in I_k:True
+k=13: tauhat=-0.0637811949 S=14.06378 shat-S=-0.23321 (S*(shat-S)=-3.280) sign changes=1 dF/ds<0:True dF/dt>0:True s'=254.812 in I_k:True
+k=14: tauhat=-0.0599999320 S=15.06000 shat-S=-0.20889 (S*(shat-S)=-3.146) sign changes=1 dF/ds<0:True dF/dt>0:True s'=286.020 in I_k:True
+k=15: tauhat=-0.0566371329 S=16.05664 shat-S=-0.18922 (S*(shat-S)=-3.038) sign changes=1 dF/ds<0:True dF/dt>0:True s'=319.429 in I_k:True
+k=16: tauhat=-0.0536277437 S=17.05363 shat-S=-0.17295 (S*(shat-S)=-2.949) sign changes=1 dF/ds<0:True dF/dt>0:True s'=354.962 in I_k:True
+k=17: tauhat=-0.0509193717 S=18.05092 shat-S=-0.15927 (S*(shat-S)=-2.875) sign changes=1 dF/ds<0:True dF/dt>0:True s'=392.584 in I_k:True
+k=18: tauhat=-0.0484693878 S=19.04847 shat-S=-0.14759 (S*(shat-S)=-2.811) sign changes=1 dF/ds<0:True dF/dt>0:True s'=432.269 in I_k:True
+k=19: tauhat=-0.0462427778 S=20.04624 shat-S=-0.13751 (S*(shat-S)=-2.757) sign changes=1 dF/ds<0:True dF/dt>0:True s'=474.002 in I_k:True
+k=20: tauhat=-0.0442105312 S=21.04421 shat-S=-0.12872 (S*(shat-S)=-2.709) sign changes=1 dF/ds<0:True dF/dt>0:True s'=517.774 in I_k:True
+k=25: tauhat=-0.0362369387 S=26.03624 shat-S=-0.09752 (S*(shat-S)=-2.539) sign changes=1 dF/ds<0:True dF/dt>0:True s'=766.990 in I_k:True
+k=30: tauhat=-0.0306930723 S=31.03069 shat-S=-0.07848 (S*(shat-S)=-2.435) sign changes=1 dF/ds<0:True dF/dt>0:True s'=1066.531 in I_k:True
+k=40: tauhat=-0.0234957031 S=41.02350 shat-S=-0.05641 (S*(shat-S)=-2.314) sign changes=1 dF/ds<0:True dF/dt>0:True s'=1816.014 in I_k:True
+k=50: tauhat=-0.0190298512 S=51.01903 shat-S=-0.04402 (S*(shat-S)=-2.246) sign changes=1 dF/ds<0:True dF/dt>0:True s'=2765.730 in I_k:True
+
+k=7 #1: t*=-0.60168689216305 s*=7.43509980395 im=0e+00 ds^2/dt=-27.2405 in(that_6,that_7):False |dt_table|=3.7e-11 |ds_table|=2.0e-07
+k=7 #2: t*=-0.59737226623645 s*=7.75534530974 im=0e+00 ds^2/dt=+22.7611 in(that_6,that_7):False |dt_table|=3.6e-11 |ds_table|=3.1e-07
+      gap=4.3146e-03  gap*2^k=0.5523  4 sqrt(r|tau|^3)=5.3647e-03  residue r*4^k=23.9648
+k=8 #1: t*=-0.59337750907742 s*=8.51164691244 im=0e+00 ds^2/dt=-11.8398 in(that_7,that_8):True |dt_table|=2.3e-11 |ds_table|=8.8e-08
+k=8 #2: t*=-0.59113240292326 s*=8.67245305017 im=0e+00 ds^2/dt=+11.8705 in(that_7,that_8):False |dt_table|=2.3e-11 |ds_table|=5.0e-08
+      gap=2.2451e-03  gap*2^k=0.5747  4 sqrt(r|tau|^3)=2.5037e-03  residue r*4^k=28.0119
+k=9 #1: t*=-0.58602691243484 s*=9.54307354844 im=0e+00 ds^2/dt=-6.6633 in(that_8,that_9):True
+k=9 #2: t*=-0.58492673992774 s*=9.62790996412 im=0e+00 ds^2/dt=+6.7637 in(that_8,that_9):False
+      gap=1.1002e-03  gap*2^k=0.5633  4 sqrt(r|tau|^3)=1.1674e-03  residue r*4^k=31.9044
+k=10 #1: t*=-0.57963306459589 s*=10.5567269006 im=0e+00 ds^2/dt=-3.9649 in(that_9,that_10):True |dt_table|=4.1e-12 |ds_table|=9.9e-08
+k=10 #2: t*=-0.57910591516251 s*=10.6020351284 im=0e+00 ds^2/dt=+4.0060 in(that_9,that_10):True |dt_table|=3.7e-11 |ds_table|=1.3e-07
+      gap=5.2715e-04  gap*2^k=0.5398  4 sqrt(r|tau|^3)=5.4492e-04  residue r*4^k=35.6705
+k=11 #1: t*=-0.57406121173335 s*=11.5618186299 im=0e+00 ds^2/dt=-2.3895 in(that_10,that_11):True
+k=11 #2: t*=-0.57381087188074 s*=11.5860615948 im=0e+00 ds^2/dt=+2.4034 in(that_10,that_11):True
+      gap=2.5034e-04  gap*2^k=0.5127  4 sqrt(r|tau|^3)=2.5491e-04  residue r*4^k=39.3340
+k=12 #1: t*=-0.56917728707068 s*=12.5626443910 im=0e+00 ds^2/dt=-1.4388 in(that_11,that_12):True |dt_table|=2.9e-11 |ds_table|=3.9e-07
+k=12 #2: t*=-0.56905877895782 s*=12.5755941505 im=0e+00 ds^2/dt=+1.4433 in(that_11,that_12):True |dt_table|=4.2e-11 |ds_table|=1.5e-07
+      gap=1.1851e-04  gap*2^k=0.4854  4 sqrt(r|tau|^3)=1.1955e-04  residue r*4^k=42.9139
+k=13 #1: t*=-0.56486867841088 s*=13.5613922761 im=0e+00 ds^2/dt=-0.8616 in(that_12,that_13):True
+k=13 #2: t*=-0.56481260806100 s*=13.5682897219 im=0e+00 ds^2/dt=+0.8630 in(that_12,that_13):True
+      gap=5.6070e-05  gap*2^k=0.4593  4 sqrt(r|tau|^3)=5.6223e-05  residue r*4^k=46.4244
+k=14 #1: t*=-0.56104404929457 s*=14.5591997895 im=0e+00 ds^2/dt=-0.5123 in(that_13,that_14):True |dt_table|=5.4e-12 |ds_table|=2.1e-07
+k=14 #2: t*=-0.56101750119481 s*=14.5628619599 im=0e+00 ds^2/dt=+0.5127 in(that_13,that_14):True |dt_table|=5.2e-12 |ds_table|=4.0e-08
+      gap=2.6548e-05  gap*2^k=0.4350  4 sqrt(r|tau|^3)=2.6511e-05  residue r*4^k=49.8767
+k=15 #1: t*=-0.55762952104618 s*=15.5566540726 im=0e+00 ds^2/dt=-0.3023 in(that_14,that_15):True
+k=15 #2: t*=-0.55761693428392 s*=15.5585924374 im=0e+00 ds^2/dt=+0.3025 in(that_14,that_15):True
+      gap=1.2587e-05  gap*2^k=0.4124  4 sqrt(r|tau|^3)=1.2533e-05  residue r*4^k=53.2795
+k=16 #1: t*=-0.55456496454418 s*=16.5540505048 im=0e+00 ds^2/dt=-0.1771 in(that_15,that_16):True |dt_table|=4.4e-11 |ds_table|=5.0e-07
+k=16 #2: t*=-0.55455898732893 s*=16.5550734620 im=0e+00 ds^2/dt=+0.1771 in(that_15,that_16):True |dt_table|=2.9e-11 |ds_table|=4.6e-07
+      gap=5.9772e-06  gap*2^k=0.3917  4 sqrt(r|tau|^3)=5.9398e-06  residue r*4^k=56.6399
+k=17 #1: t*=-0.55180104551611 s*=17.5515304293 im=0e+00 ds^2/dt=-0.1030 in(that_16,that_17):True
+k=17 #2: t*=-0.55179820211860 s*=17.5520688223 im=0e+00 ds^2/dt=+0.1030 in(that_16,that_17):True
+      gap=2.8434e-06  gap*2^k=0.3727  4 sqrt(r|tau|^3)=2.8215e-06  residue r*4^k=59.9635
+k=18 #1: t*=-0.54929696853456 s*=18.5491549639 im=0e+00 ds^2/dt=-0.0595 in(that_17,that_18):True
+k=18 #2: t*=-0.54929561353439 s*=18.5494376193 im=0e+00 ds^2/dt=+0.0595 in(that_17,that_18):True
+      gap=1.3550e-06  gap*2^k=0.3552  4 sqrt(r|tau|^3)=1.3432e-06  residue r*4^k=63.2550
+k=19 #1: t*=-0.54701875680567 s*=19.5469444063 im=0e+00 ds^2/dt=-0.0342 in(that_18,that_19):True
+k=19 #2: t*=-0.54701810997380 s*=19.5470924608 im=0e+00 ds^2/dt=+0.0342 in(that_18,that_19):True
+      gap=6.4683e-07  gap*2^k=0.3391  4 sqrt(r|tau|^3)=6.4072e-07  residue r*4^k=66.5183
+k=20 #1: t*=-0.54493792698039 s*=20.5448990782 im=0e+00 ds^2/dt=-0.0195 in(that_19,that_20):True
+k=20 #2: t*=-0.54493761768816 s*=20.5449764665 im=0e+00 ds^2/dt=+0.0195 in(that_19,that_20):True
+      gap=3.0929e-07  gap*2^k=0.3243  4 sqrt(r|tau|^3)=3.0621e-07  residue r*4^k=69.7566
+k=24 #1: t*=-0.53815891159975 s*=24.5381560659 im=0e+00 ds^2/dt=-0.0020 in(that_23,that_24):True
+k=24 #2: t*=-0.53815889518295 s*=24.5381617409 im=0e+00 ds^2/dt=+0.0020 in(that_23,that_24):True
+      gap=1.6417e-08  gap*2^k=0.2754  4 sqrt(r|tau|^3)=1.6240e-08  residue r*4^k=82.5098
+k=28 #1: t*=-0.53314100964276 s*=28.5331408058 im=0e+00 ds^2/dt=-0.0002 in(that_27,that_28):True
+k=28 #2: t*=-0.53314100875313 s*=28.5331412126 im=0e+00 ds^2/dt=+0.0002 in(that_27,that_28):True
+      gap=8.8963e-10  gap*2^k=0.2388  4 sqrt(r|tau|^3)=8.8015e-10  residue r*4^k=95.0248
+k=32 #1: t*=-0.52928199887515 s*=32.5292819845 im=0e+00 ds^2/dt=-0.0000 in(that_31,that_32):True
+k=32 #2: t*=-0.52928199882613 s*=32.5292820132 im=0e+00 ds^2/dt=+0.0000 in(that_31,that_32):True
+      gap=4.9014e-11  gap*2^k=0.2105  4 sqrt(r|tau|^3)=4.8513e-11  residue r*4^k=107.3733
+k=40 #1: t*=-0.52374238716739 s*=40.5237423871 im=0e+00 ds^2/dt=-0.0000 in(that_39,that_40):True
+k=40 #2: t*=-0.52374238716723 s*=40.5237423872 im=0e+00 ds^2/dt=+0.0000 in(that_39,that_40):True
+      gap=1.5447e-13  gap*2^k=0.1698  4 sqrt(r|tau|^3)=1.5306e-13  residue r*4^k=131.7324
+exit 0

@@ -1,0 +1,8 @@
+# Added for the submission: the versions of the run's container (log.md, first entry; python-flint from the run's
+# referee sessions; matplotlib from the metadata of the run's figure1.png). Python 3.12 (tested with 3.12.16).
+numpy==2.2.6
+scipy==1.15.3
+sympy==1.14.0
+mpmath==1.3.0
+python-flint==0.9.0
+matplotlib==3.11.2

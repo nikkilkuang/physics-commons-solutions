@@ -1,0 +1,17 @@
+|tau|=0.001, |s|<50.3: tau=0 has 46 zeros
+   arg tau=-3.141: 50 zeros = 46 + 4: True; j-family: ['-1: 17.58-24.55i', '0: -3.37-7.79i', '1: -3.36+7.79i', '2: 17.58+24.56i']; finite-limit zeros moved by <= 1.7e-02
+   arg tau=-2.200: 50 zeros = 46 + 4: True; j-family: ['-1: 13.21-21.97i', '0: -4.77-5.42i', '1: -1.49+10.21i', '2: 22.39+27.14i']; finite-limit zeros moved by <= 1.7e-02
+   arg tau=-1.100: 50 zeros = 46 + 4: True; j-family: ['-1: 8.65-18.96i', '0: -5.79-2.70i', '1: 1.28+13.08i', '2: 28.57+30.17i']; finite-limit zeros moved by <= 1.7e-02
+   arg tau=+0.000: 51 zeros = 46 + 5: True; j-family: ['-2: 35.36-33.22i', '-1: 4.66-16.00i', '0: -6.14+0.00i', '1: 4.66+16.00i', '2: 35.36+33.22i']; finite-limit zeros moved by <= 1.6e-02
+   arg tau=+1.100: 50 zeros = 46 + 4: True; j-family: ['-2: 28.57-30.17i', '-1: 1.28-13.08i', '0: -5.79+2.70i', '1: 8.65+18.96i']; finite-limit zeros moved by <= 1.7e-02
+   arg tau=+2.200: 50 zeros = 46 + 4: True; j-family: ['-2: 22.39-27.14i', '-1: -1.49-10.21i', '0: -4.77+5.42i', '1: 13.21+21.97i']; finite-limit zeros moved by <= 1.7e-02
+   arg tau=+3.141: 50 zeros = 46 + 4: True; j-family: ['-2: 17.58-24.56i', '-1: -3.36-7.79i', '0: -3.37+7.79i', '1: 17.58+24.55i']; finite-limit zeros moved by <= 1.7e-02
+|tau|=1e-05, |s|<50.3: tau=0 has 46 zeros
+   arg tau=-3.141: 50 zeros = 46 + 4: True; j-family: ['-1: -0.32-46.87i', '0: -20.64-15.51i', '1: -20.64+15.51i', '2: -0.32+46.88i']; finite-limit zeros moved by <= 1.7e-04
+   arg tau=-2.200: 49 zeros = 46 + 3: True; j-family: ['-1: -4.63-42.14i', '0: -21.94-10.85i', '1: -18.87+20.17i']; finite-limit zeros moved by <= 1.7e-04
+   arg tau=-1.100: 49 zeros = 46 + 3: True; j-family: ['-1: -9.11-36.62i', '0: -22.89-5.42i', '1: -16.23+25.64i']; finite-limit zeros moved by <= 1.7e-04
+   arg tau=+0.000: 49 zeros = 46 + 3: True; j-family: ['-1: -12.98-31.12i', '0: -23.20+0.00i', '1: -12.98+31.12i']; finite-limit zeros moved by <= 1.7e-04
+   arg tau=+1.100: 49 zeros = 46 + 3: True; j-family: ['-1: -16.23-25.64i', '0: -22.89+5.42i', '1: -9.11+36.62i']; finite-limit zeros moved by <= 1.7e-04
+   arg tau=+2.200: 49 zeros = 46 + 3: True; j-family: ['-1: -18.87-20.17i', '0: -21.94+10.85i', '1: -4.63+42.14i']; finite-limit zeros moved by <= 1.7e-04
+   arg tau=+3.141: 50 zeros = 46 + 4: True; j-family: ['-2: -0.32-46.88i', '-1: -20.64-15.51i', '0: -20.64+15.51i', '1: -0.32+46.87i']; finite-limit zeros moved by <= 1.7e-04
+exit code 0, wall time 13 s

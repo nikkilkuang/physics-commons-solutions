@@ -1,0 +1,2 @@
+r=0.0925: f_0=-12.08810 ; after 1,2,... turns: [  8.408 -12.088] ; returns after 2 turns ; time 5
+r=0.0885: f_0=-12.58354 ; after 1,2,... turns: [-12.584] ; returns after 1 turns ; time 9

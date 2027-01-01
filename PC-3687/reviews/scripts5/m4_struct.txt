@@ -1,0 +1,21 @@
+symmetry: max relative difference 3.1e-49
+N(n,t) against (-1)^n (n-1)! R_n(t)/Gamma(1-t), n<=12: 1.6e-50
+degree of R_n minus n, n<=50: [2] ; n<=50 for which not all coefficients of R_n(1/2+x) are certified positive: [4, 5, 6, 7, 40, 42, 44, 46, 48, 50]
+roots R_1: ['-12.9131', '-1.01118', '0.0']
+roots R_2: ['-21.4933', '-3.74529', '0.0', '0.178468']
+smallest distance between a root of R_1 and a root of R_2: 0.0
+kappa(t)=1/(p(t)4^t/4-1): max on [1/2,20] = 1.000000000000 at t=1.5000 ; p2^t-4*2^-t>0: True
+n=   2  s*=2.630569-1.050336i  t*=0.81159613+0.96138138i  |t*-3/2|sqrt(n)=1.6722  |F|=2e-49 |F_t|=5.92e+01 |F_ss|=1.58e+02
+n=   4  s*=4.320050-0.865826i  t*=1.14112250+0.86988892i  |t*-3/2|sqrt(n)=1.8820  |F|=3e-49 |F_t|=4.16e+01 |F_ss|=1.24e+02
+n=   8  s*=8.198693-0.682623i  t*=1.29067035+0.68111992i  |t*-3/2|sqrt(n)=2.0154  |F|=8e-48 |F_t|=2.34e+01 |F_ss|=6.85e+01
+n=  16  s*=16.107881-0.519424i  t*=1.38778616+0.51781104i  |t*-3/2|sqrt(n)=2.1193  |F|=2e-44 |F_t|=1.36e+01 |F_ss|=3.98e+01
+n=  32  s*=32.053576-0.379448i  t*=1.44473120+0.37882357i  |t*-3/2|sqrt(n)=2.1656  |F|=9e-37 |F_t|=8.48e+00 |F_ss|=2.61e+01
+64 not found
+128 not found
+256 not found
+512 not found
+1024 not found
+
+real	0m4.743s
+user	0m4.691s
+sys	0m0.050s
