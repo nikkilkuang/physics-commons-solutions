@@ -1,0 +1,6 @@
+TK112b_k0.8248_1.1200_1.000 patch 3: |Ric+4g| median/90%/max, their code 6.97e-03/2.17e-02/3.87e-01, mine 6.83e-03/2.12e-02/3.87e-01; largest relative difference of the metric 2.0e-15, median |E_theirs-E_mine| (frame) 1.4e-04
+TK112b_k0.8248_1.1200_1.000 patch 4: |Ric+4g| median/90%/max, their code 5.77e-02/1.18e-01/2.98e-01, mine 5.87e-02/1.34e-01/3.12e-01; largest relative difference of the metric 1.3e-14, median |E_theirs-E_mine| (frame) 1.1e-02
+QS112b_k0.8248_1.1200_1.000 patch 3: |Ric+4g| median/90%/max, their code 6.61e-03/2.11e-02/2.64e-01, mine 6.61e-03/2.07e-02/2.64e-01; largest relative difference of the metric 2.1e-15, median |E_theirs-E_mine| (frame) 3.5e-05
+QS112b_k0.8248_1.1200_1.000 patch 4: |Ric+4g| median/90%/max, their code 5.82e-02/1.43e-01/1.13e+00, mine 5.83e-02/1.38e-01/1.13e+00; largest relative difference of the metric 1.4e-14, median |E_theirs-E_mine| (frame) 1.9e-03
+QS105_k1.4414_1.0550_0.000 patch 3: |Ric+4g| median/90%/max, their code 4.77e-02/1.61e-01/1.44e+00, mine 4.32e-02/1.44e-01/1.43e+00; largest relative difference of the metric 2.6e-15, median |E_theirs-E_mine| (frame) 3.3e-03
+QS105_k1.4414_1.0550_0.000 patch 4: |Ric+4g| median/90%/max, their code 6.17e-02/2.73e-01/5.16e-01, mine 1.31e-01/3.12e-01/5.20e-01; largest relative difference of the metric 9.2e-16, median |E_theirs-E_mine| (frame) 2.7e-02

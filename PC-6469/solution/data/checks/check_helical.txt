@@ -1,0 +1,11 @@
+400 helical equilibria: smallest max(|Omega_1|,|Omega_2|) = 1.005807;  min of (E-|J1|-|J2|)(1+R1^2+R2^2)/E = 0.852;  largest S/S*_K at thickness 0.1: 0.215
+n=(1,2), R1=R2=10: Omega = [ 0.99678335 -1.00649681]
+   first law defect, direction 0: 1.2e-10 (relative)
+   first law defect, direction 1: 1.1e-10 (relative)
+   first law defect, direction 2: 1.6e-11 (relative)
+total charges (11,5,5): S*_K=2.94112
+   R=   5: hole a=0.3402, ring r0=1.5e-03, charge defect 5e-11, (S_c+S_r)/S*_K = 0.7654
+   R=  10: hole a=0.3684, ring r0=9.5e-05, charge defect 5e-11, (S_c+S_r)/S*_K = 0.9406
+   R=  20: hole a=0.3748, ring r0=6.0e-06, charge defect 1e-09, (S_c+S_r)/S*_K = 0.9851
+|Omega_i|=n_i Omega, n1!=n2: d ln F/d R0^2 at fixed n1^2 R1^2+n2^2 R2^2 is (1/R0^2+1/|K|^2)/2 > 0, so there is no equilibrium (sympy)
+ALL CHECKS PASSED

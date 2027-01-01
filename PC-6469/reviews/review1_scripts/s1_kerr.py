@@ -1,0 +1,18 @@
+import sympy as sp
+r,a,b=sp.symbols('r a b',positive=True); P=sp.symbols('P',positive=True)  # P=pi
+Xa,Xb=1-a**2,1-b**2; m=(r**2+a**2)*(r**2+b**2)*(1+r**2)/(2*r**2)
+E=P*m*(2*Xa+2*Xb-Xa*Xb)/(4*Xa**2*Xb**2); J1=P*a*m/(2*Xa**2*Xb); J2=P*b*m/(2*Xa*Xb**2)
+S=P**2*(r**2+a**2)*(r**2+b**2)/(2*r*Xa*Xb)
+T=r*(1+r**2)/(2*P)*(1/(r**2+a**2)+1/(r**2+b**2))-1/(2*P*r)
+O1=a*(1+r**2)/(r**2+a**2); O2=b*(1+r**2)/(r**2+b**2)
+for v in (r,a,b): print('first law d',v, sp.cancel(sp.together(sp.diff(E,v)-T*sp.diff(S,v)-O1*sp.diff(J1,v)-O2*sp.diff(J2,v))))
+print('O1-1:',sp.factor(sp.together(O1-1)))
+print('(E-J1-J2)/(pi m):',sp.factor(sp.cancel(sp.together((E-J1-J2)/m/P))))
+q=sp.symbols('q',positive=True) # q=sqrt(a)
+f=lambda X,bb: sp.factor(sp.cancel(sp.together(X.subs({b:bb}).subs({a:q**2}).subs({r:q}))))
+print('b=0: J1',f(J1,0),'| E-J1',f(E-J1,0),'| S',f(S,0),'| T',f(T,0),'| m',f(m,0))
+print('general b, r^2=a: m',f(m,b))
+print('a=b: J1',f(J1,a),'| E-2J',f(E-J1-J2,a),'| E',f(E,a),'| S',f(S,a),'| T',f(T,a))
+E4=P*a*(3+a**2)/(8*(1-a)**3); J4=P*a**2/(4*(1-a)**3)
+print('dE/dJ with J=pi a^2/(4(1-a)^3):',sp.factor(sp.cancel(sp.diff(E4,a)/sp.diff(J4,a))),'  with printed (2.35):',sp.factor(sp.cancel(sp.diff(E4,a)/sp.diff(4*J4,a))))
+print('T:',sp.factor(sp.together(T)))

@@ -1,0 +1,6 @@
+S*_K(11,5,5) = 2.94112
+R1=R2=   3  Omega=(1.012006,1.024298)  r0=4.15e-03  J1r=4.8927 J2r=4.8948  total (E,J1,J2)=(11.002106,5.000000,5.002106)  S_c=1.03417 S_r=1.62e-02  (S_c+S_r)/S*=0.35713   S_c+S_r over S*(actual total charges)=0.35713  hole effect on |K|^2: 0.049
+R1=R2=   5  Omega=(1.004399,1.008837)  r0=5.25e-04  J1r=4.6859 J2r=4.6861  total (E,J1,J2)=(11.000272,5.000000,5.000272)  S_c=2.23750 S_r=7.11e-04  (S_c+S_r)/S*=0.76101   S_c+S_r over S*(actual total charges)=0.76101  hole effect on |K|^2: 0.027
+R1=R2=  10  Omega=(1.001108,1.002219)  r0=3.23e-05  J1r=4.5770 J2r=4.5770  total (E,J1,J2)=(11.000017,5.000000,5.000017)  S_c=2.76567 S_r=1.07e-05  (S_c+S_r)/S*=0.94035   S_c+S_r over S*(actual total charges)=0.94035  hole effect on |K|^2: 0.0075
+R1=R2=  20  Omega=(1.000278,1.000555)  r0=2.01e-06  J1r=4.5484 J2r=4.5484  total (E,J1,J2)=(11.000001,5.000000,5.000001)  S_c=2.89732 S_r=1.66e-07  (S_c+S_r)/S*=0.98511   S_c+S_r over S*(actual total charges)=0.98511  hole effect on |K|^2: 0.0019
+R1=R2=  40  Omega=(1.000069,1.000139)  r0=1.25e-07  J1r=4.5412 J2r=4.5412  total (E,J1,J2)=(11.000000,5.000000,5.000000)  S_c=2.93018 S_r=2.58e-09  (S_c+S_r)/S*=0.99628   S_c+S_r over S*(actual total charges)=0.99628  hole effect on |K|^2: 0.00049

@@ -1,0 +1,46 @@
+keys ['kap', 'O1', 'O2', 'S', 'J1', 'J2', 'Sr', 'J1r', 'J2r', 'Sc', 'J1c', 'J2c', 'kerr', 'xi2', 'a', 'nu', 'uc', 'um', 'n', 'spin', 'Phi', 'delta', 'Sst', 'ratio', 'TdS', 'm', 'share', 'tag']
+exact Omega1 values of the Saturn lines:
+O1=3.8000 O2=0.000 n= 8 kappa 4.653..10.000 kappa/O1 at coldest 1.225  max ratio 0.3385 at kappa=4.653 E=0.0561 COLDEST  d ratio/dln(1/kappa) at the cold end=0.025
+O1=2.8000 O2=0.000 n=16 kappa 3.257..10.000 kappa/O1 at coldest 1.163  max ratio 0.3589 at kappa=3.257 E=0.118 COLDEST  d ratio/dln(1/kappa) at the cold end=0.029
+O1=2.0000 O2=0.000 n=17 kappa 1.983..8.000 kappa/O1 at coldest 0.991  max ratio 0.3919 at kappa=1.983 E=0.328 COLDEST  d ratio/dln(1/kappa) at the cold end=0.014
+O1=1.6000 O2=0.000 n=14 kappa 1.521..7.000 kappa/O1 at coldest 0.950  max ratio 0.4202 at kappa=1.521 E=0.754 COLDEST  d ratio/dln(1/kappa) at the cold end=0.008
+O1=1.4000 O2=0.000 n=28 kappa 1.190..8.000 kappa/O1 at coldest 0.850  max ratio 0.4422 at kappa=1.396 E=1.41 interior  d ratio/dln(1/kappa) at the cold end=-0.039
+O1=1.2000 O2=0.000 n=15 kappa 1.092..5.000 kappa/O1 at coldest 0.910  max ratio 0.4760 at kappa=1.282 E=4.36 interior  d ratio/dln(1/kappa) at the cold end=-0.040
+O1=1.1200 O2=0.000 n=11 kappa 1.104..2.124 kappa/O1 at coldest 0.986  max ratio 0.4957 at kappa=1.174 E=11 interior  d ratio/dln(1/kappa) at the cold end=-0.075
+O1=1.0750 O2=0.000 n= 9 kappa 1.441..3.000 kappa/O1 at coldest 1.341  max ratio 0.4985 at kappa=1.441 E=20.8 COLDEST  d ratio/dln(1/kappa) at the cold end=0.265
+O1=1.0550 O2=0.000 n=10 kappa 1.357..3.000 kappa/O1 at coldest 1.287  max ratio 0.5157 at kappa=1.357 E=39 COLDEST  d ratio/dln(1/kappa) at the cold end=0.166
+O1=1.2000 O2=0.500 n= 7 kappa 1.092..2.000 kappa/O1 at coldest 0.910  max ratio 0.4742 at kappa=1.092 E=4.73 COLDEST  d ratio/dln(1/kappa) at the cold end=0.002
+O1=1.1200 O2=0.500 n= 8 kappa 1.065..2.080 kappa/O1 at coldest 0.951  max ratio 0.4972 at kappa=1.136 E=10.9 interior  d ratio/dln(1/kappa) at the cold end=-0.026
+O1=1.4000 O2=0.700 n= 8 kappa 1.000..2.000 kappa/O1 at coldest 0.714  max ratio 0.4392 at kappa=1.357 E=1.39 interior  d ratio/dln(1/kappa) at the cold end=-0.051
+O1=2.0000 O2=1.000 n= 8 kappa 1.861..4.000 kappa/O1 at coldest 0.931  max ratio 0.3895 at kappa=1.861 E=0.33 COLDEST  d ratio/dln(1/kappa) at the cold end=0.022
+O1=1.2000 O2=1.000 n=10 kappa 0.700..2.000 kappa/O1 at coldest 0.583  max ratio 0.4744 at kappa=0.931 E=4.79 interior  d ratio/dln(1/kappa) at the cold end=-0.057
+O1=1.1200 O2=1.000 n=12 kappa 0.710..2.080 kappa/O1 at coldest 0.634  max ratio 0.4994 at kappa=0.777 E=12.4 interior  d ratio/dln(1/kappa) at the cold end=-0.037
+O1=1.1200 O2=1.250 n=11 kappa 0.600..2.080 kappa/O1 at coldest 0.536  max ratio 0.4922 at kappa=0.600 E=12.7 COLDEST  d ratio/dln(1/kappa) at the cold end=0.069
+O1=1.4000 O2=1.300 n= 9 kappa 0.800..2.000 kappa/O1 at coldest 0.571  max ratio 0.4370 at kappa=0.800 E=1.64 COLDEST  d ratio/dln(1/kappa) at the cold end=0.017
+O1=2.8000 O2=1.400 n= 7 kappa 3.276..6.000 kappa/O1 at coldest 1.170  max ratio 0.3543 at kappa=3.276 E=0.115 COLDEST  d ratio/dln(1/kappa) at the cold end=0.038
+O1=1.2000 O2=1.400 n=11 kappa 0.600..2.000 kappa/O1 at coldest 0.500  max ratio 0.4564 at kappa=0.600 E=5.11 COLDEST  d ratio/dln(1/kappa) at the cold end=0.052
+O1=2.0000 O2=1.800 n=10 kappa 1.352..4.000 kappa/O1 at coldest 0.676  max ratio 0.3847 at kappa=1.352 E=0.358 COLDEST  d ratio/dln(1/kappa) at the cold end=0.028
+lines whose largest ratio sits at the coldest solution: 13 of 20
+225 164
+O2=0 max 0.5157147571552405 1.3574559034719504 1.055 0.0 38.98450843179703
+   kappa>=2 O1: n=162 max ratio 0.3633 min m 0.0118
+   kappa<2 O1: n=63  min m -0.2070
+   Omega1 values<1.2: [1.0473, 1.0518, 1.055, 1.0579, 1.0646, 1.0706, 1.0708, 1.0712, 1.0717, 1.0728, 1.0737, 1.0744, 1.075, 1.081, 1.0815, 1.0861, 1.0902, 1.0998, 1.1, 1.1033, 1.1106, 1.113, 1.1198, 1.1199, 1.12, 1.1261, 1.1297, 1.1434, 1.1474, 1.1625, 1.1666, 1.1671, 1.1846]
+O2>0 max 0.499432038304481 0.7767535920282547 1.12 1.0 12.447821805884836
+   kappa>=2 O1: n=36 max ratio 0.3463 min m 0.0338
+   kappa<2 O1: n=128  min m -0.2175
+   Omega1 values<1.2: [1.12]
+kappa=1.6 O1=1.400: J1=0.6234  e^2J1=0.0997  (with e=0.07/0.05 instead: 0.0997)
+kappa=1.6 O1=1.200: J1=2.2800  e^2J1=0.0912  (with e=0.07/0.05 instead: 0.0912)
+kappa=1.6 O1=1.120: J1=6.0293  e^2J1=0.0868  (with e=0.07/0.05 instead: 0.0868)
+kappa=1.6 O1=1.075: J1=55.3005  e^2J1=0.3111  (with e=0.07/0.05 instead: 0.2710)
+kappa=1.6 O1=1.055: J1=27.3881  e^2J1=0.0828  (with e=0.07/0.05 instead: 0.0685)
+kappa=3.0 O1=1.400: J1=0.3281  e^2J1=0.0525  (with e=0.07/0.05 instead: 0.0525)
+kappa=3.0 O1=1.200: J1=1.1724  e^2J1=0.0469  (with e=0.07/0.05 instead: 0.0469)
+kappa=3.0 O1=1.120: J1=3.1443  e^2J1=0.0453  (with e=0.07/0.05 instead: 0.0453)
+kappa=3.0 O1=1.075: J1=7.8896  e^2J1=0.0444  (with e=0.07/0.05 instead: 0.0387)
+kappa=3.0 O1=1.055: J1=14.5839  e^2J1=0.0441  (with e=0.07/0.05 instead: 0.0365)
+
+real	0m0.502s
+user	0m0.376s
+sys	0m0.101s

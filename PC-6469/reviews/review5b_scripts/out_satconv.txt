@@ -1,0 +1,18 @@
+
+T112_k1.1739_1.1200_0.000 [8, 12, 18, 26, 20, 14]  against  QS112_k1.1739_1.1200_0.000 [10, 14, 20, 32, 24, 16]
+  patch 1: |E| (Frobenius, median/90%/max): coarse 2.7e-02/2.3e-01/4.9e-01, fine 4.4e-03/4.2e-02/2.1e-01, ratio of medians 0.16; correlation coarse-fine (median cosine) 0.06; largest fine component: y/wy/w 2.4e-03
+  patch 2: |E| (Frobenius, median/90%/max): coarse 1.1e-02/6.8e-02/2.3e-01, fine 6.8e-03/2.0e-02/1.3e-01, ratio of medians 0.61; correlation coarse-fine (median cosine) 0.20; largest fine component: x/ux/u 4.3e-03
+  patch 3: |E| (Frobenius, median/90%/max): coarse 1.2e-02/1.0e-01/1.6e+00, fine 1.8e-02/1.1e-01/2.0e+00, ratio of medians 1.55; correlation coarse-fine (median cosine) -0.13; largest fine component: x/ux/u 1.1e-02
+  patch 4: |E| (Frobenius, median/90%/max): coarse 1.1e+00/2.9e+00/5.4e+00, fine 3.5e-01/8.9e-01/1.6e+00, ratio of medians 0.31; correlation coarse-fine (median cosine) -0.31; largest fine component: y/wy/w 2.5e-01
+
+T105_k1.4414_1.0550_0.000 [8, 12, 18, 30, 20, 14]  against  QS105_k1.4414_1.0550_0.000 [10, 14, 20, 32, 24, 16]
+  patch 1: |E| (Frobenius, median/90%/max): coarse 9.9e-03/4.0e-01/1.1e+00, fine 3.4e-02/2.4e-01/6.8e-01, ratio of medians 3.44; correlation coarse-fine (median cosine) 0.58; largest fine component: phiphi 1.5e-02
+  patch 2: |E| (Frobenius, median/90%/max): coarse 7.7e-03/3.7e-02/3.2e-01, fine 3.3e-02/1.4e-01/4.9e-01, ratio of medians 4.24; correlation coarse-fine (median cosine) 0.85; largest fine component: x/ux/u 1.2e-02
+  patch 3: |E| (Frobenius, median/90%/max): coarse 1.3e-02/4.8e-02/1.9e-01, fine 3.4e-02/1.4e-01/1.2e+00, ratio of medians 2.60; correlation coarse-fine (median cosine) 0.67; largest fine component: x/ux/u 1.8e-02
+  patch 4: |E| (Frobenius, median/90%/max): coarse 5.2e-01/1.2e+00/2.0e+00, fine 1.6e-01/3.7e-01/7.4e-01, ratio of medians 0.31; correlation coarse-fine (median cosine) -0.23; largest fine component: y/wy/w 1.1e-01
+
+TK112b_k0.8248_1.1200_1.000 [8, 12, 18, 26, 20, 14]  against  QS112b_k0.8248_1.1200_1.000 [10, 14, 20, 32, 24, 16]
+  patch 1: |E| (Frobenius, median/90%/max): coarse 6.4e-03/1.4e-01/4.2e-01, fine 1.4e-03/2.7e-02/1.5e-01, ratio of medians 0.22; correlation coarse-fine (median cosine) -0.03; largest fine component: y/wy/w 5.4e-04
+  patch 2: |E| (Frobenius, median/90%/max): coarse 1.5e-02/1.1e-01/2.7e-01, fine 5.8e-03/2.2e-02/9.3e-02, ratio of medians 0.39; correlation coarse-fine (median cosine) 0.27; largest fine component: x/ux/u 2.9e-03
+  patch 3: |E| (Frobenius, median/90%/max): coarse 1.4e-02/4.2e-02/6.0e-01, fine 1.5e-02/4.1e-02/4.5e-01, ratio of medians 1.05; correlation coarse-fine (median cosine) 0.88; largest fine component: psipsi 6.3e-03
+  patch 4: |E| (Frobenius, median/90%/max): coarse 9.2e-02/1.6e-01/4.8e-01, fine 8.3e-02/1.4e-01/6.8e-01, ratio of medians 0.90; correlation coarse-fine (median cosine) 0.93; largest fine component: tt 5.5e-02

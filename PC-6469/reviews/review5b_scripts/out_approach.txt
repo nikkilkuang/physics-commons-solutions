@@ -1,0 +1,20 @@
+smallest f/(J1 needed for (6.3)) over all limit strings with kerr<4e-3: 1.998
+
+Omega2=0.0
+  kappa 1.00: smallest e 0.020 there eS 0.6299 e2J1 0.11431 eJ2 0.0000 ratio 0.6207 | extrapolated (4 lines) 0.6293 0.11422 0.0000 0.6097 | limit string 0.6270 0.11408 0.0000 0.6086 | rel. diff +3.7e-03 +1.2e-03 +1.9e-03
+  kappa 1.20: smallest e 0.020 there eS 0.4459 e2J1 0.09747 eJ2 0.0000 ratio 0.5175 | extrapolated (4 lines) 0.4393 0.09768 0.0000 0.5012 | limit string 0.4403 0.09805 0.0000 0.5002 | rel. diff -2.3e-03 -3.8e-03 +2.0e-03
+  kappa 1.50: smallest e 0.020 there eS 0.2951 e2J1 0.08042 eJ2 0.0000 ratio 0.4170 | extrapolated (4 lines) 0.2978 0.08417 0.0000 0.4018 | limit string 0.2905 0.08031 0.0000 0.4021 | rel. diff +2.5e-02 +4.8e-02 -7.0e-04
+  kappa 2.00: smallest e 0.020 there eS 0.1746 e2J1 0.06265 eJ2 0.0000 ratio 0.3181 | extrapolated (4 lines) 0.1720 0.06276 0.0000 0.3039 | limit string 0.1717 0.06261 0.0000 0.3039 | rel. diff +1.3e-03 +2.4e-03 +7.2e-05
+
+Omega2=1.0
+  kappa 0.55: smallest e 0.030 there eS 0.8557 e2J1 0.14136 eJ2 0.0686 ratio 0.6716 | extrapolated (4 lines) 0.9069 0.13982 0.0790 0.6790 | limit string 0.8751 0.14054 0.0740 0.6648 | rel. diff +3.6e-02 -5.1e-03 +6.9e-02 +2.1e-02
+  kappa 0.60: smallest e 0.030 there eS 0.7829 e2J1 0.13458 eJ2 0.0613 ratio 0.6443 | extrapolated (4 lines) 0.7883 0.13362 0.0644 0.6314 | limit string 0.7825 0.13530 0.0632 0.6247 | rel. diff +7.4e-03 -1.2e-02 +2.0e-02 +1.1e-02
+  kappa 0.70: smallest e 0.030 there eS 0.6520 e2J1 0.12314 eJ2 0.0477 ratio 0.5903 | extrapolated (4 lines) 0.6393 0.12272 0.0475 0.5685 | limit string 0.6399 0.12290 0.0475 0.5682 | rel. diff -9.1e-04 -1.5e-03 -9.5e-04 +3.7e-04
+  kappa 0.90: smallest e 0.030 there eS 0.4749 e2J1 0.10568 eJ2 0.0303 ratio 0.5074 | extrapolated (4 lines) 0.4638 0.10547 0.0298 0.4853 | limit string 0.4639 0.10546 0.0298 0.4853 | rel. diff -1.9e-04 +9.1e-05 -2.6e-04 -2.6e-05
+
+Omega2=1.2
+  kappa 0.23: smallest e 0.030 there eS 1.1363 e2J1 0.17265 eJ2 0.1401 ratio 0.7118 | extrapolated (3 lines) 1.5681 0.16734 0.2733 0.8068 | limit string 1.1807 0.17046 0.1734 0.6941 | rel. diff +3.3e-01 -1.8e-02 +5.8e-01 +1.6e-01
+  kappa 0.25: smallest e 0.030 there eS 1.1153 e2J1 0.16838 eJ2 0.1412 ratio 0.7050 | extrapolated (4 lines) 1.2511 0.16232 0.2218 0.6856 | limit string 1.1222 0.16688 0.1586 0.6810 | rel. diff +1.1e-01 -2.7e-02 +4.0e-01 +6.8e-03
+  kappa 0.30: smallest e 0.030 there eS 1.0154 e2J1 0.15942 eJ2 0.1253 ratio 0.6772 | extrapolated (4 lines) 0.9821 0.15792 0.1316 0.6403 | limit string 0.9988 0.15846 0.1299 0.6514 | rel. diff -1.7e-02 -3.4e-03 +1.3e-02 -1.7e-02
+  kappa 0.40: smallest e 0.030 there eS 0.8346 e2J1 0.14468 eJ2 0.0931 ratio 0.6239 | extrapolated (4 lines) 0.8098 0.14405 0.0921 0.5978 | limit string 0.8131 0.14409 0.0927 0.5989 | rel. diff -4.2e-03 -2.9e-04 -6.4e-03 -2.0e-03
+  kappa 0.60: smallest e 0.030 there eS 0.5974 e2J1 0.12252 eJ2 0.0554 ratio 0.5411 | extrapolated (4 lines) 0.5804 0.12190 0.0543 0.5181 | limit string 0.5828 0.12269 0.0546 0.5176 | rel. diff -4.0e-03 -6.4e-03 -4.5e-03 +1.0e-03

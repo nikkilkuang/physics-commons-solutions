@@ -1,0 +1,142 @@
+Re-run of the commands of README.md ("How to check"), by the packager of this submission
+
+when: 2027-01-01T13:23:06Z to 2027-01-01T13:38:09Z (UTC), 15 min including the installation
+where: one node of a shared compute cluster, 8 cores, OMP/OPENBLAS/MKL/NUMEXPR_NUM_THREADS=8, JAX on the CPU with 8 threads
+copy: a new folder holding only a copy (cp -a) of the shipped solution/; the commands were run from that folder
+env: a new virtual environment made by the commands (Python 3.12.16; pip freeze: contourpy==1.4.0, cycler==0.12.1, fonttools==4.69.1, jax==0.12.2, jaxlib==0.12.2, kiwisolver==1.5.1, matplotlib==3.11.2, ml_dtypes==0.7.0, mpmath==1.3.0, numpy==2.6.0, opt_einsum==3.4.0, packaging==26.4, pillow==13.0.0, pyparsing==3.3.4, python-dateutil==4.0.0, scipy==1.18.1, sympy==1.14.0, tzdata==2026.6); python3 is the venv's python, as set by the `export` line, without any wrapper
+
+== the commands, as written in README.md
+cd solution/code
+python3.12 -m venv venv && venv/bin/pip install -r requirements.txt
+export PATH=$PWD/venv/bin:$PATH
+mkdir -p ../../out
+for s in check_kerr_ads_ring_potential check_thin_ring check_thin_bounds check_folds check_cold_lemma check_limit_background check_text_numbers check_helical check_prop6 check_sstar_max check_monotone gg_entropy test_ringgeom test_saturngeom; do python3 $s.py > ../../out/$s.txt 2> ../../out/$s.err; done
+python3 tables6.py all > ../../out/tables6.txt ; python3 m10.py .6 > ../../out/m10.txt ; python3 resolution.py > ../../out/resolution.txt ; python3 foldline.py > ../../out/foldline.txt
+MODE=car REG=1 DIP=2 MX=3 MXO=3 MPF=2 N=18,30,34 python3 ringpath.py ../data/states/A110c_k0.9185_1.1000_0.000.npz TEST 450 0.9185,1.10
+MODE=car REG=1 LOGV=0 NS=10,14,20,32,24,16 MXS=3 MXP=2.5 FD=0.5 DIP=3 HMAX=.08 ITS=8 POL=1e-3 python3 saturnpath.py ../data/states/T107b_k1.3575_1.0750_0.000.npz TSAT 600 1.3575,1.075
+MODE=car SPIN=2 REG=1 LOGV=0 N=18,28,38 HMAX=.03 MX=4 MXO=2 MPF=4 YH=0 FD=1 DIP=3 ITS=8 POL=1e-3 python3 nullpath.py ../data/states/lim_LT117_k0.213_O1.18.npz TLIM 600 0.213,1.18
+MODE=car LOGV=1 REG=1 N=20,28,30 DIP=2 MX=3 MXO=3 MPF=1.5 HMAX=.15 python3 ringpath.py ../data/start/A102c_k0.8574_1.0200_0.000.npz TSTART 240 0.864,1.01 0.862,1.005
+
+== steps (UTC) and exit codes
+start 2027-01-01T13:23:06Z
+[1] 2027-01-01T13:23:06Z $ cd solution/code
+[1] rc=0 2027-01-01T13:23:06Z
+[2] 2027-01-01T13:23:06Z $ python3.12 -m venv venv && venv/bin/pip install -r requirements.txt
+[2] rc=0 2027-01-01T13:24:33Z
+[3] 2027-01-01T13:24:33Z $ export PATH=$PWD/venv/bin:$PATH
+[3] rc=0 2027-01-01T13:24:33Z
+[4] 2027-01-01T13:24:34Z $ mkdir -p ../../out
+[4] rc=0 2027-01-01T13:24:34Z
+[5] 2027-01-01T13:24:34Z $ for s in check_kerr_ads_ring_potential check_thin_ring check_thin_bounds check_folds check_cold_lemma check_limit_background check_text_numbers check_helical check_prop6 check_sstar_max check_monotone gg_entropy test_ringgeom test_saturngeom; do python3 $s.py > ../../out/$s.txt 2> ../../out/$s.err; done
+[5] rc=0 2027-01-01T13:28:50Z
+[6] 2027-01-01T13:28:50Z $ python3 tables6.py all > ../../out/tables6.txt
+[6] rc=0 2027-01-01T13:28:52Z
+[7] 2027-01-01T13:28:52Z $ python3 m10.py .6 > ../../out/m10.txt
+[7] rc=0 2027-01-01T13:28:53Z
+[8] 2027-01-01T13:28:53Z $ python3 resolution.py > ../../out/resolution.txt
+[8] rc=0 2027-01-01T13:28:56Z
+[9] 2027-01-01T13:28:56Z $ python3 foldline.py > ../../out/foldline.txt
+[9] rc=0 2027-01-01T13:33:04Z
+[10] 2027-01-01T13:33:04Z $ MODE=car REG=1 DIP=2 MX=3 MXO=3 MPF=2 N=18,30,34 python3 ringpath.py ../data/states/A110c_k0.9185_1.1000_0.000.npz TEST 450 0.9185,1.10
+[10] rc=0 2027-01-01T13:33:29Z
+[11] 2027-01-01T13:33:29Z $ MODE=car REG=1 LOGV=0 NS=10,14,20,32,24,16 MXS=3 MXP=2.5 FD=0.5 DIP=3 HMAX=.08 ITS=8 POL=1e-3 python3 saturnpath.py ../data/states/T107b_k1.3575_1.0750_0.000.npz TSAT 600 1.3575,1.075
+[11] rc=0 2027-01-01T13:34:36Z
+[12] 2027-01-01T13:34:36Z $ MODE=car SPIN=2 REG=1 LOGV=0 N=18,28,38 HMAX=.03 MX=4 MXO=2 MPF=4 YH=0 FD=1 DIP=3 ITS=8 POL=1e-3 python3 nullpath.py ../data/states/lim_LT117_k0.213_O1.18.npz TLIM 600 0.213,1.18
+[12] rc=0 2027-01-01T13:36:25Z
+[13] 2027-01-01T13:36:25Z $ MODE=car LOGV=1 REG=1 N=20,28,30 DIP=2 MX=3 MXO=3 MPF=1.5 HMAX=.15 python3 ringpath.py ../data/start/A102c_k0.8574_1.0200_0.000.npz TSTART 240 0.864,1.01 0.862,1.005
+[13] rc=0 2027-01-01T13:38:09Z
+end 2027-01-01T13:38:09Z
+
+== the first loop: out/<name>.txt against the stored solution/data/checks/<name>.txt
+check_kerr_ads_ring_potential: identical
+check_thin_ring: identical
+check_thin_bounds: identical
+check_folds: identical
+check_cold_lemma: identical (stderr: 2 lines, printed below)
+check_limit_background: identical
+check_text_numbers: identical
+check_helical: identical
+check_prop6: identical
+check_sstar_max: identical
+check_monotone: identical
+gg_entropy: identical (stderr: 2 lines, printed below)
+test_ringgeom: identical
+test_saturngeom: identical
+
+== tables6, m10, resolution, foldline against the stored solution/data/<name>.txt
+tables6: identical
+m10: identical
+resolution: identical
+foldline: identical
+
+== the reproduction examples of the run's README
+ring (first line of data/TEST.jsonl): S=6.073561, J1=12.59268; run's README: S=6.07356, J1=12.5927 (stored 6.07364, 12.5928); deep review's re-run S=6.073561, J1=12.59268
+Saturn (line at k=1.3575 of data/TSAT.jsonl): S=5.95190, J1=18.10346; run's README: S=5.9519, J1=18.1035 (stored 5.9526, 18.1038); deep review's re-run S=5.95190, J1=18.10346
+limit string (first line of data/TLIM.jsonl): Se=1.36191, S/S*=0.74554 (second line 1.36193, 0.74553); run's README: Se=1.3622, S/S*=0.7457 (stored 1.3618, 0.7455); deep review's re-run Se=1.36191, S/S*=0.74554
+run A101r from its start state: 6 solutions in the time limit of 240 s; the first two against the first two lines of data/A101r.jsonl (kap, O1, S, J1; here / stored):
+  kap 0.8573540052081979 / 0.8573540052081979; O1 1.02 / 1.02; S 38.48841832732717 / 38.48841832732093; J1 327.8342752905091 / 327.834275290385
+  kap 0.8578316968472375 / 0.8578316968472375; O1 1.0190245884900142 / 1.0190245884900142; S 40.39382999081364 / 40.39382999080766; J1 361.8486618426202 / 361.8486618424254
+  largest relative difference 5.4e-13; over all 6 solutions (data/A101r.jsonl has 6): 6.8e-06
+
+== outputs against an earlier re-run of these scripts by our deep review (stdout and stderr together)
+check_kerr_ads_ring_potential: identical
+check_thin_ring: identical
+check_thin_bounds: identical
+check_folds: identical
+check_cold_lemma: identical (stdout; the same stderr warning, printed at another place in the combined output)
+check_limit_background: identical
+check_text_numbers: identical
+check_helical: identical
+check_prop6: identical
+check_sstar_max: identical
+check_monotone: identical
+gg_entropy: identical (stdout; the same stderr warning, printed at another place in the combined output)
+test_ringgeom: identical
+test_saturngeom: identical
+tables6: identical
+m10: identical
+resolution: identical
+foldline: identical
+
+== the caches of tables6.py (rewritten because the file times in the copy differ from those in their keys)
+data/rows_rings.json: rewritten True; recomputed against the shipped: rows, largest relative difference of a number 2.9e-14; first-law loop residuals, largest absolute difference 1.8e-15; other differences 0
+data/rows_saturns.json: rewritten True; recomputed against the shipped: rows, largest relative difference of a number 3.0e-14; first-law loop residuals, largest absolute difference 4.4e-16; other differences 0
+
+== all other files of the copy (except __pycache__/, venv/, the four new .jsonl files and the two caches)
+changed: 0; new: 0; missing: 0
+
+== result: all commands exit 0, the examples agree and no file of the copy changed
+
+== stderr of check_cold_lemma.py
+<copy>/solution/code/gg_entropy.py:53: RuntimeWarning: divide by zero encountered in divide
+  A=np.where(q>0,(q+A)/2,2*y*(1+k1)/(A-q)); B=np.where(q>0,(q+B)/2,2*y*(1+k2)/(B-q)); return A,B
+
+== stderr of gg_entropy.py
+<copy>/solution/code/gg_entropy.py:53: RuntimeWarning: divide by zero encountered in divide
+  A=np.where(q>0,(q+A)/2,2*y*(1+k1)/(A-q)); B=np.where(q>0,(q+B)/2,2*y*(1+k2)/(B-q)); return A,B
+
+== output of: MODE=car REG=1 DIP=2 MX=3 MXO=3 MPF=2 N=18,30,34 python3 ringpath.py ../data/states/A110c_k0.9185_1.1000_0.000.npz TEST 450 0.9185,1.10
+True k=0.9185 O=1.10000 O2=0.000 a=0.5094 nu=0.1895 S=6.073544 J1=12.59268 J2=-0 kerr 4.0e-07 xi2 3.7e-08 axes 1e-06 6e-07 5e-08 rims 0.419 0.498 its 3  pole 1.00
+own reference True k=0.9185 O=1.10000 O2=0.000 a=0.5094 nu=0.1895 S=6.073561 J1=12.59268 J2=-0 kerr 2.7e-07 xi2 1.1e-08 axes 1e-06 2e-07 5e-07 rims 0.419 0.498 its 3 
+  s=1.000 k=0.9185 O=1.10000 O2=0.000 a=0.5094 nu=0.1895 S=6.073697 J1=12.59297 J2=-0 kerr 5.6e-07 xi2 3.6e-08 axes 1e-06 3e-07 2e-07 rims 0.419 0.498 its 3 
+leg (0.9185, 1.1) True 22 s
+
+== output of: MODE=car REG=1 LOGV=0 NS=10,14,20,32,24,16 MXS=3 MXP=2.5 FD=0.5 DIP=3 HMAX=.08 ITS=8 POL=1e-3 python3 saturnpath.py ../data/states/T107b_k1.3575_1.0750_0.000.npz TSAT 600 1.3575,1.075
+True k=1.3575 O=1.07500 O2=0.00 a=0.6210 nu=0.0501 uc=0.02549 S=5.95199 J1=18.0999 | ring 2.99528 17.4513 hole 2.95671 0.648609 kerr 3.8e-05 3.4e-05 xi2 7e-07 3e-05 2e-03 4e-04 pole 0.99 polec 3.74 0.05 its 5 axes 1e-07 1e-04 4e-05 2e-04 1e-04 
+  s=1.000 k=1.3575 O=1.07500 O2=0.00 a=0.6210 nu=0.0501 uc=0.02549 S=5.9519 J1=18.1035 | ring 2.99375 17.4538 hole 2.95815 0.649695 kerr 2.4e-05 2.1e-05 xi2 1e-06 9e-05 1e-03 1e-03 pole 1.00 polec 3.69 0.05 its 5 axes 1e-07 3e-04 2e-05 3e-04 3e-04 t=29
+leg (1.3575, 1.075) True 64 s
+
+== output of: MODE=car SPIN=2 REG=1 LOGV=0 N=18,28,38 HMAX=.03 MX=4 MXO=2 MPF=4 YH=0 FD=1 DIP=3 ITS=8 POL=1e-3 python3 nullpath.py ../data/states/lim_LT117_k0.213_O1.18.npz TLIM 600 0.213,1.18
+True k=0.2130 O2=1.180 w=0.207 Yh=3.020 Se=1.361907 f=0.1777508 J2e=0.20984 S/S*=0.74554 kerr 1.8e-03 xi2 7.3e-01 axes 1e-03 2e-07 shift 2.26 its 5 dip -3.63
+  s=1.000 k=0.2130 O2=1.180 w=0.207 Yh=3.020 Se=1.361926 f=0.1777608 J2e=0.20984 S/S*=0.74553 kerr 1.8e-03 xi2 8.2e-01 axes 1e-03 2e-07 shift 2.26 its 5 t=68
+leg (0.213, 1.18) True 107 s
+
+== output of: MODE=car LOGV=1 REG=1 N=20,28,30 DIP=2 MX=3 MXO=3 MPF=1.5 HMAX=.15 python3 ringpath.py ../data/start/A102c_k0.8574_1.0200_0.000.npz TSTART 240 0.864,1.01 0.862,1.005
+True k=0.8574 O=1.02000 O2=0.000 a=0.7694 nu=0.0860 S=38.50256 J1=327.8564 J2=-0 kerr 2.3e-04 xi2 9.2e-04 axes 7e-05 4e-04 4e-06 rims 0.529 0.732 its 4  pole 1.00
+own reference True k=0.8574 O=1.02000 O2=0.000 a=0.7694 nu=0.0860 S=38.48842 J1=327.8343 J2=-0 kerr 4.2e-04 xi2 1.1e-03 axes 6e-05 5e-04 1e-06 rims 0.529 0.732 its 4 
+  s=0.072 k=0.8578 O=1.01902 O2=0.000 a=0.7745 nu=0.0838 S=40.39383 J1=361.8487 J2=-0 kerr 2.8e-05 xi2 3.0e-02 axes 1e-03 6e-04 2e-06 rims 0.532 0.738 its 7 
+  s=0.130 k=0.8582 O=1.01828 O2=0.000 a=0.7774 nu=0.0821 S=42.09558 J1=391.4924 J2=-0 kerr 5.4e-05 xi2 4.3e-02 axes 5e-04 8e-04 8e-06 rims 0.535 0.742 its 5 
+  s=0.216 k=0.8588 O=1.01721 O2=0.000 a=0.7821 nu=0.0795 S=44.74989 J1=440.9205 J2=-0 kerr 6.0e-05 xi2 1.0e-01 axes 2e-04 1e-03 4e-05 rims 0.539 0.749 its 7 
+  s=0.286 k=0.8592 O=1.01641 O2=0.000 a=0.7856 nu=0.0775 S=46.98762 J1=484.4584 J2=-0 kerr 5.6e-05 xi2 1.6e-01 axes 3e-03 1e-03 8e-05 rims 0.543 0.754 its 6 
+stopped: three consecutive solutions outside the data cut
+

@@ -1,0 +1,8 @@
+
+== RFb_k0.2040_1.0192_1.200.npz  kappa 0.2040 O1 1.0192 O2 1.200  a 0.6600 yh -2.999 n (22,26,58) mx 3.0 mxo 3.0 logv 1
+   patch 1: |Ric+4g| (frame): median 2.8e-02 90% 2.1e-01 max 6.0e-01 ;  /(4 max|Riem|): median 2.2e-03 90% 8.8e-03 max 3.6e-02 ; max|Riem| 1.0..1.9e+01 ; worst at x=-0.411 y/yh=0.956
+   patch 2: |Ric+4g| (frame): median 1.9e-01 90% 5.0e-01 max 9.5e-01 ;  /(4 max|Riem|): median 1.5e-02 90% 3.6e-02 max 7.3e-02 ; max|Riem| 2.2..6.3e+00 ; worst at x=0.936 y/yh=0.738
+   S own 65.483685  stored 65.483685  rel 9.9e-11  | kappa(x)/kappa-1: max 1.4e-03 (stored 1.4e-03)
+   J1 Komar at horizon,1/4,1/2,3/4,0.9: -478.529 -478.601 -478.593 -478.581 -478.632  stored 478.529  spread 2.1e-04
+   J2 Komar: -9.12008 -9.11779 -9.11778 -9.11679 -9.11609  stored 9.12008  spread 4.4e-04
+   conical defects 2pi/period-1 on outer phi axis, inner phi axis, psi axis: max 6.4e-02 2.0e-04 1.1e-03  stored axes [0.000417677829679719, 0.0003126192889224555, 9.059480756867799e-05]  xi2 stored 0.00045262907982328624

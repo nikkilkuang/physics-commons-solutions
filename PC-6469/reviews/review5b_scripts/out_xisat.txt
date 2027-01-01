@@ -1,0 +1,39 @@
+
+T112_k1.1739_1.1200_0.000.npz n (8, 12, 18, 26, 20, 14)  s^2=1.000
+  patch 1: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.995 y/yh=0.9981 ; |xi|s: median 0.0e+00 max 0.0e+00  (175 points)
+  patch 2: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.552 y/yh=0.9980 ; |xi|s: median 0.0e+00 max 0.0e+00  (260 points)
+  patch 3: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=0.447 y/yh=0.9979 ; |xi|s: median 0.0e+00 max 0.0e+00  (425 points)
+  patch 4: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at (u-uc)/(um-uc)=0.003 w=0.004 ; |xi|s: median 0.0e+00 max 0.0e+00  (260 points)
+
+QS112_k1.1739_1.1200_0.000.npz n (10, 14, 20, 32, 24, 16)  s^2=1.000
+  patch 1: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.997 y/yh=0.9988 ; |xi|s: median 0.0e+00 max 0.0e+00  (279 points)
+  patch 2: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.552 y/yh=0.9987 ; |xi|s: median 0.0e+00 max 0.0e+00  (384 points)
+  patch 3: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=0.447 y/yh=0.9986 ; |xi|s: median 0.0e+00 max 0.0e+00  (589 points)
+  patch 4: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at (u-uc)/(um-uc)=0.002 w=0.003 ; |xi|s: median 0.0e+00 max 0.0e+00  (360 points)
+
+T105_k1.4414_1.0550_0.000.npz n (8, 12, 18, 30, 20, 14)  s^2=1.000
+  patch 1: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.994 y/yh=0.9980 ; |xi|s: median 0.0e+00 max 0.0e+00  (203 points)
+  patch 2: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.443 y/yh=0.9979 ; |xi|s: median 0.0e+00 max 0.0e+00  (300 points)
+  patch 3: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=0.607 y/yh=0.9978 ; |xi|s: median 0.0e+00 max 0.0e+00  (493 points)
+  patch 4: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at (u-uc)/(um-uc)=0.002 w=0.004 ; |xi|s: median 0.0e+00 max 0.0e+00  (260 points)
+
+QS105_k1.4414_1.0550_0.000.npz n (10, 14, 20, 32, 24, 16)  s^2=1.000
+  patch 1: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.996 y/yh=0.9982 ; |xi|s: median 0.0e+00 max 0.0e+00  (279 points)
+  patch 2: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.443 y/yh=0.9982 ; |xi|s: median 0.0e+00 max 0.0e+00  (384 points)
+  patch 3: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=0.607 y/yh=0.9981 ; |xi|s: median 0.0e+00 max 0.0e+00  (589 points)
+  patch 4: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at (u-uc)/(um-uc)=0.002 w=0.003 ; |xi|s: median 0.0e+00 max 0.0e+00  (360 points)
+
+T105b_k1.3575_1.0550_0.000.npz n (10, 14, 20, 32, 24, 16)  s^2=1.000
+  patch 1: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.996 y/yh=0.9982 ; |xi|s: median 0.0e+00 max 0.0e+00  (279 points)
+  patch 2: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.443 y/yh=0.9982 ; |xi|s: median 0.0e+00 max 0.0e+00  (384 points)
+  patch 3: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=0.607 y/yh=0.9981 ; |xi|s: median 0.0e+00 max 0.0e+00  (589 points)
+  patch 4: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at (u-uc)/(um-uc)=0.002 w=0.003 ; |xi|s: median 0.0e+00 max 0.0e+00  (360 points)
+
+TK112b_k0.8248_1.1200_1.000.npz n (8, 12, 18, 26, 20, 14)  s^2=1.000
+  patch 1: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.995 y/yh=0.9981 ; |xi|s: median 0.0e+00 max 0.0e+00  (175 points)
+  patch 2: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.552 y/yh=0.9980 ; |xi|s: median 0.0e+00 max 0.0e+00  (260 points)
+  patch 3: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=0.447 y/yh=0.9979 ; |xi|s: median 0.0e+00 max 0.0e+00  (425 points)
+  patch 4: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at (u-uc)/(um-uc)=0.003 w=0.004 ; |xi|s: median 0.0e+00 max 0.0e+00  (260 points)
+
+QS112b_k0.8248_1.1200_1.000.npz n (10, 14, 20, 32, 24, 16)  s^2=1.000
+  patch 1: z=xi^2 s^2: median 0.0e+00 90% 0.0e+00 max 0.0e+00 at x=-0.997 y/yh=0.9988 ; |xi|s: median 0.0e+00 max 0.0e+00  (279 points)

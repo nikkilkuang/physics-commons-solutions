@@ -1,0 +1,37 @@
+
+== X12s_k0.2040_1.0192_1.200.npz  kappa 0.2040 O1 1.0192 O2 1.200  a 0.6600 yh -2.999 n (20,24,52) mx 3.0 mxo 3.0 logv 1
+   patch 1: |Ric+4g| (frame): median 1.0e-01 90% 7.1e-01 max 1.5e+00 ;  /(4 max|Riem|): median 7.0e-03 90% 2.7e-02 max 6.4e-02 ; max|Riem| 1.0..2.0e+01 ; worst at x=-0.430 y/yh=0.970
+   patch 2: |Ric+4g| (frame): median 2.3e-01 90% 5.7e-01 max 9.3e-01 ;  /(4 max|Riem|): median 1.6e-02 90% 4.2e-02 max 7.1e-02 ; max|Riem| 1.2..6.3e+00 ; worst at x=0.949 y/yh=0.691
+   S own 65.263003  stored 65.263003  rel 9.6e-11  | kappa(x)/kappa-1: max 2.4e-03 (stored 8.2e-04)
+   J1 Komar at horizon,1/4,1/2,3/4,0.9: -477.99 -478.735 -478.754 -478.77 -478.824  stored 477.99  spread 1.7e-03
+   J2 Komar: -9.01528 -9.02712 -9.02797 -9.02854 -9.0332  stored 9.01528  spread 2.0e-03
+   conical defects 2pi/period-1 on outer phi axis, inner phi axis, psi axis: max 6.4e-02 2.0e-04 1.0e-03  stored axes [0.0017279065903846869, 0.0003655325228615336, 0.0007878270053900405]  xi2 stored 0.0013000144929766887
+
+== A101r_k0.8574_1.0200_0.000.npz  kappa 0.8574 O1 1.0200 O2 0.000  a 0.7694 yh -11.625 n (20,28,30) mx 3.0 mxo 3.0 logv 1
+   patch 1: |Ric+4g| (frame): median 1.9e-02 90% 2.1e-01 max 6.6e-01 ;  /(4 max|Riem|): median 9.9e-04 90% 7.9e-03 max 2.0e-02 ; max|Riem| 1.0..2.8e+01 ; worst at x=-0.864 y/yh=0.912
+   patch 2: |Ric+4g| (frame): median 3.9e-02 90% 1.7e-01 max 7.6e-01 ;  /(4 max|Riem|): median 2.4e-03 90% 1.1e-02 max 2.1e-02 ; max|Riem| 1.0..1.1e+01 ; worst at x=0.952 y/yh=0.340
+   S own 38.488418  stored 38.488418  rel 1.1e-12  | kappa(x)/kappa-1: max 4.2e-04 (stored 4.2e-04)
+   J1 Komar at horizon,1/4,1/2,3/4,0.9: -327.834 -327.822 -327.81 -327.809 -327.811  stored 327.834  spread 7.6e-05
+   conical defects 2pi/period-1 on outer phi axis, inner phi axis, psi axis: max 6.0e-04 2.4e-04 1.5e-03  stored axes [5.9537017028987727e-05, 0.0004724568652507699, 1.1372989662250532e-06]  xi2 stored 0.0011128836322238144
+
+== K103k_k0.2308_1.0300_1.200.npz  kappa 0.2308 O1 1.0300 O2 1.200  a 0.6043 yh -2.726 n (14,24,36) mx 3.0 mxo 3.0 logv 1
+   patch 1: |Ric+4g| (frame): median 2.5e-03 90% 1.1e-02 max 2.6e-02 ;  /(4 max|Riem|): median 1.2e-04 90% 5.3e-04 max 1.2e-03 ; max|Riem| 1.0..2.8e+01 ; worst at x=-0.748 y/yh=0.984
+   patch 2: |Ric+4g| (frame): median 1.1e-03 90% 3.5e-03 max 5.8e-03 ;  /(4 max|Riem|): median 7.4e-05 90% 2.4e-04 max 4.5e-04 ; max|Riem| 1.3..7.1e+00 ; worst at x=0.741 y/yh=0.952
+   S own 37.877999  stored 37.877999  rel 3.3e-11  | kappa(x)/kappa-1: max 5.0e-04 (stored 1.6e-05)
+   J1 Komar at horizon,1/4,1/2,3/4,0.9: -191.631 -191.635 -191.635 -191.635 -191.635  stored 191.631  spread 2.3e-05
+   J2 Komar: -4.68248 -4.68252 -4.68252 -4.68254 -4.68254  stored 4.68248  spread 1.4e-05
+   conical defects 2pi/period-1 on outer phi axis, inner phi axis, psi axis: max 2.7e-02 3.4e-07 9.1e-04  stored axes [1.9436981788523156e-06, 4.874686694300578e-07, 6.5984122586959515e-06]  xi2 stored 2.2623508966342565e-06
+Traceback (most recent call last):
+  File "reviews/review5b_scripts/check_sol.py", line 48, in <module>
+    for fn in sys.argv[2:]: ring(fn,int(sys.argv[1]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "reviews/review5b_scripts/check_sol.py", line 16, in ring
+    r=MRing(fn); rng=np.random.default_rng(3); rc=rec(fn,r.kap,r.O1,r.O2); yh=r.yh
+      ^^^^^^^^^
+  File "reviews/review5b_scripts/mymetric.py", line 27, in __init__
+    z=np.load(fn); g=lambda k,d=None: z[k] if k in z else d; s.fn=fn; s.a=float(z['a']); s.yh=float(z['yh']); s.n1,s.n2,s.m=int(z['n1']),int(z['n2']),int(z['m']); s.c=float(z['c']); s.kap,s.O1,s.O2=float(z['kap']),float(z['O1']),float(z['O2']); s.spin=int(z['spin']); s.mp=float(g('mp',1.)); s.mx=float(g('mx',1.)); s.mxo=float(g('mxo',1.)); s.logv=int(g('logv',0))
+      ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 451, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'scratch/keep/K120e_k0.2419*npz'

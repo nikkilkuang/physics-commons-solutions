@@ -1,0 +1,16 @@
+kappa>=2O1, O2=0   n=162 (distinct 133) max ratio 0.3633 at (2.825,1.4000,0.00) margin min 0.0118, negative 0
+kappa>=2O1, O2>0   n=36 (distinct 33) max ratio 0.3463 at (4.000,2.0000,0.06) margin min 0.0338, negative 0
+kappa>=O1, O2>0    n=133 (distinct 122) max ratio 0.4972 at (1.136,1.1200,0.50) margin min -0.0142, negative 7
+mixed selection of sec6_numbers: n=295, max ratio 0.4972, min margin -0.0142, negative margins 7
+   (2.0000,1.4000,1.70) TS140 m=-0.0142 ratio 0.3546
+   (2.0000,1.4000,1.58) TS140 m=-0.0110 ratio 0.3632
+   (2.0000,1.4000,1.45) TS140 m=-0.0075 ratio 0.3724
+   (2.1843,2.0000,1.80) TK200b m=-0.0056 ratio 0.3685
+   (2.0000,1.4000,1.36) TS140 m=-0.0055 ratio 0.3771
+   (2.0000,1.4000,1.30) TK140b m=-0.0040 ratio 0.3807
+   (2.0000,1.4000,1.30) TS140 m=-0.0040 ratio 0.3807
+   (2.0000,1.4000,1.15) TS140 m=0.0000 ratio 0.3895
+   (2.1843,2.0000,1.00) TK200a m=0.0011 ratio 0.3860
+   (2.0000,1.4000,0.98) TS140 m=0.0041 ratio 0.3975
+   (1.8835,1.4000,1.30) TK140b m=0.0061 ratio 0.3891
+   (2.0000,1.4000,0.85) TS140 m=0.0076 ratio 0.4034

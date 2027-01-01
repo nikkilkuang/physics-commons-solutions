@@ -1,0 +1,6 @@
+closed form of E-J1-J2: max rel err 4.0e-10
+reviews/review3_scripts/code_snapshot/gg_entropy.py:53: RuntimeWarning: divide by zero encountered in divide
+  A=np.where(q>0,(q+A)/2,2*y*(1+k1)/(A-q)); B=np.where(q>0,(q+B)/2,2*y*(1+k2)/(B-q)); return A,B
+|Omega|<=1 holes: n=2670 phases [0] max rel err S 1.8e-13 nan 0  largest S 2.7e+17
+Omega_1>1 holes: n=250, min S*/S_K-1 = 1.24e-07, nan 0 phases {np.int64(1): np.int64(246), np.int64(2): np.int64(4)}
+random search over 300000 holes inside the gas cone, 150 charges: max S_found/S* = 0.998924, violations = 0

@@ -1,0 +1,230 @@
+rings, Omega1 varies: pair of lines (Omega1,Omega2): kappa range of the test; defect of Phi / interp. at the coldest common kappa; largest |defect|; number of kappa (not used)
+   (1.02,0)-(1.03,0): kappa=0.838-2.600; +1.4e-04 / 3e-06; 2.5e-04; 13 (0)
+   (1.03,0)-(1.05,0): kappa=0.711-2.600; +2.4e-04 / 3e-05; 6.3e-04; 14 (0)
+   (1.05,0)-(1.07,0): kappa=0.620-2.100; +6.7e-05 / 1e-05; 7.6e-05; 14 (0)
+   (1.07,0)-(1.1,0): kappa=0.598-2.100; +3.0e-06 / 9e-06; 3.1e-05; 14 (0)
+   (1.1,0)-(1.15,0): kappa=0.587-1.900; +1.0e-04 / 9e-06; 1.0e-04; 13 (0)
+   (1.15,0)-(1.2,0): kappa=0.582-1.900; +5.8e-05 / 1e-05; 5.8e-05; 13 (0)
+   (1.2,0)-(1.3,0): kappa=0.582-3.000; -3.9e-04 / 3e-05; 1.0e-03; 18 (0)
+   (1.3,0)-(1.4,0): kappa=0.596-2.300; +9.8e-05 / 4e-06; 1.3e-03; 15 (0)
+   (1.4,0)-(1.5,0): kappa=0.768-2.000; +1.1e-03 / 2e-06; 1.5e-03; 11 (0)
+   (1.5,0)-(1.7,0): kappa=0.964-2.000; +7.1e-06 / 7e-06; 2.4e-05; 9 (0)
+   (1.7,0)-(2,0): kappa=1.113-3.600; -2.2e-04 / 5e-05; 2.2e-04; 13 (0)
+   (2,0)-(2.4,0): kappa=1.255-3.600; -5.2e-04 / 7e-05; 5.2e-04; 12 (0)
+   (2.4,0)-(2.8,0): kappa=1.466-3.600; -4.8e-04 / 5e-05; 4.8e-04; 10 (0)
+   (2.8,0)-(3.5,0): kappa=1.700-4.157; -8.6e-04 / 7e-05; 8.6e-04; 10 (0)
+   (1.03,0.4)-(1.05,0.4): kappa=0.752-1.613; -6.0e-05 / 1e-05; 7.2e-05; 9 (0)
+   (1.05,0.4)-(1.07,0.4): kappa=0.626-1.651; -6.4e-05 / 1e-05; 7.4e-05; 11 (0)
+   (1.07,0.4)-(1.1,0.4): kappa=0.601-1.656; -3.6e-05 / 4e-06; 3.6e-05; 12 (0)
+   (1.1,0.4)-(1.15,0.4): kappa=0.630-1.520; +5.7e-05 / 2e-05; 5.7e-05; 10 (0)
+   (1.15,0.4)-(1.2,0.4): kappa=0.571-1.651; +6.1e-05 / 6e-06; 6.1e-05; 12 (0)
+   (1.03,0.7)-(1.05,0.7): kappa=0.699-1.613; -5.1e-05 / 4e-06; 5.1e-05; 10 (0)
+   (1.05,0.7)-(1.07,0.7): kappa=0.518-1.651; +5.6e-05 / 8e-06; 5.6e-05; 13 (0)
+   (1.07,0.7)-(1.1,0.7): kappa=0.537-1.656; +8.0e-06 / 2e-08; 4.6e-05; 13 (0)
+   (1.1,0.7)-(1.15,0.7): kappa=0.518-1.677; -2.1e-05 / 2e-05; 3.5e-04; 13 (0)
+   (1.15,0.7)-(1.2,0.7): kappa=0.518-1.651; -1.0e-05 / 1e-05; 1.6e-05; 13 (0)
+   (1.2,0.7)-(2,0.7): kappa=1.116-1.651; -1.8e-03 / 3e-04; 1.8e-03; 5 (0)
+   (1.03,1)-(1.05,1): kappa=0.445-1.613; -1.4e-04 / 6e-06; 1.4e-04; 14 (0)
+   (1.05,1)-(1.07,1): kappa=0.399-1.651; +9.1e-05 / 8e-06; 9.1e-05; 16 (0)
+   (1.07,1)-(1.1,1): kappa=0.399-1.656; +2.2e-04 / 1e-05; 2.2e-04; 16 (0)
+   (1.1,1)-(1.15,1): kappa=0.412-1.677; +1.1e-04 / 2e-05; 4.2e-04; 16 (0)
+   (1.15,1)-(1.2,1): kappa=0.436-1.651; +1.3e-05 / 4e-06; 2.8e-05; 15 (0)
+   (1.2,1)-(2.8,1): kappa=1.440-1.440; -5.6e-03 / 2e-03; 5.6e-03; 1 (2)
+   (1.03,1.1)-(1.05,1.1): kappa=0.378-0.443; -1.6e-04 / 5e-05; 1.6e-04; 3 (0)
+   (1.03,1.2)-(1.05,1.2): kappa=0.217-1.613; -3.3e-04 / 9e-05; 3.3e-04; 22 (0)
+   (1.05,1.2)-(1.07,1.2): kappa=0.235-1.651; +1.9e-04 / 6e-05; 1.9e-04; 21 (0)
+   (1.07,1.2)-(1.1,1.2): kappa=0.264-1.656; +2.2e-04 / 3e-05; 2.2e-04; 20 (0)
+   (1.1,1.2)-(1.15,1.2): kappa=0.310-1.518; +1.9e-04 / 1e-05; 1.9e-04; 17 (0)
+   (1.15,1.2)-(1.2,1.2): kappa=0.361-1.651; +8.6e-05 / 5e-06; 9.6e-05; 17 (0)
+   (1.03,1.25)-(1.05,1.25): kappa=0.170-0.301; +3.0e-04 / 3e-04; 3.0e-04; 7 (0)
+   (1.05,1.3)-(1.07,1.3): kappa=0.162-0.340; +3.6e-05 / 8e-05; 5.9e-05; 9 (0)
+   (1.07,1.3)-(1.1,1.3): kappa=0.187-0.348; -2.5e-05 / 2e-04; 6.5e-05; 8 (0)
+   (1.1,1.3)-(1.2,1.3): kappa=0.259-0.353; -1.0e-03 / 1e-04; 1.0e-03; 5 (0)
+   (1.05,1.5)-(1.4,1.5): too far apart (7)
+   (1.4,1.5)-(1.7,1.5): kappa=0.900-1.522; +1.2e-03 / 1e-03; 2.7e-03; 7 (0)
+rings, Omega2 varies: pair of lines (Omega1,Omega2): kappa range of the test; defect of Phi / interp. at the coldest common kappa; largest |defect|; number of kappa (not used)
+   (1.03,0.4)-(1.03,0.7): kappa=0.752-1.613; +4.1e-04 / 6e-04; 6.5e-04; 9 (0)
+   (1.03,0.7)-(1.03,1): kappa=0.699-1.613; -3.5e-03 / 9e-04; 3.5e-03; 9 (1)
+   (1.03,1)-(1.03,1.1): kappa=0.445-0.480; -7.1e-04 / 1e-03; 1.0e-03; 2 (0)
+   (1.03,1.15)-(1.03,1.2): kappa=0.498-0.498; +3.8e-05 / 5e-05; 3.8e-05; 1 (0)
+   (1.05,0.4)-(1.05,0.7): kappa=0.626-1.651; +1.6e-04 / 4e-04; 9.8e-04; 11 (0)
+   (1.05,0.7)-(1.05,1): kappa=0.518-1.651; +7.8e-03 / 2e-03; 7.8e-03; 13 (0)
+   (1.05,1)-(1.05,1.1): kappa=0.365-0.480; +1.3e-03 / 3e-05; 1.4e-03; 4 (0)
+   (1.05,1.1)-(1.05,1.2): kappa=0.320-0.480; +2.8e-03 / 4e-04; 2.8e-03; 6 (0)
+   (1.05,1.2)-(1.05,1.25): kappa=0.214-1.651; -3.3e-04 / 2e-03; 1.1e-03; 6 (0)
+   (1.05,1.25)-(1.05,1.3): kappa=0.235-0.340; +1.1e-03 / 1e-03; 1.1e-03; 5 (0)
+   (1.05,1.3)-(1.05,1.5): too far apart (4)
+   (1.07,0.4)-(1.07,0.7): kappa=0.601-1.656; -5.3e-05 / 5e-04; 5.9e-04; 12 (0)
+   (1.07,0.7)-(1.07,1): kappa=0.648-1.656; -1.7e-03 / 7e-04; 1.7e-03; 11 (3)
+   (1.07,1)-(1.07,1.2): kappa=0.641-1.656; +2.1e-03 / 6e-04; 2.1e-03; 11 (2)
+   (1.1,0.4)-(1.1,0.7): kappa=0.556-1.682; -6.4e-04 / 3e-04; 6.4e-04; 13 (0)
+   (1.1,0.7)-(1.1,1): kappa=0.483-1.682; +2.6e-03 / 2e-04; 3.2e-03; 14 (0)
+   (1.1,1)-(1.1,1.2): kappa=0.388-1.682; +4.8e-03 / 1e-03; 4.8e-03; 16 (0)
+   (1.1,1.2)-(1.1,1.3): kappa=0.264-0.420; -2.0e-03 / 1e-03; 2.1e-03; 6 (0)
+   (1.1,1.3)-(1.1,1.6): too far apart (5)
+   (1.15,0.4)-(1.15,0.7): kappa=0.571-1.677; -1.9e-04 / 2e-04; 1.9e-04; 12 (0)
+   (1.15,0.7)-(1.15,1): kappa=0.518-1.677; +1.5e-03 / 7e-04; 1.5e-03; 13 (0)
+   (1.15,1)-(1.15,1.2): kappa=0.546-1.677; -9.6e-04 / 7e-04; 9.6e-04; 13 (0)
+   (1.2,0.4)-(1.2,0.7): kappa=0.571-1.651; -1.3e-04 / 3e-05; 1.3e-04; 12 (0)
+   (1.2,0.7)-(1.2,1): kappa=0.513-1.651; -3.2e-04 / 5e-04; 3.2e-04; 13 (0)
+   (1.2,1)-(1.2,1.2): kappa=0.436-1.651; +1.6e-03 / 1e-03; 1.6e-03; 15 (0)
+   (1.2,1.4)-(1.2,1.8): kappa=0.706-1.651; -3.4e-03 / 3e-04; 3.4e-03; 8 (7)
+   (1.3,0.45)-(1.3,0.85): kappa=0.696-1.814; +8.6e-05 / 1e-04; 1.1e-04; 11 (0)
+   (1.3,0.85)-(1.3,1.15): kappa=0.615-1.814; +3.3e-04 / 9e-04; 3.3e-04; 12 (0)
+   (1.3,1.15)-(1.3,1.4): kappa=0.615-1.814; -3.5e-04 / 1e-03; 3.5e-04; 12 (0)
+   (1.4,0.5)-(1.4,0.9): kappa=0.696-1.814; +5.4e-05 / 9e-05; 7.3e-05; 11 (0)
+   (1.4,0.9)-(1.4,1.25): kappa=0.696-1.814; -2.9e-04 / 1e-04; 3.2e-04; 11 (0)
+   (1.4,1.25)-(1.4,1.5): kappa=0.677-1.814; -4.2e-04 / 6e-04; 4.2e-04; 11 (0)
+   (1.4,1.5)-(1.4,2): kappa=0.921-1.814; -1.3e-03 / 2e-04; 1.3e-03; 8 (3)
+   (1.7,0.6)-(1.7,1.1): kappa=1.090-2.233; +1.2e-05 / 3e-05; 2.1e-05; 9 (0)
+   (1.7,1.1)-(1.7,1.5): kappa=0.967-2.233; -2.2e-04 / 4e-04; 2.2e-04; 10 (0)
+   (1.7,1.5)-(1.7,1.9): kappa=0.986-2.233; +2.4e-04 / 8e-04; 2.4e-04; 10 (0)
+   (2,0.7)-(2,1.3): kappa=1.116-2.518; -4.7e-05 / 2e-05; 4.7e-05; 10 (0)
+   (2,1.3)-(2,1.8): kappa=1.090-2.518; -2.2e-04 / 4e-04; 2.2e-04; 10 (0)
+   (2,1.8)-(2,2.2): kappa=1.096-2.518; +9.8e-05 / 5e-04; 9.8e-05; 10 (0)
+SUM rings, Omega1 varies: 514 tests, |defect| median 1.6e-05, 90 % below 3.2e-04, largest 5.6e-03 at (1.2,1)-(2.8,1), kappa=1.440
+SUM rings, Omega2 varies: 370 tests, |defect| median 2.8e-05, 90 % below 7.1e-04, largest 7.8e-03 at (1.05,0.7)-(1.05,1), kappa=0.518
+SUM rings, Omega1 varies, both Omega1<1.11, Omega2>1.05 (cold lines): 90 tests, |defect| median 1.4e-05, 90 % below 6.5e-05, largest 3.3e-04 at (1.03,1.2)-(1.05,1.2), kappa=0.217
+SUM rings: 34 comparisons with interp. > 2e-03 are not counted; largest |defect| there 3.5e-02
+
+black Saturns in equilibrium, Omega1 varies: pair of lines (Omega1,Omega2): kappa range of the test; defect of Phi / interp. at the coldest common kappa; largest |defect|; number of kappa (not used)
+   (1.05,0)-(1.07,0): kappa=1.441-3.000; -3.5e-06 / 2e-06; 1.5e-04; 9 (0)
+   (1.07,0)-(1.12,0): kappa=1.357-2.082; +6.5e-05 / 2e-05; 1.1e-04; 6 (0)
+   (1.12,0)-(1.2,0): kappa=1.334-2.082; +7.9e-05 / 4e-04; 1.2e-04; 6 (0)
+   (1.2,0)-(1.4,0): kappa=1.413-2.790; -2.6e-05 / 1e-04; 4.9e-04; 8 (1)
+   (1.4,0)-(1.6,0): kappa=1.521-7.000; -5.7e-04 / 9e-06; 7.0e-04; 13 (4)
+   (1.6,0)-(2,0): kappa=1.983-4.309; -7.6e-05 / 2e-05; 1.3e-03; 8 (6)
+   (2,0)-(2.8,0): kappa=3.823-4.192; +5.6e-04 / 4e-04; 1.6e-03; 2 (0)
+black Saturns in equilibrium, Omega2 varies: pair of lines (Omega1,Omega2): kappa range of the test; defect of Phi / interp. at the coldest common kappa; largest |defect|; number of kappa (not used)
+   (1.12,0.5)-(1.12,1): kappa=1.350-2.080; -8.8e-04 / 6e-04; 8.8e-04; 6 (0)
+   (1.12,1)-(1.12,1.25): kappa=1.403-2.080; +2.9e-04 / 2e-04; 3.7e-04; 5 (0)
+SUM black Saturns in equilibrium, Omega1 varies: 52 tests, |defect| median 1.4e-04, 90 % below 5.7e-04, largest 1.6e-03 at (2,0)-(2.8,0), kappa=4.192
+SUM black Saturns in equilibrium, Omega2 varies: 11 tests, |defect| median 2.4e-04, 90 % below 4.2e-04, largest 8.8e-04 at (1.12,0.5)-(1.12,1), kappa=1.350
+SUM black Saturns in equilibrium: 11 comparisons with interp. > 2e-03 are not counted; largest |defect| there 2.2e-03
+
+rings: lines of the tables of maxima: kappa of the solutions used; kappa at the largest S/S*; closed loops (that compare different lines) reach down to; the test above reaches down to   [graph of the net: 1 connected part(s)]
+   (1.02,0): 0.838-3.000; 0.857; none; 0.838
+   (1.03,0): 0.711-2.600; 0.863; none; 0.711
+   (1.05,0): 0.620-4.500; 0.870; 0.823; 0.620
+   (1.07,0): 0.598-2.100; 0.904; 0.895; 0.598
+   (1.1,0): 0.587-2.600; 0.919; 0.923; 0.587
+   (1.15,0): 0.553-1.900; 0.923; 1.200 (hotter than the maximum); 0.582
+   (1.2,0): 0.582-3.000; 0.972; 1.277 (hotter than the maximum); 0.582
+   (1.3,0): 0.574-4.500; 0.995; 1.100 (hotter than the maximum); 0.582
+   (1.4,0): 0.585-2.300; 1.122; 1.182 (hotter than the maximum); 0.596
+   (1.5,0): 0.768-2.000; 1.100; 1.250 (hotter than the maximum); 0.768
+   (1.7,0): 0.964-3.600; 1.382; 1.409 (hotter than the maximum); 0.964
+   (2,0): 1.113-3.600; 1.558; 1.600 (hotter than the maximum); 1.113
+   (2.4,0): 1.255-3.600; 1.757; 1.920 (hotter than the maximum); 1.255
+   (2.8,0): 1.466-5.600; 2.150; 2.200 (hotter than the maximum); 1.466
+   (3.5,0): 1.700-5.600; 2.733; 2.200; 1.700
+   (1.03,0.4): 0.752-1.613; 0.816; none; 0.752
+   (1.03,0.7): 0.699-1.613; 0.699; none; 0.699
+   (1.03,1): 0.445-1.613; 0.497; none; 0.445
+   (1.03,1.1): 0.349-0.480; 0.380; none; 0.378
+   (1.03,1.15): 0.304-0.498; 0.314; none; 0.498 (hotter than the maximum)
+   (1.03,1.2): 0.216-1.613; 0.228; none; 0.217
+   (1.03,1.25): 0.167-0.301; 0.167; none; 0.170 (hotter than the maximum)
+   (1.05,0.4): 0.626-1.651; 0.834; 0.823; 0.626
+   (1.05,0.7): 0.518-1.651; 0.742; 0.823 (hotter than the maximum); 0.518
+   (1.05,1): 0.365-1.651; 0.500; none; 0.365
+   (1.05,1.1): 0.320-0.480; 0.409; none; 0.320
+   (1.05,1.2): 0.214-1.651; 0.268; none; 0.214
+   (1.05,1.25): 0.158-1.651; 0.163; 0.172 (hotter than the maximum); 0.170 (hotter than the maximum)
+   (1.05,1.3): 0.162-0.340; 0.162; 0.169 (hotter than the maximum); 0.162
+   (1.05,1.5): 0.252-1.651; 0.260; none; none
+   (1.07,0.4): 0.601-1.656; 0.836; none; 0.601
+   (1.07,0.7): 0.489-1.656; 0.742; 0.780 (hotter than the maximum); 0.518
+   (1.07,1): 0.399-1.656; 0.538; none; 0.399
+   (1.07,1.2): 0.231-1.656; 0.302; 0.500 (hotter than the maximum); 0.235
+   (1.07,1.3): 0.150-0.380; 0.150; none; 0.162 (hotter than the maximum)
+   (1.1,0.4): 0.556-1.682; 0.850; none; 0.556
+   (1.1,0.7): 0.483-1.682; 0.742; 0.780 (hotter than the maximum); 0.483
+   (1.1,1): 0.388-1.682; 0.571; 0.600 (hotter than the maximum); 0.388
+   (1.1,1.2): 0.264-1.682; 0.344; 0.500 (hotter than the maximum); 0.264
+   (1.1,1.3): 0.187-0.420; 0.187; none; 0.187
+   (1.1,1.6): 0.263-1.682; 0.295; none; none
+   (1.15,0.4): 0.571-1.677; 0.922; none; 0.571
+   (1.15,0.7): 0.518-1.677; 0.780; 0.780; 0.518
+   (1.15,1): 0.412-1.677; 0.600; 0.600; 0.412
+   (1.15,1.2): 0.310-1.677; 0.403; 0.500 (hotter than the maximum); 0.310
+   (1.2,0.4): 0.571-1.651; 0.908; none; 0.571
+   (1.2,0.7): 0.513-1.651; 0.805; 0.780; 0.513
+   (1.2,1): 0.436-1.651; 0.635; 0.600; 0.436
+   (1.2,1.2): 0.361-1.651; 0.441; 0.500 (hotter than the maximum); 0.361
+   (1.2,1.3): 0.259-0.360; 0.311; none; 0.259
+   (1.2,1.4): 0.251-1.651; 0.251; none; 0.706 (hotter than the maximum)
+   (1.2,1.8): 0.440-1.651; 0.440; none; 0.706 (hotter than the maximum)
+   (1.3,0.45): 0.696-1.814; 0.998; none; 0.696
+   (1.3,0.85): 0.561-1.814; 0.785; none; 0.615
+   (1.3,1.15): 0.615-1.814; 0.615; none; 0.615
+   (1.3,1.4): 0.375-1.814; 0.375; none; 0.615 (hotter than the maximum)
+   (1.4,0.5): 0.660-1.814; 0.998; none; 0.696
+   (1.4,0.9): 0.696-1.814; 0.885; none; 0.696
+   (1.4,1.25): 0.677-1.814; 0.677; 0.840 (hotter than the maximum); 0.677
+   (1.4,1.5): 0.642-1.814; 0.642; none; 0.677 (hotter than the maximum)
+   (1.4,2): 0.677-1.814; 0.677; none; 0.921 (hotter than the maximum)
+   (1.7,0.6): 1.090-2.233; 1.229; none; 1.090
+   (1.7,1.1): 0.967-2.233; 0.967; none; 0.967
+   (1.7,1.5): 0.900-2.233; 0.900; 1.020 (hotter than the maximum); 0.900
+   (1.7,1.9): 0.857-2.233; 0.857; none; 0.986 (hotter than the maximum)
+   (2,0.7): 1.116-2.518; 1.385; none; 1.116
+   (2,1.3): 1.090-2.518; 1.229; none; 1.090
+   (2,1.8): 0.865-2.518; 0.865; none; 1.090 (hotter than the maximum)
+   (2,2.2): 0.911-2.518; 0.911; none; 1.096 (hotter than the maximum)
+   (2.8,1): 1.440-3.474; 2.155; none; 1.440
+   (2.8,1.8): 1.911-3.474; 1.911; none; none
+COV rings, Omega2=0: 15 lines; closed loops: none on 2, hotter than the maximum on 9, reach it on 4; test above: none on 0, hotter on 0, reaches it on 15; neither reaches the maximum on 0: -
+COV rings, Omega2>0: 56 lines; closed loops: none on 39, hotter than the maximum on 12, reach it on 5; test above: none on 3, hotter on 12, reaches it on 41; neither reaches the maximum on 15: (1.03,1.15) (1.03,1.25) (1.05,1.25) (1.05,1.5) (1.07,1.3) (1.1,1.6) (1.2,1.4) (1.2,1.8) (1.3,1.4) (1.4,1.5) (1.4,2) (1.7,1.9) (2,1.8) (2,2.2) (2.8,1.8)
+   two lines only: (1.03,1.15), maximum at kappa=0.314: coldest common kappa 0.314, 1 partner(s), largest |defect| there 1.1e-03 with (1.03,1.2); at any kappa 3.1e-03 with (1.03,1) at 0.498
+   two lines only: (1.03,1.25), maximum at kappa=0.167: coldest common kappa 0.170, 1 partner(s), largest |defect| there 5.9e-04 with (1.05,1.25); at any kappa 2.6e-03 with (1.03,1.2) at 0.224
+   two lines only: (1.05,1.25), maximum at kappa=0.163: coldest common kappa 0.163, 1 partner(s), largest |defect| there 3.0e-03 with (1.05,1.3); at any kappa 4.4e-03 with (1.05,1.5) at 0.340
+   two lines only: (1.05,1.5), maximum at kappa=0.260: coldest common kappa 0.265, 1 partner(s), largest |defect| there 4.3e-03 with (1.05,1.3); at any kappa 5.9e-03 with (1.05,1.2) at 0.388
+   two lines only: (1.07,1.3), maximum at kappa=0.150: coldest common kappa 0.169, 1 partner(s), largest |defect| there 1.7e-04 with (1.05,1.3); at any kappa 7.4e-03 with (1.07,1.2) at 0.247
+   two lines only: (1.1,1.6), maximum at kappa=0.295: coldest common kappa 0.295, 1 partner(s), largest |defect| there 2.6e-03 with (1.1,1.3); at any kappa 4.2e-03 with (1.1,1.2) at 0.573
+   two lines only: (1.2,1.4), maximum at kappa=0.251: coldest common kappa 0.266, 1 partner(s), largest |defect| there 4.4e-04 with (1.2,1.3); at any kappa 6.5e-03 with (1.3,1.4) at 0.423
+   two lines only: (1.2,1.8), maximum at kappa=0.440: coldest common kappa 0.440, 1 partner(s), largest |defect| there 2.3e-03 with (1.2,1.4); at any kappa 2.6e-03 with (1.2,1.4) at 0.567
+   two lines only: (1.3,1.4), maximum at kappa=0.375: coldest common kappa 0.375, 1 partner(s), largest |defect| there 1.5e-03 with (1.2,1.4); at any kappa 9.1e-03 with (1.3,0.85) at 0.594
+   two lines only: (1.4,1.5), maximum at kappa=0.642: coldest common kappa 0.695, 2 partner(s), largest |defect| there 9.5e-04 with (1.4,1.25); at any kappa 4.0e-03 with (1.7,1.5) at 1.814
+   two lines only: (1.4,2), maximum at kappa=0.677: coldest common kappa 0.689, 1 partner(s), largest |defect| there 5.2e-04 with (1.4,1.5); at any kappa 9.3e-04 with (1.4,1.5) at 1.125
+   two lines only: (1.7,1.9), maximum at kappa=0.857: coldest common kappa 0.967, 1 partner(s), largest |defect| there 6.7e-04 with (1.7,1.5); at any kappa 6.7e-04 with (1.7,1.5) at 0.967
+   two lines only: (2,1.8), maximum at kappa=0.865: coldest common kappa 0.946, 1 partner(s), largest |defect| there 7.9e-04 with (2,2.2); at any kappa 9.7e-04 with (2.8,1.8) at 2.518
+   two lines only: (2,2.2), maximum at kappa=0.911: coldest common kappa 0.911, 1 partner(s), largest |defect| there 1.0e-03 with (2,1.8); at any kappa 1.0e-03 with (2,1.8) at 0.911
+   two lines only: (2.8,1.8), maximum at kappa=1.911: coldest common kappa 1.911, 1 partner(s), largest |defect| there 2.4e-04 with (2,1.8); at any kappa 1.3e-03 with (2,1.8) at 2.430
+SUM two lines only, rings: of 15 lines that the other tests do not follow to the maximum 10 are followed to within 3 % in kappa; no partner for 0; hotter, kappa reached (kappa of the largest S/S*): (1.07,1.3):0.169(0.150) (1.2,1.4):0.266(0.251) (1.4,1.5):0.695(0.642) (1.7,1.9):0.967(0.857) (2,1.8):0.946(0.865); largest |defect| at the coldest common kappa 4.3e-03 at (1.05,1.5), at any kappa 9.1e-03
+
+black Saturns in equilibrium: lines of the tables of maxima: kappa of the solutions used; kappa at the largest S/S*; closed loops (that compare different lines) reach down to; the test above reaches down to   [graph of the net: 1 connected part(s)]
+   (1.055,0): 1.441-3.000; 1.441; none; 1.441
+   (1.075,0): 1.357-3.000; 1.357; none; 1.357
+   (1.2,0): 1.282-5.000; 1.282; none; 1.334 (hotter than the maximum)
+   (1.4,0): 1.190-8.000; 1.396; none; 1.413 (hotter than the maximum)
+   (1.6,0): 1.521-7.000; 1.521; none; 1.521
+   (2,0): 1.983-8.000; 1.983; none; 1.983
+   (2.8,0): 3.823-10.000; 3.823; none; 3.823
+   (1.12,0.5): 1.136-2.080; 1.136; none; 1.350 (hotter than the maximum)
+   (1.12,1): 0.777-2.080; 0.777; none; 1.350 (hotter than the maximum)
+   (1.12,1.25): 0.600-2.080; 0.600; none; 1.403 (hotter than the maximum)
+   (1.2,0.5): 1.092-2.000; 1.092; none; none
+   (1.2,1): 0.793-2.000; 0.931; none; none
+   (1.4,0.7): 1.545-2.000; 1.545; none; none
+   (2,1): 2.184-4.000; 2.184; none; none
+   (2,1.8): 1.861-4.000; 1.861; none; none
+COV black Saturns in equilibrium, Omega2=0: 7 lines; closed loops: none on 7, hotter than the maximum on 0, reach it on 0; test above: none on 0, hotter on 2, reaches it on 5; neither reaches the maximum on 2: (1.2,0) (1.4,0)
+COV black Saturns in equilibrium, Omega2>0: 8 lines; closed loops: none on 8, hotter than the maximum on 0, reach it on 0; test above: none on 5, hotter on 3, reaches it on 0; neither reaches the maximum on 8: (1.12,0.5) (1.12,1) (1.12,1.25) (1.2,0.5) (1.2,1) (1.4,0.7) (2,1) (2,1.8)
+   two lines only: (1.2,0), maximum at kappa=1.282: coldest common kappa 1.282, 2 partner(s), largest |defect| there 8.4e-04 with (1.4,0); at any kappa 8.0e-03 with (1.075,0) at 2.506
+   two lines only: (1.4,0), maximum at kappa=1.396: coldest common kappa 1.396, 1 partner(s), largest |defect| there 2.0e-03 with (1.2,0); at any kappa 1.4e-02 with (2,0) at 7.385
+   two lines only: (1.12,0.5), maximum at kappa=1.136: coldest common kappa 1.136, 2 partner(s), largest |defect| there 2.9e-03 with (1.12,1); at any kappa 2.9e-03 with (1.12,1) at 1.136
+   two lines only: (1.12,1), maximum at kappa=0.777: coldest common kappa 0.825, 1 partner(s), largest |defect| there 2.4e-04 with (1.2,1); at any kappa 3.2e-03 with (1.12,0.5) at 1.136
+   two lines only: (1.12,1.25), maximum at kappa=0.600: coldest common kappa 1.333, 1 partner(s), largest |defect| there 1.3e-04 with (1.12,1); at any kappa 4.5e-04 with (1.12,1) at 1.564
+   two lines only: (1.2,0.5), maximum at kappa=1.092: coldest common kappa 1.092, 1 partner(s), largest |defect| there 1.3e-03 with (1.2,1); at any kappa 1.3e-03 with (1.2,1) at 1.092
+   two lines only: (1.2,1), maximum at kappa=0.931: coldest common kappa 0.931, 1 partner(s), largest |defect| there 2.0e-04 with (1.12,1); at any kappa 1.4e-03 with (1.2,0.5) at 1.092
+   two lines only: (1.4,0.7), maximum at kappa=1.545: no partner
+   two lines only: (2,1), maximum at kappa=2.184: no partner
+   two lines only: (2,1.8), maximum at kappa=1.861: no partner
+SUM two lines only, black Saturns in equilibrium: of 10 lines that the other tests do not follow to the maximum 5 are followed to within 3 % in kappa; no partner for 3; hotter, kappa reached (kappa of the largest S/S*): (1.12,1):0.825(0.777) (1.12,1.25):1.333(0.600); largest |defect| at the coldest common kappa 2.9e-03 at (1.12,0.5), at any kappa 1.4e-02
+
+SUM loops, rings with one spin: in 53 of 111 the two runs follow the same line where they meet (overlap: tests only the function integrated along this line)
+SUM loops, rings with two spins: in 67 of 98 the two runs follow the same line where they meet (overlap: tests only the function integrated along this line)
+SUM loops, Saturns: in 32 of 32 the two runs follow the same line where they meet (overlap: tests only the function integrated along this line)
+SUM effect, rings: d ln(S*)/d ln(Phi) at fixed S, J1, J2 between 0.357 and 0.546 (all 2063 solutions)
+SUM effect, black Saturns in equilibrium: d ln(S*)/d ln(Phi) at fixed S, J1, J2 between 0.351 and 0.536 (all 308 solutions)

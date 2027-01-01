@@ -1,0 +1,2 @@
+(a) pure AdS, should vanish: {'Gibbs': '0', 'homog': '0', 'M': '0', 'S': '0', 'J2': '0', 'J1': '0', 'gen': '0.0e+00', 'K': '0'}
+(b) 285265 equilibria around holes with |Omega_ci|<=1 (149500 with horizon radius < .7): smallest |Omega_r|-1 9.9e-13; smallest (M_r-|J_r|)/2F_r 1.384206; smallest (S*-S_c-S_r)/S_r 131; smallest (S*-S_c) T_c/delta_r 0.9532, 1.0007, 1.0014 for delta_r/E_c < 1e-3, 1e-4, 1e-5

@@ -1,0 +1,100 @@
+
+O2=0.0
+   e=0.2000: max (local fit) 0.5885 at kappa 0.9715; largest stored 0.5885; coldest stored kappa 0.5818 ratio 0.4721
+   e=0.1500: max (local fit) 0.6035 at kappa 0.9225; largest stored 0.6035; coldest stored kappa 0.5285 ratio 0.4518
+   e=0.1000: max (local fit) 0.6233 at kappa 0.9065; largest stored 0.6231; coldest stored kappa 0.5108 ratio 0.4519
+   e=0.0700: max (local fit) 0.6387 at kappa 0.8905; largest stored 0.6387; coldest stored kappa 0.5978 ratio 0.5219
+   e=0.0500: max (local fit) 0.6515 at kappa 0.8843; largest stored 0.6511; coldest stored kappa 0.6204 ratio 0.5435
+   e=0.0300: max (local fit) 0.6683 at kappa 0.8731; largest stored 0.6682; coldest stored kappa 0.7784 ratio 0.6443
+   e=0.0200: max (local fit) 0.6797 at kappa 0.8667; largest stored 0.6793; coldest stored kappa 0.8294 ratio 0.6729
+      quadratic in e^0.50 through the 4 smallest e: e->0: 0.737  (rms 9e-06)
+      quadratic in e^0.50 through the 5 smallest e: e->0: 0.735  (rms 8e-05)
+      quadratic in e^0.60 through the 4 smallest e: e->0: 0.728  (rms 4e-05)
+      quadratic in e^0.60 through the 5 smallest e: e->0: 0.725  (rms 2e-04)
+      quadratic in e^0.75 through the 4 smallest e: e->0: 0.717  (rms 1e-04)
+      quadratic in e^0.75 through the 5 smallest e: e->0: 0.714  (rms 3e-04)
+      quadratic in e^1.00 through the 4 smallest e: e->0: 0.705  (rms 3e-04)
+      quadratic in e^1.00 through the 5 smallest e: e->0: 0.701  (rms 6e-04)
+   transversal runs:
+      A102c kap 0.9124 O1 1.0200 ratio 0.6705 z 3.5e-05 kerr 2.2e-05 n [20, 28, 30]
+      A102c kap 0.8814 O1 1.0200 ratio 0.6790 z 2.6e-04 kerr 7.8e-05 n [20, 28, 30]
+      A102c kap 0.8574 O1 1.0200 ratio 0.6792 z 6.6e-03 kerr 1.1e-04 n [20, 28, 30]
+      A102c kap 0.8294 O1 1.0200 ratio 0.6729 z 8.1e-02 kerr 1.9e-04 n [20, 28, 30]
+      A101r kap 0.8574 O1 1.0200 ratio 0.6793 z 1.1e-03 kerr 4.2e-04 n [20, 28, 30]
+      A101r kap 0.8578 O1 1.0190 ratio 0.6782 z 3.0e-02 kerr 2.8e-05 n [20, 28, 30]
+      A101r kap 0.8582 O1 1.0183 ratio 0.6787 z 4.3e-02 kerr 5.4e-05 n [20, 28, 30]
+
+O2=1.0
+   e=0.2000: max (local fit) 0.5930 at kappa 0.6373; largest stored 0.5930; coldest stored kappa 0.3982 ratio 0.5135
+   e=0.1500: max (local fit) 0.6103 at kappa 0.6000; largest stored 0.6103; coldest stored kappa 0.3828 ratio 0.5273
+   e=0.1000: max (local fit) 0.6326 at kappa 0.5707; largest stored 0.6326; coldest stored kappa 0.3876 ratio 0.5646
+   e=0.0700: max (local fit) 0.6514 at kappa 0.5286; largest stored 0.6512; coldest stored kappa 0.3850 ratio 0.5854
+   e=0.0500: max (local fit) 0.6671 at kappa 0.5107; largest stored 0.6668; coldest stored kappa 0.3650 ratio 0.5846
+   e=0.0300: max (local fit) 0.6880 at kappa 0.4927; largest stored 0.6880; coldest stored kappa 0.4452 ratio 0.6747
+      quadratic in e^0.50 through the 4 smallest e: e->0: 0.770  (rms 5e-05)
+      quadratic in e^0.50 through the 5 smallest e: e->0: 0.773  (rms 1e-04)
+      quadratic in e^0.60 through the 4 smallest e: e->0: 0.757  (rms 8e-05)
+      quadratic in e^0.60 through the 5 smallest e: e->0: 0.757  (rms 8e-05)
+      quadratic in e^0.75 through the 4 smallest e: e->0: 0.742  (rms 2e-04)
+      quadratic in e^0.75 through the 5 smallest e: e->0: 0.739  (rms 3e-04)
+      quadratic in e^1.00 through the 4 smallest e: e->0: 0.725  (rms 3e-04)
+      quadratic in e^1.00 through the 5 smallest e: e->0: 0.720  (rms 8e-04)
+   transversal runs:
+      X10r  kap 0.4965 O1 1.0300 ratio 0.6879 z 8.8e-06 kerr 3.0e-05 n [14, 24, 34]
+      X10r  kap 0.4947 O1 1.0285 ratio 0.6897 z 2.9e-05 kerr 3.1e-05 n [14, 24, 34]
+      X10r  kap 0.4938 O1 1.0279 ratio 0.6907 z 5.3e-06 kerr 3.1e-05 n [14, 24, 34]
+      X10r  kap 0.4928 O1 1.0271 ratio 0.6917 z 6.3e-06 kerr 2.3e-05 n [14, 24, 34]
+      X10r  kap 0.4916 O1 1.0261 ratio 0.6929 z 9.5e-06 kerr 2.2e-05 n [14, 24, 34]
+      X10r  kap 0.4901 O1 1.0251 ratio 0.6944 z 2.1e-05 kerr 2.3e-05 n [14, 24, 34]
+      X10r  kap 0.4883 O1 1.0239 ratio 0.6961 z 1.4e-04 kerr 2.5e-05 n [14, 24, 34]
+      X10r  kap 0.4862 O1 1.0225 ratio 0.6980 z 1.2e-03 kerr 2.8e-05 n [14, 24, 34]
+      X10s  kap 0.4862 O1 1.0225 ratio 0.6980 z 4.9e-05 kerr 5.0e-05 n [22, 24, 44]
+      X10s  kap 0.4848 O1 1.0214 ratio 0.6997 z 2.9e-05 kerr 2.2e-06 n [22, 24, 44]
+      X10r  kap 0.4836 O1 1.0209 ratio 0.7000 z 1.2e-02 kerr 3.3e-05 n [14, 24, 34]
+      X10s  kap 0.4832 O1 1.0201 ratio 0.7016 z 4.1e-05 kerr 3.1e-06 n [22, 24, 44]
+      X10r  kap 0.4820 O1 1.0200 ratio 0.7012 z 1.0e-02 kerr 1.6e-05 n [14, 24, 34]
+      X10r  kap 0.4813 O1 1.0190 ratio 0.7023 z 2.9e-02 kerr 1.9e-05 n [14, 24, 34]
+      X10s  kap 0.4813 O1 1.0187 ratio 0.7038 z 7.9e-04 kerr 3.7e-06 n [22, 24, 44]
+      X10s  kap 0.4810 O1 1.0185 ratio 0.7043 z 9.7e-05 kerr 3.2e-06 n [22, 24, 44]
+      X10s  kap 0.4800 O1 1.0176 ratio 0.7056 z 8.6e-03 kerr 3.1e-06 n [22, 24, 44]
+      X10s  kap 0.4792 O1 1.0169 ratio 0.7068 z 3.4e-03 kerr 5.4e-06 n [22, 24, 44]
+      X10s  kap 0.4783 O1 1.0161 ratio 0.7081 z 1.3e-02 kerr 6.0e-06 n [22, 24, 44]
+      X10s  kap 0.4775 O1 1.0155 ratio 0.7092 z 1.6e-02 kerr 8.8e-06 n [22, 24, 44]
+      X10t  kap 0.4775 O1 1.0155 ratio 0.7089 z 2.6e-03 kerr 2.1e-04 n [26, 24, 48]
+      X10t  kap 0.4771 O1 1.0152 ratio 0.7098 z 3.1e-02 kerr 1.4e-05 n [26, 24, 48]
+
+O2=1.2
+   e=0.2000: max (local fit) 0.5977 at kappa 0.4523; largest stored 0.5974; coldest stored kappa 0.2937 ratio 0.5687
+   e=0.1500: max (local fit) 0.6165 at kappa 0.4033; largest stored 0.6165; coldest stored kappa 0.2786 ratio 0.5775
+   e=0.1000: max (local fit) 0.6424 at kappa 0.3442; largest stored 0.6424; coldest stored kappa 0.2434 ratio 0.5901
+   e=0.0700: max (local fit) 0.6643 at kappa 0.3013; largest stored 0.6643; coldest stored kappa 0.2271 ratio 0.6100
+   e=0.0500: max (local fit) 0.6840 at kappa 0.2681; largest stored 0.6840; coldest stored kappa 0.2142 ratio 0.6294
+   e=0.0300: max (local fit) 0.7119 at kappa 0.2295; largest stored 0.7118; coldest stored kappa 0.2158 ratio 0.7035
+      quadratic in e^0.50 through the 4 smallest e: e->0: 0.835  (rms 7e-05)
+      quadratic in e^0.50 through the 5 smallest e: e->0: 0.829  (rms 2e-04)
+      quadratic in e^0.60 through the 4 smallest e: e->0: 0.812  (rms 1e-04)
+      quadratic in e^0.60 through the 5 smallest e: e->0: 0.805  (rms 4e-04)
+      quadratic in e^0.75 through the 4 smallest e: e->0: 0.787  (rms 3e-04)
+      quadratic in e^0.75 through the 5 smallest e: e->0: 0.780  (rms 8e-04)
+      quadratic in e^1.00 through the 4 smallest e: e->0: 0.763  (rms 5e-04)
+      quadratic in e^1.00 through the 5 smallest e: e->0: 0.754  (rms 1e-03)
+   transversal runs:
+      X12r  kap 0.2347 O1 1.0300 ratio 0.7110 z 1.4e-06 kerr 8.3e-05 n [14, 24, 36]
+      X12r  kap 0.2331 O1 1.0294 ratio 0.7121 z 1.8e-04 kerr 2.0e-05 n [14, 24, 36]
+      X12r  kap 0.2313 O1 1.0287 ratio 0.7134 z 1.3e-04 kerr 4.7e-05 n [14, 24, 36]
+      X12r  kap 0.2285 O1 1.0277 ratio 0.7153 z 1.3e-04 kerr 5.7e-05 n [14, 24, 36]
+      X12r  kap 0.2244 O1 1.0262 ratio 0.7180 z 1.8e-04 kerr 7.8e-05 n [14, 24, 36]
+      X12r  kap 0.2196 O1 1.0246 ratio 0.7214 z 3.0e-04 kerr 1.4e-04 n [14, 24, 36]
+      X12r  kap 0.2159 O1 1.0233 ratio 0.7241 z 3.8e-04 kerr 2.3e-04 n [14, 24, 36]
+      X12r  kap 0.2129 O1 1.0224 ratio 0.7263 z 6.2e-04 kerr 3.4e-04 n [14, 24, 36]
+      X12r  kap 0.2106 O1 1.0217 ratio 0.7280 z 9.9e-04 kerr 5.3e-04 n [14, 24, 36]
+      X12r  kap 0.2087 O1 1.0211 ratio 0.7294 z 1.6e-03 kerr 8.1e-04 n [14, 24, 36]
+      X12s  kap 0.2087 O1 1.0211 ratio 0.7291 z 4.0e-05 kerr 2.4e-04 n [20, 24, 52]
+      X12s  kap 0.2077 O1 1.0207 ratio 0.7299 z 1.1e-03 kerr 8.8e-05 n [20, 24, 52]
+      X12s  kap 0.2069 O1 1.0204 ratio 0.7306 z 5.1e-04 kerr 1.6e-04 n [20, 24, 52]
+      X12s  kap 0.2065 O1 1.0202 ratio 0.7310 z 2.5e-04 kerr 2.1e-04 n [20, 24, 52]
+      X12s  kap 0.2060 O1 1.0200 ratio 0.7313 z 3.9e-04 kerr 2.9e-04 n [20, 24, 52]
+      X12s  kap 0.2057 O1 1.0199 ratio 0.7317 z 1.9e-04 kerr 4.0e-04 n [20, 24, 52]
+      X12s  kap 0.2051 O1 1.0196 ratio 0.7321 z 6.1e-04 kerr 5.1e-04 n [20, 24, 52]
+      X12s  kap 0.2047 O1 1.0195 ratio 0.7325 z 3.0e-04 kerr 6.6e-04 n [20, 24, 52]
+      X12s  kap 0.2040 O1 1.0192 ratio 0.7329 z 1.3e-03 kerr 8.2e-04 n [20, 24, 52]

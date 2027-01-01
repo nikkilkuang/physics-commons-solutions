@@ -1,0 +1,9 @@
+singly spinning rings    646; min Omega1 1.0100; min Phi 0.0044; max S/S* 0.6793; min J1/Jhat(delta) 2.8726
+    kappa >= 2 Omega1 (Omega1 if J2>0): 175 solutions, smallest margin m of Lemma 4: 0.0075, largest S/S* there 0.367; kappa below: 471 solutions, largest S/S* 0.679, smallest (S*-S)/S* 0.321
+doubly spinning rings    1417; min Omega1 1.0155; min Phi 0.0283; max S/S* 0.7329; min J1/Jhat(delta) 2.7808
+    kappa >= 2 Omega1 (Omega1 if J2>0): 453 solutions, smallest margin m of Lemma 4: -0.1857, largest S/S* there 0.574; kappa below: 964 solutions, largest S/S* 0.733, smallest (S*-S)/S* 0.267
+equilibrium Saturns      308; min Omega1 1.0473; min Phi 0.0073; max S/S* 0.5074; min J1/Jhat(delta) 2.9441
+    kappa >= 2 Omega1 (Omega1 if J2>0): 247 solutions, smallest margin m of Lemma 4: -0.0143, largest S/S* there 0.497; kappa below: 61 solutions, largest S/S* 0.507, smallest (S*-S)/S* 0.493
+ring fit for the comparison: 538 solutions, residual median 1.5e-04, max 8.9e-03
+Saturns against rings at equal (kappa,Omega1): 137 cases, Phi_Saturn/Phi_ring between 1.042 and 1.152 (smallest at kappa=3.69, Omega1=1.072), S_Saturn/S_ring between 0.856 and 1.398, J_Saturn/J_ring between 1.006 and 1.177
+largest S/S* on lines of constant Omega1: Omega1, Saturn, ring, quotient: (1.40 0.442 0.547 0.808)

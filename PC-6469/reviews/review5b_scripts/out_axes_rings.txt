@@ -1,0 +1,10 @@
+K110c  (0.5707,1.1000,1.00): defects own 2.8e-07 7.9e-07 3.9e-06, stored 3.2e-07 9.1e-07 4.2e-06; kappa deviation own 1.3e-06, stored 1.3e-06
+A110c  (0.9185,1.1000,0.00): defects own 5.1e-07 4.2e-07 4.2e-08, stored 1.2e-06 4.0e-07 8.2e-08; kappa deviation own 2.9e-06, stored 2.9e-06
+A101r  (0.8574,1.0200,0.00): defects own 8.0e-05 4.7e-04 1.3e-06, stored 6.0e-05 4.7e-04 1.1e-06; kappa deviation own 4.2e-04, stored 4.2e-04
+K103k  (0.2308,1.0300,1.20): defects own 2.1e-06 5.6e-07 7.8e-06, stored 1.9e-06 4.9e-07 6.6e-06; kappa deviation own 1.6e-05, stored 1.6e-05
+X12s   (0.2040,1.0192,1.20): defects own 1.8e-03 3.8e-04 9.6e-04, stored 1.7e-03 3.7e-04 7.9e-04; kappa deviation own 8.3e-04, stored 8.2e-04
+A110c  (0.5108,1.1000,0.00): defects own 4.0e-04 1.4e-03 4.6e-07, stored 4.4e-04 1.4e-03 9.6e-07; kappa deviation own 1.4e-04, stored 1.4e-04
+X10t   (0.4771,1.0152,1.00): defects own 1.8e-03 5.5e-05 4.2e-05, stored 1.9e-03 6.4e-05 3.5e-05; kappa deviation own 1.3e-05, stored 1.4e-05
+K107f  (0.1553,1.0700,1.30): defects own 5.6e-06 1.9e-04 2.5e-05, stored 5.0e-06 2.0e-04 5.8e-05; kappa deviation own 2.6e-04, stored 2.6e-04
+K110g  (0.2025,1.1000,1.30): defects own 1.5e-06 2.0e-05 5.4e-05, stored 1.7e-06 2.0e-05 2.6e-05; kappa deviation own 9.5e-06, stored 9.5e-06
+K120j  (0.2421,1.2000,1.40): defects own 3.8e-05 1.8e-03 5.4e-04, stored 1.5e-04 1.6e-03 1.3e-04; kappa deviation own 3.2e-04, stored 3.2e-04

@@ -1,0 +1,11 @@
+same formulas as saturn_flat.py: 1e-16
+2000000 random balanced Saturns (T_ring/T_hole and Omega_ring/Omega_hole free): largest (S_ring+S_hole)/S_static(M) = 1 - 4.5e-07
+largest ratio by the share of the ring in S: 0.00-0.01: 1.000, 0.01-0.05: 0.707, 0.05-0.10: 0.523, 0.10-0.20: 0.440, 0.20-0.40: 0.366, 0.40-0.60: 0.308, 0.60-1.00: 0.353
+critical points of S_ring+S_hole at fixed (M,J), 11 values of j from 0.93 to 3: 14 with equal T and Omega, 5 with unequal T or Omega at a fold of the family (map to (S_I,J_I) degenerate), 0 others
+type: eq saddle: 14, fold minimum: 1, fold saddle: 4
+largest S/S_static at a critical point: 0.3012
+  e.g. j=0.93 S/S_static=0.2910 T_r/T_h=1.036 Omega_r/Omega_h=0.550 S_r/S=0.924 fold saddle
+  e.g. j=0.93 S/S_static=0.2666 T_r/T_h=2.057 Omega_r/Omega_h=0.737 S_r/S=0.410 fold minimum
+  e.g. j=0.93 S/S_static=0.3012 T_r/T_h=0.844 Omega_r/Omega_h=-3.788 S_r/S=0.962 fold saddle
+  e.g. j=0.95 S/S_static=0.2310 T_r/T_h=1.334 Omega_r/Omega_h=3.168 S_r/S=0.766 fold saddle
+  e.g. j=0.97 S/S_static=0.1911 T_r/T_h=2.141 Omega_r/Omega_h=-13.298 S_r/S=0.435 fold saddle

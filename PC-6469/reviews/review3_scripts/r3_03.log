@@ -1,0 +1,6 @@
+S*>=S(d): min ratio-1 -5.22e-15  (3.1) S(d)/bound min 1.000004  Jhat/bound max 0.999994 nan 0
+Lemma 4: min over samples of (S*-S-bound)/(S*+|bound|) = 1.45e-11   a_T<=4/kappa^2: 0.9714261491871079
+kappa* min (|Omega|<=1): 1.000046 ; with b=0: 2.000000
+J2=0 min dS*/dJ1 / T0^-1 = -17.142582 max 100.9 phases {np.int64(0): np.int64(1425), np.int64(1): np.int64(1186)}
+J2>0 min dS*/dJ1 / T0^-1 = -1.835927 max 77.61 phases {np.int64(0): np.int64(1439), np.int64(1): np.int64(607), np.int64(2): np.int64(954)}
+S*_K along fixed (E,J2): largest upward slope 0 (an upward jump would show as ~1000)

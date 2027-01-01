@@ -1,0 +1,2 @@
+Omega1=1.075: 7 solutions, kappa 1.441..3.000; (Omega1-1)^2 J1 (local quadratic in log kappa): ['1.6: 0.0838', '3.0: 0.0444']
+Omega1=1.120: 11 solutions, kappa 1.104..2.769; (Omega1-1)^2 J1 (local quadratic in log kappa): ['1.6: 0.0867', '3.0: 0.0452']

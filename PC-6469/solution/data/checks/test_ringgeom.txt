@@ -1,0 +1,4 @@
+AdS5 in the ansatz: max |R_ab+4g_ab| (frame) = 2.2e-11
+flat Emparan-Reall ring: max |R_ab| (frame) = 8.2e-13
+flat ring: kappa(x)/kappa_formula [0.99999992 0.99999994 0.99999993 0.99999994 0.99999994]  omega_H/Omega_formula [0.99999998 0.99999998 0.99999999 0.99999999 0.99999999]
+ALL PASSED

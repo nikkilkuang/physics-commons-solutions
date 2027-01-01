@@ -1,0 +1,3 @@
+eps=0.03 chi0=None: gain 6.38378 signs (np.int64(-1), np.int64(1), np.int64(1)) lr=-6.000 l(1-|a|)=0.000 l(1-b)=0.000 ly=11.023 chi=0.000  [8s]
+eps=0.03 chi0=None: gain 6.38378 signs (np.int64(1), np.int64(-1), np.int64(1)) lr=-6.000 l(1-|a|)=0.000 l(1-b)=0.000 ly=11.023 chi=0.000  [25s]
+eps=0.03 chi0=None: gain 6.38378 signs (np.int64(1), np.int64(-1), np.int64(-1)) lr=-6.000 l(1-|a|)=0.000 l(1-b)=0.000 ly=11.023 chi=0.000  [41s]

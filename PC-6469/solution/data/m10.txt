@@ -1,0 +1,15 @@
+own rings at M=10: kappa 0.600..2.450, Omega1 1.0809..1.1474; change when three instead of four lines are used: J 7e-05, A 6e-04 (relative)
+cusp: kappa=0.936 Omega1=1.1299 J=7.4084 A_H=17.525   (published plot: kappa about 0.93, J=7.41, A_H=17.4)
+kappa=0.6: Omega1=1.1474 J=7.5046 A_H=13.699   (arXiv:1412.5680 gives 0.6<=kappa<=2.0 for its ten solutions)
+kappa=2.0: Omega1=1.0894 J=7.8929 A_H=8.159   (arXiv:1412.5680 gives 0.6<=kappa<=2.0 for its ten solutions)
+| branch | J | published A_H | own A_H at this J | difference | own J at the published A_H | difference |
+| thin | 7.4181 | 17.247 | 17.247 | -0.00 % | 7.4181 | -0.000 % |
+| thin | 7.4984 | 15.227 | 15.232 | +0.03 % | 7.4986 | +0.003 % |
+| thin | 7.6116 | 12.801 | 12.811 | +0.08 % | 7.6121 | +0.007 % |
+| thin | 7.7541 | 10.247 | 10.243 | -0.04 % | 7.7539 | -0.003 % |
+| thin | 7.9054 | 8.167 | 7.990 | -2.17 % | 7.8923 | -0.165 % |
+| fat | 7.4119 | 17.412 | 17.414 | +0.01 % | 7.4120 | +0.001 % |
+| fat | 7.4324 | 16.713 | 16.712 | -0.01 % | 7.4324 | -0.001 % |
+| fat | 7.4472 | 16.240 | 16.162 | -0.48 % | 7.4452 | -0.027 % |
+| fat | 7.4673 | 15.338 | 15.362 | +0.16 % | 7.4679 | +0.008 % |
+| fat | 7.5424 | 11.692 | not reached | – | not reached | – |

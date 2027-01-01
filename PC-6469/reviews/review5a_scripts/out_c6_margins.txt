@@ -1,0 +1,19 @@
+max |m(own)-m(stored)|: rings 0.0e+00, Saturns 0.0e+00
+Saturns O2=0, kappa>=2 O1                                  n= 162  max S/S*=0.3633  min m=0.0118 (at kappa=14.001 O1=3.985 O2=0.00), number with m<=0: 0
+Saturns O2>0, kappa>=2 O1                                  n=  36  max S/S*=0.3463  min m=0.0338 (at kappa=6.000 O1=2.800 O2=2.32), number with m<=0: 0
+Saturns O2>0, kappa>=O1                                    n= 133  max S/S*=0.4972  min m=-0.0142 (at kappa=2.000 O1=1.400 O2=1.70), number with m<=0: 7
+Saturns all, kappa>=2 O1                                   n= 198  max S/S*=0.3633  min m=0.0118 (at kappa=14.001 O1=3.985 O2=0.00), number with m<=0: 0
+Saturns all, kappa>=2 O1 (O2=0) or O1 (O2>0)               n= 295  max S/S*=0.4972  min m=-0.0142 (at kappa=2.000 O1=1.400 O2=1.70), number with m<=0: 7
+rings O2=0, kappa>=2 O1                                    n= 176  max S/S*=0.3674  min m=0.0075 (at kappa=21.450 O1=3.980 O2=0.00), number with m<=0: 0
+rings O2>0, kappa>=O1                                      n= 456  max S/S*=0.5737  min m=-0.1857 (at kappa=1.971 O1=1.700 O2=1.90), number with m<=0: 57
+rings O2=0, kappa>=O1                                      n= 488  max S/S*=0.5991  min m=-0.1686 (at kappa=2.000 O1=1.700 O2=0.00), number with m<=0: 24
+rings O2=0, kappa<2 O1                                     n= 518  max S/S*=0.6793  min m=-0.3280 (at kappa=1.975 O1=3.500 O2=0.00), number with m<=0: 105
+one spin, O1=1.020: S/S* at kappa=O1: 0.6088
+one spin, O1=1.030: S/S* at kappa=O1: 0.6066
+one spin, O1=1.050: S/S* at kappa=O1: 0.6010
+one spin, O1=1.070: S/S* at kappa=O1: 0.5947
+one spin, O1=1.100: S/S* at kappa=O1: 0.5852
+
+real	0m0.644s
+user	0m0.516s
+sys	0m0.081s

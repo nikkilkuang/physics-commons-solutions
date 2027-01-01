@@ -1,0 +1,8 @@
+(0) max|R_ab+4g_ab| = 9.3512e-37
+(1) 0
+(2) 0
+(2b) N = 1+(1-Omega^2)(x+a^2)/Xi_a-2m(1-a Omega)^2/(Xi_a^2(x+b^2)) : ok
+(3) 0
+(4) (alpha^2-v^2) * Xi_a = -(Omega - 1)*(Omega + 1)  = 1-Omega^2 ? 0
+N at horizon with Omega_ring=Omega_hole: 0
+ALL CHECKS PASSED

@@ -1,0 +1,15 @@
+rings runs 131 | increments of Phi along the run, own cubic vs theirs, relative to Phi: median of the run maxima 6.3e-07, worst [('L26', '1.9e-04'), ('L45', '1.8e-04'), ('L15', '1.4e-04'), ('L21', '1.3e-04'), ('L30', '1.1e-04'), ('L19', '1.0e-04')]
+     pchip: median 2.9e-05, worst [('L36', '1.5e-03'), ('L30', '1.5e-03'), ('L17', '1.3e-03'), ('L45', '1.1e-03'), ('L19', '1.0e-03'), ('L21', '8.4e-04')]
+saturns runs 44 | increments of Phi along the run, own cubic vs theirs, relative to Phi: median of the run maxima 3.3e-06, worst [('T105', '8.2e-05'), ('TS280', '5.2e-05'), ('S3', '4.1e-05'), ('T107', '4.0e-05'), ('TK112d', '2.5e-05'), ('S10', '1.7e-05')]
+     pchip: median 7.3e-05, worst [('TS280', '1.1e-03'), ('T112', '5.5e-04'), ('T105', '5.1e-04'), ('T107', '3.5e-04'), ('TK112a', '2.4e-04'), ('TK120a', '2.1e-04')]
+rings flat Smarr test: 136 small solutions
+   kappa/Omega1 in [0.5,1.0):  39 sol, 1/Omega1^2 0.082..0.194, Phi/((TS+OJ)/2)-1 = [-0.1959 -0.0812], intercept -0.0039 slope -0.988
+   kappa/Omega1 in [1.0,1.4):  26 sol, 1/Omega1^2 0.067..0.204, Phi/((TS+OJ)/2)-1 = [-0.1947 -0.0616], intercept 0.0046 slope -1.021
+   kappa/Omega1 in [1.4,1.8):  21 sol, 1/Omega1^2 0.082..0.194, Phi/((TS+OJ)/2)-1 = [-0.1789 -0.075 ], intercept -0.0024 slope -0.880
+   kappa/Omega1 in [1.8,2.5):  22 sol, 1/Omega1^2 0.088..0.197, Phi/((TS+OJ)/2)-1 = [-0.1775 -0.0752], intercept 0.0054 slope -0.943
+   kappa/Omega1 in [2.5,4.0):   9 sol, 1/Omega1^2 0.075..0.191, Phi/((TS+OJ)/2)-1 = [-0.163  -0.0624], intercept 0.0004 slope -0.826
+   kappa/Omega1 in [4.0,7.0):  11 sol, 1/Omega1^2 0.063..0.200, Phi/((TS+OJ)/2)-1 = [-0.1692 -0.0502], intercept -0.0008 slope -0.768
+saturns flat Smarr test: 53 small solutions
+   kappa/Omega1 in [1.8,2.5):   9 sol, 1/Omega1^2 0.069..0.128, Phi/((TS+OJ)/2)-1 = [-0.1193 -0.0652], intercept -0.0110 slope -0.806
+   kappa/Omega1 in [2.5,4.0):  32 sol, 1/Omega1^2 0.063..0.128, Phi/((TS+OJ)/2)-1 = [-0.1083 -0.0442], intercept -0.0055 slope -0.589
+   kappa/Omega1 in [4.0,7.0):   6 sol, 1/Omega1^2 0.077..0.188, Phi/((TS+OJ)/2)-1 = [-0.1484 -0.0582], intercept 0.0051 slope -0.816

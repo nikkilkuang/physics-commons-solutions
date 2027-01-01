@@ -1,0 +1,5 @@
+False k=0.2040 O=1.01922 O2=1.200 a=0.6600 nu=0.3335 S=62.56741 J1=478.1629 J2=7.898 kerr 5.2e-03 xi2 1.7e-02 axes 2e-03 3e-04 2e-03 rims 0.578 0.656 its 9  pole 0.80
+start solution not converged
+True k=0.2040 O=1.01922 O2=1.200 a=0.6600 nu=0.3335 S=65.4175 J1=478.4287 J2=9.087 kerr 1.6e-03 xi2 5.5e-04 axes 2e-04 2e-04 5e-04 rims 0.649 0.644 its 5  pole 1.02
+own reference True k=0.2040 O=1.01922 O2=1.200 a=0.6600 nu=0.3335 S=65.48368 J1=478.5292 J2=9.12 kerr 1.4e-03 xi2 4.5e-04 axes 4e-04 3e-04 9e-05 rims 0.652 0.643 its 4 
+Terminated

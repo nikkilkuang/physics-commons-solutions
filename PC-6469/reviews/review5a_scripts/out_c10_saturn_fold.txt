@@ -1,0 +1,19 @@
+{1.055: (np.float64(1.287), np.float64(2.84)), 1.075: (np.float64(1.341), np.float64(2.79)), 1.12: (np.float64(0.986), np.float64(1.9)), 1.2: (np.float64(0.91), np.float64(4.17)), 1.4: (np.float64(0.85), np.float64(5.71)), 1.6: (np.float64(0.95), np.float64(4.37)), 2.0: (np.float64(0.991), np.float64(4.0)), 2.8: (np.float64(1.163), np.float64(3.57)), 3.8: (np.float64(1.225), np.float64(2.63))}
+E=0.06  coldest kappa/O1 with data 1.26; smallest J1=0.0081817 at kappa/O1=1.26, S/S*=0.3403 : J1 STILL FALLING at the coldest point (fold not reached) | 1.26:0.3403 1.31:0.3399 1.36:0.3392 1.41:0.3383 1.46:0.3373 1.60:0.3355 1.80:0.3343 2.00:0.3167 2.40:0.3117
+E=0.1   coldest kappa/O1 with data 1.26; smallest J1=0.017353 at kappa/O1=1.26, S/S*=0.3549 : J1 STILL FALLING at the coldest point (fold not reached) | 1.26:0.3549 1.31:0.3539 1.36:0.3524 1.41:0.3507 1.46:0.3492 1.60:0.3474 1.80:0.3461 2.00:0.3252 2.40:0.3182
+E=0.2   coldest kappa/O1 with data 1.21; smallest J1=0.047661 at kappa/O1=1.21, S/S*=0.3759 : J1 STILL FALLING at the coldest point (fold not reached) | 1.21:0.3759 1.26:0.3754 1.31:0.3742 1.36:0.3726 1.41:0.3709 1.46:0.3693 1.60:0.3648 1.80:0.3571 2.00:0.3467
+E=0.35  coldest kappa/O1 with data 1.01; smallest J1=0.10582 at kappa/O1=1.11, S/S*=0.3955 : interior minimum of J1 | 1.01:0.3947 1.06:0.3954 1.11:0.3955 1.16:0.3952 1.21:0.3942 1.26:0.3931 1.31:0.3916 1.36:0.3900 1.41:0.3880
+E=0.5   coldest kappa/O1 with data 1.01; smallest J1=0.17406 at kappa/O1=1.06, S/S*=0.4081 : interior minimum of J1 | 1.01:0.4076 1.06:0.4081 1.11:0.4081 1.16:0.4075 1.21:0.4063 1.26:0.4049 1.31:0.4031 1.36:0.4010 1.41:0.3986
+E=0.75  coldest kappa/O1 with data 1.01; smallest J1=0.30274 at kappa/O1=1.06, S/S*=0.4222 : interior minimum of J1 | 1.01:0.4217 1.06:0.4222 1.11:0.4220 1.16:0.4212 1.21:0.4198 1.26:0.4179 1.31:0.4157 1.36:0.4132 1.41:0.4105
+E=1     coldest kappa/O1 with data 0.96; smallest J1=0.44452 at kappa/O1=1.06, S/S*=0.4319 : interior minimum of J1 | 0.96:0.4298 1.01:0.4313 1.06:0.4319 1.11:0.4317 1.16:0.4307 1.21:0.4290 1.26:0.4268 1.31:0.4243 1.36:0.4215
+E=2     coldest kappa/O1 with data 0.96; smallest J1=1.0877 at kappa/O1=1.06, S/S*=0.4540 : interior minimum of J1 | 0.96:0.4514 1.01:0.4532 1.06:0.4540 1.11:0.4538 1.16:0.4526 1.21:0.4506 1.26:0.4479 1.31:0.4446 1.36:0.4410
+E=3.5   coldest kappa/O1 with data 0.96; smallest J1=2.1717 at kappa/O1=1.11, S/S*=0.4701 : interior minimum of J1 | 0.96:0.4666 1.01:0.4689 1.06:0.4701 1.11:0.4701 1.16:0.4691 1.21:0.4670 1.26:0.4641 1.31:0.4604 1.36:0.4559
+E=5     coldest kappa/O1 with data 1.01; smallest J1=3.3292 at kappa/O1=1.11, S/S*=0.4797 : interior minimum of J1 | 1.01:0.4777 1.06:0.4794 1.11:0.4797 1.16:0.4788 1.21:0.4768 1.26:0.4738 1.31:0.4696 1.36:0.4646 1.41:0.4588
+E=8     coldest kappa/O1 with data 1.01; smallest J1=5.7626 at kappa/O1=1.11, S/S*=0.4910 : interior minimum of J1 | 1.01:0.4876 1.06:0.4901 1.11:0.4910 1.16:0.4905 1.21:0.4886 1.26:0.4854 1.31:0.4810 1.36:0.4755 1.41:0.4691
+E=10    coldest kappa/O1 with data 1.01; smallest J1=7.4392 at kappa/O1=1.11, S/S*=0.4959 : interior minimum of J1 | 1.01:0.4915 1.06:0.4946 1.11:0.4959 1.31:0.4861 1.36:0.4806 1.41:0.4740 1.46:0.4663 1.60:0.4407 1.80:0.4001
+E=15    coldest kappa/O1 with data 1.31; smallest J1=11.769 at kappa/O1=1.31, S/S*=0.4949 : J1 STILL FALLING at the coldest point (fold not reached) | 1.31:0.4949 1.36:0.4895 1.41:0.4826 1.46:0.4741 1.60:0.4455 1.80:0.4003 2.00:0.3585 2.40:0.2974
+E=20    coldest kappa/O1 with data 1.31; smallest J1=16.182 at kappa/O1=1.31, S/S*=0.5008 : J1 STILL FALLING at the coldest point (fold not reached) | 1.31:0.5008 1.36:0.4955 1.41:0.4883 1.46:0.4794 1.60:0.4489 1.80:0.4001 2.00:0.3564
+
+real	0m6.046s
+user	0m5.840s
+sys	0m0.070s

@@ -1,0 +1,8 @@
+d kappa*/da = -2*a*r*(r**2 + 1)/(a**2 + r**2)**2
+r<=1: value at a=b=r^2: 1/r ;  at a=r^2,b=0: r + 1/r >=2
+r>=1: value at a=b=1: 2*r - 1/r >=1 ;  at a=1,b=0: 2*r >=2
+sampled minimum of kappa*: 1.0082 (b>0), 2.0002 (b=0)
+reviews/review3_scripts/code_snapshot/gg_entropy.py:53: RuntimeWarning: divide by zero encountered in divide
+  A=np.where(q>0,(q+A)/2,2*y*(1+k1)/(A-q)); B=np.where(q>0,(q+B)/2,2*y*(1+k2)/(B-q)); return A,B
+dS*/dJ1 at fixed E,J2: smallest value + 2 pi = 0.616 (J2>0), + pi = 0.0011 (J2=0); phases {np.int64(0): np.int64(8515), np.int64(1): np.int64(6842), np.int64(2): np.int64(4643)}
+ALL CHECKS PASSED

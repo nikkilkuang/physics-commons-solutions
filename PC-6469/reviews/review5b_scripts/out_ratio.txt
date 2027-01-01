@@ -1,0 +1,92 @@
+reviews/review5b_scripts/sstar_own.py:8: RuntimeWarning: divide by zero encountered in scalar divide
+  E=pi*m*(2*Xa+2*Xb-Xa*Xb)/(4*Xa**2*Xb**2); J1=pi*a*m/(2*Xa**2*Xb); J2=pi*b*m/(2*Xa*Xb**2); S=pi**2*(r*r+a*a)*(r*r+b*b)/(2*r*Xa*Xb)
+reviews/review5b_scripts/sstar_own.py:15: RuntimeWarning: overflow encountered in exp
+  lg=lambda z:1/(1+np.exp(-z))          # a=lg(z), 1-a=lg(-z)
+reviews/review5b_scripts/sstar_own.py:8: RuntimeWarning: invalid value encountered in scalar divide
+  E=pi*m*(2*Xa+2*Xb-Xa*Xb)/(4*Xa**2*Xb**2); J1=pi*a*m/(2*Xa**2*Xb); J2=pi*b*m/(2*Xa*Xb**2); S=pi**2*(r*r+a*a)*(r*r+b*b)/(2*r*Xa*Xb)
+/usr/local/lib/python3.12/site-packages/scipy/optimize/_numdiff.py:596: RuntimeWarning: invalid value encountered in subtract
+  df = fun(x1) - f0
+reviews/review5b_scripts/sstar_own.py:7: RuntimeWarning: overflow encountered in scalar multiply
+  Xa,Xb=(1-a)*(1+a),(1-b)*(1+b); m=(r*r+a*a)*(r*r+b*b)*(1+r*r)/(2*r*r)
+reviews/review5b_scripts/sstar_own.py:7: RuntimeWarning: invalid value encountered in scalar divide
+  Xa,Xb=(1-a)*(1+a),(1-b)*(1+b); m=(r*r+a*a)*(r*r+b*b)*(1+r*r)/(2*r*r)
+reviews/review5b_scripts/sstar_own.py:8: RuntimeWarning: overflow encountered in scalar multiply
+  E=pi*m*(2*Xa+2*Xb-Xa*Xb)/(4*Xa**2*Xb**2); J1=pi*a*m/(2*Xa**2*Xb); J2=pi*b*m/(2*Xa*Xb**2); S=pi**2*(r*r+a*a)*(r*r+b*b)/(2*r*Xa*Xb)
+reviews/review5b_scripts/sstar_own.py:9: RuntimeWarning: overflow encountered in scalar multiply
+  T=(r*(1+r*r)*(1/(r*r+a*a)+1/(r*r+b*b))-1/r)/(2*pi); return E,J1,J2,S,T,a*(1+r*r)/(r*r+a*a),b*(1+r*r)/(r*r+b*b)
+reviews/review5b_scripts/sstar_own.py:9: RuntimeWarning: invalid value encountered in scalar multiply
+  T=(r*(1+r*r)*(1/(r*r+a*a)+1/(r*r+b*b))-1/r)/(2*pi); return E,J1,J2,S,T,a*(1+r*r)/(r*r+a*a),b*(1+r*r)/(r*r+b*b)
+reviews/review5b_scripts/sstar_own.py:9: RuntimeWarning: invalid value encountered in scalar divide
+  T=(r*(1+r*r)*(1/(r*r+a*a)+1/(r*r+b*b))-1/r)/(2*pi); return E,J1,J2,S,T,a*(1+r*r)/(r*r+a*a),b*(1+r*r)/(r*r+b*b)
+reviews/review5b_scripts/sstar_own.py:8: RuntimeWarning: invalid value encountered in scalar multiply
+  E=pi*m*(2*Xa+2*Xb-Xa*Xb)/(4*Xa**2*Xb**2); J1=pi*a*m/(2*Xa**2*Xb); J2=pi*b*m/(2*Xa*Xb**2); S=pi**2*(r*r+a*a)*(r*r+b*b)/(2*r*Xa*Xb)
+reviews/review5b_scripts/sstar_own.py:36: RuntimeWarning: overflow encountered in scalar power
+  con=lambda z:(lambda h:(E-h[0]-np.sqrt((J1-h[1])**2+1e-24)-np.sqrt((J2-h[2])**2+1e-24))/E)(hole(*un(z))[:3])
+reviews/review5b_scripts/sstar_own.py:35: RuntimeWarning: overflow encountered in exp
+  def un(z): return np.exp(z[0]),lg(z[1]),lg(z[2])
+reviews/review5b_scripts/sstar_own.py:9: RuntimeWarning: divide by zero encountered in scalar divide
+  T=(r*(1+r*r)*(1/(r*r+a*a)+1/(r*r+b*b))-1/r)/(2*pi); return E,J1,J2,S,T,a*(1+r*r)/(r*r+a*a),b*(1+r*r)/(r*r+b*b)
+reviews/review5b_scripts/sstar_own.py:7: RuntimeWarning: divide by zero encountered in scalar divide
+  Xa,Xb=(1-a)*(1+a),(1-b)*(1+b); m=(r*r+a*a)*(r*r+b*b)*(1+r*r)/(2*r*r)
+reviews/review5b_scripts/sstar_own.py:9: RuntimeWarning: overflow encountered in scalar divide
+  T=(r*(1+r*r)*(1/(r*r+a*a)+1/(r*r+b*b))-1/r)/(2*pi); return E,J1,J2,S,T,a*(1+r*r)/(r*r+a*a),b*(1+r*r)/(r*r+b*b)
+reviews/review5b_scripts/sstar_own.py:9: RuntimeWarning: invalid value encountered in scalar subtract
+  T=(r*(1+r*r)*(1/(r*r+a*a)+1/(r*r+b*b))-1/r)/(2*pi); return E,J1,J2,S,T,a*(1+r*r)/(r*r+a*a),b*(1+r*r)/(r*r+b*b)
+rows 2565 time 6
+phases {np.float64(1.0): np.int64(2565)}
+max |S*_own/S*_theirs-1| = 4.22e-15  nan 0
+ss 694 largest:
+    A101r   (0.8574,1.0200,0.000) own ratio 0.67927 theirs 0.67927 phase 1 E 346.25 S 38.488 J1 327.83 J2 -0
+    A102c   (0.8574,1.0200,0.000) own ratio 0.67917 theirs 0.67917 phase 1 E 346.26 S 38.482 J1 327.85 J2 -0
+    A102c   (0.8814,1.0200,0.000) own ratio 0.67900 theirs 0.67900 phase 1 E 338.14 S 37.99 J1 319.95 J2 -0
+    A101r   (0.8582,1.0183,0.000) own ratio 0.67869 theirs 0.67869 phase 1 E 411.61 S 42.096 J1 391.49 J2 -0
+    A101r   (0.8578,1.0190,0.000) own ratio 0.67820 theirs 0.67820 phase 1 E 381.18 S 40.394 J1 361.85 J2 -0
+ds 1482 largest:
+    X12s    (0.2040,1.0192,1.200) own ratio 0.73290 theirs 0.73290 phase 1 E 509.41 S 65.263 J1 477.99 J2 9.015
+    X12s    (0.2047,1.0195,1.200) own ratio 0.73248 theirs 0.73248 phase 1 E 496.36 S 64.315 J1 465.38 J2 8.88
+    X12s    (0.2051,1.0196,1.200) own ratio 0.73207 theirs 0.73207 phase 1 E 487.72 S 63.616 J1 457.07 J2 8.757
+    X12s    (0.2057,1.0199,1.200) own ratio 0.73168 theirs 0.73168 phase 1 E 477.22 S 62.806 J1 446.95 J2 8.629
+    X12s    (0.2060,1.0200,1.200) own ratio 0.73134 theirs 0.73134 phase 1 E 470.31 S 62.24 J1 440.3 J2 8.531
+sat 389 largest:
+    T105b   (1.3575,1.0550,0.000) own ratio 0.51571 theirs 0.51571 phase 1 E 38.985 S 8.4874 J1 33.399 J2 0
+    T105    (1.4414,1.0550,0.000) own ratio 0.50573 theirs 0.50573 phase 1 E 36.453 S 7.9293 J1 31.117 J2 0
+    T105b   (1.4414,1.0550,0.000) own ratio 0.50556 theirs 0.50556 phase 1 E 36.424 S 7.9214 J1 31.092 J2 0
+    TK112d  (0.7768,1.1200,1.000) own ratio 0.49943 theirs 0.49943 phase 1 E 12.448 S 4.2897 J1 9.3579 J2 0.2941
+    TK112d  (0.8248,1.1200,1.000) own ratio 0.49880 theirs 0.49880 phase 1 E 12.04 S 4.1978 J1 9.0063 J2 0.2922
+  brute ss  A101r   (0.8574,1.0200,0.000) E 346.25  S* theirs 56.661663  brute 56.661663  rel 2.2e-12  ratio 0.6793
+  brute ss  A101r   (0.8582,1.0183,0.000) E 411.61  S* theirs 62.025061  brute 62.025061  rel 9.3e-15  ratio 0.6787
+  brute ss  A103c   (0.8967,1.0300,0.000) E 152.26  S* theirs 36.314986  brute 36.314986  rel -6.1e-14  ratio 0.6666
+  brute ss  BF1     (0.8953,1.0699,0.000) E 31.119  S* theirs 14.6778  brute 14.6778  rel -1.7e-13  ratio 0.6387
+  brute ss  A103c   (1.0202,1.0300,0.000) E 135.83  S* theirs 32.919478  brute 32.919478  rel 8.2e-15  ratio 0.6119
+  brute ss  A105c   (0.6446,1.0500,0.000) E 70.706  S* theirs 22.698077  brute 22.698077  rel 2.3e-10  ratio 0.5590
+  brute ss  A110c   (0.6457,1.1000,0.000) E 19.508  S* theirs 10.638674  brute 10.638674  rel -2.8e-13  ratio 0.5403
+  brute ss  M15     (1.5000,1.1731,0.000) E 4.1968  S* theirs 3.6252175  brute 3.6252175  rel -8.1e-13  ratio 0.4863
+  brute ss  V170    (1.7567,1.7000,0.000) E 0.50313  S* theirs 0.58309517  brute 0.58309517  rel 5.3e-11  ratio 0.4892
+  brute ss  A120    (1.6506,1.2000,0.000) E 3.0728  S* theirs 2.8217237  brute 2.8217237  rel -1.0e-12  ratio 0.4616
+  brute ss  B45     (4.5000,1.0394,0.000) E 21.815  S* theirs 6.267612  brute 6.267612  rel -4.7e-13  ratio 0.1624
+  brute ss  B45     (4.5000,1.0244,0.000) E 54.624  S* theirs 10.52341  brute 10.52341  rel -2.3e-13  ratio 0.1544
+  brute ds  X12s    (0.2040,1.0192,1.200) E 509.41  S* theirs 89.047769  brute 89.047769  rel -9.3e-11  ratio 0.7329
+  brute ds  X12s    (0.2057,1.0199,1.200) E 477.22  S* theirs 85.839259  brute 85.839258  rel -5.3e-09  ratio 0.7317
+  brute ds  X12r    (0.2087,1.0211,1.200) E 422.58  S* theirs 80.091522  brute 80.091522  rel -1.3e-09  ratio 0.7294
+  brute ds  K103k   (0.2308,1.0300,1.200) E 210.21  S* theirs 53.218663  brute 53.218663  rel -2.8e-09  ratio 0.7117
+  brute ds  X10s    (0.4800,1.0176,1.000) E 516.71  S* theirs 78.197764  brute 78.197765  rel 2.5e-09  ratio 0.7056
+  brute ds  K103i   (0.5306,1.0300,1.000) E 174.82  S* theirs 43.174678  brute 43.174678  rel 4.5e-09  ratio 0.6801
+  brute ds  K120a   (0.6336,1.2000,0.400) E 5.7346  S* theirs 4.7688514  brute 4.7688514  rel 3.1e-10  ratio 0.5199
+  brute ds  K130b   (0.5357,1.3000,0.850) E 2.9636  S* theirs 2.9540209  brute 2.9540209  rel 2.1e-09  ratio 0.5079
+  brute ds  K103i   (0.7636,1.0300,1.000) E 141.57  S* theirs 34.803838  brute 34.803838  rel 5.7e-09  ratio 0.5606
+  brute ds  K105d   (0.2994,1.0500,1.200) E 74.581  S* theirs 28.858622  brute 28.858622  rel -3.4e-09  ratio 0.6772
+  brute ds  K103a   (1.5342,1.0300,0.400) E 94.112  S* theirs 22.603021  brute 22.603021  rel 1.2e-08  ratio 0.4042
+  brute ds  K115c   (0.4344,1.1500,1.000) E 9.8836  S* theirs 7.2440649  brute 7.2440649  rel -3.6e-10  ratio 0.5652
+  brute sat T105b   (1.3575,1.0550,0.000) E 38.985  S* theirs 16.457482  brute 16.457482  rel -1.7e-13  ratio 0.5157
+  brute sat TK112d  (0.7768,1.1200,1.000) E 12.448  S* theirs 8.589101  brute 8.589101  rel -8.0e-10  ratio 0.4994
+  brute sat TK112d  (0.7099,1.1200,1.000) E 12.988  S* theirs 8.7780548  brute 8.7780548  rel 4.7e-10  ratio 0.4961
+  brute sat TK120a  (1.2816,1.2000,0.500) E 4.2494  S* theirs 3.9072488  brute 3.9072488  rel 5.8e-10  ratio 0.4739
+  brute sat T120    (1.7214,1.2000,0.000) E 3.3867  S* theirs 3.2071913  brute 3.2071913  rel -9.1e-13  ratio 0.4470
+  brute sat TS140   (2.0000,1.4000,0.605) E 1.0668  S* theirs 1.2173221  brute 1.2173221  rel 6.9e-10  ratio 0.4113
+  brute sat TS280   (6.0000,2.8000,0.925) E 0.077086  S* theirs 0.060348525  brute 0.060348525  rel 3.4e-10  ratio 0.3204
+  brute sat TK200a  (2.1843,2.0000,1.000) E 0.30283  S* theirs 0.3344127  brute 0.3344127  rel 1.3e-09  ratio 0.3860
+  brute sat SA20h   (11.0774,1.8360,0.000) E 0.093649  S* theirs 0.068068577  brute 0.068068577  rel 4.2e-11  ratio 0.2100
+  brute sat T112    (1.1739,1.1200,0.000) E 10.974  S* theirs 7.5166014  brute 7.5166015  rel 5.6e-10  ratio 0.4957
+  brute sat SA16h   (7.0000,1.6000,0.000) E 0.20785  S* theirs 0.18446689  brute 0.18446689  rel -9.9e-12  ratio 0.2422
+  brute sat SA07h   (3.4623,1.0712,0.000) E 9.372  S* theirs 4.4961771  brute 4.4961771  rel 8.3e-10  ratio 0.2285
+largest |brute/theirs-1| 1.2e-08

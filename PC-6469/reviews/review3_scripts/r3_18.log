@@ -1,0 +1,18 @@
+r+=0.01 a=+0.000 b=0.00 x/r+^2=4.177 Omega_r=+35.819: first-order formula 0.498 | consistent eps*=0.1176 with M_r/E_c=1.28
+r+=0.03 a=+0.000 b=0.00 x/r+^2=4.160 Omega_r=+12.004: first-order formula 0.502 | consistent eps*=0.1169 with M_r/E_c=1.27
+r+=0.10 a=+0.000 b=0.00 x/r+^2=4.032 Omega_r=+3.790: first-order formula 0.541 | consistent eps*=0.1101 with M_r/E_c=1.22
+r+=0.20 a=+0.000 b=0.00 x/r+^2=3.835 Omega_r=+2.133: first-order formula 0.644 | consistent eps*=0.0949 with M_r/E_c=1.15
+r+=0.30 a=+0.000 b=0.00 x/r+^2=3.777 Omega_r=+1.617: first-order formula 0.782 | consistent eps*=0.0805 with M_r/E_c=1.19
+r+=0.50 a=+0.000 b=0.00 x/r+^2=4.016 Omega_r=+1.245: first-order formula 1.165 | consistent eps*=0.0601 with M_r/E_c=1.59
+r+=1.00 a=+0.000 b=0.00 x/r+^2=6.090 Omega_r=+1.045: first-order formula 3.048 | consistent eps*=0.0407 with M_r/E_c=5.68
+r+=2.00 a=+0.000 b=0.00 x/r+^2=15.052 Omega_r=+1.005: first-order formula 13.748 | consistent eps*=0.0378 with M_r/E_c=61.10
+r+=0.20 a=+0.020 b=0.00 x/r+^2=4.260 Omega_r=-2.044: first-order formula 0.702 | consistent eps*=0.0877 with M_r/E_c=1.27
+r+=0.20 a=+0.020 b=0.00 x/r+^2=3.490 Omega_r=+2.215: first-order formula 0.595 | consistent eps*=0.1037 with M_r/E_c=1.06
+r+=0.20 a=-0.020 b=0.00 x/r+^2=3.490 Omega_r=-2.215: first-order formula 0.595 | consistent eps*=0.1037 with M_r/E_c=1.06
+r+=0.20 a=-0.020 b=0.00 x/r+^2=4.260 Omega_r=+2.044: first-order formula 0.702 | consistent eps*=0.0877 with M_r/E_c=1.27
+r+=0.50 a=+0.200 b=0.10 x/r+^2=7.875 Omega_r=-1.125: first-order formula 2.566 | consistent eps*=0.0357 with M_r/E_c=3.31
+r+=0.50 a=+0.200 b=0.10 x/r+^2=2.760 Omega_r=+1.321: first-order formula 0.737 | consistent eps*=0.1087 with M_r/E_c=1.08
+800 random holes with |Omega_c|<=1, 1599 folds; root eps*<1 at 1350 of them, none below 1 at 249
+  quantiles of eps* (0,5,50,95,100%) where found: [3.000e-04 1.170e-02 1.142e-01 1.525e-01 8.825e-01]  share of ALL folds with eps*<0.1: 0.281, with eps*<0.3: 0.829
+  M_r/E_c at eps*: quantiles (0,5,50%): [0.34  1.068 1.281]  share <1: 0.019;  among eps*<0.1: min 0.930, share <1: 0.007
+exit 0

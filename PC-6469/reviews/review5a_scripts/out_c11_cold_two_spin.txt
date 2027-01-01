@@ -1,0 +1,17 @@
+O1=1.050 O2=1.30 coldest kappa=0.166 ratio 0.6246; linear to kappa=0: 0.651; quadratic: 0.624; kappa/sqrt(kappa^2+O2^2)=0.13
+O1=1.070 O2=1.30 coldest kappa=0.155 ratio 0.6448; linear to kappa=0: 0.686; quadratic: 0.680; kappa/sqrt(kappa^2+O2^2)=0.12
+O1=1.100 O2=1.30 coldest kappa=0.202 ratio 0.6447; linear to kappa=0: 0.706; quadratic: 0.708; kappa/sqrt(kappa^2+O2^2)=0.15
+O1=1.300 O2=1.40 coldest kappa=0.375 ratio 0.5722; linear to kappa=0: 0.614; quadratic: 0.593; kappa/sqrt(kappa^2+O2^2)=0.26
+O1=1.400 O2=1.50 coldest kappa=0.530 ratio 0.5366; linear to kappa=0: 0.599; quadratic: 0.594; kappa/sqrt(kappa^2+O2^2)=0.33
+O1=1.700 O2=1.50 coldest kappa=0.735 ratio 0.5098; linear to kappa=0: 0.544; quadratic: nan; kappa/sqrt(kappa^2+O2^2)=0.44
+O1=1.200 O2=1.80 coldest kappa=0.440 ratio 0.4233; linear to kappa=0: 0.432; quadratic: 0.410; kappa/sqrt(kappa^2+O2^2)=0.24
+O1=2.800 O2=1.80 coldest kappa=1.911 ratio 0.4429; linear to kappa=0: 0.488; quadratic: nan; kappa/sqrt(kappa^2+O2^2)=0.73
+O1=1.700 O2=1.90 coldest kappa=0.696 ratio 0.4770; linear to kappa=0: 0.518; quadratic: 0.521; kappa/sqrt(kappa^2+O2^2)=0.34
+O1=1.400 O2=2.00 coldest kappa=0.633 ratio 0.4236; linear to kappa=0: 0.438; quadratic: 0.414; kappa/sqrt(kappa^2+O2^2)=0.30
+O1=2.000 O2=2.20 coldest kappa=0.820 ratio 0.4550; linear to kappa=0: 0.485; quadratic: 0.484; kappa/sqrt(kappa^2+O2^2)=0.35
+O1=2.800 O2=3.10 coldest kappa=2.740 ratio 0.3869; linear to kappa=0: 0.441; quadratic: 0.483; kappa/sqrt(kappa^2+O2^2)=0.66
+two-spin lines: 52, still rising at the coldest solution: 12
+
+real	0m0.165s
+user	0m0.133s
+sys	0m0.010s

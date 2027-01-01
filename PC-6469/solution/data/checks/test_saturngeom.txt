@@ -1,0 +1,4 @@
+inverse map 2.3e-16, tensor transformation 7.5e-15, reference metric in both patches 2.2e-15
+Einstein-DeTurck tensor in both patches: relative difference 1.5e-13
+kappa of the reference metric on both horizons: relative error 2.9e-07
+ALL PASSED

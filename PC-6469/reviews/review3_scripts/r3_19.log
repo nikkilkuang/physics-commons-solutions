@@ -1,0 +1,9 @@
+r+=0.03 a=0.000 Omega_r=12.00 x/r+^2=4.165 eps*=0.1170  M_r/E_c=1.273  T_r/T_c=1.94 | dS/dlnx=8.5e-20 dS/dlnr0=2.4e-19 (S=0.0001629) Hessian eigenvalues -0.000162 0.000916
+r+=0.10 a=0.000 Omega_r=3.79 x/r+^2=4.033 eps*=0.1101  M_r/E_c=1.218  T_r/T_c=2.07 | dS/dlnx=2.7e-18 dS/dlnr0=5.5e-18 (S=0.005844) Hessian eigenvalues -0.00493 0.028
+r+=0.20 a=0.000 Omega_r=2.13 x/r+^2=3.836 eps*=0.0949  M_r/E_c=1.156  T_r/T_c=2.35 | dS/dlnx=1.6e-17 dS/dlnr0=1.5e-17 (S=0.04434) Hessian eigenvalues -0.0262 0.153
+r+=0.30 a=0.000 Omega_r=1.62 x/r+^2=3.771 eps*=0.0804  M_r/E_c=1.189  T_r/T_c=2.61 | dS/dlnx=4.0e-17 dS/dlnr0=1.9e-17 (S=0.1445) Hessian eigenvalues -0.06 0.374
+r+=0.50 a=0.000 Omega_r=1.25 x/r+^2=4.013 eps*=0.0600  M_r/E_c=1.591  T_r/T_c=2.89 | dS/dlnx=1.2e-16 dS/dlnr0=2.3e-17 (S=0.6484) Hessian eigenvalues -0.156 1.14
+r+=1.00 a=0.000 Omega_r=1.04 x/r+^2=6.082 eps*=0.0406  M_r/E_c=5.659  T_r/T_c=2.54 | dS/dlnx=5.4e-16 dS/dlnr0=5.3e-17 (S=5.121) Hessian eigenvalues -0.598 5.69
+r+=2.00 a=0.000 Omega_r=1.00 x/r+^2=15.021 eps*=0.0376  M_r/E_c=60.730  T_r/T_c=1.34 | dS/dlnx=3.3e-15 dS/dlnr0=2.7e-16 (S=42.21) Hessian eigenvalues -2.05 30.6
+r+=0.20 a=0.020 Omega_r=2.21 x/r+^2=3.492 eps*=0.1037  M_r/E_c=1.063  T_r/T_c=2.34 | dS/dlnx=2.0e-17 dS/dlnr0=4.5e-17 (S=0.04446) Hessian eigenvalues -0.0205 0.185
+r+=0.20 a=0.020 Omega_r=-2.04 x/r+^2=4.261 eps*=0.0877  M_r/E_c=1.266  T_r/T_c=2.36 | dS/dlnx=1.4e-17 dS/dlnr0=6.4e-18 (S=0.04525) Hessian eigenvalues -0.0308 0.144

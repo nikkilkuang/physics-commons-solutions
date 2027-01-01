@@ -1,0 +1,25 @@
+own rings at E=10 on the lines Omega1=const (cubic in log kappa)
+ Omega1 1.07 kappa range 0.59776 2.1 E at the ends 38.637971842205474 14.86162488401069 []
+ Omega1 1.1 kappa range 0.51082 2.6 E at the ends 20.995269280118258 6.5249987691375395 ['kappa 1.5955 J 7.7146 A_H 10.956']
+ Omega1 1.15 kappa range 0.52855 2.3 E at the ends 10.034107497916278 3.668944482481315 ['kappa 0.5352 J 7.5304 A_H 12.417']
+own rings at E=10 for given kappa: Omega1, J, A_H (number of lines)
+   kappa 0.535: 1.1500  7.5314  12.413  (2)
+   kappa 0.550: 1.1494  7.5230  12.718  (2)
+   kappa 0.600: 1.1474  7.5050  13.699  (4)
+   kappa 0.650: 1.1451  7.4869  14.615  (5)
+   kappa 0.700: 1.1428  7.4661  15.445  (5)
+   kappa 0.800: 1.1376  7.4321  16.774  (5)
+   kappa 1.000: 1.1261  7.4160  17.356  (5)
+   kappa 1.500: 1.1031  7.6608  11.847  (5)
+   kappa 2.000: 1.0895  7.8919  8.159  (5)
+published points (digitised by the authors): J, A
+   thin  7.9054 8.167
+   thin  7.7541 10.247
+   fat   7.5424 11.692
+   thin  7.6116 12.801
+   thin  7.4984 15.227
+   fat   7.4673 15.338
+   fat   7.4472 16.240
+   fat   7.4324 16.713
+   thin  7.4181 17.247
+   fat   7.4119 17.412

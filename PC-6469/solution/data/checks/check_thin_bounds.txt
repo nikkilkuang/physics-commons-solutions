@@ -1,0 +1,16 @@
+PASS h >= 2.76 sqrt(1+R^2): quadratic 36*u**2/25 - 314*u/625 + 36/625 with negative discriminant
+PASS h <= 3 sqrt(1+R^2): difference is 2u
+PASS J1>=Jhat(delta) for eps<=1/3: 2+17u/9+17u^2/9 > 0
+   bound: ratio^2 <= 2.2830 eps/(1+R^2) + 6.3012 eps^2 R^2/(1+R^2); at eps=1/3: max 0.7610
+   S^2-spin factor sup over chi at eps=1/3: 1.2149 -> ratio^2 <= 0.9246
+PASS ratio^2<1 for eps<=1/3 and all chi
+   eps=0.0010: max S_ring/S* = 0.0245 at R=0.282 chi=0.00
+   eps=0.0100: max S_ring/S* = 0.0776 at R=0.282 chi=0.00
+   eps=0.0300: max S_ring/S* = 0.1354 at R=0.316 chi=0.00
+   eps=0.1000: max S_ring/S* = 0.2573 at R=0.562 chi=0.00
+   eps=0.2000: max S_ring/S* = 0.4619 at R=1e+03 chi=0.00
+   eps=0.3333: max S_ring/S* = 0.7698 at R=1e+03 chi=0.00
+PASS grid: S_ring<S* everywhere
+PASS delta = 2 pi mu D (l_u u^t - l_z z^t/2)
+   amplification factor (|rho part|+|P part|)/delta: min 1.5546 max 1.6667
+ALL PASSED

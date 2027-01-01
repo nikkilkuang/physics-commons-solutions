@@ -1,0 +1,65 @@
+(a) rings along the maximum: kappa, Omega1, S/S*; defect of Phi; change if one point less is used; ext
+   X12r 0.2331 1.0294 0.712; -3.6e-06; 2e-09; 0.0 %
+   X12r 0.2313 1.0287 0.713; -2.7e-06; 6e-08; 0.0 %
+   X12r 0.2285 1.0277 0.715; -5.0e-06; 4e-07; 0.0 %
+   X12r 0.2244 1.0262 0.718; -1.0e-05; 3e-06; 0.0 %
+   X12r 0.2196 1.0246 0.721; -2.2e-05; 1e-05; 0.0 %
+   X12r 0.2159 1.0233 0.724; -4.7e-06; 5e-05; 0.6 %
+   X12r 0.2129 1.0224 0.726; +1.7e-05; 8e-05; 2.0 %
+   X12r 0.2106 1.0217 0.728; +6.6e-05; 1e-04; 3.1 %
+   X12r 0.2087 1.0211 0.729; +1.5e-04; 2e-04; 4.0 %
+   X12s 0.2087 1.0211 0.729; -2.5e-04; 1e-04; 4.0 %
+   X12s 0.2077 1.0207 0.730; -2.3e-04; 1e-04; 4.5 %
+   X12s 0.2069 1.0204 0.731; -2.2e-04; 2e-04; 4.9 %
+   X12s 0.2065 1.0202 0.731; -2.1e-04; 2e-04; 5.1 %
+   X12s 0.2060 1.0200 0.731; -1.9e-04; 2e-04; 5.4 %
+   X12s 0.2057 1.0199 0.732; -1.8e-04; 2e-04; 5.6 %
+   X12s 0.2051 1.0196 0.732; -1.5e-04; 2e-04; 5.8 %
+   X12s 0.2047 1.0195 0.732; -1.4e-04; 2e-04; 6.1 %
+   X12s 0.2040 1.0192 0.733; -7.9e-05; 3e-04; 6.4 %
+   X10r 0.4947 1.0285 0.690; +2.9e-06; 1e-07; 0.0 %
+   X10r 0.4938 1.0279 0.691; +9.1e-06; 2e-07; 0.0 %
+   X10r 0.4928 1.0271 0.692; +1.4e-05; 5e-07; 0.0 %
+   X10r 0.4916 1.0261 0.693; +2.3e-05; 1e-06; 0.0 %
+   X10r 0.4901 1.0251 0.694; +3.6e-05; 2e-06; 0.0 %
+   X10r 0.4883 1.0239 0.696; +5.3e-05; 4e-06; 0.0 %
+   X10r 0.4862 1.0225 0.698; +6.2e-05; 8e-06; 0.0 %
+   X10s 0.4862 1.0225 0.698; +8.1e-05; 7e-06; 0.0 %
+   X10s 0.4848 1.0214 0.700; +9.9e-05; 1e-05; 0.0 %
+   X10s 0.4832 1.0201 0.702; +1.1e-04; 1e-05; 0.0 %
+   X10s 0.4813 1.0187 0.704; +1.2e-04; 2e-05; 0.0 %
+   X10s 0.4810 1.0185 0.704; +1.6e-04; 2e-05; 0.0 %
+   X10s 0.4800 1.0176 0.706; +8.7e-05; 3e-05; 0.0 %
+   X10s 0.4792 1.0169 0.707; +2.0e-04; 2e-05; 0.0 %
+   X10t 0.4775 1.0155 0.709; +2.8e-04; 2e-05; 0.0 %
+SUM (a) Omega2=1, line (1.03,Omega2) exists: 15 rings, S/S* up to 0.709, largest |defect| 2.8e-04, continued by at most 0.0 %
+SUM (a) Omega2=1.2, line (1.03,Omega2) exists: 5 rings, S/S* up to 0.721, largest |defect| 2.2e-05, continued by at most 0.0 %
+SUM (a) Omega2=1.2, line continued in kappa: 13 rings, S/S* up to 0.733, largest |defect| 2.5e-04, continued by at most 6.4 %
+(b) step from Omega2=0: (Omega1,lowest Omega2>0): kappa range; number of lines for J2/Omega2; largest |defect of Phi| and its kappa
+   rings (1.03,0.4), 2-3 lines: kappa=0.752-1.613; 1.0e-03 at 0.843
+   rings (1.05,0.4), 2-3 lines: kappa=0.626-1.651; 9.4e-04 at 0.677
+   rings (1.07,0.4), 2-3 lines: kappa=0.601-1.656; 6.1e-04 at 0.682
+   rings (1.1,0.4), 2-3 lines: kappa=0.587-1.682; 3.7e-04 at 0.696
+   rings (1.15,0.4), 2-3 lines: kappa=0.571-1.677; 1.9e-04 at 0.708
+   rings (1.2,0.4), 2-3 lines: kappa=0.582-1.651; 1.2e-04 at 0.731
+   rings (1.3,0.45), 2-3 lines: kappa=0.696-1.814; 1.1e-03 at 1.193
+   rings (1.4,0.5), 2-3 lines: kappa=0.660-1.814; 5.2e-04 at 0.682
+   rings (1.7,0.6), 2-3 lines: kappa=1.090-2.233; 1.5e-05 at 2.116
+   rings (2,0.7), 2-3 lines: kappa=1.116-2.518; 1.2e-04 at 1.116
+   rings (2.8,1), 2-3 lines: kappa=1.920-3.474; 1.9e-04 at 1.920
+   rings (2.8,1), 1 line: kappa=1.466-1.909; 1.9e-04 at 1.909
+SUM (b) rings, 2-3 lines: 11 lines, largest |defect| 1.1e-03 at (1.3,0.45)
+SUM (b) rings, 1 line: 1 lines, largest |defect| 1.9e-04 at (2.8,1)
+   Saturns (1.12,0.5), 2-3 lines: kappa=1.334-2.080; 1.8e-04 at 2.080
+   Saturns (1.12,1), 2-3 lines: kappa=1.334-2.080; 9.4e-04 at 1.334
+   Saturns (1.12,1.25), 2-3 lines: kappa=1.334-2.080; 7.9e-04 at 1.334
+   Saturns (1.2,0.5), 2-3 lines: kappa=1.282-2.000; 1.9e-04 at 1.359
+   Saturns (1.2,1), 2-3 lines: kappa=1.282-2.000; 1.1e-03 at 1.285
+   Saturns (1.4,0.7), 1 line: kappa=1.545-2.000; 6.9e-04 at 2.000
+   Saturns (2,1), 2-3 lines: kappa=2.184-4.000; 1.4e-03 at 2.184
+   Saturns (2,1.8), 2-3 lines: kappa=2.193-4.000; 1.6e-03 at 2.193
+   Saturns (2,1.8), 1 line: kappa=1.983-2.184; 5.2e-03 at 2.184
+SUM (b) Saturns, 2-3 lines: 7 lines, largest |defect| 1.6e-03 at (2,1.8)
+SUM (b) Saturns, 1 line: 2 lines, largest |defect| 5.2e-03 at (2,1.8)
+SUM (c) rings: 2063 solutions, largest y=0.271 at (0.204,1.0192,1.2), S/S*=0.733; smallest y=-1.411; an error of 1 % of Phi changes S/S* by at most 0.0027
+SUM (c) Saturns: 308 solutions, largest y=-0.179 at (0.793,1.2000,1), S/S*=0.474; smallest y=-1.093; an error of 1 % of Phi changes S/S* by at most 0.0021
