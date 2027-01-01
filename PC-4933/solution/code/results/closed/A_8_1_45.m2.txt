@@ -1,0 +1,2 @@
+A_8_1_45 planes=4 C= Z_8^30 W1= Z_8^30 match=true [.1 s]
+exit 0

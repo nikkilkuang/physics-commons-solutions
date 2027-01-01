@@ -1,0 +1,2 @@
+aniso c=2 spec=be k=2 (not CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^2   W1 = Z_4^2   iso: true   (2.2 s)
+exit 0

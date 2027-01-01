@@ -1,0 +1,3 @@
+twq_xcube_4_b00_2.exp: n=4, N=4; delta_a alternating True; |D'_a| = ['2^4', '2^4', '2^4']; |W_1| = 2^6 (table: 2^6); W_1 isotropic True; |W_1|^2 = |D'| True; control, one sign reversed: isotropic [False, False, False]   [0.9 s]
+True
+exit 0

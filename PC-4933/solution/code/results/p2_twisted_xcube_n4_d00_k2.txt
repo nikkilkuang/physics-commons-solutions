@@ -1,0 +1,2 @@
+xcube c=2 spec=d00 k=2 (CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^3   W1 = Z_4^3   iso: true   (1.3 s)
+exit 0

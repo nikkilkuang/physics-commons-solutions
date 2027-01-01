@@ -1,0 +1,2 @@
+A_4_1_43 planes=4 C= Z_4^44 W1= Z_4^44 match=true [.1 s]
+exit 0

@@ -1,0 +1,9 @@
+checkerboard (own signs)  n=4: 2 qudits, 2 generators per cell
+  L isotropic: true, L^perp = L: true
+  S: 2 generators, 4 relations   (.2 s)
+  plane {{1, 1, -1}, {-1, 1, 1}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (2.1 s)
+  plane {{1, -1, 1}, {-1, 1, 1}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (3.5 s)
+  plane {{1, -1, 1}, {1, 1, -1}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (5.7 s)
+  planon-modular (all K_a from the braiding, intersection 0): true   (6.1 s)
+  checker_n4:  C = Z_4^6   W1 = Z_4^6
+exit 0

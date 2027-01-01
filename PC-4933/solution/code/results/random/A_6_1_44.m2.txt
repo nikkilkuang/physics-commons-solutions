@@ -1,0 +1,2 @@
+A n=6 seed=1 case=44 PMOD=true UNI=1 FIN=true C= Z_2^20 x Z_3^20 W1= Z_2^20 x Z_3^20 match=true
+exit 0

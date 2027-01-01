@@ -1,0 +1,8 @@
+A_9_1_37 as a CSS code  n=9: 2 qudits, 2 generators per cell
+  L isotropic: true, L^perp = L: true
+  S: 2 generators, 4 relations   (.1 s)
+  plane {{0, 27, 0}, {1, -1, 0}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (21.2 s)
+  plane {{0, 0, 1}, {1, -1, 0}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (21.7 s)
+  planon-modular (all K_a from the braiding, intersection 0): true   (22.1 s)
+  flag_A_9_1_37:  C = Z_9^8   W1 = Z_9^8
+exit 0

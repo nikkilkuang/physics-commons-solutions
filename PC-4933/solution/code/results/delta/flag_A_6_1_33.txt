@@ -1,0 +1,6 @@
+A_6_1_33 as a CSS code  n=6: L^perp = L: true
+  (P3) and (6.2): true, planons of the same orientation braid nontrivially in 2 of 2 orientations
+  planon-modular: true
+  done (16.2 s)
+flag_A_6_1_33: n=6 |D_a|=[46656, 46656] |D|=2176782336 |C|=46656 |W1|=46656 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+exit 0

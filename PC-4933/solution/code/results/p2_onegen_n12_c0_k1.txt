@@ -1,0 +1,2 @@
+onegen n=12 c=0 k=1: generators 1 on 1 qudits, LAG=true CSS=false, S: generators 1 free over Z_n: true, FIN=true PMOD=true UNI=1  C = Z_4^4 x Z_3^4   W1 = Z_4^4 x Z_3^4   iso: true   (.4 s)
+exit 0

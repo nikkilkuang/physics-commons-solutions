@@ -1,0 +1,2 @@
+A_8_1_9 planes=2 C= Z_8^16 W1= Z_8^16 match=true [.1 s]
+exit 0

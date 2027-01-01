@@ -1,0 +1,2 @@
+A_6_1_23 planes=2 C= Z_2^18 x Z_3^18 W1= Z_2^18 x Z_3^18 match=true [0 s]
+exit 0

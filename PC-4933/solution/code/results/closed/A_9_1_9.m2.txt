@@ -1,0 +1,2 @@
+A_9_1_9 planes=5 C= Z_9^10 W1= Z_9^10 match=true [0 s]
+exit 0

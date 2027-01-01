@@ -1,0 +1,2 @@
+Chamon (sym)  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^4   W1 = Z_4^4   iso: true   (.2 s)
+exit 0

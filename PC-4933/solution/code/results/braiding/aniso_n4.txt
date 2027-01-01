@@ -1,0 +1,9 @@
+M = 1  (#1620 gives W_1 = Z_n^(2M) = Z_n^2 for both sectors together)
+heights {{1, 0}, {0, 1}}  n=4: 2 qudits, 2 generators per cell
+  L isotropic: true, L^perp = L: true
+  S: 2 generators, 4 relations   (.2 s)
+  plane {{0, 1, 0}, {0, 0, 1}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (.7 s)
+  plane {{-1, 0, 0}, {0, 0, 1}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (1.2 s)
+  planon-modular (all K_a from the braiding, intersection 0): true   (1.4 s)
+  aniso_n4:  C = Z_4^2   W1 = Z_4^2
+exit 0

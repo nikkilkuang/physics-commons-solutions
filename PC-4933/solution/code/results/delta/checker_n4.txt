@@ -1,0 +1,6 @@
+checkerboard (own signs)  n=4: L^perp = L: true
+  (P3) and (6.2): true, planons of the same orientation braid nontrivially in 3 of 3 orientations
+  planon-modular: true
+  done (2.2 s)
+checker_n4: n=4 |D_a|=[256, 256, 256] |D|=16777216 |C|=4096 |W1|=4096 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+exit 0

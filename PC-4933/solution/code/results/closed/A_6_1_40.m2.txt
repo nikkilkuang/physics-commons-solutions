@@ -1,0 +1,2 @@
+A_6_1_40 planes=3 C= Z_2^14 x Z_3^14 W1= Z_2^14 x Z_3^14 match=true [0 s]
+exit 0

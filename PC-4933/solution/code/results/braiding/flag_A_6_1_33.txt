@@ -1,0 +1,8 @@
+A_6_1_33 as a CSS code  n=6: 2 qudits, 2 generators per cell
+  L isotropic: true, L^perp = L: true
+  S: 2 generators, 4 relations   (.3 s)
+  plane {{0, 12, 0}, {1, 2, 0}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (6.6 s)
+  plane {{1, 1, 1}, {1, 2, 0}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (9 s)
+  planon-modular (all K_a from the braiding, intersection 0): true   (9.4 s)
+  flag_A_6_1_33:  C = Z_2^6 x Z_3^6   W1 = Z_2^6 x Z_3^6
+exit 0

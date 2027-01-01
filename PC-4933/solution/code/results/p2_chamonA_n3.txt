@@ -1,0 +1,2 @@
+Chamon (antisym)  n=3  LAG=true FIN=true PMOD=true TRIV=true  C = Z_3^4   W1 = Z_3^4   iso: true   (.2 s)
+exit 0

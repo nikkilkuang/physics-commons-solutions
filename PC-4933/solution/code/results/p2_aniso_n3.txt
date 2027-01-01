@@ -1,0 +1,2 @@
+anisotropic  n=3  LAG=true FIN=true PMOD=true TRIV=true  C = Z_3^2   W1 = Z_3^2   iso: true   (.1 s)
+exit 0

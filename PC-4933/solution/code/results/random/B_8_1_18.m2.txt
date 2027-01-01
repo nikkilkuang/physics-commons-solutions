@@ -1,0 +1,2 @@
+B n=8 seed=1 case=18 PMOD=true TRIV=true FIN=true C_X= Z_2^1 W1_X= Z_2^3 C_Z= Z_2^3 W1_Z= Z_2^1 match=true | planes={{0, 0}, {1, 1}, {1, 0}, {0, 1}} Q={2, 4, 2, 2, 8} G={2, 4} t^1=1
+exit 0

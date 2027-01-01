@@ -1,0 +1,2 @@
+A n=6 seed=1 case=26 PMOD=true UNI=1 FIN=true C= Z_2^17 x Z_3^17 W1= Z_2^17 x Z_3^17 match=true
+exit 0

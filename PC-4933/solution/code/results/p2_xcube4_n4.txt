@@ -1,0 +1,2 @@
+4-planar X-cube  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^4   W1 = Z_4^4   iso: true   (1.3 s)
+exit 0

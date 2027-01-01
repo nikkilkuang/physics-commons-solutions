@@ -1,0 +1,4 @@
+A: (2) holds for 524 groups Y, N = 1, ..., 12 (6063 cases, all lines enumerated); order of Y^N / iota_N(Y_fin): 1 in 4708 cases, up to 16 in the others
+B: (1) and (2) hold in 300 random cases (number for each n: {2: 41, 3: 29, 4: 41, 5: 44, 6: 47, 8: 53, 9: 45}), N = 1, ..., 8; order of Y^N / iota_N(Y_fin): 1 in 248 cases, up to 25 in the others
+all checks passed
+exit 0

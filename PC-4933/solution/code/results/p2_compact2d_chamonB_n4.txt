@@ -1,0 +1,5 @@
+chamonB n=4 t={1, 1, 1}: 1 generators, 1 qudits, isotropic true
+L = L^perp: true
+N=1: L_N = L_N^perp true; relations of L_N = images true; S -> S_N onto true, kernel = (t^N-1)S true; S_N = {(4,6)} order 4096; S/(t^N-1)S = {(4,6)} order 4096   (2.2 s)
+N=2: L_N = L_N^perp true; relations of L_N = images true; S -> S_N onto true, kernel = (t^N-1)S true; S_N = {(4,12)} order 16777216; S/(t^N-1)S = {(4,12)} order 16777216   (3.1 s)
+exit 0

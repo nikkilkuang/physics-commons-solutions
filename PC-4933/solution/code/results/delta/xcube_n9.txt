@@ -1,0 +1,6 @@
+X-cube (own signs, all three vertex terms)  n=9: L^perp = L: true
+  (P3) and (6.2): true, planons of the same orientation braid nontrivially in 3 of 3 orientations
+  planon-modular: true
+  done (1.9 s)
+xcube_n9: n=9 |D_a|=[81, 81, 81] |D|=531441 |C|=729 |W1|=729 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+exit 0

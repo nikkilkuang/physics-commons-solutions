@@ -1,0 +1,2 @@
+A n=6 seed=1 case=17 PMOD=true UNI=1 FIN=true C= Z_2^15 x Z_3^15 W1= Z_2^15 x Z_3^15 match=true
+exit 0

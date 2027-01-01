@@ -1,0 +1,4 @@
+toric3d n=4 t={1, 1, 1}: 4 generators, 3 qudits, isotropic true
+L = L^perp: true
+N=1: L_N = L_N^perp false; relations of L_N = images true; S -> S_N onto false, kernel = (t^N-1)S true; S_N = {(4,2)} order 16; S/(t^N-1)S = {(4,1)} order 4   (5.5 s)
+exit 0

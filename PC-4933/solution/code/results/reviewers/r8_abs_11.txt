@@ -1,0 +1,8 @@
+cases 150 mixed exponents in C 48 time 13.2
+12 ('iso=False', 'nondeg=False', 'W1perp in W1=False', 'C=W1:False')
+10 ('iso=False', 'nondeg=False', 'W1perp in W1=False', 'C=W1:True')
+55 ('iso=True', 'nondeg=False', 'W1perp in W1=False', 'C=W1:False')
+47 ('iso=True', 'nondeg=False', 'W1perp in W1=False', 'C=W1:True')
+1 ('iso=True', 'nondeg=True', 'W1perp in W1=False', 'C=W1:False')
+25 ('iso=True', 'nondeg=True', 'W1perp in W1=True', 'C=W1:True')
+exit 0

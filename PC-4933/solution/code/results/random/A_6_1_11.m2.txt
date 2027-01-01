@@ -1,0 +1,2 @@
+A n=6 seed=1 case=11 PMOD=true UNI=1 FIN=true C= Z_2^35 x Z_3^35 W1= Z_2^35 x Z_3^35 match=true
+exit 0

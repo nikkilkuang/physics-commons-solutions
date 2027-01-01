@@ -1,0 +1,2 @@
+A_6_1_1 planes=3 C= Z_2^20 x Z_3^20 W1= Z_2^20 x Z_3^20 match=true [0 s]
+exit 0

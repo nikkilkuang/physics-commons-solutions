@@ -1,0 +1,2 @@
+aniso n=4 c=2 spec=dd k=2: LAG=1 CSS=1 generators=14 S: generators=7 PMOD=1 TRIV=1  C = Z_4^2   W1 = Z_4^2
+exit 0

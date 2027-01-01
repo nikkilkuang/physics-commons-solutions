@@ -1,0 +1,33 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-4933",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2027-01-01T03:04:41Z",
+  "ended": "2027-01-01T03:34:25Z",
+  "events": 198,
+  "events_with_time": 198,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of one subagent of the run, the referee R22 (agent id a353c2c5f4e62ad37), from its brief (written by the main agent) to its last event; its final message is its report (the run's copy, reviews/R22_ground_state_lean.md, is not part of these materials). The main session is ../../session.jsonl.gz.",
+    "16 passage(s) with words of the runner's instructions (quotations with 6, or runs of 9 or more consecutive words that also occur in them but not in the public task.md) were replaced by a marker (401 words).",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (71 outputs, 563,819 characters), outputs that are mostly numbers (tables) to 400 characters (1 outputs, 787 characters), and string fields of tool inputs (commands, code) to 2000 characters (15 inputs, 88,715 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (1,258 replacements in 311 records of the session file), before the other steps.",
+    "Dropped before conversion: 136 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 0 status records of type system (stop-hook summaries, notices of the tool environment and similar) are not converted by pc_trace.py; the messages themselves are kept.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 45 reasoning blocks of the session file, 43 are stored without text and do not appear; the other 2 are included."
+  ],
+  "removed": {
+    "home directory": 2
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "57c4fb714cc4add516400b0e28c4caa9e74197c12d2ce014d04a514daf8b9824",
+      "records": 241
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+toric layers  n=6  LAG=true FIN=true PMOD=true TRIV=true  C = 0   W1 = 0   iso: true   (.2 s)
+exit 0

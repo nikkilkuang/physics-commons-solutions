@@ -1,0 +1,2 @@
+onegen n=4 c=2 k=1: generators 2 on 1 qudits, LAG=false CSS=true
+exit 0

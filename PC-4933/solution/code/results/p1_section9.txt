@@ -1,0 +1,28 @@
+axioms and Lemma 11, n=2: self-paired sector True, X-cube pairing True
+axioms and Lemma 11, n=3: self-paired sector True, X-cube pairing True
+axioms and Lemma 11, n=4: self-paired sector True, X-cube pairing True
+axioms and Lemma 11, n=5: self-paired sector True, X-cube pairing True
+axioms and Lemma 11, n=6: self-paired sector True, X-cube pairing True
+axioms and Lemma 11, n=8: self-paired sector True, X-cube pairing True
+axioms and Lemma 11, n=9: self-paired sector True, X-cube pairing True
+lineon-type sector paired with itself (3 planes), n=2: S_a, Q_a as stated True; |D|=8, |W1|=4, |C|=2, C = Z_2^1, |W1^perp|=8; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 0.5
+lineon-type sector paired with itself (3 planes), n=3: S_a, Q_a as stated True; |D|=27, |W1|=9, |C|=3, C = Z_3^1, |W1^perp|=27; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 0.333333
+lineon-type sector paired with itself (3 planes), n=4: S_a, Q_a as stated True; |D|=64, |W1|=16, |C|=4, C = Z_4^1, |W1^perp|=64; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 0.25
+lineon-type sector paired with itself (3 planes), n=6: S_a, Q_a as stated True; |D|=216, |W1|=36, |C|=6, C = Z_6^1, |W1^perp|=216; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 0.166667
+the same with 2 planes: C = W1 although W1 != W1^perp, n=2: S_a, Q_a as stated True; |D|=4, |W1|=2, |C|=2, C = Z_2^1, |W1^perp|=4; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 1
+the same with 2 planes: C = W1 although W1 != W1^perp, n=3: S_a, Q_a as stated True; |D|=9, |W1|=3, |C|=3, C = Z_3^1, |W1^perp|=9; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 1
+the same with 2 planes: C = W1 although W1 != W1^perp, n=4: S_a, Q_a as stated True; |D|=16, |W1|=4, |C|=4, C = Z_4^1, |W1^perp|=16; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 1
+the same with 2 planes: C = W1 although W1 != W1^perp, n=6: S_a, Q_a as stated True; |D|=36, |W1|=6, |C|=6, C = Z_6^1, |W1^perp|=36; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 1
+X-cube (3 planes), n=2: S_a, Q_a as stated True; |D|=64, |W1|=8, |C|=8, C = Z_2^3, |W1^perp|=8; W1 isotropic True, delta nondegenerate True, W1^perp in W1 True, |C|/|W1| = 1
+X-cube (3 planes), n=3: S_a, Q_a as stated True; |D|=729, |W1|=27, |C|=27, C = Z_3^3, |W1^perp|=27; W1 isotropic True, delta nondegenerate True, W1^perp in W1 True, |C|/|W1| = 1
+X-cube (3 planes), n=4: S_a, Q_a as stated True; |D|=4096, |W1|=64, |C|=64, C = Z_4^3, |W1^perp|=64; W1 isotropic True, delta nondegenerate True, W1^perp in W1 True, |C|/|W1| = 1
+X-cube (3 planes), n=6: S_a, Q_a as stated True; |D|=46656, |W1|=216, |C|=216, C = Z_6^3, |W1^perp|=216; W1 isotropic True, delta nondegenerate True, W1^perp in W1 True, |C|/|W1| = 1
+(A) without (B) (4 planes), n=2: S_a, Q_a as stated True; |D|=256, |W1|=4, |C|=64, C = Z_2^6, |W1^perp|=64; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 16
+(A) without (B) (4 planes), n=3: S_a, Q_a as stated True; |D|=6561, |W1|=9, |C|=729, C = Z_3^6, |W1^perp|=729; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 81
+(A) without (B) (4 planes), n=4: S_a, Q_a as stated True; |D|=65536, |W1|=16, |C|=4096, C = Z_4^6, |W1^perp|=4096; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 256
+(A) without (B) (4 planes), n=5: S_a, Q_a as stated True; |D|=390625, |W1|=25, |C|=15625, C = Z_5^6, |W1^perp|=15625; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 625
+(A) without (B) (3 planes, n odd), n=3: S_a, Q_a as stated True; |D|=729, |W1|=9, |C|=81, C = Z_3^4, |W1^perp|=81; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 9
+(A) without (B) (3 planes, n odd), n=5: S_a, Q_a as stated True; |D|=15625, |W1|=25, |C|=625, C = Z_5^4, |W1^perp|=625; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 25
+(A) without (B) (3 planes, n odd), n=9: S_a, Q_a as stated True; |D|=531441, |W1|=81, |C|=6561, C = Z_9^4, |W1^perp|=6561; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 81
+(B) without (A) (3 planes), n=3: S_a, Q_a as stated True; |D|=729, |W1|=81, |C|=9, C = Z_3^2, |W1^perp|=9; W1 isotropic False, delta nondegenerate True, W1^perp in W1 True, |C|/|W1| = 0.111111
+exit 0

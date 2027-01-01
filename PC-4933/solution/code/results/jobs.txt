@@ -1,0 +1,67 @@
+p1_test        | python3 test_zn_lattice.py
+p1_pairing     | python3 check_xcube_pairing.py
+p1_compact     | python3 check_compactified_braiding.py
+p1_section9    | python3 check_section9.py
+p1_prop13      | python3 check_compactification.py
+p1_lines       | python3 check_lines.py
+p1_residue     | python3 check_residue.py
+p1_small       | python3 plane_charge_models.py small 2,3,4,6,8,9
+p1_seven       | python3 plane_charge_models.py seven 2
+p1_fcc_n2 | python3 plane_charge_models.py fcc 2
+p1_fcc_n3 | python3 plane_charge_models.py fcc 3
+p1_fcc_n4 | python3 plane_charge_models.py fcc 4
+p1_fcc_n6 | python3 plane_charge_models.py fcc 6
+p2_tc_n2 | cd m2 && $M2 --script models_small.m2 2 tc
+p2_aniso_n2 | cd m2 && $M2 --script models_small.m2 2 aniso
+p2_xcube_n2 | cd m2 && $M2 --script models_small.m2 2 xcube
+p2_checker_n2 | cd m2 && $M2 --script models_small.m2 2 checker
+p2_chamonA_n2 | cd m2 && $M2 --script models_small.m2 2 chamonA
+p2_chamonB_n2 | cd m2 && $M2 --script models_small.m2 2 chamonB
+p2_xcube4_n2 | cd m2 && $M2 --script models_small.m2 2 xcube4
+p2_fcc_n2 | cd m2 && $M2 --script models_small.m2 2 fcc
+p2_tc_n3 | cd m2 && $M2 --script models_small.m2 3 tc
+p2_aniso_n3 | cd m2 && $M2 --script models_small.m2 3 aniso
+p2_xcube_n3 | cd m2 && $M2 --script models_small.m2 3 xcube
+p2_checker_n3 | cd m2 && $M2 --script models_small.m2 3 checker
+p2_chamonA_n3 | cd m2 && $M2 --script models_small.m2 3 chamonA
+p2_chamonB_n3 | cd m2 && $M2 --script models_small.m2 3 chamonB
+p2_xcube4_n3 | cd m2 && $M2 --script models_small.m2 3 xcube4
+p2_fcc_n3 | cd m2 && $M2 --script models_small.m2 3 fcc
+p2_tc_n4 | cd m2 && $M2 --script models_small.m2 4 tc
+p2_aniso_n4 | cd m2 && $M2 --script models_small.m2 4 aniso
+p2_xcube_n4 | cd m2 && $M2 --script models_small.m2 4 xcube
+p2_checker_n4 | cd m2 && $M2 --script models_small.m2 4 checker
+p2_chamonA_n4 | cd m2 && $M2 --script models_small.m2 4 chamonA
+p2_chamonB_n4 | cd m2 && $M2 --script models_small.m2 4 chamonB
+p2_xcube4_n4 | cd m2 && $M2 --script models_small.m2 4 xcube4
+p2_fcc_n4 | cd m2 && $M2 --script models_small.m2 4 fcc
+p2_tc_n6 | cd m2 && $M2 --script models_small.m2 6 tc
+p2_aniso_n6 | cd m2 && $M2 --script models_small.m2 6 aniso
+p2_xcube_n6 | cd m2 && $M2 --script models_small.m2 6 xcube
+p2_checker_n6 | cd m2 && $M2 --script models_small.m2 6 checker
+p2_chamonA_n6 | cd m2 && $M2 --script models_small.m2 6 chamonA
+p2_chamonB_n6 | cd m2 && $M2 --script models_small.m2 6 chamonB
+p2_xcube4_n6 | cd m2 && $M2 --script models_small.m2 6 xcube4
+p2_fcc_n6 | cd m2 && $M2 --script models_small.m2 6 fcc
+p2_tc_n8 | cd m2 && $M2 --script models_small.m2 8 tc
+p2_aniso_n8 | cd m2 && $M2 --script models_small.m2 8 aniso
+p2_xcube_n8 | cd m2 && $M2 --script models_small.m2 8 xcube
+p2_checker_n8 | cd m2 && $M2 --script models_small.m2 8 checker
+p2_chamonA_n8 | cd m2 && $M2 --script models_small.m2 8 chamonA
+p2_chamonB_n8 | cd m2 && $M2 --script models_small.m2 8 chamonB
+p2_xcube4_n8 | cd m2 && $M2 --script models_small.m2 8 xcube4
+p2_fcc_n8 | cd m2 && $M2 --script models_small.m2 8 fcc
+p2_tc_n9 | cd m2 && $M2 --script models_small.m2 9 tc
+p2_aniso_n9 | cd m2 && $M2 --script models_small.m2 9 aniso
+p2_xcube_n9 | cd m2 && $M2 --script models_small.m2 9 xcube
+p2_checker_n9 | cd m2 && $M2 --script models_small.m2 9 checker
+p2_chamonA_n9 | cd m2 && $M2 --script models_small.m2 9 chamonA
+p2_chamonB_n9 | cd m2 && $M2 --script models_small.m2 9 chamonB
+p2_xcube4_n9 | cd m2 && $M2 --script models_small.m2 9 xcube4
+p2_fcc_n9 | cd m2 && $M2 --script models_small.m2 9 fcc
+p2_seven_A7 | cd m2 && $M2 --script models_seven.m2 A7
+p2_seven_B7 | cd m2 && $M2 --script models_seven.m2 B7
+p2_seven_C5 | cd m2 && $M2 --script models_seven.m2 C5
+p2_seven_C8 | cd m2 && $M2 --script models_seven.m2 C8
+p2_check_rees  | cd m2 && $M2 --script check_rees.m2
+p2_bug         | cd m2 && $M2 --script bug_mingens.m2

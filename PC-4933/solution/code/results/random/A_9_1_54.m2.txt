@@ -1,0 +1,2 @@
+A n=9 seed=1 case=54 PMOD=true UNI=3 FIN=true C= Z_9^9 W1= Z_9^9 match=true
+exit 0

@@ -1,0 +1,8 @@
+1.26.11
+n=4: im(mingens) in im A: true,  im A in im(mingens): false
+n=2: generators of trim I: 1,  I in trim I: false
+n=3: generators of trim I: 1,  I in trim I: false
+n=5: generators of trim I: 1,  I in trim I: false
+n=9: generators of trim I: 1,  I in trim I: false
+(ZZ/3)[..]: generators of trim I: 2,  I in trim I: true
+exit 0

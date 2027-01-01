@@ -1,0 +1,2 @@
+onegen n=12 c=6 k=2: generators 5 on 2 qudits, LAG=true CSS=false, S: generators 3 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_2^6 x Z_4^3 x Z_3^4   W1 = Z_2^6 x Z_4^3 x Z_3^4   iso: true   (6.1 s)
+exit 0

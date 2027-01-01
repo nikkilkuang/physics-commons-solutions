@@ -1,0 +1,2 @@
+checkerboard  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^6   W1 = Z_8^6   iso: true   (.5 s)
+exit 0

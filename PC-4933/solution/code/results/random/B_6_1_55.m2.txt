@@ -1,0 +1,2 @@
+B n=6 seed=1 case=55 PMOD=true TRIV=true FIN=true C_X= Z_3^1 W1_X= Z_3^1 C_Z= Z_3^1 W1_Z= Z_3^1 match=true | planes={{0, 0}, {2, 0}} Q={6, 3} G={3, 6} t^2=1
+exit 0

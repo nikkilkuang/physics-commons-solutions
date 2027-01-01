@@ -1,0 +1,5 @@
+X-cube (own signs, all three vertex terms)  n=8: L^perp = L: true
+  t = {-1, -1, -1}, e1 = {-1, 0, 0}, e2 = {0, 0, -1}, (r,m) of h_(a,1), h_(a,2): {{{1, -1}, {1, 0}}, {{1, 0}, {1, 0}}, {{1, 0}, {1, -1}}}
+  b well defined: true, injective: true, onto Hom(bar S, R_n/(bar f_1, bar f_2)): true   (2 s)
+  planons: b(x,p) = bar f_1' bar f_2' x(l_p): true;  (6.1) with <h_1,h_2> (index {1, 1, 1}) and with T_a agree: true   (3 s)
+exit 0

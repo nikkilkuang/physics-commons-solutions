@@ -1,0 +1,3 @@
+checker_n4.exp: n=4, N=8; delta_a alternating True; |D'_a| = ['2^8', '2^8', '2^8']; |W_1| = 2^12 (table: 2^12); W_1 isotropic True; |W_1|^2 = |D'| True; control, one sign reversed: isotropic [False, False, False]   [2.4 s]
+True
+exit 0

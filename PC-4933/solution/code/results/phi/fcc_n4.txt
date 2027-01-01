@@ -1,0 +1,2 @@
+FCC, both sectors  n=4: L^perp = L: true
+exit 124

@@ -1,0 +1,2 @@
+A_4_1_46 planes=3 C= Z_4^5 W1= Z_4^5 match=true [0 s]
+exit 0

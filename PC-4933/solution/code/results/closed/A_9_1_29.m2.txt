@@ -1,0 +1,2 @@
+A_9_1_29 planes=2 C= Z_9^2 W1= Z_9^2 match=true [0 s]
+exit 0

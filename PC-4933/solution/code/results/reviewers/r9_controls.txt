@@ -1,0 +1,4 @@
+one plane reversed: (False, 'Phi(x) = 0 on relations True, Phi(relation) = 0 True; planons: Phi(x)(gp) = (6.1) False (980 nonzero values), linear in y False; (6.2) True, (P3) True   [1.1 s]')
+second expansion omitted: (False, 'Phi(x) = 0 on relations False, Phi(relation) = 0 False; planons: Phi(x)(gp) = (6.1) False (980 nonzero values), linear in y False; (6.2) True, (P3) True   [0.9 s]')
+(6.1) summed over a subgroup of index 2 only (closed loop of T_a): (False, 'Phi(x) = 0 on relations True, Phi(relation) = 0 True; planons: Phi(x)(gp) = (6.1) False (490 nonzero values), linear in y False; (6.2) False, (P3) False   [3.3 s]')
+exit 0

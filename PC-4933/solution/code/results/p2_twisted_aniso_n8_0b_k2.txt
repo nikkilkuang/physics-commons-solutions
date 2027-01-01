@@ -1,0 +1,2 @@
+aniso c=4 spec=0b k=2 (not CSS) exponent(S)=8  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^2   W1 = Z_8^2   iso: true   (.7 s)
+exit 0

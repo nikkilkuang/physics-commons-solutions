@@ -1,0 +1,2 @@
+A n=6 seed=1 case=53 PMOD=true UNI=1 FIN=true C= Z_2^8 x Z_3^8 W1= Z_2^8 x Z_3^8 match=true
+exit 0

@@ -1,0 +1,2 @@
+onegen n=8 c=4 k=3: generators 5 on 3 qudits, LAG=true CSS=false, S: generators 3 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_8^4   W1 = Z_8^4   iso: true   (24.8 s)
+exit 0

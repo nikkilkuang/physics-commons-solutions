@@ -1,0 +1,9 @@
+X-cube (own signs, all three vertex terms)  n=8: 3 qudits, 4 generators per cell
+  L isotropic: true, L^perp = L: true
+  S: 3 generators, 6 relations   (.2 s)
+  plane {{0, 1, 0}, {0, 0, 1}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (1.6 s)
+  plane {{1, 0, 0}, {0, 0, 1}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (2.7 s)
+  plane {{1, 0, 0}, {0, 1, 0}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (4.1 s)
+  planon-modular (all K_a from the braiding, intersection 0): true   (4.3 s)
+  xcube_n8:  C = Z_8^3   W1 = Z_8^3
+exit 0

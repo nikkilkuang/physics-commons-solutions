@@ -1,0 +1,2 @@
+A_6_1_12 planes=2 C= Z_2^4 x Z_3^4 W1= Z_2^4 x Z_3^4 match=true [0 s]
+exit 0

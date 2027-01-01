@@ -1,0 +1,2 @@
+A_4_1_32 planes=5 C= Z_4^60 W1= Z_4^60 match=true [.1 s]
+exit 0

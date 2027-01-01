@@ -1,0 +1,2 @@
+xcube c=4 spec=00b k=2 (not CSS) exponent(S)=8  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^3   W1 = Z_8^3   iso: true   (1.8 s)
+exit 0

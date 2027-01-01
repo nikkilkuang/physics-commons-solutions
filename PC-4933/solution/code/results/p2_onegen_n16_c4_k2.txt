@@ -1,0 +1,2 @@
+onegen n=16 c=4 k=2: generators 4 on 2 qudits, LAG=true CSS=false, S: generators 2 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_2^1 x Z_4^4 x Z_8^1 x Z_16^3   W1 = Z_2^1 x Z_4^4 x Z_8^1 x Z_16^3   iso: true   (2.7 s)
+exit 0

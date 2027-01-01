@@ -1,0 +1,6 @@
+load "safe.m2"
+n = 8; R = laurent n; use R; m = v -> mono(R, v); t0 = cpuTime();
+W = matrix{{1_R*(1-(1)*m {1,0,1})*(1-(3)*m {-1,0,1}), 1_R*(1-(7)*m {1,-1,0}), 1_R*(1-(3)*m {-1,0,1}), 1_R*(1-(1)*m {1,0,1})}};
+C = hc(dsum {matrix{{1_R*(1-(1)*m {1,0,1}), 1_R*(1-(7)*m {1,-1,0})}}, matrix{{1_R*(1-(3)*m {-1,0,1}), 1_R*(1-(7)*m {1,-1,0})}}}, onTop toList(2 : Id(R, 1)));
+gW = groupTypeP(F0 W, n); gC = groupTypeP(C, n);
+<< "A_8_1_50 planes=2 C= " << show2 gC << " W1= " << show2 gW << " match=" << (gC == gW) << " [" << round(1, cpuTime() - t0) << " s]" << endl << flush;

@@ -1,0 +1,2 @@
+A n=6 seed=1 case=34 PMOD=true UNI=2 FIN=true C= Z_2^22 x Z_3^22 W1= Z_2^22 x Z_3^22 match=true
+exit 0

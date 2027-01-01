@@ -1,0 +1,2 @@
+B n=9 seed=1 case=54 PMOD=true TRIV=true FIN=true C_X= Z_3^2 x Z_9^1 W1_X= Z_3^3 x Z_9^1 C_Z= Z_3^3 x Z_9^1 W1_Z= Z_3^2 x Z_9^1 match=true | planes={{2, 0}, {2, 2}, {0, 0}} Q={9, 9, 3, 9} G={9, 3} t^2=1
+exit 0

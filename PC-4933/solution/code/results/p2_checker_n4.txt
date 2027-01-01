@@ -1,0 +1,2 @@
+checkerboard  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^6   W1 = Z_4^6   iso: true   (.3 s)
+exit 0

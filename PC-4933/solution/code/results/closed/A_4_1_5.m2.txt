@@ -1,0 +1,2 @@
+A_4_1_5 planes=2 C= Z_4^3 W1= Z_4^3 match=true [0 s]
+exit 0

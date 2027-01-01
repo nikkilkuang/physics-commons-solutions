@@ -1,0 +1,2 @@
+onegen n=16 c=4 k=3: generators 5 on 3 qudits, LAG=true CSS=false, S: generators 4 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_16^4   W1 = Z_16^4   iso: true   (15.2 s)
+exit 0

@@ -1,0 +1,2 @@
+aniso n=4 c=2 spec=b0 k=1: LAG=0 CSS=0 generators=4
+exit 0

@@ -1,0 +1,3 @@
+onegen_8_4_2.exp: n=8, N=32; delta_a alternating True; |D'_a| = ['2^6', '2^8', '2^8', '2^10']; |W_1| = 2^16 (table: 2^16); W_1 isotropic True; |W_1|^2 = |D'| True; control, one sign reversed: isotropic [False, False, False, False]   [26.5 s]
+True
+exit 0

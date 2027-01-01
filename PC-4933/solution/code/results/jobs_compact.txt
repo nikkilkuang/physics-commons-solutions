@@ -1,0 +1,14 @@
+xcube_n2|2 xcube 3 1 1 1
+xcube_n3|3 xcube 2 1 1 1
+xcube_n4|4 xcube 2 1 1 1
+xcube_n6|6 xcube 2 1 1 1
+checker_n2|2 checker 2 1 1 1
+chamonB_n2|2 chamonB 2 1 1 1
+checker_n4|4 checker 2 1 1 1
+chamonB_n4|4 chamonB 2 1 1 1
+chamonA_n3|3 chamonA 2 1 1 1
+chamonA_n4|4 chamonA 2 1 1 1
+layers_n4|4 layers 2 0 0 1
+onegen_n4|4 gens/onegen_4_2_2.txt 1 1 1 1
+onegen_n9|9 gens/onegen_9_3_2.txt 1 1 1 1
+control_toric3d_n4|4 toric3d 1 1 1 1

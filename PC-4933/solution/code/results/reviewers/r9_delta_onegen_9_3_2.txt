@@ -1,0 +1,3 @@
+onegen_9_3_2.exp: n=9, N=18; delta_a alternating True; |D'_a| = ['3^4', '3^6', '3^6', '3^8']; |W_1| = 3^12 (table: 3^12); W_1 isotropic True; |W_1|^2 = |D'| True; control, one sign reversed: isotropic [False, False, False, False]   [15.6 s]
+True
+exit 0

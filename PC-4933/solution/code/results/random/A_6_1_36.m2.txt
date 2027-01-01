@@ -1,0 +1,2 @@
+A n=6 seed=1 case=36 PMOD=true UNI=1 FIN=true C= Z_2^2 x Z_3^2 W1= Z_2^2 x Z_3^2 match=true
+exit 0

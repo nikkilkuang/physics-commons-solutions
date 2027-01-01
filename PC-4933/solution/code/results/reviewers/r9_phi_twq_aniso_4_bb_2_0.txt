@@ -1,0 +1,5 @@
+twq_aniso_4_bb_2.exp: n=4, 15 stabilizers on 8 qudits, S has 7 generators; t=(-1, -1, 0) e1=(-1, 0, 0) e2=(0, 0, -1); index of <h_a1,h_a2> in T_a: [1, 1]; dims 2,2; planon generators [6, 6]
+   Phi(x) = 0 on relations True, Phi(relation) = 0 True; planons: Phi(x)(gp) = (6.1) True (1911 nonzero values), linear in y True; (6.2) True, (P3) True   [17.2 s]
+   pairing on S/(t^N-1)S perfect: [(1, True, '2^12'), (2, True, '2^24'), (3, True, '2^36')]   [17.3 s]
+True
+exit 0

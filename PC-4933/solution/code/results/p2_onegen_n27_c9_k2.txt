@@ -1,0 +1,2 @@
+onegen n=27 c=9 k=2: generators 5 on 2 qudits, LAG=true CSS=false, S: generators 3 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_3^4 x Z_27^4   W1 = Z_3^4 x Z_27^4   iso: true   (3.8 s)
+exit 0

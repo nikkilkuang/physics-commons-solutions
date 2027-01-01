@@ -1,0 +1,2 @@
+A_6_1_9 planes=2 C= Z_2^8 x Z_3^8 W1= Z_2^8 x Z_3^8 match=true [0 s]
+exit 0

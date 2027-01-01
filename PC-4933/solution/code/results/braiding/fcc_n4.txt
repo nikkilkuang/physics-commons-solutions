@@ -1,0 +1,13 @@
+FCC, both sectors  n=4: 2 qudits, 2 generators per cell
+  L isotropic: true, L^perp = L: true
+  S: 2 generators, 4 relations   (.4 s)
+  plane {{1, 1, -1}, {-1, 1, 1}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (15.6 s)
+  plane {{1, -1, 1}, {-1, 1, 1}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (29.4 s)
+  plane {{1, -1, 1}, {1, 1, -1}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (45.1 s)
+  plane {{0, -2, 2}, {2, 0, -2}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (65.6 s)
+  plane {{2, 0, 0}, {0, 0, 2}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (92.1 s)
+  plane {{2, 0, 0}, {0, 2, 0}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (117.8 s)
+  plane {{0, 2, 0}, {0, 0, 2}}: 2 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (133.2 s)
+  planon-modular (all K_a from the braiding, intersection 0): true   (135 s)
+  fcc_n4:  C = Z_4^40   W1 = Z_4^40
+exit 0

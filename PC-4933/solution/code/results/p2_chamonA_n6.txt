@@ -1,0 +1,2 @@
+Chamon (antisym)  n=6  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^4 x Z_3^4   W1 = Z_2^4 x Z_3^4   iso: true   (.5 s)
+exit 0

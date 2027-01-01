@@ -1,0 +1,3 @@
+sigma_z in (sigma_x, sigma_y): true
+FCC sector  n=4  LAG=- FIN=true PMOD=true TRIV=true  C = Z_4^20   W1 = Z_4^20   (3.5 s)
+exit 0

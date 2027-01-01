@@ -1,0 +1,6 @@
+FCC, both sectors  n=4: L^perp = L: true
+  (P3) and (6.2): true, planons of the same orientation braid nontrivially in 7 of 7 orientations
+  planon-modular: true
+  done (28.9 s)
+fcc_n4: n=4 |D_a|=[4294967296, 4294967296, 4294967296, 65536, 65536, 65536, 65536] |D|=1461501637330902918203684832716283019655932542976 |C|=1208925819614629174706176 |W1|=1208925819614629174706176 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 7 cases
+exit 0

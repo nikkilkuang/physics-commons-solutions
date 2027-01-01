@@ -1,0 +1,97 @@
+r8_abs_11|R8|run_abs.py 11 150
+r8_abs_12|R8|run_abs.py 12 150
+r8_abs_13|R8|run_abs.py 13 150
+r8_abs_14|R8|run_abs.py 14 150
+r8_abs_15|R8|run_abs.py 15 150
+r8_abs_16|R8|run_abs.py 16 150
+r8_phi_21|R8|run_phi.py 21 250
+r8_phi_22|R8|run_phi.py 22 250
+r8_phi_23|R8|run_phi.py 23 250
+r8_phi_24|R8|run_phi.py 24 250
+r8_phi_25|R8|run_phi.py 25 250
+r8_phi_26|R8|run_phi.py 26 250
+r8_onegen_1|R8|run_onegen.py 1 60
+r8_onegen_2|R8|run_onegen.py 2 60
+r8_onegen_3|R8|run_onegen.py 3 60
+r8_onegen_4|R8|run_onegen.py 4 60
+r8_onegen_5|R8|run_onegen.py 5 60
+r8_onegen_6|R8|run_onegen.py 6 60
+r8_prop12_41|R8|batch_phi.py 41 90
+r8_prop12_42|R8|batch_phi.py 42 90
+r8_prop12_43|R8|batch_phi.py 43 90
+r8_prop12_44|R8|batch_phi.py 44 90
+r8_prop12_45|R8|batch_phi.py 45 90
+r8_prop12_46|R8|batch_phi.py 46 90
+r9_phi_onegen_4_2_2_0|R9|phi_exp.py export/onegen_4_2_2.exp 0 1,2,3
+r9_phi_onegen_8_4_2_0|R9|phi_exp.py export/onegen_8_4_2.exp 0 1,2,3
+r9_phi_twq_xcube_4_b00_2_0|R9|phi_exp.py export/twq_xcube_4_b00_2.exp 0 1,2,3
+r9_phi_twq_xcube_9_00b_2_0|R9|phi_exp.py export/twq_xcube_9_00b_2.exp 0 1,2,3
+r9_phi_twq_aniso_4_bb_2_0|R9|phi_exp.py export/twq_aniso_4_bb_2.exp 0 1,2,3
+r9_phi_checker_n4_0|R9|phi_exp.py export/checker_n4.exp 0 1,2,3
+r9_phi_flag_A_4_1_48_0|R9|phi_exp.py export/flag_A_4_1_48.exp 0 1,2,3
+r9_phi_onegen_9_3_2_0|R9|phi_exp.py export/onegen_9_3_2.exp 0 1,2
+r9_phi_twq_xcube_4_b00_2_3|R9|phi_exp.py export/twq_xcube_4_b00_2.exp 3 1,2
+r9_phi_twq_xcube_9_00b_2_4|R9|phi_exp.py export/twq_xcube_9_00b_2.exp 4 1,2
+r9_phi_checker_n4_5|R9|phi_exp.py export/checker_n4.exp 5 1,2
+r9_phi_mixed_0|R9|mixed_qudits.py 0
+r9_phi_mixed_2|R9|mixed_qudits.py 2
+r9_phi_xcube_3_1|R9|phi_test.py xcube 3 1
+r9_phi_xcube_2_2|R9|phi_test.py xcube 2 2
+r9_phi_chamon_2_2|R9|phi_test.py chamon 2 2
+r9_phi_chamon_3_2|R9|phi_test.py chamon 3 2
+r9_phi_xcube2_3_1_1|R9|phi_test.py xcube2 3 1 1
+r9_phi_xcube2_2_2_1|R9|phi_test.py xcube2 2 2 1
+r9_phi_xcube2_3_1_2|R9|phi_test.py xcube2 3 1 2
+r9_phi_xcube2_2_2_2|R9|phi_test.py xcube2 2 2 2
+r9_phi_xcube2_3_1_3|R9|phi_test.py xcube2 3 1 3
+r9_phi_xcube2_2_2_3|R9|phi_test.py xcube2 2 2 3
+r9_phi_xcube2_3_1_4|R9|phi_test.py xcube2 3 1 4
+r9_phi_xcube2_2_2_4|R9|phi_test.py xcube2 2 2 4
+r9_phi_xcube2_3_1_5|R9|phi_test.py xcube2 3 1 5
+r9_phi_xcube2_2_2_5|R9|phi_test.py xcube2 2 2 5
+r9_phi_xcube2_3_1_6|R9|phi_test.py xcube2 3 1 6
+r9_phi_xcube2_2_2_6|R9|phi_test.py xcube2 2 2 6
+r9_phi_random_2_2_1|R9|phi_test.py random 2 2 1
+r9_phi_random_3_1_1|R9|phi_test.py random 3 1 1
+r9_phi_random_2_2_2|R9|phi_test.py random 2 2 2
+r9_phi_random_3_1_2|R9|phi_test.py random 3 1 2
+r9_phi_random_2_2_3|R9|phi_test.py random 2 2 3
+r9_phi_random_3_1_3|R9|phi_test.py random 3 1 3
+r9_phi_random_2_2_4|R9|phi_test.py random 2 2 4
+r9_phi_random_3_1_4|R9|phi_test.py random 3 1 4
+r9_phi_random_2_2_5|R9|phi_test.py random 2 2 5
+r9_phi_random_3_1_5|R9|phi_test.py random 3 1 5
+r9_phi_random_2_2_6|R9|phi_test.py random 2 2 6
+r9_phi_random_3_1_6|R9|phi_test.py random 3 1 6
+r9_phi_random_2_2_7|R9|phi_test.py random 2 2 7
+r9_phi_random_3_1_7|R9|phi_test.py random 3 1 7
+r9_phi_random_2_2_8|R9|phi_test.py random 2 2 8
+r9_phi_random_3_1_8|R9|phi_test.py random 3 1 8
+r9_phi_random_2_2_9|R9|phi_test.py random 2 2 9
+r9_phi_random_3_1_9|R9|phi_test.py random 3 1 9
+r9_phi_random_2_2_10|R9|phi_test.py random 2 2 10
+r9_phi_random_3_1_10|R9|phi_test.py random 3 1 10
+r9_phi_random_2_3_11|R9|phi_test.py random 2 3 11
+r9_phi_random_3_2_11|R9|phi_test.py random 3 2 11
+r9_phi_random_2_3_12|R9|phi_test.py random 2 3 12
+r9_phi_random_3_2_12|R9|phi_test.py random 3 2 12
+r9_phi_random_2_3_13|R9|phi_test.py random 2 3 13
+r9_phi_random_3_2_13|R9|phi_test.py random 3 2 13
+r9_phi_random_2_3_14|R9|phi_test.py random 2 3 14
+r9_phi_random_3_2_14|R9|phi_test.py random 3 2 14
+r9_phi_random_2_3_15|R9|phi_test.py random 2 3 15
+r9_phi_random_3_2_15|R9|phi_test.py random 3 2 15
+r9_phi_random_2_3_16|R9|phi_test.py random 2 3 16
+r9_phi_random_3_2_16|R9|phi_test.py random 3 2 16
+r9_phi_random_2_3_17|R9|phi_test.py random 2 3 17
+r9_phi_random_3_2_17|R9|phi_test.py random 3 2 17
+r9_phi_random_2_3_18|R9|phi_test.py random 2 3 18
+r9_phi_random_3_2_18|R9|phi_test.py random 3 2 18
+r9_delta_small|R9|delta_test.py small
+r9_delta_twq_xcube_4_b00_2|R9|delta_test.py export/twq_xcube_4_b00_2.exp 6
+r9_delta_twq_xcube_9_00b_2|R9|delta_test.py export/twq_xcube_9_00b_2.exp 6
+r9_delta_checker_n4|R9|delta_test.py export/checker_n4.exp 12
+r9_delta_onegen_8_4_2|R9|delta_test.py export/onegen_8_4_2.exp 16
+r9_delta_onegen_4_2_2|R9|delta_test.py export/onegen_4_2_2.exp 12
+r9_delta_onegen_9_3_2|R9|delta_test.py export/onegen_9_3_2.exp 12
+r9_controls|R9|neg_controls.py

@@ -1,0 +1,472 @@
+== Program 1 ==
+snf_mod agrees with flint on 300 random lattices
+lattice() agrees with flint, kernel() with brute force, on 300 random cases
+exit 0
+t = x y z^-1: local pairing agrees with that of t = xyz on planons up to the sign for a = 3; pairing of (1,1,1) with (1,0,-1): 0 -> 1
+n = 2 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+n = 3 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+n = 4 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+n = 6 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+n = 8 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+n = 9 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+compactified X-cube braiding: nondegenerate in all cases
+n=2   anisotropic Z                C = Z_2                    W1 = Z_2                    iso: True
+n=2   anisotropic X                C = Z_2                    W1 = Z_2                    iso: True
+n=2   anisotropic                  C = Z_2^2                  W1 = Z_2^2                  iso: True
+n=2   X-cube lineon (Z)            C = Z_2                    W1 = Z_2^2                  iso: False
+n=2   X-cube fracton (X)           C = Z_2^2                  W1 = Z_2                    iso: False
+n=2   X-cube                       C = Z_2^3                  W1 = Z_2^3                  iso: True
+n=2   checkerboard Z               C = Z_2^3                  W1 = Z_2^3                  iso: True
+n=2   checkerboard                 C = Z_2^6                  W1 = Z_2^6                  iso: True
+n=2   4-planar X-cube lineon       C = Z_2                    W1 = Z_2^3                  iso: False
+n=2   4-planar X-cube fracton      C = Z_2^3                  W1 = Z_2                    iso: False
+n=2   4-planar X-cube              C = Z_2^4                  W1 = Z_2^4                  iso: True
+n=3   anisotropic Z                C = Z_3                    W1 = Z_3                    iso: True
+n=3   anisotropic X                C = Z_3                    W1 = Z_3                    iso: True
+n=3   anisotropic                  C = Z_3^2                  W1 = Z_3^2                  iso: True
+n=3   X-cube lineon (Z)            C = Z_3                    W1 = Z_3^2                  iso: False
+n=3   X-cube fracton (X)           C = Z_3^2                  W1 = Z_3                    iso: False
+n=3   X-cube                       C = Z_3^3                  W1 = Z_3^3                  iso: True
+n=3   checkerboard Z               C = Z_3^3                  W1 = Z_3^3                  iso: True
+n=3   checkerboard                 C = Z_3^6                  W1 = Z_3^6                  iso: True
+n=3   4-planar X-cube lineon       C = Z_3                    W1 = Z_3^3                  iso: False
+n=3   4-planar X-cube fracton      C = Z_3^3                  W1 = Z_3                    iso: False
+n=3   4-planar X-cube              C = Z_3^4                  W1 = Z_3^4                  iso: True
+n=4   anisotropic Z                C = Z_4                    W1 = Z_4                    iso: True
+n=4   anisotropic X                C = Z_4                    W1 = Z_4                    iso: True
+n=4   anisotropic                  C = Z_4^2                  W1 = Z_4^2                  iso: True
+n=4   X-cube lineon (Z)            C = Z_4                    W1 = Z_4^2                  iso: False
+n=4   X-cube fracton (X)           C = Z_4^2                  W1 = Z_4                    iso: False
+n=4   X-cube                       C = Z_4^3                  W1 = Z_4^3                  iso: True
+n=4   checkerboard Z               C = Z_4^3                  W1 = Z_4^3                  iso: True
+n=4   checkerboard                 C = Z_4^6                  W1 = Z_4^6                  iso: True
+n=4   4-planar X-cube lineon       C = Z_4                    W1 = Z_4^3                  iso: False
+n=4   4-planar X-cube fracton      C = Z_4^3                  W1 = Z_4                    iso: False
+n=4   4-planar X-cube              C = Z_4^4                  W1 = Z_4^4                  iso: True
+n=6   anisotropic Z                C = Z_6                    W1 = Z_6                    iso: True
+n=6   anisotropic X                C = Z_6                    W1 = Z_6                    iso: True
+n=6   anisotropic                  C = Z_6^2                  W1 = Z_6^2                  iso: True
+n=6   X-cube lineon (Z)            C = Z_6                    W1 = Z_6^2                  iso: False
+n=6   X-cube fracton (X)           C = Z_6^2                  W1 = Z_6                    iso: False
+n=6   X-cube                       C = Z_6^3                  W1 = Z_6^3                  iso: True
+n=6   checkerboard Z               C = Z_6^3                  W1 = Z_6^3                  iso: True
+n=6   checkerboard                 C = Z_6^6                  W1 = Z_6^6                  iso: True
+n=6   4-planar X-cube lineon       C = Z_6                    W1 = Z_6^3                  iso: False
+n=6   4-planar X-cube fracton      C = Z_6^3                  W1 = Z_6                    iso: False
+n=6   4-planar X-cube              C = Z_6^4                  W1 = Z_6^4                  iso: True
+n=8   anisotropic Z                C = Z_8                    W1 = Z_8                    iso: True
+n=8   anisotropic X                C = Z_8                    W1 = Z_8                    iso: True
+n=8   anisotropic                  C = Z_8^2                  W1 = Z_8^2                  iso: True
+n=8   X-cube lineon (Z)            C = Z_8                    W1 = Z_8^2                  iso: False
+n=8   X-cube fracton (X)           C = Z_8^2                  W1 = Z_8                    iso: False
+n=8   X-cube                       C = Z_8^3                  W1 = Z_8^3                  iso: True
+n=8   checkerboard Z               C = Z_8^3                  W1 = Z_8^3                  iso: True
+n=8   checkerboard                 C = Z_8^6                  W1 = Z_8^6                  iso: True
+n=8   4-planar X-cube lineon       C = Z_8                    W1 = Z_8^3                  iso: False
+n=8   4-planar X-cube fracton      C = Z_8^3                  W1 = Z_8                    iso: False
+n=8   4-planar X-cube              C = Z_8^4                  W1 = Z_8^4                  iso: True
+n=9   anisotropic Z                C = Z_9                    W1 = Z_9                    iso: True
+n=9   anisotropic X                C = Z_9                    W1 = Z_9                    iso: True
+n=9   anisotropic                  C = Z_9^2                  W1 = Z_9^2                  iso: True
+n=9   X-cube lineon (Z)            C = Z_9                    W1 = Z_9^2                  iso: False
+n=9   X-cube fracton (X)           C = Z_9^2                  W1 = Z_9                    iso: False
+n=9   X-cube                       C = Z_9^3                  W1 = Z_9^3                  iso: True
+n=9   checkerboard Z               C = Z_9^3                  W1 = Z_9^3                  iso: True
+n=9   checkerboard                 C = Z_9^6                  W1 = Z_9^6                  iso: True
+n=9   4-planar X-cube lineon       C = Z_9                    W1 = Z_9^3                  iso: False
+n=9   4-planar X-cube fracton      C = Z_9^3                  W1 = Z_9                    iso: False
+n=9   4-planar X-cube              C = Z_9^4                  W1 = Z_9^4                  iso: True
+n=2   7Xc sector Q0(A)=ker A7      C = Z_2                    W1 = Z_2^6                  iso: False
+n=2   7Xc sector Q0(B)=ker B7      C = Z_2^6                  W1 = Z_2                    iso: False
+n=2   7PT sector Q0(5)=ker C5      C = Z_2^5                  W1 = Z_2^8                  iso: False
+n=2   7PT sector Q0(8)=ker C8      C = Z_2^8                  W1 = Z_2^5                  iso: False
+n=2   7Xc                          C = Z_2^7                  W1 = Z_2^7                  iso: True
+n=2   7PT                          C = Z_2^13                 W1 = Z_2^13                 iso: True
+n=2   FCC Z sector                 C = Z_2^20                 W1 = Z_2^20                 iso: True
+n=2   FCC                          C = Z_2^40                 W1 = Z_2^40                 iso: True
+n=3   FCC Z sector                 C = Z_3^20                 W1 = Z_3^20                 iso: True
+n=3   FCC                          C = Z_3^40                 W1 = Z_3^40                 iso: True
+n=4   FCC Z sector                 C = Z_4^20                 W1 = Z_4^20                 iso: True
+n=4   FCC                          C = Z_4^40                 W1 = Z_4^40                 iso: True
+n=6   FCC Z sector                 C = Z_6^20                 W1 = Z_6^20                 iso: True
+n=6   FCC                          C = Z_6^40                 W1 = Z_6^40                 iso: True
+== Program 2 ==
+anisotropic  n=2  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^2   W1 = Z_2^2   iso: true   (.1 s)
+anisotropic  n=3  LAG=true FIN=true PMOD=true TRIV=true  C = Z_3^2   W1 = Z_3^2   iso: true   (.1 s)
+anisotropic  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^2   W1 = Z_4^2   iso: true   (.2 s)
+anisotropic  n=6  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^2 x Z_3^2   W1 = Z_2^2 x Z_3^2   iso: true   (.2 s)
+anisotropic  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^2   W1 = Z_8^2   iso: true   (.2 s)
+anisotropic  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^2   W1 = Z_9^2   iso: true   (.2 s)
+Chamon (antisym)  n=2  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^4   W1 = Z_2^4   iso: true   (.2 s)
+Chamon (antisym)  n=3  LAG=true FIN=true PMOD=true TRIV=true  C = Z_3^4   W1 = Z_3^4   iso: true   (.2 s)
+Chamon (antisym)  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^4   W1 = Z_4^4   iso: true   (.4 s)
+Chamon (antisym)  n=6  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^4 x Z_3^4   W1 = Z_2^4 x Z_3^4   iso: true   (.5 s)
+Chamon (antisym)  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^4   W1 = Z_8^4   iso: true   (.5 s)
+Chamon (antisym)  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^4   W1 = Z_9^4   iso: true   (.3 s)
+Chamon (sym)  n=2  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^4   W1 = Z_2^4   iso: true   (.1 s)
+Chamon (sym)  n=3  LAG=true FIN=true PMOD=true TRIV=true  C = Z_3^4   W1 = Z_3^4   iso: true   (.2 s)
+Chamon (sym)  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^4   W1 = Z_4^4   iso: true   (.2 s)
+Chamon (sym)  n=6  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^4 x Z_3^4   W1 = Z_2^4 x Z_3^4   iso: true   (.3 s)
+Chamon (sym)  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^4   W1 = Z_8^4   iso: true   (.3 s)
+Chamon (sym)  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^4   W1 = Z_9^4   iso: true   (.2 s)
+n=4 Q={4, 4} same C, W1: true  same S/(t^m-1)S, m=1..3: true  (true,true,{{4, 1}},{{4, 1}})
+n=4 Q={4, 2} same C, W1: true  same S/(t^m-1)S, m=1..3: true  (true,true,{{2, 1}},{{2, 1}})
+n=4 Q={4, 2, 4} same C, W1: true  same S/(t^m-1)S, m=1..3: true  (true,true,{{2, 1}, {4, 1}},{{4, 1}})
+n=9 Q={9, 3} same C, W1: true  same S/(t^m-1)S, m=1..3: true  (true,true,{{3, 1}},{{3, 1}})
+checkerboard  n=2  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^6   W1 = Z_2^6   iso: true   (.3 s)
+checkerboard  n=3  LAG=true FIN=true PMOD=true TRIV=true  C = Z_3^6   W1 = Z_3^6   iso: true   (.3 s)
+checkerboard  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^6   W1 = Z_4^6   iso: true   (.3 s)
+checkerboard  n=6  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^6 x Z_3^6   W1 = Z_2^6 x Z_3^6   iso: true   (.3 s)
+checkerboard  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^6   W1 = Z_8^6   iso: true   (.5 s)
+checkerboard  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^6   W1 = Z_9^6   iso: true   (.3 s)
+FCC sector  n=2  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^20   W1 = Z_2^20   (1.9 s)
+FCC sector  n=3  LAG=- FIN=true PMOD=true TRIV=true  C = Z_3^20   W1 = Z_3^20   (2.6 s)
+FCC sector  n=4  LAG=- FIN=true PMOD=true TRIV=true  C = Z_4^20   W1 = Z_4^20   (3.5 s)
+FCC sector  n=6  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^20 x Z_3^20   W1 = Z_2^20 x Z_3^20   (4.2 s)
+FCC sector  n=8  LAG=- FIN=true PMOD=true TRIV=true  C = Z_8^20   W1 = Z_8^20   (5.7 s)
+FCC sector  n=9  LAG=- FIN=true PMOD=true TRIV=true  C = Z_9^20   W1 = Z_9^20   (3.7 s)
+onegen n=12 c=0 k=1: generators 1 on 1 qudits, LAG=true CSS=false, S: generators 1 free over Z_n: true, FIN=true PMOD=true UNI=1  C = Z_4^4 x Z_3^4   W1 = Z_4^4 x Z_3^4   iso: true   (.4 s)
+onegen n=12 c=6 k=2: generators 5 on 2 qudits, LAG=true CSS=false, S: generators 3 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_2^6 x Z_4^3 x Z_3^4   W1 = Z_2^6 x Z_4^3 x Z_3^4   iso: true   (6.1 s)
+onegen n=16 c=4 k=2: generators 4 on 2 qudits, LAG=true CSS=false, S: generators 2 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_2^1 x Z_4^4 x Z_8^1 x Z_16^3   W1 = Z_2^1 x Z_4^4 x Z_8^1 x Z_16^3   iso: true   (2.7 s)
+onegen n=16 c=4 k=3: generators 5 on 3 qudits, LAG=true CSS=false, S: generators 4 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_16^4   W1 = Z_16^4   iso: true   (15.2 s)
+onegen n=27 c=9 k=2: generators 5 on 2 qudits, LAG=true CSS=false, S: generators 3 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_3^4 x Z_27^4   W1 = Z_3^4 x Z_27^4   iso: true   (3.8 s)
+onegen n=4 c=0 k=1: generators 1 on 1 qudits, LAG=true CSS=false, S: generators 1 free over Z_n: true, FIN=true PMOD=true UNI=1  C = Z_4^4   W1 = Z_4^4   iso: true   (.4 s)
+onegen n=4 c=2 k=1: generators 2 on 1 qudits, LAG=false CSS=true
+onegen n=4 c=2 k=2: generators 4 on 2 qudits, LAG=true CSS=false, S: generators 2 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_2^6 x Z_4^3   W1 = Z_2^6 x Z_4^3   iso: true   (8.7 s)
+onegen n=4 c=2 k=3: generators 5 on 3 qudits, LAG=true CSS=false, S: generators 3 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_4^4   W1 = Z_4^4   iso: true   (6.1 s)
+onegen n=8 c=0 k=1: generators 1 on 1 qudits, LAG=true CSS=false, S: generators 1 free over Z_n: true, FIN=true PMOD=true UNI=1  C = Z_8^4   W1 = Z_8^4   iso: true   (.4 s)
+onegen n=8 c=4 k=2: generators 5 on 2 qudits, LAG=true CSS=false, S: generators 3 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_2^5 x Z_4^1 x Z_8^3   W1 = Z_2^5 x Z_4^1 x Z_8^3   iso: true   (9.9 s)
+onegen n=8 c=4 k=3: generators 5 on 3 qudits, LAG=true CSS=false, S: generators 3 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_8^4   W1 = Z_8^4   iso: true   (24.8 s)
+onegen n=9 c=0 k=1: generators 1 on 1 qudits, LAG=true CSS=false, S: generators 1 free over Z_n: true, FIN=true PMOD=true UNI=1  C = Z_9^4   W1 = Z_9^4   iso: true   (.4 s)
+onegen n=9 c=3 k=2: generators 4 on 2 qudits, LAG=true CSS=false, S: generators 2 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_3^4 x Z_9^4   W1 = Z_3^4 x Z_9^4   iso: true   (2.4 s)
+onegen n=9 c=3 k=3: generators 5 on 3 qudits, LAG=true CSS=false, S: generators 3 free over Z_n: true, FIN=true PMOD=true UNI=1  C = Z_9^4   W1 = Z_9^4   iso: true   (4.9 s)
+S_X = ker A7  n=2  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^1   W1 = Z_2^6   (1.4 s)
+S_Z = Ext^2(S_X)  n=2  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^6   W1 = Z_2^1   (3.6 s)
+A7: C_X = W1_Z: true,  C_Z = W1_X: true
+S_X = ker B7  n=2  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^6   W1 = Z_2^1   (3.2 s)
+S_Z = Ext^2(S_X)  n=2  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^1   W1 = Z_2^6   (5 s)
+B7: C_X = W1_Z: true,  C_Z = W1_X: true
+S_X = ker C5  n=2  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^5   W1 = Z_2^8   (5.5 s)
+S_Z = Ext^2(S_X)  n=2  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^8   W1 = Z_2^5   (17.2 s)
+C5: C_X = W1_Z: true,  C_Z = W1_X: true
+S_X = ker C8  n=2  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^8   W1 = Z_2^5   (8.2 s)
+S_Z = Ext^2(S_X)  n=2  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^5   W1 = Z_2^8   (20.4 s)
+C8: C_X = W1_Z: true,  C_Z = W1_X: true
+toric layers  n=2  LAG=true FIN=true PMOD=true TRIV=true  C = 0   W1 = 0   iso: true   (0 s)
+toric layers  n=3  LAG=true FIN=true PMOD=true TRIV=true  C = 0   W1 = 0   iso: true   (0 s)
+toric layers  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = 0   W1 = 0   iso: true   (.1 s)
+toric layers  n=6  LAG=true FIN=true PMOD=true TRIV=true  C = 0   W1 = 0   iso: true   (.2 s)
+toric layers  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = 0   W1 = 0   iso: true   (.2 s)
+toric layers  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = 0   W1 = 0   iso: true   (.1 s)
+aniso c=2 spec=0b k=2 (not CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^2   W1 = Z_4^2   iso: true   (.5 s)
+aniso c=2 spec=b0 k=1 (not CSS)  n=4  LAG=false   (0 s)
+aniso c=2 spec=b0 k=2 (not CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^2   W1 = Z_4^2   iso: true   (.5 s)
+aniso c=2 spec=bb k=2 (not CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^2   W1 = Z_4^2   iso: true   (5.1 s)
+aniso c=2 spec=bd k=2 (not CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^2   W1 = Z_4^2   iso: true   (3.4 s)
+aniso c=2 spec=be k=2 (not CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^2   W1 = Z_4^2   iso: true   (2.2 s)
+aniso c=2 spec=d0 k=1 (CSS)  n=4  LAG=false   (.1 s)
+aniso c=2 spec=d0 k=2 (CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^2   W1 = Z_4^2   iso: true   (.5 s)
+aniso c=2 spec=dd k=2 (CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^2   W1 = Z_4^2   iso: true   (2.2 s)
+aniso c=2 spec=e0 k=1 (CSS)  n=4  LAG=false   (0 s)
+aniso c=2 spec=e0 k=2 (CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^2   W1 = Z_4^2   iso: true   (.5 s)
+aniso c=4 spec=0b k=2 (not CSS) exponent(S)=8  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^2   W1 = Z_8^2   iso: true   (.7 s)
+aniso c=4 spec=b0 k=2 (not CSS) exponent(S)=8  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^2   W1 = Z_8^2   iso: true   (1.1 s)
+aniso c=3 spec=0b k=2 (not CSS) exponent(S)=9  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^2   W1 = Z_9^2   iso: true   (.5 s)
+aniso c=3 spec=b0 k=2 (not CSS) exponent(S)=9  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^2   W1 = Z_9^2   iso: true   (.6 s)
+aniso c=3 spec=bb k=2 (not CSS) exponent(S)=9  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^2   W1 = Z_9^2   iso: true   (2.4 s)
+xcube c=2 spec=00b k=2 (not CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^3   W1 = Z_4^3   iso: true   (1.6 s)
+xcube c=2 spec=0b0 k=2 (not CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^3   W1 = Z_4^3   iso: true   (1.3 s)
+xcube c=2 spec=b00 k=1 (not CSS)  n=4  LAG=false   (.1 s)
+xcube c=2 spec=b00 k=2 (not CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^3   W1 = Z_4^3   iso: true   (1.1 s)
+xcube c=2 spec=bb0 k=2 (not CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^3   W1 = Z_4^3   iso: true   (10.9 s)
+xcube c=2 spec=bbb k=2 (not CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^3   W1 = Z_4^3   iso: true   (415.9 s)
+xcube c=2 spec=d00 k=2 (CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^3   W1 = Z_4^3   iso: true   (1.3 s)
+xcube c=2 spec=e00 k=2 (CSS) exponent(S)=4  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^3   W1 = Z_4^3   iso: true   (.9 s)
+xcube c=4 spec=00b k=2 (not CSS) exponent(S)=8  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^3   W1 = Z_8^3   iso: true   (1.8 s)
+xcube c=3 spec=00b k=2 (not CSS) exponent(S)=9  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^3   W1 = Z_9^3   iso: true   (1 s)
+xcube c=3 spec=b00 k=2 (not CSS) exponent(S)=9  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^3   W1 = Z_9^3   iso: true   (1.1 s)
+4-planar X-cube  n=2  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^4   W1 = Z_2^4   iso: true   (.7 s)
+4-planar X-cube  n=3  LAG=true FIN=true PMOD=true TRIV=true  C = Z_3^4   W1 = Z_3^4   iso: true   (.7 s)
+4-planar X-cube  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^4   W1 = Z_4^4   iso: true   (1.3 s)
+4-planar X-cube  n=6  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^4 x Z_3^4   W1 = Z_2^4 x Z_3^4   iso: true   (2 s)
+4-planar X-cube  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^4   W1 = Z_8^4   iso: true   (1.1 s)
+4-planar X-cube  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^4   W1 = Z_9^4   iso: true   (1.4 s)
+X-cube  n=2  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^3   W1 = Z_2^3   iso: true   (.3 s)
+X-cube  n=3  LAG=true FIN=true PMOD=true TRIV=true  C = Z_3^3   W1 = Z_3^3   iso: true   (.4 s)
+X-cube  n=4  LAG=true FIN=true PMOD=true TRIV=true  C = Z_4^3   W1 = Z_4^3   iso: true   (.3 s)
+X-cube  n=6  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^3 x Z_3^3   W1 = Z_2^3 x Z_3^3   iso: true   (.5 s)
+X-cube  n=8  LAG=true FIN=true PMOD=true TRIV=true  C = Z_8^3   W1 = Z_8^3   iso: true   (.3 s)
+X-cube  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^3   W1 = Z_9^3   iso: true   (.3 s)
+== Program 3 ==
+aniso n=4 c=2 spec=0b k=2: LAG=1 CSS=0 generators=7 S: generators=4 PMOD=1 TRIV=1  C = Z_4^2   W1 = Z_4^2
+aniso n=4 c=2 spec=b0 k=1: LAG=0 CSS=0 generators=4
+aniso n=4 c=2 spec=b0 k=2: LAG=1 CSS=0 generators=7 S: generators=4 PMOD=1 TRIV=1  C = Z_4^2   W1 = Z_4^2
+aniso n=4 c=2 spec=bb k=2: LAG=1 CSS=0 generators=15 S: generators=7 PMOD=1 TRIV=1  C = Z_4^2   W1 = Z_4^2
+aniso n=4 c=2 spec=bd k=2: LAG=1 CSS=0 generators=15 S: generators=6 PMOD=1 TRIV=1  C = Z_4^2   W1 = Z_4^2
+aniso n=4 c=2 spec=be k=2: LAG=1 CSS=0 generators=15 S: generators=6 PMOD=1 TRIV=1  C = Z_4^2   W1 = Z_4^2
+aniso n=4 c=2 spec=d0 k=1: LAG=0 CSS=1 generators=4
+aniso n=4 c=2 spec=d0 k=2: LAG=1 CSS=1 generators=6 S: generators=4 PMOD=1 TRIV=1  C = Z_4^2   W1 = Z_4^2
+aniso n=4 c=2 spec=dd k=2: LAG=1 CSS=1 generators=14 S: generators=7 PMOD=1 TRIV=1  C = Z_4^2   W1 = Z_4^2
+aniso n=4 c=2 spec=e0 k=1: LAG=0 CSS=1 generators=4
+aniso n=4 c=2 spec=e0 k=2: LAG=1 CSS=1 generators=6 S: generators=4 PMOD=1 TRIV=1  C = Z_4^2   W1 = Z_4^2
+aniso n=8 c=4 spec=0b k=2: LAG=1 CSS=0 generators=7 S: generators=5 PMOD=1 TRIV=1  C = Z_8^2   W1 = Z_8^2
+aniso n=8 c=4 spec=b0 k=2: LAG=1 CSS=0 generators=7 S: generators=5 PMOD=1 TRIV=1  C = Z_8^2   W1 = Z_8^2
+aniso n=9 c=3 spec=0b k=2: LAG=1 CSS=0 generators=7 S: generators=4 PMOD=1 TRIV=1  C = Z_9^2   W1 = Z_9^2
+aniso n=9 c=3 spec=b0 k=2: LAG=1 CSS=0 generators=7 S: generators=4 PMOD=1 TRIV=1  C = Z_9^2   W1 = Z_9^2
+aniso n=9 c=3 spec=bb k=2: LAG=1 CSS=0 generators=15 S: generators=7 PMOD=1 TRIV=1  C = Z_9^2   W1 = Z_9^2
+xcube n=4 c=2 spec=00b k=2: LAG=1 CSS=0 generators=9 S: generators=6 PMOD=1 TRIV=1  C = Z_4^3   W1 = Z_4^3
+xcube n=4 c=2 spec=0b0 k=2: LAG=1 CSS=0 generators=9 S: generators=6 PMOD=1 TRIV=1  C = Z_4^3   W1 = Z_4^3
+xcube n=4 c=2 spec=b00 k=1: LAG=0 CSS=0 generators=5
+xcube n=4 c=2 spec=b00 k=2: LAG=1 CSS=0 generators=9 S: generators=6 PMOD=1 TRIV=1  C = Z_4^3   W1 = Z_4^3
+xcube n=4 c=2 spec=bb0 k=2: LAG=1 CSS=0 generators=20 S: generators=8 PMOD=1 TRIV=1  C = Z_4^3   W1 = Z_4^3
+xcube n=4 c=2 spec=bbb k=2: LAG=1 CSS=0 generators=42 S: generators=11 PMOD=1 TRIV=1  C = Z_4^3   W1 = Z_4^3
+xcube n=4 c=2 spec=d00 k=2: LAG=1 CSS=1 generators=8 S: generators=5 PMOD=1 TRIV=1  C = Z_4^3   W1 = Z_4^3
+xcube n=4 c=2 spec=e00 k=2: LAG=1 CSS=1 generators=8 S: generators=5 PMOD=1 TRIV=1  C = Z_4^3   W1 = Z_4^3
+xcube n=8 c=4 spec=00b k=2: LAG=1 CSS=0 generators=9 S: generators=6 PMOD=1 TRIV=1  C = Z_8^3   W1 = Z_8^3
+xcube n=9 c=3 spec=00b k=2: LAG=1 CSS=0 generators=9 S: generators=6 PMOD=1 TRIV=1  C = Z_9^3   W1 = Z_9^3
+xcube n=9 c=3 spec=b00 k=2: LAG=1 CSS=0 generators=9 S: generators=6 PMOD=1 TRIV=1  C = Z_9^3   W1 = Z_9^3
+== jobs that did not end with exit 0 ==
+== reviewer R5's program: K_a from the braiding, both sectors together ==
+xcube_n4: L^perp=L true, planon-modular true, C = Z_4^3   W1 = Z_4^3
+xcube_n6: L^perp=L true, planon-modular true, C = Z_2^3 x Z_3^3   W1 = Z_2^3 x Z_3^3
+xcube_n8: L^perp=L true, planon-modular true, C = Z_8^3   W1 = Z_8^3
+xcube_n9: L^perp=L true, planon-modular true, C = Z_9^3   W1 = Z_9^3
+aniso_n4: L^perp=L true, planon-modular true, C = Z_4^2   W1 = Z_4^2
+checker_n4: L^perp=L true, planon-modular true, C = Z_4^6   W1 = Z_4^6
+aniso_n6: L^perp=L true, planon-modular true, C = Z_2^2 x Z_3^2   W1 = Z_2^2 x Z_3^2
+checker_n6: L^perp=L true, planon-modular true, C = Z_2^6 x Z_3^6   W1 = Z_2^6 x Z_3^6
+aniso_n9: L^perp=L true, planon-modular true, C = Z_9^2   W1 = Z_9^2
+checker_n9: L^perp=L true, planon-modular true, C = Z_9^6   W1 = Z_9^6
+chamon_sym_n2: L^perp=L true, planon-modular true, C = Z_2^4   W1 = Z_2^4
+chamon_sym_n4: L^perp=L true, planon-modular true, C = Z_4^4   W1 = Z_4^4
+chamon_sym_n6: L^perp=L true, planon-modular true, C = Z_2^4 x Z_3^4   W1 = Z_2^4 x Z_3^4
+chamon_sym_n9: L^perp=L true, planon-modular true, C = Z_9^4   W1 = Z_9^4
+chamon_antisym_n4: L^perp=L true, planon-modular true, C = Z_4^4   W1 = Z_4^4
+chamon_antisym_n9: L^perp=L true, planon-modular true, C = Z_9^4   W1 = Z_9^4
+fcc_n2: L^perp=L true, planon-modular true, C = Z_2^40   W1 = Z_2^40
+fcc_n4: L^perp=L true, planon-modular true, C = Z_4^40   W1 = Z_4^40
+heights_a: L^perp=L true, planon-modular true, C = Z_4^8   W1 = Z_4^8
+heights_b: L^perp=L true, planon-modular true, C = Z_2^14 x Z_3^14   W1 = Z_2^14 x Z_3^14
+heights_c: L^perp=L true, planon-modular true, C = Z_9^6   W1 = Z_9^6
+flag_A_4_1_48: L^perp=L true, planon-modular true, C = Z_4^4   W1 = Z_4^4
+flag_A_6_1_33: L^perp=L true, planon-modular true, C = Z_2^6 x Z_3^6   W1 = Z_2^6 x Z_3^6
+flag_A_9_1_37: L^perp=L true, planon-modular true, C = Z_9^8   W1 = Z_9^8
+flag_A_4_1_16: L^perp=L true, planon-modular true, C = Z_4^6   W1 = Z_4^6
+twq_aniso_4_b0_2: L^perp=L true, planon-modular true, C = Z_4^2   W1 = Z_4^2   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_aniso_4_0b_2: L^perp=L true, planon-modular true, C = Z_4^2   W1 = Z_4^2   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_aniso_4_bb_2: L^perp=L true, planon-modular true, C = Z_4^2   W1 = Z_4^2   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_aniso_4_bd_2: L^perp=L true, planon-modular true, C = Z_4^2   W1 = Z_4^2   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_aniso_4_be_2: L^perp=L true, planon-modular true, C = Z_4^2   W1 = Z_4^2   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_aniso_8_b0_2: L^perp=L true, planon-modular true, C = Z_8^2   W1 = Z_8^2   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_aniso_8_0b_2: L^perp=L true, planon-modular true, C = Z_8^2   W1 = Z_8^2   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_aniso_9_b0_2: L^perp=L true, planon-modular true, C = Z_9^2   W1 = Z_9^2
+twq_aniso_9_0b_2: L^perp=L true, planon-modular true, C = Z_9^2   W1 = Z_9^2
+twq_aniso_9_bb_2: L^perp=L true, planon-modular true, C = Z_9^2   W1 = Z_9^2
+twq_xcube_4_b00_2: L^perp=L true, planon-modular true, C = Z_4^3   W1 = Z_4^3   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_xcube_4_0b0_2: L^perp=L true, planon-modular true, C = Z_4^3   W1 = Z_4^3   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_xcube_4_00b_2: L^perp=L true, planon-modular true, C = Z_4^3   W1 = Z_4^3   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_xcube_4_bb0_2: L^perp=L true, planon-modular true, C = Z_4^3   W1 = Z_4^3   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_xcube_8_00b_2: L^perp=L true, planon-modular true, C = Z_8^3   W1 = Z_8^3   [has a planon with order*spin != 0: not equivalent to a CSS code]
+twq_xcube_9_b00_2: L^perp=L true, planon-modular true, C = Z_9^3   W1 = Z_9^3
+twq_xcube_9_00b_2: L^perp=L true, planon-modular true, C = Z_9^3   W1 = Z_9^3
+twq_aniso_4_d0_2: L^perp=L true, planon-modular true, C = Z_4^2   W1 = Z_4^2
+twq_aniso_4_e0_2: L^perp=L true, planon-modular true, C = Z_4^2   W1 = Z_4^2
+twq_aniso_4_dd_2: L^perp=L true, planon-modular true, C = Z_4^2   W1 = Z_4^2
+twq_xcube_4_d00_2: L^perp=L true, planon-modular true, C = Z_4^3   W1 = Z_4^3
+twq_xcube_4_e00_2: L^perp=L true, planon-modular true, C = Z_4^3   W1 = Z_4^3
+twq_aniso_4_b0_1: L^perp=L false (control)
+twq_aniso_4_d0_1: L^perp=L false (control)
+twq_aniso_4_e0_1: L^perp=L false (control)
+twq_xcube_4_b00_1: L^perp=L false (control)
+onegen_4_0_1: L^perp=L true, planon-modular true, C = Z_4^4   W1 = Z_4^4
+onegen_8_0_1: L^perp=L true, planon-modular true, C = Z_8^4   W1 = Z_8^4
+onegen_9_0_1: L^perp=L true, planon-modular true, C = Z_9^4   W1 = Z_9^4
+onegen_12_0_1: L^perp=L true, planon-modular true, C = Z_3^4 x Z_4^4   W1 = Z_3^4 x Z_4^4
+onegen_4_2_2: L^perp=L true, planon-modular true, C = Z_2^6 x Z_4^3   W1 = Z_2^6 x Z_4^3
+onegen_4_2_3: L^perp=L true, planon-modular true, C = Z_4^4   W1 = Z_4^4
+onegen_8_4_2: L^perp=L true, planon-modular true, C = Z_2^5 x Z_4^1 x Z_8^3   W1 = Z_2^5 x Z_4^1 x Z_8^3
+onegen_9_3_2: L^perp=L true, planon-modular true, C = Z_3^4 x Z_9^4   W1 = Z_3^4 x Z_9^4
+onegen_9_3_3: L^perp=L true, planon-modular true, C = Z_9^4   W1 = Z_9^4
+onegen_12_6_2: L^perp=L true, planon-modular true, C = Z_2^6 x Z_3^4 x Z_4^3   W1 = Z_2^6 x Z_3^4 x Z_4^3
+onegen_16_4_2: L^perp=L true, planon-modular true, C = Z_2^1 x Z_4^4 x Z_8^1 x Z_16^3   W1 = Z_2^1 x Z_4^4 x Z_8^1 x Z_16^3
+onegen_16_4_3: L^perp=L true, planon-modular true, C = Z_16^4   W1 = Z_16^4
+onegen_27_9_2: L^perp=L true, planon-modular true, C = Z_3^4 x Z_27^4   W1 = Z_3^4 x Z_27^4
+onegen_4_2_1: L^perp=L false (control)
+twq_xcube_4_bbb_2: L^perp=L true, planon-modular true, C = Z_4^3   W1 = Z_4^3   [has a planon with order*spin != 0: not equivalent to a CSS code]
+onegen_8_4_3: L^perp=L true, planon-modular true, C = Z_8^4   W1 = Z_8^4
+== form delta of Section 8, computed from the stabilizers ==
+xcube_n4: n=4 |D_a|=[16, 16, 16] |D|=4096 |C|=64 |W1|=64 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+xcube_n6: n=6 |D_a|=[36, 36, 36] |D|=46656 |C|=216 |W1|=216 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+xcube_n8: n=8 |D_a|=[64, 64, 64] |D|=262144 |C|=512 |W1|=512 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+xcube_n9: n=9 |D_a|=[81, 81, 81] |D|=531441 |C|=729 |W1|=729 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+aniso_n4: n=4 |D_a|=[16, 16] |D|=256 |C|=16 |W1|=16 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+checker_n4: n=4 |D_a|=[256, 256, 256] |D|=16777216 |C|=4096 |W1|=4096 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+aniso_n6: n=6 |D_a|=[36, 36] |D|=1296 |C|=36 |W1|=36 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+checker_n6: n=6 |D_a|=[1296, 1296, 1296] |D|=2176782336 |C|=46656 |W1|=46656 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+aniso_n9: n=9 |D_a|=[81, 81] |D|=6561 |C|=81 |W1|=81 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+checker_n9: n=9 |D_a|=[6561, 6561, 6561] |D|=282429536481 |C|=531441 |W1|=531441 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+chamon_sym_n2: n=2 |D_a|=[4, 4, 4, 4] |D|=256 |C|=16 |W1|=16 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 4 of 4 cases
+chamon_sym_n4: n=4 |D_a|=[16, 16, 16, 16] |D|=65536 |C|=256 |W1|=256 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+chamon_sym_n6: n=6 |D_a|=[36, 36, 36, 36] |D|=1679616 |C|=1296 |W1|=1296 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+chamon_sym_n9: n=9 |D_a|=[81, 81, 81, 81] |D|=43046721 |C|=6561 |W1|=6561 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+chamon_antisym_n4: n=4 |D_a|=[16, 16, 16, 16] |D|=65536 |C|=256 |W1|=256 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+chamon_antisym_n9: n=9 |D_a|=[81, 81, 81, 81] |D|=43046721 |C|=6561 |W1|=6561 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+fcc_n2: n=2 |D_a|=[65536, 65536, 65536, 256, 256, 256, 256] |D|=1208925819614629174706176 |C|=1099511627776 |W1|=1099511627776 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 7 of 7 cases
+fcc_n4: n=4 |D_a|=[4294967296, 4294967296, 4294967296, 65536, 65536, 65536, 65536] |D|=1461501637330902918203684832716283019655932542976 |C|=1208925819614629174706176 |W1|=1208925819614629174706176 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 7 cases
+heights_a: n=4 |D_a|=[4096, 256, 4096] |D|=4294967296 |C|=65536 |W1|=65536 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+heights_b: n=6 |D_a|=[46656, 46656, 1679616, 1679616] |D|=6140942214464815497216 |C|=78364164096 |W1|=78364164096 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+heights_c: n=9 |D_a|=[531441, 531441] |D|=282429536481 |C|=531441 |W1|=531441 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+flag_A_4_1_48: n=4 |D_a|=[256, 256] |D|=65536 |C|=256 |W1|=256 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+flag_A_6_1_33: n=6 |D_a|=[46656, 46656] |D|=2176782336 |C|=46656 |W1|=46656 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+flag_A_9_1_37: n=9 |D_a|=[43046721, 43046721] |D|=1853020188851841 |C|=43046721 |W1|=43046721 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+flag_A_4_1_16: n=4 |D_a|=[4096, 4096] |D|=16777216 |C|=4096 |W1|=4096 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_4_b0_2: n=4 |D_a|=[16, 16] |D|=256 |C|=16 |W1|=16 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_4_0b_2: n=4 |D_a|=[16, 16] |D|=256 |C|=16 |W1|=16 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_4_bb_2: n=4 |D_a|=[16, 16] |D|=256 |C|=16 |W1|=16 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_4_bd_2: n=4 |D_a|=[16, 16] |D|=256 |C|=16 |W1|=16 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_4_be_2: n=4 |D_a|=[16, 16] |D|=256 |C|=16 |W1|=16 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_8_b0_2: n=8 |D_a|=[64, 64] |D|=4096 |C|=64 |W1|=64 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_8_0b_2: n=8 |D_a|=[64, 64] |D|=4096 |C|=64 |W1|=64 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_9_b0_2: n=9 |D_a|=[81, 81] |D|=6561 |C|=81 |W1|=81 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_9_0b_2: n=9 |D_a|=[81, 81] |D|=6561 |C|=81 |W1|=81 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_9_bb_2: n=9 |D_a|=[81, 81] |D|=6561 |C|=81 |W1|=81 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_xcube_4_b00_2: n=4 |D_a|=[16, 16, 16] |D|=4096 |C|=64 |W1|=64 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+twq_xcube_4_0b0_2: n=4 |D_a|=[16, 16, 16] |D|=4096 |C|=64 |W1|=64 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+twq_xcube_4_00b_2: n=4 |D_a|=[16, 16, 16] |D|=4096 |C|=64 |W1|=64 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+twq_xcube_4_bb0_2: n=4 |D_a|=[16, 16, 16] |D|=4096 |C|=64 |W1|=64 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+twq_xcube_8_00b_2: n=8 |D_a|=[64, 64, 64] |D|=262144 |C|=512 |W1|=512 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+twq_xcube_9_b00_2: n=9 |D_a|=[81, 81, 81] |D|=531441 |C|=729 |W1|=729 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+twq_xcube_9_00b_2: n=9 |D_a|=[81, 81, 81] |D|=531441 |C|=729 |W1|=729 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+twq_aniso_4_d0_2: n=4 |D_a|=[16, 16] |D|=256 |C|=16 |W1|=16 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_4_e0_2: n=4 |D_a|=[16, 16] |D|=256 |C|=16 |W1|=16 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_aniso_4_dd_2: n=4 |D_a|=[16, 16] |D|=256 |C|=16 |W1|=16 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+twq_xcube_4_d00_2: n=4 |D_a|=[16, 16, 16] |D|=4096 |C|=64 |W1|=64 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+twq_xcube_4_e00_2: n=4 |D_a|=[16, 16, 16] |D|=4096 |C|=64 |W1|=64 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+onegen_4_0_1: n=4 |D_a|=[16, 16, 16, 16] |D|=65536 |C|=256 |W1|=256 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+onegen_8_0_1: n=8 |D_a|=[64, 64, 64, 64] |D|=16777216 |C|=4096 |W1|=4096 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+onegen_9_0_1: n=9 |D_a|=[81, 81, 81, 81] |D|=43046721 |C|=6561 |W1|=6561 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+onegen_12_0_1: n=12 |D_a|=[144, 144, 144, 144] |D|=429981696 |C|=20736 |W1|=20736 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+onegen_4_2_2: n=4 |D_a|=[16, 64, 64, 256] |D|=16777216 |C|=4096 |W1|=4096 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 1 of 4 cases
+onegen_4_2_3: n=4 |D_a|=[16, 16, 16, 16] |D|=65536 |C|=256 |W1|=256 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+onegen_8_4_2: n=8 |D_a|=[64, 256, 256, 1024] |D|=4294967296 |C|=65536 |W1|=65536 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+onegen_9_3_2: n=9 |D_a|=[81, 729, 729, 6561] |D|=282429536481 |C|=531441 |W1|=531441 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+onegen_9_3_3: n=9 |D_a|=[81, 81, 81, 81] |D|=43046721 |C|=6561 |W1|=6561 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+onegen_12_6_2: n=12 |D_a|=[144, 576, 576, 2304] |D|=110075314176 |C|=331776 |W1|=331776 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+onegen_16_4_2: n=16 |D_a|=[256, 4096, 4096, 65536] |D|=281474976710656 |C|=16777216 |W1|=16777216 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+onegen_16_4_3: n=16 |D_a|=[256, 256, 256, 256] |D|=4294967296 |C|=65536 |W1|=65536 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+onegen_27_9_2: n=27 |D_a|=[729, 6561, 6561, 59049] |D|=1853020188851841 |C|=43046721 |W1|=43046721 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+twq_xcube_4_bbb_2: n=4 |D_a|=[16, 16, 16] |D|=4096 |C|=64 |W1|=64 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+onegen_8_4_3: n=8 |D_a|=[64, 64, 64, 64] |D|=16777216 |C|=4096 |W1|=4096 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+symmetry (P3) and crossing formulas (6.2) of the measured braiding of planons: true in 62, false in 0 codes
+== pairing of all sectors, proof of Proposition 12 ==
+residue form of Proposition 12: 400 of 400 random products pass (barF Delta = 0, unitriangular matrix, sum over the powers of h_a)
+xcube_n4: true true true true true 
+xcube_n6: true true true true true 
+xcube_n8: true true true true true 
+xcube_n9: true true true true true 
+aniso_n4: true true true true true 
+checker_n4: true true true true true 
+aniso_n6: true true true true true 
+checker_n6: true true true true true 
+aniso_n9: true true true true true 
+checker_n9: true true true true true 
+chamon_sym_n2: true true true true true 
+chamon_sym_n4: true true true true true 
+chamon_sym_n6: true true true true true 
+chamon_sym_n9: true true true true true 
+chamon_antisym_n4: true true true true true 
+chamon_antisym_n9: true true true true true 
+fcc_n2: not finished (time or memory limit)
+fcc_n4: not finished (time or memory limit)
+heights_a: true true true true true 
+heights_b: true true true true true 
+heights_c: true true true true true 
+flag_A_4_1_48: true true true true true 
+flag_A_6_1_33: true true true true true 
+flag_A_9_1_37: true true true true true 
+flag_A_4_1_16: true true true true true 
+twq_aniso_4_b0_2: true true true true true 
+twq_aniso_4_0b_2: true true true true true 
+twq_aniso_4_bb_2: true true true true true 
+twq_aniso_4_bd_2: true true true true true 
+twq_aniso_4_be_2: true true true true true 
+twq_aniso_8_b0_2: true true true true true 
+twq_aniso_8_0b_2: true true true true true 
+twq_aniso_9_b0_2: true true true true true 
+twq_aniso_9_0b_2: true true true true true 
+twq_aniso_9_bb_2: true true true true true 
+twq_xcube_4_b00_2: true true true true true 
+twq_xcube_4_0b0_2: true true true true true 
+twq_xcube_4_00b_2: true true true true true 
+twq_xcube_4_bb0_2: true true true true true 
+twq_xcube_8_00b_2: true true true true true 
+twq_xcube_9_b00_2: true true true true true 
+twq_xcube_9_00b_2: true true true true true 
+twq_aniso_4_d0_2: true true true true true 
+twq_aniso_4_e0_2: true true true true true 
+twq_aniso_4_dd_2: true true true true true 
+twq_xcube_4_d00_2: true true true true true 
+twq_xcube_4_e00_2: true true true true true 
+onegen_4_0_1: true true true true true 
+onegen_8_0_1: true true true true true 
+onegen_9_0_1: true true true true true 
+onegen_12_0_1: true true true true true 
+onegen_4_2_2: true true true true true 
+onegen_4_2_3: not finished (time or memory limit)
+onegen_8_4_2: not finished (time or memory limit)
+onegen_9_3_2: true true true true true 
+onegen_9_3_3: not finished (time or memory limit)
+onegen_12_6_2: not finished (time or memory limit)
+onegen_16_4_2: true true true true true 
+onegen_16_4_3: not finished (time or memory limit)
+onegen_27_9_2: true true true true true 
+(b = pairing (8.5): well defined, x -> b(x,.) injective, onto Hom(bar S, R'), b on planons = closed loops, (6.1) for the subgroup of finite index): all true in 53 runs, not finished 7
+== examples of Section 9 ==
+random tests and examples of Section 9: 7 of 7 values of n pass the axioms and Lemma 11
+lineon-type sector paired with itself (3 planes), n=2: S_a, Q_a as stated True; |D|=8, |W1|=4, |C|=2, C = Z_2^1, |W1^perp|=8; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 0.5
+lineon-type sector paired with itself (3 planes), n=3: S_a, Q_a as stated True; |D|=27, |W1|=9, |C|=3, C = Z_3^1, |W1^perp|=27; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 0.333333
+lineon-type sector paired with itself (3 planes), n=4: S_a, Q_a as stated True; |D|=64, |W1|=16, |C|=4, C = Z_4^1, |W1^perp|=64; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 0.25
+lineon-type sector paired with itself (3 planes), n=6: S_a, Q_a as stated True; |D|=216, |W1|=36, |C|=6, C = Z_6^1, |W1^perp|=216; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 0.166667
+the same with 2 planes: C = W1 although W1 != W1^perp, n=2: S_a, Q_a as stated True; |D|=4, |W1|=2, |C|=2, C = Z_2^1, |W1^perp|=4; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 1
+the same with 2 planes: C = W1 although W1 != W1^perp, n=3: S_a, Q_a as stated True; |D|=9, |W1|=3, |C|=3, C = Z_3^1, |W1^perp|=9; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 1
+the same with 2 planes: C = W1 although W1 != W1^perp, n=4: S_a, Q_a as stated True; |D|=16, |W1|=4, |C|=4, C = Z_4^1, |W1^perp|=16; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 1
+the same with 2 planes: C = W1 although W1 != W1^perp, n=6: S_a, Q_a as stated True; |D|=36, |W1|=6, |C|=6, C = Z_6^1, |W1^perp|=36; W1 isotropic True, delta nondegenerate False, W1^perp in W1 False, |C|/|W1| = 1
+X-cube (3 planes), n=2: S_a, Q_a as stated True; |D|=64, |W1|=8, |C|=8, C = Z_2^3, |W1^perp|=8; W1 isotropic True, delta nondegenerate True, W1^perp in W1 True, |C|/|W1| = 1
+X-cube (3 planes), n=3: S_a, Q_a as stated True; |D|=729, |W1|=27, |C|=27, C = Z_3^3, |W1^perp|=27; W1 isotropic True, delta nondegenerate True, W1^perp in W1 True, |C|/|W1| = 1
+X-cube (3 planes), n=4: S_a, Q_a as stated True; |D|=4096, |W1|=64, |C|=64, C = Z_4^3, |W1^perp|=64; W1 isotropic True, delta nondegenerate True, W1^perp in W1 True, |C|/|W1| = 1
+X-cube (3 planes), n=6: S_a, Q_a as stated True; |D|=46656, |W1|=216, |C|=216, C = Z_6^3, |W1^perp|=216; W1 isotropic True, delta nondegenerate True, W1^perp in W1 True, |C|/|W1| = 1
+(A) without (B) (4 planes), n=2: S_a, Q_a as stated True; |D|=256, |W1|=4, |C|=64, C = Z_2^6, |W1^perp|=64; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 16
+(A) without (B) (4 planes), n=3: S_a, Q_a as stated True; |D|=6561, |W1|=9, |C|=729, C = Z_3^6, |W1^perp|=729; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 81
+(A) without (B) (4 planes), n=4: S_a, Q_a as stated True; |D|=65536, |W1|=16, |C|=4096, C = Z_4^6, |W1^perp|=4096; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 256
+(A) without (B) (4 planes), n=5: S_a, Q_a as stated True; |D|=390625, |W1|=25, |C|=15625, C = Z_5^6, |W1^perp|=15625; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 625
+(A) without (B) (3 planes, n odd), n=3: S_a, Q_a as stated True; |D|=729, |W1|=9, |C|=81, C = Z_3^4, |W1^perp|=81; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 9
+(A) without (B) (3 planes, n odd), n=5: S_a, Q_a as stated True; |D|=15625, |W1|=25, |C|=625, C = Z_5^4, |W1^perp|=625; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 25
+(A) without (B) (3 planes, n odd), n=9: S_a, Q_a as stated True; |D|=531441, |W1|=81, |C|=6561, C = Z_9^4, |W1^perp|=6561; W1 isotropic True, delta nondegenerate True, W1^perp in W1 False, |C|/|W1| = 81
+(B) without (A) (3 planes), n=3: S_a, Q_a as stated True; |D|=729, |W1|=81, |C|=9, C = Z_3^2, |W1^perp|=9; W1 isotropic False, delta nondegenerate True, W1^perp in W1 True, |C|/|W1| = 0.111111
+== Proposition 13 on two examples of Section 9 ==
+(a) phases that an anyon with 'translate = itself + point sector' sees on the arrays of W_1^perp: generated by gcd(m,n) in 30 of 30 cases, by 0 in all 14 cases with n | m
+(b) G = I + Z_n M is nondegenerate in all 24 cases with gcd(3m,n) = 1 (n = 2..9, m = 1..7), and degenerate whenever n | m
+(c) Rad(b) has order n gcd(3m,n) and contains the class of (t^m-1)e_1, which is not 0, in all 56 cases (n = 2..9, m = 1..7), 9 of them with n | m
+== Lemma 14, groups of lines ==
+A: (2) holds for 524 groups Y, N = 1, ..., 12 (6063 cases, all lines enumerated); order of Y^N / iota_N(Y_fin): 1 in 4708 cases, up to 16 in the others
+B: (1) and (2) hold in 300 random cases (number for each n: {2: 41, 3: 29, 4: 41, 5: 44, 6: 47, 8: 53, 9: 45}), N = 1, ..., 8; order of Y^N / iota_N(Y_fin): 1 in 248 cases, up to 25 in the others
+== two-dimensional codes: points that differ by t^N identified (Section 8) ==
+L_N = L_N^perp, and S -> S_N is onto with kernel (t^N-1)S: in 25 of 25 cases; S_N and S/(t^N-1)S are the same group in 25
+control, three-dimensional toric code (not planon-modular), n = 4: N=1: L_N = L_N^perp false; relations of L_N = images true; S -> S_N onto false, kernel = (t^N-1)S true; S_N = {(4,2)} order 16; S/(t^N-1)S = {(4,1)} order 4
+== random tests ==
+random test A, n=4, seed 1: cases 60, certified 58, match 58, MISMATCH 0, certificate failed 0, time limit 2, errors 0
+random test A, n=6, seed 1: cases 60, certified 59, match 59, MISMATCH 0, certificate failed 0, time limit 1, errors 0
+random test A, n=8, seed 1: cases 60, certified 60, match 60, MISMATCH 0, certificate failed 0, time limit 0, errors 0
+random test A, n=9, seed 1: cases 60, certified 60, match 60, MISMATCH 0, certificate failed 0, time limit 0, errors 0
+random test B, n=4, seed 1: cases 60, certified 60, match 60, MISMATCH 0, certificate failed 0, time limit 0, errors 0
+random test B, n=6, seed 1: cases 60, certified 60, match 60, MISMATCH 0, certificate failed 0, time limit 0, errors 0
+random test B, n=8, seed 1: cases 60, certified 60, match 60, MISMATCH 0, certificate failed 0, time limit 0, errors 0
+random test B, n=9, seed 1: cases 60, certified 60, match 60, MISMATCH 0, certificate failed 0, time limit 0, errors 0
+test A: certified 237, groups not zero 237, some group not free over Z_n 0, some group with mixed exponents (like Z_2 x Z_4) 0, different values of (n, C) 95, UNI (exponent of the unipotent action of T_a) {'1': 181, '2': 53, '3': 3}, number of orientations {2: 126, 3: 59, 4: 39, 5: 13}
+test B: certified 240, groups not zero 175, some group not free over Z_n 166, some group with mixed exponents (like Z_2 x Z_4) 29, different values of (n, C) 35, C_X not isomorphic to W_1^X 69
+  example (case 21 at n=4): B n=4 seed=1 case=21 PMOD=true TRIV=true FIN=true C_X= Z_2^1 x Z_4^1 W1_X= Z_2^3 x Z_4^1 C_Z= Z_2^3 x Z_4^1 W1_Z= Z_2^1 x Z_4^1 match=true
+closed formulas for test A: cases 240, finished 240, C = W1 in 240, C != W1 in 0
+comparison with the general program: finished in both 237, same C and W1 in 237
+only with the closed formulas: A_4_1_56  C = Z_4^34  W1 = Z_4^34
+only with the closed formulas: A_4_1_6  C = Z_4^50  W1 = Z_4^50
+only with the closed formulas: A_6_1_29  C = Z_2^16 x Z_3^16  W1 = Z_2^16 x Z_3^16

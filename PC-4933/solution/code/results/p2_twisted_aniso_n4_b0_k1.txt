@@ -1,0 +1,2 @@
+aniso c=2 spec=b0 k=1 (not CSS)  n=4  LAG=false   (0 s)
+exit 0

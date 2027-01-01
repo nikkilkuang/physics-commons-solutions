@@ -1,0 +1,87 @@
+Re-run of the quick reproduction part of materials/README.md (run_all.sh models), by the packager of this submission
+when: 2027-01-01T06:04:10Z to 06:04:46Z (36 s)
+where: an empty copy of solution/code (no results/), 8 cores
+env: fresh virtual environment from solution/code/requirements.txt (Python 3.12.16; numpy 2.2.6, python-flint 0.9.0, passagemath-macaulay2 10.8.17, i.e. Macaulay2 1.26.11); python3 in isolated mode (-I) with the code directory on sys.path
+command: M2=<venv>/lib/python3.12/site-packages/sage_wheels/bin/M2 J=8 ./run_all.sh models
+files written by the re-run: 68 (results/jobs.txt and one output file per job)
+byte-identical to the stored results/: 41
+identical up to the printed timings of Macaulay2 (e.g. "(3.5 s)"): 27
+different: 0
+without a stored file: 0
+last line of every job output: {'exit 0': 67}
+
+== identical (41)
+  jobs.txt
+  p1_compact.txt
+  p1_fcc_n2.txt
+  p1_fcc_n3.txt
+  p1_fcc_n4.txt
+  p1_fcc_n6.txt
+  p1_lines.txt
+  p1_pairing.txt
+  p1_prop13.txt
+  p1_residue.txt
+  p1_section9.txt
+  p1_seven.txt
+  p1_small.txt
+  p1_test.txt
+  p2_aniso_n2.txt
+  p2_aniso_n3.txt
+  p2_aniso_n4.txt
+  p2_aniso_n6.txt
+  p2_aniso_n8.txt
+  p2_aniso_n9.txt
+  p2_bug.txt
+  p2_chamonA_n2.txt
+  p2_chamonA_n3.txt
+  p2_chamonB_n2.txt
+  p2_chamonB_n6.txt
+  p2_chamonB_n8.txt
+  p2_check_rees.txt
+  p2_checker_n3.txt
+  p2_checker_n4.txt
+  p2_checker_n6.txt
+  p2_checker_n9.txt
+  p2_tc_n3.txt
+  p2_tc_n4.txt
+  p2_tc_n6.txt
+  p2_tc_n9.txt
+  p2_xcube4_n2.txt
+  p2_xcube4_n8.txt
+  p2_xcube_n2.txt
+  p2_xcube_n4.txt
+  p2_xcube_n6.txt
+  p2_xcube_n9.txt
+== timings_only (27)
+  p2_chamonA_n4.txt
+  p2_chamonA_n6.txt
+  p2_chamonA_n8.txt
+  p2_chamonA_n9.txt
+  p2_chamonB_n3.txt
+  p2_chamonB_n4.txt
+  p2_chamonB_n9.txt
+  p2_checker_n2.txt
+  p2_checker_n8.txt
+  p2_fcc_n2.txt
+  p2_fcc_n3.txt
+  p2_fcc_n4.txt
+  p2_fcc_n6.txt
+  p2_fcc_n8.txt
+  p2_fcc_n9.txt
+  p2_seven_A7.txt
+  p2_seven_B7.txt
+  p2_seven_C5.txt
+  p2_seven_C8.txt
+  p2_tc_n2.txt
+  p2_tc_n8.txt
+  p2_xcube4_n3.txt
+  p2_xcube4_n4.txt
+  p2_xcube4_n6.txt
+  p2_xcube4_n9.txt
+  p2_xcube_n3.txt
+  p2_xcube_n8.txt
+== different (0)
+== missing_stored (0)
+
+== log of run_all.sh models (stdout and stderr)
+(empty)

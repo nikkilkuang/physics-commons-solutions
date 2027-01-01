@@ -1,0 +1,2 @@
+A n=9 seed=1 case=20 PMOD=true UNI=2 FIN=true C= Z_9^10 W1= Z_9^10 match=true
+exit 0

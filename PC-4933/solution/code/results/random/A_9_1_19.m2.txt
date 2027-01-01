@@ -1,0 +1,2 @@
+A n=9 seed=1 case=19 PMOD=true UNI=1 FIN=true C= Z_9^16 W1= Z_9^16 match=true
+exit 0

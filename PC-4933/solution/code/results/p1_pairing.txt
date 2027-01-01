@@ -1,0 +1,8 @@
+t = x y z^-1: local pairing agrees with that of t = xyz on planons up to the sign for a = 3; pairing of (1,1,1) with (1,0,-1): 0 -> 1
+n = 2 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+n = 3 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+n = 4 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+n = 6 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+n = 8 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+n = 9 : C^e x W_1^m pairing = - sum_a q_a(1) g_a(1);  C^m x W_1^e pairing = + c * sum_a q_a(1);  all checks passed
+exit 0

@@ -1,0 +1,2 @@
+A n=6 seed=1 case=19 PMOD=true UNI=1 FIN=true C= Z_2^7 x Z_3^7 W1= Z_2^7 x Z_3^7 match=true
+exit 0

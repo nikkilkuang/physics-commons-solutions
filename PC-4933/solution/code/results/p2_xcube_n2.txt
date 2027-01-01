@@ -1,0 +1,2 @@
+X-cube  n=2  LAG=true FIN=true PMOD=true TRIV=true  C = Z_2^3   W1 = Z_2^3   iso: true   (.3 s)
+exit 0

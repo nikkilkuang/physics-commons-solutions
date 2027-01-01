@@ -1,0 +1,2 @@
+A n=9 seed=1 case=7 PMOD=true UNI=1 FIN=true C= Z_9^28 W1= Z_9^28 match=true
+exit 0

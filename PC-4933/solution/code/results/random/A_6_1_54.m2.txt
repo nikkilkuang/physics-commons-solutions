@@ -1,0 +1,2 @@
+A n=6 seed=1 case=54 PMOD=true UNI=1 FIN=true C= Z_2^12 x Z_3^12 W1= Z_2^12 x Z_3^12 match=true
+exit 0

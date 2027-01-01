@@ -1,0 +1,32 @@
+n 2 N 1 image 8 expected 8 True
+n 2 N 2 image 64 expected 64 True
+n 2 N 3 image 512 expected 512 True
+n 2 N 4 image 4096 expected 4096 True
+n 2 N 5 image 32768 expected 32768 True
+n 3 N 1 image 27 expected 27 True
+n 3 N 2 image 729 expected 729 True
+n 3 N 3 image 19683 expected 19683 True
+n 3 N 4 image 531441 expected 531441 True
+n 3 N 5 image 14348907 expected 14348907 True
+n 4 N 1 image 64 expected 64 True
+n 4 N 2 image 4096 expected 4096 True
+n 4 N 3 image 262144 expected 262144 True
+n 4 N 4 image 16777216 expected 16777216 True
+n 4 N 5 image 1073741824 expected 1073741824 True
+n 6 N 1 image 216 expected 216 True
+n 6 N 2 image 46656 expected 46656 True
+n 6 N 3 image 10077696 expected 10077696 True
+n 6 N 4 image 2176782336 expected 2176782336 True
+n 6 N 5 image 470184984576 expected 470184984576 True
+n 8 N 1 image 512 expected 512 True
+n 8 N 2 image 262144 expected 262144 True
+n 8 N 3 image 134217728 expected 134217728 True
+n 8 N 4 image 68719476736 expected 68719476736 True
+n 8 N 5 image 35184372088832 expected 35184372088832 True
+n 9 N 1 image 729 expected 729 True
+n 9 N 2 image 531441 expected 531441 True
+n 9 N 3 image 387420489 expected 387420489 True
+n 9 N 4 image 282429536481 expected 282429536481 True
+n 9 N 5 image 205891132094649 expected 205891132094649 True
+nondegenerate in all cases
+exit 0

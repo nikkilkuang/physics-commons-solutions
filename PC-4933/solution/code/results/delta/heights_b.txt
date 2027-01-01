@@ -1,0 +1,7 @@
+M = 7  (#1620 gives W_1 = Z_n^(2M) = Z_n^14 for both sectors together)
+heights {{1, 0}, {0, 1}, {1, 1}, {1, -1}}  n=6: L^perp = L: true
+  (P3) and (6.2): true, planons of the same orientation braid nontrivially in 4 of 4 orientations
+  planon-modular: true
+  done (1.4 s)
+heights_b: n=6 |D_a|=[46656, 46656, 1679616, 1679616] |D|=6140942214464815497216 |C|=78364164096 |W1|=78364164096 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+exit 0

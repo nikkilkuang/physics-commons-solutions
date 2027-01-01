@@ -1,0 +1,2 @@
+residue form of Proposition 12: 400 of 400 random products pass (barF Delta = 0, unitriangular matrix, sum over the powers of h_a)
+exit 0

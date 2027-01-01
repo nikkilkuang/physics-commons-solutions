@@ -1,0 +1,2 @@
+xcube n=4 c=2 spec=0b0 k=2: LAG=1 CSS=0 generators=9 S: generators=6 PMOD=1 TRIV=1  C = Z_4^3   W1 = Z_4^3
+exit 0

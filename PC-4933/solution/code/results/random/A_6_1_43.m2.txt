@@ -1,0 +1,2 @@
+A n=6 seed=1 case=43 PMOD=true UNI=1 FIN=true C= Z_2^11 x Z_3^11 W1= Z_2^11 x Z_3^11 match=true
+exit 0

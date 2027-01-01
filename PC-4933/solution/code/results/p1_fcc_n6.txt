@@ -1,0 +1,3 @@
+n=6   FCC Z sector                 C = Z_6^20                 W1 = Z_6^20                 iso: True
+n=6   FCC                          C = Z_6^40                 W1 = Z_6^40                 iso: True
+exit 0

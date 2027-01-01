@@ -1,0 +1,2 @@
+xcube c=3 spec=00b k=2 (not CSS) exponent(S)=9  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^3   W1 = Z_9^3   iso: true   (1 s)
+exit 0

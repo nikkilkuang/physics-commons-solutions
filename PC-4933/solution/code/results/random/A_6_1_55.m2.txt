@@ -1,0 +1,2 @@
+A n=6 seed=1 case=55 PMOD=true UNI=1 FIN=true C= Z_2^6 x Z_3^6 W1= Z_2^6 x Z_3^6 match=true
+exit 0

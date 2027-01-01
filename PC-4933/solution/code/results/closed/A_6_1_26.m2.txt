@@ -1,0 +1,2 @@
+A_6_1_26 planes=4 C= Z_2^17 x Z_3^17 W1= Z_2^17 x Z_3^17 match=true [0 s]
+exit 0

@@ -1,0 +1,2 @@
+A n=6 seed=1 case=50 PMOD=true UNI=1 FIN=true C= Z_2^10 x Z_3^10 W1= Z_2^10 x Z_3^10 match=true
+exit 0

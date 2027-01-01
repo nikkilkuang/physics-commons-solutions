@@ -1,0 +1,2 @@
+A_9_1_39 planes=3 C= Z_9^27 W1= Z_9^27 match=true [0 s]
+exit 0

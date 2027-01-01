@@ -1,0 +1,3 @@
+twq_xcube_9_00b_2.exp: n=9, N=9; delta_a alternating True; |D'_a| = ['3^4', '3^4', '3^4']; |W_1| = 3^6 (table: 3^6); W_1 isotropic True; |W_1|^2 = |D'| True; control, one sign reversed: isotropic [False, False, False]   [1.3 s]
+True
+exit 0

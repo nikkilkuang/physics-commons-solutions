@@ -1,0 +1,2 @@
+A n=6 seed=1 case=0 PMOD=true UNI=1 FIN=true C= Z_2^5 x Z_3^5 W1= Z_2^5 x Z_3^5 match=true
+exit 0

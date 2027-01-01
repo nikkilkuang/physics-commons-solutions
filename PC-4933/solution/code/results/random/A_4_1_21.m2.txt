@@ -1,0 +1,2 @@
+A n=4 seed=1 case=21 PMOD=true UNI=1 FIN=true C= Z_4^5 W1= Z_4^5 match=true
+exit 0

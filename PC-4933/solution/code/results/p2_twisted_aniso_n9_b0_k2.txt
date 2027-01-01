@@ -1,0 +1,2 @@
+aniso c=3 spec=b0 k=2 (not CSS) exponent(S)=9  n=9  LAG=true FIN=true PMOD=true TRIV=true  C = Z_9^2   W1 = Z_9^2   iso: true   (.6 s)
+exit 0

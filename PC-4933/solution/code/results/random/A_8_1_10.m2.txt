@@ -1,0 +1,2 @@
+A n=8 seed=1 case=10 PMOD=true UNI=1 FIN=true C= Z_8^13 W1= Z_8^13 match=true
+exit 0

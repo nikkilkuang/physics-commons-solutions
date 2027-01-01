@@ -1,0 +1,6 @@
+A_4_1_16 as a CSS code  n=4: L^perp = L: true
+  (P3) and (6.2): true, planons of the same orientation braid nontrivially in 2 of 2 orientations
+  planon-modular: true
+  done (16.7 s)
+flag_A_4_1_16: n=4 |D_a|=[4096, 4096] |D|=16777216 |C|=4096 |W1|=4096 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+exit 0

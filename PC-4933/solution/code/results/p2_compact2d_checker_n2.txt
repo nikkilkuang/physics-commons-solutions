@@ -1,0 +1,5 @@
+checker n=2 t={1, 1, 1}: 2 generators, 2 qudits, isotropic true
+L = L^perp: true
+N=1: L_N = L_N^perp true; relations of L_N = images true; S -> S_N onto true, kernel = (t^N-1)S true; S_N = {(2,12)} order 4096; S/(t^N-1)S = {(2,12)} order 4096   (2.2 s)
+N=2: L_N = L_N^perp true; relations of L_N = images true; S -> S_N onto true, kernel = (t^N-1)S true; S_N = {(2,24)} order 16777216; S/(t^N-1)S = {(2,24)} order 16777216   (3.4 s)
+exit 0

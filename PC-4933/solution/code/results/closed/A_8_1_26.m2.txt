@@ -1,0 +1,2 @@
+A_8_1_26 planes=3 C= Z_8^7 W1= Z_8^7 match=true [.1 s]
+exit 0

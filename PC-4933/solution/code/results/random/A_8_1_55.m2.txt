@@ -1,0 +1,2 @@
+A n=8 seed=1 case=55 PMOD=true UNI=2 FIN=true C= Z_8^48 W1= Z_8^48 match=true
+exit 0

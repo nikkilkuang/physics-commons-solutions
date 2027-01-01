@@ -1,0 +1,6 @@
+A_9_1_37 as a CSS code  n=9: L^perp = L: true
+  (P3) and (6.2): true, planons of the same orientation braid nontrivially in 2 of 2 orientations
+  planon-modular: true
+  done (14.5 s)
+flag_A_9_1_37: n=9 |D_a|=[43046721, 43046721] |D|=1853020188851841 |C|=43046721 |W1|=43046721 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 2 cases
+exit 0

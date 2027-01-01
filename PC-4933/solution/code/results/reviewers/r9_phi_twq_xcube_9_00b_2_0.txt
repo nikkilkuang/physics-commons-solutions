@@ -1,0 +1,5 @@
+twq_xcube_9_00b_2.exp: n=9, 8 stabilizers on 6 qudits, S has 5 generators; t=(-1, -1, -1) e1=(-1, 0, 0) e2=(0, 0, -1); index of <h_a1,h_a2> in T_a: [1, 1, 1]; dims 3,3; planon generators [2, 2, 3]
+   Phi(x) = 0 on relations True, Phi(relation) = 0 True; planons: Phi(x)(gp) = (6.1) True (980 nonzero values), linear in y True; (6.2) True, (P3) True   [1.5 s]
+   pairing on S/(t^N-1)S perfect: [(1, True, '3^14'), (2, True, '3^28'), (3, True, '3^42')]   [1.5 s]
+True
+exit 0

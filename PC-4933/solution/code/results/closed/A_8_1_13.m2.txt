@@ -1,0 +1,2 @@
+A_8_1_13 planes=5 C= Z_8^32 W1= Z_8^32 match=true [.2 s]
+exit 0

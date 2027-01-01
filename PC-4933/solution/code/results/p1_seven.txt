@@ -1,0 +1,7 @@
+n=2   7Xc sector Q0(A)=ker A7      C = Z_2                    W1 = Z_2^6                  iso: False
+n=2   7Xc sector Q0(B)=ker B7      C = Z_2^6                  W1 = Z_2                    iso: False
+n=2   7PT sector Q0(5)=ker C5      C = Z_2^5                  W1 = Z_2^8                  iso: False
+n=2   7PT sector Q0(8)=ker C8      C = Z_2^8                  W1 = Z_2^5                  iso: False
+n=2   7Xc                          C = Z_2^7                  W1 = Z_2^7                  iso: True
+n=2   7PT                          C = Z_2^13                 W1 = Z_2^13                 iso: True
+exit 0

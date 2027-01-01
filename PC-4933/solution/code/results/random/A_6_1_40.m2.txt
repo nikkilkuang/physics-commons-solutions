@@ -1,0 +1,2 @@
+A n=6 seed=1 case=40 PMOD=true UNI=1 FIN=true C= Z_2^14 x Z_3^14 W1= Z_2^14 x Z_3^14 match=true
+exit 0

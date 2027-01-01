@@ -1,0 +1,4 @@
+different planes: 6 [(0, 1, 0), (0, 1, 1), (1, 0, 0), (1, 0, 1), (1, 1, -1), (0, 0, 1)]
+t=(-1, -1, -1) e1=(-1, 0, 0) e2=(0, 0, -1), index [1, 1, 1, 2, 1, 1], dims 7,8: relations True True; Phi(x)(gp) = (6.1) True (365 nonzero, 0 between the two layers); (6.2) True, (P3) True [54.0 s]
+pairing on S/(t^N-1)S perfect: [(1, True, '2^16'), (2, True, '2^32')] [55.1 s] True
+exit 0

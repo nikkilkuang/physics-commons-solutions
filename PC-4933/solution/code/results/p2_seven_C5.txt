@@ -1,0 +1,6 @@
+   [.4 s] S_X: 11 gens, 20 rels
+   [1.1 s] S_Z: 8 gens, 18 rels
+S_X = ker C5  n=2  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^5   W1 = Z_2^8   (5.5 s)
+S_Z = Ext^2(S_X)  n=2  LAG=- FIN=true PMOD=true TRIV=true  C = Z_2^8   W1 = Z_2^5   (17.2 s)
+C5: C_X = W1_Z: true,  C_Z = W1_X: true
+exit 0

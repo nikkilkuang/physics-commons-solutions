@@ -1,0 +1,2 @@
+onegen n=8 c=4 k=2: generators 5 on 2 qudits, LAG=true CSS=false, S: generators 3 free over Z_n: false, FIN=true PMOD=true UNI=1  C = Z_2^5 x Z_4^1 x Z_8^3   W1 = Z_2^5 x Z_4^1 x Z_8^3   iso: true   (9.9 s)
+exit 0

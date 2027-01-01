@@ -1,0 +1,5 @@
+one generator, a=(1, 1, 0),(-1, 1, -1) b=(-1, 0, 0),(1, 2, -1), n=8: t=(1, 0, -1) e1=(-1, 0, 0) e2=(0, 1, 1); (r,m): [[(1, 0), (1, 1)], [(2, 1), (1, 1)], [(1, 0), (1, 2)], [(4, 1), (4, 5)]]; index of <h_a1,h_a2> in T_a: [1, 1, 1, 4]; dims 8,7
+   Phi(x) = 0 on relations True, Phi(relation) = 0 True; planons: Phi(x)(gp) = (6.1) True (143 nonzero values), linear in y True; (6.2) True, (P3) True   [1.8 s]
+   pairing on S/(t^N-1)S perfect: [(1, True), (2, True), (3, True)], orders ['2^24', '2^48', '2^72']   [2.1 s]
+True
+exit 0

@@ -1,0 +1,10 @@
+Chamon-type (sym)  n=6: 1 qudits, 1 generators per cell
+  L isotropic: true, L^perp = L: true
+  S: 1 generators, 2 relations   (.1 s)
+  plane {{0, -1, 1}, {1, 0, -1}}: 1 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (1 s)
+  plane {{0, -1, 1}, {0, 1, 0}}: 1 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (1.8 s)
+  plane {{1, 0, 0}, {1, 0, -1}}: 1 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (2.6 s)
+  plane {{1, 0, 0}, {0, 1, 0}}: 1 generators of S_a, S_a stable under T_a -> T_a^2, T_a^3, T_a^4: true   (3.3 s)
+  planon-modular (all K_a from the braiding, intersection 0): true   (3.4 s)
+  chamon_sym_n6:  C = Z_2^4 x Z_3^4   W1 = Z_2^4 x Z_3^4
+exit 0

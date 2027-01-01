@@ -1,0 +1,5 @@
+onegen_8_4_2.exp: n=8, 5 stabilizers on 2 qudits, S has 3 generators; t=(-1, -1, 0) e1=(-1, 0, 0) e2=(0, 0, -1); index of <h_a1,h_a2> in T_a: [1, 1, 1, 1]; dims 4,6; planon generators [4, 3, 2, 4]
+   Phi(x) = 0 on relations True, Phi(relation) = 0 True; planons: Phi(x)(gp) = (6.1) True (1330 nonzero values), linear in y True; (6.2) True, (P3) True   [138.1 s]
+   pairing on S/(t^N-1)S perfect: [(1, True, '2^18'), (2, True, '2^36'), (3, True, '2^54')]   [138.5 s]
+True
+exit 0

@@ -1,0 +1,2 @@
+B n=4 seed=1 case=34 PMOD=true TRIV=true FIN=true C_X= Z_2^2 W1_X= Z_2^3 C_Z= Z_2^3 W1_Z= Z_2^2 match=true | planes={{2, 0}, {2, 2}, {0, 2}} Q={4, 2, 4, 4} G={2} t^2=1
+exit 0

@@ -1,0 +1,7 @@
+M = 4  (#1620 gives W_1 = Z_n^(2M) = Z_n^8 for both sectors together)
+heights {{1, 0}, {0, 1}, {1, 2}}  n=4: L^perp = L: true
+  (P3) and (6.2): true, planons of the same orientation braid nontrivially in 3 of 3 orientations
+  planon-modular: true
+  done (1 s)
+heights_a: n=4 |D_a|=[4096, 256, 4096] |D|=4294967296 |C|=65536 |W1|=65536 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 3 cases
+exit 0

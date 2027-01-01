@@ -1,0 +1,2 @@
+aniso n=9 c=3 spec=0b k=2: LAG=1 CSS=0 generators=7 S: generators=4 PMOD=1 TRIV=1  C = Z_9^2   W1 = Z_9^2
+exit 0

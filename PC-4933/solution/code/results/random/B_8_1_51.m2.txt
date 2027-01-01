@@ -1,0 +1,2 @@
+B n=8 seed=1 case=51 PMOD=true TRIV=true FIN=true C_X= Z_2^2 x Z_4^1 W1_X= Z_2^2 x Z_4^1 C_Z= Z_2^2 x Z_4^1 W1_Z= Z_2^2 x Z_4^1 match=true | planes={{0, 0}, {2, 0}, {2, 2}} Q={4, 2, 2, 8} G={4, 2} t^2=1
+exit 0

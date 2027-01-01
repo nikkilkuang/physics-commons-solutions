@@ -1,0 +1,4 @@
+gens/onegen_9_3_2.txt n=9 t={1, 1, 1}: 4 generators, 2 qudits, isotropic true
+L = L^perp: true
+N=1: L_N = L_N^perp true; relations of L_N = images true; S -> S_N onto true, kernel = (t^N-1)S true; S_N = {(3,4), (9,7)} order 387420489; S/(t^N-1)S = {(3,4), (9,7)} order 387420489   (58.8 s)
+exit 0

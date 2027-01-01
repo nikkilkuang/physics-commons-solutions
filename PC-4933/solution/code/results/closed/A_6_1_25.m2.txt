@@ -1,0 +1,2 @@
+A_6_1_25 planes=2 C= Z_2^1 x Z_3^1 W1= Z_2^1 x Z_3^1 match=true [0 s]
+exit 0

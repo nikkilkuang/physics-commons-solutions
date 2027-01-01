@@ -1,0 +1,3 @@
+n=2   FCC Z sector                 C = Z_2^20                 W1 = Z_2^20                 iso: True
+n=2   FCC                          C = Z_2^40                 W1 = Z_2^40                 iso: True
+exit 0

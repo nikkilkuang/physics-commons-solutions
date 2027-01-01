@@ -1,0 +1,2 @@
+A n=4 seed=1 case=37 PMOD=true UNI=2 FIN=true C= Z_4^48 W1= Z_4^48 match=true
+exit 0

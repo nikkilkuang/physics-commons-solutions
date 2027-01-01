@@ -1,0 +1,2 @@
+xcube n=4 c=2 spec=b00 k=1: LAG=0 CSS=0 generators=5
+exit 0

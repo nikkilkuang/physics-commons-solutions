@@ -1,0 +1,2 @@
+A_6_1_56 planes=2 C= Z_2^28 x Z_3^28 W1= Z_2^28 x Z_3^28 match=true [0 s]
+exit 0

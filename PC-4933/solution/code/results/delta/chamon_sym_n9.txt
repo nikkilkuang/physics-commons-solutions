@@ -1,0 +1,6 @@
+Chamon-type (sym)  n=9: L^perp = L: true
+  (P3) and (6.2): true, planons of the same orientation braid nontrivially in 4 of 4 orientations
+  planon-modular: true
+  done (1 s)
+chamon_sym_n9: n=9 |D_a|=[81, 81, 81, 81] |D|=43046721 |C|=6561 |W1|=6561 | alternating True, nondegenerate True, W1 isotropic True, |C||W1|=|D| True, W1 = W1^perp True | control, sign of one delta_a reversed: isotropic in 0 of 4 cases
+exit 0

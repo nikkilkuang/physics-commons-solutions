@@ -1,0 +1,2 @@
+B n=6 seed=1 case=44 PMOD=true TRIV=true FIN=true C_X= Z_2^2 x Z_3^2 W1_X= Z_2^2 x Z_3^3 C_Z= Z_2^2 x Z_3^3 W1_Z= Z_2^2 x Z_3^2 match=true | planes={{2, 2}, {0, 2}, {0, 0}, {2, 0}} Q={3, 6, 3, 6} G={6} t^2=1
+exit 0

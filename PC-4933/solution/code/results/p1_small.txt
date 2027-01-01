@@ -1,0 +1,67 @@
+n=2   anisotropic Z                C = Z_2                    W1 = Z_2                    iso: True
+n=2   anisotropic X                C = Z_2                    W1 = Z_2                    iso: True
+n=2   anisotropic                  C = Z_2^2                  W1 = Z_2^2                  iso: True
+n=2   X-cube lineon (Z)            C = Z_2                    W1 = Z_2^2                  iso: False
+n=2   X-cube fracton (X)           C = Z_2^2                  W1 = Z_2                    iso: False
+n=2   X-cube                       C = Z_2^3                  W1 = Z_2^3                  iso: True
+n=2   checkerboard Z               C = Z_2^3                  W1 = Z_2^3                  iso: True
+n=2   checkerboard                 C = Z_2^6                  W1 = Z_2^6                  iso: True
+n=2   4-planar X-cube lineon       C = Z_2                    W1 = Z_2^3                  iso: False
+n=2   4-planar X-cube fracton      C = Z_2^3                  W1 = Z_2                    iso: False
+n=2   4-planar X-cube              C = Z_2^4                  W1 = Z_2^4                  iso: True
+n=3   anisotropic Z                C = Z_3                    W1 = Z_3                    iso: True
+n=3   anisotropic X                C = Z_3                    W1 = Z_3                    iso: True
+n=3   anisotropic                  C = Z_3^2                  W1 = Z_3^2                  iso: True
+n=3   X-cube lineon (Z)            C = Z_3                    W1 = Z_3^2                  iso: False
+n=3   X-cube fracton (X)           C = Z_3^2                  W1 = Z_3                    iso: False
+n=3   X-cube                       C = Z_3^3                  W1 = Z_3^3                  iso: True
+n=3   checkerboard Z               C = Z_3^3                  W1 = Z_3^3                  iso: True
+n=3   checkerboard                 C = Z_3^6                  W1 = Z_3^6                  iso: True
+n=3   4-planar X-cube lineon       C = Z_3                    W1 = Z_3^3                  iso: False
+n=3   4-planar X-cube fracton      C = Z_3^3                  W1 = Z_3                    iso: False
+n=3   4-planar X-cube              C = Z_3^4                  W1 = Z_3^4                  iso: True
+n=4   anisotropic Z                C = Z_4                    W1 = Z_4                    iso: True
+n=4   anisotropic X                C = Z_4                    W1 = Z_4                    iso: True
+n=4   anisotropic                  C = Z_4^2                  W1 = Z_4^2                  iso: True
+n=4   X-cube lineon (Z)            C = Z_4                    W1 = Z_4^2                  iso: False
+n=4   X-cube fracton (X)           C = Z_4^2                  W1 = Z_4                    iso: False
+n=4   X-cube                       C = Z_4^3                  W1 = Z_4^3                  iso: True
+n=4   checkerboard Z               C = Z_4^3                  W1 = Z_4^3                  iso: True
+n=4   checkerboard                 C = Z_4^6                  W1 = Z_4^6                  iso: True
+n=4   4-planar X-cube lineon       C = Z_4                    W1 = Z_4^3                  iso: False
+n=4   4-planar X-cube fracton      C = Z_4^3                  W1 = Z_4                    iso: False
+n=4   4-planar X-cube              C = Z_4^4                  W1 = Z_4^4                  iso: True
+n=6   anisotropic Z                C = Z_6                    W1 = Z_6                    iso: True
+n=6   anisotropic X                C = Z_6                    W1 = Z_6                    iso: True
+n=6   anisotropic                  C = Z_6^2                  W1 = Z_6^2                  iso: True
+n=6   X-cube lineon (Z)            C = Z_6                    W1 = Z_6^2                  iso: False
+n=6   X-cube fracton (X)           C = Z_6^2                  W1 = Z_6                    iso: False
+n=6   X-cube                       C = Z_6^3                  W1 = Z_6^3                  iso: True
+n=6   checkerboard Z               C = Z_6^3                  W1 = Z_6^3                  iso: True
+n=6   checkerboard                 C = Z_6^6                  W1 = Z_6^6                  iso: True
+n=6   4-planar X-cube lineon       C = Z_6                    W1 = Z_6^3                  iso: False
+n=6   4-planar X-cube fracton      C = Z_6^3                  W1 = Z_6                    iso: False
+n=6   4-planar X-cube              C = Z_6^4                  W1 = Z_6^4                  iso: True
+n=8   anisotropic Z                C = Z_8                    W1 = Z_8                    iso: True
+n=8   anisotropic X                C = Z_8                    W1 = Z_8                    iso: True
+n=8   anisotropic                  C = Z_8^2                  W1 = Z_8^2                  iso: True
+n=8   X-cube lineon (Z)            C = Z_8                    W1 = Z_8^2                  iso: False
+n=8   X-cube fracton (X)           C = Z_8^2                  W1 = Z_8                    iso: False
+n=8   X-cube                       C = Z_8^3                  W1 = Z_8^3                  iso: True
+n=8   checkerboard Z               C = Z_8^3                  W1 = Z_8^3                  iso: True
+n=8   checkerboard                 C = Z_8^6                  W1 = Z_8^6                  iso: True
+n=8   4-planar X-cube lineon       C = Z_8                    W1 = Z_8^3                  iso: False
+n=8   4-planar X-cube fracton      C = Z_8^3                  W1 = Z_8                    iso: False
+n=8   4-planar X-cube              C = Z_8^4                  W1 = Z_8^4                  iso: True
+n=9   anisotropic Z                C = Z_9                    W1 = Z_9                    iso: True
+n=9   anisotropic X                C = Z_9                    W1 = Z_9                    iso: True
+n=9   anisotropic                  C = Z_9^2                  W1 = Z_9^2                  iso: True
+n=9   X-cube lineon (Z)            C = Z_9                    W1 = Z_9^2                  iso: False
+n=9   X-cube fracton (X)           C = Z_9^2                  W1 = Z_9                    iso: False
+n=9   X-cube                       C = Z_9^3                  W1 = Z_9^3                  iso: True
+n=9   checkerboard Z               C = Z_9^3                  W1 = Z_9^3                  iso: True
+n=9   checkerboard                 C = Z_9^6                  W1 = Z_9^6                  iso: True
+n=9   4-planar X-cube lineon       C = Z_9                    W1 = Z_9^3                  iso: False
+n=9   4-planar X-cube fracton      C = Z_9^3                  W1 = Z_9                    iso: False
+n=9   4-planar X-cube              C = Z_9^4                  W1 = Z_9^4                  iso: True
+exit 0

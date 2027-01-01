@@ -1,0 +1,2 @@
+A n=8 seed=1 case=6 PMOD=true UNI=1 FIN=true C= Z_8^6 W1= Z_8^6 match=true
+exit 0

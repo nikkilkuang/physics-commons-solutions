@@ -1,0 +1,7 @@
+codes 60 with torsion in T/<g_i,h_j>: 52 time 59
+EXCEPTIONS 0 []
+28 ('planes=3', 'alt=True', 'inv=True', 'meet=True', 'iso=True', 'nondeg=True', 'eq=True', 'C=W1:True', 'flipped sign: iso=False (n=>2)')
+4 ('planes=3', 'alt=True', 'inv=True', 'meet=True', 'iso=True', 'nondeg=True', 'eq=True', 'C=W1:True', 'flipped sign: iso=True (n=2)')
+24 ('planes=4', 'alt=True', 'inv=True', 'meet=True', 'iso=True', 'nondeg=True', 'eq=True', 'C=W1:True', 'flipped sign: iso=False (n=>2)')
+4 ('planes=4', 'alt=True', 'inv=True', 'meet=True', 'iso=True', 'nondeg=True', 'eq=True', 'C=W1:True', 'flipped sign: iso=True (n=2)')
+exit 0

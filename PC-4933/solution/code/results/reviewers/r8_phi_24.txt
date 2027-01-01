@@ -1,0 +1,8 @@
+cases 250 time 29.4
+32 ('iso=False', 'nondeg=False', 'W1=perp:False')
+1 ('iso=False', 'nondeg=True', 'W1=perp:False')
+183 ('iso=True', 'nondeg=False', 'W1=perp:False', 'compactified form on S/(w-1)S nondegenerate=False')
+3 ('iso=True', 'nondeg=True', 'W1=perp:False', 'compactified form on S/(w-1)S nondegenerate=False')
+13 ('iso=True', 'nondeg=True', 'W1=perp:True', 'compactified form on S/(w-1)S nondegenerate=False')
+18 ('iso=True', 'nondeg=True', 'W1=perp:True', 'compactified form on S/(w-1)S nondegenerate=True')
+exit 0
