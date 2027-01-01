@@ -1,0 +1,22 @@
+$ python3 code/check_solution_identities.py
+ok   r const along dt
+ok   E3 gamma
+ok   E3 kappa
+ok   E4 beta
+ok   E4 alpha
+ok   E4 r theta
+ok   E5
+ok   E6a
+ok   E6b
+ok   E7
+ok   E8
+ok   ledger G
+ok   ledger N
+ok   gap (a) d_r(r(-nu))=gamma
+ok   gap (b) d_r W
+ok   gap (c) P=W^2/(2 gamma)
+ok   gap (d)
+ok   affine: d_u r/Omega^2=-1/(4 kappa)
+ok   flux form on r=const
+ok   second proof of Lemma 3, (3.1)
+ALL OK

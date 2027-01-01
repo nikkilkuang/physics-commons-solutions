@@ -1,0 +1,21 @@
+Re-run of the nine sympy scripts of solution/code/ by the submitter (2027-01-01), from an empty copy of the shipped
+solution/code/ without its saved outputs, in a new virtual environment made from solution/code/requirements.txt
+(Python 3.12.12; mpmath==1.3.0, numpy==2.2.6, sympy==1.14.0), with HOME set to an empty folder, 8 threads, each run as
+`venv/bin/python -I code/<name>.py` in solution/. Each output is compared with the saved output of the run in
+solution/code/output/<name>.txt without its first line (the command header "$ python3 code/<name>.py").
+
+venv and pip install: rc=0
+
+| script | exit code | seconds | last line | equal to the saved output (without the header line) |
+|---|---|---|---|---|
+| check_solution_identities.py | 0 | 2.2 | ALL OK | yes |
+| check_constants.py | 0 | 4.3 | ALL OK | yes |
+| check_section6.py | 0 | 1.6 | ALL OK | yes |
+| check_direct_decay.py | 0 | 2.7 | ALL OK | yes |
+| check_persistence.py | 0 | 3.8 | ALL OK | yes |
+| check_curvature.py | 0 | 5.4 | ALL OK | yes |
+| check_centre_identities.py | 0 | 15.0 | ALL OK | yes |
+| check_cauchy_family.py | 0 | 4.7 | ALL OK | yes |
+| check_cauchy_local.py | 0 | 1.1 | ALL OK | yes |
+
+Result: all nine end with ALL OK (exit code 0), and every output equals the saved one apart from its header line.

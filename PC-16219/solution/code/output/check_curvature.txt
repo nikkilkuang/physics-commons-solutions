@@ -1,0 +1,6 @@
+$ python3 code/check_curvature.py
+(K1) sphere sectional curvature = 2m/r^3 OK
+(K2) Kretschmann decomposition OK
+(K3) Schwarzschild 48 M^2/r^6 OK
+(K4) max of |w|^3/(8 C X) over 3000 random profiles = 0.359 <= 1 OK
+ALL OK

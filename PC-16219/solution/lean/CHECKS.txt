@@ -1,0 +1,86 @@
+Independent rebuild of solution/lean (reviewer, 2027-01-01), official Lean 4.37.1 release tarball (sha256 dd354d8f12414de3ca9c53290c70c38f4272bd6d6c9b659da24fd3438873bea1, equal to the GitHub release digest), Mathlib v4.37.1 (git clone --depth 1 --branch v4.37.1; HEAD 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf), `lake exe cache get` from cache.mathlib.org, folder copied unchanged (lakefile path ../mathlib4), LEAN_NUM_THREADS=8, 8 cores of a shared node.
+
+== 2027-01-01T07:45:42Z start (8 cores)
+== 2027-01-01T07:45:42Z download lean-4.37.1-linux.tar.zst
+dl/lean-4.37.1-linux.tar.zst: OK
+== 2027-01-01T07:48:28Z toolchain
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+== 2027-01-01T07:48:31Z clone mathlib v4.37.1
+mathlib HEAD 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+== 2027-01-01T07:49:28Z lake exe cache get
+Attempting to download 9211 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Decompressed 9211 file(s)
+== 2027-01-01T07:56:19Z cache done
+== 2027-01-01T07:57:40Z lake build
+build rc=0
+build seconds 1590
+== 2027-01-01T08:24:10Z check_kernels.sh
+kernels rc=0
+kernels seconds 272
+Checked 50467 declarations with no errors
+Lean default kernel accepts the solution
+== 2027-01-01T08:28:42Z done
+
+== lake build: #print axioms lines
+'ScalarCollapse.no_blow_up_at_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.complete_development_scatters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.DevOm.complete_scatters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.exists_maximal_development' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.unique_development' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.critical_naked_singularity_of_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.critical_data_naked_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.exists_naked_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.smooth_profile_naked_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.naked_singularity_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.complete_scatters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyCheck.plain_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.critical_naked_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.critical_naked_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.Development.NakedSingularity.not_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.Development.NakedSingularity.inextendible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.Development.NakedSingularity.centre_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.Development.NakedSingularity.last_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.Development.NakedSingularity.cones_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.NakedSingularity.not_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.NakedSingularity.inextendible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.NakedSingularity.centre_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.NakedSingularity.centre_time_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.NakedSingularity.last_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.NakedSingularity.outgoing_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.DevOm.NakedSingularity.critical_data_consequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.Development.NakedSingularity.centre_time_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.interpolating_family_naked_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.interpolating_family_naked_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.DevOm.complete_null_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.DevOm.black_hole_not_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.DevOm.hasBlackHole_of_trapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.DevOm.NakedSingularity.no_black_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.DevOm.NakedSingularity.null_infinity_incomplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.DevOm.christodoulou_of_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.DevOm.NakedSingularity.not_christodoulou' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.complete_null_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.black_hole_not_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.hasBlackHole_of_trapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.NakedSingularity.no_black_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.NakedSingularity.null_infinity_incomplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.no_blow_up_at_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.critical_solution_naked_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.causallyComplete_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.alternative_b_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.critical_solution_alternative_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.Einstein.einsteinScalar_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.of_einstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.einsteinScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.causalGeodesic_of_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.geodesic_of_causalGeodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.alternative_b_excluded_of_einstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyCheck.plain_statement_einstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.Einstein.kretschmann_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.kretschmann_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCollapse.CauchyDev.NakedSingularity.kretschmann_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6191 jobs).
+
+== check_kernels.sh
+Checked 50467 declarations with no errors
+Lean default kernel accepts the solution

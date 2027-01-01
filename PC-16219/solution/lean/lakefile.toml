@@ -1,0 +1,11 @@
+name = "ScalarCollapse"
+defaultTargets = ["ScalarCollapse"]
+
+[[require]]
+name = "mathlib"
+path = "../mathlib4"
+
+[[lean_lib]]
+name = "ScalarCollapse"
+leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3, pp.unicode.fun = true }
+allowNonModules = true

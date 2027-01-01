@@ -1,0 +1,31 @@
+$ python3 code/check_cauchy_local.py
+--- system (B.1)
+ok   d_u(r lambda) = -Omega^2/4
+ok   d_v(r nu) = -Omega^2/4
+ok   (E7) d_u(r^2 phi_v)+d_v(r^2 phi_u) = 0
+ok   d_u d_v(r phi) = phi d_u d_v r
+ok   d_v(r phi_u) = -nu phi_v
+ok   d_u(r phi_v) = -lambda phi_u
+ok   constraint 1: d_v C1 = -(lambda/r) C1
+ok   constraint 2: d_u C2 = -(nu/r) C2
+ok   third equation of (B.1) from the constraint 1 and (E7), nu != 0
+--- (B.1) and the two constraints are the equations Ric = 2 dphi x dphi, box phi = 0 (Ricci tensor computed from the metric)
+ok   R_uu-2 phi_u^2 = -(2/r) C1
+ok   R_vv-2 phi_v^2 = -(2/r) C2
+ok   R_theta theta = (4/Omega^2)(r r_uv+H)
+ok   R_uv-2 phi_u phi_v = -2(w_uv-H/r^2+phi_u phi_v) - (2/r)(r_uv+H/r)
+ok   the other components vanish
+ok   box phi = -(4/(r Omega^2)) (r phi_uv + r_v phi_u + r_u phi_v)
+--- mass
+ok   d_u m = -2 r^2 lambda phi_u^2/Omega^2
+ok   d_v m = -2 r^2 nu phi_v^2/Omega^2
+ok   d_u m = r^2 phi_u^2 f/(2 nu)
+ok   dm/ds on Sigma (Omega=1): 2 r^2 (lambda phi_u^2 - nu phi_v^2)
+ok   d_u lambda = 2 m lambda nu/(r^2 f)
+ok   H/r^2 = -2 m lambda nu/(r^3 f)
+--- alpha (lambda > 0, any sign of nu), gamma = Omega^2/(4 lambda)
+ok   d_u alpha = mu gamma theta/r
+ok   d_u(lambda^2 alpha') = lambda^2 gamma theta (theta^2 - 3 mu)/r^2
+--- numbers in B.3: r >= v/8, r <= 2v, |data| <= Y
+ok   16+8*16 = 144, 8*8 = 64
+ALL OK

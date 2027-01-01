@@ -1,0 +1,21 @@
+$ python3 code/check_section6.py
+(A) d_u lam at lam=1/2, nu=-1/2: -m*x**2/2 - m**2*x**3 + O(x**4)  (x=1/r)
+ok    (C) d_u(r r_v) = -W/4 
+ok    (C) d_v(r r_u) = -W/4 
+ok    (C) d_u(r_u/W) = -r phi_u^2/W 
+ok    (C) d_v(r_v/W) = -r phi_v^2/W 
+ok    (D) d_u m = -2 r^2 r_v phi_u^2/W 
+ok    (D) d_v m = -2 r^2 r_u phi_v^2/W 
+ok    (E1) d_u lam = (mu/(f r)) lam nu 
+ok    (E2) d_v m = f lam theta^2/2 
+ok    (E2) d_u m = f nu zeta^2/2 
+ok    (F) Gamma^u_uv 
+ok    (F) Gamma^v_uv 
+ok    (F) Gamma^u_uu = d_u log W 
+ok    (F) Gamma^v_uu 
+ok    (B) dE/ds 
+ok    (B) norm conserved 
+ok    (G) equation for u 
+ok    (G) equation for v 
+ok    (G) angular momentum conserved 
+ALL OK

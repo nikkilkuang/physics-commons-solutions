@@ -1,0 +1,37 @@
+$ python3 code/check_persistence.py
+ok   phi = A_0 alpha
+ok   w = A_1(alpha')
+ok   q = A_2(g w^2)
+ok   gbar = A_0 g
+ok   log g = r^2 A_1(w^2)
+ok   g' = r g w^2
+ok   gbar' = r q
+ok   D(r phi) = -(1/2)[alpha(t,0) + int_0^r gbar' phi]
+ok   gbar' = r^-2 int_0^r g theta^2
+ok   (A.4)
+ok   (A.5) j=1
+ok   (A.5) j=2
+ok   (A.5) j=3
+ok   (A.5) j=4
+ok   (A.5) j=5
+ok   (A.5) j=6
+ok   d_r(r q) = g*w**2 - 2*q is a polynomial in r, g, w, q, d_r alpha
+ok   d_r(r g w^3 - 3 r q w) = 3*al1*g*w**2 - 3*al1*q + g*r**2*w**5 - 8*g*w**3 + 12*q*w is a polynomial in r, g, w, q, d_r alpha
+ok   (A.6) first
+ok   (A.6) second
+ok   (A.6) third
+ok   n=1: first
+ok   n=1: second
+ok   n=1: third
+ok   n=3: first
+ok   n=3: second
+ok   n=3: third
+ok   n=5: first
+ok   n=5: second
+ok   n=5: third
+ok   spatial metric
+ok   d_u lambda = -R2/2 on the centre
+ok   R2=0: d_y Omega^2 = 0
+ok   R2=0: d_y(r/y) = 0
+ok   R2=0: Omega^2-(r/y)^2 = o(y)
+ALL OK

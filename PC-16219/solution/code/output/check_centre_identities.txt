@@ -1,0 +1,12 @@
+$ python3 code/check_centre_identities.py
+a1 = Derivative(a0(u), u)/2
+p1 = Derivative(p0(u), u)/2  (= psi'/2 expected)
+phi_v - psi'/2         -> 0
+phi_u - psi'/2         -> 0
+d_v beta               -> 0
+d_u alpha              -> 0
+d_u beta - psi'        -> 0
+d_v alpha - psi'       -> 0
+F3 + psi'^2/2          -> 0
+F1 - lambda psi'       -> 0
+ALL OK

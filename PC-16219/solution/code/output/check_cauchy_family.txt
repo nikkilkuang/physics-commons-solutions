@@ -1,0 +1,29 @@
+$ python3 code/check_cauchy_family.py
+lambda' - RHS of (8.1)                                         -> 0
+nu' - RHS of (8.1)                                             -> 0
+lambda' - [k lambda - r phi_v^2 + (1+4 lambda nu)/(4r)]        -> 0
+nu' - [-k nu + r phi_u^2 - (1+4 lambda nu)/(4r)]               -> 0
+K_ss - k at Omega=1                                            -> 0
+m' + 2 nu r^2 a^2 psi^2 (ingoing pulse)                        -> 0
+m' - f(lambda theta^2 - nu zeta^2)/2 (general data)            -> 0
+lambda_u - mu lambda nu/(f r)                                  -> 0
+-F t'^2 + r'^2/F - 1 with t'=p/F, r'^2=F+p^2                   -> 0
+(r'^2 - p^2) - F  (f = r'^2 - p^2 = -4 lambda nu)              -> 0
+first amplitude with a zero of lambda: a_1 = 0.8862076436763663  (N=8000: 0.8862076436758988 )
+amp=0.2216: f in [0-,1], -nu>=1/2, m nondecreasing, lambda(s2)>0 -> True
+      lambda(s2)=0.468247  m=0.054894  2m/r(s2)=0.055302  min lambda=4.67e-01
+      continuation: f>0, lambda>0, nu<0 up to s3               -> True
+      at s3: p=0, lambda=-nu=sqrt(f)/2                         -> True
+amp=0.4431: f in [0-,1], -nu>=1/2, m nondecreasing, lambda(s2)>0 -> True
+      lambda(s2)=0.374163  m=0.218349  2m/r(s2)=0.224936  min lambda=3.71e-01
+      continuation: f>0, lambda>0, nu<0 up to s3               -> True
+      at s3: p=0, lambda=-nu=sqrt(f)/2                         -> True
+amp=0.7976: f in [0-,1], -nu>=1/2, m nondecreasing, lambda(s2)>0 -> True
+      lambda(s2)=0.103794  m=0.695727  2m/r(s2)=0.766903  min lambda=9.17e-02
+      continuation: f>0, lambda>0, nu<0 up to s3               -> True
+      at s3: p=0, lambda=-nu=sqrt(f)/2                         -> True
+amp=0.8862: f in [0-,1], -nu>=1/2, m nondecreasing, lambda(s2)>0 -> True
+      lambda(s2)=0.015741  m=0.854072  2m/r(s2)=0.963641  min lambda=-1.00e-16
+      continuation: f>0, lambda>0, nu<0 up to s3               -> True
+      at s3: p=0, lambda=-nu=sqrt(f)/2                         -> True
+ALL OK

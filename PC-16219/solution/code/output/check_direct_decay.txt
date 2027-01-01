@@ -1,0 +1,37 @@
+$ python3 code/check_direct_decay.py
+OK   (I1) d_r zeta = -(mu/(f r)) zeta - theta/r
+OK   (I2) mirror of (E5)
+OK   (I3) d_v X = -(lambda theta^2/r) X
+OK   (I4a) P = r^2 q w/2
+OK   (I4b) d_r gbar = r q
+OK   (I4c) d_r^2 gbar = g w^2 - 2q
+OK   (I4d) d_r P = r(q ap + g w^3 - 3 q w)/2
+OK   (I4f) r d_r w = alpha' - 2w, d_r(r^2 w) = r alpha'
+OK   (I4g) r d_r q = g w^2 - 3q, d_r(r^3 q) = g theta^2
+OK   (I4e) alpha' equation agrees with (E5)
+OK   mu: r^(3/2) L^(-3/2-2p) for r<L
+OK   mu: L^(1-2p)/r for r>L
+OK   zeta: r^a L^(-a-p) for r<L, L^(-p) for r>L
+OK   mass  int theta^2 dr: L^(1 - 2*p)
+OK   int theta^2 dr/r: L^(-2*p)
+OK   int |alpha'| dr (via h/r): L^(-p)
+OK   int |d_v log lambda| dr: L^(-2*p)
+OK   Def 3.12(2) |d_v lambda d_u phi|: L^(-3*p - 1)
+OK   Def 3.12(2) |d_u lambda d_v phi|: L^(-3*p - 1)
+OK   Def 3.12(3) |d_u phi d_v beta|: L^(-4*p - 1)
+OK   Def 3.12(3) |d_v phi d_u beta|: L^(-2*p - 1)
+OK   mu/r sup: L^(-2*p - 1)
+OK   zeta^2/r sup: L^(-2*p - 1)
+OK   (h) theta^2/r^2: factor (r+L)^(1-2p) <= L^(1-2p)
+OK   (h) mu/r^2
+OK   (h) (r+L)^(-3) <= (r+L)^(-5/2) L^(3/2-2p): needs -1/2 <= 3/2-2p
+OK   (i) coefficient mu/r for r<L integrates to L^(-2p)
+OK   (i) |S|/r^2 <= C r^(1/4) L^(-9/4-3p), integral L^(-1-3p)
+OK   (i) theta mu/r^2 has the same power
+OK   (j) r>L: |zeta|^3/r^2 -> L^(-1-3p), mu|zeta|/r^2 -> L^(-1-3p)
+OK   Lemma 7: max C_q = 24.675 < 25; 1.01*2*C_q*3*delta_1^2 = 0.0598 <= 0.07
+OK   convolution, p=0.51: max = 2.02499, limit B(1/2,2-2p) = 2.02499
+OK   convolution, p=0.6: max = 2.29929, limit B(1/2,2-2p) = 2.29929
+OK   convolution, p=0.75: max = 3.14139, limit B(1/2,2-2p) = 3.14159
+OK   convolution, p=0.875: max = 5.20412, limit B(1/2,2-2p) = 5.24412
+ALL OK
