@@ -1,0 +1,82 @@
+# Our re-run of all checks (PC-6437 package)
+
+Commands, as in README.md ("How to reproduce"), in an empty copy of this folder (without this file), in a new venv:
+    python3 -m venv venv && . venv/bin/activate
+    pip install -r code/requirements.txt
+    bash code/run_all_checks.sh
+    python3 code/check_hook_example.py
+Python and packages: Python 3.12.16 llvmlite==0.44.0 mpmath==1.3.0 numba==0.61.2 numpy==2.2.6 scipy==1.15.3 sympy==1.14.0.
+Machine: 8 CPUs of a shared Linux x86-64 node (the script runs 12 jobs with one thread each).
+UTC: start 2027-01-01T10:58:04Z, end 2027-01-01T10:59:53Z; exit status 0; nothing on stderr. Output of run_all_checks.sh, unchanged (the last line
+names the temporary folder of the outputs of the single parts):
+
+    bar_pocket             exit 0  PASS lines 10  FAIL lines 0   6 s
+    capillary              exit 0  PASS lines 0   FAIL lines 0   7 s
+    closing_curve          exit 0  PASS lines 8   FAIL lines 0   6 s
+    collar_formula_0       exit 0  PASS lines 0   FAIL lines 0   24 s
+    collar_formula_1       exit 0  PASS lines 0   FAIL lines 0   24 s
+    collar_formula_2       exit 0  PASS lines 0   FAIL lines 0   26 s
+    collar_global_1e-2     exit 0  PASS lines 0   FAIL lines 0   18 s
+    collar_global_2.5e-3   exit 0  PASS lines 0   FAIL lines 0   18 s
+    collar_global_4e-2     exit 0  PASS lines 0   FAIL lines 0   18 s
+    collar_global_6e-4     exit 0  PASS lines 0   FAIL lines 0   18 s
+    collar_kappa           exit 0  PASS lines 0   FAIL lines 0   1 s
+    collar_local           exit 0  PASS lines 0   FAIL lines 0   2 s
+    collar_rigid           exit 0  PASS lines 0   FAIL lines 0   2 s
+    collar_rigid_1e-2      exit 0  PASS lines 0   FAIL lines 0   21 s
+    collar_rigid_2.5e-3    exit 0  PASS lines 0   FAIL lines 0   20 s
+    collar_rigid_6e-4      exit 0  PASS lines 0   FAIL lines 0   19 s
+    curved_handle          exit 0  PASS lines 12  FAIL lines 0   23 s
+    handle                 exit 0  PASS lines 12  FAIL lines 0   14 s
+    neck_A                 exit 0  PASS lines 7   FAIL lines 0   3 s
+    neck_B1                exit 0  PASS lines 5   FAIL lines 0   16 s
+    neck_B2                exit 0  PASS lines 5   FAIL lines 0   16 s
+    neck_B3                exit 0  PASS lines 5   FAIL lines 0   14 s
+    neck_B4                exit 0  PASS lines 5   FAIL lines 0   14 s
+    neck_C                 exit 0  PASS lines 3   FAIL lines 0   20 s
+    neck_D                 exit 0  PASS lines 12  FAIL lines 0   6 s
+    neck_D4                exit 0  PASS lines 12  FAIL lines 0   6 s
+    neck_D5                exit 0  PASS lines 12  FAIL lines 0   5 s
+    neck_D6                exit 0  PASS lines 12  FAIL lines 0   7 s
+    neck_L                 exit 0  PASS lines 8   FAIL lines 0   5 s
+    neck_geometry          exit 0  PASS lines 0   FAIL lines 0   2 s
+    neck_profile           exit 0  PASS lines 0   FAIL lines 0   1 s
+    negative_H             exit 0  PASS lines 22  FAIL lines 0   6 s
+    references             exit 0  PASS lines 5   FAIL lines 0   1 s
+    references_suppl       exit 0  PASS lines 5   FAIL lines 0   0 s
+    sealed_cavity          exit 0  PASS lines 1   FAIL lines 0   14 s
+    small_overlap          exit 0  PASS lines 12  FAIL lines 0   5 s
+    small_overlap_mu       exit 0  PASS lines 5   FAIL lines 0   2 s
+    t10_axisym             exit 0  PASS lines 1   FAIL lines 0   34 s
+    t10_bump               exit 0  PASS lines 1   FAIL lines 0   1 s
+    t10_formulas           exit 0  PASS lines 1   FAIL lines 0   3 s
+    t10_necks              exit 0  PASS lines 8   FAIL lines 0   13 s
+    t10_tube               exit 0  PASS lines 1   FAIL lines 0   22 s
+    theorem9               exit 0  PASS lines 36  FAIL lines 0   5 s
+    tube_pocket_1b         exit 0  PASS lines 2   FAIL lines 0   34 s
+    tube_pocket_rest       exit 0  PASS lines 11  FAIL lines 0   8 s
+    two_ends_A             exit 0  PASS lines 5   FAIL lines 0   2 s
+    two_ends_B             exit 0  PASS lines 5   FAIL lines 0   7 s
+    two_ends_C             exit 0  PASS lines 2   FAIL lines 0   2 s
+    two_ends_D             exit 0  PASS lines 4   FAIL lines 0   23 s
+    two_ends_E             exit 0  PASS lines 5   FAIL lines 0   1 s
+    50 parts, 0 with a failure, 109 s, output in /tmp/tmp.qmiPPrlhi8
+
+Then `python3 code/check_hook_example.py` (the formulas of the hook example after Theorem 2 of
+`solution/strict_v2.md`), UTC 2027-01-01T10:59:53Z to 2027-01-01T10:59:55Z; exit status 0; nothing on stderr. Its output, unchanged:
+
+    radial component: (-a1*h*t + b2)*sin(t) + (a2*h*t + b1)*cos(t)
+    f(t)+f(t+pi) = pi*h*(a1*sin(t) - a2*cos(t))
+    H at the inner side of the hook: (R_ - r)/(R_*r)
+    ok
+
+Comparison with the earlier re-run of our deep review (the run's frozen files, another venv with the same versions,
+2027-01-01T05:13:36Z to 05:15:42Z, 124 s): the same exit status and the same numbers of PASS and FAIL lines in all 50
+parts. The outputs of 46 parts are identical byte for byte; those of closing_curve, curved_handle, negative_H, small_overlap_mu differ only in the
+printed running times, in the order of lines that parallel workers print, and in the absolute path of the script in a
+numpy warning (both runs print it: "overflow encountered in exp" in the smooth step function of negative_H_check.py,
+line 68, where the overflow gives the correct limit value 0).
+After the run the copy differed from this folder only by `code/__pycache__/` (Python and numba caches written by the
+scripts).
+The output of `code/check_hook_example.py` is identical byte for byte to that of the re-run of our review of the
+follow-up run (the same script, 2027-01-01, in the same venv as the deep review of the first run).

@@ -1,0 +1,39 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-6437",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2027-01-01T05:32:11Z",
+  "ended": "2027-01-01T09:32:05Z",
+  "events": 154,
+  "events_with_time": 154,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of the main agent of the follow-up run, from its first record (2027-01-01T05:32:09Z) to its last record before the cut made by us at 2027-01-01T09:33:11Z: the follow-up run was still going when this record was cut (09:33 UTC); it covers the review of Theorems 2 and 3, the minor fixes and the comparison with #16152. The run was given the first run's folder (as `prior/`). The runner prompt (the first user message of the session file, 9,572 characters) is not included as a record. The output of the command with which the agent read the note that came with its runner prompt (part of the runner instructions) is replaced by a marker (4,909 characters in the message and its echo). In the compaction summary the bodies of section 1 (which restates the runner prompt), section 6 (which quotes it) and section 7 (pending tasks, which restate it) are replaced by markers (13,210 characters).",
+    "Sentences of the referee briefs (and of their copies) that restate the runner's rules on publication and network use were replaced by \"[rules of the run on publication and network use removed]\" (4 place(s)).",
+    "Quotations of the runner instructions, and runs of nine or more words that copy them, were replaced by \"[words of the runner instructions removed]\" (3 place(s): 2 quotations, 1 run(s) of words).",
+    "Lines of the run's plan.md and of its compaction summary that restate the runner instructions were replaced by \"[words of the runner instructions removed]\" (5 line(s)).",
+    "Due times, deadlines and other timing rules of the runner instructions were replaced by short markers (due times: 1, \"due\" fields of status.json: 2, other timing rules: 2).",
+    "Passages that restate what a milestone of the runner instructions consists of were replaced by \"[milestone description removed]\" (1 place(s)).",
+    "In the copies of two lines of the first run's log.md, the passages that restate what a milestone of the runner instructions consists of were deleted, as in the log.md of the submission (2 place(s)).",
+    "The 2 subagents that the main agent launched (its referees, same model, each with a fresh context) are converted separately, in subagents/ of this folder.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (58 outputs, 650,428 characters), outputs that are mostly numbers (tables) to 400 characters (0 outputs, 0 characters), and string fields of tool inputs (commands, code) to 2000 characters (7 inputs, 17,908 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (642 replacements in 295 records of the session file), before the other steps.",
+    "Dropped before conversion: 319 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 0 status records of type system (stop-hook summaries and similar) are not converted by pc_trace.py; the stop-hook messages themselves are kept as user messages.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 41 reasoning blocks of the session file, 39 are stored without text and do not appear; the other 2 are included."
+  ],
+  "removed": {
+    "home directory": 9
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "4fab6197aedfe2fbcc4f2b8129b8a6075a89b4ebe4d64069951517005a87d4a4",
+      "records": 193
+    }
+  ]
+}
