@@ -1,0 +1,59 @@
+step 26 ineq 26 pos 2 neg 1 new 2 total 27 cand 2
+step 27 ineq 27 pos 2 neg 1 new 2 total 28 cand 2
+step 28 ineq 28 pos 2 neg 1 new 2 total 29 cand 2
+step 29 ineq 29 pos 2 neg 1 new 2 total 30 cand 2
+step 30 ineq 39 pos 2 neg 1 new 2 total 31 cand 2
+step 31 ineq 43 pos 2 neg 1 new 1 total 31 cand 2
+step 32 ineq 44 pos 2 neg 1 new 1 total 31 cand 2
+step 33 ineq 45 pos 2 neg 1 new 1 total 31 cand 2
+step 34 ineq 46 pos 2 neg 1 new 1 total 31 cand 2
+step 35 ineq 56 pos 2 neg 1 new 2 total 32 cand 2
+step 36 ineq 69 pos 2 neg 1 new 2 total 33 cand 2
+step 37 ineq 73 pos 2 neg 1 new 1 total 33 cand 2
+step 38 ineq 74 pos 3 neg 1 new 2 total 34 cand 3
+step 39 ineq 76 pos 5 neg 1 new 4 total 37 cand 5
+step 40 ineq 33 pos 4 neg 2 new 8 total 43 cand 8
+step 41 ineq 35 pos 6 neg 2 new 12 total 53 cand 12
+step 42 ineq 47 pos 7 neg 2 new 14 total 65 cand 14
+step 43 ineq 49 pos 9 neg 2 new 18 total 81 cand 18
+step 44 ineq 64 pos 7 neg 4 new 16 total 93 cand 28
+step 45 ineq 65 pos 7 neg 8 new 18 total 103 cand 56
+step 46 ineq 48 pos 20 neg 3 new 6 total 106 cand 60
+step 47 ineq 34 pos 17 neg 7 new 6 total 105 cand 119
+step 48 ineq 70 pos 22 neg 6 new 132 total 231 cand 132
+step 49 ineq 72 pos 37 neg 11 new 374 total 594 cand 404
+step 50 ineq 62 pos 215 neg 11 new 820 total 1403 cand 2264
+step 51 ineq 68 pos 200 neg 286 new 553 total 1670 cand 28846
+step 52 ineq 57 pos 447 neg 220 new 1678 total 3128 cand 30082
+step 53 ineq 40 pos 740 neg 326 new 2162 total 4964 cand 56385
+step 54 ineq 59 pos 766 neg 964 new 2669 total 6669 cand 78567
+step 55 ineq 41 pos 3769 neg 358 new 3855 total 10166 cand 247860
+step 56 ineq 30 pos 3515 neg 1686 new 4659 total 13139 cand 477161
+step 57 ineq 75 pos 6807 neg 1335 new 7064 total 18868 cand 828858
+step 58 ineq 79 pos 8339 neg 1768 new 8884 total 25984 cand 985200
+step 59 ineq 32 pos 16061 neg 2791 new 9911 total 33104 cand 2446756
+step 60 ineq 66 pos 18726 neg 4262 new 10055 total 38897 cand 2879036
+step 61 ineq 50 pos 23673 neg 4528 new 13664 total 48033 cand 2755430
+step 62 ineq 63 pos 25195 neg 7060 new 14295 total 55268 cand 2762349
+step 63 ineq 53 pos 29826 neg 8980 new 18883 total 65171 cand 3476149
+step 64 ineq 58 pos 32883 neg 11755 new 24875 total 78291 cand 4110628
+step 65 ineq 52 pos 45627 neg 11351 new 26621 total 93561 cand 4629105
+step 66 ineq 42 pos 45221 neg 18472 new 32023 total 107112 cand 4595843
+step 67 ineq 37 pos 56816 neg 19328 new 21699 total 109483 cand 5211519
+step 68 ineq 77 pos 69350 neg 17862 new 18523 total 110144 cand 5255579
+step 69 ineq 55 pos 64535 neg 19543 new 21443 total 112044 cand 3655749
+step 70 ineq 38 pos 64276 neg 20510 new 29437 total 120971 cand 5898482
+step 71 ineq 54 pos 76199 neg 19789 new 25504 total 126686 cand 5630615
+step 72 ineq 71 pos 73185 neg 23461 new 29619 total 132844 cand 4386559
+step 73 ineq 51 pos 80350 neg 23898 new 25098 total 134044 cand 3695168
+step 74 ineq 31 pos 80155 neg 25391 new 28546 total 137199 cand 4648760
+step 75 ineq 60 pos 79980 neg 28254 new 20825 total 129770 cand 3167958
+step 76 ineq 67 pos 76232 neg 26751 new 34301 total 137320 cand 4535777
+step 77 ineq 78 pos 87928 neg 25865 new 18824 total 130279 cand 3192049
+step 78 ineq 36 pos 75083 neg 30022 new 22385 total 122642 cand 2991443
+step 79 ineq 61 pos 75718 neg 24358 new 19694 total 117978 cand 2630504
+DONE rays 117978
+
+real	0m33.731s
+user	4m22.645s
+sys	0m0.130s

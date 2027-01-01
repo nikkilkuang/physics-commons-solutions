@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-5396",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-31T06:39:50Z",
+  "ended": "2026-12-31T13:24:34Z",
+  "events": 1263,
+  "events_with_time": 1263,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The session of the main agent of the run is included, from the session start (2026-12-31T06:39Z) to its last event (its final message, 2026-12-31T13:24Z); the run ended by itself at 13:24:35Z. There was no resume. The runner prompt (the first user message of the session file, 9,901 characters) is not included as a record, and the 5 compaction summaries each had a section (section 1, \"Primary Request and Intent\") that copies it; the body of that section was replaced by a marker (47,005 characters in all). The rest of the summaries, which paraphrase parts of the prompt, is kept. The agent reads the public task.md in its first tool calls. In 2 tool outputs (process listings at 07:41Z and 10:38Z) the command line of the runner process, which holds the runner prompt, was replaced by a marker (20,824 characters removed). The 7 subagents that the main agent launched (its referees, reports in reviews/) are converted separately, in subagents/ of this folder; their prompts and final reports are also part of this session as tool calls and results.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (324 outputs, 1,830,396 characters), outputs that are mostly numbers (tables) to 400 characters (47 outputs, 71,026 characters), and string fields of tool inputs (commands, code) to 2000 characters (102 inputs, 307,277 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (6,068 replacements in 2,571 records of the session file), before the other steps.",
+    "Dropped before conversion: 2,280 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 5 status records of type system (stop-hook summaries and similar) are not converted by pc_trace.py; the stop-hook messages themselves are kept as user messages.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 455 reasoning blocks of the session file, 346 are stored without text and do not appear; the other 109 are included."
+  ],
+  "removed": {
+    "home directory": 19
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "e21eb084f01bcba5ff3ace513edb57c576cd76f14253c01f3819751eba76eb47",
+      "records": 1614
+    }
+  ]
+}

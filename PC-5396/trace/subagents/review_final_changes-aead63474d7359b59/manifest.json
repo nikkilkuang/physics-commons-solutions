@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-5396",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-31T09:37:49Z",
+  "ended": "2026-12-31T10:16:01Z",
+  "events": 304,
+  "events_with_time": 304,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of one subagent of the run, the referee that wrote reviews/review_final_changes.md (agent id aead63474d7359b59), from its brief (written by the main agent) to its last event; the main session is ../../session.jsonl.gz.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (105 outputs, 713,687 characters), outputs that are mostly numbers (tables) to 400 characters (7 outputs, 15,992 characters), and string fields of tool inputs (commands, code) to 2000 characters (8 inputs, 13,558 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (799 replacements in 459 records of the session file), before the other steps.",
+    "Dropped before conversion: 217 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 0 status records of type system (stop-hook summaries and similar) are not converted by pc_trace.py; the stop-hook messages themselves are kept as user messages.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 82 reasoning blocks of the session file, 65 are stored without text and do not appear; the other 17 are included."
+  ],
+  "removed": {
+    "home directory": 2
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "b6f37545151130f97327403d47f2903ec16f6a34c4297d5d92120812e31a3ea8",
+      "records": 369
+    }
+  ]
+}

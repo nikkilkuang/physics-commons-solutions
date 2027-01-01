@@ -1,0 +1,22 @@
+{
+ "updated": "2026-12-31T13:24:13Z",
+ "claim": "full solution",
+ "headline": "All 1,320 orbits (117,983 extreme rays) are decided with exact certificates: 139 orbits (6,383 rays) are entropic (linear over GF(2), GF(3) or GF(5)), 1,181 orbits (111,600 rays) are not almost entropic, no orbit lies in between, none is undecided.",
+ "verified": "verify.py (standard library, exact integers) checks every certificate, every relation displayed in the proofs of J, F and C, the ray lists, the counts and the printed tables; its self test rejects tampered inputs. The list of rays is complete by closure under adjacency (383,289 neighbours, local cones computed by two programs). A full rebuild from scratch gives byte-identical data files. Seven fresh-context reviews by AI agents (subagents of the run, of the same model, so not independent): three of the first version, two of the corrected version, two of the later changes. None found an error in theorem, proofs or data. The first literature review did find a false statement about the literature and a too strong novelty claim; both were corrected before the claim was made. The two follow-up reviews say that the claim 'full solution' is justified (reviews/review_followup_text.md, reviews/review_followup_code.md), and the two checks of the later changes confirm it (reviews/review_final_changes.md, reviews/review_last_corrections.md). The five small points of the last report (layout check of the printed tables, one control of a comparison program, description of the reviews) were corrected afterwards (reviews/response_to_followup.md) and not reviewed again; no inequality, certificate, vector or status changed after the two follow-up reviews.",
+ "novelty": "New, as far as I found: types 333, 419, 612 and 1313 are not almost entropic (the PC-5395 repository calls this open), the inequalities F and C that prove it with finite certificates (not implied by the published inequalities compared, solution.md section 7), and the complete certified table. The step is short: it also follows in a few lines from Corollary G of arXiv:2512.02767 and the known arguments for entropy vectors (issue #504, PC-5395 repository). Known before: the entropic half, 1,165 exclusions and type 874 (with five more types from arXiv:2402.14053); six further types follow from the published Mat\u00fa\u0161 inequality E1 (s = 2) and from [4cI] and are not claimed.",
+ "milestones": [
+  {
+   "id": "M1",
+   "due": "2026-12-31T12:39:00Z",
+   "done": true,
+   "evidence": "solution/solution.md section 2; solution/enum/orbits.json; solution/enum/orbits.py; novelty search in solution/solution.md section 7 and log.md"
+  },
+  {
+   "id": "M2",
+   "due": "2026-12-31T18:39:00Z",
+   "done": true,
+   "evidence": "solution/solution.md section 3 (139 linear orbits) and section 6 (1,172 orbits violate a known four-variable inequality; remaining nine types 333, 346, 419, 492, 612, 973, 981, 1000, 1313); solution/data/classification.json; confirmed in reviews/review_followup_code.md (part 2) and reviews/review_followup_text.md (question 4)"
+  }
+ ],
+ "open_issues": []
+}

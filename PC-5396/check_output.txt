@@ -1,0 +1,78 @@
+Re-run of the checks of this folder from an empty copy of solution/ (2026-12-31T23:31:59Z to 2026-12-31T23:40:35Z, 516 s in all).
+Python 3.12.16 in a fresh virtual environment from solution/requirements.txt (highspy==1.16.1, numpy==2.2.6, PyNormaliz==2.24, scipy==1.15.3); C compiler: gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0.
+Every Python process ran as `python3 -I` with only its script's folder added to sys.path; 8 cores (taskset), thread
+variables 8. The catalogue file rays_all.json (Boege-Bolt-Studeny catalogue as redistributed in the PC-5395 repository
+of D. Hernandez, commit cb35e202; not included in this folder) was given to reproduce.sh as its third argument.
+
+$ python3 verify.py
+    exit 0, 6.1 s
+    C  ZY proved from [{'A': [1], 'D': [2, 3], 'k': 1}]: 9 Shannon terms, 7 copy equalities
+    C  E1 proved from [{'A': [1], 'D': [2, 3], 'k': 2}]: 22 Shannon terms, 13 copy equalities
+    C  E2 proved from [{'A': [3], 'D': [1, 2], 'k': 2}]: 21 Shannon terms, 13 copy equalities
+    C  J  proved from [{'A': [1], 'D': [2, 3], 'k': 1}]: 12 Shannon terms, 7 copy equalities
+    C  F  proved from [{'A': [1], 'D': [2, 3, 4], 'k': 2}]: 25 Shannon terms, 13 copy equalities
+    C  C  proved from [{'A': [3], 'D': [2, 4, 5], 'k': 1}, {'A': [1], 'D': [4, 5, 6], 'k': 2}]: 30 Shannon terms, 19 copy equalities
+    C  solution.md 5.2: all 31 displayed relations of the proof of J verified (11 identities, 20 with certificates)
+    C  solution.md 5.3: all 45 displayed relations of the proof of F verified (10 identities, 35 with certificates)
+    C  solution.md 5.4: all 107 displayed relations of the proof of C verified (40 identities, 67 with certificates)
+    A,B,D  all 1320 orbit certificates verified
+    A  1320 disjoint orbits, 117983 rays
+    A  rays_dd.txt + 5 modular rays = union of the orbits
+    A  rays_normaliz.txt + 5 modular rays = union of the orbits
+    E  orbits/rays by certificate: GF(2) 124/6206, GF(3) 13/175, GF(5) 2/2, ZY 1155/109870, E1 15/890, E2 2/120, J 5/420, F 3/240, C 1/60
+    E  the types [333, 346, 419, 492, 612, 973, 981, 1000, 1313] have no negative Ingleton expression (so no four-variable inequality excludes them, see solution.md, section 6)
+    E  J (which contains ZY), F and C exclude all 1181 orbits; C excludes 333, 419, 612, 1313
+    E  classification.csv, 38 table rows printed in solution.md, the type numbers and the 2145 entries of violations.json agree with classification.json
+    E  entropic: 139 orbits, 6383 rays, not almost entropic: 1181 orbits, 111600 rays, undecided: 0 orbits, 0 rays
+    ALL CHECKS PASSED
+$ python3 verify.py --selftest
+    exit 0, 17.3 s
+    copy equalities and displayed equations on explicit copy distributions: largest deviation 1.7e-14 ; smallest value of a displayed inequality -2.8e-15
+    36000 random instances on random distributions: smallest value -8.9e-15
+    minimum over random instances on the linear orbits: 0
+    changed formula with matching change of the certificate file: 348 cases: 292 rejected by the exact check, 56 are the same or a weaker statement ("=" replaced by "≤")
+    negative controls: 3834 tampered inputs: 3821 rejected, 13 changed one coordinate into another genuine extreme ray
+    SELFTEST PASSED
+$ python3 second_proof.py
+    exit 0, 3.8 s
+    type 612: d1=d2=0, CDM=-1 < 0
+    type 1313: e1=..=e5=0, I(AC;E)+I(D;BE|A)-I(CD;E)=-1 < 0
+    SECOND PROOF CERTIFIED (29 displayed relations)
+$ sh extra_checks.sh LOGDIR cc
+    exit 0, 188.7 s
+    == dual_check: ok
+    == four_variables: ok
+    == pc5395_map: ok
+    == rule_i2: ok
+    == one_copy: ok
+    == adjacency_check: ok
+    == mmrv: ok
+    == second_proof: ok
+    == published_forms: ok
+    == compare_published: ok
+$ sh reproduce.sh NEWDIR cc rays_all.json
+    exit 0, 298.6 s
+    == extreme rays (two programs) and inequality certificates, in parallel
+    catalogue types 1319 all matched to distinct orbits; my only orbit not in the catalogue: 0 [1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1]
+    type_numbers.txt agrees with the catalogue for all 1319 types
+    == violated instances
+    == linear representations
+    == assemble and verify
+    == completeness of the list of rays
+    LIST COMPLETE
+    E  entropic: 139 orbits, 6383 rays, not almost entropic: 1181 orbits, 111600 rays, undecided: 0 orbits, 0 rays
+    ALL CHECKS PASSED
+
+Files rebuilt by reproduce.sh, compared byte for byte with the files of this folder:
+    data/classification.json: byte-identical
+    data/classification.csv: byte-identical
+    data/inequalities.json: byte-identical
+    data/handproofs.json: byte-identical
+    data/violations.json: byte-identical
+    enum/cone.txt: byte-identical
+    enum/rays_dd.txt: byte-identical
+    enum/rays_normaliz.txt: byte-identical
+    enum/orbits.json: byte-identical
+    linear/linear_reps.json: byte-identical
+
+exit codes: [0, 0, 0, 0, 0]; 10 of 10 rebuilt data files byte-identical; the copied folder is unchanged after the checks: True.
