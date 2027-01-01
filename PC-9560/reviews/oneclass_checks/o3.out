@@ -1,0 +1,29 @@
+k0=0.7, lam=0.4, eps=0.2
+    min, max of R in original units for r=.1,.03,.01,.003,.001,.0001: ['-32.958,57.626', '-33.524,59.247', '-33.575,59.393', '-33.581,59.410', '-33.581,59.412', '-33.581,59.412']
+    max|tr K| in original units: ['21.114', '21.640', '21.687', '21.692', '21.693', '21.693']
+  boundary data (gamma,H,P) exact at r=0.0001                                                                             0.0e+00 ok
+  mu/r^2 = eta_eps + O(r) and (mu-|J|)/(r^2 eta_eps) > 0 on [1,100] at r=0.0001                                 8.04e-08, 1.0e+00 ok
+  R (original units) bounded as r -> 0: last two values agree to 5%                                                      -33.5815 ok
+  hence R >= -c^2 r^-6 for c = 1 and c = r (r^-3 c -> infinity) at r = 0.001                                                      ok
+  R >= -(2/3)(tr K)^2 pointwise at r=0.001                                                                                        ok
+k0=-0.5, lam=0.9, eps=0.1
+    min, max of R in original units for r=.1,.03,.01,.003,.001,.0001: ['-209.271,327.773', '-193.321,289.769', '-192.113,286.921', '-191.978,286.601', '-191.966,286.573', '-191.964,286.570']
+    max|tr K| in original units: ['49.867', '48.897', '48.819', '48.810', '48.809', '48.809']
+  boundary data (gamma,H,P) exact at r=0.0001                                                                             0.0e+00 ok
+  mu/r^2 = eta_eps + O(r) and (mu-|J|)/(r^2 eta_eps) > 0 on [1,100] at r=0.0001                                 4.91e-07, 9.5e-01 ok
+  R (original units) bounded as r -> 0: last two values agree to 5%                                                     -191.9643 ok
+  hence R >= -c^2 r^-6 for c = 1 and c = r (r^-3 c -> infinity) at r = 0.001                                                      ok
+  R >= -(2/3)(tr K)^2 pointwise at r=0.001                                                                                        ok
+k0=1e-06, lam=1.3, eps=0.24
+    min, max of R in original units for r=.1,.03,.01,.003,.001,.0001: ['-456.377,742.546', '-403.522,608.120', '-400.171,599.450', '-399.799,598.488', '-399.767,598.403', '-399.763,598.393']
+    max|tr K| in original units: ['71.574', '70.570', '70.509', '70.503', '70.502', '70.502']
+  boundary data (gamma,H,P) exact at r=0.0001                                                                             0.0e+00 ok
+  mu/r^2 = eta_eps + O(r) and (mu-|J|)/(r^2 eta_eps) > 0 on [1,100] at r=0.0001                                 1.51e-06, 9.5e-01 ok
+  R (original units) bounded as r -> 0: last two values agree to 5%                                                     -399.7629 ok
+  hence R >= -c^2 r^-6 for c = 1 and c = r (r^-3 c -> infinity) at r = 0.001                                                      ok
+  R >= -(2/3)(tr K)^2 pointwise at r=0.001                                                                                        ok
+ALL PASS
+k0=0.7, lam=0.4: min (mu-|J|)/(r^2 eta) and max |J|/r^3 for r=1e-2,1e-3,1e-4: ['0.537, 2.72', '0.954, 2.72', '0.996, 2.56']
+k0=-0.5, lam=0.9: min (mu-|J|)/(r^2 eta) and max |J|/r^3 for r=1e-2,1e-3,1e-4: ['-3.593, 15.01', '0.529, 14.99', '0.953, 15.04']
+k0=1e-06, lam=1.3: min (mu-|J|)/(r^2 eta) and max |J|/r^3 for r=1e-2,1e-3,1e-4: ['-3.617, 36.83', '0.522, 36.75', '0.952, 36.79']
+exit 0

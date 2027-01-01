@@ -1,0 +1,4 @@
+d  strip cut open: Gamma = 2 segments, 4 corners Gamma/d_2V (right angles), holes d_1V, d_2V: 96 elements, 6311 unknowns, rho_1 = 0.3060, chi(V) = -2
+  eps=1       J=+0.188857 (L3)int=+0.188857 |diff|=9.1e-08 (coarser quad: 8.5e-08)  <= 6.9287 <= 8|D|/rho^2=149.090  int|Dv|^2/|D|=0.158  GB: chi=-2.000000  min|d_n v| on d_1V=0.3644  max|d_n v| on d_2V=1.8e-09  K in [-18,6]  v in [0.000,0.306] ok
+  eps=0.3     J=-0.284544 (L3)int=-0.284274 |diff|=2.7e-04 (coarser quad: 2.7e-04)  <= 7.6344 <= 8|D|/rho^2=149.090  int|Dv|^2/|D|=0.159  GB: chi=-2.000000  min|d_n v| on d_1V=0.3093  max|d_n v| on d_2V=3.5e-07  K in [-18,6]  v in [0.000,0.306] ok
+ALL OK

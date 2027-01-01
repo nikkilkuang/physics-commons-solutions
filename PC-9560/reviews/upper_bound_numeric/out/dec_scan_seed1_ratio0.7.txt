@@ -1,0 +1,22 @@
+seed 1, |J|/mu = 0.7
+delta 0.200000: DEC strictly satisfied for all tested r <= 3.91e-03 (r_delta/delta = 0.020); all smaller r ok: True; m(X)/(V r^3) = 1.505178, sqrt(mu^2-|J|^2) = 0.161251
+     r=3.12e-02  min margin   -1.08912 at s=1.375     on s=1:   0.26019   for s>=3/2:  0.198450   foliation 0.8654
+     r=2.44e-04  min margin    0.18890 at s=1.375     on s=1:   0.26768   for s>=3/2:  0.200000   foliation 0.9989
+     r=3.05e-05  min margin    0.19861 at s=1.375     on s=1:   0.26773   for s>=3/2:  0.200000   foliation 0.9999
+     r=3.81e-06  min margin    0.19980 at s=1.375     on s=1:   0.26774   for s>=3/2:  0.200000   foliation 1.0000
+delta 0.050000: DEC strictly satisfied for all tested r <= 4.88e-04 (r_delta/delta = 0.010); all smaller r ok: True; m(X)/(V r^3) = 0.519497, sqrt(mu^2-|J|^2) = 0.161251
+     r=3.12e-02  min margin   -1.49511 at s=1.375     on s=1:   0.11015   for s>=3/2:  0.049544   foliation 0.8659
+     r=2.44e-04  min margin    0.03678 at s=1.375     on s=1:   0.11768   for s>=3/2:  0.050000   foliation 0.9989
+     r=3.05e-05  min margin    0.04835 at s=1.375     on s=1:   0.11773   for s>=3/2:  0.050000   foliation 0.9999
+     r=3.81e-06  min margin    0.04978 at s=1.375     on s=1:   0.11774   for s>=3/2:  0.050000   foliation 1.0000
+delta 0.012500: DEC strictly satisfied for all tested r <= 1.22e-04 (r_delta/delta = 0.010); all smaller r ok: True; m(X)/(V r^3) = 0.259884, sqrt(mu^2-|J|^2) = 0.161251
+     r=3.12e-02  min margin   -1.59406 at s=1.375     on s=1:   0.07257   for s>=3/2:  0.012208   foliation 0.8660
+     r=2.44e-04  min margin   -0.00123 at s=1.375     on s=1:   0.08018   for s>=3/2:  0.012500   foliation 0.9989
+     r=3.05e-05  min margin    0.01078 at s=1.375     on s=1:   0.08023   for s>=3/2:  0.012500   foliation 0.9999
+     r=3.81e-06  min margin    0.01225 at s=1.375     on s=1:   0.08024   for s>=3/2:  0.012500   foliation 1.0000
+delta 0.003125: DEC strictly satisfied for all tested r <= 3.05e-05 (r_delta/delta = 0.010); all smaller r ok: True; m(X)/(V r^3) = 0.187555, sqrt(mu^2-|J|^2) = 0.161251
+     r=3.12e-02  min margin   -1.61864 at s=1.375     on s=1:   0.06318   for s>=3/2:  0.002867   foliation 0.8660
+     r=2.44e-04  min margin   -0.01074 at s=1.375     on s=1:   0.07081   for s>=3/2:  0.003125   foliation 0.9989
+     r=3.05e-05  min margin    0.00139 at s=1.375     on s=1:   0.07086   for s>=3/2:  0.003125   foliation 0.9999
+     r=3.81e-06  min margin    0.00287 at s=1.375     on s=1:   0.07086   for s>=3/2:  0.003125   foliation 1.0000
+time 47.8 s

@@ -1,0 +1,11 @@
+disc (closed by a cone vertex)           3 bumps: max R_c = 1.3553 (<=8)  (distance profile alone: 2.5437; form definite; 0 of 172 nodes at the bound phi=1; 1500 surfaces, 6 restarts)
+disc (closed by a cone vertex)           8 bumps: max R_c = 1.4062 (<=8)  (distance profile alone: 2.1895; form definite; 0 of 139 nodes at the bound phi=1; 1500 surfaces, 6 restarts)
+                                         random sample: 87 surfaces, 36 indefinite; largest R_c 0.5182, among the indefinite ones 0.2982
+torus with two holes, both in d_1V       3 bumps: max R_c = 0.6391 (<=8)  (distance profile alone: 0.8504; form definite; 0 of 135 nodes at the bound phi=1; 1500 surfaces, 6 restarts)
+torus with two holes, both in d_1V       8 bumps: max R_c = 0.5895 (<=8)  (distance profile alone: 0.6556; form definite; 0 of 74 nodes at the bound phi=1; 1500 surfaces, 4 restarts)
+                                         random sample: 57 surfaces, 19 indefinite; largest R_c 0.2511, among the indefinite ones 0.1657
+NO VIOLATION
+
+real	0m39.551s
+user	0m39.467s
+sys	0m0.078s

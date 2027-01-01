@@ -1,0 +1,21 @@
+PASS (1) L(h3) = 16 pi gamma^2 rho(L_v y)
+PASS (1) D(k3) = 8 pi gamma^2 rho(L_v y) v
+PASS (2) L(u ds^2) = 16 pi a (chi1-1), s u = 2 a M
+PASS (2) D(k'') = 8 pi b (chi1-1), B = 3 b M/s^2, C = 4 pi s (chi1-1) b + B
+PASS (2) fluxes: 8 pi s u = 16 pi a M and (8 pi/3) s^2 B = 8 pi b M
+PASS (3) finite-difference scalar curvature on S^3 (exact 6)   R = 6.0000000214
+PASS (3) zone .7<=s<=1: (mu,J) = r^2 chi1 (a,b) + O(r^3) for 4 random data sets, 3 radii   error/r^2: 1.12e+00 -> 5.56e-01; median rate 1.00
+PASS (4) tilted static slice: mu = r^2 rho/(1-|dtau|^2), J_i = +r^2 rho d_i tau/sqrt(1-|dtau|^2), error O(r^4)   error/r^2: 1.16e+00 -> 2.94e-01
+PASS (4) margin: (mu-|J|)(1+|dtau|)/(r^2 rho) -> 1   range [0.9944, 0.9992] at r=0.02
+PASS (4) pulled-back slice = (delta,0) + r^2 (h3,k3) + O(r^4)   error/r^2: 9.40e-03 -> 2.35e-03
+PASS (5) moments of F0 (1,y_i) and F1 (translations, rotations) vanish   largest moment / L1 norm = 4.2e-10
+PASS (5) m_1/m_* (lambda=0.005, small kappa) is < 1 and close to 1   0.9880 0.9881 0.9882
+PASS (6) a C^infinity step with 0 <= theta_0' <= 2 exists   max slope 2.000000
+PASS (6) |grad tau| <= (1+|v|)/2 for the logarithmic bend   max excess -0.005
+PASS (7) conformal formulas for 16 pi mu and 8 pi J   errors 9.7e-13, 3.8e-14
+PASS (8) Case 1 contradiction: (1-d/8)((1-d/8)(1-d/16)-d/32) > 1-5d/8 on (0,1/4]
+PASS (8) Case 2 area: B1 = (2 c1 + 12) A0 + 4
+PASS (8) 1-((1+|v|)/2)^2 = (3+|v|)(1-|v|)/4
+PASS (9) solver algebra: div C = 0, skew part of C is div M, L(h - tr h/2 delta) = d_i d_j h_ij
+ALL PASS   (12.1 s)
+exit 0 time 

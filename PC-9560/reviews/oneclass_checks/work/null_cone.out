@@ -1,0 +1,7 @@
+parallel: True   H+P=1.503777  c*2/rho=1.503777  c>0:True
+parallel: True   H+P=1.518769  c*2/rho=1.518769  c>0:True
+parallel: True   H+P=1.493158  c*2/rho=1.493158  c>0:True
+parallel: True   H+P=1.486804  c*2/rho=1.486804  c>0:True
+parallel: True   H+P=1.583739  c*2/rho=1.583739  c>0:True
+ALL PASS
+exit 0

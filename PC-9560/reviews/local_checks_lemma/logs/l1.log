@@ -1,0 +1,25 @@
+ok   p=4: (L2) holds in flow coordinates
+ok   p=4: div(D_nu nu - nu div nu) = K
+ok   p=4: t div nu + m d_nu t = 0
+ok   p=4: D_nu nu = (grad^perp t)/t
+ok   p=4: omega' formula
+ok   p=4: t omega' = 2 omega (1-omega)
+ok   p=4: identity (L3) for arbitrary t(v,h), c(h), phi_0
+ok   p=4: <Z,n> = -k_g on the Dirichlet part
+ok   p=4: <Z,n> = -k_g on the Neumann part
+ok   p=3: (L2) holds in flow coordinates
+ok   p=3: div(D_nu nu - nu div nu) = K
+ok   p=3: t div nu + m d_nu t = 0
+ok   p=3: D_nu nu = (grad^perp t)/t
+ok   p=3: omega' formula
+ok   p=3: t omega' = 2 omega (1-omega)
+ok   p=3: identity (L3) for arbitrary t(v,h), c(h), phi_0
+ok   p=3: <Z,n> = -k_g on the Dirichlet part
+ok   p=3: <Z,n> = -k_g on the Neumann part
+ok   convention: k_g = div n = 1/r for the disc of radius r
+ok   t^2 Z = (1/2) grad |grad v|^2 - Lap v grad v   (nu component)
+ok   t^2 Z = (1/2) grad |grad v|^2 - Lap v grad v   (orthogonal component)
+ok   phi0'^2-(3/2)psi'' = (pi^2/R^2)(3/4-(5/4) sin^2)
+3 pi^2/4 = 7.402203301  < 7.41 < 8;  slack for delta, eps: factor 1.08076
+ok   omega' t^3 = 2 eps^2 omega^2
+ALL OK

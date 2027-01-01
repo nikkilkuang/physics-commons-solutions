@@ -1,0 +1,50 @@
+graph, h=1+0.3d: (4.15), as an identity                                                       4.059015 =       4.059151  ok
+graph, h=1+0.3d: (4.16)                                                                      0.2511806 <=     0.3025322  ok
+graph, h=1+0.3d: (4.17)                                                                       1.383369 <=      1.471487  ok
+graph, h=1+0.3d: (4.18)                                                                       3.622627 <=      4.310195  ok
+overhang, h=1+0.3d: (4.15), as an identity                                                    3.028614 =       3.029197  ok
+overhang, h=1+0.3d: (4.16)                                                                    1.220601 <=      1.235853  ok
+overhang, h=1+0.3d: (4.17)                                                                   0.6728244 <=      3.220743  ok
+overhang, h=1+0.3d: (4.18)                                                                    2.637699 <=      4.249214  ok
+overhang, lower phi, h=1+0.3d: (4.15), as an identity                                        0.8351705 =      0.8353157  ok
+overhang, lower phi, h=1+0.3d: (4.16)                                                        0.6736471 <=     0.6764036  ok
+overhang, lower phi, h=1+0.3d: (4.17)                                                        0.3849211 <=       1.42577  ok
+overhang, lower phi, h=1+0.3d: (4.18)                                                         1.045444 <=      1.508818  ok
+graph, h=1-0.4d+0.5d^2: (4.15), as an identity                                                3.233716 =       3.233812  ok
+graph, h=1-0.4d+0.5d^2: (4.16)                                                               0.2481448 <=       0.57019  ok
+graph, h=1-0.4d+0.5d^2: (4.17)                                                                1.216922 <=      1.314538  ok
+graph, h=1-0.4d+0.5d^2: (4.18)                                                                3.622627 <=      4.113711  ok
+overhang, h=1-0.4d+0.5d^2: (4.15), as an identity                                             2.313312 =        2.31373  ok
+overhang, h=1-0.4d+0.5d^2: (4.16)                                                            0.9679613 <=       1.09952  ok
+overhang, h=1-0.4d+0.5d^2: (4.17)                                                            0.5957251 <=      2.520375  ok
+overhang, h=1-0.4d+0.5d^2: (4.18)                                                             2.637699 <=      3.876723  ok
+overhang, lower phi, h=1-0.4d+0.5d^2: (4.15), as an identity                                 0.7265329 =      0.7266437  ok
+overhang, lower phi, h=1-0.4d+0.5d^2: (4.16)                                                 0.5426725 <=     0.5987209  ok
+overhang, lower phi, h=1-0.4d+0.5d^2: (4.17)                                                 0.3477982 <=      1.173681  ok
+overhang, lower phi, h=1-0.4d+0.5d^2: (4.18)                                                  1.045444 <=      1.499527  ok
+graph without symmetry: (4.15), as an identity                                                1.428504 =       1.428504  ok
+graph without symmetry: (4.16)                                                              0.02835173 <=    0.04990543  ok
+graph without symmetry: (4.17)                                                               0.2667333 <=     0.2874174  ok
+minimizers that touch S, 120 functions phi: (4.14)             ok   (smallest ratio right side/left side: 1.0383)
+minimizers that touch S, 120 functions phi: (4.15) and (4.16)  ok
+minimizers that touch S, 120 functions phi: (4.17)             ok
+unit sphere, |x| <= 1/2: 0.91 <= (2 sin(1/2))^2                                                   0.91 <=     0.9193954  ok
+1/(2 Lam) <= 0.9/Lam                                                                               0.5 <=           0.9  ok
+J <= 1.1 exp(Lam d) <= 1.1 exp(1/4) <= 2 for d <= 1/(4 Lam)                                   1.412428 <=             2  ok
+Lam = 1: C_5 = 2.09e+04, delta_1 = 8.737e-15, C_*(Lam) = 1.374e+15
+   |U_sigma| <= c_sup delta_1 rho^2 <= half of the disc of radius rho/2                   9.086021e-12 <=     0.3926991  ok
+   C_*(Lam) A_0/(4 Lam^2) = 3 Lam A_0/delta_1                                             3.433846e+14 <=  3.433846e+14  ok
+   and conversely                                                                         3.433846e+14 <=  3.433846e+14  ok
+   beta_j <= 8^(-3j) delta_1 along the extremal iteration, j < 80: ok
+Lam = 3: C_5 = 1.673e+06, delta_1 = 1.363e-18, C_*(Lam) = 2.377e+20
+   |U_sigma| <= c_sup delta_1 rho^2 <= half of the disc of radius rho/2                   3.787676e-14 <=     0.3926991  ok
+   C_*(Lam) A_0/(4 Lam^2) = 3 Lam A_0/delta_1                                             6.603733e+18 <=  6.603733e+18  ok
+   and conversely                                                                         6.603733e+18 <=  6.603733e+18  ok
+   beta_j <= 8^(-3j) delta_1 along the extremal iteration, j < 80: ok
+Lam = 10: C_5 = 2.057e+08, delta_1 = 9.015e-23, C_*(Lam) = 1.331e+26
+   |U_sigma| <= c_sup delta_1 rho^2 <= half of the disc of radius rho/2                   9.245973e-17 <=     0.3926991  ok
+   C_*(Lam) A_0/(4 Lam^2) = 3 Lam A_0/delta_1                                             3.327719e+23 <=  3.327719e+23  ok
+   and conversely                                                                         3.327719e+23 <=  3.327719e+23  ok
+   beta_j <= 8^(-3j) delta_1 along the extremal iteration, j < 80: ok
+ALL PASS
+exit 0

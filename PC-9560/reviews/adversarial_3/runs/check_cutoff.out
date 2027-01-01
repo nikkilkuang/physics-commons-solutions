@@ -1,0 +1,16 @@
+ok   phi'^2-(3/2)psi'' = 3 pi^2/4 - (5/4) pi^2 sin^2(pi x/2) <= 3 pi^2/4
+ok   3 pi^2/4 < 8
+ok   div(D_nu nu - nu div nu) = K for every unit field nu
+ok   <Z,n> = -k_g if nu is normal (Dirichlet) or tangent (Neumann, both directions) to the boundary
+ok   identity (L3) at a random jet, p = 4
+ok   identity (L3) at a random jet, p = 5/2
+ok   identity (L3) at a random jet, p = 13/2
+ok   w1, eps=0.3: J(Phi) = 1.24683 <= bound 7.63928   (K in [-17.7,2.4], Newton steps 5, min |Dv| on x=0: 0.539)
+ok   w1, eps=0.03: J(Phi) = 1.66773 <= bound 7.54244   (K in [-17.7,2.4], Newton steps 5, min |Dv| on x=0: 0.541)
+ok   w2, eps=0.3: J(Phi) = 0.54380 <= bound 7.90809   (K in [-60.3,2.2], Newton steps 5, min |Dv| on x=0: 0.728)
+ok   w2, eps=0.03: J(Phi) = 0.67198 <= bound 7.55002   (K in [-60.3,2.2], Newton steps 5, min |Dv| on x=0: 0.723)
+ok   w3, eps=0.3: J(Phi) = 2.14370 <= bound 7.84844   (K in [-70.4,3.5], Newton steps 6, min |Dv| on x=0: 0.716)
+ok   w3, eps=0.03: J(Phi) = 2.41780 <= bound 7.90999   (K in [-70.4,3.5], Newton steps 6, min |Dv| on x=0: 0.729)
+ok   40 random surfaces with definite form (65 indefinite, infimum -infinity): largest (min J)/(bound) = 0.178
+ALL PASS
+exit 0

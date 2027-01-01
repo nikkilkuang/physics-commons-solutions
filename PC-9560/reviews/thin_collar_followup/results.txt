@@ -1,0 +1,81 @@
+Output of the scripts d1-d5 (review_thin_collar_followup.md)
+Thu Dec 31 08:25:03 UTC 2026
+===== d1_new_hypothesis.py
+ok   (A) all pointwise bounds on 20000 matrices; smallest quotient bound/value: J_low 1.800, J_up 1.416, graph 1.416, exc 2.859, length 1.342, proj 1.800, upper 1.000
+ok   (B) the test matrices violate the dropped bound gamma_d <= Lam gamma_0 by a factor up to 1.6487 (at most sqrt(e) = 1.6487)
+ok   (C) 1.1 e^(1/4) <= 2 Lam, k <= rho, k <= 1/(4 Lam), rho_j <= 1/2 (so phi_tau <= tau < k_j <= k <= 1/(4 Lam): (a) may be applied)
+ok   (C) recursion beta_{j+1} <= C_5 8^(3j/2) beta_j^(3/2) with J <= 1.1 e^(1/4) (new hypotheses only), j < 60   smallest reserve factor 34.851
+ok   (C) |U_sigma| <= half of the disc whenever beta_j <= 8^(-3j) delta_1
+ok   (C) induction step beta_j <= 8^(-3j) delta_1
+ok   (C) part (c): rho <= 1/(2 Lam), Lam rho^2 < h_0, A_0 >= (3/2) A_0
+(D) Lam = 1: C_5 = 2.09e+4, delta_1 = 8.737e-15, C_* = 1.374e+15;   black-box version (B): 4 Lam C_*(sqrt(e) Lam) = 1.326e+18
+(D) Lam = 3: C_5 = 1.673e+6, delta_1 = 1.363e-18, C_* = 2.377e+20;   black-box version (B): 4 Lam C_*(sqrt(e) Lam) = 6.949e+23
+(D) Lam = 10: C_5 = 2.057e+8, delta_1 = 9.015e-23, C_* = 1.331e+26;   black-box version (B): 4 Lam C_*(sqrt(e) Lam) = 1.301e+30
+ok   (D) C_*(3) is about 2.4e20
+ALL OK
+[exit code 0, 8 s]
+===== d2_anisotropic_minimizer.py
+ok   Lam = 3, d1 = 0.002: collar satisfies gamma_d >= gamma_0/Lam (min quotient 1.0000), H_d = Lam, and violates gamma_d <= Lam gamma_0 by the factor 1.6487; foliation x_c(u) decreasing in c
+ok      40 functions phi: (4.14)   smallest quotient right/left 1.0011
+ok      40 functions phi: (4.15), J <= 1.1 e^(1/4) on V
+ok      40 functions phi: (4.16) with C = 2 Lam^2
+ok      40 functions phi: (4.17)
+ok      40 functions phi: (4.18)
+ok      part (b), j = 0..4, rho = 1/(2 Lam): Fubini, choice of tau, |T n V|, excess, int Per (euclidean lengths), |U_sigma|, phi <= 1/(4 Lam)   beta_j = 2.108, 1.019, 0.632, 0.475, 0.406  (order 1: contact)
+ok   Lam = 3, d1 = 0.02: collar satisfies gamma_d >= gamma_0/Lam (min quotient 1.0000), H_d = Lam, and violates gamma_d <= Lam gamma_0 by the factor 1.6487; foliation x_c(u) decreasing in c
+ok      40 functions phi: (4.14)   smallest quotient right/left 1.0003
+ok      40 functions phi: (4.15), J <= 1.1 e^(1/4) on V
+ok      40 functions phi: (4.16) with C = 2 Lam^2
+ok      40 functions phi: (4.17)
+ok      40 functions phi: (4.18)
+ok      part (b), j = 0..4, rho = 1/(2 Lam): Fubini, choice of tau, |T n V|, excess, int Per (euclidean lengths), |U_sigma|, phi <= 1/(4 Lam)   beta_j = 2.469, 1.161, 0.698, 0.516, 0.437  (order 1: contact)
+ok   Lam = 10, d1 = 0.0005: collar satisfies gamma_d >= gamma_0/Lam (min quotient 1.0000), H_d = Lam, and violates gamma_d <= Lam gamma_0 by the factor 1.6487; foliation x_c(u) decreasing in c
+ok      40 functions phi: (4.14)   smallest quotient right/left 1.0021
+ok      40 functions phi: (4.15), J <= 1.1 e^(1/4) on V
+ok      40 functions phi: (4.16) with C = 2 Lam^2
+ok      40 functions phi: (4.17)
+ok      40 functions phi: (4.18)
+ok      part (b), j = 0..4, rho = 1/(2 Lam): Fubini, choice of tau, |T n V|, excess, int Per (euclidean lengths), |U_sigma|, phi <= 1/(4 Lam)   beta_j = 1.422, 0.718, 0.464, 0.360, 0.313  (order 1: contact)
+ALL OK
+[exit code 0, 45 s]
+===== d3_remark5_numbers.py
+ok   (1) delta/2 >= D (r-delta)^5, delta/2 <= (r-delta)/4, (1-eps/4)(1-delta/r)^3 >= 1-eps/2 for r^4 <= eps/(24 D)   smallest reserve/eps = 2.427e-6
+ok   (1) eps/4 lies in (0,1/4), Lam = 3 is allowed in Theorem 4.1(ii)
+ok   (2) collar {r1 <= |x| < 5 r1/4} of a random metric, r1 <= 0.2: gamma_d >= gamma_0/3, H_d <= 3/r1   min eigenvalue 1.0000, max r1 H_d 2.0274
+ok   (3) X: V = f'^2 > 0 (min 1.00e-06 at area radius 1.0904), m(rho) nondecreasing, so R = 4m'/rho^2 >= 0; all spheres have H = 2 sqrt(V)/rho > 0: rule (b) holds for X; H = 2 on dX   m(X) = 0.5465
+       eta = 0.1: m(X_eta) = 0.5275; spheres of X_eta with H < 0: area radius (in X) 1.0798 .. 1.1223, so X_eta contains minimal spheres away from dX and violates rule (b)
+       eta = 0.01: m(X_eta) = 0.5486; spheres of X_eta with H < 0: area radius (in X) 1.0888 .. 1.0922, so X_eta contains minimal spheres away from dX and violates rule (b)
+ok   (3) eta = 0.01: X obeys rule (b), X_eta does not; the horizon of X_eta does not touch dX
+       eta = 0.001: m(X_eta) = 0.5468; spheres of X_eta with H < 0: area radius (in X) 1.0902 .. 1.0906, so X_eta contains minimal spheres away from dX and violates rule (b)
+       eta = 0.0001: m(X_eta) = 0.5465; spheres of X_eta with H < 0: none
+       eta = 1e-05: m(X_eta) = 0.5465; spheres of X_eta with H < 0: none
+ok   (3) eta = 1e-5 (below the threshold for this X): no such sphere, in agreement with a limit argument for fixed X
+ALL OK
+[exit code 0, 3 s]
+===== d4_local_gluing.py
+ok   (1) R~ = R_gamma + N^-2 (R - R_gamma) + 2 N^-3 N' H
+ok   (1) (tr K)^2 - |K|^2 does not change
+ok   (1) 8 pi J~_t = D^A omega_A + (kH - <II,kappa> - d_s P)/N
+ok   (1) 8 pi J~_A, A = 1
+ok   (1) 8 pi J~_A, A = 2
+ok   (2) before: 16 pi (mu-|J|) >= 0.3437 on the ball side; = 0 up to 8.0e-16 on X (not strict); same f, H, lam on S
+ok   (2) after ds -> N ds: ball side >= 0.3117; X side >= -4.1e-16 (= 0 for s >= t), at S 0.1257, > 0 for 0 <= s < t; H_- = 1.90785 > H_+ = 1.90155
+       sigma = 0.004: min of 16 pi (mu-|J|) over |z| < 0.2: 0.0000 (at z = 0.2000); over |z| < sigma: 0.1214, max 2.8
+       sigma = 0.002: min of 16 pi (mu-|J|) over |z| < 0.2: 0.0000 (at z = 0.2000); over |z| < sigma: 0.1236, max 5.4
+       sigma = 0.001: min of 16 pi (mu-|J|) over |z| < 0.2: 0.0000 (at z = 0.2000); over |z| < sigma: 0.1247, max 10.7
+ok   (2) mollified corner: DEC strict near S for sigma <= 1e-3; data unchanged for |z| >= 0.12 (ball data for s <= -t, X itself for s >= t)
+ALL OK
+[exit code 0, 7 s]
+===== d5_conformal_and_energy.py
+ok   (1) orientation of the curvature formula: R = +6 for the unit 3-sphere
+ok   (1) 16 pi mu~ = 16 pi mu/u^4 - 8 Delta u/u^5
+ok   (1) 8 pi J~ = 8 pi J/u^2 + 4 K(grad u,.)/u^3
+ok   (1) H~ = H + 4 d_nu u where u = 1
+       eta = 1: Hawking mass of X_eta at area radius 1e5: 0.551714, formula (3.7): 0.551716
+       eta = 0.1: Hawking mass of X_eta at area radius 1e5: 0.503431, formula (3.7): 0.503433
+       eta = 0.01: Hawking mass of X_eta at area radius 1e5: 0.328136, formula (3.7): 0.328136
+       eta = 0.001: Hawking mass of X_eta at area radius 1e5: 0.302914, formula (3.7): 0.302914
+ok   (2) E_eta = (E + eta c_w/2 pi)/(1+eta w)^2, and E_eta -> E
+ALL OK
+[exit code 0, 12 s]
+Thu Dec 31 08:26:18 UTC 2026

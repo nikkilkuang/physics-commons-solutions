@@ -1,0 +1,11 @@
+trial 0: residual 0   d(WH)/dH_d = 1.194353 (= 1+|Dv|^2/(2W^2))  ok
+trial 1: residual 0   d(WH)/dH_d = 1.116109 (= 1+|Dv|^2/(2W^2))  ok
+trial 2: residual 0   d(WH)/dH_d = 1.049952 (= 1+|Dv|^2/(2W^2))  ok
+trial 3: residual 0   d(WH)/dH_d = 1.090742 (= 1+|Dv|^2/(2W^2))  ok
+trial 4: residual 0   d(WH)/dH_d = 1.035601 (= 1+|Dv|^2/(2W^2))  ok
+trial 5: residual 0   d(WH)/dH_d = 1.118503 (= 1+|Dv|^2/(2W^2))  ok
+ALL PASS
+
+real	0m1.854s
+user	0m1.785s
+sys	0m0.066s

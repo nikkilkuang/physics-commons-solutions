@@ -1,0 +1,13 @@
+unit speed - 1 = 0
+h x (cos a, sin a, -1) components: 0 0   |h|^2 = 0
+cap: h = (0, Derivative(p(s), s) + p(s)/s, Derivative(p(s), s) + p(s)/s)
+unit speed                   0
+h_rho                        0
+h_z                          0
+h_t                          0
+(t-z)'-e^u(1-rho')           0
+(t+z)'+e^-u(1+rho')          0
+cap Laplacian: 0
+cap matching at the rim: 0
+ALL PASS
+exit 0 time 

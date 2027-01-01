@@ -1,0 +1,5 @@
+Wed Dec 30 20:09:58 UTC 2026
+32d43a220343559419e984abc8be1e8b8a5dbb60d4f55e24464d9fc42e252853  solution/parts/04_lower_b.md
+3ae7dfec177cbf07242df3a7c3bda81f5b40fc7ee44a6c8d9f9759d8b387b284  solution/solution.md
+8033e3f66257d58fab0375fdd13d028b3bdf28c04d3866402ccd8044f9fd48d6  solution/checks/check_cutoff.py
+c5569d81edeb94652409e6436290d86436afa2c23c13424754fa71b3626b6798  solution/checks/check_second_variation.py

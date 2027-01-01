@@ -1,0 +1,9 @@
+cylinder, far end is not reached or is d_2V    chi=+0  352 vertices, 3 bumps: max R = 2.2096 (<=8)  [J=3.706, rho=1.17, area=2.3, phi in [0.00,1.00], vertex curvature in [-0.04,0.18]; 2500 surfaces, 5 ascents; 2 of 7 random starts indefinite]
+cylinder, far end is not reached or is d_2V    chi=+0  352 vertices, 8 bumps: max R = 2.3022 (<=8)  [J=4.836, rho=9.05, area=172.2, phi in [0.00,1.00], vertex curvature in [-0.44,1.16]; 2500 surfaces, 6 ascents; 18 of 24 random starts indefinite]
+torus with one hole = d_1V                     chi=-1  351 vertices, 3 bumps: max R = 1.6086 (<=8)  [J=13.491, rho=14.65, area=1799.9, phi in [0.00,1.00], vertex curvature in [-0.58,1.05]; 2500 surfaces, 4 ascents; 0 of 4 random starts indefinite]
+torus with one hole = d_1V                     chi=-1  351 vertices, 8 bumps: max R = 1.5861 (<=8)  [J=12.230, rho=43.56, area=14631.4, phi in [0.00,1.00], vertex curvature in [-0.43,0.86]; 2500 surfaces, 5 ascents; 11 of 28 random starts indefinite]
+NO VIOLATION
+
+real	0m30.402s
+user	0m30.323s
+sys	0m0.076s

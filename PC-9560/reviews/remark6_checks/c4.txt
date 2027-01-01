@@ -1,0 +1,7 @@
+2. E_eps^2-|P_eps|^2 > V^2(a^2-|b|^2) for 1e5 random parameters: True
+3. Gauss formula vs direct scalar curvature: 1.02750104044 1.02750104044
+1. r=0.3: rho=0.032, fold at distance <= 0.0028 r^2 from the boundary, 1-a^2=1.0e-7, min R_g r^4 = -6.71e+8, max = 6.71e+8
+1. r=0.1: rho=0.0035, fold at distance <= 0.00031 r^2 from the boundary, 1-a^2=1.6e-11, min R_g r^4 = -4.9e+11, max = 4.9e+11
+1. r=0.03: rho=0.00032, fold at distance <= 2.8e-5 r^2 from the boundary, 1-a^2=1.0e-15, min R_g r^4 = -6.72e+14, max = 6.72e+14
+1. r=0.01: rho=3.5e-5, fold at distance <= 3.1e-6 r^2 from the boundary, 1-a^2=1.6e-19, min R_g r^4 = -4.9e+17, max = 4.9e+17
+1. r=0.001: rho=3.5e-7, fold at distance <= 3.1e-8 r^2 from the boundary, 1-a^2=1.6e-27, min R_g r^4 = -4.9e+23, max = 4.9e+23

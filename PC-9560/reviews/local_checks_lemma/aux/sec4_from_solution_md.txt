@@ -1,0 +1,345 @@
+## 4. Lower bound for rule (b), for two classes of exteriors
+
+Rule (b) forbids closed generalized apparent horizons that strictly enclose ∂X, connected or not (Section 0). By Theorem 3.1 it remains to exclude alternative (B): ∂X enclosed by a surface of area ≤ C_ε r⁴ (rescaled units; C_ε r⁶ in the original ones).
+If the area-minimizing enclosure of ∂X stays away from ∂X, this is
+easy: it is a minimal surface, H = 0 ≤ |tr K|, and Eichmair's existence theorem gives a horizon. The problem is an enclosure that touches ∂X. ([B] names exactly this case as unresolved for large spheres.)
+
+### 4.1 Result
+
+In this subsection the units are the original ones. For X ∈ 𝒳_r:
+
+* X ∈ 𝒜_r(c), c > 0, if X obeys rule (b) and the set {x ∈ int X : dist(x,∂X) < r³/c} has two properties: R_{g_X} ≥ −c²r^{-6} there, and every smoothly embedded 2-sphere contained in it separates X;
+* X ∈ ℬ_r(Λ), Λ ≥ 1, if X obeys rule (b), the normal exponential map of ∂X is a diffeomorphism of ∂X×[0,r³/Λ) onto a neighbourhood of ∂X, and there |∇^j Rm_{g_X}| ≤ Λ r^{-6-3j}, j = 0,1.
+
+By the DEC, R ≥ |K|²−(tr K)² ≥ −(2/3)(tr K)², so the curvature condition of 𝒜_r(c) holds if |tr K| ≤ c r^{-3} at distance < r³/c from ∂X. In particular 𝒜_r(c) contains all maximal exteriors (tr K = 0) with H_1(X;Z_2) = 0 that obey rule (b), whatever their curvature is.
+ℬ_r(Λ) restricts only the metric, at distance < r³/Λ from ∂X: there is no condition on K and none on the topology. Neither class restricts X at distances larger than a constant times r³. Note that r³ is the size of the mass, so these bounds are very weak: for fixed exteriors of a
+neighbourhood of p the curvatures are O(1).
+
+**Theorem 4.1.** Let a > |b|, ε ∈ (0,1/4), and let C_ε be the constant of Theorem 3.1.
+ (i) Let c_ε := (1360 C_ε)^{-1/2}. There is r'_ε > 0 such that m(X) ≥ (1−ε)V√(a²−|b|²) r³ for all X ∈ 𝒜_r(c_ε), 0 < r < r'_ε.
+ (ii) For every Λ ≥ 1 there is r(ε,Λ) > 0 such that m(X) ≥ (1−ε)V√(a²−|b|²) r³ for all X ∈ ℬ_r(Λ), 0 < r < r(ε,Λ).
+
+The constants are far from optimal: C_ε is enormous, so c_ε is tiny (about 3·10^{-14}/m_* for ε = 0.1, J(p) = 0), and r(ε,Λ) comes from an argument by contradiction and is not computed. If rule (b) is read for connected surfaces only, add H_1(X;Z_2) = 0 to the definitions of both classes;
+by Lemma 4.3(c) the proofs are then the same. The upper bound holds in both readings, because the exteriors of Theorem 2.1 contain no closed immersed surface with H² = (tr K)² at all.
+
+**Corollary 4.2.** (1) For every Λ ≥ 1:  lim_{r→0} inf{m(X) : X ∈ ℬ_r(Λ)}/Vol_g(B_r(p)) = √(μ(p)²−|J(p)|²).
+ (2) The same holds for 𝒜_r(c(r)) in place of ℬ_r(Λ), for every function c(r) → 0 with r^{-3}c(r) → ∞.
+ (3) For rule (b) without restriction: limsup_{r→0} m_B^{(b)}(S_r)/Vol_g(B_r(p)) ≤ √(μ(p)²−|J(p)|²), and the limit exists and is 0 if μ(p) = |J(p)|.
+
+*Proof.* (3) is Theorem 2.1. For (1), (2) let a > |b|; the case a = |b| follows from Theorem 2.1 and m ≥ 0, because of the next remark. The lower bound is Theorem 4.1 (in (2) c(r) ≤ c_ε for small r). For the upper bound
+we need that the exteriors X_{r,ε} of Theorem 2.1 lie in both classes for small r. They obey rule (b) and are diffeomorphic to R³∖B. In rescaled units they are, up to corrections O(r³) in every C^k norm, fixed smooth tensors with coefficients that are powers of r:
+g̃ = δ + O(r²), K̃ = O(r) in C^k on {1 ≤ s ≤ 2} and with decay for s ≥ 3/2. So in the original units |∇^jRm| ≤ C r^{-j}, and S_1 has a normal collar of rescaled width ≥ 1/2. Every embedded 2-sphere in R³∖B separates. As c(r)²r^{-6} → ∞, all
+conditions hold for small r. ∎
+
+**What is not covered.** Exteriors X_r obeying rule (b) for which, along a sequence r → 0, both of the following hold:
+ (α) X_r leaves every class ℬ_r(Λ), Λ fixed: there is no normal collar of width r³/Λ, or |Rm| > Λr^{-6} or |∇Rm| > Λr^{-9} somewhere in it;
+ (β) X_r ∉ 𝒜_r(c) for some fixed c > 0: at distance < r³/c from ∂X_r there is a point with R_g < −c²r^{-6} (hence |tr K| > c r^{-3}), or an embedded 2-sphere that does not separate X_r.
+For them the sharp lower bound is not proved here. (Theorem 4.1(i) still gives the factor 1−ε if X_r ∈ 𝒜_r(c_ε) for some ε < 1/4, and Remark 3 of Section 4.6 covers sequences that leave the classes ℬ_r(Λ) slowly enough. In general we only know E ≥ |P|, Section 3.)
+Both (α) and (β) concern the geometry at distance O(r³) from ∂X_r only.
+
+### 4.2 Two consequences of Eichmair's existence theorem
+
+[E1] = M. Eichmair, arXiv:0805.4454, [E2] = M. Eichmair, arXiv:0711.4139. For a set F ⊂ X of locally finite perimeter, |∂F| is the area of its reduced boundary in int X. Submodularity: |∂(F∪G)| + |∂(F∩G)| ≤ |∂F| + |∂G|.
+
+**Lemma 4.3.** Let (X,g,K) be smooth, connected, complete, one-ended, asymptotically flat (rates as in Section 0) with compact connected boundary ∂X; the DEC is not needed.
+ (a) Let U ⊂ int X be open, U ⊃ {|x| > ϱ} for some ϱ, ∂U = Γ a closed C² surface in int X, and H_Γ ≤ |tr_ΓK| for the normal pointing into U. Then int X contains a closed C^{2,α} surface Σ that separates ∂X from infinity with
+ H_Σ = |tr_ΣK|. So X violates rule (b).
+ (b) Let H_{∂X} < |tr_{∂X}K| at every point of ∂X. Then there is a closed C^{2,α} surface T ⊂ int X, T = ∂E for a compact E ⊂ X that contains a neighbourhood of ∂X, with
+ H_T = |tr_TK| (normal pointing out of E), and E is *outer-minimizing*: |∂E| ≤ |∂F| for every bounded F ⊃ E.
+ (c) If H_1(X;Z_2) = 0 and a closed surface Σ ⊂ int X separates ∂X from infinity, then a component of Σ does.
+
+*Proof.* For large ϱ the coordinate sphere {|x| = ϱ} has H = 2/ϱ + O(ϱ^{-1-q}) > |tr K| = O(ϱ^{-1-q}). [E1] works in a complete oriented manifold without boundary. Completeness is arranged by attaching to ∂X a half-cylinder ∂X×(−∞,0], with a smooth extension of (g,K) that is a product far out;
+only Ω̄ below matters. First let X be orientable.
+(a) Apply [E1, Theorem 1.1] to Ω = U∩{|x| < ϱ}, ∂_1Ω = {|x| = ϱ}, ∂_2Ω = Γ. It gives an open Ω' ⊂ Ω with ∂Ω' = ∂_1Ω ⊔ Σ, Σ a closed embedded C^{2,α} surface with H_Σ = |tr_ΣK|. A path from infinity to ∂X has to leave Ω'∪{|x| ≥ ϱ}, whose closure does not meet ∂X; it does so through Σ.
+(b) The same theorem with Ω = int X∩{|x| < ϱ}, ∂_2Ω = ∂X gives Ω' and T := Σ. T does not meet ∂X: let d be the signed distance to ∂X, d > 0 in X. Near a common point T is a graph {d = u}, u ≥ 0, and Ω' is one of its two sides, because ∂Ω' = ∂_1Ω ⊔ T; it is {d > u}, because Ω' contains no point with d < 0.
+So the normals of T and ∂X agree at the point, D²u ≥ 0 there, and H_T ≤ H_{∂X} < |tr K| = H_T, a contradiction. So T ⊂ int X; put E := X∖(Ω'∪{|x| ≥ ϱ}).
+The theorem says that T minimizes area with respect to variations in Ω̄'. This holds for all competitors of finite perimeter: for the regularized problems in [E1, Section 3] (regions E_ε, equation H = |tr K|_ε, graph function u on the complement of E_ε) the field ∇u/(1+|∇u|²)^{1/2} has length < 1 and divergence |tr K|_ε ≥ 0 and tends to the
+unit normal at ∂E_ε, so |∂E_ε| ≤ |∂F| if E_ε ⊂ F ⊂ {|x| ≤ ϱ}. If F ⊃ E, submodularity gives |∂(E_ε∩F)| ≤ |∂F|, and ε → 0 gives |∂E| ≤ |∂F| by lower semicontinuity. For general bounded F ⊃ E cut F along {|x| = ϱ}; as the spheres {|x| = ϱ'}, ϱ' ≥ ϱ, have H > 0, this does not increase the area.
+*Non-orientable X.* Let π: X̂ → X be the orientation double cover of the completed manifold and apply [E1, Theorem 5.1] to π^{-1}(Ω). It allows disconnected ∂_iΩ and gives the *outermost* region Ω̂', which is unique, hence invariant under the deck transformation. So Ω' := π(Ω̂') is open, ∂Ω' = ∂_1Ω ⊔ T with T closed, embedded and two-sided,
+H_T = |tr_TK|; in case (b), T does not meet ∂X by the comparison argument above. Apply [E1, Theorem 1.1] once more, to Ω̂' itself with ∂_2Ω̂' = π^{-1}(T) (a C² boundary is enough, and H = |tr K| is allowed). It gives a region that is contained in Ω̂' and, by the outermost property,
+contains Ω̂'; so it is Ω̂'. Hence Ω̂' is a limit of regularized regions, the calibration argument above applies to π^{-1}(E), and for bounded F ⊃ E we get 2|∂E| = |∂π^{-1}(E)| ≤ |∂π^{-1}(F)| = 2|∂F|.
+(c) As H_1(X;Z_2) = 0, every closed connected embedded surface Σ' ⊂ int X has zero mod-2 intersection number with every loop. So X∖Σ' has exactly two components, one on each side of Σ'. Let U' be the component of X∖Σ that contains the end.
+By the same fact U' lies on exactly one side of each component of ∂U', so a generic path changes its membership in U' at every crossing of ∂U'. A path from ∂X to infinity starts outside U' and ends in U'. So it crosses some component Σ' of ∂U' ⊂ Σ
+an odd number of times, and Σ' separates its two ends. ∎
+
+
+### 4.3 The contact theorem (for part (i))
+
+**Proposition 4.4.** Let (X,g) be a smooth connected complete one-ended asymptotically flat Riemannian 3-manifold with boundary S ≅ S², and let H_S be the mean curvature for the normal pointing into X. Let κ ≥ 0, ϱ_0 > 0, and X(ϱ_0) := {x ∈ X : dist(x,S) < ϱ_0}. Assume
+
+ (h1) 0 < H_S < 3;   (h2) |S| ≥ 12, and min(|D|,|S∖D|) ≤ ℓ(∂D)²/(3.5π) for every D ⊂ S with rectifiable boundary of length ℓ(∂D) ≤ 1;
+ (h3) every smoothly embedded 2-sphere in int X∩X(ϱ_0) separates X (that is, its complement in X is not connected);   (h4) R_g ≥ −κ² on X(ϱ_0);
+ (h5) A_0 ≤ 10^{-9} and κ_*²A_0 ≤ 1/80, where κ_*² := κ²+16/ϱ_0²,
+
+where A_0 is the least area enclosing S, defined in Step 0 (it has nothing to do with the constant A_0 of Section 3). Then A_0 is the area of a smooth closed minimal surface in int X that separates S from infinity.
+
+There is no tensor K in this statement and no bound on the curvature from above. The conditions (h3), (h4) concern only the neighbourhood X(ϱ_0); by (h5) its width ϱ_0 may be as small as 36√A_0 (if κ = 0). (h3) holds if H_1(X;Z_2) = 0. For K = 0, R_g ≥ 0, S round and H_S ≤ η < 2 the exclusion of contact is contained in the solution of Physics Commons PC-6431 (X. Bai, issue #5950), by
+harmonic functions; the proof below is different (capillary surfaces, stability and the Gauss–Bonnet theorem, localized by Lemma 4.5).
+
+*Step 0 (hull).* Attach to X a collar N = S×[−σ_0,0], with a smooth extension of g, and let d be the signed distance to S, d > 0 in X; σ_0 is so small that d is smooth on {|d| ≤ σ_0}. Put X^+ := X∪N.
+All sets have finite perimeter; boundaries and areas are taken in the interior of X^+. Let A_0 := inf|∂F| over bounded F ⊃ N. Large coordinate spheres have positive mean curvature, so cutting F along {|x| = ϱ_∞} does not increase |∂F| (ϱ_∞ fixed, large).
+Hence the infimum is attained, and every minimizer lies in {|x| ≤ ϱ_∞}. Fix a minimizer E_0 and T := ∂E_0; |T| = A_0.
+
+Let Z be a smooth vector field on X^+ with |Z| ≤ 1, Z = ∇d near S, Z = 0 near d = −σ_0 and for d ≥ σ_0, and C_1 := sup|div Z|. The divergence theorem on N∖F gives |∂N| ≤ |∂(N∩F)| + C_1|N∖F|. With submodularity and |∂E_0| ≤ |∂(N∪F)|,
+
+    (4.1)  |∂E_0| ≤ |∂F| + C_1|N∖F|    for all bounded F that contain {d ≤ −σ_0+ϵ} for some ϵ > 0.
+
+So E_0 is an almost minimizer, and T is a compact embedded C^{1,1/2} surface without singular points (dimension 3 < 8; e.g. [E2, Theorem A.1 and Remark A.3] with the references there). Since E_0 ⊃ N, T lies in {d ≥ 0} and is tangent to S at common points. Near such a point T
+is a graph d = u(x) ≥ 0 over S. Pushing T outwards does not decrease the area, and by (4.1) pushing it inwards by a small function φ ≥ 0 decreases the area by at most C_1∫φ to first order. So the weak mean curvature of T satisfies 0 ≤ H_T ≤ C_1, and by elliptic regularity
+u ∈ W^{2,p} for all p < ∞. Away from S, T is a smooth minimal surface. As D²u = 0 almost everywhere on {u = 0}:
+
+    (4.2)  T ∈ W^{2,p} for all p < ∞,   H_T = 0 on T∖S,   H_T = H_S > 0 a.e. on T∩S.
+
+*Connectedness.* E_0 and X^+∖E_0 are connected: a component of E_0 that does not contain N could be removed from E_0, and a bounded component of X^+∖E_0 could be added to it, and both would decrease |∂E_0|. (T need not be connected.)
+
+If T∩S = ∅, then T is the minimal surface that we want. **From now on we assume that there is a point q ∈ T∩S, and derive a contradiction.**
+
+*Step 1 (making room).* For 0 < σ < σ_0/2 put S_σ := {d = −σ}, N_σ := {d ≤ −σ}, X_σ := {d ≥ −σ} = X^+∖int N_σ, and let A_σ be the least area of ∂F over bounded F ⊃ N_σ. X, E_0 and q are fixed and σ → 0; o(1) is a quantity that tends to 0 with σ, uniformly in the
+parameters η, λ and the sets Ω, E below. Let d_σ be the distance to S_σ in X_σ and X_σ(ϱ_0) := {d_σ < ϱ_0}; it is contained in {−σ ≤ d ≤ 0}∪X(ϱ_0). For small σ, S_σ has the property (h1) and (h2) in the form |S_σ| ≥ 11.9, min(|D|,|S_σ∖D|) ≤ ℓ(∂D)²/(3π) if ℓ(∂D) ≤ ½;
+R_g ≥ −κ_σ² on X_σ(ϱ_0) with κ_σ² = κ²+o(1); and every embedded 2-sphere in int X_σ∩X_σ(ϱ_0) separates X_σ (a diffeomorphism X_σ → X that is the identity on {d ≥ √σ} and maps {d ≤ √σ} to {0 ≤ d ≤ √σ} sends it into X(ϱ_0)). By (4.1) for a minimizer F of A_σ,
+
+    (4.3)  A_0 − o(1) ≤ A_σ ≤ A_0.
+
+There are smooth closed surfaces T' = T'_σ, converging to T in C¹, with
+
+    (4.4)  T' ⊂ {dist(·,T) ≤ σ/8},   H_{T'} ≥ −σ²,   |T'| ≤ A_0+σ.
+
+Proof: write T as a graph of w ∈ W^{2,p}, p > 4, over a smooth surface T° close to T; H[w] = a^{jk}(x,w,Dw)D_jkw + b(x,w,Dw) with smooth a,b. Let w_ϵ := Σ_iψ_i(w)_{ϵ,i} with a partition of unity (ψ_i) and mollifications (·)_{ϵ,i} in charts. As w ∈ C^{1,1−2/p}, the commutator
+(a^{jk}(·,w,Dw)D_jkw)_{ϵ,i} − a^{jk}(·,w_ϵ,Dw_ϵ)(D_jkw)_{ϵ,i} is ≤ Cϵ^{1−2/p}ϵ^{−2/p}‖D²w‖_{L^p} → 0 uniformly, so H[w_ϵ] = Σψ_i(H[w])_{ϵ,i} + o(1) ≥ −o(1), because H[w] = H_T ≥ 0 a.e. by (4.2). Take ϵ small depending on σ.
+
+Let E' ⊃ N_σ be the compact region with boundary T' that is C¹-close to E_0, and Y := E'∩X_σ. Y is compact with smooth boundary S_σ⊔T', dist(S_σ,T') ≥ σ/2, and X^+∖E' is connected and adjacent to every component of T'. For Ω ⊂ Y let
+
+    𝒲 := ∂Ω∩int Y,   s = s(Ω) := |∂Ω∩S_σ|,   t = t(Ω) := |∂Ω∩T'|
+
+(traces on ∂Y; |𝒲| is the area). E'∖Ω contains N_σ, up to a null set, and its boundary has area |𝒲| + (|T'|−t) + s. Hence, with δ_σ := |T'|−A_σ ∈ [0,o(1)],
+
+    (4.5)  t(Ω) ≤ s(Ω) + |𝒲| + δ_σ    for all Ω ⊂ Y.
+
+*Step 2 (capillary surfaces: regularity and second variation).* Let G be Y or X_σ and consider functionals 𝓕(Ω) = |𝒲| − cosγ_T·t − cosγ_S·s for Ω ⊂ G, with constants γ_S,γ_T ∈ (0,π) (no t-term if G = X_σ).
+𝓕 is lower semicontinuous in L¹. (Let Z be a smooth field with |Z| ≤ 1, supported near one wall and equal to the outward normal of G on it. Then |𝒲| − cosγ·(area of the trace on this wall) = ∫_𝒲(1+cosγ⟨Z,N⟩) − cosγ∫_Ωdiv Z; the first integrand is convex in N, the normal of 𝒲 pointing out of Ω, and ≥ 1−|cosγ| > 0, so Reshetnyak's theorem
+applies. The two walls have positive distance and are treated at once.)
+Minimizers (when they exist) are regular: the closure of 𝒲 is a compact smooth embedded minimal surface W, ∂W = W∩∂G, W meets S_σ and T' at the angles γ_S, γ_T measured inside Ω, and ∂W is the boundary of
+the traces of Ω. References: G. De Philippis, F. Maggi, arXiv:1402.0549, Theorem 1.10 (almost-minimizers of (Φ,σ) in a half-space for regular elliptic integrands Φ, so in charts also for Riemannian metrics: C^{1,1/2} up to the boundary outside a set of ℋ^{1}-measure zero, contact set = boundary of the trace) with Lemma 6.1 (reduction to σ = 0), and
+arXiv:1407.4834, Theorem 1.5 (the boundary singular set has ℋ^{0}-measure zero in dimension 3, so it is empty); in the interior the regularity is classical. Smoothness then follows from elliptic theory for the minimal surface equation with an oblique boundary condition.
+
+Let φ be a smooth function on W and Ω_τ, |τ| small, a smooth variation of a minimizer Ω in G with initial normal speed φ (normal N pointing out of Ω). (Such variations exist: W is transversal to ∂G.) Then
+
+    (4.6)  𝓕(Ω_τ) = 𝓕(Ω) + ½Q(φ)τ² + O(|τ|³),   d/dτ s(Ω_τ)|_{τ=0} = (1/sinγ_S)∫_{W∩S_σ}φ,
+    (4.7)  Q(φ) = Σ_V J_V(φ) − ½∫_W(R_g+|A|²)φ² + (1/sinγ_S)∫_{W∩S_σ}H_{S_σ}φ² − (1/sinγ_T)∫_{W∩T'}H_{T'}φ²,
+           J_V(φ) := ∫_V(|∇φ|²+K_Vφ²) + ∫_{∂V}k_gφ²,
+
+where the sum is over the components V of W, K_V is the Gauss curvature of V, k_g the geodesic curvature of ∂V for the outer conormal n of V (k_g = 1 for the unit disc), H_{S_σ} refers to the normal into G and H_{T'} to the normal out of G. This is the second variation formula for capillary surfaces (Ros–Souam; in the form of
+C. Li, arXiv:1710.08067, formula for d²F/dt²): Q = ∫(|∇φ|²−(|A|²+Ric(N,N))φ²) − ∮qφ², q = II(ν̄,ν̄)/sinγ + cotγ A(ν,ν); insert the Gauss equation |A|²+Ric(N,N) = ½(R_g+|A|²) − K_V (W is minimal) and the identity k_g + q = H_{∂G}/sinγ (H_{∂G} for the normal out of G, W minimal).
+Q(φ) and the derivative of s are continuous in φ with respect to the H¹(W)-norm. So they make sense for Lipschitz φ, and such φ can be replaced by smooth ones with an arbitrarily small error; below this is done tacitly. For φ = 1 on V the Gauss–Bonnet formula gives J_V(1) = 2πχ(V).
+`checks/check_second_variation.py` tests (4.6), (4.7), including the signs, by numerical differentiation for constant and non-constant φ, in flat and in curved axisymmetric metrics (it includes a volume term, so that arbitrary surfaces of revolution can be used as W), and `checks/check_contact.py` does so for φ = 1 on catenoids; the reviewer's independent scripts `reviews/lower_b_checks_i/t1_second_variation_curved.py`
+and `t9_nonaxisymmetric.py` do the same for constant φ in other curved metrics and, in flat space, without symmetry.
+
+The term J_V sees the whole component V, which may leave the region where the curvature is controlled. The next lemma removes the far part of V. It contains no assumption on the curvature of V.
+
+**Lemma 4.5 (cut-off).** Let V be a compact connected surface with a smooth metric and smooth boundary ∂V = ∂_1V ⊔ ∂_2V, both unions of boundary circles, ∂_1V ≠ ∅ (∂_2V = ∅ is allowed). Let f: V → [0,∞) be 1-Lipschitz, f = 0 on ∂_1V, and ϱ_0 > 0 with max_V f ≥ ϱ_0. Then for every δ' > 0 there is a Lipschitz function
+φ: V → [0,1] with φ = 0 on {f ≥ ϱ_0}, φ ≥ 1−δ' on ∂_1V, and J_V(φ) ≤ 8|V|/ϱ_0².
+
+*Proof.* (a) *Domain.* Let δ > 0 be small, f̃ ∈ C^∞(V) with |f̃−f| < δ and |∇f̃| ≤ 1+δ, and let ϱ' ∈ (ϱ_0−3δ,ϱ_0−2δ) be a regular value of f̃ and of f̃|_{∂V}. Let 𝒟 be the union of the components of {f̃ < ϱ'} that meet ∂_1V (note f̃ < δ on ∂_1V), and Γ := ∂𝒟∩{f̃ = ϱ'}. The closure of every component of 𝒟 meets Γ; otherwise
+this component would be open and closed in V, hence V, against max f ≥ ϱ_0. 𝒟̄ is a compact surface with piecewise smooth boundary; its corners are the points of Γ∩∂_2V, with angles in (0,π). Put ϱ_1 := ϱ'−δ and ϱ_2 := ϱ_1−δ ≥ ϱ_0−5δ.
+
+(b) *The function v.* For ε ∈ (0,1] let v = v_ε minimize ∫_𝒟(ε²+|∇v|²)² among the v ∈ W^{1,4}(𝒟) with v = 0 on ∂_1V and v = ϱ_1 on Γ. It exists, is unique, and 0 ≤ v ≤ ϱ_1. The function min((f̃−δ)^+,ϱ_1) is a competitor, so by the Cauchy–Schwarz inequality
+
+    (L1)  ∫_𝒟|∇v|² ≤ |𝒟|^{1/2}(∫_𝒟(ε²+|∇v|²)²)^{1/2} ≤ (ε²+(1+δ)²)|V|.
+
+As 4 > 2 = dim V, v is Hölder continuous on 𝒟̄ with a bound independent of ε. So {v ≤ ϱ_2} is a compact set that does not meet Γ. Near this set v is smooth up to ∂_1V and ∂_2V, by the classical regularity theory for non-degenerate variational integrals of this type (Dirichlet condition on ∂_1V, natural condition on ∂_2V), and
+
+    (L2)  div((ε²+|∇v|²)∇v) = 0,   v = 0 on ∂_1V,   ∂_nv = 0 on ∂_2V.
+
+(c) *The function φ.* Let φ_0(z) := cos(πz/(2ϱ_2)) for 0 ≤ z ≤ ϱ_2 and φ_0(z) := 0 for z > ϱ_2, ψ := φ_0², t := |∇v|, ω := t²/(ε²+t²), and φ := φ_0(v)√ω on 𝒟, φ := 0 on V∖𝒟. Then φ is Lipschitz, 0 ≤ φ ≤ 1 and φ = 0 on {f ≥ ϱ_0}. The function ψ is C^{1,1}, and ψ'(0) = 0.
+Where ∇v ≠ 0 let ν := ∇v/t, ∇^⊥t the part of ∇t orthogonal to ν, and Z := ∇_νν−ν div ν. For every unit vector field ν on a surface, div Z = K_V. By (L2), t div ν + m∂_νt = 0 with m := 1+2ω, so Δv = −2ω∂_νt, and
+
+    ⟨∇v,Z⟩ = −t div ν = m∂_νt,   ⟨∇t,Z⟩ = (|∇^⊥t|²+m(∂_νt)²)/t.
+
+With ω' := dω/dt = 2ε²t/(ε²+t²)² (so tω' = 2ω(1−ω)) a direct calculation gives
+
+    (L3)  |∇φ|²+K_Vφ² = div(φ²Z) + (3/2)div(ωψ'(v)∇v) + ωt²(φ_0'²−(3/2)ψ'')(v) − (3/2)ψ'(v)ω't∂_νt − ψ(v)(ω'/t)[(∂_νt)²(m−(1−ω)/2)+|∇^⊥t|²(1+ω)/2].
+
+(K_Vφ² = div(φ²Z)−⟨∇φ²,Z⟩, |∇φ|² = φ_0'²ωt²+½ψ'ω't∂_νt+ψω'²|∇t|²/(4ω), and the terms linear in ∂_νt add up to −3ω²ψ'∂_νt = (3/2)ωψ'Δv = (3/2)[div(ωψ'∇v)−ωψ''t²−ψ'ω't∂_νt]. `checks/check_cutoff.py` verifies (L3), div Z = K_V and the boundary identities used below with computer algebra.) As m ≥ 1, the bracket is ≥ ½(∂_νt)², and
+|(3/2)ψ'ω't∂_νt| ≤ ½ψ(ω'/t)(∂_νt)²+(9/8)(ψ'²/ψ)ω't³, where ψ'²/ψ = 4φ_0'² and ω't³ = 2ε²ω² ≤ 2ε². Hence
+
+    (L4)  |∇φ|²+K_Vφ² ≤ div(φ²Z) + (3/2)div(ωψ'(v)∇v) + ωt²(φ_0'²−(3/2)ψ'')(v) + 9ε²φ_0'(v)².
+
+Here φ²Z = ψ(v)(½∇|∇v|²−Δv∇v)/(ε²+|∇v|²) extends to a Lipschitz field on 𝒟, also across zeros of ∇v. At almost every zero of ∇v the derivatives of the Lipschitz functions and fields ∇v, φ, φ²Z, ωψ'∇v vanish, so (L4) holds there as well.
+
+Integrate (L4) over 𝒟; all terms vanish near Γ. On ∂_1V, where ∇v ≠ 0, we have ν = −n and ⟨Z,n⟩ = div ν = −k_g; on ∂_2V, ν is tangential and ⟨Z,n⟩ = ⟨∇_νν,n⟩ = −k_g; where ∇v = 0 we have φ = 0. So ∫_{∂V}φ²⟨Z,n⟩+∫_{∂V}k_gφ² = 0. The second field has no flux through ∂V, since ψ'(0) = 0 and ∂_nv = 0 on ∂_2V.
+Finally φ_0'²−(3/2)ψ'' = (π²/ϱ_2²)(¾−(5/4)sin²(πz/(2ϱ_2))) ≤ 3π²/(4ϱ_2²) on [0,ϱ_2). With (L1),
+
+    J_V(φ) ≤ (3π²/(4ϱ_2²))(ε²+(1+δ)²)|V| + 9ε²π²|V|/(4ϱ_2²).
+
+As 3π²/4 < 7.41, this is ≤ 8|V|/ϱ_0² if δ and then ε are small.
+
+(d) *φ on ∂_1V.* There φ = t/(ε²+t²)^{1/2} with t = |∂_nv|, so we need a lower bound for |∂_nv_ε| that does not depend on ε. By (L2), a^{ij}∇_i∇_jv = 0 with a = g_V^{-1}+2ων⊗ν, g_V^{-1} ≤ a ≤ 3g_V^{-1}. So v is a nonnegative solution of a linear equation in non-divergence form without a term of order zero, whose ellipticity constants and coefficient bounds do not depend on ε,
+and v ≥ ϱ_1/2 in a neighbourhood of Γ that does not depend on ε. The Harnack inequality of Krylov and Safonov, used along chains of discs in the interior of 𝒟, gives v ≥ c > 0 on {z = τ_0}, where z is the distance to ∂_1V and τ_0 > 0 is small and fixed. For large α (depending on V only) the function b := c(e^{αz}−1)/(e^{ατ_0}−1) satisfies
+a^{ij}∇_i∇_jb > 0 on {0 < z < τ_0}. By the maximum principle v ≥ b there, so |∂_nv_ε| ≥ c_V > 0 on ∂_1V for all ε, and φ ≥ 1−δ' on ∂_1V for small ε. ∎
+
+(The regularity theory in (b) and the Harnack inequality in (d) are classical theorems that we quote without re-proving them. `checks/check_cutoff.py` also tests the lemma numerically: J_V(φ) for solutions of (L2) on curved rectangles, and the minimum of J_V over all admissible φ on random surfaces with holes.)
+
+*Step 3 (walls between S and T').* Let η_1 := 24√A_0 ≤ 1/800, η_0 := √A_0, and for 0 ≤ η ≤ η_1, Ω ⊂ Y,
+
+    F_η(Ω) := |𝒲| − ½t + (½−η)s,   that is  cosγ_T = ½,  cosγ_S = −(½−η);   sinγ_T, sinγ_S ≥ √3/2.
+
+(3a) By (4.5), F_η(Ω) ≥ ½|𝒲| − ηs − ½δ_σ. If F_η(Ω) ≤ 0, then also ½t ≥ (½−η)s, so
+
+    (4.8)  |𝒲| ≤ 2ηs+δ_σ,   t ≥ (1−2η)s,   s ≤ |T'|/(1−2η) ≤ 2A_0 (σ small).
+
+(3b) As F_η(∅) = 0, minimizers exist (the sets with F_η ≤ 0 have bounded perimeter) and satisfy (4.8). The function G(η) := −min F_η is the supremum of the affine functions η ↦ −|𝒲|+½t−½s+ηs. So G is convex and nondecreasing, G ≥ 0, G(0) ≤ ½δ_σ, and s(Ω) is a subgradient of G at η for every
+minimizer Ω of F_η.
+
+(3c) *G(η_0) ≥ c_0 with c_0 > 0 independent of σ.* Near q, T is a graph d = u over S with u(q) = 0, Du(q) = 0, so u ≤ Cϱ^{3/2} on the disc D_ϱ ⊂ S of radius ϱ around q. Let Ω be the part of Y over D_ϱ. As σ → 0, s(Ω) → |D_ϱ|, liminf t(Ω) ≥ (1−Cϱ^{3/2})|D_ϱ|,
+limsup|𝒲| ≤ Cϱ·ϱ^{3/2}. So limsup_{σ→0} F_{η_0}(Ω) ≤ Cϱ^{5/2} − η_0|D_ϱ|, which is < 0 if ϱ is small. Fix such a ϱ and let −2c_0 be this bound.
+Consequently, for η ∈ [η_0,η_1] and every minimizer Ω of F_η, s(Ω) ≥ (G(η)−G(0))/η ≥ (c_0−½δ_σ)/η_1 ≥ s_0 := c_0/(2η_1) > 0 for small σ.
+
+(3d) *Pockets.* Let Ω minimize F_η, η ∈ [η_0,η_1]. Call a component V of W a *cap* if V is a disc with ∂V ⊂ S_σ and V ⊂ X_σ(ϱ_0). A cap V separates X_σ into exactly two components, one on each side of V: let Δ ⊂ S_σ be a disc with ∂Δ = ∂V. After smoothing the edge and pushing V∪Δ slightly into the interior we get
+an embedded 2-sphere in int X_σ∩X_σ(ϱ_0), which separates X_σ by (h3). So every loop in int X_σ meets it, and hence also V, an even number of times.
+The set (X_σ∖Y)∪T' is connected (Step 1) and disjoint from V; let U_V ⊂ Y be the component of X_σ∖V that does not contain it. Then Ω∩U_V = ∅: otherwise
+replace Ω by Ω∖U_V. This creates no new boundary, removes W∩U_V from 𝒲, and also V if Ω lies on the side of U_V near V; t does not change and s does not increase. So F_η strictly decreases, unless W∩U_V = ∅ and Ω lies on the other side of V; but then Ω∩U_V has no boundary in the connected set U_V and
+is empty near V, so it is empty.
+So no component of W meets U_V. If V' is another cap, U_V and U_{V'} are disjoint: U_V is connected and disjoint from V', so otherwise U_V ⊂ U_{V'}, hence V ⊂ closure(U_{V'})∖V' = U_{V'}, which is excluded.
+Fill the pockets: Ω̂ := Ω∪⋃_V(U_V∪V), V running over the caps. Let D := Ω∩S_σ, D̂ := Ω̂∩S_σ ⊃ D (traces), and let W_J be the union of the components of W that meet S_σ and are not caps. Then ∂Ω̂∩int Y ⊂ W, t(Ω̂) = t(Ω), and ∂D̂ = W_J∩S_σ. Put ℓ_J := ℓ(∂D̂).
+
+*Test functions.* For every δ' > 0 and every component V of W_J there is a Lipschitz function φ_V: V → [0,1] with φ_V = 0 on {d_σ ≥ ϱ_0}, φ_V ≥ 1−δ' on V∩S_σ and J_V(φ_V) ≤ 8|V|/ϱ_0². If V ⊄ X_σ(ϱ_0), this is Lemma 4.5 with f = d_σ|_V, ∂_1V = V∩S_σ, ∂_2V = V∩T'. If V ⊂ X_σ(ϱ_0), take φ_V = 1:
+V has nonempty boundary and is not a disc (a disc that meets S_σ has its only boundary circle there, so it would be a cap), hence J_V(1) = 2πχ(V) ≤ 0.
+
+(3e) *If s < 0.95A_0, then ℓ_J ≥ ½√s* (σ small, η ∈ [η_0,η_1], Ω a minimizer). Suppose ℓ_J < ½√s; this is < ½ by (4.8). By (h2) on S_σ, min(|D̂|,|S_σ∖D̂|) ≤ ℓ_J²/(3π) < s/(12π) < s/37, and |D̂| ≥ |D| = s, so |S_σ∖D̂| < s/37. Apply (4.5) to Y∖Ω̂:
+|T'|−t ≤ s/37+|𝒲|+δ_σ. Add (4.5) for Ω and use (4.8): |T'| ≤ (1+1/37)s+2|𝒲|+2δ_σ ≤ (1+1/37+4η_1)s+4δ_σ. As 1/(1+1/37+1/200) ≥ 0.96 and |T'| ≥ A_0−o(1), s ≥ 0.95A_0 for small σ.
+
+(3f) *Growth.* Let η ∈ (η_0,η_1) be a point where G has a second-order expansion (almost every point, G being convex), Ω a minimizer of F_η, so s = s(Ω) = G'(η), and let s < 0.95A_0. Use (4.6) with φ = φ_V on the components V of W_J and φ = 0 on the other components, and x := ℓ_J/sinγ_S. By (3e),
+x ≥ ℓ_J ≥ ½√s ≥ ½√s_0. As φ is supported in X_σ(ϱ_0), (4.7), (h1), (h4) and (4.4) give
+
+    Q(φ) ≤ 3x + ½(κ_σ²+16/ϱ_0²)|W_J| + (2/√3)σ²ℓ_T,   ℓ_T := ℓ(W_J∩T').
+
+Second term: by (4.8) it is ≤ κ_*²ηs+o(1), and κ_*²ηs ≤ κ_*²·24√A_0·√(2A_0)·√s ≤ 48√2κ_*²A_0x ≤ 0.85x. Third term: let Z_0 be a fixed smooth vector field on X^+ that differs by less than 1/10 from the outward unit normal of T along T, and ζ a cutoff function, ζ = 1 on T', ζ = 0 at distance ≥ σ/4 from T',
+|∇ζ| ≤ 8/σ. For small σ, Z_0 is 1/5-close to the outward normal N_{T'} along T'. The outer conormal n of W along T' has ⟨n,N_{T'}⟩ = sinγ_T = √3/2, so ⟨Z_0,n⟩ ≥ ½, and the first variation formula for the minimal surface W_J gives ½ℓ_T ≤ ∫_{W_J}div_W(ζZ_0) ≤ (C/σ)|W_J|. So σ²ℓ_T ≤ Cσ|W_J| = o(1).
+Since x ≥ ½√s_0 with s_0 independent of σ, all o(1) terms together are ≤ 0.1x for small σ, and Q(φ) ≤ 4x.
+
+By (4.6), s(Ω_τ) grows at the rate x' ∈ [(1−δ')x,x] at τ = 0. For small |h| take τ = h/4 in Ω_τ. As F_{η+h} = F_η − hs(·), (4.6) gives G(η+h) ≥ −F_{η+h}(Ω_τ) ≥ G(η) + hs + hτx' − 2xτ² − C|h|³ ≥ G(η) + hG'(η) + (1/8−δ'/4)xh² − C|h|³. As δ' > 0 is arbitrary (η and Ω are fixed),
+
+    (4.9)  G''(η) ≥ x/4 ≥ √s/8    for almost every η ∈ (η_0,η_1) with s = G'(η) < 0.95A_0.
+
+(3g) If G' < 0.95A_0 on all of (η_0,η_1), then √G' is nondecreasing with derivative ≥ 1/16 almost everywhere, so √(G'(η)) → a limit ≥ (η_1−η_0)/16 = (23/16)√A_0 > √(0.95A_0) as η → η_1, a contradiction. So there are a point η_* ∈ (η_0,η_1) at which G is differentiable and a minimizer Ω_* of F_{η_*} with
+s_* := s(Ω_*) ≥ 0.95A_0. By (4.8), |𝒲_*| ≤ 2η_1s_*+δ_σ and t_* ≥ (1−2η_1)s_*.
+
+*Step 4 (a price λ for leaving S_σ uncovered).* For bounded E ⊂ X_σ and 0 < λ ≤ 1 let P_λ(E) := |∂E∩int X_σ| + λ|S_σ∖∂E|, where S_σ∖∂E is the part of S_σ that is not covered by the trace of E, and g(λ) := inf_E P_λ(E). Since P_1(E) = |∂(E∪N_σ)|, g(1) = A_σ. The function g is concave and nondecreasing.
+For λ < 1 minimizers E_λ exist (cut along {|x| = ϱ_∞} as in Step 0) and Step 2 applies with cosγ_S = λ. Put s(λ) := |S_σ∖∂E_λ|; it is a supergradient of g at λ, so it is nonincreasing in λ, and λs(λ) ≤ g(λ) ≤ A_σ ≤ A_0. Also g(1) ≤ P_1(E_λ) = g(λ)+(1−λ)s(λ), so g is continuous at 1.
+
+(4a) Use E = Y∖Ω_* as a competitor: g(λ) ≤ |𝒲_*|+|T'|−t_*+λs_* ≤ |T'| − (1−λ−4η_1)s_* + δ_σ. With λ_0 := 0.7 and 4η_1 ≤ 1/200: g(λ_0) ≤ (1−0.295·0.95)A_0+o(1) ≤ 0.725A_0. So s(λ) ≤ g(λ_0)/λ_0 ≤ 1.036A_0 for λ ≥ λ_0, and
+
+    (4.10)  ∫_{0.7}^1 s(λ)dλ = g(1)−g(0.7) ≥ A_σ−0.725A_0 ≥ 0.274A_0    (σ small).
+
+(4b) Let λ ∈ (0.7,0.999) be a point where g has a second-order expansion, Σ^i the components of the closure of ∂E_λ∩int X_σ, ℓ_i := ℓ(Σ^i∩S_σ), sinγ = √(1−λ²) ≥ 0.044, s = s(λ). Then
+
+    (4.11)  Σ_iℓ_i² ≥ 3πs.
+
+Let D := S_σ∖∂E_λ, with boundary curves c_1,…,c_k of lengths L_j. If some L_j > ½, (4.11) holds because 3πs ≤ 3π·1.036·10^{-9}. Otherwise c_j bounds a disc Δ_j ⊂ S_σ with |Δ_j| ≤ L_j²/(3π), by (h2). If ΣL_j² ≥ 1, we are done as before. Otherwise Σ|Δ_j| < 1, any two of the Δ_j are disjoint or
+nested, so S_σ∖⋃Δ_j is connected; it contains no boundary point of D and has area > 10 > |D|, so it does not meet D. Hence s ≤ Σ|Δ_j| ≤ ΣL_j²/(3π) ≤ Σℓ_i²/(3π).
+
+(4c) Let q_i := 2π+3ℓ_i/sinγ+½(κ_σ²+16/ϱ_0²)|Σ^i|. If ℓ_i > 0, there is as in (3d) a Lipschitz function φ^i: Σ^i → [0,1] with φ^i = 0 on {d_σ ≥ ϱ_0}, φ^i ≥ 1−δ' on Σ^i∩S_σ and J_{Σ^i}(φ^i) ≤ 2π+8|Σ^i|/ϱ_0²: take φ^i = 1 if Σ^i ⊂ X_σ(ϱ_0) (then J = 2πχ(Σ^i) ≤ 2π), and Lemma 4.5 with ∂_2V = ∅ otherwise.
+Move E_λ outwards with normal speed (ℓ_i/(q_isinγ))φ^i on Σ^i (speed 0 if ℓ_i = 0). By (4.6) the uncovered area decreases at a rate ≥ (1−δ')x, x := Σ_i(ℓ_i/sinγ)²/q_i, and by (4.7) and (h4), Q ≤ Σ(ℓ_i/(q_isinγ))²q_i = x. With τ = h > 0,
+g(λ+h) ≤ P_{λ+h}(E_τ) ≤ g(λ)+hs−(1−δ')hτx+½xτ²+Ch³ = g(λ)+hs−(½−δ')xh²+Ch³. As δ' > 0 is arbitrary, −g''(λ) ≥ x.
+Put ℓ_* := 5√A_0. We have |Σ^i| ≤ g(λ) ≤ A_0, so if ℓ_i ≤ ℓ_* then q_i ≤ 2π+15√A_0/0.044+½κ_*²A_0+o(1) ≤ 2π+0.11. If all ℓ_i ≤ ℓ_*, then x ≥ 3πs/((1−λ²)(2π+0.11)) by (4.11). If some ℓ_i > ℓ_*, then, since y²/(c+c'y) increases in y > 0, x ≥ 25A_0/((1−λ²)(2π+0.11)), and
+25A_0 ≥ 6πA_0 ≥ 3πs. In both cases
+
+    (4.12)  −s'(λ) ≥ 1.47 s(λ)/(1−λ²)    for almost every λ ∈ (0.7,0.999).
+
+(4d) As s is nonincreasing, (4.12) gives s(λ) ≤ 1.036A_0·w(λ)^{0.735}, w(λ) = (1.7/0.3)(1−λ)/(1+λ) ≤ (1−λ)/0.3, on (0.7,0.999), and s(λ) ≤ 1.036A_0 on [0.999,1). So ∫_{0.7}^1s dλ ≤ 1.036A_0(0.3/1.735+0.001) ≤ 0.181A_0. This contradicts (4.10). So T∩S = ∅. ∎
+
+The numerical constants of Steps 3 and 4 (and of 4.4) are verified in interval arithmetic in `checks/check_contact.py`. Step 3 uses walls that start at S and either have χ ≤ 0 or leave X(ϱ_0), so that no term 2π enters; it shows that a hull that touches S must enclose, together with a wall of tiny area, a part of S of almost the full area A_0.
+Step 4 shows that this is too expensive.
+
+### 4.4 Proof of Theorem 4.1(i)
+
+Rescaled units. Let r be small, X ∈ 𝒜_r(c_ε), and suppose m(X) < (1−ε)m_*r². By Theorem 3.1, ∂X is enclosed by a surface of area ≤ C_εr⁴ in int X. We verify the hypotheses of Proposition 4.4 for (X,g_X), S = ∂X. The metric of S is γ_r = σ+O(r²) in C², and H_S = 2+O(r²); on the
+round unit sphere ℓ² ≥ A(4π−A) for the smaller area A, so A ≤ ℓ²/(4π−0.2) if ℓ ≤ 1. This gives (h1), (h2) for small r. In rescaled units the definition of 𝒜_r(c_ε) says that (h3) and (h4) hold with ϱ_0 := r²/c_ε and κ := c_εr^{-2}. A_0 ≤ C_εr⁴ ≤ 10^{-9} for small r, and
+κ_*²A_0 = (c_ε²+16c_ε²)r^{-4}A_0 ≤ 17c_ε²C_ε = 1/80. Hence there is a smooth closed minimal surface T = ∂E_0 ⊂ int X (possibly disconnected) that separates ∂X from infinity. As H_T = 0 ≤ |tr_TK|, Lemma 4.3(a) with U = X∖E_0 shows that X violates rule (b). ∎
+
+### 4.5 Proof of Theorem 4.1(ii)
+
+Suppose the statement fails for some ε and Λ. Then there are r_n → 0 and X_n ∈ ℬ_{r_n}(Λ) with m(X_n) < (1−ε)V√(a²−|b|²)r_n³. **We measure lengths on X_n in units of r_n³.** Write S_n := ∂X_n and d for the distance to S_n. By Theorem 3.1 there is a smooth closed connected surface Γ_n ⊂ int X_n that
+separates S_n from infinity with area |Γ_n| ≤ C_ε. (In this subsection A denotes second fundamental forms, not areas; Scal is the scalar curvature, and the letter R is a radius.) Moreover:
+
+ (a) the metric γ_n of S_n is r_n^{-4}(σ+O(r_n²)). So for every fixed R the exponential coordinates x of γ_n exist on all discs of radius 8R in S_n for n ≥ n(R), and there γ_n → δ in C²; also K_{γ_n} → 0, and H_{S_n} → 0 with its first two derivatives, tr_{S_n}K → 0, uniformly;
+ (b) the normal exponential map of S_n is a diffeomorphism on S_n×[0,1/Λ), and |∇^jRm| ≤ Λ, j = 0,1, on its image.
+
+c, C, c_i, C_i denote positive constants that depend only on Λ; o(1) → 0 as n → ∞ for fixed R. Nothing is assumed about K in X_n.
+
+*Collar.* On S_n×[0,1/Λ) the metric is dd²+γ_d, where γ_d is the metric of the parallel surface at distance d; A_d and H_d are its second fundamental form and mean curvature with respect to ∂_d. There is d_0 ∈ (0,1/Λ), depending only on Λ, such that for n ≥ n(R), in the coordinates (x,d) ∈ D_{8R}×[0,d_0],
+
+    (4.13)  ½δ ≤ γ_d ≤ 2δ,   |γ_d−δ| ≤ o(1)+Cd,   |∂_xγ_d| ≤ C,   |A_d| ≤ C,   H_d ≤ o(1)+Cd.
+
+Proof: the Gauss equation |A_0|² = H_0²−2K_{γ_n}+Scal−2Ric(ν,ν) bounds A_0 (K_{γ_n} is the Gauss curvature). By the Codazzi equation the trace-free part Å_0 satisfies div Å_0 = ½dH_0+Ric(ν,·)^T, whose right side is bounded in C^{0,1} because |∇Ric|, |A_0||Ric| ≤ C. In dimension 2, div on trace-free symmetric tensors is an elliptic operator of
+Cauchy–Riemann type, so interior Schauder estimates give |∇A_0| ≤ C. The Riccati equation for A_d bounds A_d for d ≤ d_0, and after differentiation in x it gives, together with ∂_dγ_d = 2A_d, a linear system of ODEs in d with bounded coefficients for (∂_xγ_d,∂_xA_d). Finally ∂_dH_d = −|A_d|²−Ric(∂_d,∂_d) ≤ C.
+
+Let v be a function on a domain in D_{8R}, |Dv| ≤ 1, and let H[v] be the mean curvature of the graph {d = v(x)} for the upward normal. The divergence of ∇Φ/|∇Φ|, Φ = d−v(x), is, with W² := 1+|dv|²_{γ_d} and all quantities taken at height d = v(x),
+
+    W·H[v] = −Δ_{γ_d}v + H_d + W^{-2}[A_d(∇v,∇v) + Hess_{γ_d}v(∇v,∇v)].
+
+H_d enters with a plus sign only, so an upper bound for H_d suffices. By (4.13), at every point with 0 ≤ v(x) ≤ d_0,
+
+    (4.14)  W·H[v] ≤ −Δ_δv + o(1) + C(v+|Dv|) + (o(1)+Cv+C|Dv|²)|D²v|.
+
+*The surfaces T_n.* Let 0 ≤ ψ_n ≤ 1 be smooth, ψ_n = 1 on S_n, ψ_n = 0 for d ≥ 1/n, and K'_n := K+ψ_ng. Then tr_{S_n}K'_n = tr_{S_n}K+2 > H_{S_n} for large n. By Lemma 4.3(b) there is a compact E_n ⊂ X_n that contains a neighbourhood of S_n, is outer-minimizing, and has as boundary a closed surface T_n ⊂ int X_n with
+H_{T_n} = |tr_{T_n}K'_n|. If T_n did not meet {d < 1/n}, then K'_n = K along T_n and T_n would be a closed generalized apparent horizon of X_n strictly enclosing ∂X_n, against rule (b). So there is p_n ∈ T_n with d(p_n) < 1/n. Let q_n ∈ S_n be its foot point, take the coordinates x centred at q_n,
+and put U_n := X_n∖E_n (an open set). From here on only the outer-minimizing property of E_n is used.
+
+**Claim 1.** Let R ≥ 1, 0 < ϱ ≤ 1, 0 < ϵ_0 ≤ d_0. For n ≥ n_1(R,ϱ,ϵ_0) and every x_0 ∈ D_R, U_n meets D_ϱ(x_0)×[0,ϵ_0].
+
+*Proof.* Let t := |x−x_0| and β := e^{−αt²}−e^{−16αR²}. For t ≥ ϱ/2 and α = α(ϱ,Λ) large, Δ_δβ−C(β+|Dβ|) ≥ (4α²t²−4α−C−2Cαt)e^{−αt²} ≥ α²t²e^{−αt²}, with C from (4.14). So on ϱ/2 ≤ t ≤ 4R we have −Δ_δβ+C(β+|Dβ|) ≤ −c_1 with c_1 = c_1(ϱ,R,Λ) > 0.
+Let v := ϵβ. If ϵ ≤ ϵ_0 is small depending on (ϱ,R,Λ), then for n ≥ n_1 (4.14), applied to the functions v+const at heights between 0 and v, shows that these graphs have negative mean curvature at all points of V := {ϱ/2 < t < 4R, 0 ≤ d < v(x)}. In other words, the upward unit normal field 𝐧 of the graphs satisfies div 𝐧 < 0 on V.
+Suppose now that U_n∩(D_ϱ(x_0)×[0,ϵ_0]) = ∅, that is D_ϱ(x_0)×[0,ϵ_0] ⊂ E_n. As v ≤ ϵ_0, as v = 0 at t = 4R, and as E_n contains a neighbourhood of S_n, V∖E_n stays away from {t = ϱ/2}, from {t = 4R} and from S_n. So its boundary consists of a part of the graph {d = v}, with outer normal 𝐧, and of a part of ∂E_n. If |V∖E_n| > 0, the
+divergence theorem gives 0 > ∫_{V∖E_n}div 𝐧 ≥ |{d = v}∖E_n| − |∂E_n∩V|, so |∂(E_n∪V)| < |∂E_n|, which contradicts the outer-minimizing property. Hence V ⊂ E_n (E_n is closed). Since |q_n−x_0| ≤ R, either |q_n−x_0| < ϱ, or v(q_n) ≥ ϵ(e^{−αR²}−e^{−16αR²}). In both cases
+E_n contains a neighbourhood of {q_n}×[0,c_2] with c_2 = c_2(ϱ,R,Λ,ϵ_0) > 0. But p_n = (q_n,d(p_n)) is a boundary point of E_n and d(p_n) < 1/n, a contradiction for n > 1/c_2. ∎
+
+**Claim 2.** There are ϱ_1 ≤ 1 and c_3 > 0, depending only on Λ, such that for n ≥ n(R): if y ∈ U_n has coordinates |x| ≤ 2R, d ≤ ϱ_1, and B_ϱ(y) is the coordinate ball intersected with {d ≥ 0}, then |U_n∩B_ϱ(y)| ≥ c_3 for ϱ = ϱ_1.
+
+*Proof.* Let 2ϱ_1 ≤ d_0. For 0 < t ≤ ϱ_1 put m(t) := |U_n∩B_t(y)| > 0. Since E_n∪B_t(y) is a competitor, |∂E_n∩B_t| ≤ |∂B_t∩U_n| ≤ Cm'(t) for almost every t. The set U_n∩B_t stays away from S_n, and g is comparable to the Euclidean metric in the coordinates (x,d), so the isoperimetric inequality gives
+m(t)^{2/3} ≤ C(|∂E_n∩B_t|+|∂B_t∩U_n|) ≤ 2C²m'(t). Integrate (m^{1/3})' ≥ c. ∎
+
+*Conclusion.* Put ϱ := ϱ_1 ≤ d_0/2 and let R be large. Choose points x_1,…,x_M ∈ D_R with mutual distances ≥ 8ϱ and M ≥ c_4R². By Claim 1 with ϵ_0 = ϱ, for large n there are y_i ∈ U_n∩(D_ϱ(x_i)×[0,ϱ]). By Claim 2, |U_n∩B_ϱ(y_i)| ≥ c_3, and B_ϱ(y_i) ⊂ D_{2ϱ}(x_i)×[0,2ϱ]. By Fubini the set M_i of all
+x ∈ D_{2ϱ}(x_i) for which the segment {x}×[0,2ϱ] meets U_n has Lebesgue measure ≥ c_5. The discs D_{2ϱ}(x_i) are disjoint.
+
+Let G_n be the complement of the component of X_n∖Γ_n that contains the end; ∂G_n = Γ_n, and G_n contains a neighbourhood of S_n. After a small perturbation Γ_n is transversal to T_n and |Γ_n| ≤ C_ε+1. Let G'_n := G_n∩E_n. Its topological boundary lies in (Γ_n∩E_n)∪(T_n∩G_n) and is, up to a null set, its reduced boundary. By submodularity and because E_n is outer-minimizing,
+
+    |∂G'_n| ≤ |∂G_n|+|∂E_n|−|∂(G_n∪E_n)| ≤ |∂G_n| ≤ C_ε+1.
+
+For x ∈ M_i the segment {x}×[0,2ϱ] starts at a point of S_n, hence in G'_n, and contains a point of U_n, which is not in G'_n. So it meets ∂G'_n, and M_i lies in the projection of ∂G'_n∩(D_{2ϱ}(x_i)×[0,2ϱ]) to the x-plane. By (4.13) projection increases areas at most by the factor 2. Therefore
+C_ε+1 ≥ ½Σ_i|M_i| ≥ ½c_4c_5R², where c_4, c_5 depend only on Λ. This is false if R was chosen large enough (depending on ε and Λ), and n afterwards. ∎
+
+### 4.6 Remarks
+
+1. *Rule (a) and rule (b).* The limit for rule (a) is √(μ²−|J|²) without restriction (Corollary 3.2). For rule (b) we have the same value as an upper bound without restriction, and as the limit over the classes ℬ_r(Λ) and 𝒜_r(c(r)). So a difference between the two rules in the limit, if there is one,
+can come only from the exteriors named in 4.1 under "What is not covered": along a sequence r → 0, at distance O(r³) from ∂X_r, both (α) the collar or curvature bounds of ℬ_r(Λ) fail for every fixed Λ, and (β) for some fixed c > 0 either R_g ≥ −c²r^{-6} fails somewhere or some embedded 2-sphere does not separate X_r.
+**This remaining case is open here.**
+
+2. *Where the proofs stop.* In the remaining case the outermost horizon construction still gives a g-outer-minimizing region E that touches S_r (as in 4.5), and E∩G has boundary area O(r⁶). What is missing is a reason for E to stay close to S_r near the contact point: the barrier in 4.5 needs the bounded
+collar, and the second variation in 4.3 needs R_g ≥ −κ² with κ²r⁶ small at distance O(r³) from S_r, whereas the DEC only gives R_g ≥ |K|²−(tr K)².
+
+3. *A diagonal version.* By Theorem 4.1(ii) we can choose r_1 > r_2 > … → 0 such that m(X) ≥ (1−1/k)V√(a²−|b|²)r³ for X ∈ ℬ_r(k), r ≤ r_k. With Λ(r) := k for r_{k+1} < r ≤ r_k the limit over ℬ_r(Λ(r)) is still √(μ²−|J|²), and Λ(r) → ∞. No rate for Λ(r) is claimed.
+
+4. *Why the contact cannot be excluded by a positive mass theorem with boundary H ≤ |tr K|.* One would like to cut X along the outermost generalized horizon and to use such a theorem. One is stated in M. Khuri, *A note on the nonexistence of generalized apparent horizons in Minkowski space*, Class. Quantum
+Grav. 26 (2009) 078001 (arXiv:0910.5042, with a slightly different title), with the strict inequality E > |P| and the consequence that Minkowski space contains no closed surface with H = |tr_SK|. (On 2026-12-30 we found no erratum: arXiv has only version 1 and the INSPIRE record lists none.) The following example contradicts that consequence and the strict inequality E > |P|.
+It has E = |P| = 0, so it says nothing against E ≥ |P|; but it shows that **no positive lower bound for the mass follows from the presence of such a boundary**. The remark is not used in any proof.
+
+   *Example.* Take the surface of revolution in Minkowski space with profile (ρ,z,t)(s), where s ∈ [s_−,s_+], u' = 1/ρ and
+   z' = −cosh u + ρ' sinh u, t' = sinh u − ρ' cosh u. (4.15)
+   Then ρ'²+z'²−t'² = 1, the pair (u,φ) is a conformal coordinate system (|X_u|² = |X_φ|² = ρ²), and, with the frame (e_ρ,e_z,e_t), X_uu + X_φφ = (ρ_uu−ρ)(1, sinh u, −cosh u), so the mean curvature vector is
+   h = [ρ''−(1−ρ'²)/ρ]·(1, sinh u, −cosh u), (4.16)
+   which is **null for every function ρ**. Moreover (t−z)' = e^{u}(1−ρ') and (t+z)' = −e^{−u}(1+ρ'); so if |ρ'| ≤ 1, then t−z is nondecreasing, t+z is nonincreasing and z' < 0. If ρ' = 1 to infinite order at s_− (the upper end) and ρ' = −1 to infinite order at s_+, then
+   the surface can be closed smoothly by two rotationally symmetric caps, the top one in the null plane t−z = const and the bottom one in t+z = const; there h = ρ^{-1}(ρz_ρ)_ρ(e_z ± e_t), which is again null. In every spacelike slice (M,g,K) that contains the surface S we have |H| = |tr_SK|, since |h|² = H²−(tr_SK)²; and H ≥ 0 for the outward normal
+   if ρ'' ≤ (1−ρ'²)/ρ on [s_−,s_+], (ρz_ρ)_ρ ≤ 0 on the top cap and (ρz_ρ)_ρ ≥ 0 on the bottom cap. Under these conditions z_ρ ≤ 0 on the top cap and z_ρ ≥ 0 on the bottom cap, so t−z is nondecreasing and t+z is nonincreasing along the whole profile from pole to pole, and |Δt| ≤ |Δz| for any two points of S.
+   Equality with Δz ≠ 0 forces the two points to lie in a part of the profile where t−z or t+z is constant; there ρ is strictly monotone, so the points have different ρ. Hence |Δt| < |Δx| for any two different points of S, and the closed surface S is embedded and acausal. An explicit choice: let w be an odd, smooth, nonincreasing function on [−u_0,u_0], equal to 1 to infinite order at −u_0; put ρ(u) = exp∫_0^u w (then ρ' = w), and on the caps z_ρ = ∓e^{u_0}(r_1/ρ)χ(ρ/r_1),
+   where r_1 = ρ(±u_0) and χ is a smooth nondecreasing function of (ρ/r_1)² with χ(0) = 0 and χ = 1 to infinite order at ρ = r_1. On this surface tr_SK changes sign.
+
+   *Complete slices through S exist.* S is a graph t = f over an embedded surface S̄ ⊂ R³ and, by compactness and because S is spacelike and acausal, |f(x)−f(y)| ≤ L|x−y| on S̄ with some L < 1. Let F_1 := min(max_{S̄}f, min_{y∈S̄}(f(y)+L|x−y|)). It is L-Lipschitz, equals f on S̄ and is constant outside a compact set.
+   Mollify F_1 at a small scale δ, and near S̄ pass to f∘(nearest point projection) with a logarithmic cutoff between the distances δ and δ_0. This costs O(δ_0)+O(1/log(δ_0/δ)) in the gradient. The result is a smooth F with F = f on S̄, sup|∇F| < 1 and F constant outside a compact set.
+   So S lies in the complete asymptotically flat slice {t = F(x)}, as the theorem in question requires.
+
+   *Checks.* `checks/gah_symbolic.py` (identities for h); `checks/gah_minkowski.py` (a second, numerically constructed example); `checks/gah_slice_check.py` (H = |tr_SK| from (g,K) of an explicit slice alone, 69 points, relative error < 2·10^{-6}). The fresh-context reviewers confirmed (4.15), (4.16) independently
+   (`reviews/lower_b_checks_ii/` c7, `reviews/recheck_fixes/` r2), tested the explicit choice above for two parameter sets (r3), and built numerically a complete slice t = F(x), F constant for |x| ≥ 9, that contains a C⁴ surface of the same kind (c3, c5).
+
+   *Where that paper's proof fails for the example.* The boundary condition imposed there on the spinor changes discontinuously along {tr_SK = 0}. By the integral inequality (6) of that paper, ∫|∇ψ|² ≤ 4π(E−|P|), a solution ψ with ψ−ψ_∞ ∈ W^{1,2}_{-1} would be parallel in the example, hence zero where the two boundary conditions meet, hence zero everywhere,
+   against ψ_∞ ≠ 0. So the spinor does not exist (a hand argument of the reviewer).

@@ -1,0 +1,4 @@
+e  same with sheared Gamma: corner angles 63 and 117 degrees, rho_2 = 0.8 rho_1: 96 elements, 6311 unknowns, rho_1 = 0.2101, chi(V) = -2
+  eps=1       J=+0.541526 (L3)int=+0.537106 |diff|=4.4e-03 (coarser quad: 5.4e-03)  <= 9.1286 <= 8|D|/rho^2=506.201  int|Dv|^2/|D|=0.084  GB: chi=-2.000000  min|d_n v| on d_1V=0.2142  max|d_n v| on d_2V=3.2e-08  K in [-29,7]  v in [0.000,0.210] ok
+  eps=0.3     J=+0.948966 (L3)int=+0.948678 |diff|=2.9e-04 (coarser quad: 6.8e-03)  <= 10.5465 <= 8|D|/rho^2=506.201  int|Dv|^2/|D|=0.084  GB: chi=-2.000000  min|d_n v| on d_1V=0.1948  max|d_n v| on d_2V=3.4e-07  K in [-29,7]  v in [0.000,0.210] ok
+ALL OK

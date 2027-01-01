@@ -1,0 +1,28 @@
+Route A (rho arbitrary: w = rho', w_u = rho rho'')
+  (4.15): rho'^2+z'^2-t'^2 = 1                                                                                 ok
+  |X_u|^2 = rho^2 = |X_phi|^2 (conformal coordinates)                                                          ok
+  X_uu+X_phiphi = (rho_uu-rho)(1,sinh u,-cosh u): component rho                                                ok
+  X_uu+X_phiphi = (rho_uu-rho)(1,sinh u,-cosh u): component z                                                  ok
+  X_uu+X_phiphi = (rho_uu-rho)(1,sinh u,-cosh u): component t                                                  ok
+  (rho_uu-rho)/rho^2 = rho''-(1-rho'^2)/rho                                                                    ok
+  (1,sinh u,-cosh u) is null and normal to the surface                                                         ok
+  (t-z)' = e^u(1-rho')                                                                                         ok
+  (t+z)' = -e^{-u}(1+rho')                                                                                     ok
+  middle: H^2 = P^2 exactly at 300 random points                                                               ok
+       sign pattern (H/c > 0, P/c > 0) in 3000 random spacelike slices: {(False, False)};  c = rho_pp-(1-rho_p^2)/rho
+  top cap: H^2 = P^2 exactly at 300 random points                                                              ok
+       sign pattern (H/c > 0, P/c > 0) in 3000 random spacelike slices: {(False, True)};  c = (rho z_rho)_rho/rho
+  bottom cap: H^2 = P^2 exactly at 300 random points                                                           ok
+       sign pattern (H/c > 0, P/c > 0) in 3000 random spacelike slices: {(True, False)};  c = (rho z_rho)_rho/rho
+  middle: H >= 0 for the outward normal iff rho'' <= (1-rho'^2)/rho                                            ok
+  top cap: H >= 0 iff (rho z_rho)_rho <= 0                                                                     ok
+  bottom cap: H >= 0 iff (rho z_rho)_rho >= 0                                                                  ok
+  where H > 0, tr_S K has one sign on the middle part and the opposite sign on both caps                       ok
+Rim matching: slope z_rho = z'/rho' of the middle part where rho' = +1 (u = -u0+log(rho/r1)) and rho' = -1 (u = u0-log(rho/r1))
+  rho' = +1 end: z_rho = -e^{u0} r1/rho                                                                        ok
+  rho' = -1 end: z_rho = +e^{u0} r1/rho                                                                        ok
+ALL PASS
+
+real	0m4.704s
+user	0m4.659s
+sys	0m0.044s

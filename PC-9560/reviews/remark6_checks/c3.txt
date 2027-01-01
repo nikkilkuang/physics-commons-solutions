@@ -1,0 +1,5 @@
+A: (1-rho^2/8)^2-((1+h)^2-rho^2) = -3*q**2/64 + q/4 ; minimum over (0,1/16] positive: True
+A: H_level at |y'|=0, 1/4: 0.5 0.49805542097443756  dH/dq<0: True
+B: 400 random unions of sheets: failures 0; min H_Sigma(z) = 1.4468, min (H_Sigma-H_level) = 9.47e-01; max of phi on |y'|=rho: 1-1.13e-04; min H_level for the perturbed metrics 0.4960 > 0.4
+C: touching from {phi >= phi(z)}: H_Sigma = -15.5 (would not be bounded below); from {phi <= phi(z)}: H_Sigma = 16.5
+D: with coefficient c the barrier needs h/rho^2 < 1/2-c (leading order) and has H = 4c; the text has c = 1/8, h/rho^2 = 1/4 < 3/8: margin is fine

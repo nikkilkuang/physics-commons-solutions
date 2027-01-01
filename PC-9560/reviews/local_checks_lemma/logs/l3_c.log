@@ -1,0 +1,4 @@
+c  torus, 6 holes (2 x d_1V, Gamma, 3 x d_2V): 96 elements, 6330 unknowns, rho_1 = 0.3615, chi(V) = -6
+  eps=1       J=-1.597666 (L3)int=-1.597693 |diff|=2.7e-05 (coarser quad: 2.7e-05)  <= 5.3990 <= 8|D|/rho^2=340.697  int|Dv|^2/|D|=0.075  GB: chi=-6.000000  min|d_n v| on d_1V=0.1924  max|d_n v| on d_2V=2.1e-06  K in [-82,9]  v in [0.000,0.361] ok
+  eps=0.5     J=-4.134791 (L3)int=-4.134702 |diff|=9.0e-05 (coarser quad: 9.1e-05)  <= 8.8095 <= 8|D|/rho^2=340.697  int|Dv|^2/|D|=0.076  GB: chi=-6.000000  min|d_n v| on d_1V=0.1868  max|d_n v| on d_2V=4.7e-06  K in [-82,9]  v in [0.000,0.361] ok
+ALL OK

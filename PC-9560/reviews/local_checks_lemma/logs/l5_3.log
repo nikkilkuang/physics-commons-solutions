@@ -1,0 +1,9 @@
+disc (closed by a cone vertex)                 chi=+1  225 vertices, 3 bumps: max R = 1.0717 (<=8)  [J=19.715, rho=0.20, area=0.7, phi in [0.00,1.00], vertex curvature in [-8.77,1.33]; 2500 surfaces, 4 ascents; 0 of 4 random starts indefinite]
+disc (closed by a cone vertex)                 chi=+1  225 vertices, 8 bumps: max R = 1.2263 (<=8)  [J=15.232, rho=1.10, area=15.0, phi in [0.00,1.00], vertex curvature in [-5.04,1.23]; 2500 surfaces, 6 ascents; 2 of 8 random starts indefinite]
+cylinder: hole = d_1V, both ends d_2V          chi=-1  351 vertices, 3 bumps: max R = 1.9236 (<=8)  [J=18.217, rho=25.18, area=6004.8, phi in [0.00,1.00], vertex curvature in [-0.19,1.22]; 2500 surfaces, 5 ascents; 1 of 6 random starts indefinite]
+cylinder: hole = d_1V, both ends d_2V          chi=-1  351 vertices, 8 bumps: max R = 1.1047 (<=8)  [J=8.737, rho=3.42, area=92.8, phi in [0.00,1.00], vertex curvature in [-0.70,0.61]; 2500 surfaces, 4 ascents; 11 of 15 random starts indefinite]
+NO VIOLATION
+
+real	0m29.140s
+user	0m29.056s
+sys	0m0.077s

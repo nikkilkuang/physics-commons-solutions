@@ -1,0 +1,17 @@
+PASS (1) L(u ds^2) 
+PASS (2a) H at e=0 is 2/s 
+PASS (2) flux identity 
+PASS (2b) H-prime of u ds^2 is -u/s 
+PASS (3) D(k)_s = div_S om + 2 kappa/s - p/s - d_s p 
+PASS (3) tangential component 1 
+PASS (3) tangential component 2 
+PASS (4) l=1 family solves D(k)=j c, component 1 (at |y|=7) 
+PASS (4) l=1 family solves D(k)=j c, component 2 (at |y|=7) 
+PASS (4) l=1 family solves D(k)=j c, component 3 (at |y|=7) 
+PASS (4) Bowen-York divergence free, comp 1 
+PASS (4) Bowen-York divergence free, comp 2 
+PASS (4) Bowen-York divergence free, comp 3 
+PASS (4) Bowen-York trace 
+PASS (4) Bowen-York is the member A=-3P/s^2, Phi=8 pi P 
+ALL PASS
+exit 0 time 

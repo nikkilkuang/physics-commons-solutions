@@ -1,0 +1,9 @@
+side: max(|<h,h>|, |H-|trK||) = 9.9999e-25  min H = -3.2244e-25  tr_S K in [ 3.1431e-25 , 2.9717 ]
+top cap: max defect = 1.9722e-29  min H = 0.0  tr_S K in [ -16.851 , 0.0 ]
+relative difference of dz/drho of the side and of the continued cap at distance 0.02, 0.01, 0.005 from the rim: ['0.0', '0.0', '0.0'] (flat to infinite order)
+max |dt|/|dx| over pairs (same angle phi, the worst case): 0.9569471276740266   points: 281  self-distance>0: True
+ALL OK
+
+real	0m59.322s
+user	0m59.124s
+sys	0m0.196s

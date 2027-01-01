@@ -1,0 +1,26 @@
+data: r1=0.601341 z1=0.791273 pole z=2.05268  Ra=0.990406 Rb=0.995203 eta=0.01
+  F = t on S (29 rings)                                                                  4.1e-25 ok
+     box R<=10, z<=10: max |grad F| = 0.99507 at (R,z)=(0.992,0.792)
+     box R<=1.5, z<=1.5: max |grad F| = 0.99499 at (R,z)=(0.992,0.792)
+     box R<=1.1, z<=2.3: max |grad F| = 0.99485 at (R,z)=(0.992,0.792)
+  sup |grad F| < 1 on 3 grids of 6.25 million points (z -> -z symmetric)                 0.99507 ok
+  vectorised gradient agrees with difference quotients of F at 12 random points          1.2e-13 ok
+  analytic bound for |z|>=z_1: sqrt((1-eta)^2+eta^2 sup zeta~'^2) < 1                    0.995134 ok
+  F = const = -1 for r >= 9 (slice is a flat hyperplane there; E = |P| = 0)               ok
+     location              |grad F|^2      H (from g)      tr_S K (from g,K)
+     top cap 0.2            0.980330    +1.6900057030    -1.6900057030
+     top cap 0.5            0.980858    +0.8168939928    -0.8168939928
+     top cap 0.85           0.980655    +0.0411600693    -0.0411600693
+     middle -0.9            0.980235    +0.1275170155    +0.1275170155
+     middle -0.6            0.923566    +2.8493001540    +2.8493001541
+     middle -0.3            0.514402    +3.9877958543    +3.9877958544
+     middle 0.05            0.020604    +4.1221504008    +4.1221504008
+     middle 0.5             0.845933    +3.4414324240    +3.4414324239
+     bottom cap 0.6         0.980880    +0.5078945988    -0.5078945988
+  H = |tr_S K| from the slice data alone, outward normal; H > 0                          4.0e-11 ok
+  tr_S K takes both signs on S                                                            ok
+ALL PASS
+
+real	0m31.633s
+user	0m27.045s
+sys	0m4.584s

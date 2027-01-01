@@ -1,0 +1,4 @@
+PASS (1) |Hess f|^2-(Lap f)^2 is a divergence
+PASS (2) quadratic form = |pi_TF|^2
+PASS (2b) k and pi are related by pi = k - (tr k) delta
+exit 0 time 

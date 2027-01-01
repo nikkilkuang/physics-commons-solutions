@@ -1,0 +1,17 @@
+  <X_u,X_u> = rho^2 : u,phi are conformal coordinates                                    ok
+  (X_uu + X_phiphi) = (rho_uu - rho) k,  component rho                                   ok
+  (X_uu + X_phiphi) = (rho_uu - rho) k,  component z                                     ok
+  (X_uu + X_phiphi) = (rho_uu - rho) k,  component t                                     ok
+  k = (1, sinh u, -cosh u) is null                                                       ok
+  k is normal to the surface                                                             ok
+  (rho_uu - rho)/rho^2 = rho'' - (1-rho'^2)/rho                                          ok
+  (t-z)' = e^u (1-rho')                                                                  ok
+  (t+z)' = -e^-u (1+rho')                                                                ok
+  slope dz/drho of the middle piece at rho' = 1 is -e^-u                                 ok
+  cap with z_R = -(b/R) chi:  z_RR + z_R/R = -b chi_R / R                                ok
+  top cap: H = -<h,nu> = -2 q (z_RR+z_R/R), so H >= 0 iff (R z_R)_R <= 0                 ok
+ALL PASS
+
+real	0m0.543s
+user	0m0.487s
+sys	0m0.054s

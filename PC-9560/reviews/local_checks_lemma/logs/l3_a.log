@@ -1,0 +1,4 @@
+a  torus, 2 holes (d_1V, Gamma), interior saddles: 96 elements, 6238 unknowns, rho_1 = 0.4505, chi(V) = -2
+  eps=1       J=-1.428681 (L3)int=-1.428688 |diff|=6.6e-06 (coarser quad: 6.5e-06)  <= 4.7451 <= 8|D|/rho^2=81.099  int|Dv|^2/|D|=0.211  GB: chi=-2.000000  min|d_n v| on d_1V=0.5266  max|d_n v| on d_2V=0.0e+00  K in [-169,41]  v in [0.000,0.450] ok
+  eps=0.3     J=-3.263057 (L3)int=-3.266032 |diff|=3.0e-03 (coarser quad: 2.6e-03)  <= 6.2194 <= 8|D|/rho^2=81.099  int|Dv|^2/|D|=0.214  GB: chi=-2.000000  min|d_n v| on d_1V=0.4090  max|d_n v| on d_2V=0.0e+00  K in [-169,41]  v in [0.000,0.450] ok
+ALL OK

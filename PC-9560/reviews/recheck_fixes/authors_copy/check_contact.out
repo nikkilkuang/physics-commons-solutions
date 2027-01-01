@@ -1,0 +1,51 @@
+planes z=0,1: first variation                                 -0.00000000     0.00000000  ok
+planes z=0,1: second variation, formula                       -7.61013326    -7.61013326  ok
+S unit sphere (outside), T sphere radius 4: first variation    -0.00000000     0.00000000  ok
+S unit sphere (outside), T sphere radius 4: second variation, formula    -8.20682562    -8.20682560  ok
+S sphere radius 2, T plane: first variation                   -0.00000000     0.00000000  ok
+S sphere radius 2, T plane: second variation, formula         -2.81431612    -2.81431610  ok
+S sphere radius 2, T concave sphere radius 3: first variation    -0.00000005     0.00000000  ok
+S sphere radius 2, T concave sphere radius 3: second variation, formula     6.36412153     6.36412200  ok
+disc in the unit ball, h=0.3: 2 pi + oint H_S/sin, H_S=-2     -6.28318531    -6.28318531  ok
+disc in the unit ball, h=-0.55: 2 pi + oint H_S/sin, H_S=-2    -6.28318531    -6.28318531  ok
+--- Step 3
+eta_1 = 24 sqrt(A_0) <= 1/800 for A_0 <= 1e-9                                                 0.000758947 <=      0.00125  ok
+(3a) s <= |T'|/(1-2 eta_1) <= 2 A_0  (reserve: |T'| <= 1.9 A_0)                                   1.90476 <=            2  ok
+(3a) sin(gamma) >= sqrt3/2 if |cos(gamma)| <= 1/2: 1-1/4 = 3/4                                       0.75 >=         0.75  ok
+(3e) l_J < sqrt(s)/2 <= sqrt(2 A_0)/2 < 1/2, so (h2) on S_sigma applies                       2.23607e-05 <           0.5  ok
+(3e) 1/(12 pi) < 1/37                                                                           0.0265258 <      0.027027  ok
+(3e) 1/(1+1/37+4 eta_1) >= 0.96                                                                  0.968967 >=         0.96  ok
+(3e) 0.96 A_0 - o(1) >= 0.95 A_0 (reserve 0.01)                                                      0.95 >=         0.95  ok
+(3f) 48 sqrt2 kappa^2 A_0 <= 0.85 with kappa^2 A_0 <= 1/80                                       0.848528 <=         0.85  ok
+(3f) Q/x <= 3 + 0.85 + 0.1 <= 4                                                                      3.95 <=            4  ok
+(3f) tau = h/4: h tau x - 2 x tau^2 = (x/8) h^2, i.e. 1/4 - 2/16 >= 1/8                             0.125 >=        0.125  ok
+(3f) x >= sqrt(s)/2: x/4 >= sqrt(s)/8                                                               0.125 >=        0.125  ok
+(3g) (sqrt G')' = G''/(2 sqrt G') >= 1/16                                                          0.0625 >=       0.0625  ok
+(3g) (24-1)/16 > sqrt(0.95)                                                                        1.4375 >      0.974679  ok
+--- Step 4
+(4a) g(0.7)/A_0 <= 1-(0.3-4 eta_1)*0.95 + 0.005 <= 0.725                                          0.72475 <=        0.725  ok
+(4a) 0.725/0.7 <= 1.036                                                                           1.03571 <=        1.036  ok
+(4.10) 1 - 0.001 - 0.725 >= 0.274                                                                   0.274 >=        0.274  ok
+(4b) sin(gamma) = sqrt(1-lambda^2) >= 0.044 for lambda <= 0.999                                 0.0447102 >=        0.044  ok
+(4b) 3 pi s <= 3 pi*1.036e-9 < 1/4 (some L_j > 1/2)                                           9.76407e-09 <          0.25  ok
+(4b) sum |Delta_j| <= 1/(3 pi) < 1                                                               0.106103 <             1  ok
+(4b) |S_sigma| - 1 >= 10.9 > 10 > 1.036e-9 >= |D|                                                    10.9 >            10  ok
+(4c) q_i <= 2 pi + 15 sqrt(A_0)/0.044 + 1/160 + 0.05 <= 2 pi + 0.11                               6.35022 <=      6.39319  ok
+(4c) 25 >= 6 pi                                                                                        25 >=      18.8496  ok
+(4c) 6 pi A_0 >= 3 pi s with s <= 1.036 A_0                                                       18.8496 >=      9.76407  ok
+(4.12) 3 pi/(2 pi+0.11) >= 1.47                                                                   1.47419 >=         1.47  ok
+(4d) exponent 1.47/2 = 0.735                                                                        0.735 >=        0.735  ok
+(4d) 1.7/(1+lambda) <= 1 for lambda >= 0.7                                                              1 <=            1  ok
+(4d) 1.036 (0.3/1.735+0.001) <= 0.181                                                            0.180171 <=        0.181  ok
+(4d) contradiction with (4.10): 0.181 < 0.274                                                       0.181 <         0.274  ok
+--- Section 4.4
+c_eps^2 C_eps = 1/80 = bound for kappa^2 A_0                                                       0.0125 <=       0.0125  ok
+smaller area A for l <= 1 on the unit sphere: A <= 2 pi - sqrt(4 pi^2-1) <= 0.1                 0.0800879 <=          0.1  ok
+l^2/(4 pi-0.2) < l^2/(3.5 pi): 4 pi - 0.2 > 3.5 pi (reserve O(r^2))                               12.3664 >       10.9956  ok
+|S| = 4 pi + O(r^2) >= 12                                                                         12.5664 >            12  ok
+   numerical value of int_0.7^1 w^0.735: 0.16532117038004635  bound used: 0.17391066282420747
+ALL PASS
+
+real	0m0.538s
+user	0m0.458s
+sys	0m0.078s

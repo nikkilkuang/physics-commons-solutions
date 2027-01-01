@@ -1,0 +1,7 @@
+A flat torus, 2 holes: 312 elements p=6, 11521 unknowns, rho_1=0.5640, chi(D)=-2
+  eps=1      J=-0.78413 (L3)int=-0.78412 |diff|=3.5e-06 <= 6.7583 <= 43.98; zeros of Dv contribute -1.8192; int|Dv|^2/|D|=0.432; chi(GB)=-2.000000; min|d_n v| on d_1V=0.63973; K in [-0,-0] ok (4s)
+  eps=0.3    J=-1.68791 (L3)int=-1.68788 |diff|=2.3e-05 <= 5.8658 <= 43.98; zeros of Dv contribute -4.1617; int|Dv|^2/|D|=0.434; chi(GB)=-2.000000; min|d_n v| on d_1V=0.54130; K in [-0,-0] ok (7s)
+  eps=0.1    J=-1.97931 (L3)int=-1.97885 |diff|=4.7e-04 <= 3.4530 <= 43.98; zeros of Dv contribute -4.8647; int|Dv|^2/|D|=0.435; chi(GB)=-2.000000; min|d_n v| on d_1V=0.51828; K in [-0,-0] ok (10s)
+  eps=0.03   J=-2.01970 (L3)int=-2.01911 |diff|=5.9e-04 <= 3.0005 <= 43.98; zeros of Dv contribute -4.9651; int|Dv|^2/|D|=0.435; chi(GB)=-2.000000; min|d_n v| on d_1V=0.51512; K in [-0,-0] ok (14s)
+  eps=0.01   J=-2.02330 (L3)int=-2.02269 |diff|=6.1e-04 <= 2.9575 <= 43.98; zeros of Dv contribute -4.9741; int|Dv|^2/|D|=0.435; chi(GB)=-2.000000; min|d_n v| on d_1V=0.51484; K in [-0,-0] ok (17s)
+ALL OK

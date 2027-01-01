@@ -1,0 +1,34 @@
+Part A: the construction of the proof on surfaces of revolution
+cylinder                           delta=0.020 eps=1e-01  J=+8.2527618 (L3)int=+8.2527618  J/|V|=+1.3826 (<=8)  phi(0)=0.99482  int|Dv|^2/|V|=0.9583 ok
+cylinder                           delta=0.005 eps=1e-02  J=+7.8890452 (L3)int=+7.8890452  J/|V|=+1.2715 (<=8)  phi(0)=0.99995  int|Dv|^2/|V|=0.9899 ok
+cylinder                           delta=0.005 eps=1e-03  J=+7.8898342 (L3)int=+7.8898342  J/|V|=+1.2716 (<=8)  phi(0)=1.00000  int|Dv|^2/|V|=0.9899 ok
+flat annulus, outside of disc .05  delta=0.020 eps=1e-01  J=-1.8582000 (L3)int=-1.8582000  J/|V|=-0.5930 (<=8)  phi(0)=0.99869  int|Dv|^2/|V|=0.7585 ok
+flat annulus, outside of disc .05  delta=0.005 eps=1e-02  J=-1.8596255 (L3)int=-1.8596255  J/|V|=-0.5512 (<=8)  phi(0)=0.99999  int|Dv|^2/|V|=0.7822 ok
+flat annulus, outside of disc .05  delta=0.005 eps=1e-03  J=-1.8592726 (L3)int=-1.8592726  J/|V|=-0.5511 (<=8)  phi(0)=1.00000  int|Dv|^2/|V|=0.7822 ok
+flat disc from outside (R=1.001)   delta=0.020 eps=1e-01  J=+8.6076302 (L3)int=+8.6076302  J/|V|=+2.7415 (<=8)  phi(0)=0.99039  int|Dv|^2/|V|=0.7597 ok
+flat disc from outside (R=1.001)   delta=0.005 eps=1e-02  J=+8.1565163 (L3)int=+8.1565163  J/|V|=+2.5916 (<=8)  phi(0)=0.99990  int|Dv|^2/|V|=0.7195 ok
+flat disc from outside (R=1.001)   delta=0.005 eps=1e-03  J=+8.1582294 (L3)int=+8.1582294  J/|V|=+2.5921 (<=8)  phi(0)=1.00000  int|Dv|^2/|V|=0.7195 ok
+cone, angle 0.1*2pi                delta=0.020 eps=1e-01  J=+0.8607630 (L3)int=+0.8607630  J/|V|=+2.7415 (<=8)  phi(0)=0.99039  int|Dv|^2/|V|=0.7597 ok
+cone, angle 0.1*2pi                delta=0.005 eps=1e-02  J=+0.8156516 (L3)int=+0.8156516  J/|V|=+2.5916 (<=8)  phi(0)=0.99990  int|Dv|^2/|V|=0.7195 ok
+cone, angle 0.1*2pi                delta=0.005 eps=1e-03  J=+0.8158229 (L3)int=+0.8158229  J/|V|=+2.5921 (<=8)  phi(0)=1.00000  int|Dv|^2/|V|=0.7195 ok
+sphere minus small disc            delta=0.020 eps=1e-01  J=+0.7399561 (L3)int=+0.7399561  J/|V|=+0.5381 (<=8)  phi(0)=0.99899  int|Dv|^2/|V|=0.8304 ok
+sphere minus small disc            delta=0.005 eps=1e-02  J=+1.1389383 (L3)int=+1.1389383  J/|V|=+0.8196 (<=8)  phi(0)=0.99999  int|Dv|^2/|V|=0.8409 ok
+sphere minus small disc            delta=0.005 eps=1e-03  J=+1.1397448 (L3)int=+1.1397448  J/|V|=+0.8202 (<=8)  phi(0)=1.00000  int|Dv|^2/|V|=0.8409 ok
+hyperbolic flare                   delta=0.020 eps=1e-01  J=-2.3709762 (L3)int=-2.3709762  J/|V|=-0.7576 (<=8)  phi(0)=0.99849  int|Dv|^2/|V|=0.2970 ok
+hyperbolic flare                   delta=0.005 eps=1e-02  J=-3.0292557 (L3)int=-3.0292557  J/|V|=-0.7729 (<=8)  phi(0)=0.99999  int|Dv|^2/|V|=0.2848 ok
+hyperbolic flare                   delta=0.005 eps=1e-03  J=-3.0298714 (L3)int=-3.0298714  J/|V|=-0.7730 (<=8)  phi(0)=1.00000  int|Dv|^2/|V|=0.2849 ok
+neck 1:0.018:1                     delta=0.020 eps=1e-01  J=+2.2742634 (L3)int=+2.2742634  J/|V|=+0.7208 (<=8)  phi(0)=0.98474  int|Dv|^2/|V|=0.4391 ok
+neck 1:0.018:1                     delta=0.005 eps=1e-02  J=+2.2135261 (L3)int=+2.2135261  J/|V|=+0.6529 (<=8)  phi(0)=0.99986  int|Dv|^2/|V|=0.4626 ok
+neck 1:0.018:1                     delta=0.005 eps=1e-03  J=+2.2199845 (L3)int=+2.2199845  J/|V|=+0.6548 (<=8)  phi(0)=1.00000  int|Dv|^2/|V|=0.4626 ok
+bulge near d_1V (K>>0)             delta=0.020 eps=1e-01  J=-6.3788308 (L3)int=-6.3788308  J/|V|=-22.9531 (<=8)  phi(0)=0.99475  int|Dv|^2/|V|=0.5428 ok
+bulge near d_1V (K>>0)             delta=0.005 eps=1e-02  J=+0.3247347 (L3)int=+0.3247347  J/|V|=+1.1490 (<=8)  phi(0)=0.99995  int|Dv|^2/|V|=0.5698 ok
+bulge near d_1V (K>>0)             delta=0.005 eps=1e-03  J=+0.3937254 (L3)int=+0.3937254  J/|V|=+1.3931 (<=8)  phi(0)=1.00000  int|Dv|^2/|V|=0.5698 ok
+neck near d_1V                     delta=0.020 eps=1e-01  J=-5.9989538 (L3)int=-5.9989538  J/|V|=-0.8097 (<=8)  phi(0)=0.99425  int|Dv|^2/|V|=0.6616 ok
+neck near d_1V                     delta=0.005 eps=1e-02  J=-3.0221454 (L3)int=-3.0221454  J/|V|=-0.3949 (<=8)  phi(0)=0.99994  int|Dv|^2/|V|=0.6939 ok
+neck near d_1V                     delta=0.005 eps=1e-03  J=-3.0033556 (L3)int=-3.0033556  J/|V|=-0.3925 (<=8)  phi(0)=1.00000  int|Dv|^2/|V|=0.6939 ok
+300 random profiles: largest J(phi)/|V| = 2.5704 (allowed 8; proof gives 7.40); J(phi) < 0 in 79 cases; all consistent
+Part B: adversarial search over profiles
+n=40: sup over profiles of min_phi J rho_0^2/|V| = 2.48253   (pi^2/4 = 2.46740, pi^2/2 = 4.93480, lemma: 8);  optimal G at s=0,.25,.5,.75,1: [1.    0.723 0.489 0.273 0.   ]
+n=80: sup over profiles of min_phi J rho_0^2/|V| = 2.47487   (pi^2/4 = 2.46740, pi^2/2 = 4.93480, lemma: 8);  optimal G at s=0,.25,.5,.75,1: [1.    0.723 0.489 0.274 0.   ]
+n=160: sup over profiles of min_phi J rho_0^2/|V| = 2.47102   (pi^2/4 = 2.46740, pi^2/2 = 4.93480, lemma: 8);  optimal G at s=0,.25,.5,.75,1: [1.    0.723 0.489 0.274 0.   ]
+ALL OK

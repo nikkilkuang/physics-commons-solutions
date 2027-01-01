@@ -1,0 +1,7 @@
+B curved torus, 2 holes: 312 elements p=6, 11521 unknowns, rho_1=0.3332, chi(D)=-2
+  eps=1      J=-5.02245 (L3)int=-5.02245 |diff|=1.7e-06 <= 5.3024 <= 230.60; zeros of Dv contribute -4.9653; int|Dv|^2/|D|=0.084; chi(GB)=-2.000000; min|d_n v| on d_1V=0.98116; K in [-290,15] ok (5s)
+  eps=0.3    J=-7.09093 (L3)int=-7.09078 |diff|=1.5e-04 <= 6.5517 <= 230.60; zeros of Dv contribute -7.3736; int|Dv|^2/|D|=0.088; chi(GB)=-2.000000; min|d_n v| on d_1V=0.62052; K in [-290,15] ok (9s)
+  eps=0.1    J=-5.48070 (L3)int=-5.48038 |diff|=3.2e-04 <= 3.2462 <= 230.60; zeros of Dv contribute -6.0742; int|Dv|^2/|D|=0.089; chi(GB)=-2.000000; min|d_n v| on d_1V=0.52619; K in [-290,15] ok (12s)
+  eps=0.03   J=-4.47903 (L3)int=-4.47844 |diff|=5.9e-04 <= 1.0477 <= 230.60; zeros of Dv contribute -5.1257; int|Dv|^2/|D|=0.090; chi(GB)=-2.000000; min|d_n v| on d_1V=0.51122; K in [-290,15] ok (16s)
+  eps=0.01   J=-4.34308 (L3)int=-4.34247 |diff|=6.1e-04 <= 0.6986 <= 230.60; zeros of Dv contribute -4.9927; int|Dv|^2/|D|=0.090; chi(GB)=-2.000000; min|d_n v| on d_1V=0.50983; K in [-290,15] ok (19s)
+ALL OK

@@ -1,0 +1,5 @@
+lam=0.3 mu=0.3: LP min 0.7892, strips 0.8511;  s^+ 0.532 vs 0.521;  s^- 0.532 vs 0.521;  integrality 0.0e+00; boundary values [np.int64(-1), np.int64(0), np.int64(1)]; f=1 on degrees [6,84] vs [5,85]; f=-1 on [186,264] vs [185,265] ok
+lam=0.5 mu=0.4: LP min 0.9363, strips 1.0004;  s^+ 0.437 vs 0.445;  s^- 0.486 vs 0.528;  integrality 0.0e+00; boundary values [np.int64(-1), np.int64(0), np.int64(1)]; f=1 on degrees [13,77] vs [11,79]; f=-1 on [189,261] vs [184,266] ok
+lam=0.2 mu=0.6: LP min 0.8620, strips 0.9207;  s^+ 0.986 vs 0.655;  s^- 0.000 vs 0.327;  integrality 0.0e+00; boundary values [np.int64(0), np.int64(1)]; f=1 on degrees [2,358] vs [-6,96]; f=-1 on none ok
+lam=0.6 mu=0.6: LP min 1.0772, strips 1.1426;  s^+ 0.461 vs 0.445;  s^- 0.461 vs 0.445;  integrality 0.0e+00; boundary values [np.int64(-1), np.int64(0), np.int64(1)]; f=1 on degrees [13,81] vs [11,79]; f=-1 on [189,257] vs [191,259] ok
+ALL OK

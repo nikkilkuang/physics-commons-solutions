@@ -1,0 +1,9 @@
+rho at the bottom pole (should be 0): -9.876677253828348e-11
+alpha at the interface: 0.45926667251129977
+p at the interface: -1.6101367772665822  C= 1.6101367772665822
+max |unit speed defect|: 1.3322676295501878e-15
+poles z: 2.100952367882101 -2.100952367882101  t: 0.0 -3.653394957660194e-15  equator rho,z,t: 1.4635152035519712 -1.7319479184152442e-14 -1.973507045119787
+max |h|^2 (Lorentzian norm squared): 5.9377836052476596e-05   max Euclidean size of h: 15.724257857675315
+max |dt|/dist over pairs: 0.9204365144300273
+stored profile gah_profile.npz: maximal deviation from this run: 0.0
+exit 0 time 

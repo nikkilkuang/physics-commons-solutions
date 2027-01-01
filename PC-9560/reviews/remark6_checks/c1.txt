@@ -1,0 +1,13 @@
+pt 0: 8pi mu0 = 6.194, 8pi|J0| = 1.428; fold |df| = 0.9000, f = +0.0e+00: 8pi mu' = 32.8270, 8pi|J'| = 29.7507, rel. diff to G(n,n): 3.9e-17, to |G(n,.)|: 2.2e-15, sign +1
+pt 1: 8pi mu0 = 5.747, 8pi|J0| = 0.826; fold |df| = 0.9900, f = +0.0e+00: 8pi mu' = 350.3000, 8pi|J'| = 347.4742, rel. diff to G(n,n): 1.5e-17, to |G(n,.)|: 4.0e-13, sign +1
+pt 2: 8pi mu0 = 5.669, 8pi|J0| = 0.797; fold |df| = 0.8823, f = -8.8e-04: 8pi mu' = 24.2468, 8pi|J'| = 21.2888, rel. diff to G(n,n): 3.9e-17, to |G(n,.)|: 8.9e-16, sign +1
+pt 3: 8pi mu0 = 5.743, 8pi|J0| = 0.895; fold |df| = 0.8998, f = +9.0e-05: 8pi mu' = 35.5987, 8pi|J'| = 32.6773, rel. diff to G(n,n): 4.3e-18, to |G(n,.)|: 3.7e-15, sign +1
+pt 4: 8pi mu0 = 5.927, 8pi|J0| = 1.128; fold |df| = 0.9898, f = +9.9e-05: 8pi mu' = 340.0799, 8pi|J'| = 337.2118, rel. diff to G(n,n): 3.3e-17, to |G(n,.)|: 1.4e-13, sign +1
+pt 5: 8pi mu0 = 5.959, 8pi|J0| = 1.094; fold |df| = 0.2948, f = +4.3e-03: 8pi mu' = 6.6111, 8pi|J'| = 2.3848, rel. diff to G(n,n): 2.7e-17, to |G(n,.)|: 1.6e-16, sign +1
+pt 6: 8pi mu0 = 5.832, 8pi|J0| = 1.135; fold |df| = 0.9950, f = +0.0e+00: 8pi mu' = 589.0535, 8pi|J'| = 586.2411, rel. diff to G(n,n): 3.9e-17, to |G(n,.)|: 6.4e-13, sign +1
+pt 7: 8pi mu0 = 6.099, 8pi|J0| = 1.188; fold |df| = 0.0877, f = -2.5e-03: 8pi mu' = 6.3297, 8pi|J'| = 1.6779, rel. diff to G(n,n): 6.3e-18, to |G(n,.)|: 2.8e-18, sign +1
+pt 8: 8pi mu0 = 5.767, 8pi|J0| = 0.836; fold |df| = 0.9950, f = +0.0e+00: 8pi mu' = 433.2361, 8pi|J'| = 430.4039, rel. diff to G(n,n): 7.5e-17, to |G(n,.)|: 1.5e-12, sign +1
+pt 9: 8pi mu0 = 6.094, 8pi|J0| = 1.229; fold |df| = 0.8998, f = +9.0e-05: 8pi mu' = 38.1576, 8pi|J'| = 35.1133, rel. diff to G(n,n): 3.0e-17, to |G(n,.)|: 2.2e-15, sign +1
+pt 10: 8pi mu0 = 5.809, 8pi|J0| = 0.901; fold |df| = 0.8941, f = -5.2e-04: 8pi mu' = 34.4852, 8pi|J'| = 31.5235, rel. diff to G(n,n): 3.3e-18, to |G(n,.)|: 1.4e-15, sign +1
+pt 11: 8pi mu0 = 6.105, 8pi|J0| = 1.287; fold |df| = 0.9948, f = +9.9e-05: 8pi mu' = 634.1707, 8pi|J'| = 631.2471, rel. diff to G(n,n): 4.8e-17, to |G(n,.)|: 4.1e-13, sign +1
+points 12 max rel. error G(n,n) vs 8 pi mu': 7.47e-17  |G(n,.)| vs 8 pi|J'|: 1.48e-12  min (mu'-|J'|)/mu': 0.00461

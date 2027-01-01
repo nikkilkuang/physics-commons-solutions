@@ -1,0 +1,7 @@
+C flat torus, d_1V, Gamma, two d_2V holes: 704 elements p=6, 25735 unknowns, rho_1=0.6120, chi(D)=-4
+  eps=1      J=-2.17683 (L3)int=-2.17677 |diff|=5.5e-05 <= 5.2998 <= 33.16; zeros of Dv contribute -2.9823; int|Dv|^2/|D|=0.427; chi(GB)=-4.000000; min|d_n v| on d_1V=0.71478; max|d_n v| on d_2V=2e-07; K in [-0,-0] ok (10s)
+  eps=0.3    J=-5.25104 (L3)int=-5.25098 |diff|=5.7e-05 <= 4.1969 <= 33.16; zeros of Dv contribute -7.0655; int|Dv|^2/|D|=0.433; chi(GB)=-4.000000; min|d_n v| on d_1V=0.60474; max|d_n v| on d_2V=6e-07; K in [-0,-0] ok (18s)
+  eps=0.1    J=-6.72195 (L3)int=-6.72146 |diff|=4.9e-04 <= 2.5194 <= 33.16; zeros of Dv contribute -8.8169; int|Dv|^2/|D|=0.436; chi(GB)=-4.000000; min|d_n v| on d_1V=0.57876; max|d_n v| on d_2V=6e-07; K in [-0,-0] ok (27s)
+  eps=0.03   J=-7.17644 (L3)int=-7.17566 |diff|=7.9e-04 <= 2.1805 <= 33.16; zeros of Dv contribute -9.3137; int|Dv|^2/|D|=0.436; chi(GB)=-4.000000; min|d_n v| on d_1V=0.57519; max|d_n v| on d_2V=6e-07; K in [-0,-0] ok (37s)
+  eps=0.01   J=-7.26206 (L3)int=-7.26123 |diff|=8.3e-04 <= 2.1467 <= 33.16; zeros of Dv contribute -9.4032; int|Dv|^2/|D|=0.436; chi(GB)=-4.000000; min|d_n v| on d_1V=0.57487; max|d_n v| on d_2V=6e-07; K in [-0,-0] ok (45s)
+ALL OK

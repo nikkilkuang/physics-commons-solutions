@@ -1,0 +1,37 @@
+A. symbolic
+  induced metric = rho^2 (du^2 + dphi^2)                                                    ok
+  h is normal                                                                               ok
+  <h,h> = 0 for arbitrary rho(u)                                                            ok
+  h = [rho''-(1-rho'^2)/rho] (e_rho + sinh u e_z - cosh u e_t)                              ok
+  text's ODE: z'=z_u/rho, t'=t_u/rho, d alpha/du = cos alpha for alpha = gd(u)              ok
+B. acausality identities
+  (t-z)_u = e^u rho (1-w)                                                                   ok
+  (t+z)_u = -e^-u rho (1+w)                                                                 ok
+  cap: h = (z_RR + z_R/R)(e_z + e_t)                                                        ok
+C. explicit closed example (elementary rho(u)), 40 digits
+   rho_1 = 0.60134062  c = 1.2109513  equator (rho,z,t) = (1,0,0),  rim z,t = 0.79127276 0.63061448   pole z,t = 2.0526804 1.8920221
+  cap and middle part agree at the rim: slope and its first 3 rho-derivatives (surface is C^4) 0.0 5.6e-15 5.2e-12 2.2e-10 ok
+    middle u/u0=-0.9       rho=0.64494  H=+0.01951099  tr_S K=-0.01951099
+    middle u/u0=-0.5       rho=0.84386  H=+1.23097111  tr_S K=-1.23097111
+    middle u/u0=0.0        rho=1.00000  H=+4.12500000  tr_S K=-4.12500000
+    middle u/u0=0.3        rho=0.93621  H=+2.52172542  tr_S K=-2.52172542
+    middle u/u0=0.7        rho=0.74105  H=+0.37032075  tr_S K=-0.37032075
+    top cap R/r1=0.15      rho=0.09020  H=+16.27286842  tr_S K=+16.27286842
+    bottom cap R/r1=0.15   rho=0.09020  H=+16.27286842  tr_S K=+16.27286842
+    top cap R/r1=0.4       rho=0.24054  H=+5.84092947  tr_S K=+5.84092947
+    bottom cap R/r1=0.4    rho=0.24054  H=+5.84092947  tr_S K=+5.84092947
+    top cap R/r1=0.7       rho=0.42094  H=+1.24147313  tr_S K=+1.24147313
+    bottom cap R/r1=0.7    rho=0.42094  H=+1.24147313  tr_S K=+1.24147313
+    top cap R/r1=0.9       rho=0.54121  H=+0.07505861  tr_S K=+0.07505861
+    bottom cap R/r1=0.9    rho=0.54121  H=+0.07505861  tr_S K=+0.07505861
+  max |<h,h>|/|h|^2                                                                        6.09e-26 ok
+  max |H-|tr_S K||/(1+|H|) over random slices                                              8.84e-26 ok
+  H > 0 with respect to the outward normal at all test points                              0.00684 ok
+  sign of tr_S K: caps and middle part have opposite constant signs                        {'cap': {1}, 'mid': {-1}} ok
+  brute force: max |dt|/|dx| over pairs of profile points                                  0.9417 ok
+  brute force: |dt| <= |dz| for all pairs                                                  4.4e-16 ok
+ALL PASS
+
+real	0m48.211s
+user	0m48.060s
+sys	0m0.146s

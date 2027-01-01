@@ -1,0 +1,7 @@
+D curved torus, d_1V, Gamma, two d_2V holes: 704 elements p=6, 25735 unknowns, rho_1=0.6635, chi(D)=-4
+  eps=1      J=-2.40858 (L3)int=-2.40852 |diff|=5.2e-05 <= 5.1206 <= 36.76; zeros of Dv contribute -3.3083; int|Dv|^2/|D|=0.383; chi(GB)=-4.000000; min|d_n v| on d_1V=0.84453; max|d_n v| on d_2V=2e-07; K in [-113,8] ok (10s)
+  eps=0.3    J=-4.76303 (L3)int=-4.76296 |diff|=7.5e-05 <= 4.2396 <= 36.76; zeros of Dv contribute -6.9443; int|Dv|^2/|D|=0.391; chi(GB)=-4.000000; min|d_n v| on d_1V=0.67905; max|d_n v| on d_2V=8e-07; K in [-113,8] ok (18s)
+  eps=0.1    J=-5.37591 (L3)int=-5.37549 |diff|=4.1e-04 <= 2.9548 <= 36.76; zeros of Dv contribute -8.0033; int|Dv|^2/|D|=0.394; chi(GB)=-4.000000; min|d_n v| on d_1V=0.64197; max|d_n v| on d_2V=6e-07; K in [-113,8] ok (27s)
+  eps=0.03   J=-5.55544 (L3)int=-5.55477 |diff|=6.7e-04 <= 2.7380 <= 36.76; zeros of Dv contribute -8.2612; int|Dv|^2/|D|=0.394; chi(GB)=-4.000000; min|d_n v| on d_1V=0.63690; max|d_n v| on d_2V=6e-07; K in [-113,8] ok (37s)
+  eps=0.01   J=-5.60885 (L3)int=-5.60814 |diff|=7.1e-04 <= 2.7176 <= 36.76; zeros of Dv contribute -8.3222; int|Dv|^2/|D|=0.394; chi(GB)=-4.000000; min|d_n v| on d_1V=0.63645; max|d_n v| on d_2V=6e-07; K in [-113,8] ok (45s)
+ALL OK

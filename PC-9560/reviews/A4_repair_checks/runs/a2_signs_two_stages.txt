@@ -1,0 +1,35 @@
+Stage 0 (exact MITS component at s = L, D = [0,L], K unchanged)
+  min 16pi(mu-|J|)                                                           +1.685192  ok
+  s=0, normal into D: theta (needed <= 0)                                    -0.100000  ok
+  s=L, H_in - trK (MITS: 0)                                                  +0.000000  ok
+  s=L, normal out of D: theta = -3.4e-12: NOT > 0, so the hypothesis of [AM, 5.1] fails; theta < 0 in the interior, no MOTS there
+Stage 1: K1 = K + eta1 zeta g near s = L
+  min 16pi(mu-|J|) stays > 0                                                 +1.387405  ok
+  s=L, normal out: theta = 2 eta1 > 0                                        +0.008000  ok
+  outermost MOTS s0 (inside the collar where K was changed)                  +0.920000  ok
+  kept side = OUTER side [s0,L]:
+    s0, normal into kept side: H_in + trK1 = 0 (type d_+)                    -0.000000  ok
+    s=L, normal into kept side: H_in - trK1 = -2 eta1 (type d_-)             -0.008000  ok
+  kept side = INNER side [0,s0]:
+    s0, normal into kept side: H_in - trK1 = 0 (MITS, type d_-)              +0.000000  ok
+    s0, unchanged K1, normal out: theta = 0, so a NEW change is needed       -0.000000  ok
+Stage 2, inner side kept: K2 = K1 + eta2 zeta2 g near s0
+  min 16pi(mu-|J|) stays > 0                                                 +0.991827  ok
+  s0, normal out: theta = 2 eta2 > 0                                         +0.004000  ok
+Stage 2, outer side kept: K2 = K1 + eta2 zeta2 g near s = L (changed a second time)
+  s=L, normal out: theta = 2 eta1 + 2 eta2 (text: '= 2 eta')                 +0.012000  ok
+  s0 (type d_+) unchanged: H_in + trK2 = 0                                   -0.000000  ok
+'Strictly trapped boundary': K' = K_* - eta zeta_+ g + eta zeta_- g, eta = 0.001
+  d_+ (s0, equality):    H_out - trK' >= 2 eta                               +0.002000  ok
+  d_- (s=L, changed):    H_out + trK' >= 2 eta                               +0.014000  ok
+  d_- (s0, inner side kept, equality): H_out + trK' >= 2 eta                 +0.002000  ok
+Component with H = tr_Sigma K = 0 (both MOTS and MITS):
+  inner boundary, K unchanged:   H_in + trK = 0  (<= 0 needed)               +0.000000  ok
+  outer boundary, K + eta g:     H_out + trK = 2 eta (> 0 needed)            +0.002000  ok
+  inner boundary but changed 'because it is a MITS': H_in + trK = +0.002000 > 0: WRONG sign -> the change must be restricted to the components put into the OUTER boundary
+L^1 size of the change of 16pi(mu-|J|) for eta = 0.002 and collar widths w:
+   w = 0.40:  L1 = 0.10609   min margin = 1.648
+   w = 0.20:  L1 = 0.10625   min margin = 1.548
+   w = 0.10:  L1 = 0.10642   min margin = 1.376
+   w = 0.05:  L1 = 0.10653   min margin = 1.051
+ALL OK

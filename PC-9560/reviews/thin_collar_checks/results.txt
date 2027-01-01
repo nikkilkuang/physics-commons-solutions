@@ -1,0 +1,111 @@
+Thu Dec 31 07:53:15 UTC 2026
+===== c1_exponents_constants.py
+ok   |T n V|: 4^j * 2^j b/k = 8^j b/k
+ok   first excess term = 8^j k rho^-2 b
+ok   second excess term b = (1/Lam) k rho^-2 b for k = Lam rho^2
+ok   int Per: ( |T n V| * Exc )^(1/2) = 8^j b/rho
+ok   recursion: beta_{j+1} = 8^(3j/2) beta_j^(3/2), all powers of k and rho cancel
+ok   induction: 8^(3j/2) (8^(-3j) d1)^(3/2) = d1^(1/2) 8^(-3j) d1
+Lam = 1: C_5 = 20896.0, delta_1 = 8.7366e-15, C_* = 1.3735e+15;  C_*/Lam^11 = 1.3735e+15
+ok      rho = 0.5: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      rho = 0.001: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      rho = 1.0e-12: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      A0 C_* = 1.0, h0 = 1.0: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0, h0 = 1.0e+6: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0e-5, h0 = 1.0e-5: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0e-5, h0 = 10.0: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+Lam = 3: C_5 = 1.673e+6, delta_1 = 1.3629e-18, C_* = 2.3773e+20;  C_*/Lam^11 = 1.342e+15
+ok      rho = 0.167: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      rho = 0.000333: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      rho = 3.33e-13: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      A0 C_* = 1.0, h0 = 1.0: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0, h0 = 1.0e+6: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0e-5, h0 = 1.0e-5: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0e-5, h0 = 10.0: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+Lam = 10: C_5 = 2.057e+8, delta_1 = 9.0152e-23, C_* = 1.3311e+26;  C_*/Lam^11 = 1.3311e+15
+ok      rho = 0.05: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      rho = 0.0001: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      rho = 1.0e-13: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      A0 C_* = 1.0, h0 = 1.0: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0, h0 = 1.0e+6: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0e-5, h0 = 1.0e-5: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0e-5, h0 = 10.0: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+Lam = 1000: C_5 = 2.0535e+16, delta_1 = 9.0466e-39, C_* = 1.3265e+48;  C_*/Lam^11 = 1.3265e+15
+ok      rho = 0.0005: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      rho = 1.0e-6: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      rho = 1.0e-15: exact chain <= C_5 8^(3j/2) beta^(3/2), <= 8^(-3(j+1)) delta_1, |U_sigma| <= half disc (j < 120)
+ok      A0 C_* = 1.0, h0 = 1.0: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0, h0 = 1.0e+6: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0e-5, h0 = 1.0e-5: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ok      A0 C_* = 1.0e-5, h0 = 10.0: rho <= 1/(2 Lam), k = Lam rho^2 < h0, k <= rho, delta_1 rho^2/(2 Lam) = 1.5 A0
+ALL OK
+[exit code 0, 2 s]
+===== c2_divergence_contact_overlap.py
+flat          : contact 0.5026, overlap same normals 0.3848, overlap opposite 0.0050, int<N,dd> 0.38781, int_U^phi J 0.00337, int H 0.00000; defect 0.38444 = extra 0.38483  ok
+      excess 2.1419 <= |T n V| - int_U^phi J + sup H * vol = 2.5264 True;  (4.17) 1.8637 <= 3.2920 True;  (4.18) 0.7804 <= 2.5298 True
+h = 1+0.7d    : contact 0.5026, overlap same normals 0.8782, overlap opposite 0.0056, int<N,dd> 0.07361, int_U^phi J 0.00502, int H 0.80924; defect 0.87783 = extra 0.87819  ok
+      excess 3.0483 <= |T n V| - int_U^phi J + sup H * vol = 4.1326 True;  (4.17) 2.2842 <= 4.3626 True;  (4.18) 0.7804 <= 3.1219 True
+h = 1-.8d+.9d2: contact 0.5026, overlap same normals 0.3099, overlap opposite 0.0045, int<N,dd> 0.46919, int_U^phi J 0.00248, int H -0.15720; defect 0.30951 = extra 0.30991  ok
+      excess 1.7621 <= |T n V| - int_U^phi J + sup H * vol = 2.8347 True;  (4.17) 1.6134 <= 2.8042 True;  (4.18) 0.7804 <= 3.3005 True
+ALL OK
+[exit code 0, 26 s]
+===== c3_exact_minimizer.py
+A: 42 random phi (14 with graph(phi) = T on an open set), min of (area of graph over U^phi)/|T n V| = 1.0051 (should be >= 1 up to discretisation)
+ok   A: (4.14), (4.15), (4.16), (4.17)
+ok   B: t0 = 0.0: |U^phi|, |T n V|, excess, int Per, |U_sigma| within the bounds for j = 0..4;  beta_j = 2.878, 1.242, 0.727, 0.533, 0.450  (stays of order 1: contact)
+ok   B: t0 = 0.02: |U^phi|, |T n V|, excess, int Per, |U_sigma| within the bounds for j = 0..4;  beta_j = 2.910, 1.258, 0.737, 0.540, 0.456  (stays of order 1: contact)
+ok   B: t0 = 0.05: |U^phi|, |T n V|, excess, int Per, |U_sigma| within the bounds for j = 0..4;  beta_j = 2.994, 1.293, 0.756, 0.554, 0.467  (stays of order 1: contact)
+ok   C: two sheets with gap b, s <= 0.8 b: 60 random phi, min (4.14) ratio = 1.4899 >= 1
+ALL OK
+[exit code 0, 32 s]
+===== c4_relative_isoperimetric.py
+sup over arcs: 0.39269875  (pi/8 = 0.39269908), small sets: 0.159155 (1/(2 pi) = 0.159155); area at sup 1.57079 (pi/2 = 1.57080)
+random unions of discs: max min(|A|,|D-A|)/Per^2 = 0.2163 <= pi/8
+ALL OK
+[exit code 0, 6 s]
+===== c6_script_audit.py
+Lam = 1: rounding defect e_j at j = 10, 40, 60, 79: -1.99e-13, -4.24e-08, -1.41e-04, -3.13e-01   one-step defect log C + l0/2 + 3 log 8 = -1.78e-15   (script accepts e_j <= 1e-9(1+j))
+        high precision (80 digits), same equality case: beta_j <= 8^(-3j) delta_1 for j < 80: True
+Lam = 3: rounding defect e_j at j = 10, 40, 60, 79: -8.53e-14, -1.51e-08, -5.03e-05, -1.11e-01   one-step defect log C + l0/2 + 3 log 8 = 0.00e+00   (script accepts e_j <= 1e-9(1+j))
+        high precision (80 digits), same equality case: beta_j <= 8^(-3j) delta_1 for j < 80: True
+Lam = 10: rounding defect e_j at j = 10, 40, 60, 79: -3.98e-13, -7.84e-08, -2.61e-04, -5.78e-01   one-step defect log C + l0/2 + 3 log 8 = -3.55e-15   (script accepts e_j <= 1e-9(1+j))
+        high precision (80 digits), same equality case: beta_j <= 8^(-3j) delta_1 for j < 80: True
+graph               : min d on T = 0.050 (contact with S: False), share of T with |d - phi| < 1e-6: 0.0e+00, max multiplicity of vertical lines in V: overhang inside V: False
+overhang            : min d on T = 0.080 (contact with S: False), share of T with |d - phi| < 1e-6: 0.0e+00, max multiplicity of vertical lines in V: overhang inside V: True
+overhang, lower phi : min d on T = 0.080 (contact with S: False), share of T with |d - phi| < 1e-6: 5.0e-06, max multiplicity of vertical lines in V: overhang inside V: True
+[exit code 0, 1 s]
+===== c7_classes_and_wording.py  (rerun after correcting the test of item (5); the first version clipped the logarithmic pole)
+ok   (1) scaling
+     r = 0.40: sup|gamma_d/(1+d)^2 - 1|/r^2 = 0.580, sup|H_d - 2/(1+d)|/r^2 = 0.606, inequalities of B_r(3,r/4): True
+     r = 0.20: sup|gamma_d/(1+d)^2 - 1|/r^2 = 0.580, sup|H_d - 2/(1+d)|/r^2 = 0.581, inequalities of B_r(3,r/4): True
+     r = 0.10: sup|gamma_d/(1+d)^2 - 1|/r^2 = 0.580, sup|H_d - 2/(1+d)|/r^2 = 0.575, inequalities of B_r(3,r/4): True
+ok   (2) errors O(r^2), membership for small r
+ok   (3) (1+d)^2 = 3 at d = 0.732 > 1/4: for h(r) > 0.74 r the exteriors X_{r,eps} are not in B_r(3,h(r))
+ok   (4) 1.1 exp(1/4) = 1.41 <= 2 Lam
+ok   (5) x0 at distance 0.1: min u on grids 1.4e-16 >= 0; u/|x0|^2 at distance 1e-10, 1e-100, 1e-300 from x0: 20, 227, 688 (unbounded); mean of u over D_rho / rho^2 <= 0.25
+ok   (5) x0 at distance 0.01: min u on grids 1.5e-18 >= 0; u/|x0|^2 at distance 1e-10, 1e-100, 1e-300 from x0: 18, 225, 686 (unbounded); mean of u over D_rho / rho^2 <= 0.25
+ok   (5) x0 at distance 0.001: min u on grids 2.1e-22 >= 0; u/|x0|^2 at distance 1e-10, 1e-100, 1e-300 from x0: 16, 223, 683 (unbounded); mean of u over D_rho / rho^2 <= 0.25
+     so u = O(rho^2) fails pointwise for surfaces with H >= 0 and holds in measure, which is what part (b) proves and uses
+ok   (6) |K|^2-(tr K)^2+(2/3)(tr K)^2 >= 0
+ALL OK
+[exit code 0]
+===== c5_mincut_attack.py 0.3 35
+directions 28  cut metric error for slopes 0..1: -0.0038 .. -0.0004
+h0 = 0.3: one disc: first contact at theta_1 = 0.7192 (theory 0.6932), A_0/h_0 = 7.817 (theory 7.226),  t = 1.8s
+   160 random windows (1-5 rings, half of them with thin tentacles), 67 with contact, smallest A_0/h_0 with contact = 8.013;  t = 35.1s
+[exit code 0]
+===== c5_mincut_attack.py 0.12 35
+directions 28  cut metric error for slopes 0..1: -0.0038 .. -0.0004
+h0 = 0.12: one disc: first contact at theta_1 = 0.4847 (theory 0.4671), A_0/h_0 = 7.192 (theory 6.660),  t = 3.4s
+   79 random windows (1-5 rings, half of them with thin tentacles), 21 with contact, smallest A_0/h_0 with contact = 7.322;  t = 35.0s
+[exit code 0]
+Thu Dec 31 07:55:40 UTC 2026
+===== c8_growth_and_redundancy.py
+Lam = 1: C_* = 1.3735e+15, C_*/Lam^11 = 1.3735e+15; without the upper bound on gamma_d: C_* = 4.8378e+14  ok
+Lam = 1.5: C_* = 1.1744e+17, C_*/Lam^11 = 1.3577e+15; without the upper bound on gamma_d: C_* = 1.2256e+16  ok
+Lam = 3: C_* = 2.3773e+20, C_*/Lam^11 = 1.342e+15; without the upper bound on gamma_d: C_* = 3.1013e+18  ok
+Lam = 10: C_* = 1.3311e+26, C_*/Lam^11 = 1.3311e+15; without the upper bound on gamma_d: C_* = 4.6883e+22  ok
+Lam = 100: C_* = 1.3269e+37, C_*/Lam^11 = 1.3269e+15; without the upper bound on gamma_d: C_* = 4.6735e+30  ok
+Lam = 10000: C_* = 1.3264e+59, C_*/Lam^11 = 1.3264e+15; without the upper bound on gamma_d: C_* = 4.6719e+46  ok
+Lam = 1e+08: C_* = 1.3264e+103, C_*/Lam^11 = 1.3264e+15; without the upper bound on gamma_d: C_* = 4.6719e+78  ok
+ALL OK

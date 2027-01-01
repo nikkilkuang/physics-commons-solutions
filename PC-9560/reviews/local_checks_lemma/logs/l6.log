@@ -1,0 +1,17 @@
+neck: neck factor e^-0.5 around the first d_1V circle; 4785 unknowns
+   eps=1      min|d_n v|: shielded circle 0.222822, other circle 0.375876   phi there >= 0.21749   log estimate 0.701 <= 76973.9 ok
+   eps=0.3    min|d_n v|: shielded circle 0.220612, other circle 0.336267   phi there >= 0.59243   log estimate 16.190 <= 76973.9 ok
+   eps=0.1    min|d_n v|: shielded circle 0.200509, other circle 0.310186   phi there >= 0.89488   log estimate 123.072 <= 76973.9 ok
+   eps=0.03   min|d_n v|: shielded circle 0.194971, other circle 0.305184   phi there >= 0.98837   log estimate 475.410 <= 76973.9 ok
+   eps=0.01   min|d_n v|: shielded circle 0.194410, other circle 0.304706   phi there >= 0.99868   log estimate 926.913 <= 76973.9 ok
+   eps=0.003  min|d_n v|: shielded circle 0.194345, other circle 0.304651   phi there >= 0.99988   log estimate 1330.272 <= 76973.9 ok
+   eps=0.001  min|d_n v|: shielded circle 0.194339, other circle 0.304647   phi there >= 0.99999   log estimate 1526.003 <= 76973.9 ok
+strong neck: neck factor e^-3.0 around the first d_1V circle; 4785 unknowns
+   eps=1      min|d_n v|: shielded circle 0.293876, other circle 0.377969   phi there >= 0.28195   log estimate 0.930 <= 217103.3 ok
+   eps=0.3    min|d_n v|: shielded circle 0.366671, other circle 0.337800   phi there >= 0.77396   log estimate 21.877 <= 217103.3 ok
+   eps=0.1    min|d_n v|: shielded circle 0.375251, other circle 0.311455   phi there >= 0.96628   log estimate 171.718 <= 217103.3 ok
+   eps=0.03   min|d_n v|: shielded circle 0.376101, other circle 0.306455   phi there >= 0.99683   log estimate 679.373 <= 217103.3 ok
+   eps=0.01   min|d_n v|: shielded circle 0.376176, other circle 0.305978   phi there >= 0.99965   log estimate 1308.221 <= 217103.3 ok
+   eps=0.003  min|d_n v|: shielded circle 0.376185, other circle 0.305924   phi there >= 0.99997   log estimate 1802.956 <= 217103.3 ok
+   eps=0.001  min|d_n v|: shielded circle 0.376185, other circle 0.305919   phi there >= 1.00000   log estimate 2012.199 <= 217103.3 ok
+ALL OK

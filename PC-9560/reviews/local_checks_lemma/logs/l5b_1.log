@@ -1,0 +1,11 @@
+cylinder with 6 holes in d_2V            3 bumps: max R_c = 1.6040 (<=8)  (distance profile alone: 1.6913; form definite; 0 of 37 nodes at the bound phi=1; 1500 surfaces, 6 restarts)
+cylinder with 6 holes in d_2V            8 bumps: max R_c = 1.7030 (<=8)  (distance profile alone: 1.7930; form definite; 0 of 37 nodes at the bound phi=1; 1500 surfaces, 4 restarts)
+                                         random sample: 108 surfaces, 105 indefinite; largest R_c 1.0459, among the indefinite ones 0.1354
+cylinder: hole = d_1V, both ends d_2V    3 bumps: max R_c = 1.2722 (<=8)  (distance profile alone: 1.4074; form definite; 0 of 92 nodes at the bound phi=1; 1500 surfaces, 4 restarts)
+cylinder: hole = d_1V, both ends d_2V    8 bumps: max R_c = 1.0663 (<=8)  (distance profile alone: 1.1850; form definite; 0 of 39 nodes at the bound phi=1; 1500 surfaces, 3 restarts)
+                                         random sample: 109 surfaces, 80 indefinite; largest R_c 0.2637, among the indefinite ones -0.4726
+NO VIOLATION
+
+real	0m38.305s
+user	0m38.050s
+sys	0m0.244s

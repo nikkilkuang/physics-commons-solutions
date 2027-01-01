@@ -1,0 +1,67 @@
+planes z=0,1: first variation                                 -0.00000000     0.00000000  ok
+planes z=0,1: second variation, formula                       -7.61013326    -7.61013326  ok
+S unit sphere (outside), T sphere radius 4: first variation    -0.00000000     0.00000000  ok
+S unit sphere (outside), T sphere radius 4: second variation, formula    -8.20682562    -8.20682560  ok
+S sphere radius 2, T plane: first variation                   -0.00000000     0.00000000  ok
+S sphere radius 2, T plane: second variation, formula         -2.81431612    -2.81431610  ok
+S sphere radius 2, T concave sphere radius 3: first variation    -0.00000005     0.00000000  ok
+S sphere radius 2, T concave sphere radius 3: second variation, formula     6.36412153     6.36412200  ok
+disc in the unit ball, h=0.3: 2 pi + oint H_S/sin, H_S=-2     -6.28318531    -6.28318531  ok
+disc in the unit ball, h=-0.55: 2 pi + oint H_S/sin, H_S=-2    -6.28318531    -6.28318531  ok
+--- Step 3
+eta_0 < eta_1:  0.7 sqrt(A_0) th^(-3/2) < 1/(800 th)  (worst case th = 1)                                         9.40413e-22 <       0.00125  ok
+(3a) s <= |T'|/(1-2 eta_1) <= 1.003 A_0  (reserve: |T'| <= 1.0004 A_0; th = 1)                                        1.00291 <=        1.003  ok
+(3a) sin(gamma) >= sqrt3/2 if |cos(gamma)| <= 1/2: 1-1/4 = 3/4                                                           0.75 >=         0.75  ok
+(L) 3 pi^2/4 < 7.41 < 8                                                                                                7.4022 <          7.41  ok
+(3f) tau = h x/B:  h tau x - B tau^2/2 = h^2 x^2/(2 B): 1 - 1/2 >= 1/2                                                    0.5 >=          0.5  ok
+(3g) 1.01*2 <= 2.02                                                                                                      2.02 <=         2.02  ok
+(3f) <Z_0,n> >= sqrt3/2 - 1/5 >= 1/2                                                                                 0.666025 >=          0.5  ok
+(3g), (4g) antiderivatives, w(0.7) = 1, int of ((1-lam)/0.3)^p over (0.7,1) = 0.3/(1+p): [0, 0, 0, 0] ok
+(3g) (th/A_0) y_* eta_1 / (3 eps_1 + (th/A_0) y_* eta_0) >= sqrt(th)/(1200 sqrt(A_0))                             0.000862737 >=  0.000833333  ok
+(3g) 1200 sqrt(1e-7) <= 1/2, so L >= log(2 sqrt(th) e^(40 th^2)) >= 40 th^2                                          0.379473 <=          0.5  ok
+(3g) (eps_1^2 A_0/(2.02 th y_*)) L >= (40/(16*2.02)) A_0/y_* > y_*:  40/32.32 > 1.003                                 1.23762 >         1.003  ok
+--- Step 4  (beta_1 = eps_1^2/(3 pi) = 1/(48 pi th))
+(4a) l_J < eps_1 sqrt(s) <= sqrt(1.003 A_0)/4 < 1/2, so (h2) on S_sigma applies (th = 1)                          3.36365e-22 <           0.5  ok
+(4a) beta_1 th = eps_1^2 th/(3 pi) with eps_1^2 th = 1/16 equals 1/(48 pi)                                        7.70372e-34 <=        1e-25  ok
+(4a) beta_1 th = 1/(48 pi) <= 0.00664                                                                              0.00663146 <=      0.00664  ok
+(4.11) g(lam,mu)/s <= 2 eta_1 + lam (1+beta_1) + (reserve 5e-5/th) <= lam + 0.0092/th                                 0.00919 <=       0.0092  ok
+(4.11) P_11/s >= 1 - 4 eta_1 - beta_1 - (reserve 5e-5/th) >= 1 - 0.0117/th                                            0.01169 <=       0.0117  ok
+(4d) 3 pi*1.5 A_0 < 1/4 (a curve longer than 1/2; th = 1)                                                         2.55155e-41 <          0.25  ok
+(4d) sum |Delta_j| <= 1/(3 pi) < 1                                                                                   0.106103 <             1  ok
+(4d) |S_sigma| - 1 >= 10.9 > 10 > |D_k|                                                                                  10.9 >            10  ok
+(4f) s^- <= g/mu <= 1.0092 s/0.98 <= 1.03 s (th = 1)                                                                   1.0298 <=         1.03  ok
+(4f) int int -g_mumu <= 0.3*1.03 s < (0.01/th)*(31 th s)                                                                0.309 <          0.31  ok
+(4f) mu_1 = 1 - 0.02/th >= 0.98 (th = 1)                                                                                 0.98 >=         0.98  ok
+(4f) |I_0| <= 31 th/(3.1e5 th^3) <= 1e-4/th^2                                                                          0.0001 <=       0.0001  ok
+(4f) y_i^2/q_i <= 9*3.1e5 th^3*1.003 A_0 <= 1e-30 (th^3 e^(-80 th^2) decreases for th >= 1: 3 < 160)              5.05064e-36 <=        1e-30  ok
+(4f) monotonicity of th^3 e^(-80 th^2): 3 - 160 th^2 < 0 at th = 1                                                       -157 <             0  ok
+(4f) (kappa_*^2+o(1))|Sigma_i|/2 <= 1.0092*1.003 th/2 + (reserve 5e-4 th) <= 0.507 th                                0.506614 <=        0.507  ok
+(4f) q_i <= 6.8 th + 3.01 u_i:  (2 pi + 0.507 th + 3 u + 1e-15)/(1-1e-15), constant term, worst case th = 1           6.79019 <=        6.791  ok
+(4f)                                      coefficient of u                                                                  3 <=         3.01  ok
+(4f) 1-lam^2 >= (0.01/th)(2-0.01/th) >= 0.0199/th for lam <= 1-0.01/th                                                 0.0199 >=       0.0199  ok
+(4f) 3.01*5 sqrt(A_0) sqrt(th/0.0199) <= 0.009 th  (worst case th = 1)                                            1.43328e-19 <=        0.009  ok
+(4f) so q_i <= 6.8 th if all l_i^+ <= 5 sqrt(A_0): 6.791 + 0.009 <= 6.8                                                   6.8 <=          6.8  ok
+(4f) s^+ <= g/lam <= (1+0.0092/0.7)*1.003 A_0 <= 1.5 A_0 (th = 1)                                                     1.01618 <=          1.5  ok
+(*) 3 pi/6.8 >= 1.385                                                                                                   1.386 >=        1.385  ok
+(*) 25 >= 3 pi*1.5                                                                                                         25 >=      14.1372  ok
+(4g) s^+ <= (1+0.0092/(0.7 th)) s <= (1+0.0132/th) s                                                                0.0131429 <=       0.0132  ok
+(4g) cost of I_0: (1.385/th)(1e-4/th^2)(th/0.0199) <= 0.007/th^2 <= 0.007/th                                        0.0069598 <=        0.007  ok
+(4g) 1.7/(1+lam) <= 1 for lam >= 0.7                                                                                        1 <=            1  ok
+(4g) [all th] (1+0.0132 v)e^(0.007 v) is convex in v = 1/th, = 1 at v = 0; at v = 1: <= 1.0204                        1.02032 <=       1.0204  ok
+(4g) [all th] 0.3/(1+0.6925 v) is convex in v, = 0.3 at v = 0; at v = 1: <= 0.3 - 0.1227                             0.177253 <=       0.1773  ok
+(4g) (1+0.0204 v)(0.3-0.1127 v) <= 0.3 - 0.106 v:  0.3*0.0204 - 0.1127 <= -0.106                                     -0.10658 <=       -0.106  ok
+(4g) (1-lam)s^+ <= 1.02(1-lam)s:  1.0132 <= 1.02                                                                       1.0132 <=         1.02  ok
+(4g) (1-mu)s^- <= (0.02/th)*1.03 s <= 0.0206 s/th                                                                      0.0206 <=       0.0206  ok
+(4g) 0.0117 + 0.0206 + 0.0092 <= 0.0415                                                                                0.0415 <=       0.0415  ok
+(4g) contradiction for every th >= 1: 0.3 - 0.106/th < 0.3 - 0.0415/th                                                 0.0415 <         0.106  ok
+(4g) [all th] direct check of the final inequality on 400 intervals of v = 1/th: min of D(v)/v >= 0.0674   ok
+--- Section 4.4
+kappa_*^2 A_0 <= (1+16) c^2 C_eps (kappa = c r^-2, rho_0 = r^2/c)                                                          17 <=           17  ok
+smaller area A for l <= 1 on the unit sphere: A <= 2 pi - sqrt(4 pi^2-1) <= 0.1                                     0.0800879 <=          0.1  ok
+l^2/(4 pi-0.2) < l^2/(3.5 pi): 4 pi - 0.2 > 3.5 pi (reserve O(r^2))                                                   12.3664 >       10.9956  ok
+|S| = 4 pi + O(r^2) >= 12                                                                                             12.5664 >            12  ok
+Step 3, extremal growth, theta=1.0: s(eta_1)/A_0 = 2.4490 > 1.003   ok
+Step 3, extremal growth, theta=1.5: s(eta_1)/A_0 = 2.4591 > 1.003   ok
+Step 3, extremal growth, theta=2.0: s(eta_1)/A_0 = 2.4642 > 1.003   ok
+ALL PASS
+exit 0 time 

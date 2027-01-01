@@ -1,0 +1,13 @@
+PASS (1) formulas (A.1) for 3 random exact jets
+PASS (2a) L(w delta) = -2 Lap w
+PASS (2b) (w3'-w1')(0.7) <= 1/2 and |c| <= 8 pi   value <= 0.4339
+PASS (2c) |w'| + |w''| <= C psi for the cushions (sample cut-offs)   C = 7.363
+PASS (3a) mean curvature of the barrier graph and Q'/Q
+PASS (3b) rho Q'/Q >= 3/20 on a grid; (41/40)^4 < 7/6   min = 0.2469
+PASS (4) boosted Schwarzschild, v = 0.6: (E,P) = gamma m (1,v)   E = 1.25, P = 0.75
+PASS (5) completion of squares
+PASS (6) Schoen-Yau identity, 3 random jets, 40 digits   max rel. error 2.75e-41
+PASS (7) constants of A.5   2*27^1.5*(24000 pi)^2 = 1.59514e+12
+PASS (8) Lap(Y - m Y/(2|Y|)) = O(|Y|^-3); Lap |Y|^(-1/2) ~ -1/4 |Y|^(-5/2)   coefficient of |Y|^-3: m**2/2
+ALL PASS
+exit 0 time 

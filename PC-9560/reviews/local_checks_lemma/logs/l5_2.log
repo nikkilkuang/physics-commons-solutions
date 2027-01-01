@@ -1,0 +1,9 @@
+cylinder with 6 holes in d_2V                  chi=-6  328 vertices, 3 bumps: max R = 1.6752 (<=8)  [J=11.379, rho=1.11, area=8.4, phi in [0.00,1.00], vertex curvature in [-1.34,0.37]; 2500 surfaces, 3 ascents; 174 of 177 random starts indefinite]
+cylinder with 6 holes in d_2V                  chi=-6  328 vertices, 8 bumps: max R = 1.9801 (<=8)  [J=13.194, rho=2.77, area=51.2, phi in [0.00,1.00], vertex curvature in [-1.51,0.99]; 2500 surfaces, 5 ascents; 268 of 275 random starts indefinite]
+torus with two holes, d_1V and d_2V            chi=-2  347 vertices, 3 bumps: max R = 1.4032 (<=8)  [J=9.237, rho=4.68, area=144.1, phi in [0.00,1.00], vertex curvature in [-1.11,0.94]; 2500 surfaces, 3 ascents; 4 of 7 random starts indefinite]
+torus with two holes, d_1V and d_2V            chi=-2  347 vertices, 8 bumps: max R = 1.5121 (<=8)  [J=12.239, rho=8.47, area=580.5, phi in [0.00,1.00], vertex curvature in [-1.32,1.05]; 2500 surfaces, 5 ascents; 26 of 52 random starts indefinite]
+NO VIOLATION
+
+real	0m25.917s
+user	0m25.816s
+sys	0m0.095s

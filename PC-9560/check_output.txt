@@ -1,0 +1,338 @@
+# Output of `bash solution/checks/run_all.sh` (our re-run for the submission).
+# From an empty copy of the shipped solution/checks/ (the run's 14 scripts and gah_profile.npz, with run_all.sh and
+# requirements.txt), started as the README says, in the folder that contains solution/, in a fresh virtual environment made
+# from solution/checks/requirements.txt: Python 3.12.16, numpy 2.2.6, scipy 1.15.3, sympy 1.14.0, mpmath 1.3.0; empty HOME;
+# thread variables 8. 2027-01-01T08:09:13Z to 2027-01-01T08:11:30Z (2 min 17 s); exit code 0: all 14 scripts exit 0.
+# Last lines: check_expansions: ALL PASS; check_quadratic_form: PASS (2b) k and pi are related by pi = k - (tr k) delta; check_upper_linear: ALL PASS; check_fillin: ALL PASS   (10.9 s); check_contact: ALL PASS; check_second_variation: ALL OK; check_cutoff: ALL PASS; check_thin_collar: ALL PASS; check_modules: ALL PASS; check_null_cone_sign: ALL PASS; check_folded_slice: failures: 0; gah_symbolic: ALL PASS; gah_minkowski: stored profile gah_profile.npz: maximal deviation from this run: 0.0; gah_slice_check: points tested: 69  worst |H-|P||/(1+|H|): 1.6537202635260857e-06.
+# The same re-run in a second environment with the same versions (2027-01-01T08:11:31Z to 2027-01-01T08:13:35Z) also exits 0; its output differs in 2 lines
+# only: "ALL PASS   (10.9 s)" / "ALL PASS   (10.8 s)"; "PASS (6) Schoen-Yau identity, 3 random jets, 40 digits   max rel. error 4.56e-41" / "PASS (6) Schoen-Yau identity, 3 random jets, 40 digits   max rel. error 5.23e-40" (a timing, and a random-jet round-off value).
+# No files are written into solution/checks/ by the scripts (gah_minkowski.py writes gah_profile.npz only if it is missing).
+
+=== check_expansions.py
+PASS Ricci contraction 11
+PASS Ricci contraction 12
+PASS Ricci contraction 23
+PASS Ricci contraction 33
+PASS Gauss lemma row 1
+PASS Gauss lemma (3rd order) row 1
+PASS Gauss lemma row 2
+PASS Gauss lemma (3rd order) row 2
+PASS Gauss lemma row 3
+PASS Gauss lemma (3rd order) row 3
+PASS scalar curvature at p from normal-coordinate metric
+PASS gradient of scalar curvature at p
+PASS log sqrt det g, order 2
+PASS log sqrt det g, order 3
+PASS H: order r coefficient -1/3 Ric(n,n)
+PASS H: order r^2 coefficient -1/4 (nabla_n Ric)(n,n)
+PASS pi(nu,e_1) = -P n + omega (K0)
+PASS pi(nu,e_1) = -P n + omega (K1)
+PASS momentum flux: order r^2 term vanishes, e_1
+PASS momentum flux: order r^3 term = (4 pi/3) 8 pi J_1
+PASS pi(nu,e_2) = -P n + omega (K0)
+PASS pi(nu,e_2) = -P n + omega (K1)
+PASS momentum flux: order r^2 term vanishes, e_2
+PASS momentum flux: order r^3 term = (4 pi/3) 8 pi J_2
+PASS pi(nu,e_3) = -P n + omega (K0)
+PASS pi(nu,e_3) = -P n + omega (K1)
+PASS momentum flux: order r^2 term vanishes, e_3
+PASS momentum flux: order r^3 term = (4 pi/3) 8 pi J_3
+PASS Minkowski graph: R(g_ref)(p) = |K0|^2 - (tr K0)^2
+PASS energy flux of g - g_ref = (4 pi/3) 16 pi mu(p)
+PASS time-symmetric calibration R/12 = (4 pi/3) R/(16 pi)
+PASS area: int tr(gamma-correction)/2 = -(4 pi/18) R
+ALL PASS
+=== check_expansions.py: exit code 0
+=== check_quadratic_form.py
+PASS (1) |Hess f|^2-(Lap f)^2 is a divergence
+PASS (2) quadratic form = |pi_TF|^2
+PASS (2b) k and pi are related by pi = k - (tr k) delta
+=== check_quadratic_form.py: exit code 0
+=== check_upper_linear.py
+PASS (1) L(u ds^2) 
+PASS (2a) H at e=0 is 2/s 
+PASS (2) flux identity 
+PASS (2b) H-prime of u ds^2 is -u/s 
+PASS (3) D(k)_s = div_S om + 2 kappa/s - p/s - d_s p 
+PASS (3) tangential component 1 
+PASS (3) tangential component 2 
+PASS (4) l=1 family solves D(k)=j c, component 1 (at |y|=7) 
+PASS (4) l=1 family solves D(k)=j c, component 2 (at |y|=7) 
+PASS (4) l=1 family solves D(k)=j c, component 3 (at |y|=7) 
+PASS (4) Bowen-York divergence free, comp 1 
+PASS (4) Bowen-York divergence free, comp 2 
+PASS (4) Bowen-York divergence free, comp 3 
+PASS (4) Bowen-York trace 
+PASS (4) Bowen-York is the member A=-3P/s^2, Phi=8 pi P 
+ALL PASS
+=== check_upper_linear.py: exit code 0
+=== check_fillin.py
+PASS (1) L(h3) = 16 pi gamma^2 rho(L_v y)
+PASS (1) D(k3) = 8 pi gamma^2 rho(L_v y) v
+PASS (2) L(u ds^2) = 16 pi a (chi1-1), s u = 2 a M
+PASS (2) D(k'') = 8 pi b (chi1-1), B = 3 b M/s^2, C = 4 pi s (chi1-1) b + B
+PASS (2) fluxes: 8 pi s u = 16 pi a M and (8 pi/3) s^2 B = 8 pi b M
+PASS (3) finite-difference scalar curvature on S^3 (exact 6)   R = 6.0000000214
+PASS (3) zone .7<=s<=1: (mu,J) = r^2 chi1 (a,b) + O(r^3) for 4 random data sets, 3 radii   error/r^2: 1.12e+00 -> 5.56e-01; median rate 1.00
+PASS (4) tilted static slice: mu = r^2 rho/(1-|dtau|^2), J_i = +r^2 rho d_i tau/sqrt(1-|dtau|^2), error O(r^4)   error/r^2: 1.16e+00 -> 2.94e-01
+PASS (4) margin: (mu-|J|)(1+|dtau|)/(r^2 rho) -> 1   range [0.9944, 0.9992] at r=0.02
+PASS (4) pulled-back slice = (delta,0) + r^2 (h3,k3) + O(r^4)   error/r^2: 9.40e-03 -> 2.35e-03
+PASS (5) moments of F0 (1,y_i) and F1 (translations, rotations) vanish   largest moment / L1 norm = 4.2e-10
+PASS (5) m_1/m_* (lambda=0.005, small kappa) is < 1 and close to 1   0.9880 0.9881 0.9882
+PASS (6) a C^infinity step with 0 <= theta_0' <= 2 exists   max slope 2.000000
+PASS (6) |grad tau| <= (1+|v|)/2 for the logarithmic bend   max excess -0.005
+PASS (7) conformal formulas for 16 pi mu and 8 pi J   errors 9.7e-13, 3.8e-14
+PASS (8) Case 1 contradiction: (1-d/8)((1-d/8)(1-d/16)-d/32) > 1-5d/8 on (0,1/4]
+PASS (8) Case 2 area: B1 = (2 c1 + 12) A0 + 4
+PASS (8) 1-((1+|v|)/2)^2 = (3+|v|)(1-|v|)/4
+PASS (9) solver algebra: div C = 0, skew part of C is div M, L(h - tr h/2 delta) = d_i d_j h_ij
+ALL PASS   (10.9 s)
+=== check_fillin.py: exit code 0
+=== check_contact.py
+planes z=0,1: first variation                                 -0.00000000     0.00000000  ok
+planes z=0,1: second variation, formula                       -7.61013326    -7.61013326  ok
+S unit sphere (outside), T sphere radius 4: first variation    -0.00000000     0.00000000  ok
+S unit sphere (outside), T sphere radius 4: second variation, formula    -8.20682562    -8.20682560  ok
+S sphere radius 2, T plane: first variation                   -0.00000000     0.00000000  ok
+S sphere radius 2, T plane: second variation, formula         -2.81431612    -2.81431610  ok
+S sphere radius 2, T concave sphere radius 3: first variation    -0.00000005     0.00000000  ok
+S sphere radius 2, T concave sphere radius 3: second variation, formula     6.36412153     6.36412200  ok
+disc in the unit ball, h=0.3: 2 pi + oint H_S/sin, H_S=-2     -6.28318531    -6.28318531  ok
+disc in the unit ball, h=-0.55: 2 pi + oint H_S/sin, H_S=-2    -6.28318531    -6.28318531  ok
+--- Step 3
+eta_0 < eta_1:  0.7 sqrt(A_0) th^(-3/2) < 1/(800 th)  (worst case th = 1)                                         9.40413e-22 <       0.00125  ok
+(3a) s <= |T'|/(1-2 eta_1) <= 1.003 A_0  (reserve: |T'| <= 1.0004 A_0; th = 1)                                        1.00291 <=        1.003  ok
+(3a) sin(gamma) >= sqrt3/2 if |cos(gamma)| <= 1/2: 1-1/4 = 3/4                                                           0.75 >=         0.75  ok
+(L) 3 pi^2/4 < 7.41 < 8                                                                                                7.4022 <          7.41  ok
+(3f) tau = h x/B:  h tau x - B tau^2/2 = h^2 x^2/(2 B): 1 - 1/2 >= 1/2                                                    0.5 >=          0.5  ok
+(3g) 1.01*2 <= 2.02                                                                                                      2.02 <=         2.02  ok
+(3f) <Z_0,n> >= sqrt3/2 - 1/5 >= 1/2                                                                                 0.666025 >=          0.5  ok
+(3g), (4g) antiderivatives, w(0.7) = 1, int of ((1-lam)/0.3)^p over (0.7,1) = 0.3/(1+p): [0, 0, 0, 0] ok
+(3g) (th/A_0) y_* eta_1 / (3 eps_1 + (th/A_0) y_* eta_0) >= sqrt(th)/(1200 sqrt(A_0))                             0.000862737 >=  0.000833333  ok
+(3g) 1200 sqrt(1e-7) <= 1/2, so L >= log(2 sqrt(th) e^(40 th^2)) >= 40 th^2                                          0.379473 <=          0.5  ok
+(3g) (eps_1^2 A_0/(2.02 th y_*)) L >= (40/(16*2.02)) A_0/y_* > y_*:  40/32.32 > 1.003                                 1.23762 >         1.003  ok
+--- Step 4  (beta_1 = eps_1^2/(3 pi) = 1/(48 pi th))
+(4a) l_J < eps_1 sqrt(s) <= sqrt(1.003 A_0)/4 < 1/2, so (h2) on S_sigma applies (th = 1)                          3.36365e-22 <           0.5  ok
+(4a) beta_1 th = eps_1^2 th/(3 pi) with eps_1^2 th = 1/16 equals 1/(48 pi)                                        7.70372e-34 <=        1e-25  ok
+(4a) beta_1 th = 1/(48 pi) <= 0.00664                                                                              0.00663146 <=      0.00664  ok
+(4.11) g(lam,mu)/s <= 2 eta_1 + lam (1+beta_1) + (reserve 5e-5/th) <= lam + 0.0092/th                                 0.00919 <=       0.0092  ok
+(4.11) P_11/s >= 1 - 4 eta_1 - beta_1 - (reserve 5e-5/th) >= 1 - 0.0117/th                                            0.01169 <=       0.0117  ok
+(4d) 3 pi*1.5 A_0 < 1/4 (a curve longer than 1/2; th = 1)                                                         2.55155e-41 <          0.25  ok
+(4d) sum |Delta_j| <= 1/(3 pi) < 1                                                                                   0.106103 <             1  ok
+(4d) |S_sigma| - 1 >= 10.9 > 10 > |D_k|                                                                                  10.9 >            10  ok
+(4f) s^- <= g/mu <= 1.0092 s/0.98 <= 1.03 s (th = 1)                                                                   1.0298 <=         1.03  ok
+(4f) int int -g_mumu <= 0.3*1.03 s < (0.01/th)*(31 th s)                                                                0.309 <          0.31  ok
+(4f) mu_1 = 1 - 0.02/th >= 0.98 (th = 1)                                                                                 0.98 >=         0.98  ok
+(4f) |I_0| <= 31 th/(3.1e5 th^3) <= 1e-4/th^2                                                                          0.0001 <=       0.0001  ok
+(4f) y_i^2/q_i <= 9*3.1e5 th^3*1.003 A_0 <= 1e-30 (th^3 e^(-80 th^2) decreases for th >= 1: 3 < 160)              5.05064e-36 <=        1e-30  ok
+(4f) monotonicity of th^3 e^(-80 th^2): 3 - 160 th^2 < 0 at th = 1                                                       -157 <             0  ok
+(4f) (kappa_*^2+o(1))|Sigma_i|/2 <= 1.0092*1.003 th/2 + (reserve 5e-4 th) <= 0.507 th                                0.506614 <=        0.507  ok
+(4f) q_i <= 6.8 th + 3.01 u_i:  (2 pi + 0.507 th + 3 u + 1e-15)/(1-1e-15), constant term, worst case th = 1           6.79019 <=        6.791  ok
+(4f)                                      coefficient of u                                                                  3 <=         3.01  ok
+(4f) 1-lam^2 >= (0.01/th)(2-0.01/th) >= 0.0199/th for lam <= 1-0.01/th                                                 0.0199 >=       0.0199  ok
+(4f) 3.01*5 sqrt(A_0) sqrt(th/0.0199) <= 0.009 th  (worst case th = 1)                                            1.43328e-19 <=        0.009  ok
+(4f) so q_i <= 6.8 th if all l_i^+ <= 5 sqrt(A_0): 6.791 + 0.009 <= 6.8                                                   6.8 <=          6.8  ok
+(4f) s^+ <= g/lam <= (1+0.0092/0.7)*1.003 A_0 <= 1.5 A_0 (th = 1)                                                     1.01618 <=          1.5  ok
+(*) 3 pi/6.8 >= 1.385                                                                                                   1.386 >=        1.385  ok
+(*) 25 >= 3 pi*1.5                                                                                                         25 >=      14.1372  ok
+(4g) s^+ <= (1+0.0092/(0.7 th)) s <= (1+0.0132/th) s                                                                0.0131429 <=       0.0132  ok
+(4g) cost of I_0: (1.385/th)(1e-4/th^2)(th/0.0199) <= 0.007/th^2 <= 0.007/th                                        0.0069598 <=        0.007  ok
+(4g) 1.7/(1+lam) <= 1 for lam >= 0.7                                                                                        1 <=            1  ok
+(4g) [all th] (1+0.0132 v)e^(0.007 v) is convex in v = 1/th, = 1 at v = 0; at v = 1: <= 1.0204                        1.02032 <=       1.0204  ok
+(4g) [all th] 0.3/(1+0.6925 v) is convex in v, = 0.3 at v = 0; at v = 1: <= 0.3 - 0.1227                             0.177253 <=       0.1773  ok
+(4g) (1+0.0204 v)(0.3-0.1127 v) <= 0.3 - 0.106 v:  0.3*0.0204 - 0.1127 <= -0.106                                     -0.10658 <=       -0.106  ok
+(4g) (1-lam)s^+ <= 1.02(1-lam)s:  1.0132 <= 1.02                                                                       1.0132 <=         1.02  ok
+(4g) (1-mu)s^- <= (0.02/th)*1.03 s <= 0.0206 s/th                                                                      0.0206 <=       0.0206  ok
+(4g) 0.0117 + 0.0206 + 0.0092 <= 0.0415                                                                                0.0415 <=       0.0415  ok
+(4g) contradiction for every th >= 1: 0.3 - 0.106/th < 0.3 - 0.0415/th                                                 0.0415 <         0.106  ok
+(4g) [all th] direct check of the final inequality on 400 intervals of v = 1/th: min of D(v)/v >= 0.0674   ok
+--- Section 4.4
+kappa_*^2 A_0 <= (1+16) c^2 C_eps (kappa = c r^-2, rho_0 = r^2/c)                                                          17 <=           17  ok
+smaller area A for l <= 1 on the unit sphere: A <= 2 pi - sqrt(4 pi^2-1) <= 0.1                                     0.0800879 <=          0.1  ok
+l^2/(4 pi-0.2) < l^2/(3.5 pi): 4 pi - 0.2 > 3.5 pi (reserve O(r^2))                                                   12.3664 >       10.9956  ok
+|S| = 4 pi + O(r^2) >= 12                                                                                             12.5664 >            12  ok
+Step 3, extremal growth, theta=1.0: s(eta_1)/A_0 = 2.4490 > 1.003   ok
+Step 3, extremal growth, theta=1.5: s(eta_1)/A_0 = 2.4591 > 1.003   ok
+Step 3, extremal growth, theta=2.0: s(eta_1)/A_0 = 2.4642 > 1.003   ok
+ALL PASS
+=== check_contact.py: exit code 0
+=== check_second_variation.py
+annulus A, flat, phi1, Omega side +1           cos=S:-0.316 T:-0.527  h(ends)=-1.80,-1.67  F'=+1.2e-13 F''=-7.0051660 Q=-7.0051660 (bdry +2.451, +1.499) ok
+annulus B, flat, phi1, Omega side -1           cos=S:-0.872 T:-0.464  h(ends)=-0.85,+0.16  F'=+1.3e-12 F''=-18.6699362 Q=-18.6699362 (bdry +7.731, -5.395) ok
+annulus A, flat, phi2, Omega side +1           cos=S:-0.316 T:-0.527  h(ends)=-1.80,-1.67  F'=-3.6e-14 F''=-4.1177107 Q=-4.1177107 (bdry +2.451, +0.754) ok
+annulus B, flat, phi2, Omega side -1           cos=S:-0.872 T:-0.464  h(ends)=-0.85,+0.16  F'=-2.9e-11 F''=-13.2644623 Q=-13.2644623 (bdry +7.788, -1.541) ok
+annulus A, curved 1, phi1, Omega side +1       cos=S:-0.316 T:-0.527  h(ends)=-1.65,-1.05  F'=+6.5e-13 F''=-7.6406380 Q=-7.6406380 (bdry +6.088, +2.259) ok
+annulus B, curved 1, phi1, Omega side -1       cos=S:-0.872 T:-0.464  h(ends)=-0.34,+0.13  F'=+4.1e-13 F''=-21.4129197 Q=-21.4129197 (bdry +7.636, -1.517) ok
+annulus A, curved 1, phi2, Omega side +1       cos=S:-0.316 T:-0.527  h(ends)=-1.65,-1.05  F'=-4.6e-13 F''=-4.8104819 Q=-4.8104819 (bdry +6.088, +1.137) ok
+annulus B, curved 1, phi2, Omega side -1       cos=S:-0.872 T:-0.464  h(ends)=-0.34,+0.13  F'=-1.3e-11 F''=-16.2643249 Q=-16.2643249 (bdry +7.692, -0.433) ok
+annulus A, curved 2, phi1, Omega side +1       cos=S:-0.316 T:-0.527  h(ends)=-1.58,-1.18  F'=+2.5e-13 F''=-4.2432202 Q=-4.2432202 (bdry +3.052, -0.302) ok
+annulus B, curved 2, phi1, Omega side -1       cos=S:-0.872 T:-0.464  h(ends)=-0.79,-0.14  F'=+2.7e-12 F''=-18.0833562 Q=-18.0833562 (bdry +8.749, -4.327) ok
+annulus A, curved 2, phi2, Omega side +1       cos=S:-0.316 T:-0.527  h(ends)=-1.58,-1.18  F'=+3.1e-14 F''=-0.9248501 Q=-0.9248501 (bdry +3.052, -0.152) ok
+annulus B, curved 2, phi2, Omega side -1       cos=S:-0.872 T:-0.464  h(ends)=-0.79,-0.14  F'=-4.2e-11 F''=-13.0446005 Q=-13.0446005 (bdry +8.813, -1.236) ok
+disc over S, flat, phi1                        cos=S:+0.656  h(ends)=-1.33,+1.13  F'=-4.2e-12 F''=+2.6026670 Q=+2.6026670 (bdry -3.501) ok
+disc over S, flat, phi2                        cos=S:+0.656  h(ends)=-1.33,+1.13  F'=-1.7e-14 F''=+2.0537392 Q=+2.0537392 (bdry -1.324) ok
+disc over S, curved, phi1                      cos=S:+0.656  h(ends)=-1.18,+1.18  F'=-5.9e-12 F''=-1.1799441 Q=-1.1799441 (bdry -1.085) ok
+disc over S, curved, phi2                      cos=S:+0.656  h(ends)=-1.18,+1.18  F'=-1.5e-14 F''=-0.6478823 Q=-0.6478823 (bdry -0.410) ok
+ALL OK
+=== check_second_variation.py: exit code 0
+=== check_cutoff.py
+ok   phi'^2-(3/2)psi'' = 3 pi^2/4 - (5/4) pi^2 sin^2(pi x/2) <= 3 pi^2/4
+ok   3 pi^2/4 < 8
+ok   div(D_nu nu - nu div nu) = K for every unit field nu
+ok   <Z,n> = -k_g if nu is normal (Dirichlet) or tangent (Neumann, both directions) to the boundary
+ok   identity (L3) at a random jet, p = 4
+ok   identity (L3) at a random jet, p = 5/2
+ok   identity (L3) at a random jet, p = 13/2
+ok   w1, eps=0.3: J(Phi) = 1.24683 <= bound 7.63928   (K in [-17.7,2.4], Newton steps 5, min |Dv| on x=0: 0.539)
+ok   w1, eps=0.03: J(Phi) = 1.66773 <= bound 7.54244   (K in [-17.7,2.4], Newton steps 5, min |Dv| on x=0: 0.541)
+ok   w2, eps=0.3: J(Phi) = 0.54380 <= bound 7.90809   (K in [-60.3,2.2], Newton steps 5, min |Dv| on x=0: 0.728)
+ok   w2, eps=0.03: J(Phi) = 0.67198 <= bound 7.55002   (K in [-60.3,2.2], Newton steps 5, min |Dv| on x=0: 0.723)
+ok   w3, eps=0.3: J(Phi) = 2.14370 <= bound 7.84844   (K in [-70.4,3.5], Newton steps 6, min |Dv| on x=0: 0.716)
+ok   w3, eps=0.03: J(Phi) = 2.41780 <= bound 7.90999   (K in [-70.4,3.5], Newton steps 6, min |Dv| on x=0: 0.729)
+ok   40 random surfaces with definite form (65 indefinite, infimum -infinity): largest (min J)/(bound) = 0.178
+ALL PASS
+=== check_cutoff.py: exit code 0
+=== check_thin_collar.py
+graph, h=1+0.3d: (4.15), as an identity                                                       4.059015 =       4.059151  ok
+graph, h=1+0.3d: (4.16)                                                                      0.2511806 <=     0.3025322  ok
+graph, h=1+0.3d: (4.17)                                                                       1.383369 <=      1.471487  ok
+graph, h=1+0.3d: (4.18)                                                                       3.622627 <=      4.310195  ok
+overhang, h=1+0.3d: (4.15), as an identity                                                    3.028614 =       3.029197  ok
+overhang, h=1+0.3d: (4.16)                                                                    1.220601 <=      1.235853  ok
+overhang, h=1+0.3d: (4.17)                                                                   0.6728244 <=      3.220743  ok
+overhang, h=1+0.3d: (4.18)                                                                    2.637699 <=      4.249214  ok
+overhang, lower phi, h=1+0.3d: (4.15), as an identity                                        0.8351705 =      0.8353157  ok
+overhang, lower phi, h=1+0.3d: (4.16)                                                        0.6736471 <=     0.6764036  ok
+overhang, lower phi, h=1+0.3d: (4.17)                                                        0.3849211 <=       1.42577  ok
+overhang, lower phi, h=1+0.3d: (4.18)                                                         1.045444 <=      1.508818  ok
+graph, h=1-0.4d+0.5d^2: (4.15), as an identity                                                3.233716 =       3.233812  ok
+graph, h=1-0.4d+0.5d^2: (4.16)                                                               0.2481448 <=       0.57019  ok
+graph, h=1-0.4d+0.5d^2: (4.17)                                                                1.216922 <=      1.314538  ok
+graph, h=1-0.4d+0.5d^2: (4.18)                                                                3.622627 <=      4.113711  ok
+overhang, h=1-0.4d+0.5d^2: (4.15), as an identity                                             2.313312 =        2.31373  ok
+overhang, h=1-0.4d+0.5d^2: (4.16)                                                            0.9679613 <=       1.09952  ok
+overhang, h=1-0.4d+0.5d^2: (4.17)                                                            0.5957251 <=      2.520375  ok
+overhang, h=1-0.4d+0.5d^2: (4.18)                                                             2.637699 <=      3.876723  ok
+overhang, lower phi, h=1-0.4d+0.5d^2: (4.15), as an identity                                 0.7265329 =      0.7266437  ok
+overhang, lower phi, h=1-0.4d+0.5d^2: (4.16)                                                 0.5426725 <=     0.5987209  ok
+overhang, lower phi, h=1-0.4d+0.5d^2: (4.17)                                                 0.3477982 <=      1.173681  ok
+overhang, lower phi, h=1-0.4d+0.5d^2: (4.18)                                                  1.045444 <=      1.499527  ok
+graph without symmetry: (4.15), as an identity                                                1.428504 =       1.428504  ok
+graph without symmetry: (4.16)                                                              0.02835173 <=    0.04990543  ok
+graph without symmetry: (4.17)                                                               0.2667333 <=     0.2874174  ok
+minimizers that touch S, 120 functions phi: (4.14)             ok   (smallest ratio right side/left side: 1.0383)
+minimizers that touch S, 120 functions phi: (4.15) and (4.16)  ok
+minimizers that touch S, 120 functions phi: (4.17)             ok
+unit sphere, |x| <= 1/2: 0.91 <= (2 sin(1/2))^2                                                   0.91 <=     0.9193954  ok
+1/(2 Lam) <= 0.9/Lam                                                                               0.5 <=           0.9  ok
+J <= 1.1 exp(Lam d) <= 1.1 exp(1/4) <= 2 for d <= 1/(4 Lam)                                   1.412428 <=             2  ok
+Lam = 1: C_5 = 2.09e+04, delta_1 = 8.737e-15, C_*(Lam) = 1.374e+15
+   |U_sigma| <= c_sup delta_1 rho^2 <= half of the disc of radius rho/2                   9.086021e-12 <=     0.3926991  ok
+   C_*(Lam) A_0/(4 Lam^2) = 3 Lam A_0/delta_1                                             3.433846e+14 <=  3.433846e+14  ok
+   and conversely                                                                         3.433846e+14 <=  3.433846e+14  ok
+   beta_j <= 8^(-3j) delta_1 along the extremal iteration, j < 80: ok
+Lam = 3: C_5 = 1.673e+06, delta_1 = 1.363e-18, C_*(Lam) = 2.377e+20
+   |U_sigma| <= c_sup delta_1 rho^2 <= half of the disc of radius rho/2                   3.787676e-14 <=     0.3926991  ok
+   C_*(Lam) A_0/(4 Lam^2) = 3 Lam A_0/delta_1                                             6.603733e+18 <=  6.603733e+18  ok
+   and conversely                                                                         6.603733e+18 <=  6.603733e+18  ok
+   beta_j <= 8^(-3j) delta_1 along the extremal iteration, j < 80: ok
+Lam = 10: C_5 = 2.057e+08, delta_1 = 9.015e-23, C_*(Lam) = 1.331e+26
+   |U_sigma| <= c_sup delta_1 rho^2 <= half of the disc of radius rho/2                   9.245973e-17 <=     0.3926991  ok
+   C_*(Lam) A_0/(4 Lam^2) = 3 Lam A_0/delta_1                                             3.327719e+23 <=  3.327719e+23  ok
+   and conversely                                                                         3.327719e+23 <=  3.327719e+23  ok
+   beta_j <= 8^(-3j) delta_1 along the extremal iteration, j < 80: ok
+ALL PASS
+=== check_thin_collar.py: exit code 0
+=== check_modules.py
+PASS (1) formulas (A.1) for 3 random exact jets
+PASS (2a) L(w delta) = -2 Lap w
+PASS (2b) (w3'-w1')(0.7) <= 1/2 and |c| <= 8 pi   value <= 0.4339
+PASS (2c) |w'| + |w''| <= C psi for the cushions (sample cut-offs)   C = 7.363
+PASS (3a) mean curvature of the barrier graph and Q'/Q
+PASS (3b) rho Q'/Q >= 3/20 on a grid; (41/40)^4 < 7/6   min = 0.2469
+PASS (4) boosted Schwarzschild, v = 0.6: (E,P) = gamma m (1,v)   E = 1.25, P = 0.75
+PASS (5) completion of squares
+PASS (6) Schoen-Yau identity, 3 random jets, 40 digits   max rel. error 4.56e-41
+PASS (7) constants of A.5   2*27^1.5*(24000 pi)^2 = 1.59514e+12
+PASS (8) Lap(Y - m Y/(2|Y|)) = O(|Y|^-3); Lap |Y|^(-1/2) ~ -1/4 |Y|^(-5/2)   coefficient of |Y|^-3: m**2/2
+ALL PASS
+=== check_modules.py: exit code 0
+=== check_null_cone_sign.py
+parallel: True   H+P=1.503777  c*2/rho=1.503777  c>0:True
+parallel: True   H+P=1.518769  c*2/rho=1.518769  c>0:True
+parallel: True   H+P=1.493158  c*2/rho=1.493158  c>0:True
+parallel: True   H+P=1.486804  c*2/rho=1.486804  c>0:True
+parallel: True   H+P=1.583739  c*2/rho=1.583739  c>0:True
+ALL PASS
+=== check_null_cone_sign.py: exit code 0
+=== check_folded_slice.py
+PASS (i) self-test on R x S^3: G_tt = 3, G_ij = -g_ij
+PASS (i) A: only G_ij sees the second t-derivative, through (g'' - (tr g'') g)/2; 2 G_tt = R + (tr K)^2 - |K|^2  1.2e-15
+PASS (i) B: with the chosen g'', G = w x w/(8 pi mu)  3.4e-15
+PASS (i) B: DEC on 200 x 50 random causal vectors
+PASS (ii) C, eta=0.05: squares small enough, |du_n| < 1, area fraction <= sqrt(1-(1+eta)^-6) + 4 eta  comparability 1.00550, max|du_n| = 0.91172, fraction 0.4359 <= 0.7038
+PASS (ii) C, eta=0.002: squares small enough, |du_n| < 1, area fraction <= sqrt(1-(1+eta)^-6) + 4 eta  comparability 1.00022, max|du_n| = 0.99622, fraction 0.0903 <= 0.1172
+PASS (ii) C, eta=0.0002: squares small enough, |du_n| < 1, area fraction <= sqrt(1-(1+eta)^-6) + 4 eta  comparability 1.00002, max|du_n| = 0.99962, fraction 0.0284 <= 0.0354
+PASS (ii) D, rho=0.25: |df|^2 < 1 and area <= 4 rho^2  1-|df|^2 >= 1.5e-08, periods 6646742, area/rho^2 = 3.3054
+PASS (ii) D, rho=0.1: |df|^2 < 1 and area <= 4 rho^2  1-|df|^2 >= 1.5e-10, periods 434075424, area/rho^2 = 3.2191
+PASS (ii) D, rho=0.01: |df|^2 < 1 and area <= 4 rho^2  1-|df|^2 >= 1.5e-14, periods 4473499524894, area/rho^2 = 3.1909
+PASS (ii) D: |df| < 1 at 400000 random points  max |df|^2 = 0.980100
+PASS (ii) E: R + (tr K)^2 - |K|^2 = 0 for a random axisymmetric slice  R = 0.0114
+PASS (ii) E: R_g -> -infinity for short folds  -1.12e+02 -1.12e+04 -1.12e+06
+PASS (ii) F: cap area < 3.3 rho^2  max ratio 3.1923
+PASS (iii) G: (1-rho^2/8)^2 - ((1+h)^2 - rho^2) = rho^2/4 - 3 rho^4/64 > 0
+PASS (iii) H: mean curvature of the level surfaces > 0.49 for |y'| <= 1/4  H at |y'| = 1/4: 0.49806, at 0: 0.500
+failures: 0
+=== check_folded_slice.py: exit code 0
+=== gah_symbolic.py
+unit speed - 1 = 0
+h x (cos a, sin a, -1) components: 0 0   |h|^2 = 0
+cap: h = (0, Derivative(p(s), s) + p(s)/s, Derivative(p(s), s) + p(s)/s)
+unit speed                   0
+h_rho                        0
+h_z                          0
+h_t                          0
+(t-z)'-e^u(1-rho')           0
+(t+z)'+e^-u(1+rho')          0
+cap Laplacian: 0
+cap matching at the rim: 0
+ALL PASS
+=== gah_symbolic.py: exit code 0
+=== gah_minkowski.py
+rho at the bottom pole (should be 0): -9.876677253828348e-11
+alpha at the interface: 0.45926667251129977
+p at the interface: -1.6101367772665822  C= 1.6101367772665822
+max |unit speed defect|: 1.3322676295501878e-15
+poles z: 2.100952367882101 -2.100952367882101  t: 0.0 -3.653394957660194e-15  equator rho,z,t: 1.4635152035519712 -1.7319479184152442e-14 -1.973507045119787
+max |h|^2 (Lorentzian norm squared): 5.9377836052476596e-05   max Euclidean size of h: 15.724257857675315
+max |dt|/dist over pairs: 0.9204365144300273
+stored profile gah_profile.npz: maximal deviation from this run: 0.0
+=== gah_minkowski.py: exit code 0
+=== gah_slice_check.py
+   s      beta      |DF|^2        H              tr_S K        H-|tr_S K|
+  0.150   0.00     0.0006      1.26626747     -1.26626751    -3.38e-08
+  0.282   0.00     0.2312      7.57507295     -7.57507624    -3.28e-06
+  0.414   0.00     0.7034      5.97752025     -5.97752159    -1.34e-06
+  0.545   0.00     0.8343      2.88085496     -2.88085503    -7.15e-08
+  0.677   0.00     0.8417      0.69601829     -0.69601935    -1.05e-06
+  0.809   0.00     0.7984      0.00232986     -0.00232988    -1.39e-08
+  0.941   0.00     0.7454     -0.00000000      0.00000000    -1.08e-09
+  1.073   0.00     0.6926      0.00000338      0.00000338     1.25e-09
+  1.205   0.00     0.6392      0.13166946      0.13166994    -4.87e-07
+  1.336   0.00     0.5422      1.25964451      1.25964583    -1.32e-06
+  1.468   0.00     0.2840      3.43602269      3.43602107     1.63e-06
+  1.600   0.00     0.0000      5.02563039      5.02563018     2.02e-07
+  1.732   0.00     0.2840      3.43602269      3.43602107     1.63e-06
+  1.864   0.00     0.5422      1.25964451      1.25964583    -1.32e-06
+  1.995   0.00     0.6392      0.13166946      0.13166994    -4.86e-07
+  2.127   0.00     0.6926      0.00000338      0.00000338     1.32e-10
+  2.259   0.00     0.7454      0.00000000      0.00000001    -4.03e-09
+  2.391   0.00     0.7984      0.00232986     -0.00232987    -8.09e-09
+  2.523   0.00     0.8417      0.69601829     -0.69601934    -1.05e-06
+  2.655   0.00     0.8343      2.88085496     -2.88085503    -6.84e-08
+  2.786   0.00     0.7034      5.97752025     -5.97752159    -1.34e-06
+  2.918   0.00     0.2312      7.57507296     -7.57507624    -3.28e-06
+  3.050   0.00     0.0006      1.26626747     -1.26626751    -3.45e-08
+points tested: 69  worst |H-|P||/(1+|H|): 1.6537202635260857e-06
+=== gah_slice_check.py: exit code 0
+=== all 14 scripts: exit code 0

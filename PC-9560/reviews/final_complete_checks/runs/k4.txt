@@ -1,0 +1,5 @@
+MOTS comp. in Sigma_in : theta_+ before 0  after -2*eta  (needed < 0)
+MITS comp. in Sigma_out: theta_+ before 0  after 2*eta  (needed > 0)
+chosen copy, |Y|=R in Sigma_out, normal out of D: theta_+ ~ 2/R
+other copy,  |Y|=R in Sigma_in,  normal into D  : theta_+ ~ -2/R
+ALL OK

@@ -1,0 +1,11 @@
+seed 2: sup_{s<=2}|16pi mu~ - 16pi r^2 eta|/r^3 at r=2^-11..2^-16: 162.6 141.2 141.6 141.8 142.1 138.9   orders 3.20 3.00 3.00 3.00 3.03
+seed 3: sup_{s<=2}|16pi mu~ - 16pi r^2 eta|/r^3 at r=2^-11..2^-16: 447.3 447.7 447.9 448.1 447.9 448.0   orders 3.00 3.00 3.00 3.00 3.00
+mutation (seed 1)                  | order (b) gamma    H   trK  omega | order (a) 16pi mu  8pi J | |E_parabolic - E_claimed|
+none                               |           3.00  3.00  3.00  3.00  |           3.00    3.00  | 8.9e-16
+drop dq(x)dq from h_2              |           2.00  2.00  3.00  3.00  |           2.01    3.00  | 7.3e-02
+wrong sign: + df(x)df in g#        |           2.00  2.00  3.00  3.00  |           2.00    3.00  | 8.9e-16
+u_1 -> 0 (H' not matched)          |           3.00  2.00  3.00  3.00  |           2.01    3.00  | 2.0e-01
+drop p_1' (l=3 part of tr K)       |           3.00  3.00  2.00  3.00  |           3.00    1.98  | 8.9e-16
+drop toroidal part of omega_1'     |           3.00  3.00  3.00  2.00  |           3.00    2.01  | 8.9e-16
+alpha -> 0                         |           3.00  3.00  2.00  2.00  |           3.00    2.00  | 8.9e-16
+time 25.4 s

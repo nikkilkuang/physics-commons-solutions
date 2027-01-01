@@ -1,0 +1,1 @@
+p=8 N=17249 | eps=1.0 quad 2x2: J=-0.784117 diff=-1.2e-07 | eps=1.0 quad 4x4: J=-0.784117 diff=-1.2e-07 | eps=0.1 quad 2x2: J=-1.979257 diff=-1.6e-05 | eps=0.1 quad 4x4: J=-1.979257 diff=-1.6e-05 | eps=0.01 quad 2x2: J=-2.023245 diff=-2.3e-05 | eps=0.01 quad 4x4: J=-2.023245 diff=-2.3e-05 (42s)

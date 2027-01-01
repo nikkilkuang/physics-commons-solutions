@@ -1,0 +1,11 @@
+cylinder                                 3 bumps: max R_c = 2.2758 (<=8)  (distance profile alone: 2.3630; form definite; 0 of 308 nodes at the bound phi=1; 1500 surfaces, 7 restarts)
+cylinder                                 8 bumps: max R_c = 2.4417 (<=8)  (distance profile alone: 2.4776; form definite; 0 of 113 nodes at the bound phi=1; 1500 surfaces, 6 restarts)
+                                         random sample: 108 surfaces, 69 indefinite; largest R_c 1.5447, among the indefinite ones 1.1073
+torus with two holes, d_1V and d_2V      3 bumps: max R_c = 1.2493 (<=8)  (distance profile alone: 1.4650; form definite; 0 of 129 nodes at the bound phi=1; 1500 surfaces, 3 restarts)
+torus with two holes, d_1V and d_2V      8 bumps: max R_c = 1.3919 (<=8)  (distance profile alone: 1.5896; form definite; 0 of 87 nodes at the bound phi=1; 1500 surfaces, 4 restarts)
+                                         random sample: 55 surfaces, 43 indefinite; largest R_c 0.2342, among the indefinite ones -0.2275
+NO VIOLATION
+
+real	0m40.560s
+user	0m40.475s
+sys	0m0.082s

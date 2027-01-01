@@ -1,0 +1,6 @@
+b_1(double cover) = 2 b - 1 for b = 1..7, with and without finite summands: True
+max number of two-fold covers for b = 0..8: [0, 1, 2, 3, 4, 5, 6, 7, 8] (claim: <= b)
+  every splitting has a side with b_1 <= b-1: True
+  but the OUTER side alone can have b_1 = 2b-1 >= b (e.g. b = 1: b_out = 1, b_in = 0): the side has to be chosen as in [HKK]
+20000 random runs: number of applications <= 1 + b_1, final error < eps with e_i = eps 2^-(1+b_1): True
+ALL OK

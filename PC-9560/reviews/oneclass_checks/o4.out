@@ -1,0 +1,4 @@
+(b) 400 random configurations: complement of the component containing dX is connected and its boundary layer is connected (one component of Gamma separates): True
+(c) ring (H_1 != 0): a single wall separates: False ; two walls together separate: True
+ALL PASS
+exit 0

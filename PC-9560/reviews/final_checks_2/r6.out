@@ -1,0 +1,33 @@
+m=0.6 z1 in [1.7503,1.7700]:  60 domes,  60 stable; lambda in [0.059,0.730]; slope/low in [1.8630,2.0020], slope/low(Q(1)) >= 1.8197; violations 0
+m=0.8 z1 in [1.9723,1.9992]:  60 domes,  60 stable; lambda in [0.070,0.904]; slope/low in [1.3218,1.7198], slope/low(Q(1)) >= 1.3113; violations 0
+m=1.2 z1 in [2.3573,2.3954]:  60 domes,  60 stable; lambda in [0.030,0.912]; slope/low in [1.2196,1.5812], slope/low(Q(1)) >= 1.2023; violations 0
+m=1.5 z1 in [2.6098,2.6525]:  60 domes,  60 stable; lambda in [0.036,0.891]; slope/low in [1.2199,1.5397], slope/low(Q(1)) >= 1.2014; violations 0
+m=2.0 z1 in [2.9866,3.0292]:  60 domes,  60 stable; lambda in [0.084,0.792]; slope/low in [1.2721,1.4977], slope/low(Q(1)) >= 1.2584; violations 0
+m=3.0 z1 in [3.6158,3.6783]:  60 domes,  60 stable; lambda in [0.046,0.899]; slope/low in [1.1794,1.4732], slope/low(Q(1)) >= 1.1556; violations 0
+m=5.0 z1 in [4.6255,4.7105]:  60 domes,  60 stable; lambda in [0.053,0.978]; slope/low in [1.0819,1.4509], slope/low(Q(1)) >= 1.0611; violations 0
+time 23 s
+(i) worst relative defect of the first variation: 1.3e-06
+(ii) stable domes tested: 420, violations: 0
+(iii) m=0.6 lambda=0.695: dP=  5.4e-06  d2P=  20.57897  Q(1)=  20.57905
+(iii) m=0.6 lambda=0.424: dP= -2.8e-07  d2P=  18.16184  Q(1)=  18.16184
+(iii) m=0.6 lambda=0.221: dP= -3.3e-08  d2P=  17.03397  Q(1)=  17.03398
+(iii) m=0.8 lambda=0.687: dP=  2.1e-05  d2P=  27.46640  Q(1)=  27.46669
+(iii) m=0.8 lambda=0.431: dP=  2.0e-07  d2P=  22.62156  Q(1)=  22.62156
+(iii) m=0.8 lambda=0.236: dP= -2.6e-09  d2P=  20.47186  Q(1)=  20.47187
+(iii) m=1.2 lambda=0.699: dP=  3.5e-05  d2P=  34.35055  Q(1)=  34.35104
+(iii) m=1.2 lambda=0.408: dP=  4.0e-07  d2P=  26.13380  Q(1)=  26.13380
+(iii) m=1.2 lambda=0.192: dP= -2.5e-08  d2P=  22.89758  Q(1)=  22.89759
+(iii) m=1.5 lambda=0.688: dP=  2.7e-05  d2P=  36.34632  Q(1)=  36.34665
+(iii) m=1.5 lambda=0.406: dP=  4.0e-07  d2P=  27.57152  Q(1)=  27.57152
+(iii) m=1.5 lambda=0.195: dP=  4.0e-08  d2P=  24.02730  Q(1)=  24.02728
+(iii) m=2.0 lambda=0.686: dP=  2.2e-05  d2P=  38.71737  Q(1)=  38.71761
+(iii) m=2.0 lambda=0.430: dP=  5.0e-07  d2P=  29.60169  Q(1)=  29.60169
+(iii) m=2.0 lambda=0.234: dP=  2.7e-08  d2P=  25.73979  Q(1)=  25.73978
+(iii) m=3.0 lambda=0.697: dP=  1.9e-05  d2P=  41.96509  Q(1)=  41.96530
+(iii) m=3.0 lambda=0.416: dP=  2.8e-07  d2P=  30.75906  Q(1)=  30.75906
+(iii) m=3.0 lambda=0.205: dP=  3.2e-08  d2P=  26.36748  Q(1)=  26.36747
+(iii) m=5.0 lambda=0.685: dP=  8.4e-06  d2P=  43.20627  Q(1)=  43.20634
+(iii) m=5.0 lambda=0.414: dP=  1.5e-07  d2P=  31.88235  Q(1)=  31.88235
+(iii) m=5.0 lambda=0.208: dP=  7.2e-09  d2P=  27.29340  Q(1)=  27.29339
+(iii) worst relative difference: 1.4e-05 over 21 domes
+ALL OK  time 28 s

@@ -1,0 +1,35 @@
+(A) 40 random surfaces per data set; z = maximum point of s on S (|grad| at z after Newton <= 2e-15, global maximum on the grid: True)
+    seed   1 |J|/mu 0.70 r 0.05: s0 in [1.69,3.63], min[H_S-H_s0] = 0.1170, min[H_s0-|tr K|] = 0.5486, min[H_S-|tr_S K|] = 0.6771, max|tr_S K-tr_s0 K| = 7e-19
+    seed   2 |J|/mu 1.00 r 0.03: s0 in [1.54,3.67], min[H_S-H_s0] = 0.1992, min[H_s0-|tr K|] = 0.5452, min[H_S-|tr_S K|] = 0.8493, max|tr_S K-tr_s0 K| = 1e-19
+    seed   4 |J|/mu 0.90 r 0.05: s0 in [1.55,3.51], min[H_S-H_s0] = 0.1612, min[H_s0-|tr K|] = 0.5691, min[H_S-|tr_S K|] = 0.7960, max|tr_S K-tr_s0 K| = 2e-19
+    seed 103 |J|/mu 1.00 r 0.04: s0 in [1.58,3.45], min[H_S-H_s0] = 0.1744, min[H_s0-|tr K|] = 0.5795, min[H_S-|tr_S K|] = 0.8541, max|tr_S K-tr_s0 K| = 1e-19
+(B) |S| - |S_1| - int_F H dV  (must be >= 0)
+    seed   1  generic S                    |S_1| = 12.548084  |S| = 53.362777  int_F H = 39.765157  difference = 1.05e+00
+    seed   1  S = S_1 on an open set       |S_1| = 12.548084  |S| = 13.568870  int_F H = 0.756178  difference = 2.65e-01
+    seed   1  generic S                    |S_1| = 12.548084  |S| = 55.570535  int_F H = 41.463534  difference = 1.56e+00
+    seed   1  S = S_1 on an open set       |S_1| = 12.548084  |S| = 13.477576  int_F H = 0.632441  difference = 2.97e-01
+    seed   1  generic S                    |S_1| = 12.548084  |S| = 41.775742  int_F H = 28.285234  difference = 9.42e-01
+    seed   1  S = S_1 on an open set       |S_1| = 12.548084  |S| = 13.480397  int_F H = 0.652566  difference = 2.80e-01
+    seed   2  generic S                    |S_1| = 12.559809  |S| = 88.971048  int_F H = 74.652322  difference = 1.76e+00
+    seed   2  S = S_1 on an open set       |S_1| = 12.559809  |S| = 13.488056  int_F H = 0.658923  difference = 2.69e-01
+    seed   2  generic S                    |S_1| = 12.559809  |S| = 61.071221  int_F H = 47.034491  difference = 1.48e+00
+    seed   2  S = S_1 on an open set       |S_1| = 12.559809  |S| = 13.713146  int_F H = 0.823174  difference = 3.30e-01
+    seed   2  generic S                    |S_1| = 12.559809  |S| = 115.103451  int_F H = 100.075862  difference = 2.47e+00
+    seed   2  S = S_1 on an open set       |S_1| = 12.559809  |S| = 13.552034  int_F H = 0.702185  difference = 2.90e-01
+    seed   4  generic S                    |S_1| = 12.573215  |S| = 100.861430  int_F H = 84.561154  difference = 3.73e+00
+    seed   4  S = S_1 on an open set       |S_1| = 12.573215  |S| = 13.710892  int_F H = 0.752742  difference = 3.85e-01
+    seed   4  generic S                    |S_1| = 12.573215  |S| = 76.361202  int_F H = 62.640771  difference = 1.15e+00
+    seed   4  S = S_1 on an open set       |S_1| = 12.573215  |S| = 13.921974  int_F H = 0.918407  difference = 4.30e-01
+    seed   4  generic S                    |S_1| = 12.573215  |S| = 37.211610  int_F H = 23.601708  difference = 1.04e+00
+    seed   4  S = S_1 on an open set       |S_1| = 12.573215  |S| = 13.476117  int_F H = 0.554727  difference = 3.48e-01
+    seed 103  generic S                    |S_1| = 12.547527  |S| = 106.522047  int_F H = 92.079094  difference = 1.90e+00
+    seed 103  S = S_1 on an open set       |S_1| = 12.547527  |S| = 14.183238  int_F H = 1.297660  difference = 3.38e-01
+    seed 103  generic S                    |S_1| = 12.547527  |S| = 47.517290  int_F H = 34.322695  difference = 6.47e-01
+    seed 103  S = S_1 on an open set       |S_1| = 12.547527  |S| = 13.959893  int_F H = 1.019021  difference = 3.93e-01
+    seed 103  generic S                    |S_1| = 12.547527  |S| = 55.499169  int_F H = 40.995129  difference = 1.96e+00
+    seed 103  S = S_1 on an open set       |S_1| = 12.547527  |S| = 14.270192  int_F H = 1.375479  difference = 3.47e-01
+time 46.2 s
+
+real	0m46.368s
+user	5m23.180s
+sys	0m20.630s

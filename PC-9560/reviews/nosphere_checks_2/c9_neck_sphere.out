@@ -1,0 +1,4 @@
+h=0.15: sphere T from z=0.42637 to z=0.02035 (r_min 1.1e-08), |T| = 357.27
+h=0.07: sphere T from z=0.29357 to z=0.00424 (r_min 1.5e-09), |T| = 1049.68
+h=0.03: sphere T from z=0.20545 to z=0.00074 (r_min 8.5e-11), |T| = 4376.28
+h=0.015: sphere T from z=0.15937 to z=0.00018 (r_min 5.8e-09), |T| = 15683.66

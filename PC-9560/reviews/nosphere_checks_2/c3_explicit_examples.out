@@ -1,0 +1,19 @@
+ok   E1: optimal height lambda*rho, g - L^2 = -pi*rho**2*(lambda - 1)**2, dg/dlambda = s^+
+ok   E1: -g_ll = 2*pi*rho**2  equals u^2/Q(1) = 2*pi*rho**2  (equality in (4.12))
+ok   E1: with q_i of the text (rho=1): -g_ll >= u^2/q
+ok   E2: s^+ = 2 * l * rho (pi - 2 asin lambda)
+ok   E2: -g_ll = m u^2/Q(1) with m = 2 (equality, so the factor m_i is right)
+ok   E2: h is increasing (h(lambda) < h(mu) for lambda < mu: the double sheet of type + is cheaper than one + and one -)
+ok   E3 a=7.03 b=7.04 lam=0.383 mu=0.257: cos(gamma)=-0.3834 cos(gamma_-)=-0.2572; -g_ll=1.8799 (fd 1.8799) >= 2u+^2/Q1=1.1073; -g_mm=1.7840 (fd 1.7840) >= 1.0114 >= one term 0.5057
+ok   E3 a=3.27 b=4.92 lam=0.325 mu=0.125: cos(gamma)=-0.3247 cos(gamma_-)=-0.1249; -g_ll=1.6015 (fd 1.6015) >= 2u+^2/Q1=1.0826; -g_mm=1.5028 (fd 1.5028) >= 0.9838 >= one term 0.4919
+ok   E3 a=3.24 b=8.00 lam=0.459 mu=0.229: cos(gamma)=-0.4588 cos(gamma_-)=-0.2290; -g_ll=1.8099 (fd 1.8099) >= 2u+^2/Q1=1.1768; -g_mm=1.6136 (fd 1.6136) >= 0.9805 >= one term 0.4902
+ok   E3 a=5.17 b=7.87 lam=0.594 mu=0.564: cos(gamma)=-0.5937 cos(gamma_-)=-0.5643; -g_ll=2.1588 (fd 2.1588) >= 2u+^2/Q1=1.2587; -g_mm=2.0959 (fd 2.0959) >= 1.1958 >= one term 0.5979
+ok   E3 a=4.96 b=5.47 lam=0.472 mu=0.133: cos(gamma)=-0.4722 cos(gamma_-)=-0.1334; -g_ll=1.8817 (fd 1.8817) >= 2u+^2/Q1=1.2008; -g_mm=1.6309 (fd 1.6309) >= 0.9500 >= one term 0.4750
+ok   E3 a=5.78 b=4.36 lam=0.584 mu=0.135: cos(gamma)=-0.5838 cos(gamma_-)=-0.1353; -g_ll=2.0563 (fd 2.0563) >= 2u+^2/Q1=1.3539; -g_mm=1.6114 (fd 1.6114) >= 0.9091 >= one term 0.4546
+ok   E3 a=6.40 b=7.35 lam=0.225 mu=0.592: cos(gamma)=-0.2250 cos(gamma_-)=-0.5925; -g_ll=1.7581 (fd 1.7581) >= 2u+^2/Q1=0.9290; -g_mm=2.1882 (fd 2.1882) >= 1.3591 >= one term 0.6795
+ok   E3 a=7.36 b=3.09 lam=0.489 mu=0.101: cos(gamma)=-0.4891 cos(gamma_-)=-0.1007; -g_ll=1.8273 (fd 1.8273) >= 2u+^2/Q1=1.2219; -g_mm=1.5445 (fd 1.5445) >= 0.9391 >= one term 0.4695
+ok   E3 a=5.52 b=5.18 lam=0.212 mu=0.279: cos(gamma)=-0.2118 cos(gamma_-)=-0.2787; -g_ll=1.6706 (fd 1.6706) >= 2u+^2/Q1=1.0143; -g_mm=1.7067 (fd 1.7067) >= 1.0504 >= one term 0.5252
+ok   E3 a=7.03 b=4.58 lam=0.182 mu=0.484: cos(gamma)=-0.1820 cos(gamma_-)=-0.4842; -g_ll=1.6705 (fd 1.6705) >= 2u+^2/Q1=0.9577; -g_mm=1.9224 (fd 1.9224) >= 1.2095 >= one term 0.6048
+ok   E3 a=5.24 b=6.99 lam=0.230 mu=0.276: cos(gamma)=-0.2295 cos(gamma_-)=-0.2759; -g_ll=1.7199 (fd 1.7199) >= 2u+^2/Q1=1.0210; -g_mm=1.7458 (fd 1.7458) >= 1.0469 >= one term 0.5234
+ok   E3 a=7.00 b=5.54 lam=0.379 mu=0.230: cos(gamma)=-0.3785 cos(gamma_-)=-0.2299; -g_ll=1.8356 (fd 1.8356) >= 2u+^2/Q1=1.1075; -g_mm=1.7299 (fd 1.7299) >= 1.0018 >= one term 0.5009
+ALL OK
