@@ -1,0 +1,148 @@
+Scalar amplifier identities, precision recurrence, and 117 endpoint checks passed.
+Adaptive signed-count transcripts checked on all 16 four-bit oracles.
+Parallel transcript normalization checked on all 16 four-bit oracles.
+Two-query XOR circuit checked on 256 tables. Multilinear degree 4.
+Ternary indexing and 16384 exact checkpoint simulations passed.
+Direct history Hamiltonian diagonalization passed on 16 endpoint cases.
+Single basis query: two-state projector sums, all byte updates, exact address distributions, witness widths and gaps passed.
+Measured-address perfect completeness: all three-bit CNF sets, adaptive transcript clauses and both parity verifiers passed.
+Retained quantum memory: exact cut contractions, rounded party transcripts, ternary OR and two-query tally passed.
+All-gap retained state: word templates, physical-bit readout, rounded channel updates and half-index verifier passed.
+Per-witness tradeoff: shared conditioned tables, shifted difference, query pairs, both tally biases and cutoff profiles passed.
+Perfect word queries: rejecting-vector zero set, complex phase bound, parallel XOR target contraction and certified enclosures passed.
+Paired-column upper bound: physical word identity, repeated and independent samples, exact four-branch acceptance and blank blocks passed.
+Honest trajectory projections: conditioned loss, NO disturbance, YES leakage and sign-vector covering constants passed.
+Independent uniform query batches preserve the exact signed expectation with variable lengths and early stopping.
+Coherent samples: exact joint projection, identical permutation-fiber means and the one-copy parity test passed.
+Rejecting histories: frozen coherent supports, every two-color parity cover on four bits and all small grouped tally claims passed.
+Coherent-sample spans: exact sparse-distance, commutator cube, hitting-probability, minimum-support and tally-refinement checks passed.
+Full word fibers: exact signed interpolation, balanced tally components and the one- and two-block masking obstruction passed.
+Word-fiber ranks: exact product telescope, copied-score identity and optimal multiplicity discrepancies passed.
+Spectral simulation: signed moments, filtering margin, first distinguishing history trace, shifted inverse, clock compression and XOR recovery passed.
+Discrepancy checked on 69888 cylinder tuples; box identity and exponent verified.
+Joint query-cap construction: 192 sampled addresses decoded uniquely across all tested tags.
+S5 products checked by two implementations; indexed NOR word checked on 278 trees.
+GIP transfer to the identity fiber checked on explicit noncommuting column words.
+Computable oracle normal form, byte products, lexicographic failures, stalls and frozen lengths checked.
+Advice residues: prime selection, empty addresses, duplicate tables, weighted counts and recovery passed.
+One-sided tables: modulus exclusion, prefix indexing, full negative residue range and local payloads passed.
+Capped branch calls, complete toy GIP tables, protected lookups and the first actual separating block checked.
+Modulus amplification, affine isolation on 15 supports and 64 mixed-prime decodings passed.
+A5 translation orbits, 60 products with a common letter tally, moment collisions and direct subsequence counts passed.
+Exact A5 covariance, Fourier filtering, commutator levels and inner-product phase matrices passed.
+Raw row-orbit averages, symmetric degree-two identities and exceptional-row matching passed.
+One-row quadratic support, whole-matrix soundness and exact product-distribution level masses passed.
+Opposite row maxima, residue moments, histogram congruences at all sampled moduli and full-row coefficient passed.
+Signed-sample support, all modular alternating differences and exact small lifting degrees passed.
+Simultaneous modular rows, binomial lifts, quotient differences and joint field-transcript collisions checked exactly.
+Cyclic tally potentials, tensor rank, mixed-score zero rectangles and raw row realizations passed.
+Binary tally helpers, a bad switched table and the independent-grid capture bound passed.
+Both direct complement bit maps, signed zero padding and the disjointness row encoding passed.
+Biased cylinder differencing, disjoint mass and the independent-entry limitation passed.
+Truncated parity masks certify disjointness and the balanced-slice parity obstruction passed.
+Middle-slice inclusion ranks, support transfer on both row domains and binomial estimates passed.
+Exact mask averaging, balanced substitutions and conditional product bounds on four rows passed.
+Quartic residuals, hidden-helper raw layouts and the grouped support-transfer bound passed.
+Joint degree-cutoff dimensions and the transport obstruction checked using exact raw evaluation ranks.
+Global moment levels, the row-change radius, and the signed subset-collision budgets passed.
+Mixed two- and three-cycle word templates, local digit probes, exact claims and character sections passed.
+Finite-field rejection, prime divisors, and masked residue laws on every two-letter A5 endpoint passed.
+Scaled torus comparison, majority padding, integer lifts and exact middle-slice Walsh masses passed.
+Opposite row decisions with separated real reciprocal sums and coincident dyadic residues passed.
+Razborov–Wigderson parity, integer tally and exact one-level correlations checked on small tables.
+Long-sum carries, modular selectors, exact carry tails, party-degree and fingerprint bounds passed.
+Coded-GIP cylinder exponent and lifted integer tallies of characteristic-two equations passed.
+Composed GIP truth, coefficient survival, rank, sparse supports and unambiguous midpoint encoding passed.
+Noncommuting prefix corners, proper-subset messages and simultaneous coordinate shifts passed.
+Single-prime support obstruction checked by modular rank, signed divisibility degrees and translated products.
+Cyclic score registers, arbitrary row-dependency partitions and missing-pattern GIP messages passed.
+Addressed-column mixed differences, last-row sign averages and carry-save address sums passed.
+Shifted lookup reconstruction, binary tally indicators and proper-subset protocol passed.
+Complex cylinder phases, live-set hitting probabilities and the support exponent passed.
+Coefficient normalization: digit and residue levels, weight, grouped differences and rescaling passed.
+Uniform coefficient rows: adaptive aggregation, unit residue tallies, signed index channels and numerical-rank obstruction passed.
+Positional word criterion: wildcard counts, adaptive tableau coefficients, factorial tags, inner products and cyclic histograms passed.
+Multiletter anchored coefficients, Walsh top levels, uniform slice tails and the gap exponent passed.
+Size-biased identity slices and smooth-threshold Fourier coefficients passed independent checks.
+The A4 commutator columns, semidirect multiplication and exact lifted verifier passed.
+Both coherent edge matchings and exact path-minor checks passed for the explicit quantum gap.
+Checkpoint overlaps, first-difference centralizers, all 4095 A4 two-slot sections and size-biased entropy passed.
+Integer checkpoint refinements, residue-root intersections and private-word identification checked.
+Adaptive local-checkpoint lists passed on every four-letter A4 data word and four predicted replies.
+Checkpoint phase descent passed tensor projection, telescoping and direct doubled-mean checks.
+Three-share product moments and 20 exact integer matched-moment pairs passed on finite sample spaces.
+Distinguished word point, coset evaluation rank, masked tally degree and joint sampling law passed.
+Neutral padding, prefix exclusion, up/down identities and exact restricted degrees checked.
+Binary tower traces, all shift characters and seeded simultaneous endpoint tests passed.
+Three-completion certificates passed every proposed A5 value, cyclic boundary runs and signed digit packing.
+Every small calibration rejected, and exact Fourier sums on every 3- and 7-slot mask slice retained top degree.
+Mixed-difference induced matchings, noncommuting corners, every A5 conjugate walk and false small certificates passed.
+Degree-one graph decoder checked by exhausting all diagonal subsets on the three-letter binary word instances.
+Singleton degree, all fixed rival pairs, tally recovery and dense tagged complements checked.
+All 19,683 small private arrays satisfy the conditional collision bound at both adaptive queries.
+Fixed-target binary recoding, every field translation, globally active markers and trial bounds checked.
+Joint reference subtraction, every small overlap winner and the signed rank-one sum passed.
+Positive-weight profile coefficients and both labels' complete proper-subset residue histograms passed.
+Long-cycle orbit moments, their first cycle obstruction, sparse path counts and hidden increments checked.
+Cycle score filters, marked path embeddings, layer spacing and every two-edge screen checked.
+Disjoint alternating-group factors, both coordinate orders and parity of anchored relabelings checked.
+Anchored edge embeddings of the spliced five-cycle and one-cycle tables agree in the finite checks.
+One-query symmetric cycle verifier, endpoint-free energy bound and promised nullspaces checked.
+Sharp closed-cover count, anchored gap splices and exact walk-score expansion checked.
+Five-tail changes, simultaneous modular edits and numerical score isolation checked.
+Two-involution interpolation, short conjugated scores and the dense-level tail calculation checked.
+Conditioned anchor moments, cancellation in the prepared-state overlap and surviving tuple counts checked.
+Parity monomial reductions, five-strand component recovery, common primes and the parameter bounds passed.
+Common-denominator character columns, Walsh row orthogonality and supplied parity-list verification passed.
+Erased-label interpolation, sharp grid degrees, conditional fibers and the dense scalar row checked.
+Cycle preparation energy, affine thresholds and the two rational parity averages checked.
+The exact congruence normalization, both cycle restrictions and the single-characteristic support bound checked.
+Parity threshold deficit, conjugation averages, odd-prime density and scalar divisibility marginals checked.
+Common-center edge counts, canonical mixed-slice zeros, simultaneous modulus collisions and local fractions checked.
+Affine return maps and exact signed-suffix residue verifier checked for every four-letter dihedral word.
+Lifted parity distance and the bounded-support moment obstruction checked with exact positive weights.
+One seed over actual five-cycle laws, affine restriction ranks and the flat-count cutoff checked.
+Ten-cycle trace and injective placements checked by direct enumeration, with exact trial bounds.
+Matched degree-two moments on complete 160-vertex tables with a shared visible view and both cycle types.
+Joint-value sign fibers, integer cancellations and the orthogonality bound checked exactly.
+Whole-table linear statistics preserved by grouped toggles, and the quadratic adjacent-edge obstruction checked.
+Complete bipartite count, preservation of the entire visible view and fixed-transcript adaptive tallies checked.
+Signed conditional moments, negative mass, cyclic color counts and swap-orbit parity cancellation verified.
+Stopped relabeling densities, balanced slot marginals and both single-cycle entry discrepancies checked exactly.
+Unseen-interval label probabilities, exception bounds and failure of the deletion rule passed.
+All words through length five on the six-element subgroup passed the lifted-tally identity test.
+Balanced A5 commutators, unitriangular laws, good-triple relators and projected masses passed.
+Tagged word checks: trace Gram 1 and 1/16, exact middle-level rank 70, full binary degree through 8
+Four scans reset the shared monomial chains and leave exactly the central score on all 64 inputs.
+Uniform phase weights, cut singular values, density preservation and contraction-cost constants passed.
+Full-word suffix: colliding residue lists, exact chain sampler, all small root orders and 60 endpoints checked.
+Prime-order parity correlation, binary top-degree term, adjoint block multiplication and cut norm checked.
+Conjunction projection: exhaustive cyclic helper zeros, all small lifted levels and A5 prefix certificates passed.
+Completion colors: exact binary interpolation ranks, centered tuple counts and tree-union exponents passed.
+Factorization attempt: nested cut certificates, local A5 return edges and endpoint-conditioned windows checked.
+Composition attempt: mask-score coefficients on both domains, independent basis atom bounds and witness-union cost checked.
+Adaptive tree transcripts, parity orthogonality, shared suffixes and signed row moments passed.
+Auxiliary graph description counts, parity-bit graph scores and first-vector completion sizes passed.
+Matrix parity challenges: cube projections, both level decoders, data-degree loss and binary box ranks passed.
+Calibration tests: masked patterns, all free labels at one level, linear checks and witness comparisons passed.
+Full-label comparisons: winning predictions, independent margins, wrong exchange and coefficient lookup passed.
+Aligned graph exchanges: affine covers, kernel directions and strict preference for the false matching passed.
+Calibration filters: false multiplier levels, invertible-matrix masks and parity substitution degrees passed.
+Layered permutation masks: telescoping, exact conditional counts, affine entries and rival filters passed.
+Rival minima: one-hot address scores, active permutation slices, joint degree and disjointness parameters passed.
+Paired-witness masks: strict minima, cancellation for both assignments and the quadratic moment span passed.
+Addressed mask tables: honest and strict profile winners, matched joint moments, symbolic degree loss and address recovery passed.
+Alternating coefficient calibration: full Boolean transforms, every spurious table at a matched genuine calibration, and exposed affine mask differences passed.
+Repeated graph masks: backward pad bijection, conditional output table, multiple additive fields, and restored numerical address degree passed.
+Restored signs: the address annihilator, parity orthogonality and all valid and invalid grouped selector/tally claims passed.
+Permutation calibration: all two-layer S3 mask laws, tagged commutators, small cycle classes and genuine key switches passed.
+Selective calibration: Boolean data-degree split, switchable product graphs, gate penalties and tuple/subset cycle counts passed.
+Masked endpoint lists: all S3 conditional reference laws, disjoint local-maximum balls and the identity-word edit obstruction passed.
+Shared labels: conditional orbit sizes, matched symbol moments and the signed parity-fiber interpolation passed.
+Universal calibration: all binary cylinder intersections, the Boolean marker identity and every small hybrid endpoint graph passed.
+Common lower datum: odd omitted-marker checks, exact whole-cube degree projections and simultaneous endpoint edits passed.
+Tree erasure intersections, batch reports, addressed proper-row counts and the marked parity verifier passed.
+Compatible-subset counts, balanced-tree parity, unique-proof sentinels and local probing bounds passed.
+Conditional prefix-parity success bound checked on all maximal probe masks for three block sizes.
+Rational amplification, denominator clearing, parity orthogonality and all small count-bin witnesses passed.
+Saved arXiv searches (340 December cs.CC records and 32 latest revisions), three indexed citers and Commons search verified.

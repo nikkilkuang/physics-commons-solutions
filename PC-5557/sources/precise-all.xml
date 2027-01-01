@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/fI34aIK6Gets3ZNiZ4t4PVcfbQM</id>
+  <title>arXiv Query: search_query=all:"PreciseQMA" OR all:"PreciseQCMA" OR all:"precise QMA"&amp;id_list=&amp;start=0&amp;max_results=100</title>
+  <updated>2026-12-31T05:13:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22PreciseQMA%22+OR+(all:%22PreciseQCMA%22+OR+all:%22precise+QMA%22)&amp;start=0&amp;max_results=100&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>100</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2411.03096v2</id>
+    <title>On the Complexity of Pure-State Consistency of Local Density Matrices</title>
+    <updated>2025-04-08T13:06:33Z</updated>
+    <link href="https://arxiv.org/abs/2411.03096v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.03096v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work we investigate the computational complexity of the pure consistency of local density matrices (PureCLDM) and pure N-representability (Pure-N-Representability; analog of PureCLDM for bosonic or fermionic systems) problems. In these problems the input is a set of reduced density matrices and the task is to determine whether there exists a global pure state consistent with these reduced density matrices. While mixed CLDM, i.e. where the global state can be mixed, was proven to be QMA-complete by Broadbent and Grilo [JoC 2022], almost nothing was known about the complexity of the pure version. Before our work the best upper and lower bounds were QMA(2) and QMA. Our contribution to the understanding of these problems is twofold.
+  Firstly, we define a pure state analogue of the complexity class QMA+ of Aharanov and Regev [FOCS 2003], which we call PureSuperQMA. We prove that both pure-N-Representability and PureCLDM are complete for this new class. Along the way we supplement Broadbent and Grilo by proving hardness for 2-qubit reduced density matrices and showing that mixed N-Representability is QMA-complete.
+  Secondly, we improve the upper bound on PureCLDM. Using methods from algebraic geometry, we prove that PureSuperQMA is in PSPACE. Our methods, and the PSPACE upper bound, are also valid for PureCLDM with exponential or even perfect precision, hence precisePureCLDM is not preciseQMA(2)=NEXP-complete, unless PSPACE=NEXP. We view this as evidence for a negative answer to the longstanding open question whether PureCLDM is QMA(2)-complete.
+  The techniques we develop for our PSPACE upper bound are quite general. We are able to use them for various applications: from proving PSPACE upper bounds on other quantum problems to giving an efficient parallel (NC) algorithm for (non-convex) quadratically constrained quadratic programs with few constraints.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-05T13:43:21Z</published>
+    <arxiv:comment>51 pages, 2 figures; fixed proofs, added discussions on NC, BellQMA, optimization variant of GP systems</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Jonas Kamminga</name>
+    </author>
+    <author>
+      <name>Dorian Rudolph</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.09230v1</id>
+    <title>A Simple Proof of PreciseQMA = PSPACE</title>
+    <updated>2022-06-18T16:10:06Z</updated>
+    <link href="https://arxiv.org/abs/2206.09230v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.09230v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give an alternative proof of PreciseQMA = PSPACE, first proved by Fefferman and Lin (Innov. Theor. Comp. Sci. 2018), where PreciseQMA is the class Quantum Merlin-Arthur with inverse exponential completeness-soundness gap. We adapt the proof of Quantum Cook-Levin Theorem to prove the inclusion PSPACE in PreciseQMA.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-18T16:10:06Z</published>
+    <arxiv:comment>4 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yulong Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.11611v3</id>
+    <title>Towards a quantum-inspired proof for IP = PSPACE</title>
+    <updated>2021-11-05T05:08:14Z</updated>
+    <link href="https://arxiv.org/abs/1912.11611v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.11611v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We explore quantum-inspired interactive proof systems where the prover is limited. Namely, we improve on a result by [AG17] showing a quantum-inspired interactive protocol ($\sf IP$) for $\sf PreciseBQP$ where the prover is only assumed to be a $\sf PreciseBQP$ machine, and show that the result can be strengthened to show an $\sf IP$ for $\sf NP^{PP}$ with a prover which is only assumed to be an $\sf NP^{PP}$ machine - which was not known before. We also show how the protocol can be used to directly verify $\sf QMA$ computations, thus connecting the sum-check protocol by [AAV13] with the result of [AG17, LFKN90]. Our results shed light on a quantum-inspired proof for ${\sf IP} = {\sf PSPACE}$, as $\sf PreciseQMA$ captures the full $\sf PSPACE$ power.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-25T07:21:57Z</published>
+    <arxiv:comment>10 pages. Minor changes and corrections compared to v2</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum Inf. Comput. 21(5&amp;6): 377-386 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Ayal Green</name>
+    </author>
+    <author>
+      <name>Guy Kindler</name>
+    </author>
+    <author>
+      <name>Yupan Liu</name>
+    </author>
+    <arxiv:doi>10.26421/QIC21.5-6-2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.26421/QIC21.5-6-2" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1604.01384v2</id>
+    <title>A Complete Characterization of Unitary Quantum Space</title>
+    <updated>2016-11-21T18:41:33Z</updated>
+    <link href="https://arxiv.org/abs/1604.01384v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1604.01384v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivated by understanding the power of quantum computation with restricted number of qubits, we give two complete characterizations of unitary quantum space bounded computation. First we show that approximating an element of the inverse of a well-conditioned efficiently encoded $2^{k(n)}\times 2^{k(n)}$ matrix is complete for the class of problems solvable by quantum circuits acting on $\mathcal{O}(k(n))$ qubits with all measurements at the end of the computation. Similarly, estimating the minimum eigenvalue of an efficiently encoded Hermitian $2^{k(n)}\times 2^{k(n)}$ matrix is also complete for this class. In the logspace case, our results improve on previous results of Ta-Shma [STOC '13] by giving new space-efficient quantum algorithms that avoid intermediate measurements, as well as showing matching hardness results.
+  Additionally, as a consequence we show that PreciseQMA, the version of QMA with exponentially small completeness-soundess gap, is equal to PSPACE. Thus, the problem of estimating the minimum eigenvalue of a local Hamiltonian to inverse exponential precision is PSPACE-complete, which we show holds even in the frustration-free case. Finally, we can use this characterization to give a provable setting in which the ability to prepare the ground state of a local Hamiltonian is more powerful than the ability to prepare PEPS states.
+  Interestingly, by suitably changing the parameterization of either of these problems we can completely characterize the power of quantum computation with simultaneously bounded time and space.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-04-05T19:48:48Z</published>
+    <arxiv:comment>Subsumes arXiv:1601.01975. v2: Improved presentation, added new section (Section 5)</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Bill Fefferman</name>
+    </author>
+    <author>
+      <name>Cedric Yen-Yu Lin</name>
+    </author>
+  </entry>
+</feed>

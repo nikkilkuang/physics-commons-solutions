@@ -1,0 +1,48 @@
+{
+  "problem": "PC-5557",
+  "problem_title": "Classical XOR-oracle separation between PreciseQMA and PreciseQCMA",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-5557",
+  "model": "GPT-6.2 Astra",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "effort": "max",
+  "mode": "autonomous, single agent, no subagents, no human input during the run; it stopped by itself, no resumes",
+  "start_utc": "2026-12-31T04:55:50Z",
+  "end_utc": "2027-01-01T04:52:17Z",
+  "wall_clock_min": 1436,
+  "api_cost_usd_estimated": 549,
+  "api_cost_note": "about 549 USD, estimated from the token counts at list prices; Codex reports no dollar total",
+  "tokens": {
+    "input": 401849202,
+    "cached_input": 376389135,
+    "cache_write_input": 25454463,
+    "output": 4870947,
+    "reasoning_output": 3788725
+  },
+  "steps_in_record": {
+    "completed_items": 5858,
+    "command_executions": 5329,
+    "file_changes": 308,
+    "agent_messages": 219,
+    "harness_warnings_dropped": 2
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "bytes_gz": 1649860,
+    "sha256_gz": "d7c5c2f5fd8519535c89ec3f6aac2eeb6f6315706ac8194b2b73a692a9091944",
+    "bytes": 5896978,
+    "sha256": "856e3da102dbd014285f8ea4ac2d047c69f34c35370124640f88c0dd4ea43a75",
+    "manifest": "manifest.json",
+    "complete": "all completed items of the stream except the two harness warnings item_0 and item_1",
+    "thread": "main (the only thread)",
+    "events": 10634,
+    "prep_script": "codex_prep.py",
+    "time_note": "the Codex stream has no timestamps; times are from date -u outputs inside the record",
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

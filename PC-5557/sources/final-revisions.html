@@ -1,0 +1,711 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/8c3qkSqcO7GDg4QlU8wQ9jsfp0U</id>
+  <title>arXiv Query: search_query=(all:"PreciseQMA" OR all:"PreciseQCMA" OR all:"precise QMA" OR all:"QCMA")&amp;id_list=&amp;start=0&amp;max_results=32</title>
+  <updated>2027-01-01T02:34:47Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22PreciseQMA%22+OR+(all:%22PreciseQCMA%22+OR+(all:%22precise+QMA%22+OR+all:%22QCMA%22))&amp;start=0&amp;max_results=32&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>32</opensearch:itemsPerPage>
+  <opensearch:totalResults>81</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00446v1</id>
+    <title>Quantum Step Recursion: Sharp Rank Characterization and Arithmetic Prediction Lower Bounds</title>
+    <updated>2026-11-30T22:11:50Z</updated>
+    <link href="https://arxiv.org/abs/2612.00446v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.00446v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We determine the minimum universal construction rank of width-one Quantum Step Recursion (QSR): with polynomial padding, rank two captures deterministic, randomized and quantum polynomial time, including clean coherent oracles and prefix-free functional output, whereas rank-one decision languages are regular. The threshold extends to $\mathbf{NP}$, $\mathbf{MA}$, $\mathbf{QCMA}$, $\mathbf{QMA}$, $\mathbf{PP}$ and $\mathbf{SBQP}$. Ideal descent-clock inclusion is characterized by polynomial domination, with dense chains and infinite antichains. For average-unital automata we determine exact memory dimensions, rational finite-horizon growth and bounded-error residual-density barriers. For prime-modulus languages, rank-one unitary transfer dimension is polylogarithmic in the prime, whereas nonnegative stochastic transfer dimension is at least the prime. A fixed order threshold and weak one-bit order prediction are factoring-equivalent under randomized polynomial-time reductions. Arithmetic difference fibers yield affine and quadratic spectral bounds on balanced semiprimes. Conditional low-order entropy yields mixed-cut communication, physical-work and streaming bounds. Counted rank-two passes satisfy a pass--transfer-dimension trade-off, including modulus-dependent counts. Growing-degree odd division and polynomial-loss tensor compression isolate quadratic totient agreement on a dyadic-gcd subensemble as the remaining obstruction to negligible cubic correlation. We prove uniform subcritical deficit moments and a sharp multi-prime deficit tail with explicit Euler-product constant. The arithmetic bounds concern specified representation models, not unrestricted polynomial-time predictors.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-30T22:11:50Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Kirill Osipov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.26574v1</id>
+    <title>Classical Oracle Separation of QMA from the QCMA Hierarchy and Quantum Cryptography Even When P = QCMA</title>
+    <updated>2026-11-19T18:40:14Z</updated>
+    <link href="https://arxiv.org/abs/2611.26574v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.26574v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Remark: This work is in submission at STOC'27 and thus the full manuscript has been publicly posted on the conference website since November 3rd, 2026.
+  Inspired by the Codeword-Hash Structure problem recently introduced by Cakan (arXiV, 2026) to separate $\mathsf{QMA}$ from $\mathsf{QCIP}$, we introduce a new problem called Codeword-Hash pairs in Noise ($\mathsf{CHN}$) and prove that, in the query complexity model, it is in $\mathsf{QMA}$ but hard for the $\mathsf{QCMA}$ hierarchy $\mathsf{QCMAH} = \bigcup_{d\geq1}\mathsf{QCMA}^{\mathsf{QCMA}^{\cdots^{\mathsf{QCMA}}}}$, the classical-witness quantum-verifier analogue of $\mathsf{PH}=\bigcup_{d\ge1}\mathsf{NP}^{\mathsf{NP}^{\cdots^{\mathsf{NP}}}}$.
+  Using this problem, we show that there exists a classical oracle ${O}$ such that $\mathsf{P}^{O}=\mathsf{BQP}^{O}=\mathsf{QCMA}^{O} =\mathsf{QCMAH}^{O} \subset \mathsf{QMA}^{O} \text{ but } \mathsf{QMA}^{O}\not\subseteq\mathsf{QCMAH}^{O},$ thus showing that quantum state or quantum proof advantage could exist even if classical computers can efficiently solve any problem that can be quantumly verified with a classical proof.
+  Further, using our problem, we show that various quantum cryptographic primitives can exist even when $\mathsf{P} = \mathsf{QCMA}$ and thus neither quantum-computable one-way functions nor (verifiable) quantum computational advantage exist. In particular, relative to a classical oracle ${O}$ with $\mathsf{P}^{O}=\mathsf{BQP}^{O}=\mathsf{QCMA}^{O}=\mathsf{QCMAH}^{O}$, there exist pseudorandom states with classical keys and public-key encryption with copy-protected quantum decryption keys and classical public keys and ciphertexts, among other primitives, answering an open question of Kretschmer, Qian, and Tal (STOC 2025).</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-19T18:40:14Z</published>
+    <arxiv:comment>In submission at STOC'27</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Alper Cakan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.23693v1</id>
+    <title>Separating QMA from the QCMA Hierarchy via a Switching Lemma for Polynomials</title>
+    <updated>2026-11-18T01:35:33Z</updated>
+    <link href="https://arxiv.org/abs/2611.23693v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.23693v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct a classical oracle relative to which QMA is not contained in the QCMA hierarchy. Our main technical contribution is a switching lemma for bounded polynomials, which provides a new conceptual viewpoint on earlier sampler-based arguments separating QMA and QCMA. Crucially, the parameters of this switching lemma are independent of the number of input variables. The separation builds on the code intersection subset size problem of Bostanci, Huang, and Vaikuntanathan (FOCS 2026). We also construct a classical oracle relative to which QCMA collapses to P but QMA does not, and another relative to which QMA collapses to P but PP does not.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-18T01:35:33Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yiming Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.08180v1</id>
+    <title>Quantum Advantage with Sign-Free Proofs: An Oracle Separation between $\mathsf{StoqMA}$ and $\mathsf{MA}$</title>
+    <updated>2026-11-05T15:34:43Z</updated>
+    <link href="https://arxiv.org/abs/2611.08180v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.08180v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Several landmark oracle results (FOCS 2000, FOCS 2025, STOC 2026) establish strict separations along the chain $\mathsf{MA} \subseteq \mathsf{QCMA} \subseteq \mathsf{QMA}$, showing that quantum verification and quantum witnesses can each provide additional power over classical proof systems. These separations, however, use substantial coherent quantum computation, often through the quantum Fourier transform. We prove that a minimal quantum resource already suffices to outperform every classical verifier. Namely, we show the separation $$\mathsf{MA} \subsetneq \mathsf{StoqMA}$$ relative to a classical oracle. The class $\mathsf{StoqMA}$, introduced by Bravyi, Bessen, and Terhal (arXiv 2006), restricts the verifier to classical reversible computation, followed by a single Hadamard-basis measurement. Its power is closely tied to the complexity of stoquastic Hamiltonians, a sign-problem-free and seemingly more tractable class of quantum Hamiltonians.
+  Our separating problem is to determine whether a sparse high-girth graph, given via an adjacency-list oracle, has a large or small Perron--Frobenius eigenvalue. This amounts to a ground-energy estimation task for a related stoquastic Hamiltonian. Our construction builds on a line of work on graph exploration problems with exponential quantum speedups, from welded trees (STOC 2003) to recent constructions (STOC 2021, arXiv 2026).</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-05T15:34:43Z</published>
+    <arxiv:comment>21 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yassine Hamoudi</name>
+    </author>
+    <author>
+      <name>Yvan Le Borgne</name>
+    </author>
+    <author>
+      <name>Shrinidhi Teganahally Sridhara</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.05303v1</id>
+    <title>Quantum Advantage has Few Complexity Implications</title>
+    <updated>2026-11-03T18:14:46Z</updated>
+    <link href="https://arxiv.org/abs/2611.05303v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.05303v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the complexity implications of proofs of quantumness and (quantum verifier) oblivious state preparation. We show that both of these objects can coexist with the easiness of nondeterministic computation. That is, we give evidence that proofs of quantumness can exist when $\mathsf{P} = \mathsf{NP}$ and that (quantum verifier) oblivious state preparation can exist when $\mathsf{BQP} = \mathsf{QCMA}$. In particular, we give a classical oracle relative to which (1) $\mathsf{P}^\mathcal{O} = \mathsf{NP}^\mathcal{O}$ (2) $\mathsf{BQP}^\mathcal{O} = \mathsf{PSPACE}^\mathcal{O}$ (3) Proofs of quantumness exist. In particular, there exists a language in $\mathsf{IP}^\mathcal{O} \subseteq \mathsf{BQP}^\mathcal{O}$ which is hard on average against $\mathsf{P}^\mathcal{O}/poly$. We give a unitary oracle such that (1) $\mathsf{BQP}^\mathcal{O} = \mathsf{QCMA}^\mathcal{O}$ (2) Quantum verifier oblivious state preparation exists. These oracle separations directly imply a number of related consequences. For example, our first result implies that proofs of quantumness cannot be used to construct classical or quantum cryptography with a relativizing proof. Our second result implies that quantum computation/classical communication oblivious transfer cannot be used to construct post-quantum one-way functions with a relativizing proof.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-03T18:14:46Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Eli Goldin</name>
+    </author>
+    <author>
+      <name>Alex Lombardi</name>
+    </author>
+    <author>
+      <name>Tomoyuki Morimae</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.15926v3</id>
+    <title>Achieving perfect completeness for one- and two-message quantum proof systems</title>
+    <updated>2026-10-09T11:29:07Z</updated>
+    <link href="https://arxiv.org/abs/2609.15926v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.15926v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While quantum interactive proof systems using at least three messages can achieve perfect completeness, as shown by Kitaev and Watrous (STOC 2000), whether perfect completeness is achievable for one- and two-message quantum proof systems has remained open. For the one-message case, whether $\sf QMA$ can achieve perfect completeness was posed as an open problem in Watrous (FOCS 2000) and Aharonov and Naveh (2002); for the two-message case, the corresponding problems were (implicitly) posed in Jain, Upadhyay, and Watrous~(FOCS 2009) and Kobayashi, Le Gall, and Nishimura (SICOMP, 2019).
+  In this work, we establish that ${\sf QIP}(2)$, ${\rm qq}\text{-}{\sf QAM}$, $\sf QAM$, and $\sf QMA$ can achieve perfect completeness. Here ${\rm qq}\text{-}{\sf QAM}$ denotes the class of promise problems admitting two-message quantum-public-coin quantum interactive proof systems in which the verifier's only message consists of half-EPR pairs. Our main technical contributions are the follows:
+  1. For $\sf QMA$ (and directly for $\sf QAM$), an exactly constructible block-encoded matrix whose kernel certifies yes instances, constructed from the acceptance operator induced by the verification circuit. This also yields an alternative proof of ${\sf QCMA}={\sf QCMA}_1$.
+  2. For ${\sf QIP}(2)$ (and implicitly ${\rm qq}\text{-}{\sf QAM}$), a new turn-halving transformation that preserves completeness and ensures that the resulting proof system retains at least two messages, provided that the terminal state before the final measurement is efficiently preparable.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-14T17:35:07Z</published>
+    <arxiv:comment>27 pages, 1 figure, 3 protocols. v3: Added an alternative proof of QCMA=QCMA_1, additional related work, and minor changes. v2: A simplified construction of QMA=QMA_1, along with minor changes</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yupan Liu</name>
+    </author>
+    <author>
+      <name>Thomas Vidick</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.06740v1</id>
+    <title>Separating ClonableQMA and QCMA Relative to a Classical Oracle</title>
+    <updated>2026-10-05T17:21:36Z</updated>
+    <link href="https://arxiv.org/abs/2610.06740v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.06740v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Since the introduction of the complexity class QMA as a quantum-verifier analogue of NP (Kitaev, 1997), many have wondered whether quantum proofs are necessary or classical proofs suffice - that is, whether QMA = QCMA or QCMA != QMA (Aharonov and Naveh, 2002; Aaronson and Kuperberg, CCC '07). This longstanding question was recently answered by works of Bostanci, Haferkamp, Nirkhe, and Zhandry (STOC '26) and Bostanci, Huang, and Vaikuntanathan (FOCS '26), which showed that quantum proofs are more powerful than classical ones in the classical-oracle setting.
+  However, it remains unclear what exactly makes quantum proofs more powerful than classical ones. In the information-theoretic setting, a family of quantum states is not classicalizable if and only if it is unclonable. Indeed, these recent works also explicitly highlight the unclonability of their quantum proofs as a key mechanism behind their separations, and their arguments crucially rely on this property. This raises the question of whether unclonability is necessary for quantum proofs to be more powerful than classical ones.
+  In this work, we show that even clonable quantum proofs can be more powerful than classical ones relative to a classical oracle by constructing a classical oracle O such that QCMA^O != ClonableQMA^O. This resolves the open question of Nehoran and Zhandry (ITCS '24), who established the analogous separation relative to a quantum oracle. We also show a classical-oracle separation between BQP/clonableqpoly and BQP/poly, and give applications of our results to quantum cryptography.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-05T17:21:36Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Alper Cakan</name>
+    </author>
+    <author>
+      <name>Kai-Min Chung</name>
+    </author>
+    <author>
+      <name>Wei-Hsiang Hung</name>
+    </author>
+    <author>
+      <name>Tzu-Yi Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.04423v1</id>
+    <title>Nonuniform QCPH Collapse Implies QCPH Collapse</title>
+    <updated>2026-10-03T10:24:57Z</updated>
+    <link href="https://arxiv.org/abs/2610.04423v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.04423v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the importance of the non-uniform Polynomial-Time Hierarchy (PH/poly) in classical complexity understanding the collapse conditions of the Polynomial-Time Hierarchy (PH), a quantum equivalent of PH/poly has yet to be studied in the literature. We introduce the non-uniform computational Quantum Polynomial-Time Hierarchy (QCPH/mpoly), the quantum equivalent of PH/poly, and show that it collapses if and only if QCPH, the quantum equivalent of PH introduced by Gharibian et al. (comput. complex. 2022), also collapses. We also show that QCPH collapses if coQCMA is contained in QCMA/mpoly. These results are analogous to those of Yap (TCS 1983) commonly used to invoke the collapse of PH in classical complexity. QCPH/mpoly is analogous to QCPH with non-uniform quantum verifier circuits.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-03T10:24:57Z</published>
+    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Jeremy Ahrens Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.03648v1</id>
+    <title>Separating QMA from QCIP with a Classical Oracle, or, the Power of Quantum Proofs over Classical Interaction for Quantum Verifiers</title>
+    <updated>2026-10-02T17:32:24Z</updated>
+    <link href="https://arxiv.org/abs/2610.03648v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.03648v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Whether some problems require quantum proofs has been a central question in quantum complexity (Aharonov and Naveh, 2002; Aaronson and Kuperberg, CCC 2007). Recently, breakthrough work of Bostanci, Haferkamp, Nirkhe, and Zhandry (STOC 2026), followed by a simpler separation due to Bostanci, Huang, and Vaikuntanathan (FOCS 2026), established a classical oracle separation between $\mathsf{QMA}$ and $\mathsf{QCMA}$. However, while they are not in $\mathsf{QCMA}$, the problems used in both separations still lie in $\mathsf{AM}$: they admit a two-message public-coin proof system with a classical verifier.
+  In this work, we ask whether some problems truly require quantum proofs. More formally, we consider the complexity class $\mathsf{QCIP}$, introduced by Buhrman, Le Gall, and Weggemans (2024), where an efficient quantum verifier interacts with an unbounded prover over a classical channel for an arbitrary polynomial number of rounds.
+  We construct a classical oracle $\mathcal{O}$ such that $\mathsf{QMA}^{\mathcal{O}}\not\subseteq\mathsf{QCIP}^{\mathcal{O}}$, thus showing that some languages indeed require quantum proofs, with no classical replacements. Since $\mathsf{QCMA}=\mathsf{QCIP}[1]$, this strengthens the earlier $\mathsf{QMA}$--$\mathsf{QCMA}$ separations, which now follow as a special case of our result.
+  As a technical contribution, we extend to the complexity theory setting the techniques developed by Cakan, Goyal, and Shmueli (CRYPTO 2026) in the context of cryptography for analyzing classically interacting quantum machines. We believe this may be of independent interest.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-02T17:32:24Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Alper Cakan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.12615v2</id>
+    <title>Quantum state isomorphism problems for groups</title>
+    <updated>2026-09-30T20:23:03Z</updated>
+    <link href="https://arxiv.org/abs/2605.12615v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.12615v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the computational complexity of quantum state isomorphism problems under group actions: given two quantum circuits that prepare pure or mixed states, decide whether the two states are related by a group action. This can be seen as a quantum state version of the Hidden Shift Problem, in much the same way that the State Hidden Subgroup Problem is a quantum version of the ordinary Hidden Subgroup Problem.
+  We prove several results for this computational problem:
+  - For the pure-state version, we show that the problem is BQP-hard for all nontrivial groups, and contained in QCMA $\cap$ QCSZK. We further obtain refined results for specific groups of interest: for abelian groups we show that the problem reduces to the state hidden subgroup problem over the generalized dihedral group; for the Clifford group, the problem is at least as hard as Graph Isomorphism under polynomial-time reductions; for the Pauli group it is BQP-complete.
+  - For the mixed-state version, for nontrivial, finite and efficiently representable groups, the problem is QSZK-complete.
+  - We also study a variant of this problem over an infinite group, in particular, the bosonic linear optical unitaries. We show that in the setting where the classical description of the quantum state is given in a suitable wave function representation known as the stellar representation, the problem is at least as hard as Graph Isomorphism, and is contained in NP $\cap$ SZK.
+  Prior to our work, state isomorphism problems had only been studied for the symmetric group [LG17]. As a consequence of our results, we resolve an open question posed in [HEC25] about the existence of a quantum algorithm for the abelian state hidden subgroup problem on mixed states. We show that this problem is QSZK-hard in the worst case, thereby ruling out an efficient quantum algorithm unless QSZK = BQP.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-12T18:05:27Z</published>
+    <arxiv:comment>Updated definition of PSGI to a more natural version which ignores global phase; updated proofs to fit this new definition</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Alexandru Gheorghiu</name>
+    </author>
+    <author>
+      <name>Dale Jacobs</name>
+    </author>
+    <author>
+      <name>Saeed Mehraban</name>
+    </author>
+    <author>
+      <name>Arsalan Motamedi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.40107v1</id>
+    <title>Verification Complexity and Extension of Classical Shadows</title>
+    <updated>2026-09-30T16:39:25Z</updated>
+    <link href="https://arxiv.org/abs/2609.40107v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.40107v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Classical shadows are an influential framework for compressing copies of a given quantum state $ρ$ into classical data $S$, enabling many properties of $ρ$ to be predicted from relatively few copies. In this work, we study two natural questions involving shadows: (1) Given $S$, when can one efficiently verify that $S$ came from a genuine $n$-qubit state? This is called the Classical Shadow Validity (CSV) problem, introduced by Karaiskos, Rudolph, Meyer, Eisert, and Gharibian [ICALP 2026]. (2) Given $S$ that allows one to capture 2-local properties of $ρ$, can one fake or spoof a shadow $S'$ which predicts 3-local properties of some state? For (1), we show CSV is efficiently solvable for permutation-invariant shadows, QMA-hard for real, fermionic, and bosonic shadows, and both coNP-hard and QMA-hard when the observable family consists of all $n$-qubit Pauli strings. A result of independent interest along the way is a new upper bound qc-$Σ_2$ $\subseteq$ $\mathrm{P}^{\mathrm{PP}}$, where qc-$Σ_2$ is a quantum analogue of the second level of the polynomial hierarchy in which the first proof is quantum. For (2), we show intractability: Given the 2-local marginals $S$ of a quantum state $ρ$, estimating the 3-local marginals of $ρ$ is intractable unless QCMA $\subseteq$ BPP, even if the state $ρ$ is the unique state consistent with $S$.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-30T16:39:25Z</published>
+    <arxiv:comment>70 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Georgios Karaiskos</name>
+    </author>
+    <author>
+      <name>Asad Raza</name>
+    </author>
+    <author>
+      <name>Dorian Rudolph</name>
+    </author>
+    <author>
+      <name>Dax Enshan Koh</name>
+    </author>
+    <author>
+      <name>Sevag Gharibian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.13032v1</id>
+    <title>QMA has perfect completeness</title>
+    <updated>2026-09-11T16:31:43Z</updated>
+    <link href="https://arxiv.org/abs/2609.13032v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.13032v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove $\mathsf{QMA} = \mathsf{QMA_1}$, i.e., every quantum Merlin-Arthur proof system can be made perfectly complete. Our construction uses only Hadamard, Toffoli, and $X$ gates, yielding a universal gate set for $\mathsf{QMA_1}$. As a consequence, quantum $3$-SAT is $\mathsf{QMA}$-complete. The construction relativizes to classical oracles, so known classical-oracle separations of $\mathsf{QMA}$ from $\mathsf{QCMA}$ extend to $\mathsf{QMA_1}$.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-11T16:31:43Z</published>
+    <arxiv:comment>13 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Sabee Grewal</name>
+    </author>
+    <author>
+      <name>Dorian Rudolph</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.04874v2</id>
+    <title>Hardness of approximation for ground state problems</title>
+    <updated>2026-08-09T17:14:00Z</updated>
+    <link href="https://arxiv.org/abs/2411.04874v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.04874v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>After nearly two decades of research, the question of a quantum PCP theorem for quantum Constraint Satisfaction Problems (CSPs) remains wide open. As a result, proving QMA-hardness of approximation for ground state energy estimation has remained elusive. Recently, it was shown [Bittel, Gharibian, Kliesch, CCC 2023] that a natural problem involving variational quantum circuits is QCMA-hard to approximate within ratio N^(1-eps) for any eps &gt; 0 and N the input size. Unfortunately, this problem was not related to quantum CSPs, leaving the question of hardness of approximation for quantum CSPs open. In this work, we show that if instead of focusing on ground state energies, one considers computing properties of the ground space, QCMA-hardness of computing ground space properties can be shown. In particular, we show that it is (1) QCMA-complete within ratio N^(1-eps) to approximate the Ground State Connectivity problem (GSCON), and (2) QCMA-hard within the same ratio to estimate the amount of entanglement of a local Hamiltonian's ground state, denoted Ground State Entanglement (GSE). As a bonus, a simplification of our construction yields NP-completeness of approximation for a natural k-SAT reconfiguration problem, to be contrasted with the recent PCP-based PSPACE hardness of approximation results for a different definition of k-SAT reconfiguration [Karthik C.S. and Manurangsi, 2023, and Hirahara, Ohsaka, STOC 2024].</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-07T17:11:00Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Sevag Gharibian</name>
+    </author>
+    <author>
+      <name>Carsten Hecht</name>
+    </author>
+    <arxiv:doi>10.4230/LIPIcs.MFCS.2026.48</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4230/LIPIcs.MFCS.2026.48" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.19545v1</id>
+    <title>Complexity of detecting large coefficients in the Pauli basis</title>
+    <updated>2026-06-17T19:37:46Z</updated>
+    <link href="https://arxiv.org/abs/2606.19545v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.19545v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the problem of deciding, given a mechanism to prepare a quantum state $ρ$ and a value $\varepsilon &gt; 0$, whether there is some non-identity Pauli matrix $P$ such that $|Tr(P ρ)| \geq \varepsilon$. We consider that the state $ρ$ is described as the result of tracing out some of the qubits of a pure state prepared by a circuit $C$, and we assume the promise that either there is a Pauli matrix satisfying the stated condition or, instead, that for all non-identity Pauli matrices $P$ it is the case that $|Tr(Pρ)|\leq \varepsilon/2$. The problem is in $QCMA$, and we prove that if it belongs to $BQP$ then $NP \subseteq BQP$. The result is obtained through a reduction from the minimum-weight code problem, and it holds even when $ρ$ is assumed to be a pure state (i.e. when no qubits are discarded) and $\varepsilon$ is constant. This resolves an open question regarding the existence of efficient tomographic procedures to find the largest coefficients of a quantum state in the Pauli basis: namely, they do not exist under the standard hypothesis $NP \nsubseteq BQP$.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-17T19:37:46Z</published>
+    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Santiago Cifuentes</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.26921v1</id>
+    <title>En Route to a Standard QMA1 vs. QCMA Oracle Separation</title>
+    <updated>2026-04-29T17:38:20Z</updated>
+    <link href="https://arxiv.org/abs/2604.26921v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.26921v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the power of quantum witnesses under perfect completeness. We construct a classical oracle relative to which a language lies in $\mathsf{QMA}_1$ but not in $\mathsf{QCMA}$ when the $\mathsf{QCMA}$ verifier is only allowed polynomially many adaptive rounds and exponentially many parallel queries per round. Additionally, we derandomize the permutation-oracle separation of Fefferman and Kimmel, obtaining an in-place oracle separation between $\mathsf{QMA}_1$ and $\mathsf{QCMA}$. Furthermore, we focus on $\mathsf{QCMA}$ and $\mathsf{QMA}$ with an exponentially small gap, where we show a separation assuming the gap is fixed, but not when it may be arbitrarily small. Finally, we derive consequences for approximate ground-state preparation from sparse Hamiltonian oracle access, including a bounded-adaptivity frustration-free variant.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-29T17:38:20Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>David Miloschewsky</name>
+    </author>
+    <author>
+      <name>Supartha Podder</name>
+    </author>
+    <author>
+      <name>Dorian Rudolph</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.09385v2</id>
+    <title>Separating Quantum and Classical Advice with Good Codes</title>
+    <updated>2026-04-12T04:19:05Z</updated>
+    <link href="https://arxiv.org/abs/2602.09385v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.09385v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show an unconditional classical oracle separation between the class of languages that can be verified using a quantum proof ($\mathsf{QMA}$) and the class of languages that can be verified with a classical proof ($\mathsf{QCMA}$). Compared to the recent work of Bostanci, Haferkamp, Nirkhe, and Zhandry (STOC 2026), our proof is conceptually and technically simpler, and readily extends to other oracle separations. In particular, our techniques yield the first unconditional classical oracle separation between the class of languages that can be decided with quantum advice ($\mathsf{BQP}/\mathsf{qpoly}$) and the class of languages that can be decided with classical advice ($\mathsf{BQP}/\mathsf{poly}$), improving on the quantum oracle separation of Aaronson and Kuperberg (CCC 2007) and the classically-accessible classical oracle separation of Li, Liu, Pelecanos and Yamakawa (ITCS 2024).
+  Our oracles are based on the code intersection problem introduced by Yamakawa and Zhandry (FOCS 2022), combined with codes that have extremely good list-recovery properties.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-10T03:53:09Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>John Bostanci</name>
+    </author>
+    <author>
+      <name>Andrew Huang</name>
+    </author>
+    <author>
+      <name>Vinod Vaikuntanathan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.18034v1</id>
+    <title>Separating Non-Interactive Classical Verification of Quantum Computation from Falsifiable Assumptions</title>
+    <updated>2026-02-20T07:27:25Z</updated>
+    <link href="https://arxiv.org/abs/2602.18034v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.18034v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mahadev [SIAM J. Comput. 2022] introduced the first protocol for classical verification of quantum computation based on the Learning-with-Errors (LWE) assumption, achieving a 4-message interactive scheme. This breakthrough naturally raised the question of whether fewer messages are possible in the plain model. Despite its importance, this question has remained unresolved.
+  In this work, we prove that there is no quantum black-box reduction of non-interactive classical verification of quantum computation of $\textsf{QMA}$ to any falsifiable assumption. Here, "non-interactive" means that after an instance-independent setup, the protocol consists of a single message. This constitutes a strong negative result given that falsifiable assumptions cover almost all standard assumptions used in cryptography, including LWE. Our separation holds under the existence of a $\textsf{QMA} \text{-} \textsf{QCMA}$ gap problem. Essentially, these problems require a slightly stronger assumption than $\textsf{QMA}\neq \textsf{QCMA}$. To support the existence of such problems, we present a construction relative to a quantum unitary oracle.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-20T07:27:25Z</published>
+    <arxiv:comment>36 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Mohammed Barhoush</name>
+    </author>
+    <author>
+      <name>Tomoyuki Morimae</name>
+    </author>
+    <author>
+      <name>Ryo Nishimaki</name>
+    </author>
+    <author>
+      <name>Takashi Yamakawa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.05547v2</id>
+    <title>Group Order is in QCMA</title>
+    <updated>2026-01-21T12:48:24Z</updated>
+    <link href="https://arxiv.org/abs/2504.05547v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.05547v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we show that verifying the order of a finite group given as a black-box is in the complexity class QCMA. This solves an open problem asked by Watrous in 2000 in his seminal paper on quantum proofs and directly implies that the Group Non-Membership problem is also in the class QCMA, which further proves a conjecture proposed by Aaronson and Kuperberg in 2006. Our techniques also give improved quantum upper bounds on the complexity of many other group-theoretical problems, such as group isomorphism in black-box groups.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-07T22:54:09Z</published>
+    <arxiv:comment>28 pages; v2: minor edits</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>François Le Gall</name>
+    </author>
+    <author>
+      <name>Harumichi Nishimura</name>
+    </author>
+    <author>
+      <name>Dhara Thakkar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.09551v2</id>
+    <title>Separating QMA from QCMA with a classical oracle</title>
+    <updated>2026-01-17T00:14:45Z</updated>
+    <link href="https://arxiv.org/abs/2511.09551v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.09551v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct a classical oracle proving that, in a relativized setting, the set of languages decidable by an efficient quantum verifier with a quantum witness (QMA) is strictly bigger than those decidable with access only to a classical witness (QCMA). The separating classical oracle we construct is for a decision problem we coin spectral Forrelation -- the oracle describes two subsets of the boolean hypercube, and the computational task is to decide if there exists a quantum state whose standard basis measurement distribution is well supported on one subset while its Fourier basis measurement distribution is well supported on the other subset. This is equivalent to estimating the spectral norm of a "Forrelation" matrix between two sets that are accessible through membership queries.
+  Our lower bound derives from a simple observation that a query algorithm with a classical witness can be run multiple times to generate many samples from a distribution, while a quantum witness is a "use once" object. This observation allows us to reduce proving a QCMA lower bound to proving a sampling hardness result which does not simultaneously prove a QMA lower bound. To prove said sampling hardness result for QCMA, we observe that quantum access to the oracle can be compressed by expressing the problem in terms of bosons -- a novel "second quantization" perspective on compressed oracle techniques, which may be of independent interest. Using this compressed perspective on the sampling problem, we prove the sampling hardness result, completing the proof.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-12T18:55:59Z</published>
+    <arxiv:comment>96 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Proceedings of the 58th Annual ACM Symposium on Theory of Computing (2026)</arxiv:journal_ref>
+    <author>
+      <name>John Bostanci</name>
+    </author>
+    <author>
+      <name>Jonas Haferkamp</name>
+    </author>
+    <author>
+      <name>Chinmay Nirkhe</name>
+    </author>
+    <author>
+      <name>Mark Zhandry</name>
+    </author>
+    <arxiv:doi>10.1145/3798129.3800776</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3798129.3800776" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.25838v1</id>
+    <title>Heuristic Quantum Advantage with Peaked Circuits</title>
+    <updated>2025-10-29T18:00:03Z</updated>
+    <link href="https://arxiv.org/abs/2510.25838v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.25838v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We design and demonstrate heuristic quantum advantage with peaked circuits (HQAP circuits) on Quantinuum's System Model H2 quantum processor. Through extensive experimentation with state-of-the-art classical simulation strategies, we identify a clear gap between classical and quantum runtimes. Our largest instance involves all-to-all connectivity with 2000 two-qubit gates, which H2 can produce the target peaked bitstring directly in under 2 hours. Our extrapolations from leading classical simulation techniques such as tensor networks with belief propagation and Pauli path simulators indicate the same instance would take years on exascale systems (Frontier, Summit), suggesting a potentially exponential separation. This work marks an important milestone toward verifiable quantum advantage, as well as providing a useful benchmarking protocol for current utility-scale quantum hardware. We sketch our protocol for designing these circuits and provide extensive numerical results leading to our extrapolation estimates. Separate from our constructed HQAP circuits, we prove hardness on a decision problem involving generic peaked circuits. When both the input and output bitstrings of a peaked circuit are unknown, determining whether the circuit is peaked constitutes a QCMA-complete problem, meaning the problem remains hard even for a quantum polynomial-time machine under commonly accepted complexity assumptions. Inspired by this observation, we propose an application of the peaked circuits as a potentially quantum-safe encryption scheme~\cite{chen2016report,kumar2020post,joseph2022transitioning,dam2023survey}. We make our peaked circuits publicly available and invite the community to try additional methods to solve these circuits to see if this gap persists even with novel classical techniques.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-29T18:00:03Z</published>
+    <arxiv:comment>24 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Hrant Gharibyan</name>
+    </author>
+    <author>
+      <name>Mohammed Zuhair Mullath</name>
+    </author>
+    <author>
+      <name>Nicholas E. Sherman</name>
+    </author>
+    <author>
+      <name>Vincent P. Su</name>
+    </author>
+    <author>
+      <name>Hayk Tepanyan</name>
+    </author>
+    <author>
+      <name>Yuxuan Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.14792v3</id>
+    <title>CountCrypt: Quantum Cryptography between QCMA and PP</title>
+    <updated>2025-10-06T17:54:00Z</updated>
+    <link href="https://arxiv.org/abs/2410.14792v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.14792v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct a unitary oracle relative to which $\mathbf{BQP}=\mathbf{QCMA}$ but quantum-computation-classical-communication (QCCC) commitments and QCCC multiparty non-interactive key exchange exist. We also construct a unitary oracle relative to which $\mathbf{BQP}=\mathbf{QMA}$, but quantum lightning (a stronger variant of quantum money) exists. This extends previous work by Kretschmer [Kretschmer, TQC22], which showed that there is a quantum oracle relative to which $\mathbf{BQP}=\mathbf{QMA}$ but pseudorandm unitaries exist. We also show that (poly-round) QCCC key exchange, QCCC commitments, and two-round quantum key distribution can all be used to build one-way puzzles. One-way puzzles are a version of ``quantum samplable'' one-wayness and are an intermediate primitive between pseudorandom state generators and EFI pairs, the minimal quantum primitive. In particular, one-way puzzles cannot exist if $\mathbf{BQP}=\mathbf{PP}$. Our results together imply that aside from pseudorandom state generators, there is a large class of quantum cryptographic primitives which can exist even if $\mathbf{BQP} = \mathbf{QCMA}$, but are broken if $\mathbf{BQP} = \mathbf{PP}$. Furthermore, one-way puzzles are a minimal primitive for this class. We denote this class ``CountCrypt''.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-18T18:04:27Z</published>
+    <arxiv:comment>58 pages, 1 figure. Major revision: all separations are with respect to a unitary oracle now</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Eli Goldin</name>
+    </author>
+    <author>
+      <name>Tomoyuki Morimae</name>
+    </author>
+    <author>
+      <name>Saachi Mutreja</name>
+    </author>
+    <author>
+      <name>Takashi Yamakawa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.10664v1</id>
+    <title>Deciding Whether a C-Q Channel Preserves a Bit is QCMA-Complete</title>
+    <updated>2025-08-14T14:03:38Z</updated>
+    <link href="https://arxiv.org/abs/2508.10664v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.10664v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove that deciding whether a classical-quantum (C-Q) channel can exactly preserve a single classical bit is QCMA-complete. This "bit-preservation" problem is a special case of orthogonality-constrained optimization tasks over C-Q channels, in which one seeks orthogonal input states whose outputs have small or large Hilbert-Schmidt overlap after passing through the channel. Both problems can be cast as biquadratic optimization with orthogonality constraints. Our main technical contribution uses tools from matrix analysis to give a complete characterization of the optimal witnesses: computational basis states for the minimum, and |+&gt;, |-&gt; over a single basis pair for the maximum. Using this characterization, we give concise proofs of QCMA-completeness for both problems.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-14T14:03:38Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Kiera Hutton</name>
+    </author>
+    <author>
+      <name>Arthur Mehta</name>
+    </author>
+    <author>
+      <name>Andrej Vukovic</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.04841v3</id>
+    <title>Quantum PCPs: on Adaptivity, Multiple Provers and Reductions to Local Hamiltonians</title>
+    <updated>2025-07-08T17:54:28Z</updated>
+    <link href="https://arxiv.org/abs/2403.04841v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.04841v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We define a general formulation of quantum PCPs, which captures adaptivity and multiple unentangled provers, and give a detailed construction of the quantum reduction to a local Hamiltonian with a constant promise gap. The reduction turns out to be a versatile subroutine to prove properties of quantum PCPs, allowing us to show: (i) Non-adaptive quantum PCPs can simulate adaptive quantum PCPs when the number of proof queries is constant. In fact, this can even be shown to hold when the non-adaptive quantum PCP picks the proof indices simply uniformly at random from a subset of all possible index combinations, answering an open question by Aharonov, Arad, Landau and Vazirani (STOC '09). (ii) If the $q$-local Hamiltonian problem with constant promise gap can be solved in $\mathsf{QCMA}$, then $\mathsf{QPCP}[q] \subseteq \mathsf{QCMA}$ for any $q \in O(1)$. (iii) If $\mathsf{QMA}(k)$ has a quantum PCP for any $k \leq \text{poly}(n)$, then $\mathsf{QMA}(2) = \mathsf{QMA}$, connecting two of the longest-standing open problems in quantum complexity theory. Moreover, we also show that there exist (quantum) oracles relative to which certain quantum PCP statements are false. Hence, any attempt to prove the quantum PCP conjecture requires, just as was the case for the classical PCP theorem, (quantumly) non-relativizing techniques.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-07T19:00:06Z</published>
+    <arxiv:comment>Published version. 53 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 9, 1791 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Harry Buhrman</name>
+    </author>
+    <author>
+      <name>Jonas Helsen</name>
+    </author>
+    <author>
+      <name>Jordi Weggemans</name>
+    </author>
+    <arxiv:doi>10.22331/q-2025-07-11-1791</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2025-07-11-1791" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.19792v2</id>
+    <title>Collapses in quantum-classical probabilistically checkable proofs and the quantum polynomial hierarchy</title>
+    <updated>2025-07-06T16:26:26Z</updated>
+    <link href="https://arxiv.org/abs/2506.19792v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.19792v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the structure of quantum proof systems by establishing collapse results that reveal simplifications in their complexity landscape. By extending classical theorems such as the Karp-Lipton theorem to quantum settings and analyzing uniqueness in quantum-classical PCPs, we clarify how various constraints influence computational power.
+  Our main contributions are:
+  (1) We show that restricting quantum-classical PCPs to unique proofs does not reduce their power: $\mathsf{UniqueQCPCP} = \mathsf{QCPCP}$ under $\mathsf{BQ}$-operator and randomized reductions. This parallels the known $\mathsf{UniqueQCMA} = \mathsf{QCMA}$ result, indicating robustness of uniqueness even in quantum PCP-type systems.
+  (2) We prove a non-uniform quantum analogue of the Karp-Lipton theorem: if $\mathsf{QMA} \subseteq \mathsf{BQP}/\mathsf{qpoly}$, then $\mathsf{QPH} \subseteq \mathsf{QΣ}_2/\mathsf{qpoly}$. This conditional collapse suggests limits on quantum advice for $\mathsf{QMA}$-complete problems.
+  (3) We define a bounded-entanglement version of the quantum polynomial hierarchy, $\mathsf{BEQPH}$, and prove that it collapses above the fourth level. We also introduce the separable hierarchy $\mathsf{SepQPH}$ (zero entanglement), for which the same collapse result holds. These collapses stem not from entanglement, as in prior work, but from the convex structure of the protocols, which renders higher levels tractable.
+  Collectively, these results offer new insights into the structure of quantum proof systems and the role of entanglement, uniqueness, and advice in defining their complexity.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-24T16:59:50Z</published>
+    <arxiv:comment>23 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Kartik Anand</name>
+    </author>
+    <author>
+      <name>Kabgyun Jeong</name>
+    </author>
+    <author>
+      <name>Junseo Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.07244v1</id>
+    <title>Quantum SAT Problems with Finite Sets of Projectors are Complete for a Plethora of Classes</title>
+    <updated>2025-06-08T17:59:55Z</updated>
+    <link href="https://arxiv.org/abs/2506.07244v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.07244v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Previously, all known variants of the Quantum Satisfiability (QSAT) problem, i.e. deciding whether a $k$-local ($k$-body) Hamiltonian is frustration-free, could be classified as being either in $\mathsf{P}$; or complete for $\mathsf{NP}$, $\mathsf{MA}$, or $\mathsf{QMA_1}$. Here, we demonstrate new qubit variants of this problem that are complete for $\mathsf{BQP_1}$, $\mathsf{coRP}$, $\mathsf{QCMA}$, $\mathsf{PI(coRP,NP)}$, $\mathsf{PI(BQP_1,NP)}$, $\mathsf{PI(BQP_1,MA)}$, $\mathsf{SoPU(coRP,NP)}$, $\mathsf{SoPU(BQP_1,NP)}$, and $\mathsf{SoPU(BQP_1,MA)}$. Our result implies that a complete classification of quantum constraint satisfaction problems (QCSPs), analogous to Schaefer's dichotomy theorem for classical CSPs, must either include these 13 classes, or otherwise show that some are equal. Additionally, our result showcases two new types of QSAT problems that can be decided efficiently, as well as the first nontrivial $\mathsf{BQP_1}$-complete problem. We first prove there are qudit QSAT problems that are complete for $\mathsf{BQP_1}$, $\mathsf{coRP}$, and $\mathsf{QCMA}$ by re-defining elements of the circuit-to-Hamiltonian transformation. We then show that any QCSP can be reduced to a problem in qubits while maintaining the same complexity - something believed not to be possible classically. The remaining six problems are obtained by considering "sums" and "products" of the first seven QSAT problems. Before this work, the QSAT problems generated in this way resulted in complete problems for $\mathsf{PI}$ and $\mathsf{SoPU}$ classes that were trivially equal to other known classes. We thus commence the study of these new and seemingly nontrivial classes. While [Meiburg, 2021] first sought to prove completeness for the first three classes, we note that his constructions are flawed. Here, we rework them and obtain improvements on the required qudit dimensionality.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-08T17:59:55Z</published>
+    <arxiv:comment>81 pages, 14 figures. To appear in TQC2025 proceedings</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Ricardo Rivera Cardoso</name>
+    </author>
+    <author>
+      <name>Alex Meiburg</name>
+    </author>
+    <author>
+      <name>Daniel Nagaj</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.10155v3</id>
+    <title>Local Hamiltonian Problem with succinct ground state is MA-Complete</title>
+    <updated>2025-05-28T05:09:11Z</updated>
+    <link href="https://arxiv.org/abs/2309.10155v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.10155v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Finding the ground energy of a quantum system is a fundamental problem in condensed matter physics and quantum chemistry. Existing classical algorithms for tackling this problem often assume that the ground state has a succinct classical description, i.e. a poly-size classical circuit for computing the amplitude. Notable examples of succinct states encompass matrix product states, contractible projected entangled pair states, and states that can be represented by classical neural networks.
+  We study the complexity of the local Hamiltonian problem with succinct ground state. We prove this problem is MA-Complete. The Hamiltonian we consider is general and might not be stoquastic. The MA verification protocol is based on the fixed node quantum Monte Carlo method, particularly the variant of the continuous-time Markov chain introduced by Bravyi et.al. [BCGL22].
+  Based on our work, we also introduce a notion of strong guided states, and conjecture that the local Hamiltonian problem with strong guided state is MA-Complete, which will be in contrast with the QCMA-Complete result of the local Hamiltonian problem with standard guided states [WFC23,GLG22].</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-18T21:08:51Z</published>
+    <arxiv:comment>27 pages; correct an error in Sec IV C. Change the proof of Sec IV C (protocol with discrete-time randomness) to a much simpler proof</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Jiaqing Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.03096v2</id>
+    <title>On the Complexity of Pure-State Consistency of Local Density Matrices</title>
+    <updated>2025-04-08T13:06:33Z</updated>
+    <link href="https://arxiv.org/abs/2411.03096v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.03096v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work we investigate the computational complexity of the pure consistency of local density matrices (PureCLDM) and pure N-representability (Pure-N-Representability; analog of PureCLDM for bosonic or fermionic systems) problems. In these problems the input is a set of reduced density matrices and the task is to determine whether there exists a global pure state consistent with these reduced density matrices. While mixed CLDM, i.e. where the global state can be mixed, was proven to be QMA-complete by Broadbent and Grilo [JoC 2022], almost nothing was known about the complexity of the pure version. Before our work the best upper and lower bounds were QMA(2) and QMA. Our contribution to the understanding of these problems is twofold.
+  Firstly, we define a pure state analogue of the complexity class QMA+ of Aharanov and Regev [FOCS 2003], which we call PureSuperQMA. We prove that both pure-N-Representability and PureCLDM are complete for this new class. Along the way we supplement Broadbent and Grilo by proving hardness for 2-qubit reduced density matrices and showing that mixed N-Representability is QMA-complete.
+  Secondly, we improve the upper bound on PureCLDM. Using methods from algebraic geometry, we prove that PureSuperQMA is in PSPACE. Our methods, and the PSPACE upper bound, are also valid for PureCLDM with exponential or even perfect precision, hence precisePureCLDM is not preciseQMA(2)=NEXP-complete, unless PSPACE=NEXP. We view this as evidence for a negative answer to the longstanding open question whether PureCLDM is QMA(2)-complete.
+  The techniques we develop for our PSPACE upper bound are quite general. We are able to use them for various applications: from proving PSPACE upper bounds on other quantum problems to giving an efficient parallel (NC) algorithm for (non-convex) quadratically constrained quadratic programs with few constraints.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-05T13:43:21Z</published>
+    <arxiv:comment>51 pages, 2 figures; fixed proofs, added discussions on NC, BellQMA, optimization variant of GP systems</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Jonas Kamminga</name>
+    </author>
+    <author>
+      <name>Dorian Rudolph</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.03986v2</id>
+    <title>Finding quantum partial assignments by search-to-decision reductions</title>
+    <updated>2025-02-04T14:07:07Z</updated>
+    <link href="https://arxiv.org/abs/2408.03986v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.03986v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In computer science, many search problems are reducible to decision problems, which implies that finding a solution is as hard as deciding whether a solution exists. A quantum analogue of search-to-decision reductions would be to ask whether a quantum algorithm with access to a $\mathsf{QMA}$ oracle can construct $\mathsf{QMA}$ witnesses as quantum states. By a result from Irani, Natarajan, Nirkhe, Rao, and Yuen (CCC '22), it is known that this does not hold relative to a quantum oracle, unlike the cases of $\mathsf{NP}$, $\mathsf{MA}$, and $\mathsf{QCMA}$ where search-to-decision relativizes. We prove that if one is not interested in the quantum witness as a quantum state but only in terms of its partial assignments, i.e. the reduced density matrices, then there exists a classical polynomial-time algorithm with access to a $\mathsf{QMA}$ oracle that outputs approximations of the density matrices of a near-optimal quantum witness, for any desired constant locality and inverse polynomial error. Our construction is based on a circuit-to-Hamiltonian mapping that approximately preserves near-optimal $\mathsf{QMA}$ witnesses and a new $\mathsf{QMA}$-complete problem, Low-energy Density Matrix Verification, which is called by the $\mathsf{QMA}$ oracle to adaptively construct approximately consistent density matrices of a low-energy state.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-07T18:00:00Z</published>
+    <arxiv:comment>24 pages, V2: uses mixed state CLDM and minor changes</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Jordi Weggemans</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.14416v4</id>
+    <title>QMA vs. QCMA and Pseudorandomness</title>
+    <updated>2025-01-07T04:49:41Z</updated>
+    <link href="https://arxiv.org/abs/2411.14416v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.14416v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study a longstanding question of Aaronson and Kuperberg on whether there exists a classical oracle separating $\mathsf{QMA}$ from $\mathsf{QCMA}$. Settling this question in either direction would yield insight into the power of quantum proofs over classical proofs. We show that such an oracle exists if a certain quantum pseudorandomness conjecture holds. Roughly speaking, the conjecture posits that quantum algorithms cannot, by making few queries, distinguish between the uniform distribution over permutations versus permutations drawn from so-called "dense" distributions.
+  Our result can be viewed as establishing a "win-win" scenario: either there is a classical oracle separation of $\mathsf{QMA}$ from $\mathsf{QCMA}$, or there is quantum advantage in distinguishing pseudorandom distributions on permutations.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-21T18:50:12Z</published>
+    <arxiv:comment>Minor revision in discussions on Aaronson-Ambainis conjecture</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Jiahui Liu</name>
+    </author>
+    <author>
+      <name>Saachi Mutreja</name>
+    </author>
+    <author>
+      <name>Henry Yuen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.01718v1</id>
+    <title>Toward Separating QMA from QCMA with a Classical Oracle</title>
+    <updated>2024-11-04T00:18:06Z</updated>
+    <link href="https://arxiv.org/abs/2411.01718v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.01718v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>QMA is the class of languages that can be decided by an efficient quantum verifier given a quantum witness, whereas QCMA is the class of such languages where the efficient quantum verifier only is given a classical witness. A challenging fundamental goal in quantum query complexity is to find a classical oracle separation for these classes. In this work, we offer a new approach towards proving such a separation that is qualitatively different than prior work, and show that our approach is sound assuming a natural statistical conjecture which may have other applications to quantum query complexity lower bounds.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-04T00:18:06Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Mark Zhandry</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.00946v1</id>
+    <title>Classical versus quantum queries in quantum PCPs with classical proofs</title>
+    <updated>2024-11-01T18:00:56Z</updated>
+    <link href="https://arxiv.org/abs/2411.00946v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.00946v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We generalize quantum-classical PCPs, first introduced by Weggemans, Folkertsma and Cade (TQC 2024), to allow for $q$ quantum queries to a polynomially-sized classical proof ($\mathsf{QCPCP}_{Q,c,s}[q]$). Exploiting a connection with the polynomial method, we prove that for any constant $q$, promise gap $c-s = Ω(1/\text{poly}(n))$ and $δ&gt;0$, we have $\mathsf{QCPCP}_{Q,c,s}[q] \subseteq \mathsf{QCPCP}_{1-δ,1/2+δ}[3] \subseteq \mathsf{BQ} \cdot \mathsf{NP}$, where $\mathsf{BQ} \cdot \mathsf{NP}$ is the class of promise problems with quantum reductions to an $\mathsf{NP}$-complete problem. Surprisingly, this shows that we can amplify the promise gap from inverse polynomial to constant for constant query quantum-classical PCPs, and that any quantum-classical PCP making any constant number of quantum queries can be simulated by one that makes only three classical queries. Nevertheless, even though we can achieve promise gap amplification, our result also gives strong evidence that there exists no constant query quantum-classical PCP for $\mathsf{QCMA}$, as it is unlikely that $\mathsf{QCMA} \subseteq \mathsf{BQ} \cdot \mathsf{NP}$, which we support by giving oracular evidence. In the (poly-)logarithmic query regime, we show for any positive integer $c$, there exists an oracle relative to which $\mathsf{QCPCP}[\mathcal{O}(\log^c n)] \subsetneq \mathsf{QCPCP}_Q[\mathcal{O}(\log^c n)]$, contrasting the constant query case where the equivalence of both query models holds relative to any oracle. Finally, we connect our results to more general quantum-classical interactive proof systems.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-01T18:00:56Z</published>
+    <arxiv:comment>31 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Harry Buhrman</name>
+    </author>
+    <author>
+      <name>François Le Gall</name>
+    </author>
+    <author>
+      <name>Jordi Weggemans</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.01858v3</id>
+    <title>A Computational Separation Between Quantum No-cloning and No-telegraphing</title>
+    <updated>2024-10-19T23:13:14Z</updated>
+    <link href="https://arxiv.org/abs/2302.01858v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.01858v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Two of the fundamental no-go theorems of quantum information are the no-cloning theorem (that it is impossible to make copies of general quantum states) and the no-teleportation theorem (the prohibition on telegraphing, or sending quantum states over classical channels without pre-shared entanglement). They are known to be equivalent, in the sense that a collection of quantum states is telegraphable if and only if it is clonable.
+  Our main result suggests that this is not the case when computational efficiency is considered. We give a collection of quantum states and quantum oracles relative to which these states are efficiently clonable but not efficiently telegraphable. Given that the opposite scenario is impossible (states that can be telegraphed can always trivially be cloned), this gives the most complete quantum oracle separation possible between these two important no-go properties.
+  We additionally study the complexity class clonableQMA, a subset of QMA whose witnesses are efficiently clonable. As a consequence of our main result, we give a quantum oracle separation between clonableQMA and the class QCMA, whose witnesses are restricted to classical strings. We also propose a candidate oracle-free promise problem separating these classes. We finally demonstrate an application of clonable-but-not-telegraphable states to cryptography, by showing how such states can be used to protect against key exfiltration.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-03T17:05:38Z</published>
+    <arxiv:comment>43 pages; Changed "No-teleportation" to "No-telegraphing" in the title &amp; abstract, since this terminology is less ambiguous; added applications to complexity theory and cryptography, including the definition of $\mathsf{clonableQMA}$, a quantum oracle separation between $\mathsf{clonableQMA}$ and $\mathsf{QCMA}$, and a definition and construction of parallelizable but non-exfiltratable encryption</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>15th Innovations in Theoretical Computer Science Conference (ITCS 2024), Leibniz International Proceedings in Informatics (LIPIcs), Vol. 287, pp. 82:1-82:23, 2024</arxiv:journal_ref>
+    <author>
+      <name>Barak Nehoran</name>
+    </author>
+    <author>
+      <name>Mark Zhandry</name>
+    </author>
+    <arxiv:doi>10.4230/LIPIcs.ITCS.2024.82</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4230/LIPIcs.ITCS.2024.82" title="doi"/>
+  </entry>
+</feed>

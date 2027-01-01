@@ -1,0 +1,1 @@
+independent upper-bound checks passed on 26 random instances: (178) acceptance, (C) rejection, max calls per sign = ceil((K+1)/2) = ceil(R0/2)

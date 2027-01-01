@@ -1,0 +1,14 @@
+{
+ "note": "Written for this submission; it replaces the run's status file (EDITS.md). The claim, the statements and their scope are those of README.md.",
+ "run_ended": "2027-01-01T04:52:17Z",
+ "claim": "partial result",
+ "headline": "Relative to every Boolean XOR oracle O, PreciseQMA^O = Promise(PSPACE^O) and PreciseQCMA^O = Promise(NP^(PP^O)); a separating O exists iff the S5 word problem has no polylog-time bit reduction to \"some row has a strict majority\", and would separate PSPACE^O from P^(PP^O) and put the S5 word problem outside uniform ACC. Unconditionally: separations against classical-witness verifiers with a fixed polynomial query budget (language depends on the budget), and, for one fixed language, total-query lower bounds n/2 - O(log n) and n - O(log n) at perfect completeness at infinitely many lengths, matched by ceil((n+1)/2) and n+1. Every separating language lies in PreciseQCMA^O.",
+ "open": [
+  "whether some XOR oracle O has PSPACE^O not contained in NP^(PP^O), i.e. the problem itself"
+ ],
+ "not_claimed": [
+  "the per-witness memory-round inequality (173) of solution/query-memory.md beyond its one-round case",
+  "verifiers with bounded retained memory; the run's Theorems 3-6 and exploratory notes (not included)"
+ ],
+ "checked": "Only AI agents have checked these proofs; no human has read them. The run reread its own text (105 same-session rereads, not independent, not included); our deep review (Claude Opus 5.5, fresh context) re-derived the critical path; see README.md."
+}

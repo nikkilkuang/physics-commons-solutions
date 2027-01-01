@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/YygMVSoa1vv3EZPvJl2/WlD7RmM</id>
+  <title>arXiv Query: search_query=(cat:cs.CC OR cat:quant-ph) AND (all:"oracle separation" OR all:"counting hierarchy") AND submittedDate:"202612050000 TO 202612312359"&amp;id_list=&amp;start=0&amp;max_results=100</title>
+  <updated>2026-12-31T05:13:49Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(cat:cs.CC+OR+cat:quant-ph)+AND+((all:%22oracle+separation%22+OR+all:%22counting+hierarchy%22)+AND+submittedDate:%22202612050000+TO+202612312359%22)&amp;start=0&amp;max_results=100&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>100</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.13595v1</id>
+    <title>Experimentally Certifiable Quantum Advantage for Oscillator Model Verification</title>
+    <updated>2026-12-08T17:56:01Z</updated>
+    <link href="https://arxiv.org/abs/2612.13595v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.13595v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a framework using measurements from a physical experiment to certify in advance a quantum runtime upper bound for deciding whether a candidate oscillator model can reproduce the experiment's response within tolerance. We contribute three advances for coupled classical oscillator networks with N spatial degrees of freedom. First, we derive a spectral-projection verification algorithm, Quantum Spectral Verification (QSV), adapting classical variable projection via singular value thresholding. We prove an O(1) versus Ω(\sqrt{N}) quantum oracle separation at constant failure probability between QSV and methods accessing the candidate only through its unnormalized time-evolved state, such as standard L^2 comparisons. Second, we block-encode a candidate model via Hamiltonian simulation, introducing data-based temporal weighting and split spectral amplification to polynomially reduce the encoding normalization. Third, we show how classically processed experimental responses certify the spectral truncation threshold, yielding an a priori quantum runtime upper bound. Combining these, we prove end-to-end QSV costs covering experimental acquisition, classical certification, and quantum verification. We study a two-dimensional benchmark in heterogeneous media, where favorable certified parameters yield a conditional end-to-end classical and quantum cost of O(\sqrt{N}), versus Ω(N^{3/2}) for classical explicit full-field time stepping. Numerical simulations indicate that these parameters can coexist, suggesting super-quadratic speedups for locally coupled dynamics provided classical hardness holds under the same experimental access and constant factors are optimized. We further show BQP-completeness of QSV for succinctly specified oscillator networks, establishing worst-case quantum advantage assuming BPP \ne BQP.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-08T17:56:01Z</published>
+    <arxiv:comment>62 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Malte Schade</name>
+    </author>
+    <author>
+      <name>Rolando D. Somma</name>
+    </author>
+    <author>
+      <name>Guang Hao Low</name>
+    </author>
+    <author>
+      <name>Ryan Babbush</name>
+    </author>
+    <author>
+      <name>Scott Keating</name>
+    </author>
+    <author>
+      <name>Cyrill Bösch</name>
+    </author>
+    <author>
+      <name>Andreas Fichtner</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.12703v1</id>
+    <title>Causal distance: comparing randomized computations that must be matched in time</title>
+    <updated>2026-12-08T08:10:49Z</updated>
+    <link href="https://arxiv.org/abs/2612.12703v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.12703v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Two randomized programs can produce identically distributed outputs while committing to them at different moments: one reads its answer off the first coin, the other off the last. Comparing output distributions cannot see this. Before each fair input bit arrives, let a matching of the two runs choose, from the two pasts only, whether the second tape copies that bit or flips it. The causal distance is the least probability that the outputs then disagree. On $N$ fair bits it is Hamming distance minimized over automorphisms of the complete binary tree, the dyadic case of the adapted (bicausal) Wasserstein distance, and distance zero is isomorphism of labelled trees.
+  We prove that the prediction-process rank hierarchy on $N$ fair bits has exactly $\lfloor N/2\rfloor$ levels, against $N-1$ for general processes, and that at even height $2r$ exactly one pair of orbits agrees through rank $r-1$, at distance $2^{-r}$. We show what the distance measures. The value of an interactive proof is an affine function of the distance between two explicit programs. Deciding whether a coupling computed by small circuits reaches a given disagreement is MA-complete at inverse-polynomial gaps and NP^PP-complete in general. Exact memory after time-respecting recoding is the number of residual types, and a computation far from its complement must reveal its output gradually. We then map the complexity of computing the distance, where reading the random bits out of time order is the main source of hardness: exact polynomial-time algorithms for chronological branching programs, PSPACE-completeness at several gaps, the picture for polynomials of degree two and three over $\mathbb{F}_2$, counting-hierarchy bounds, and an unconditional query lower bound. We close with open problems.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-08T08:10:49Z</published>
+    <arxiv:comment>24 pages. Ancillary files: Python scripts that check the small cases quoted in the paper, with a README</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Sebastian Ben Daniel</name>
+    </author>
+  </entry>
+</feed>

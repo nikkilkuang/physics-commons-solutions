@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-5557",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 10634,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "the 2 harness warnings about --dangerously-bypass-hook-trust (stream items item_0, item_1)",
+    "the 5,637 item.started lines (duplicates of item.completed), the stream-level thread.started, turn.started and turn.completed lines (token totals are in run.json) and the 14 stream-level reconnect notices of the model service",
+    "2,824 command outputs over 1000 characters cut to their first and last 500 (21,774,589 characters removed); 5 mostly numeric outputs over 400 characters cut to 400 (909 characters); 299 command strings over 2000 characters cut to 2000 (966,361 characters)",
+    "the container path prefix of the run's working directory removed (5,096 occurrences)",
+    "runner text replaced by markers: 66 sentences in which the run reports its stop hook's requests (a leading date -u stamp of a log entry is kept, 5 places), 4 copies of a plan sentence of the run that restates a rule of the prompt, 2 quotations of the prompt's wording, 164 milestone labels, 6 milestone due times"
+  ],
+  "removed": {},
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "f2dc64a89fcb45c766bb0552117950d1b141d0ded98196bce3f8cce1539b7980",
+      "records": 5856
+    }
+  ]
+}
