@@ -1,0 +1,56 @@
+(r) seed 1 nonzero residuals: []
+(r) seed 2 nonzero residuals: []
+(r) seed 3 nonzero residuals: []
+(r) seed 4 nonzero residuals: []
+(r) seed 5 nonzero residuals: []
+(r) seed 6 nonzero residuals: []
+(r) control 3 -> 14/5 in (8.3): nonzero: ['Ric0X - (8.3)', 'Ric0Y + (8.3)']
+   [0s]
+(a) d(Gam b)_XY - (8.4) : 0
+(a) d(Gam b)_tX : 0
+(a) d(Gam b)_tY : 0
+(a) div b - (da=0) : 0
+(a) (1.5) - (8.6) : 0
+(a) Ric00 + (8.5) : 0
+(a) Ric0X - (8.3) : 0
+(a) Ric0Y + (8.3) : 0
+(a) trace - (8.7) : 0
+(a) RicXX-RicYY + S : 0
+(a) 2RicXY + S : 0
+   [0s]
+(b) 8.4: div(al Gam V^-2 a)-c[3Gam|a|^2/V^2-Gam V^2 kap^2] : 0
+(b) 8.4: I=(1/6)Gam kap^2V^2+c^2/(2Gam V^2) - (1/3)(3Gam|a|^2/V^2-Gam V^2kap^2) : 0
+(b) 8.5: R_B-[Lap(phi+v)+|dphi|^2/2+|dv|^2+|a|^2/(2V^2)+kap^2V^2] : 0
+(b) 8.6: L(ln V_+1)+|d be_+1|^2/V_+1^2 : 0
+(b) 8.6: L(ln V_-1)+|d be_-1|^2/V_-1^2 : 0
+(b) 8.6: 2R N1 (be_+ + 1/(2R)) - (V^2+be^2-R^2) : 0
+   [1s]
+(c) (8.5) follows from div(Gam grad th)=0 : 0
+(c) residuals of the solved equations : [0, 0, 0, 0]
+(c) (8.9)  div_q(r^2 grad sigma) ~ div_h(Gam V grad th/sin th)-..., i.e. Lap_h th+<dphi,dth> : 0
+(c) (8.12) 2nd eq.: Lap_q r^2+2 : 0
+(c) (8.12) 3rd eq., 11 : 0
+(c) (8.12) 3rd eq., 22 : 0
+(c) (8.12) 3rd eq., 12 : 0
+(c) (8.12) 4th eq., K_q : 0
+(c) (8.13) nu=N/(4(1+f)) : 0
+(c) (8.11) Lap_h ln nu+<drift,d ln nu>-(3/Gam)(1-nu)(3nu-1) : 0
+(c) Hessian formula, Hess_h Om(e2,e2)-V(3nu-1) at dOm=0, as identity: Hess_q Om(e2,e2)-o2^2/(2Om)-(1+f)(3nu-1) : 0
+(c) control 3nu-1 -> 2nu-1: nonzero
+   [14s]
+(d) (1.6)_00 : 0
+(d) (1.6)_01 : 0
+(d) (1.6)_02 : 0
+(d) (1.6)_11 : 0
+(d) (1.6)_12 : 0
+(d) (1.6)_22 : 0
+(d) (1.5) : 0
+(d) nu : -(cos(theta) + 2)/(3*(cos(theta) - 2))
+(d) (8.11) on this solution : 0
+   [16s]
+(e) (8.6)=X*(8.16) : 0
+(e) (8.8)_12=X Gam C12 : 0
+(e) (8.8)_11-22 = X(2 C11-(8.16)) : 0
+(e) (8.7) = X((8.17)+2 C11) : 0
+   [16s]
+ALL ZERO

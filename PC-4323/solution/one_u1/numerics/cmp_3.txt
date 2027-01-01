@@ -1,0 +1,3 @@
+DeTurck      n=3 K=40  |residual| 3.9e-12  Vol/2pi^2 11.0285200789  <Gam> 2.4616181510
+4 functions  n=3 K=100 L2 residual 2.6e-02  Vol/2pi^2 11.0285197957  <Gam> 2.4616178183  max| |K|^2+A(K)^2-4n |/4n = 1.1e-05
+3 functions  n=3 K=130 L2 residual 1.8e-03  Vol/2pi^2 11.0285200301  <Gam> 2.4616181594  max|r| 0.9156

@@ -1,0 +1,20 @@
+19:06:43 gc_conv.py br_sx16.npz m 4.0 4,-0.35/-0.7 20:1100,26:2000,32:3200 a
+group order (mod -1) 60, N=20: scalars 63, tensors 274, unknowns 400, points 1100, basis 2.2 tables 1.1
+N 20 c 4.0 kappa -0.70 it 13 2e-05 |R| 2.783e-02 V 8.0147862 Gam [0.4505,1.2326] ratio 2.736 mean 1.02674 DeT 7e-03 maxres 1.7e-01 rms 2.8e-02 g/4 [0.32,2.16] aniso 2.31 t=33
+     phi 2e-01 9e-02 9e-03 2e-03 5e-04 2e-04 | g 5e+00 1e+00 1e-01 2e-02 2e-03 1e-04
+group order (mod -1) 60, N=26: scalars 125, tensors 575, unknowns 825, points 2000, basis 4.4 tables 4.6
+N 26 c 4.0 kappa -0.70 it 13 1e-06 |R| 1.279e-02 V 7.8240222 Gam [0.4140,1.2410] ratio 2.997 mean 1.03895 DeT 4e-03 maxres 1.4e-01 rms 1.3e-02 g/4 [0.29,2.19] aniso 2.31 t=81
+     phi 2e-01 9e-02 1e-02 3e-03 9e-04 2e-04 1e-04 | g 5e+00 1e+00 1e-01 2e-02 2e-03 2e-04 3e-05
+group order (mod -1) 60, N=32: scalars 220, tensors 1041, unknowns 1481, points 3200, basis 11.5 tables 16.7
+N 32 c 4.0 kappa -0.70 it 13 4e-11 |R| 4.701e-03 V 7.7387314 Gam [0.3961,1.2443] ratio 3.141 mean 1.04399 DeT 7e-04 maxres 9.0e-02 rms 4.7e-03 g/4 [0.27,2.19] aniso 2.31 t=221
+     phi 2e-01 9e-02 1e-02 4e-03 1e-03 4e-04 1e-04 4e-05 1e-05 | g 5e+00 1e+00 1e-01 2e-02 2e-03 2e-04 5e-05 2e-05 6e-06
+19:10:29 gc_conv.py gc_a_N32.npz m 4.0 4,-0.7 40:1900,48:3000,56:4600 b
+group order (mod -1) 60, N=40: scalars 412, tensors 1981, unknowns 2805, points 1900, basis 34.8 tables 32.1
+N 40 c 4.0 kappa -0.70 it 4 8e-12 |R| 6.883e-04 V 7.7110035 Gam [0.3907,1.2452] ratio 3.187 mean 1.04561 DeT 2e-04 maxres 9.3e-03 rms 6.9e-04 g/4 [0.27,2.20] aniso 2.31 t=101
+     phi 2e-01 1e-01 2e-02 4e-03 1e-03 4e-04 1e-04 4e-05 1e-05 4e-06 2e-06 | g 5e+00 1e+00 1e-01 2e-02 2e-03 3e-04 5e-05 2e-05 6e-06 3e-06 7e-07
+group order (mod -1) 60, N=48: scalars 691, tensors 3364, unknowns 4746, points 3000, basis 71.3 tables 91.7
+N 48 c 4.0 kappa -0.70 it 3 1e-12 |R| 9.470e-05 V 7.7057849 Gam [0.3906,1.2453] ratio 3.188 mean 1.04637 DeT 2e-05 maxres 1.4e-03 rms 9.5e-05 g/4 [0.27,2.20] aniso 2.31 t=311
+     phi 2e-01 1e-01 2e-02 4e-03 1e-03 4e-04 1e-04 4e-05 1e-05 4e-06 1e-06 4e-07 2e-07 | g 5e+00 1e+00 1e-01 2e-02 2e-03 3e-04 5e-05 2e-05 6e-06 2e-06 7e-07 3e-07 8e-08
+group order (mod -1) 60, N=56: scalars 1076, tensors 5275, unknowns 7427, points 4600, basis 146.0 tables 185.5
+N 56 c 4.0 kappa -0.70 it 2 8e-14 |R| 1.221e-05 V 7.7104298 Gam [0.3906,1.2455] ratio 3.189 mean 1.04568 DeT 3e-06 maxres 2.6e-04 rms 1.2e-05 g/4 [0.27,2.20] aniso 2.31 t=772
+     phi 2e-01 1e-01 2e-02 4e-03 1e-03 4e-04 1e-04 4e-05 1e-05 4e-06 1e-06 4e-07 1e-07 4e-08 1e-08 | g 5e+00 1e+00 1e-01 2e-02 2e-03 3e-04 5e-05 2e-05 6e-06 2e-06 7e-07 2e-07 7e-08 2e-08 6e-09

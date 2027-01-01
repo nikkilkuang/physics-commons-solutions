@@ -1,0 +1,11 @@
+K = 2 d1 +1 d2, a^2 = 1.20, rho = 1.00: background equations 3e-09; zeros k = 0.50000 0.55377 0.61908 1.00000 1.14863; coordinate zero modes 1/p, 1/q found with the error 3e-09, 2e-09: ok
+K = 2 d1 -1 d2, a^2 = 1.30, rho = 1.20: background equations 6e-09; zeros k = 0.20954 0.50000 0.70305 1.00000; coordinate zero modes 1/p, 1/q found with the error 2e-09, 3e-09: ok
+K = 3 d1 -2 d2, a^2 = 0.70, rho = 1.50: background equations 5e-09; zeros k = 0.12090 0.32382 0.33333 0.50000; coordinate zero modes 1/p, 1/q found with the error 7e-10, 2e-09: ok
+K = 2 d1 + d2, electric: the sign of d det/dk at k = 1 changes between a^2 = 1.35 and 1.39: ok
+   at a = 1.1710; zero_mode of charges (1,-2) according to beltrami_electric.py: 1.1711: ok
+K = 1 d1 - 1 d2, a^2 = 0.779, rho = 1.000: zeros without 1/p, 1/q: 0.91126 0.98973; all with min(kp,kq) < 1: ok
+K = 1 d1 - 1 d2, a^2 = 1.000, rho = 1.050: zeros without 1/p, 1/q: 0.86373 0.98299; all with min(kp,kq) < 1: ok
+K = 1 d1 - 1 d2, a^2 = 1.500, rho = 2.000: zeros without 1/p, 1/q: 0.08374 0.78118; all with min(kp,kq) < 1: ok
+K = 2 d1 - 1 d2, a^2 = 0.908, rho = 1.105: zeros without 1/p, 1/q: 0.43548 0.78443; all with min(kp,kq) < 1: ok
+K = 3 d1 - 2 d2, a^2 = 0.500, rho = 3.000: zeros without 1/p, 1/q: 0.25166; all with min(kp,kq) < 1: ok
+ALL OK

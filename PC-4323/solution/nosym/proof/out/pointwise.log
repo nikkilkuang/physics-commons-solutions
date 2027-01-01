@@ -1,0 +1,11 @@
+[1] coarse grid (240, 120, 480) loss 1.1096 t 4.5000 r 1.1300 mphi 0.6000 lam2 494.00
+[46] x-nodes 138 smallest pivots 1.307e-01 1.690e+00
+[74] upper bound verified: S <= G1 [ 27.6   11.27 977.5  862.5    2.99]
+[77] fine grid (640, 320, 1280) loss 1.01459
+error part [0.02581771 0.00794266 4.54215174 0.79944752 0.01134341] G0 [ 0.22546211  0.08948353 11.58659101  7.03835842  0.03291057]
+[107] x-nodes 19 smallest pivots 4.118e-02 1.000e+300
+[393] x-nodes 209 smallest pivots 4.118e-02 1.000e+300
+[694] x-nodes 399 smallest pivots 3.194e-02 1.000e+300
+[1012] x-nodes 589 smallest pivots 3.194e-02 1.000e+300
+[1105] evaluation error of the fields 1.9e-12 (allowed 1e-10)
+VERIFIED: the inequality holds on S^3 with t=4.5000 r=1.1300 mphi=0.6000 eta=0.02 lam2=494.00

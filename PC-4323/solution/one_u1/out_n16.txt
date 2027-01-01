@@ -1,0 +1,21 @@
+[  0.0s] n=16 K=200 N=90 m=17: grid 1701 x 101; eL<=[8.17e-23 +/- 3.52e-26] eLp<=[1.63e-17 +/- 3.30e-20]
+[  0.7s] centers chosen
+[  2.1s] 40 parts done; radius of D_h s: 3e-37
+[  2.2s] exponents: half widths [0.8963 +/- 2.35e-6], [2.361 +/- 2.26e-4]; polynomial approximation errors <= [8.70e-22 +/- 2.83e-25], [3.72e-14 +/- 3.15e-17]; sup e^{s-t}<=[12.41 +/- 4.01e-3], sup e^{s-2t+-3r}<=[55.54 +/- 8.54e-4]; delta<=[0.00116 +/- 4.11e-6]
+[  2.2s] ||G(Ubar)||_L2 <= [5.7854e-11 +/- 3.61e-16]   (epsG [3.64e-13 +/- 1.76e-16])
+[  2.2s] L2 remainders of EA,EC,ES <= [2.37e-11 +/- 1.45e-14] [9.23e-11 +/- 3.39e-14] [1.43e-11 +/- 4.14e-14]
+[  2.2s] Theta1<=[7.7058 +/- 2.59e-5] Theta0<=[548.44 +/- 2.14e-3]
+[  2.2s] I=[3.14167281257645 +/- 2.81e-15]  J=[0.0207780655503 +/- 2.64e-14]  sup|rbar|>=0.09263203
+[  2.2s] part 1 done
+[  1.1s] n=16 K=200 N=90: grid 146 x 9, nf=234, tables done
+[  1.4s] small matrices on 146 nodes x_i, 9 blocks
+[  3.3s] Gram matrices
+[  3.9s] check: |<e,Le>-<L*e,e>| <= 2.5e-16 (consistency of adjoint, rounding only)
+[  4.0s] approximate inverse
+[  4.4s] ||A_F||<=[115.44 +/- 4.64e-3]
+[  5.2s] ||A_F||<=[115.44 +/- 4.64e-3], mu_min=2508, blocks FF<=[3.08e-13 +/- 2.18e-16] FT<=[0.1197 +/- 4.84e-5] TF<=[0.05815 +/- 4.44e-6]
+[  5.2s] part 2 done
+[  0.1s] n=16 K=200 N=90: ||A||<=[115.44 +/- 4.64e-3]; Z blocks FF [3.1e-13 +/- 2.22e-15] FT [0.120 +/- 2.52e-4] TF [0.0581 +/- 4.56e-5] TT [0.373 +/- 4.56e-4]; Z1<=[0.3952 +/- 2.14e-5]; Y0<=[7.15e-11 +/- 4.88e-14] (finite part [4.2e-11 +/- 9.73e-14]); C1<=[0.2585 +/- 3.80e-5] Cinf<=[0.2660 +/- 1.49e-5] Cg<=[3.502 +/- 3.81e-4]
+[  0.1s] contraction on the ball of radius r=[1.184e-10 +/- 2.40e-14]: True  (Z1+Z2(r)<=[0.39522 +/- 3.32e-6])
+[  0.1s] sup|h_i|<=[3.15e-11 +/- 9.90e-16]; J=[0.02077807 +/- 5.57e-9] -> mu=0: True; P/2pi=[1.0000255154 +/- 3.36e-11], Vol/2pi^2=[8.00040825 +/- 2.08e-9] -> not 8: True; r not 0: True
+RESULT n=16: PROVED

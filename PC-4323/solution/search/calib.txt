@@ -1,0 +1,17 @@
+n=3 NR=10 NK=4 unknowns 181: residual of projection 7.584e+00, after least squares 5.723e-01, vol/16pi^2 0.620671 (exact 1.378542), max alpha/V 0.312
+n=3 NR=16 NK=6 unknowns 393: residual of projection 4.533e+00, after least squares 8.677e-01, vol/16pi^2 0.718751 (exact 1.378564), max alpha/V 0.649
+n=3 NR=24 NK=9 unknowns 821: residual of projection 2.552e+00, after least squares 5.096e-01, vol/16pi^2 0.844985 (exact 1.378565), max alpha/V 0.747
+n=3 NR=34 NK=12 unknowns 1509: residual of projection 8.007e-01, after least squares inf, vol/16pi^2 1.378565 (exact 1.378565), max alpha/V 1.038
+n=5 NR=10 NK=4 unknowns 165: residual of projection 2.291e+00, after least squares 9.350e-02, vol/16pi^2 0.999956 (exact 1.093795), max alpha/V 0.001
+n=5 NR=16 NK=6 unknowns 357: residual of projection 6.101e-01, after least squares 3.063e-01, vol/16pi^2 0.914909 (exact 1.093795), max alpha/V 0.560
+n=5 NR=24 NK=9 unknowns 741: residual of projection 1.450e-01, after least squares 1.290e-01, vol/16pi^2 1.088869 (exact 1.093795), max alpha/V 0.660
+n=5 NR=34 NK=12 unknowns 1365: residual of projection 1.290e-02, after least squares 1.283e-02, vol/16pi^2 1.093732 (exact 1.093795), max alpha/V 0.672
+n=8 NR=10 NK=4 unknowns 141: residual of projection 1.042e+00, after least squares 1.473e-02, vol/16pi^2 0.999973 (exact 1.020201), max alpha/V 0.000
+n=8 NR=16 NK=6 unknowns 297: residual of projection 2.032e-01, after least squares 1.740e-01, vol/16pi^2 1.014972 (exact 1.020201), max alpha/V 0.421
+n=8 NR=24 NK=9 unknowns 609: residual of projection 1.621e-02, after least squares 1.609e-02, vol/16pi^2 1.020161 (exact 1.020201), max alpha/V 0.434
+n=8 NR=34 NK=12 unknowns 1137: residual of projection 5.533e-04, after least squares 5.530e-04, vol/16pi^2 1.020201 (exact 1.020201), max alpha/V 0.434
+n=12 NR=10 NK=4 unknowns 121: residual of projection 1.454e+00, after least squares 6.334e-01, vol/16pi^2 1.002863 (exact 1.002770), max alpha/V 0.136
+n=12 NR=16 NK=6 unknowns 241: residual of projection 2.618e-01, after least squares 2.155e-01, vol/16pi^2 0.997656 (exact 1.002770), max alpha/V 0.241
+n=12 NR=24 NK=9 unknowns 473: residual of projection 1.619e-02, after least squares inf, vol/16pi^2 1.002770 (exact 1.002770), max alpha/V 0.256
+n=12 NR=34 NK=12 unknowns 865: residual of projection 7.557e-04, after least squares 7.543e-04, vol/16pi^2 1.002770 (exact 1.002770), max alpha/V 0.256
+Wed Dec 30 21:34:25 UTC 2026

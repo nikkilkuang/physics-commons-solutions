@@ -1,0 +1,4 @@
+m = 3: maximum of |phi_1| at r = 1.000, angle 1.047 ; (beta-4)/a^2 for a = .02, .03, .04: -14.2950 -14.1892 -14.0447 ; extrapolated to a = 0: -14.381 (28x14 grid), -14.381 (36x18 grid)
+m = 4: maximum of |phi_1| at r = 1.000, angle 0.785 ; (beta-4)/a^2 for a = .02, .03, .04: -7.2281 -7.2055 -7.1742 ; extrapolated to a = 0: -7.246 (28x14 grid), -7.246 (36x18 grid)
+m = 5: maximum of |phi_1| at r = 1.000, angle 0.628 ; (beta-4)/a^2 for a = .02, .03, .04: -5.0180 -5.0079 -4.9939 ; extrapolated to a = 0: -5.026 (28x14 grid), -5.026 (36x18 grid)
+m = 6: maximum of |phi_1| at r = 1.000, angle 0.000 ; (beta-4)/a^2 for a = .02, .03, .04: -3.9528 -3.9469 -3.9386 ; extrapolated to a = 0: -3.958 (28x14 grid), -3.958 (36x18 grid)

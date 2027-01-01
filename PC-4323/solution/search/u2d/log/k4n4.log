@@ -1,0 +1,5 @@
+n=4 k=4: kernel dimension 2, next singular value 1.2e-05
+  beta 11.900 V 7.99999938 Gam [0.99606,1.00199] ratio 1.0059 axis(0,pi/n) 0.9961 0.9961 centre 0.9961 | hol 2e-12 angtail 1e-16 radial
+  beta 11.900 V 7.99999970 Gam [0.99528,1.00184] ratio 1.0066 axis(0,pi/n) 1.0008 0.9953 centre 0.9980 | hol 1e-12 angtail 2e-10 not radial
+  beta 12.100 V 8.00000030 Gam [0.99813,1.00467] ratio 1.0066 axis(0,pi/n) 1.0047 0.9992 centre 1.0019 | hol 1e-12 angtail 2e-10 not radial
+  beta 12.100 V 8.00000059 Gam [0.99810,1.00384] ratio 1.0058 axis(0,pi/n) 1.0038 1.0038 centre 1.0038 | hol 3e-12 angtail 2e-16 radial

@@ -1,0 +1,3 @@
+DeTurck      n=4 K=45  |residual| 6.0e-12  Vol/2pi^2 9.4042365500  <Gam> 1.9235175768
+4 functions  n=4 K=100 L2 residual 4.7e-03  Vol/2pi^2 9.4042365189  <Gam> 1.9235175664  max| |K|^2+A(K)^2-4n |/4n = 2.5e-06
+3 functions  n=4 K=130 L2 residual 1.9e-04  Vol/2pi^2 9.4042365355  <Gam> 1.9235175783  max|r| 0.7452

@@ -1,0 +1,4 @@
+200 points, degree 72: Einstein equation: largest residual 9.3e-09, median 9.9e-11 (largest component of the Ricci tensor 6.86); Maxwell equation: largest residual 1.9e-15
+Gamma at the points: 0.3818 to 1.2419 (first point, near a minimum: 0.3818)
+control, z changed by 1 per cent of cos^2(theta): 9.8e-02
+ALL OK

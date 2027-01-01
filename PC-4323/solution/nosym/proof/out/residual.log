@@ -1,0 +1,16 @@
+[0] min eig sY >= 0.8898 z >= 0.3363
+[18]   projection M (71, 36, 212)
+[30]   projection phi_i (71, 36, 212)
+[44]   projection z A_i (71, 36, 212)
+[57]   projection z^2 (71, 36, 212)
+[1696]   defects M~Y-C, derivative degree 212 grid (265, 133, 530) sup on grid ['1.51e-15', '1.14e-13'] evaluation ['5.3e-13', '8.0e-12'] loss 1.89 -> ['9.99e-13', '1.53e-11']
+[1902]   defects z p+Y Ez, derivative degree 212 grid (265, 133, 530) sup on grid ['1.25e-15', '1.62e-13'] evaluation ['1.0e-13', '1.3e-12'] loss 1.89 -> ['2.00e-13', '2.69e-12']
+[1968]   defects z A_i-b degree 264 grid (264, 132, 528) sup on grid ['1.34e-15'] evaluation ['3.6e-13'] loss 2.83 -> ['1.01e-12']
+[2009]   defects z^2-z2 degree 176 grid (220, 110, 440) sup on grid ['2.55e-15'] evaluation ['1.0e-13'] loss 1.89 -> ['2.02e-13']
+[2012] sup norms {'Y': 0.9148800425520436, 'dY': 3.768450102006885, 'dz': 1.0632070224646997, 'p': 0.41648803469274975, 'b': 0.928788011672066, 'A': 5.19744608162411}
+[2043] quadrature degree 664 (168, 84, 502)
+[2267] done
+|s^2 E|_L2 (Ric, 1/2 Lap, curl, div): ['1.927e-08', '2.852e-09', '5.445e-10', '7.283e-10'] rounding ['3.9e-10', '1.5e-11', '7.4e-11', '1.2e-10'] sup ['1.1e-08', '2.8e-09', '1.0e-10', '2.7e-10']
+moments <s^2k>: [1.00000000e+00 4.11564746e+01 2.14839285e+03 1.41276109e+05
+ 1.13795074e+07 1.07437249e+09 1.13654465e+11 1.30010396e+13
+ 1.56952625e+15]

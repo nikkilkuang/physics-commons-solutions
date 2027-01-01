@@ -1,0 +1,10 @@
+crossings (K=32) j=4 between [(np.float64(0.9634), np.float64(0.9748)), (np.float64(0.9864), np.float64(0.9982))]
+K=40 residual 7.9e-14 2.9e-13 signs at the ends +1 -1  t=14
+  j=4 xi*=0.973804  smallest sv [7.647675e-03 7.785285e-04 1.112009e-06]  |DeTurck vector of the null vector|/|v| = 5.33e-04  fraction not pure gauge 0.5433  |dGam|/|v| 0.027  t=64
+K=40 residual 9.0e-13 2.5e-12 signs at the ends -1 +1  t=75
+  j=4 xi*=0.988709  smallest sv [7.054602e-03 1.147220e-03 3.561828e-07]  |DeTurck vector of the null vector|/|v| = 6.91e-05  fraction not pure gauge 0.5848  |dGam|/|v| 0.017  t=120
+crossings (K=32) j=4 between [(np.float64(0.9634), np.float64(0.9748)), (np.float64(0.9864), np.float64(0.9982))]
+K=48 residual 1.1e-12 3.1e-12 signs at the ends +1 -1  t=19
+  j=4 xi*=0.973759  smallest sv [7.650156e-03 7.803405e-04 1.687423e-06]  |DeTurck vector of the null vector|/|v| = 2.75e-05  fraction not pure gauge 0.5348  |dGam|/|v| 0.027  t=111
+K=48 residual 8.2e-12 2.0e-11 signs at the ends -1 +1  t=127
+  j=4 xi*=0.988709  smallest sv [7.055400e-03 1.153695e-03 1.058502e-06]  |DeTurck vector of the null vector|/|v| = 1.94e-05  fraction not pure gauge 0.5780  |dGam|/|v| 0.017  t=211

@@ -1,0 +1,230 @@
+n=2  K=520 N=150  grid 336 x 449, 2952 finite modes, 53776 modes in the tail up to level N+K
+   |G(0)|     own 2.3843711e-08   bound of the program 2.3843977e-08   ok
+   Theta_1    own 20.885179   bound of the program 21.59523   ok
+   Theta_0    own 4205.0748   bound of the program 4359.2471   ok
+   |K A_F|    own 1560.623   bound of the program 1560.623   ok
+   z_FT       own 0.30212392   bound of the program 0.30212392   ok
+   z_TF       own 0.17333973   bound of the program 0.17333973   ok
+   z_FF       1.38e-10 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 2.59e-13 < 2e-10   ok
+   I          3.55e-15 < 1e-09   ok
+   J          3.89e-16 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    1.94e-16 < 1e-09   ok
+   [159s]
+n=3  K=240 N=80  grid 161 x 163, 672 finite modes, 9210 modes in the tail up to level N+K
+   |G(0)|     own 1.7679433e-07   bound of the program 1.767978e-07   ok
+   Theta_1    own 10.641958   bound of the program 11.193849   ok
+   Theta_0    own 1042.2501   bound of the program 1096.1155   ok
+   |K A_F|    own 227.35745   bound of the program 227.35745   ok
+   z_FT       own 0.12647084   bound of the program 0.12647084   ok
+   z_TF       own 0.093155744   bound of the program 0.093155744   ok
+   z_FF       2.62e-12 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 4.37e-14 < 2e-09   ok
+   I          8.88e-15 < 1e-09   ok
+   J          2.76e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    1.74e-16 < 1e-09   ok
+   [6s]
+n=4  K=200 N=70  grid 136 x 111, 422 finite modes, 5250 modes in the tail up to level N+K
+   |G(0)|     own 1.7036005e-07   bound of the program 1.7036267e-07   ok
+   Theta_1    own 8.7112193   bound of the program 9.2188192   ok
+   Theta_0    own 661.03929   bound of the program 699.58128   ok
+   |K A_F|    own 121.28124   bound of the program 121.28124   ok
+   z_FT       own 0.13061735   bound of the program 0.13061735   ok
+   z_TF       own 0.074571592   bound of the program 0.074571592   ok
+   z_FF       3.64e-12 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 2.77e-14 < 2e-09   ok
+   I          6.22e-15 < 1e-09   ok
+   J          2.66e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    8.70e-16 < 1e-09   ok
+   [2s]
+n=5  K=200 N=60  grid 131 x 89, 272 finite modes, 4150 modes in the tail up to level N+K
+   |G(0)|     own 3.660088e-08   bound of the program 3.6601367e-08   ok
+   Theta_1    own 8.0836188   bound of the program 8.5547175   ok
+   Theta_0    own 531.94414   bound of the program 563.77263   ok
+   |K A_F|    own 90.186583   bound of the program 90.186583   ok
+   z_FT       own 0.15346416   bound of the program 0.15346416   ok
+   z_TF       own 0.092383476   bound of the program 0.092383476   ok
+   z_FF       9.91e-12 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 1.36e-14 < 4e-10   ok
+   I          5.33e-15 < 1e-09   ok
+   J          4.50e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    1.21e-15 < 1e-09   ok
+   [2s]
+n=6  K=200 N=60  grid 131 x 77, 236 finite modes, 3564 modes in the tail up to level N+K
+   |G(0)|     own 2.9358069e-08   bound of the program 2.935836e-08   ok
+   Theta_1    own 8.2739103   bound of the program 8.756786   ok
+   Theta_0    own 493.82573   bound of the program 522.71857   ok
+   |K A_F|    own 79.272837   bound of the program 79.272837   ok
+   z_FT       own 0.18040281   bound of the program 0.18040282   ok
+   z_TF       own 0.087948095   bound of the program 0.087948095   ok
+   z_FF       2.64e-11 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 1.98e-14 < 3e-10   ok
+   I          6.22e-15 < 1e-09   ok
+   J          3.67e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    3.38e-16 < 1e-09   ok
+   [1s]
+n=7  K=200 N=60  grid 131 x 67, 212 finite modes, 3138 modes in the tail up to level N+K
+   |G(0)|     own 3.7157272e-08   bound of the program 3.7157565e-08   ok
+   Theta_1    own 9.4032088   bound of the program 9.9533692   ok
+   Theta_0    own 506.72879   bound of the program 536.56964   ok
+   |K A_F|    own 78.936598   bound of the program 78.936598   ok
+   z_FT       own 0.20130056   bound of the program 0.20130057   ok
+   z_TF       own 0.086354935   bound of the program 0.086354935   ok
+   z_FF       6.37e-11 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 1.63e-14 < 4e-10   ok
+   I          2.13e-14 < 1e-09   ok
+   J          3.12e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    6.98e-18 < 1e-09   ok
+   [1s]
+n=8  K=200 N=60  grid 131 x 59, 191 finite modes, 2794 modes in the tail up to level N+K
+   |G(0)|     own 1.9100125e-08   bound of the program 1.9100245e-08   ok
+   Theta_1    own 8.2427088   bound of the program 8.7241866   ok
+   Theta_0    own 432.76925   bound of the program 458.19633   ok
+   |K A_F|    own 67.215163   bound of the program 67.215163   ok
+   z_FT       own 0.20095447   bound of the program 0.20095448   ok
+   z_TF       own 0.081842161   bound of the program 0.081842161   ok
+   z_FF       5.86e-11 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 1.66e-14 < 2e-10   ok
+   I          9.77e-15 < 1e-09   ok
+   J          2.70e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    2.83e-16 < 1e-09   ok
+   [1s]
+n=9  K=200 N=90  grid 146 x 61, 365 finite modes, 2980 modes in the tail up to level N+K
+   |G(0)|     own 3.2675707e-08   bound of the program 3.2675939e-08   ok
+   Theta_1    own 9.4192763   bound of the program 9.9685686   ok
+   Theta_0    own 478.88572   bound of the program 506.80132   ok
+   |K A_F|    own 74.159125   bound of the program 74.159125   ok
+   z_FT       own 0.13488422   bound of the program 0.13488422   ok
+   z_TF       own 0.043849619   bound of the program 0.043849619   ok
+   z_FF       1.29e-10 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 1.32e-14 < 3e-10   ok
+   I          3.11e-14 < 1e-09   ok
+   J          2.94e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    5.04e-17 < 1e-09   ok
+   [1s]
+n=10  K=200 N=90  grid 146 x 55, 334 finite modes, 2714 modes in the tail up to level N+K
+   |G(0)|     own 3.4720374e-08   bound of the program 3.4720647e-08   ok
+   Theta_1    own 9.3761075   bound of the program 9.924262   ok
+   Theta_0    own 484.58303   bound of the program 512.92706   ok
+   |K A_F|    own 76.200912   bound of the program 76.200912   ok
+   z_FT       own 0.13813309   bound of the program 0.13813309   ok
+   z_TF       own 0.040828959   bound of the program 0.040847588   ok
+   z_FF       1.77e-10 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 1.40e-14 < 3e-10   ok
+   I          3.60e-14 < 1e-09   ok
+   J          2.66e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    1.80e-16 < 1e-09   ok
+   [1s]
+n=11  K=200 N=90  grid 146 x 51, 312 finite modes, 2500 modes in the tail up to level N+K
+   |G(0)|     own 3.0325849e-08   bound of the program 3.0326164e-08   ok
+   Theta_1    own 9.0397325   bound of the program 9.5675531   ok
+   Theta_0    own 486.08056   bound of the program 515.0016   ok
+   |K A_F|    own 78.546855   bound of the program 78.546855   ok
+   z_FT       own 0.14846967   bound of the program 0.14846967   ok
+   z_TF       own 0.045836552   bound of the program 0.045836552   ok
+   z_FF       2.27e-10 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 1.18e-14 < 3e-10   ok
+   I          3.73e-14 < 1e-09   ok
+   J          2.42e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    2.03e-15 < 1e-09   ok
+   [1s]
+n=12  K=200 N=90  grid 146 x 47, 290 finite modes, 2312 modes in the tail up to level N+K
+   |G(0)|     own 2.5020043e-08   bound of the program 2.5020405e-08   ok
+   Theta_1    own 8.5084395   bound of the program 9.0058744   ok
+   Theta_0    own 486.99599   bound of the program 515.51513   ok
+   |K A_F|    own 81.44755   bound of the program 81.44755   ok
+   z_FT       own 0.17196765   bound of the program 0.17196765   ok
+   z_TF       own 0.050520898   bound of the program 0.050520898   ok
+   z_FF       2.81e-10 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 1.44e-14 < 3e-10   ok
+   I          3.82e-14 < 1e-09   ok
+   J          2.23e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    2.02e-17 < 1e-09   ok
+   [1s]
+n=13  K=200 N=90  grid 146 x 43, 275 finite modes, 2157 modes in the tail up to level N+K
+   |G(0)|     own 1.3335761e-08   bound of the program 1.3336141e-08   ok
+   Theta_1    own 8.0100491   bound of the program 8.4800298   ok
+   Theta_0    own 486.25916   bound of the program 514.64003   ok
+   |K A_F|    own 84.818579   bound of the program 84.818579   ok
+   z_FT       own 0.14549758   bound of the program 0.14549758   ok
+   z_TF       own 0.052894835   bound of the program 0.052894835   ok
+   z_FF       3.37e-10 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 1.62e-14 < 1e-10   ok
+   I          3.73e-14 < 1e-09   ok
+   J          2.07e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    1.16e-15 < 1e-09   ok
+   [1s]
+n=14  K=200 N=90  grid 146 x 41, 257 finite modes, 2018 modes in the tail up to level N+K
+   |G(0)|     own 6.2683903e-09   bound of the program 6.2687986e-09   ok
+   Theta_1    own 7.6368792   bound of the program 8.0826824   ok
+   Theta_0    own 485.97615   bound of the program 514.31009   ok
+   |K A_F|    own 88.807158   bound of the program 88.807158   ok
+   z_FT       own 0.14550883   bound of the program 0.14550883   ok
+   z_TF       own 0.05009562   bound of the program 0.05009562   ok
+   z_FF       3.92e-10 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 1.49e-14 < 6e-11   ok
+   I          3.60e-14 < 1e-09   ok
+   J          1.94e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    1.05e-15 < 1e-09   ok
+   [1s]
+n=15  K=200 N=90  grid 146 x 39, 246 finite modes, 1900 modes in the tail up to level N+K
+   |G(0)|     own 1.291656e-09   bound of the program 1.2920571e-09   ok
+   Theta_1    own 7.3967884   bound of the program 7.8288115   ok
+   Theta_0    own 491.92211   bound of the program 520.6912   ok
+   |K A_F|    own 94.57797   bound of the program 94.57797   ok
+   z_FT       own 0.14149453   bound of the program 0.14149453   ok
+   z_TF       own 0.054045596   bound of the program 0.054045596   ok
+   z_FF       4.48e-10 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 9.17e-15 < 1e-11   ok
+   I          3.42e-14 < 1e-09   ok
+   J          1.82e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    6.14e-16 < 1e-09   ok
+   [1s]
+n=16  K=200 N=90  grid 146 x 37, 234 finite modes, 1791 modes in the tail up to level N+K
+   |G(0)|     own 5.7488689e-11   bound of the program 5.785364e-11   ok
+   Theta_1    own 7.2836495   bound of the program 7.7057741   ok
+   Theta_0    own 517.9684   bound of the program 548.43786   ok
+   |K A_F|    own 115.44463   bound of the program 115.44463   ok
+   z_FT       own 0.11974833   bound of the program 0.11974834   ok
+   z_TF       own 0.058145569   bound of the program 0.058145569   ok
+   z_FF       5.14e-10 < 1e-04   ok
+   mu_min     0.00e+00 < 5e-01   ok
+   <e_a,G(0)> 1.12e-14 < 6e-13   ok
+   I          3.20e-14 < 1e-09   ok
+   J          1.70e-15 < 1e-09   ok
+   D_h part   0.00e+00 < 1e-14   ok
+   adjoint    1.48e-16 < 1e-09   ok
+   [1s]
+ALL OK
+
+real	2m58.486s
+user	7m49.949s
+sys	0m10.783s

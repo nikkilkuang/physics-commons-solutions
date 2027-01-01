@@ -1,0 +1,51 @@
+== bad1_4.02_41_001
+start 14x22 lam 1.00: it 0 |d| 2e-13 V 7.04265135 Gam [0.12636,2.05006] ratio 16.2235 axis(0,pi/n) 1.8619 2.0501 centre 0.5748 | hol 8e+00 angtail 1e-01 tails 3e-02 4e-02
+18x16 lam 0.12 kap -0.15: it 21 |d| 2e-12 V 7.99287934 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 2e-05 angtail 5e-04 tails 2e-06 5e-15
+20x18 lam 1.00 kap -0.6: it 24 |d| 1e-01 V 8.07536850 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 6e-03 angtail 4e-04 tails 6e-11 9e-17
+lost
+== bad1_4.02_41_002
+start 20x34 lam 1.00: it 0 |d| 9e-12 V 7.52511743 Gam [0.07191,2.23121] ratio 31.0294 axis(0,pi/n) 2.2312 1.8356 centre 0.7403 | hol 3e+01 angtail 2e-01 tails 1e-02 6e-02
+18x16 lam 1.00 kap -0.6: it 6 |d| 5e-13 V 8.02048121 Gam [0.49142,2.08266] ratio 4.2380 axis(0,pi/n) 2.0826 2.0827 centre 0.7159 | hol 3e-02 angtail 7e-06 tails 5e-04 1e-06
+20x18 lam 1.00 kap -0.3: it 24 |d| 5e-03 V 8.00010644 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 1e-05 angtail 8e-06 tails 5e-09 7e-17
+lost
+== bad1_4.02_41_003
+start 20x34 lam 1.00: it 0 |d| 7e-12 V 7.52511743 Gam [0.07191,2.23121] ratio 31.0294 axis(0,pi/n) 2.2312 1.8356 centre 0.7403 | hol 3e+01 angtail 2e-01 tails 1e-02 6e-02
+18x16 lam 1.00 kap -0.6: it 6 |d| 6e-13 V 8.02048121 Gam [0.49142,2.08266] ratio 4.2380 axis(0,pi/n) 2.0826 2.0827 centre 0.7159 | hol 3e-02 angtail 7e-06 tails 5e-04 1e-06
+20x18 lam 1.00 kap -0.3: it 24 |d| 5e-03 V 8.00010638 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 1e-05 angtail 4e-06 tails 5e-09 9e-17
+lost
+== bad2_4.02_42_001
+start 16x14 lam 0.60: it 0 |d| 8e-13 V 5.54764680 Gam [0.09211,2.24435] ratio 24.3658 axis(0,pi/n) 2.0645 2.1976 centre 0.3484 | hol 1e+01 angtail 2e-01 tails 4e-02 9e-02
+18x16 lam 0.12 kap -0.15: it 24 |d| 2e-05 V 7.99287935 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 2e-05 angtail 4e-10 tails 2e-06 2e-16
+lost
+== bad3_4.02_53_001
+start 16x14 lam 0.60: it 0 |d| 2e-12 V 5.63033681 Gam [0.07943,2.24779] ratio 28.2988 axis(0,pi/n) 2.2186 0.1367 centre 0.3486 | hol 2e+01 angtail 1e-01 tails 4e-02 5e-02
+18x16 lam 0.07 kap 0.08: it 16 |d| 2e-11 V 8.55588437 Gam [0.04348,2.32976] ratio 53.5868 axis(0,pi/n) 2.3298 0.1335 centre 0.6835 | hol 3e+01 angtail 1e-01 tails 1e-02 7e-02
+20x18 lam 0.12 kap 0.6: it 24 |d| 7e+00 V 7.25175949 Gam [0.04613,1.85251] ratio 40.1544 axis(0,pi/n) 1.8525 0.1844 centre 0.5009 | hol 4e+01 angtail 1e-01 tails 1e-02 5e-02
+lost
+== rad3_4.02_53_001
+start 16x14 lam 0.60: it 0 |d| 1e-12 V 8.04290103 Gam [0.47944,2.18550] ratio 4.5584 axis(0,pi/n) 2.1855 2.1855 centre 0.4794 | hol 3e-02 angtail 3e-16 tails 1e-02 1e-16
+18x16 lam 1.00 kap -0.15: it 21 |d| 7e-13 V 7.99999795 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 2e-05 angtail 5e-05 tails 2e-06 7e-17
+20x18 lam 0.45 kap -0.6: it 1 |d| 9e-13 V 8.00000000 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 9e-11 angtail 4e-05 tails 1e-10 7e-17
+resolved
+== bad4_4.02_54_001
+start 16x14 lam 0.60: it 0 |d| 1e-11 V 5.49579551 Gam [0.22221,2.32020] ratio 10.4414 axis(0,pi/n) 2.1619 0.3011 centre 0.3636 | hol 1e+01 angtail 2e-02 tails 3e-02 5e-03
+18x16 lam 0.80 kap -0.3: it 24 |d| 6e-01 V 6.07554336 Gam [0.05459,2.33877] ratio 42.8393 axis(0,pi/n) 2.2832 0.0546 centre 0.3448 | hol 1e+01 angtail 2e-02 tails 2e-02 6e-03
+lost
+== bad4_4.02_54_002
+start 16x14 lam 0.60: it 0 |d| 1e-11 V 5.53329827 Gam [0.22333,2.33954] ratio 10.4757 axis(0,pi/n) 2.1767 0.2741 centre 0.3661 | hol 1e+01 angtail 1e-02 tails 3e-02 6e-03
+18x16 lam 0.60 kap -0.3: it 24 |d| 2e+00 V 6.16553692 Gam [0.05680,2.60855] ratio 45.9214 axis(0,pi/n) 2.5333 0.0568 centre 0.3462 | hol 1e+01 angtail 2e-02 tails 3e-02 6e-03
+lost
+== bad4_4.02_54_003
+start 16x14 lam 0.60: it 0 |d| 1e-11 V 5.53329827 Gam [0.22333,2.33954] ratio 10.4757 axis(0,pi/n) 2.1767 0.2741 centre 0.3661 | hol 1e+01 angtail 1e-02 tails 3e-02 6e-03
+18x16 lam 0.60 kap -0.3: it 24 |d| 2e+00 V 6.16553692 Gam [0.05680,2.60855] ratio 45.9214 axis(0,pi/n) 2.5333 0.0568 centre 0.3462 | hol 1e+01 angtail 2e-02 tails 3e-02 6e-03
+lost
+== rad4_4.02_54_001
+start 16x14 lam 0.60: it 0 |d| 3e-12 V 8.06554027 Gam [0.26486,3.85011] ratio 14.5364 axis(0,pi/n) 0.2649 0.2649 centre 3.8501 | hol 4e-01 angtail 2e-15 tails 2e-03 6e-16
+18x16 lam 0.20 kap 0.15: it 23 |d| 8e-12 V 7.99971046 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 1e-03 angtail 9e-05 tails 9e-05 1e-16
+20x18 lam 1.00 kap -0.3: it 1 |d| 9e-10 V 8.00000000 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 4e-08 angtail 1e-06 tails 5e-09 6e-17
+resolved
+== rad4_4.02_54_002
+start 16x14 lam 0.60: it 0 |d| 2e-12 V 8.04290103 Gam [0.47944,2.18550] ratio 4.5584 axis(0,pi/n) 2.1855 2.1855 centre 0.4794 | hol 3e-02 angtail 2e-16 tails 1e-02 9e-17
+18x16 lam 1.00 kap -0.15: it 21 |d| 5e-12 V 7.99999795 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 2e-05 angtail 4e-05 tails 2e-06 8e-17
+20x18 lam 0.07 kap -0.6: it 1 |d| 2e-11 V 7.89792705 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 1e-10 angtail 9e-05 tails 1e-10 7e-16
+resolved

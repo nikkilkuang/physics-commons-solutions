@@ -1,0 +1,17 @@
+How the approximate solutions ../data/ubar_n<n>.json were computed.  [N], not part of the proof: the proof takes the files as given.
+Run in this directory. The intermediate files bar_*.npz and capt_N9..N16_K100.npz are not stored.  Each command prints the residual and the invariants.
+
+n = 2        python3 mkbar.py capt_n2_K130.npz 160 200 240 n2
+             python3 mk2.py bar_n2_K240.npz 200 320 400 480 n2
+             python3 mk2.py bar_n2_K480.npz 200 520 n2
+             python3 export_bar.py bar_n2_K520.npz 520 ubar_n2.json
+n = 3        python3 mkbar.py capt_n3_K130.npz 160 200 240 n3
+             python3 export_bar.py bar_n3_K240.npz 240 ubar_n3.json
+n = 4, 5     python3 mkbar.py capt_n4_K130.npz 160 180 200 n4
+             python3 export_bar.py bar_n4_K200.npz 200 ubar_n4.json              (the same with 5)
+n = 6, 7, 8  python3 mkbar.py capt_N6_K100.npz 130 160 n6
+             python3 mkbar.py bar_n6_K160.npz 200 n6
+             python3 export_bar.py bar_n6_K200.npz 200 ubar_n6.json              (the same with 7, 8)
+n = 9..16    python3 contn.py capt_N8_K100.npz 16 .25 100 N                       (continuation in the real parameter n; writes capt_N<n>_K100.npz)
+             python3 mkbar.py capt_N9_K100.npz 150 200 n9
+             python3 export_bar.py bar_n9_K200.npz 200 ubar_n9.json              (the same with 10..16)

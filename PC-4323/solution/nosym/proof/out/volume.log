@@ -1,0 +1,2 @@
+  1/det Y (relative) degree 40 of 304: sup on grid 2.2e-04, evaluation 2.4e-11, loss 5.77, inputs 3.2e-12 -> error 1.24e-03 ; sup norm <= 559 [38 s]
+int z^3/det Y in [9.90188894, 9.92650237] (relative defect 1.2e-03, evaluation 1.3e-11)

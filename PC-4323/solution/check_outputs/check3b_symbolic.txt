@@ -1,0 +1,14 @@
+R^i_j = -(1/2) d/dsigma( tau lam^-1 lam_sigma )^i_j                                    True
+(3.0): Q_ss + 2 + 3 Gam b_n^2 = (1.5) - 2 Gam tr_T(1.6)                                True
+(1.7) <=> (3.2):  Q (2e/Gam)(*A)_{s i} = 2e lam eps psi                                True
+(3.3) residual = -2 Q Gam * torus part of (1.9)                                        True
+(3.4) residual = Q * (1.8)                                                             True
+psi'^T lam^-1 psi' = 4 e^2 tau u                                                       True
+Q_ss=-2:  Q(Q_ss+2) = tr(3.3)+(3.4)                                                    True
+(3.6): K' = (3.3) - (1/2) tr (3.3), tr K = 0                                           True
+(3.7): lam K - K^T lam = 3 e tau u eps                                                 True
+(3.7): p' + 2e^2 tau(1+2u) = tr(3.3)                                                   True
+(3.8) = -4Q^2 (1.9)_ss + (-2)*(3.4) + (-2)*Q(Q_ss+2)                                   True
+2e^2 tau(3+4u) psi = [p psi - 2psi' + 2K^T psi]'                                       True
+Sect. 6: (lam^-1 lam')' = 3 tau lam^-1 zeta zeta^T - 2 tau (zeta^T lam^-1 zeta) 1      True
+ALL OK 13 of 13  time 2.0s

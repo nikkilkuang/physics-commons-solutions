@@ -1,0 +1,14 @@
+j 1 k 0 eigenvalue at n=1: 2.0000000000 roots n_c: ['16.86468595']
+j 1 k 1 eigenvalue at n=1: 6.0000000000 roots n_c: []
+j 1 k 2 eigenvalue at n=1: 12.0000000000 roots n_c: []
+j 2 k 0 eigenvalue at n=1: 6.0000000000 roots n_c: []
+j 2 k 1 eigenvalue at n=1: 12.0000000000 roots n_c: []
+j 2 k 2 eigenvalue at n=1: 20.0000000000 roots n_c: []
+j 3 k 0 eigenvalue at n=1: 12.0000000000 roots n_c: []
+j 3 k 1 eigenvalue at n=1: 20.0000000000 roots n_c: []
+j 3 k 2 eigenvalue at n=1: 30.0000000000 roots n_c: []
+convergence: M=20 Q=80  n_c = 16.8646856032
+convergence: M=30 Q=120  n_c = 16.8646859500
+convergence: M=40 Q=160  n_c = 16.8646859500
+convergence: M=60 Q=240  n_c = 16.8646859500
+second method: n_c = 16.864685950016

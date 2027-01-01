@@ -1,0 +1,12 @@
+# Versions used by the run (Python 3.12). Newer numba/numpy also work. On other processors or with other versions
+# run_short_checks.sh may end with "ALL VERDICTS AS RECORDED, some digits differ" (digits of printed numbers in
+# check10 and check15).
+numpy==2.2.6
+scipy==1.15.3
+sympy==1.14.0
+mpmath==1.3.0
+python-flint==0.9.0
+numba==0.61.2
+llvmlite==0.44.0
+# only for the numerical [N] programs (random-start searches in search/, nosym/data_generation/, electric/, search/u2d/check_u2d.py):
+# jax==0.12.2

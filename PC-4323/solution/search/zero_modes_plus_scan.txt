@@ -1,0 +1,32 @@
+# python3 zero_modes_plus.py scan 15
+k0 > 0: members 3575, residual of the background equations at most 8e-07
+p/q =  1.00: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.9918 at a^2 = 0.779, rho = 1.000
+p/q =  1.10: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.9512 at a^2 = 0.743, rho = 1.000
+p/q =  1.25: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.9048 at a^2 = 0.697, rho = 1.000
+p/q =  1.50: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.8464 at a^2 = 0.636, rho = 1.000
+p/q =  1.75: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.8112 at a^2 = 0.458, rho = 1.000
+p/q =  2.00: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.7844 at a^2 = 0.908, rho = 1.105
+p/q =  2.50: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.7492 at a^2 = 0.299, rho = 1.000
+p/q =  3.00: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.7270 at a^2 = 0.273, rho = 1.000
+p/q =  4.00: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.7007 at a^2 = 0.184, rho = 1.000
+p/q =  5.00: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.6831 at a^2 = 0.165, rho = 1.000
+p/q =  6.00: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.6779 at a^2 = 0.150, rho = 1.000
+p/q =  8.00: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.6575 at a^2 = 0.130, rho = 1.000
+p/q = 10.00: 275 members, 0 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 0.6574 at a^2 = 0.116, rho = 1.000
+members with a zero mode at 1 < k < 4.13: 0  [83 s]
+# python3 zero_modes_plus.py scan 15 1
+k0 < 0: members 3575, residual of the background equations at most 8e-07
+p/q =  1.00: 275 members, 37 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 2.0004 at a^2 = 1.000, rho = 1.000
+p/q =  1.10: 275 members, 31 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.9091 at a^2 = 0.953, rho = 1.000
+p/q =  1.25: 275 members, 29 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.8002 at a^2 = 0.894, rho = 1.000
+p/q =  1.50: 275 members, 26 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.6665 at a^2 = 0.816, rho = 1.000
+p/q =  1.75: 275 members, 21 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.5707 at a^2 = 0.756, rho = 1.000
+p/q =  2.00: 275 members, 19 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.4985 at a^2 = 0.707, rho = 1.000
+p/q =  2.50: 275 members, 17 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.3966 at a^2 = 0.632, rho = 1.000
+p/q =  3.00: 275 members, 14 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.3270 at a^2 = 0.577, rho = 1.000
+p/q =  4.00: 275 members, 10 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.2384 at a^2 = 0.500, rho = 1.000
+p/q =  5.00: 275 members, 8 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.1818 at a^2 = 0.447, rho = 1.000
+p/q =  6.00: 275 members, 6 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.1426 at a^2 = 0.408, rho = 1.000
+p/q =  8.00: 275 members, 4 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.0914 at a^2 = 0.354, rho = 1.000
+p/q = 10.00: 275 members, 3 of them with a zero mode at 1 < k < 4.13; largest zero (without k = 1/p, 1/q): k = 1.0523 at a^2 = 0.316, rho = 1.000
+members with a zero mode at 1 < k < 4.13: 225  [88 s]

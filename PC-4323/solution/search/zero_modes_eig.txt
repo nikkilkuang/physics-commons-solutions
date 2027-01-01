@@ -1,0 +1,7 @@
+K = 2 d1 -1 d2, a^2 = 1.300, rho = 1.200: eigenvalues k = 0.50000 0.70305 1.00000; largest difference to zero_modes_plus.py 2e-08: ok
+K = 3 d1 -2 d2, a^2 = 0.700, rho = 1.500: eigenvalues k = 0.32382 0.33333 0.50000; largest difference to zero_modes_plus.py 2e-09: ok
+K = 5 d1 -3 d2, a^2 = 2.000, rho = 1.000: eigenvalues k = 0.33333; largest difference to zero_modes_plus.py 8e-10: ok
+K = 2 d1 +1 d2, a^2 = 1.200, rho = 1.000: eigenvalues k = 0.50000 0.55377 0.61908 1.00000 1.14863; largest difference to zero_modes_plus.py 2e-07: ok
+K = 3 d1 +1 d2, a^2 = 0.600, rho = 1.000: eigenvalues k = 0.33333 0.58173 0.64368 1.00000 1.32581; largest difference to zero_modes_plus.py 5e-07: ok
+K = 2 d1 +1 d2, a^2 = 1.000, rho = 1.200: eigenvalues k = 0.44449 0.50000 1.00000 1.07382; largest difference to zero_modes_plus.py 8e-06: ok
+ALL OK

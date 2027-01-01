@@ -1,0 +1,57 @@
+== kappa0_5d.py
+lambda=3/10 c1=1 c2=132/25 C^2=4: 5D Einstein True; Maxwell-CS (two orientations) [True, False]; magnetic field nonzero True; Gam non-constant True
+lambda=21/58 c1=3 c2=347/841 C^2=4: 5D Einstein True; Maxwell-CS (two orientations) [True, False]; magnetic field nonzero True; Gam non-constant True
+lambda=7/50 c1=2 c2=8217/1250 C^2=4: 5D Einstein True; Maxwell-CS (two orientations) [True, False]; magnetic field nonzero True; Gam non-constant True
+negative control (g11 changed by 1%): (False, None)
+== charges_D.py
+Q/(sqrt3 pi E)-1 = 2.3e-41  J1,J2 integrals = 0.0 0.0   |A| part: 0.0
+Q/(sqrt3 pi E)-1 = -1.15e-41  J1,J2 integrals = -4.08e-41 -2.28e-40   |A| part: 6.9365
+Q/(sqrt3 pi E)-1 = 2.3e-41  J1,J2 integrals = -2.06e-40 -3.87e-40   |A| part: 2.734
+Q/(sqrt3 pi E)-1 = -2.3e-41  J1,J2 integrals = -1.92e-39 -2.4e-39   |A| part: 32.37
+Q/(sqrt3 pi E)-1 = -4.59e-41  J1,J2 integrals = 1.75e-39 2.35e-39   |A| part: 9.9107
+== cclp_k.py
+eps 1 k_phi 2*(a*r0**2 + b**3 + 2*b*r0**2)/(r0*(a**2 + a*b + b**2 + r0**2)**2) 
+      k_psi 2*(a**3 + 2*a*r0**2 + b*r0**2)/(r0*(a**2 + a*b + b**2 + r0**2)**2)
+  check 0.955840250324 0.768739605580
+  numerators 2*(a*r0**2 + b**3 + 2*b*r0**2) | 2*(a**3 + 2*a*r0**2 + b*r0**2)
+  resultant in r0: 16*(a - b)**2*(a + b)**6
+eps -1 k_phi 2*(a*r0**2 - b**3 - 2*b*r0**2)/(r0*(a**2 - a*b + b**2 + r0**2)**2) 
+      k_psi -2*(a**3 + 2*a*r0**2 - b*r0**2)/(r0*(a**2 - a*b + b**2 + r0**2)**2)
+  check -1.09166761542 -0.167558285158
+  numerators 2*(a*r0**2 - b**3 - 2*b*r0**2) | -2*(a**3 + 2*a*r0**2 - b*r0**2)
+  resultant in r0: 16*(a - b)**6*(a + b)**2
+== cclp_static_num.py
+1 0.3 0.5 1.2 th 0.4 k ['0.955840250324', '0.76873960558'] Omega ['0.4347826087', '0.4347826087'] Dr 0.0 pred Omega 0.4347826087
+1 0.3 0.5 1.2 th 1.1 k ['0.955840250324', '0.76873960558'] Omega ['0.4347826087', '0.4347826087'] Dr 0.0 pred Omega 0.4347826087
+1 0.3 -0.5 1.2 th 0.4 k ['-1.09166761542', '0.167558285158'] Omega ['-0.1612903226', '-0.1612903226'] Dr 0.0 pred Omega -0.1612903226
+1 0.3 -0.5 1.2 th 1.1 k ['-1.09166761542', '0.167558285158'] Omega ['-0.1612903226', '-0.1612903226'] Dr 0.0 pred Omega -0.1612903226
+-1 0.3 0.5 -1.2 th 0.4 k ['-1.09166761542', '-0.167558285158'] Omega ['-0.1612903226', '0.1612903226'] Dr 0.0 pred Omega 
+-1 0.3 0.5 -1.2 th 1.1 k ['-1.09166761542', '-0.167558285158'] Omega ['-0.1612903226', '0.1612903226'] Dr 0.0 pred Omega 
+-1 0.3 -0.5 -1.2 th 0.4 k ['0.955840250324', '-0.76873960558'] Omega ['0.4347826087', '-0.4347826087'] Dr 0.0 pred Omega 
+-1 0.3 -0.5 -1.2 th 1.1 k ['0.955840250324', '-0.76873960558'] Omega ['0.4347826087', '-0.4347826087'] Dr 0.0 pred Omega 
+1 0.3 -0.3 1.2 th 0.4 k ['-0.474578997876', '0.474578997876'] Omega ['-1.712790516e-41', '1.827165776e-41'] Dr 4.59e-41 pred Omega 0.0
+1 0.3 -0.3 1.2 th 1.1 k ['-0.474578997876', '0.474578997876'] Omega ['-1.626731748e-41', '1.574143485e-41'] Dr 4.59e-41 pred Omega 0.0
+1 0.4 0.4 1.0 th 0.4 k ['1.00525138454', '1.00525138454'] Omega ['0.487804878', '0.487804878'] Dr 0.0 pred Omega 0.487804878
+1 0.4 0.4 1.0 th 1.1 k ['1.00525138454', '1.00525138454'] Omega ['0.487804878', '0.487804878'] Dr 0.0 pred Omega 0.487804878
+1 2.0 1.5 -0.7 th 0.4 k ['0.147047986983', '0.204137205459'] Omega ['0.303030303', '0.303030303'] Dr 3.67e-40 pred Omega 0.303030303
+1 2.0 1.5 -0.7 th 1.1 k ['0.147047986983', '0.204137205459'] Omega ['0.303030303', '0.303030303'] Dr 3.67e-40 pred Omega 0.303030303
+1 0.4 0.0 1.0 th 0.4 k ['0.594530321046', '1.28418549346'] Omega ['0.3448275862', '0.3448275862'] Dr 4.59e-41 pred Omega 0.3448275862
+1 0.4 0.0 1.0 th 1.1 k ['0.594530321046', '1.28418549346'] Omega ['0.3448275862', '0.3448275862'] Dr 4.59e-41 pred Omega 0.3448275862
+== kk_extremal.py
+OK      (1) (m,a,b,d,g) = (1, 0.6, 0.4, 0.3, 0.25): relative residuals Einstein 7.4e-24, Maxwell 1.3e-24; as printed 0.17, 0.26
+OK      (1) (m,a,b,d,g) = (1, 0.9, -0.7, 0.5, -0.4): relative residuals Einstein 2.1e-23, Maxwell 2.9e-24; as printed 0.22, 0.29
+OK      (1) (m,a,b,d,g) = (0.7, 0.7, 0.5, -0.3, -0.9): relative residuals Einstein 1.7e-24, Maxwell 3.0e-25; as printed 0.77, 0.26
+OK      (2) a = +1m: omega at r = m does not depend on x, and d omega/dr = 2*cd**3*(cb**2*cg + 2*cb*f*sb*sg + cg*sb**2)
+OK      (2) a = -1m: omega at r = m does not depend on x, and d omega/dr = -2*cd**3*(cb**2*cg + 2*cb*f*sb*sg + cg*sb**2)
+      cosh(2b) cosh(g) + f sinh(2b) sinh(g) >= (1-f) cosh(2b) cosh(g) > 0, because 0 < f = (1+3cosh(d)^2)^(-1/2) <= 1/2
+OK      (3) g -> -inf: W^2 at the horizon = (beta/(4 gamma))^2 (1 - j^2 x^2)
+OK      (3) g -> -inf: omega = -(beta j/(4 gamma)) (1-x^2)/r
+OK      (3) g -> -inf: (beta/(4 gamma))^2 = -I4, I4 = (16/(3 sqrt 3)) p^3 Q + (4/3) p^2 q^2 in terms of the charges of the seed; for j = 0 W^2 does not depend on x
+OK      (3) g, d fixed: the limits of F1,...,F5 do not depend on x, and omega -> 0
+OK      (3) g, d fixed: W^2 at the horizon = |I4| (three parameter sets)
+OK      (4) g bounded: I4 = (4/3) (m cosh 2b)^2 p^2 cosh(d)^2 (sinh(g)+((1-2f^2)/f)cosh(g))^2 in the limit; positive, because (1-2f^2)/f >= 1 for 0 < f <= 1/2
+OK      (4) |g| -> infinity: I4/(m cosh 2b)^4 -> -tau/2 <= 0, and = 0 only for m e^|g| -> 0
+OK      (4) area of the horizon -> 4 pi sqrt(I4) for g bounded
+OK      (4) area of the horizon -> 4 pi sqrt(|I4| (1-j^2)) for |g| -> infinity, m e^|g| -> 1/gamma; it tends to 0 for I4 -> 0
+OK      (4) |q| >= (sqrt3/2) |sinh d| |p|  (2000 random parameter values)
+ALL OK

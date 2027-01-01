@@ -1,0 +1,35 @@
+# python3 zero_modes_eig.py scan 14
+k0 > 0: members 3575, error of the coordinate zero modes at most 4.2e-04
+p/q =  1.00: 274 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.9897 at a^2 = 0.779, rho = 1.000
+              AdS2xS3 (p = q, a^2 = rho = 1), besides two coordinate values k = 1: k = 1.00000 1.00000
+p/q =  1.10: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.9542 at a^2 = 0.953, rho = 1.000
+p/q =  1.25: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.9052 at a^2 = 0.697, rho = 1.000
+p/q =  1.50: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.8465 at a^2 = 0.636, rho = 1.000
+p/q =  1.75: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.8113 at a^2 = 0.458, rho = 1.000
+p/q =  2.00: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.7844 at a^2 = 0.908, rho = 1.105
+p/q =  2.50: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.7492 at a^2 = 0.299, rho = 1.000
+p/q =  3.00: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.7270 at a^2 = 0.273, rho = 1.000
+p/q =  4.00: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.7000 at a^2 = 0.184, rho = 1.000
+p/q =  5.00: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.6847 at a^2 = 0.165, rho = 1.000
+p/q =  6.00: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.6741 at a^2 = 0.117, rho = 1.000
+p/q =  8.00: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.6624 at a^2 = 0.101, rho = 1.000
+p/q = 10.00: 275 members, 0 of them with another real k in 1 < k < 4.13; largest other real k (any size) 0.6547 at a^2 = 0.071, rho = 1.000
+non-real k with Re k > 0.9: 0
+members with another real k in 1 < k < 4.13: 0  [174 s]
+# python3 zero_modes_eig.py scan 14 1
+k0 < 0: members 3575, error of the coordinate zero modes at most 4.4e-04
+p/q =  1.00: 275 members, 37 of them with another real k in 1 < k < 4.13; largest other real k (any size) 2.0000 at a^2 = 1.000, rho = 1.000
+p/q =  1.10: 275 members, 31 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.9091 at a^2 = 0.953, rho = 1.000
+p/q =  1.25: 275 members, 30 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.8000 at a^2 = 0.894, rho = 1.000
+p/q =  1.50: 275 members, 26 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.6665 at a^2 = 0.816, rho = 1.000
+p/q =  1.75: 275 members, 21 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.5708 at a^2 = 0.756, rho = 1.000
+p/q =  2.00: 275 members, 20 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.4988 at a^2 = 0.707, rho = 1.000
+p/q =  2.50: 275 members, 19 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.3968 at a^2 = 0.632, rho = 1.000
+p/q =  3.00: 275 members, 14 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.3276 at a^2 = 0.577, rho = 1.000
+p/q =  4.00: 275 members, 10 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.2386 at a^2 = 0.500, rho = 1.000
+p/q =  5.00: 275 members, 8 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.1828 at a^2 = 0.447, rho = 1.000
+p/q =  6.00: 275 members, 7 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.1441 at a^2 = 0.408, rho = 1.000
+p/q =  8.00: 275 members, 4 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.0929 at a^2 = 0.354, rho = 1.000
+p/q = 10.00: 275 members, 3 of them with another real k in 1 < k < 4.13; largest other real k (any size) 1.0599 at a^2 = 0.316, rho = 1.000
+non-real k with Re k > 0.9: 0
+members with another real k in 1 < k < 4.13: 230  [182 s]

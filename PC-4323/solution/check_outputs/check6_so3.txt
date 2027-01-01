@@ -1,0 +1,7 @@
+(a) U' + 4 f^2 psi^2 psi'^2 (1+2f'^2) = 0 identically: True
+    third equation is a preserved constraint: True
+    ss component  : True  tangential: True  off-diagonal zero: True
+(b) tangential: True  ss with f=k: True
+(c) 24 shots: U<0 on the second half of every trajectory: True ; smallest |psi'|+| |f'|-1 | at the end: 4.69e+03
+time 3.8s
+ALL OK (8 conditions)

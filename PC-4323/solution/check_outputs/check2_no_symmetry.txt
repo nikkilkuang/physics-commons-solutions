@@ -1,0 +1,14 @@
+(a) seed 1 identity difference = 0  (value of lhs 25.19)
+(a) seed 2 identity difference = 0  (value of lhs 13.39)
+(a) seed 3 identity difference = 0  (value of lhs 427.6)
+(a) seed 4 identity difference = 0  (value of lhs 30.61)
+(a) negative control (coefficient 3/2 -> 7/5): difference = -19417/32500
+(b) Ric(K,.) two ways  <=>  d theta_K + theta_K beta = 0 : ([True, True, True], -(G*b1**2*p1 + G*b1*b2*p2 + G*b1*b3*p3 + t1)/2)
+(c) Jacobi, Ricci, curl(e0) and nabla_1 e0, nabla_2 e0: (Matrix([[0, 0, 0]]), Matrix([
+[kappa**2/2 - 2*lambda**2, 0, 0],
+[                       0, 0, 0],
+[                       0, 0, 0]]), [kappa, Matrix([[0, lambda, kappa/2]]), Matrix([[0, -kappa/2, -lambda]])])
+(d) AdS3 branch, reduction to N (all should be 0): (0, 0, 0, 0)
+(e) same for an arbitrary surface N (isothermal coordinates), equation (2.5) with K_N (all should be 0): [0, 0, 0, 0, 0, 0, 0, 0]
+time 10.3s
+ALL OK (23 conditions)

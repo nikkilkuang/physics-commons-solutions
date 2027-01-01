@@ -1,0 +1,2 @@
+4 functions  n=5 K=100 L2 residual 1.8e-03  Vol/2pi^2 8.7503580049  <Gam> 1.7068941362  max| |K|^2+A(K)^2-4n |/4n = 9.7e-07
+3 functions  n=5 K=130 L2 residual 6.3e-05  Vol/2pi^2 8.7503580152  <Gam> 1.7068941391  max|r| 0.6317

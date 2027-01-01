@@ -1,0 +1,12 @@
+currents 220 [3 s]
+blocks 28 components 1086 largest 100 [3 s]
+equations 1074 matrix entries 32366 [7 s]
+numerical solution: independent equations 864, iterations 38, t = 6.208e-07, largest coefficient 1.94e+05 [52 s]
+rank of the quadratic part 863 of 864 [75 s]
+condition on the coefficients: 1*c40 -5/3*c80 8*c154 -16*c185 = 0 [91 s]
+residual 1.30e-06 [93 s]
+residual 4.99e-14 [93 s]
+residual 4.90e-14 [93 s]
+exact solution; last correction 3.5e-09, smallest eigenvalue 4.21e-07 [95 s]
+written [95 s]
+exit 0

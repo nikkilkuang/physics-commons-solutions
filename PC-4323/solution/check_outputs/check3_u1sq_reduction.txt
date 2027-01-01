@@ -1,0 +1,7 @@
+(a) Maxwell, ij, Gamma equations equivalent (exact): True
+(b) Q_ss+2C^2 identity residual: ['0', '0', '0', '0', '0', '0']  K'=ML-tr(ML)/2 : True  tr K=0: True  lamK antisymmetric part: True
+    constraint - (-4Q^2 * sigma-sigma equation) = -2*(Gamma eq) + -2*Q(Q_ss+2C^2); holds on all seeds: True
+(c) magnetic ij equation: [(True, True), (True, True), (True, True)]
+(d) Q_ss+2C^2+3 Gam b_n^2 = (Gam eq) - 2 Gam tr(Ricci eq), identically: [True, True, True, True, True]
+time 0.2s
+ALL OK (59 conditions)

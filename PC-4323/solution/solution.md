@@ -1,0 +1,1819 @@
+# Static near-horizon geometries of 5D minimal supergravity (PC-004323)
+
+Status labels used below: **[P]** proved here, **[K]** known result quoted from a source that was opened, **[S]** standard textbook fact
+used without proof, **[C]** inequality verified by a program with rigorous error bounds, **[N]** numerical evidence only, **[O]** open. "Computer-assisted" means that the proof contains inequalities verified by a program in interval (ball) arithmetic; for Theorems 5 and 8 the programs also use IEEE double precision with a priori bounds for the rounding errors (Sections 11.7(e) and 15.10).
+"checkN" refers to the programs `checkN_*.py` next to this file (check10: in `connected_sum/`). Where such a program works with random jets, it evaluates both sides of an identity in exact rational arithmetic at random points of the space of jets; this confirms an identity that is derived in the text, it does not replace the derivation. The identities of Sections 3 and 6 are also verified symbolically (`check3b_symbolic.py`).
+
+## 0. Results
+
+Conventions are those of Kunduri–Lucietti, arXiv:0907.0410: `R_mn = 2(𝓕_ma 𝓕_n^a − g_mn 𝓕²/6)`, `d⋆𝓕 + (2ξ/√3) 𝓕∧𝓕 = 0` for the Maxwell field `𝓕`, and ξ = 1.
+`H` is a closed, connected, oriented 3-manifold (the horizon section). *Data* means smooth `(γ, h, F, Δ, F̂)` on `H` that satisfy the near-horizon equations (1.1)–(1.3) of Section 1; there `F` is the function in `g_vv = r²F`, and `Δ` and `F̂` describe the electric and the magnetic part of `𝓕`.
+The data are *static* if the Killing field `∂_v` of the near-horizon geometry is orthogonal to hypersurfaces, i.e. if `dh = 0` and `dF = hF` (Section 1). The *symmetry group of the
+data* is the group of isometries of `(H,γ)` that preserve `h, F, Δ, F̂`. The Maxwell field is assumed not to vanish identically.
+
+**Theorem 1 (the U(1)² classification (#16545; re-proved here without 1104.2260, used as input), dyonic branch included) [P].** Let static data as above be invariant under an effective U(1)² action.
+Then exactly one of the following holds.
+
+1. `[h] ≠ 0` in `H¹(H;R)`: the near-horizon geometry is locally AdS₃×S² and `H = S¹×S²` (Theorem 2(a)).
+2. `h = −d ln Γ` is exact, with `Γ` normalised by `F = −1/Γ` (Section 1), the electric constant `e = ΔΓ` is non-zero, `H` is S³ or a lens space, and the pull-back of the data to S³ is, up to isometry, a member
+   of the explicit family `D(Γ₊,Γ₋,E)` of Section 4, `Γ₊,Γ₋>0`, `E = e²`, `0 < E² ≤ Γ₊Γ₋` (members have `e > 0`; for `e < 0` this holds after replacing `(Δ, orientation of H)` by `(−Δ, opposite orientation)`, which is a symmetry of the static equations).
+   Conversely, the quotient of a member by any finite cyclic subgroup of U(1)² that acts freely on S³ occurs; so every lens space occurs.
+   * `E² = Γ₊Γ₋`: purely electric; this is exactly the 2009 family of 0907.0410 (AdS₂×S³ if `Γ₊=Γ₋`).
+   * `E² < Γ₊Γ₋`: **dyonic, with non-constant warp factor**. This is a three-parameter family (one parameter is the overall scale), the family of #16545 (Section 9).
+
+Every member is smooth and solves all field equations. There is no purely magnetic solution with `h` exact and U(1)² symmetry.
+
+As shown in #16545, Lemma 1 of 0907.0410 fails at ξ = 1; our §9 locates the error. (The Lemma, repeated as Proposition "staticdyonic" in the review arXiv:1306.2517, says that a static horizon with
+non-zero electric and magnetic fields has a constant warp factor.) (For `0 < ξ < ½` a solution that contradicts the Lemma is contained in arXiv:2606.26263, where this is not noted; see Section 9.)
+
+**Theorem 2 (no assumption of symmetry) [P].** Let static data as above be given.
+
+* (a) If `[h] ≠ 0`, then `Δ = F = 0`, `h` is parallel, the geometry is locally AdS₃×S² and `H = S¹×S²` (a mapping torus of a rotation of the round S²).
+* (b) If `h` is exact and the warp factor `Γ` is constant, then `F̂ = 0` and the geometry is AdS₂×(S³/G), round.
+* (c) If `h` is exact and the symmetry group of the data has dimension ≥ 2, then the data are either those of Theorem 1(2), or AdS₂×(S³/G) with `S³/G` round.
+
+**Theorem 3 (horizons with only one U(1)) [P, computer-assisted].** For every integer `2 ≤ n ≤ 16` there is a smooth static near-horizon datum on `H = S³` with `h = −d ln Γ`, `Γ` non-constant, `e ≠ 0` and `F̂ ≢ 0` (dyonic) that is invariant under the circle action
+`(z₁,z₂) → (e^{inτ}z₁, e^{iτ}z₂)` and whose symmetry group has dimension exactly 1. In the normalisation `F = −1/Γ`, `e = 1`, its volume divided by `2π²` lies in the interval listed in Section 10.5. In particular the list of Theorem 1 is not complete without the assumption of U(1)² symmetry.
+(The analytic part of the proof is in Section 10; it reduces the statement to finitely many inequalities, which are verified by a program in ball arithmetic.)
+
+**Theorem 4 (purely magnetic AdS₂ horizons with one U(1)) [P].** Let static data with `h` exact, `e = 0` and a Maxwell field that is not identically zero be invariant under an effective action of U(1), generated by `K`. Then `K` has zeros, `K` is orthogonal to surfaces, the closed 1-form `ζ = Γb` (`F̂ = (√3/2)⋆b`) satisfies `ζ(K) = 0`, and `H` is a non-trivial connected sum
+`#^p (S¹×S²) # L(α₁,β₁) # … # L(α_k,β_k)` with `p = b₁(H) ≥ 1`, `α_i ≥ 2`, `p + k ≥ 2`. In particular there are no such data on `S¹×S²` or on any other prime manifold (S³ is counted as prime). (Without symmetry: none if `b₁(H) = 0`.) Section 8.
+
+**Theorem 5 (purely magnetic horizons; horizons without continuous symmetry) [P, computer-assisted].** Let `p ≥ 1` and `k ≥ 0` be integers with `p+k ≥ 2`, and let `H = #^p(S¹×S²) # k·RP³` be the connected sum of `p` copies of `S¹×S²` and `k` copies of RP³.
+
+* (a) On `H` there is a smooth static near-horizon datum with `h = −d ln Γ`, `Γ` non-constant, `e = 0` and `F̂ ≢ 0` that is invariant under an effective U(1) action and for which the isometry group of `(H,γ)` has dimension exactly 1.
+* (b) On `H` there is also a smooth static near-horizon datum with `h = −d ln Γ`, `Γ` non-constant, `e = 0` and `F̂ ≢ 0` for which the isometry group of `(H,γ)`, and so also the symmetry group of the data, is **finite**.
+
+So the case left open by Theorem 4 is not empty; by Theorem 4 and (a), `#^p(S¹×S²) # k·RP³` (`p, k ≥ 0`) carries data of the kind considered there if and only if `p ≥ 1` and `p+k ≥ 2`. By (b) the section `H` of a static horizon with non-zero Maxwell field need not have any continuous symmetry. All these data are obtained by gluing copies of one and the same solution on a rectangle, so they are locally isometric to each other; those constructed for (b) have a covering of degree 2 with a U(1) symmetry. The gluings contain continuous parameters (Remark at the end of Section 11). Section 11.
+(As for Theorem 3, the analytic part of the proof reduces the statement to finitely many inequalities, which are verified by programs in ball arithmetic and, for large matrix products, in double precision with a priori bounds for the rounding errors, Section 11.7(e).)
+Theorems 4 and 5 have `e = 0`, so the Chern–Simons term plays no role (`𝓕∧𝓕 = F̂∧F̂ = 0`): they hold in 5D Einstein–Maxwell theory for any ξ.
+
+**Theorem 6 (completeness of the family D near its members, without symmetry) [P; with exact computer algebra].** Let `𝒫 = {(Γ₊,Γ₋,E) : Γ₊, Γ₋, E > 0, E² ≤ Γ₊Γ₋}` be the parameter space of `D`. No symmetry is assumed in the following statements. The data have `e > 0`, like the members of `D`; for `e < 0` replace `(Δ, orientation of H)` by `(−Δ, opposite orientation)` as in Theorem 1.
+
+* (a) Every smooth static datum on S³ that is sufficiently close in `C⁴` to AdS₂×S³ with the round S³ is isometric to a member of `D`.
+* (b) There is a closed set `𝒫_exc ⊂ 𝒫` of measure zero, in particular without interior points, disjoint from a neighbourhood of the parameters `Γ₊ = Γ₋ = E` of AdS₂×S³, such that for all `p ∈ 𝒫∖𝒫_exc` every smooth static datum on S³ that is sufficiently close to `D(p)` in `C⁴` is isometric to a member of `D`.
+
+So near these horizons the list of Theorem 1 is complete also without the assumption of a U(1)² action. Section 12.
+
+**Theorem 7 (topology for e ≠ 0) [P].** Let static data with `h` exact and `e ≠ 0` be given.
+
+* (a) If the data are invariant under an effective action of U(1), then `H` is diffeomorphic to a spherical space form `S³/G`; in particular `b₁(H) = 0`. If the action has fixed points, `H` is S³ or a lens space.
+* (b) (No symmetry assumed.) If the magnetic field is nowhere stronger than the electric field, i.e. `|b| ≤ |Δ|` on `H` where `F̂ = (√3/2)⋆b`, then `H` is diffeomorphic to a spherical space form. (Partly known: with the results of Khuri–Woolgar–Wylie the hypothesis leaves only spherical space forms, S¹×S² and RP³#RP³; see Section 9.)
+
+*Remark (purely electric horizons).* The hypothesis of (b) holds if `F̂ = 0`. For purely electric horizons the conclusion of (b) is known: by Khuri–Woolgar–Wylie, arXiv:1804.01220, whose energy condition (that of Khuri–Woolgar, arXiv:1708.03627) holds for purely electric fields, only spherical space forms, S¹×S² and RP³#RP³ remain, and π₁(H) is finite by the Myers-type theorem quoted in 1708.03627 (Section 9).
+
+Section 13.
+
+**Theorem 8 (a dyonic horizon without continuous symmetry) [P, computer-assisted].** On S³ there is a smooth static near-horizon datum with `h = −d ln Γ`, `Γ` non-constant, `e ≠ 0` and `F̂ ≢ 0` (dyonic) for which there is no vector field `X ≠ 0` with `L_Xγ = 0` and `XΓ = 0`. So its symmetry group is **finite**.
+The solution is close to an explicit polynomial approximation (data file `nosym/proof/data.npz`, estimate (15.23)); for `e = 1` its volume divided by `2π²` is between 9.90 and 9.93. (The analytic part of the proof is in Section 15; it reduces the statement to finitely many inequalities, which are verified by programs with rigorous error bounds: ball arithmetic (FLINT/Arb), and IEEE double precision with a priori bounds for the rounding errors (Section 15.10). Two of these inequalities hold with small margins, as evaluated from the printed numbers of Section 15.9: (15.16), `9.731·10⁻⁴ ≤ 9.735·10⁻⁴`, and the condition on `x_B` in Lemma 15.9 for `𝒳_+`, `3.04547·10⁻³ ≤ 3.04568·10⁻³` (`1/x₀` and `1/x_B` are rounded down to 4 digits from the limits of these conditions, so these margins are small by construction); the second inequality of (15.22) holds with the factor 1.08, `2.127·10⁻⁹ ≤ 2.292·10⁻⁹`. A complete run of the programs (`nosym/proof/run_all.sh`) takes about 1.5 h with 8 threads and needs about 30 GB of memory: 86 min in a rerun during the preparation of this submission, 1 h 42 min for the stored run, both on machines with other jobs.)
+
+**Theorem 9 (purely electric horizons with one continuous symmetry) [P; with exact computer algebra].** Let static data with `h` exact, `e ≠ 0` and `F̂ = 0` be given that are invariant under an effective action of U(1). (Such an action exists if and only if the symmetry group has positive dimension.) Then the data are those of Theorem 1(2) with `E² = Γ₊Γ₋` (the 2009 family of 0907.0410 and its quotients; for `e < 0` with the convention of Theorem 1), or AdS₂×(S³/G) with `S³/G` round. In particular, if `Γ` is not constant, the identity component of the symmetry group of the data is U(1)².
+(Section 16. No condition on `Γ`, on the topology of `H` or on the fixed points of the action is needed. The proof rests on two divergence identities. The one for actions without fixed points can be checked by hand with a table. The right side of the other one is a positive definite quadratic form in 1086 polynomials; it is given in a data file with rational numbers, and the identity and the positivity are verified in exact arithmetic by a program that uses only the standard library of Python. If `max Γ ≤ (18/11)² min Γ`, there is also a short proof by hand (16.2). Applied to the lift of the data to the universal covering S³ (Theorem 7(b)) the theorem says: a purely electric horizon is the quotient of a member of the 2009 family or of a round S³ by a finite group, or the lifted data have a finite symmetry group. Without a continuous symmetry there is numerical evidence [N] for another purely electric horizon, Section 14.)
+
+**Theorem 10 (warp factor close to a constant, no symmetry assumed) [P; with exact computer algebra, through Theorem 6(a)].** There is a number `δ > 0` such that the following holds. Let static data with `h = −d ln Γ` exact be given; no symmetry is assumed, and `e = 0` is allowed. If `max Γ ≤ (1+δ) min Γ`, then `e ≠ 0`, the universal covering of `H` is S³, and the data lifted to S³ are isometric to a member of `D` (AdS₂×S³ included; for `e < 0` with the convention of Theorem 1). So `H` is the quotient of a member of `D` by a finite group, and the data have a symmetry group of dimension ≥ 1.
+In other words: all static horizons with `h` exact that are not quotients of members of `D`, in particular those of Theorems 3, 5 and 8, all purely magnetic ones and all with a finite symmetry group, have a warp factor that varies by more than a fixed factor `1+δ`. (Proof by compactness from Theorem 6(a), Section 17. It gives no value for `δ`. The statement is false for `δ ≥ 1.07` by Theorem 8, and numerically [N] already for `δ ≥ 0.39`, because the horizon with `n = 2` of Theorem 3 has `max Γ/min Γ = 1.382`.)
+
+Theorems 2(a), 4 and 7(a) together: if there is at least one U(1) symmetry, the topology of `H` determines the branch. `H = S¹×S²` if and only if `[h] ≠ 0`; `H` is a spherical space form if and only if `h` is exact and `e ≠ 0`; `H` is a non-trivial connected sum if and only if `h` is exact and `e = 0`. All three cases occur (Theorems 1 and 5).
+
+**Overview** (`H` closed; "all" = complete list).
+
+| branch | with U(1)² | with one U(1) | no symmetry assumed |
+|---|---|---|---|
+| `[h] ≠ 0` | all: locally AdS₃×S², `H = S¹×S²` | the same | the same (Theorem 2(a)) |
+| `h` exact, `Γ` constant | all: AdS₂×S³ and AdS₂×(lens space), round, `F̂ = 0` | all: AdS₂×(S³/G), round, `F̂ = 0` | the same (Theorem 2(b)) |
+| `h` exact, `Γ` not constant, `e ≠ 0` | all: the family `D(Γ₊,Γ₋,E)` and its cyclic quotients (Theorem 1) | not only `D`: further horizons on S³ for `n = 2,…,16` (Theorem 3); if purely electric, only the 2009 family and its cyclic quotients (Theorem 9); `H` is a spherical space form (Theorem 7(a)) | only quotients of `D` if `max Γ ≤ (1+δ) min Γ` (Theorem 10, `δ > 0` not explicit), and near almost all members of `D` only `D` (Theorem 6); but there is a horizon on S³ with finite symmetry group (Theorem 8); `H` is a spherical space form if the magnetic field is nowhere stronger than the electric field (Theorem 7(b)); list open |
+| `h` exact, `e = 0` | none (Theorem 1) | only on non-trivial connected sums (Theorem 4), and they exist on `#^p(S¹×S²) # k·RP³`, `p ≥ 1`, `p+k ≥ 2` (Theorem 5(a)); list open | horizons with finite isometry group exist on the same manifolds (Theorem 5(b)); none if `b₁(H) = 0` or if `max Γ ≤ (1+δ) min Γ` (Theorem 10); list open |
+
+**What is not proved [O].** A classification in the remaining case: `h` exact, `Γ` non-constant, symmetry group of the data of dimension ≤ 1, and either `e ≠ 0` (and `H` a spherical space form if there is a U(1) symmetry or if `|b| ≤ |Δ|`; and the symmetry group is finite if `F̂ = 0`, by Theorem 9), or `e = 0` with `b₁(H) > 0` (and `H` a non-trivial connected sum if there is a U(1) symmetry). In all these cases `max Γ > (1+δ) min Γ` or the data are a quotient of a member of `D` (Theorem 10).
+The solutions known to us in this case are, for `e ≠ 0`: quotients of Theorem 1(2) (Remark in Section 5), the horizons of Theorem 3 and their quotients by finite subgroups of the circle (Remark in Section 10.5), the horizon of Theorem 8, and, with numerical evidence only, two more horizons on S³ without any Killing field, a dyonic one and a purely electric one (Section 14); for `e = 0`: the horizons of Theorem 5 and other gluings of the same local solution (Section 11.9), and there is numerical evidence for a second local solution (Section 8.8, `ℓ = 3`).
+So the classification asked for in the problem is complete under U(1)² symmetry, complete for `[h] ≠ 0`, and complete for purely electric horizons with at least one U(1) symmetry (Theorem 9). In the AdS₂ case without U(1)² the list of the U(1)² case is proved to be incomplete, for `e ≠ 0` and for `e = 0`; horizons with a symmetry group of dimension 1 and horizons with a finite symmetry group are proved to exist in both cases (Theorems 3, 5 and 8); a classification of them is open (Section 14).
+
+**Reading guide.** The question about the dyonic branch with U(1)² symmetry is answered by Theorem 1; its proof is in Sections 1 and 3–6 (by hand: ordinary differential equations on an interval and rational identities), and a reader who only wants the list needs Section 4. The cases that can be classified without assuming a U(1)² action are in Theorem 2 (Sections 2 and 7, by hand), for purely electric horizons with one U(1) in Theorem 9 (Section 16), and for a warp factor close to a constant in Theorem 10 (Section 17).
+Theorems 3, 5 and 8 (Sections 10, 11 and 15, computer-assisted) show that further horizons exist in the remaining case, and Theorems 4, 6, 7, 9 and 10 (Sections 8, 12, 13, 16, 17) restrict them. *Dependencies:* Theorem 1(1) is Theorem 2(a); Theorem 2(c) uses Theorem 1 and Theorem 2(b); in Theorem 3 only the statements about the dimension of the symmetry group and that `Γ` is not constant use Theorems 1 and 2; Theorem 5 does not use them (in Section 11 only the statement on the dimension of the symmetry group in Proposition 11.6 does); the construction in Section 11 uses the equations of Section 8.3; Theorem 6 uses only the family itself (Section 4); Theorem 7 uses parts of Sections 8.2, 8.6 and 8.7 and Lemma 10.1(a). Theorem 3 does not depend on Theorem 5, nor either of them on Theorems 6 and 7. Theorem 8 uses Theorem 2(b),(c) and the volume of the members of `D` (Section 4), only for the statements on the symmetry group and that `Γ` is not constant; it is independent of Theorems 3–7. Theorem 9 is proved by hand, except for the following, which is verified by exact computer algebra: the polynomial identity of Lemma 16.3 (in two ways; the text contains a table for a check by hand), and the polynomial identity of Lemma 16.4 and the positive definiteness of its 28 matrices (given in a data file; the identity is also tested from the metric at random points). It uses Theorem 1, Theorem 2(b), Theorem 7(a) and Lemma 13.1. Theorem 10 uses Theorem 6(a), the first paragraph of Section 12.2, the computation of Section 7.1 and standard compactness theorems of Riemannian geometry; only the remark on the size of `δ` uses Theorem 8. Section 9 compares the results with the literature.
+
+## 1. Equations
+
+The spacetime data are `ds² = r²F dv² + 2dvdr + 2r h_a dv dx^a + γ_ab dx^a dx^b`, `𝓕 = (√3/2) d(Δ r dv) + F̂`, `dF̂ = 0`. The field equations are
+equivalent to (0907.0410, eqs. (Riceq), (Feq), (maxeq); re-derived in `check1_equations.py`(a))
+
+    (1.1)  R_ab = ½h_a h_b − ∇_(a h_b) + 2F̂_ac F̂_b^c + ½Δ²γ_ab − ⅓γ_ab F̂²
+    (1.2)  F = ½|h|² − ½∇·h − Δ² − ⅓F̂²
+    (1.3)  d⋆F̂ = −⋆i_h F̂ − (√3/2)⋆(dΔ − Δh) + 2Δ F̂ .
+
+**Staticity.** With `V = ∂_v`, `V♭ = r²F dv + dr + r h`, one finds `V♭∧dV♭ = r² dv∧dr∧(dF − Fh) + r dr∧dh + r²(h∧dh) + r³(…)`, so static ⟺ `dh = 0` and `dF = hF`.
+(That (1.1)–(1.3) imply the remaining components of the 5D equations is quoted from 0907.0410 [K]; for the explicit solutions below the 5D equations are also checked directly.)
+
+*Static ⇒ dΔ = hΔ.* Let `w = dΔ − hΔ`. Insert (1.1) into the contracted Bianchi identity `∇^aR_ab = ½∇_bR`, with `dh = 0`, so `∇^a∇_ah_b = ∇_b∇·h + R_abh^a`, and with `F̂_ac∇^aF̂_b^c = ¼∇_bF̂²` (from `dF̂ = 0`); use (1.1) again for `R_abh^a` and (1.2) for `∇·h`. The result is (check1 (b3))
+
+    ∇_bF − Fh_b + (3/2)Δw_b + 2(∇^aF̂_ac − h^aF̂_ac)F̂_b^c = 0 ,
+
+and (1.3) reads `∇^aF̂_ac − h^aF̂_ac = (√3/2)w_c − 2Δ(⋆F̂)_c`, where `F̂_b^c(⋆F̂)_c = 0`. As `dF = hF`, this gives `(F̂_ab + (√3/2)Δγ_ab) w^b = 0`. (The same equation follows from `V∧Ric(V) = 0` and the 5D Einstein equation, check1 (b), (b2).) Contracting with `w^a` gives `Δ|w|² = 0`. The open set `{w ≠ 0}` therefore lies in `{Δ = 0}`; on an open set where
+`Δ = 0` also `dΔ = 0`, so `w = 0` there. Hence `w ≡ 0`.
+
+*Two branches.* If `[h] ≠ 0` then `F ≡ Δ ≡ 0`: a solution `Φ` of `dΦ = hΦ` that is non-zero at one point is non-zero everywhere (it solves a linear ODE along paths), and
+then `h = d ln|Φ|` is exact. If `[h] = 0` write `h = −d ln Γ`, `Γ > 0`; then `F = F₀/Γ`, `Δ = e/Γ` with constants `F₀, e`.
+
+**The branch h = −d ln Γ.** Write `F̂ = (√3/2)⋆b` with a 1-form `b`. Then `dF̂ = 0` and (1.1)–(1.3) are equivalent to (direct substitution; check1 (d))
+
+    (1.4)  d(Γb) = 2e ⋆b ,   ∇·b = 0
+    (1.5)  ∇²Γ = 2F₀ + 2e²/Γ + Γ|b|²
+    (1.6)  R_ab = ∇_a∇_bΓ/Γ − ∂_aΓ∂_bΓ/(2Γ²) + (e²/(2Γ²) + |b|²)γ_ab − (3/2) b_a b_b .
+
+Integrating (1.5) and using that `(e,b)` is not zero gives `F₀ < 0`. Since `Γ` is defined up to a constant factor we may and do set `F₀ = −1` (this rescales `e`). The spacetime
+is, after the change `r → Γr` of the radial coordinate, `ds² = Γ(−r²dv² + 2dvdr) + γ`, `𝓕 = (√3/2)(e dr∧dv + ⋆b)`, a warped product of AdS₂ and `H`; the 5D orientation is `dv∧dr∧vol_H`.
+If `e ≠ 0` put `A = Γb/(2e)`, `u = |A|²`. Then `F̂ = (√3/2)dA` and the system is (check1 (c))
+
+    (1.7)  dA = (2e/Γ) ⋆A
+    (1.8)  ∇²Γ = −2 + (2e²/Γ)(1 + 2u)
+    (1.9)  R_ab = ∇_a∇_bΓ/Γ − ∂_aΓ∂_bΓ/(2Γ²) + (e²/(2Γ²))(1 + 8u)γ_ab − (6e²/Γ²)A_aA_b .
+
+The solution is dyonic if `e ≠ 0` and `A ≢ 0`, electric if `A ≡ 0`, magnetic if `e = 0`. Reversing the orientation of `H` maps `(e, F̂)` to `(−e, F̂)`.
+
+## 2. The branch [h] ≠ 0, without symmetry: proof of Theorem 2(a)
+
+Here `F = Δ = 0`. Write again `F̂ = (√3/2)⋆b`; (1.1)–(1.3) become
+
+    (2.1)  R_ab = ½h_ah_b − ∇_ah_b + |b|²γ_ab − (3/2)b_ab_b ,  (2.2)  ∇·h = |h|² − |b|² ,  (2.3)  db = h∧b, ∇·b = 0 .
+
+(`∇_ah_b` is symmetric since `dh = 0`.)
+
+*Step 1: choice of Γ.* There is `Γ > 0`, unique up to scale, with `∇²Γ + ∇·(Γh) = 0`. [Let `Lu = −∇²u + h·∇u`. By the maximum principle `ker L` = constants, and `L` has index 0, so the kernel of
+`L*Γ = −∇²Γ − ∇·(Γh)` is one-dimensional. If a generator changed sign there would be a function `f > 0` with `∫fΓ = 0`, so `f = Lu` for some `u`, which is impossible at a minimum of `u`. So `Γ ≥ 0`,
+and `Γ > 0` by the strong maximum principle.] Put `φ = d ln Γ`, `β = h + φ`. Then `dβ = 0`, `[β] = [h] ≠ 0`, `∇·(Γβ) = 0`.
+
+*Step 2: Killing field.* Let `S_ab = ∇_aβ_b + ½(φ_aβ_b + φ_bβ_a)`, so that `∇_(aK_b) = ΓS_ab` for `K = Γβ`. The equations imply the pointwise identity
+
+    (2.4)  Γ²|S|² + (3/2)Γ²(|β|²|b|² − (b·β)²) = ∇·[ ½Γ²( ∇|β|² + |β|²φ + |β|²β ) ] .
+
+*Derivation.* From `h = β − φ`, `∇·β = −φ·β` and (2.2), `∇·φ = φ·β − |β|² − |φ|² + |b|²`. As `dβ = 0`, the Bochner formula is `½∇²|β|² = |∇β|² − β·∇(φ·β) + Ric(β,β)` with `β·∇(φ·β) = β^aβ^b∇_aφ_b + ½φ·∇|β|²`, and (2.1) gives
+`Ric(β,β) = ½(|β|²−φ·β)² − ½β·∇|β|² + β^aβ^b∇_aφ_b + |b|²|β|² − (3/2)(b·β)²`. The terms with `∇φ` cancel, and for `Y := ∇|β|² + |β|²φ + |β|²β` one gets
+
+    ∇·Y + 2φ·Y = 2|∇β|² + 2φ·∇|β|² + (φ·β)² + |φ|²|β|² + 3(|β|²|b|² − (b·β)²) = 2|S|² + 3(|β|²|b|² − (b·β)²) .
+
+The right side of (2.4) is `½Γ²(∇·Y + 2φ·Y)`. (Exact evaluation of (2.4) at random jets: check2 (a).) Integrating (2.4) over `H`, both non-negative terms vanish:
+`K` is a Killing field and `b` is parallel to `β` wherever `β ≠ 0`. (This is the rigidity theorem of Colling, arXiv:2512.10200, Theorem 1, in the present case; (2.4) makes the proof self-contained.)
+
+*Step 3: K(Γ) = 0.* Let `θ = K(ln Γ)`. As `K` is Killing, `0 = 𝓛_K(Γβ)` gives `d(Γ|β|²) = 𝓛_Kβ = −θβ`. Since `S = 0`, `∇_aK_b = ½(φ_aK_b − φ_bK_a)`; hence `K^a∇_aφ_b = ∂_bθ − ½θφ_b + ½|φ|²K_b` and `−Ric(K,·) = ∇²K = ½(∇·φ)K − ½dθ`. On the other hand (2.1) gives
+`Ric(K,·) = ½Γ|β|²β + dθ + ½|φ|²K − ½|b|²K`, because `(b·K)b = |b|²K` (where `β ≠ 0` one has `b ∥ β`, and where `β = 0` both sides vanish). Insert `∇·φ` from Step 2 and `(φ·β)K = θβ`: the difference of the two expressions for `Ric(K,·)` is `½(dθ + θβ)`. So
+`dθ = −θβ` everywhere on `H`, also at zeros of `β` (check2 (b)). If `θ` were non-zero somewhere it would be non-zero everywhere and `β = −d ln|θ|` would be exact. So `θ = 0`, and `G₀ := Γ|β|²` is a constant, positive because `β ≢ 0`; `β` has no zeros.
+So `b = fβ` with a smooth `f`. From (2.3), `d(Γb) = Γβ∧b = 0`, hence `d(Γf) = gβ` for some function `g`; from `∇·b = 0` and `∇·β = −φ·β = 0`, `β·∇f = 0`, so `g|β|² = 0`. Thus `Γf = p` is constant, and `p ≠ 0` since the Maxwell field is not zero.
+Equation (2.2) becomes `∇²Γ = G₀(p²/Γ² − 1)`.
+
+*Step 4: reduction to a surface.* On the universal cover `H̃` write `β = dz`. The complete field `K` satisfies `K(z) = G₀`, so its flow gives `H̃ = R×N`, `N = {z=0}` connected and simply connected, and
+`γ = (Γ/G₀)dz² + g_N` with `Γ` and `g_N` independent of `z`; `N` is closed in `H̃`, hence complete. Let `w = √Γ`. For a metric `(w²/G₀)dz² + g_N` one has `Ric|_N = K_N g_N − ∇∇w/w`. On `TN`: `h_i = −2∂_iw/w`, `∇_iβ_j = 0`, `b_i = 0` and `|b|² = G₀p²/w⁶`, so the right-hand side of (2.1)
+is `2∇_i∇_jw/w + (G₀p²/w⁶)g_ij`. Hence `K_N g_N = 3∇∇w/w + (G₀p²/w⁶)g_N`. The trace-free part and the trace of this equation, and `∇²Γ = 2wΔ_Nw + 4|∇w|² = G₀(p²/w⁴ − 1)`, give (check2 (e), for an arbitrary surface `N`)
+
+    (2.5)  ∇∇w = ½(Δ_N w) g_N ,   Δ_N w = [G₀(p²/w⁴ − 1) − 4|∇w|²]/(2w) ,   K_N = (3/2)Δ_N w/w + G₀p²/w⁶ .
+
+*Step 5: w is constant.* Let `W = |∇w|²`. By (2.5) `dW = Δ_N w dw`, and `w²W + ¼G₀(p²w⁻² + w²)` has zero differential, so it is a constant `c` and `W = (G₀/4w⁴)(w² − α₁)(α₂ − w²)`, `α₁α₂ = p²`. Suppose `w` is not constant. Then `0 < α₁ < α₂`.
+The integral curves of `−∇w/|∇w|` are geodesics (first equation in (2.5)); along them `dw/ds = −√W(w)`, and since the roots of `W` are simple they reach `w² = α₁` after a finite distance, at a point `p₁` of the complete surface `N`. Along every unit-speed geodesic from `p₁`
+one has `w'' = ½W'(w)`, `w' = 0` and `w = √α₁` initially; so `w = ω(s)` with `ω'² = W(ω)`, the same function in all directions, and by (2.5) the metric in geodesic polar coordinates is `ds² + (ω'(s)/ω''(0))² dϑ²`, `0 < s < s*`, where `ω(s*) = √α₂`. All these geodesics reach, at `s = s*`, critical points of `w`; these are isolated
+(`∇∇w = ½Δ_Nw g_N ≠ 0` there), so it is one point `p₂`. The map `ϑ ↦` direction of arrival at `p₂` is a covering of the circle of directions, of some degree `k ≥ 1`, and it multiplies angles by `|ω''(s*)|/ω''(0)`. Hence `|ω''(s*)|/ω''(0) = k ≥ 1`. But `ω'' = ½W'(ω)`,
+`W'(√α₁) = G₀(α₂−α₁)/(2α₁^{3/2})` and `|W'(√α₂)| = G₀(α₂−α₁)/(2α₂^{3/2})`, so the ratio is `(α₁/α₂)^{3/2} < 1`. Contradiction; `w` is constant.
+
+*Step 6: conclusion.* `Γ` is constant, `p² = Γ²`, `β = h` is parallel, `b = ±h`, `K_N = G₀/Γ = |h|² > 0`, so `N` is the round sphere of radius `1/|h|` and `H̃ = R×S²` with `γ = dy² + |h|⁻²dΩ²`, `h = |h|dy`, `F̂ = ±(√3/2)|h|⁻¹ vol_{S²}` (`vol_{S²}`: the unit sphere). This is AdS₃×S² with AdS₃ radius
+`2/|h|`. Deck transformations preserve `dy`, `F̂` and the orientation, so they are `(y,q) ↦ (y+c, Rq)` with `R ∈ SO(3)`; one with `c = 0` has a fixed point, so it is trivial. The set of the numbers `c` is discrete (if `c_n → c` for distinct deck transformations, the points `(y+c_n, R_nq)` accumulate because S² is compact, contradicting proper discontinuity) and not `{0}` since `H` is compact. The deck group is therefore infinite cyclic, and since SO(3) is connected `H = S¹×S²`. ∎
+
+This removes the U(1)² assumption from the AdS₃ result of 0907.0410 and settles, in this theory, the question left open in 2512.10200 (Section on AdS₃) whether regular non-trivial warped products with AdS₃ exist: they do not.
+
+## 3. h exact, U(1)² symmetry: reduction, first integrals, axes
+
+Let U(1)² act effectively, preserving the data.
+
+**Orbit space.** *Either the action is free and `H = T³`, or the orbit space is a closed interval; over its interior the action is free, and over each end a circle subgroup of U(1)² has fixed points; then `H` is S³, a lens space or S¹×S².* This is standard (0907.0410 quotes
+it as well); a short argument: the isotropy group `I` of a point acts faithfully on the slice, preserving orientation together with the trivial action on the orbit directions. On a 2-dimensional orbit the slice is a line, and a non-trivial `I` would act by a reflection of the line and trivially on
+the tangent space of the orbit, reversing orientation; so `I = 1`. On a 1-dimensional orbit the slice is a plane and `I ⊂ SO(2)` is one-dimensional, so `I = SO(2)`. A fixed point would embed U(1)² in SO(3), impossible. So the orbit space is a compact 1-manifold, with boundary points the circle orbits. If it is a circle, `H` is a principal
+U(1)²-bundle over S¹, i.e. T³. If it is an interval, `H` is a union of two solid tori.
+
+**T³ does not occur.** On the free part the metric can locally be written `γ = dσ²/τ + λ_ij(σ)dx^i dx^j`, `τ = det λ` (cross terms are removed by shifting `x^i`). Here `√γ = 1` and `R^i_j = −½ d/dσ(τλ⁻¹ dλ/dσ)^i_j`. Let `b_n` be the component of `b` normal to the orbits and a dot denote `d/dσ`. The torus trace of (1.6) and (1.5) read
+`−½τ̈ = ½τ̇Γ̇/Γ + e²/Γ² + ½|b|² + (3/2)b_n²` and `τΓ̈ + τ̇Γ̇ = −2 + 2e²/Γ + Γ|b|²`. Hence, with `Q = Γτ`,
+
+    (3.0)  Q̈ = −2 − 3Γ b_n² < 0 .
+
+If `H = T³`, the 1-form `dσ = √τ ds` is globally defined and nowhere zero on the orbit circle, so `Q` is a function on a circle with negative second derivative with respect to `σ` everywhere; impossible at its minimum. ∎ (Independent check of (3.0): check3 (d).)
+
+**Reduction.** Now the orbit space is an interval. Let `∂₁,∂₂` be a basis of the Lie algebra of U(1)², and define `σ` by `dσ = vol(·,∂₁,∂₂)`. This 1-form is invariant and annihilates the orbits, so it is pulled back from the orbit interval and is exact; it vanishes exactly on the axes; `σ` is a smooth invariant function, with range `[σ₁,σ₂]`, critical exactly on the two axes, and
+
+    (3.1)  γ = (Γ/Q)dσ² + λ_ij(σ)dx^i dx^j ,   Q = Γτ ,   τ = det λ ,   vol = dσ∧dx¹∧dx² .
+
+*Case e ≠ 0.* `A` is invariant. `F̂(∂₁,∂₂)` is constant (closedness and invariance) and vanishes on an axis, so by (1.7) `A` has no `dσ` component: `A = ψ_i(σ)dx^i`. Let `' = Q d/dσ`, `ε = [[0,1],[−1,0]]`, `u = ψᵀλ⁻¹ψ`, `p = (ln τ)'`. Then (1.7)–(1.9) are equivalent to
+(check3 (a))
+
+    (3.2)  ψ' = 2e λεψ
+    (3.3)  (λ⁻¹λ')' = −3λ⁻¹ψ'ψ'ᵀ − (e²τ − ψ'ᵀλ⁻¹ψ')·1
+    (3.4)  (QΓ̇/Γ)' = Q(−2 + 2e²/Γ) + ψ'ᵀλ⁻¹ψ'
+    (3.5)  the σσ-equation (constraint).
+
+Consequences (check3 (b)): `Q̈ = −2`, so `Q = (σ₂−σ)(σ−σ₁)`; put `κ = σ₂ − σ₁ > 0`. The **matrix**
+
+    (3.6)  K = λ⁻¹λ' − ½p·1 + 3e εψψᵀ   is constant and traceless,
+
+    (3.7)  λK − Kᵀλ = 3e τu ε ,      p' = −2e²τ(1+2u) ,
+    (3.8)  −2κ² + (3/2)p² + 6e²τ(1+4u) + tr K² − 6e ψᵀKεψ = 0 .
+
+(The matrix `K` has nothing to do with the vector field `K` of Sections 2, 8 and 10. All formulas of this section: check3b, symbolic.) (3.6) follows from (3.3) with `ε(ψ'ψᵀ) = εψψ'ᵀ − (ψ'ᵀεψ)1` and `ψ'ᵀεψ = 2eτu`; (3.8) is the constraint.
+
+**Axes.** Let `v₊` (`v₋`) be the generator that vanishes on the axis `σ = σ₂` (`σ₁`). Near `σ = σ₂` invariant smooth functions are smooth functions of `s = σ₂ − σ`: they are smooth functions of `ρ²`, `ρ` the distance to the axis (Whitney's theorem on even functions [S]), and `s` is a smooth function of `ρ²` with non-zero derivative, since `|dσ|² = Q/Γ`.
+In a basis `(v₊, w)`: `λ(v₊,v₊) = s·L(s)`, `λ(v₊,w) = s·M(s)`, `L(0)>0`, `λ(w,w)(0) > 0`, `A(v₊) = O(s)`. Since `Q∂_σ = −(κ s + O(s²))∂_s`, one gets `λ'v₊ = −κλv₊ + O(s²)` in components, and because `λ⁻¹ = O(1/s)` only in the `v₊v₊` entry,
+`λ⁻¹λ'v₊ → −κv₊`; also `p → −κ`, `ψᵀv₊ → 0`. In the same way at `σ₁` with `+κ`. As `K` is constant,
+
+    (3.9)  K v₊ = −(κ/2)v₊ ,    K v₋ = +(κ/2)v₋ .
+
+So `v₊` and `v₋` are linearly independent: **S¹×S² is excluded, and `H` is S³ or a lens space**. (This also holds for `ψ = 0`.)
+
+Choose the basis `∂₁ ∝ v₊`, `∂₂ ∝ v₋`, `K = diag(−κ/2, κ/2)`. Rescaling `∂₂` by a constant rescales `σ` by the same constant (a negative constant reverses `σ`), so we can also set `κ = 2`, `σ ∈ [−1,1]` with `v₊` vanishing at `σ = 1`, `Q = 1−σ²`, `vol = dσ∧dx¹∧dx²`. The remaining freedom is `(∂₁,∂₂) → (c∂₁, c⁻¹∂₂)`, `c ≠ 0`. In this normalisation (3.2), (3.6), (3.7) read
+
+    (3.10)  λ₁₁' = ½(p−2)λ₁₁ − (3/2)ψ₁ψ₁' ,   λ₂₂' = ½(p+2)λ₂₂ − (3/2)ψ₂ψ₂' ,   2λ₁₂ = 3eτu ,   p' = −2e²τ(1+2u) ,
+            ψ₁' = 2e(λ₁₁ψ₂ − λ₁₂ψ₁) ,   ψ₂' = 2e(λ₁₂ψ₂ − λ₂₂ψ₁) ,   τu = λ₁₁ψ₂² − 2λ₁₂ψ₁ψ₂ + λ₂₂ψ₁² .
+
+((3.6) also contains `λ₁₂' = ½pλ₁₂ − ¾(ψ₁ψ₂)'`; it is not needed below, since the uniqueness proof uses only necessary conditions.)
+
+## 4. The explicit family D(Γ₊,Γ₋,E)
+
+Let `Γ₊,Γ₋ > 0`, `E = e² > 0`, `E² ≤ Γ₊Γ₋`. Let `x ∈ [0,1]`, `y = 1−x`, `φ¹,φ²` of period 2π, on `S³ = {|z₁|²+|z₂|²=1}`, `z₁ = √y e^{iφ¹}`, `z₂ = √x e^{iφ²}`. Define
+
+    Γ   = Γ₊x² + Γ₋y² + (4Γ₊Γ₋/E − 2E)xy
+    P₁  = Γ₊³x³ + 3EΓ₊²x²y + 3Γ₊(3Γ₊Γ₋−2E²)xy² + E³y³
+    P₂  = Γ₋³y³ + 3EΓ₋²xy² + 3Γ₋(3Γ₊Γ₋−2E²)x²y + E³x³
+    γ   = Γdx²/(xy) + (4/Γ²)[ yP₁(dφ¹)² + xP₂(dφ²)² + 6xy(Γ₊Γ₋−E²)(Γ₊x²+Γ₋y²−Exy) dφ¹dφ² ]
+    A   = (2√(Γ₊Γ₋−E²)/(eΓ)) [ y(2Γ₊x−Ey)dφ¹ + x(2Γ₋y−Ex)dφ² ]
+    ds² = Γ(−r²dv² + 2dvdr) + γ ,     𝓕 = (√3/2)( e dr∧dv + dA ) ,
+
+with `e = +√E > 0` and orientation `dx∧dφ¹∧dφ²`. Solutions with `e < 0` are obtained by `(e, orientation) → (−e, opposite orientation)` with `γ, Γ, A` unchanged (Section 1). Here `σ = 2x−1`.
+
+**Proposition 4.1 [P].** For all these parameters the data are smooth on S³ and solve (1.7)–(1.9). `F̂ ≡ 0` iff `E² = Γ₊Γ₋`. The dyonic members have non-constant `Γ`.
+
+*Proof.* The equations are rational identities in `(x,Γ₊,Γ₋,E)`; `check4_family.py` verifies all of them symbolically (Γ equation, Maxwell, all Ricci components); an independent high-precision check of the full 5D Einstein and Maxwell–Chern–Simons equations is in `verify_family_5d.py`.
+*Positivity.* `4Γ₊Γ₋/E − 2E ≥ 2E > 0` and `3Γ₊Γ₋ − 2E² ≥ E² > 0`, so `Γ, P₁, P₂ > 0` on `[0,1]`. Moreover `det λ = 16E³xy/Γ > 0` for `0<x<1`. So `γ` is positive definite there.
+*Axes.* At `y → 0`, `λ₁₁ = 4Γ₊y(1+O(y))` and the distance `ρ` to the axis satisfies `ρ² = 4Γ₊y(1+O(y))`; `λ₁₁, λ₁₂` are `y` times a smooth function of `y`, `λ₂₂(1) = 4E³/Γ₊² > 0`, `A₁` is `y` times a smooth function. These are the conditions for smoothness at an axis with `φ¹` of period 2π. The other axis is the same with `x↔y`, `Γ₊↔Γ₋`.
+*Constant Γ.* `Γ(1) = Γ₊`, `Γ(0) = Γ₋`; constancy needs `Γ₊=Γ₋=:g` and `4g²/E − 2E = 2g`, i.e. `(2g+E)(g−E) = 0`, so `E = g`, the electric case. ∎
+
+Facts used later: `u = |A|²` equals `(Γ₊Γ₋−E²)/E²` at `x = 0` and at `x = 1`. The map `x↔y`, `φ¹↔φ²` identifies `D(Γ₊,Γ₋,E)` with `D(Γ₋,Γ₊,E)`, preserving orientation. Otherwise different parameters give non-isometric data. If `Γ` is not constant, the identity component of the symmetry group of a member is exactly U(1)² (its orbits have dimension at most 2; a compact connected group that acts effectively by isometries with such orbits and has dimension at least 3 is SO(3), of rank 1 [S]).
+So an isometry between two members maps axes to axes, and `Γ = −1/F` on the two axes and `E = (ΔΓ)²` are invariants. If `Γ` is constant, `Γ₊ = Γ₋ = E`.
+Overall scaling is `(Γ₊,Γ₋,E) → ℓ²(Γ₊,Γ₋,E)`.
+
+**Electric limit = 2009 family.** For `Γ₊ = a²`, `Γ₋ = b²`, `E = ab` one gets `Γ = (ax+by)²`, `A = 0`, `γ = (ax+by)²dx²/(xy) + 4[a³y(dφ¹)² + b³x(dφ²)²]/(ax+by)`, which is eq. (inhomS3) of 0907.0410 (check4, last line).
+
+**How it was found.** In the variables of Section 3 (`τ = det λ = (1−σ²)/Γ`, `' = (1−σ²)d/dσ`, `p = (ln τ)'`), `U = e²τu = −(p'+2e²τ)/4` and `z = eψ₁ψ₂ = (4+4e²τ+4p'−p²)/8` are functions of `Γ` alone and the whole system reduces to `U²(1+6z) − z'²/4 = 4e²τz²`. A positive quadratic `Γ = g₀+g₁σ+g₂σ²` solves it (non-trivially, `E>0`) iff `E² + E(g₀−g₂) = 2(g₀+g₂)² − 2g₁²`. This is motivation only; the proofs do not use it.
+
+## 5. Completeness for e ≠ 0
+
+**Proposition 5.1 [P].** Let data with `h` exact and `e ≠ 0` on `H = S³` or a lens space be invariant under an effective U(1)² action. Then the pull-back to S³ is, up to isometry and up to the symmetry `(e, orientation) → (−e, opposite orientation)`, `D(Γ₊,Γ₋,E)` for some `Γ₊,Γ₋>0`, `0<E²≤Γ₊Γ₋`.
+
+*Proof.* If `e < 0` replace `(e, orientation)` by `(−e, opposite orientation)`; so let `e > 0`. Normalise as at the end of Section 3; let `s = 1−σ`, so `' = −s(2−s)d/ds`. By smoothness at the axis `σ=1` there are functions `L,M,N,Ψ,Φ,P`, smooth on `[0,δ]`, with
+
+    (5.1)  λ₁₁ = sL, λ₁₂ = sM, λ₂₂ = N, ψ₁ = sΨ, ψ₂ = Φ, p = −2 + sP ,   L(0), N(0) > 0
+
+(for `p`: `p = Q̇ − QΓ̇/Γ` with `Q = s(2−s)`). Then (3.10) is equivalent to (check5 (a))
+
+    (5.2)  (2−s)L_s = L − ½PL + 3eΨR₁ ,   (2−s)N_s = −½PN + 3eΦR₂ ,   (2−s)Φ_s = −2eR₂ ,
+           (2−s)(sΨ)_s = −2eR₁ ,          (2−s)(sP)_s = 2e²(LN − sM² + 2Ω) ,      M = (3/2)eΩ ,
+           R₁ = LΦ − sMΨ ,  R₂ = MΦ − NΨ ,  Ω = LΦ² − 2sMΨΦ + sNΨ² .
+
+(The equation for `M` is linear in `M` with coefficient `1+3esΨΦ`, so `M` is a smooth function of the other unknowns near `s = 0`.)
+
+*Uniqueness at the axis.* Given `(L,N,Φ)(0) = (L₀,N₀,Φ₀)`, (5.2) has at most one solution continuous on `[0,δ]`. Write `X = (L,N,Φ)`, `Y = (Ψ,P)`. Then `X = X₀ + ∫₀ˢ f(s',X,Y)ds'` and, since `sY → 0`, `Y(s) = s⁻¹∫₀ˢ g(s',X,Y)ds'` with `f,g` smooth and `∂g/∂Y = O(s)`.
+For two solutions with the same data let `a = sup|X−X̃|`, `b = sup|Y−Ỹ|` on `[0,s]`. Then `a ≤ Cs(a+b)`, `b ≤ C(a + sb)`, so for small `s` first `b ≤ 2Ca` and then `a ≤ C's a`, so `a = b = 0`.
+On `−1<σ<1` the system (3.10) is a regular ODE for `(λ₁₁,λ₂₂,ψ₁,ψ₂,p)` as long as `λ₁₂` is determined by `2λ₁₂ = 3eτu`; more simply, (3.2), (3.6) and `p' = −2e²τ(1+2u)` form a regular first-order system for `(λ,ψ,p)` with polynomial right-hand sides (`λ' = λK + ½pλ − 3eλεψψᵀ`, `K` fixed). So two solutions that agree near `s=0` agree on `(−1,1)`.
+
+*Every axis datum is realised by the family.* Let `(e,L₀,N₀,Φ₀)` be the data of the given solution. Put
+
+    (5.3)  Γ₊ = 2/(L₀N₀) ,   E = e² ,   Γ₋ = E²(1 + Φ₀²/N₀)/Γ₊ .
+
+Then `Γ₊Γ₋ ≥ E²`. In `D(Γ₊,Γ₋,E)` use coordinates `x^i` with `φ¹ = a₁x¹`, `φ² = a₂x²`, `a₁² = L₀/(2Γ₊)`, `a₁a₂ = 1/(2E^{3/2})` (then `vol = dσ∧dx¹∧dx²`, `κ = 2`, and `∂₁,∂₂` vanish at `σ = 1, −1`, so the normalisation of Section 3 holds). Its axis data are
+`L(0) = a₁²·2Γ₊ = L₀`, `N(0) = a₂²·4E³/Γ₊² = N₀`, `Φ(0)²/N(0) = u(x=1) = (Γ₊Γ₋−E²)/E² = Φ₀²/N₀`; the sign of `Φ(0)` can be chosen by `(x¹,x²) → (−x¹,−x²)`. By uniqueness the given solution and this member coincide for `−1<σ<1`: same `λ, ψ`, and `Γ = Q/τ`.
+(As an extra check, `check5_completeness.py`(b) compares the power series of the two at the axis, exactly, to order 14 for random data.)
+
+*Global identification.* The coordinates `x^i` are determined up to the lattice. In the member, `∂_{φ¹}` and `∂_{φ²}` are the generators of 2π-periodic rotations about the two axes, by smoothness of the metric. If `H` has U(1)² lattice `Λ ⊃ ⟨2πv₊,2πv₋⟩` (`v_±` normalised in this way), then `H = S³/(Λ/⟨2πv₊,2πv₋⟩)`,
+where S³ is the simply connected cover with lattice `⟨2πv₊,2πv₋⟩`. The identification found above is an equivariant isometry between the open dense sets `−1<σ<1` of the cover and of the member. The complements consist of two circles, so it extends to the metric completions, i.e. to an isometry of S³, which is smooth (Myers–Steenrod [S]);
+by continuity it identifies all data. So the data pull back to `D(Γ₊,Γ₋,E)`. ∎
+
+Conversely every quotient of a member by a finite group of data-preserving isometries acting freely is a solution. With `U(1)²` symmetry the group is a finite cyclic subgroup of U(1)², acting freely, and `H` is a lens space.
+
+*Remark (quotients with less symmetry).* If `Γ₊ = Γ₋` the maps `(z₁,z₂) → (−z₂, z₁)`, i.e. `(x,φ¹,φ²) → (1−x, φ²+π, φ¹)`, and more generally `(z₁,z₂) → (αz₂, βz₁)`, `|α|=|β|=1`, preserve the data and the orientation. Together with suitable cyclic subgroups of U(1)² they generate finite groups acting freely
+(for example the binary dihedral groups, or the cyclic group of order 4 generated by the first map); the quotients are prism manifolds or lens spaces L(4m,2m+1). If in addition `E < Γ₊`, `Γ` is not constant and the symmetry group of the quotient data has dimension 1. So a horizon, even a lens-space horizon, need not have U(1)² symmetry; but these examples are locally isometric to Theorem 1(2).
+
+## 6. e = 0 with U(1)²: no solutions
+
+Let `e = 0`. By (1.4) `ζ = Γb` is closed and invariant. As before `F̂(∂₁,∂₂) = 0`, so `ζ = c_i dx^i` with constants `c_i` (closedness). On an axis `ζ(v) = 0` for the generator `v` that vanishes there. If `v₊,v₋` are independent then `ζ = 0` and the Maxwell field vanishes.
+Otherwise (S¹×S²) let `∂₁ ∝ v₊ ∝ v₋`, `ζ = c dx²`, `c ≠ 0`. By (3.0) again `Q̈ = −2` and `Q` vanishes at both axes. The torus part of (1.6), multiplied by `−2ΓQ`, reads `(λ⁻¹λ')' = 3τλ⁻¹ζζᵀ − 2τ(ζᵀλ⁻¹ζ)1` with `ζ = (0,c)ᵀ`, i.e. (check3 (c))
+
+    (6.1)  (λ⁻¹λ')' = −3c²[[λ₁₁,λ₁₂],[0,0]] + c²λ₁₁·1 .
+
+The (2,1) entry gives `(λ₁₁λ₁₂' − λ₁₂λ₁₁')/τ = const`. Near an axis `λ₁₁ = sL`, `λ₁₂ = sM`, `' = O(s)d/ds`, so the numerator is `s²(LM'−ML') = O(s³)` while `τ ~ s`; the constant is 0. So `λ₁₂/λ₁₁` is constant and a change of basis `∂₂ → ∂₂ − const·∂₁` gives `λ₁₂ = 0` (and `ζ` is unchanged).
+Then `(ln λ₁₁)'' = −2c²λ₁₁` and `(ln λ₂₂)'' = c²λ₁₁`, so `(ln λ₁₁ + 2 ln λ₂₂)'` is constant. At `σ₂` it tends to `−κ` and at `σ₁` to `+κ` (because `λ₁₁ ~ s`, `λ₂₂ → const > 0`), with `κ>0`. Contradiction. ∎
+
+(For ξ = 1 this was deduced in 1306.2517 from 1104.2260 and 0907.0410; the argument here is elementary and does not use the quadratic form of `Γ`.)
+
+Sections 2–6 prove Theorem 1.
+
+## 7. Γ constant, and symmetry groups of dimension ≥ 2: proof of Theorem 2(b),(c)
+
+**7.1 Γ constant, e ≠ 0, A ≢ 0: impossible.** Let `Δ = e/Γ` (constant). By (1.8) `u = |A|²` is constant, positive. The unit field `n = A/|A|` satisfies `curl n = κ₀n`, `κ₀ = 2Δ`, `∇·n = 0`, so `∇_n n = ½∇|n|² − n×curl n = 0`, and `∇n = D + ½κ₀J` with `D` symmetric, trace-free on `n^⊥`, `D(n,·)=0`, `J` the rotation of `n^⊥`.
+Let `±μ` be the eigenvalues of `D`. The Raychaudhuri equation `Ric(n,n) = −tr((∇n)²) = −2μ² + ½κ₀²` with `Ric(n,n) = Δ²(½ − 2u)` from (1.9) gives `μ² = Δ²(¾ + u) > 0`. So `μ` is a non-zero constant and there is a smooth local orthonormal frame `e₀ = n`, `De₁ = μe₁`, `De₂ = −μe₂`.
+By (1.9) `Ric` is a multiple of `γ` on `n^⊥` and `Ric(n,e_i) = 0`. In three dimensions `R(X,n)n` for `X ⊥ n` is then a multiple of `X`; since `(D+½κ₀J)² = (μ²−¼κ₀²)1`, the trace-free part of `∇_n(∇n) = −(∇n)² − R(·,n)n` gives `∇_nD = 0`, so `∇_{e₀}e₁ = ∇_{e₀}e₂ = 0`.
+With `⟨∇_{e₁}e₁,e₂⟩ = p₁`, `⟨∇_{e₂}e₂,e₁⟩ = p₂`, one computes `R(e₁,e₂)e₀ = 2μ(p₁e₁ + p₂e₂)`; its contractions are the components `Ric(e₂,e₀)`, `Ric(e₁,e₀)`, which vanish, so `p₁ = p₂ = 0`. The frame then satisfies `[e₁,e₂] = −κ₀e₀`, `[e₀,e₁] = −μe₁ − ½κ₀e₂`, `[e₀,e₂] = μe₂ + ½κ₀e₁`,
+whose Ricci tensor is `diag(½κ₀² − 2μ², 0, 0)` (check2 (c)). But (1.9) gives `Ric(e₁,e₁) = ½Δ²(1+8u) > 0`. Contradiction. ∎
+
+**7.2 Γ constant, e = 0: impossible.** By (1.5) `|b|² = 2/Γ =: X` is a positive constant; `b` is closed and divergence-free. For `n = b/√X`: `∇_an_b = k_ab` is symmetric, tangent to the leaves `n^⊥`, trace-free, and `0 = |k|² + Ric(n,n)`, `Ric(n,n) = X − (3/2)X`, so `|k|² = X/2`. The Gauss equation gives the leaf curvature
+`2𝒦 = R − 2Ric(n,n) − |k|² = (3/2)X + X − ½X = 2X`, so the leaves (complete, orientable) are round spheres. The Codazzi equation gives `div k = Ric(n,·)|_{n^⊥} = 0`. A trace-free divergence-free symmetric tensor on S² vanishes [S], so `X = 0`. Contradiction. ∎
+
+**7.3 Γ constant, e ≠ 0, A = 0.** `Ric = (e²/2Γ²)γ`, so `H` is a round spherical space form `S³/G`. This proves Theorem 2(b).
+
+**7.4 Symmetry group of dimension ≥ 2.** Let 𝒢 be the identity component of the symmetry group of the data, a compact connected Lie group of dimension ≥ 2. Either it contains a torus U(1)² (then Theorem 1 applies), or its rank is 1 and its Lie algebra is su(2). If it acts transitively, `Γ` is constant and Theorem 2(b) applies. Otherwise its principal orbits are two-dimensional
+(su(2) has no two-dimensional subalgebra, so there are no one-dimensional orbits), and since `−1 ∈ SU(2)` acts trivially on them the group acts through SO(3). As `H` is orientable the principal orbits are spheres; the other orbits are fixed points or projective planes. If the orbit space is a circle, the gluing map commutes with SO(3), so it is ±1 on S²,
+and orientability excludes −1: `H = S¹×S²`. If it is an interval, the ends are pole/pole (`H = S³`), pole/RP² (`RP³`) or RP²/RP² (`RP³#RP³`); the last two have the double covers S³ and S¹×S², to which the data and the action lift. So we may assume `H = S³` or `H = S¹×S²` (if `Γ` is constant on the cover it is constant on `H`), and [S]
+
+    (7.1)  γ = ds² + f(s)²dΩ² ,   Γ = ψ(s)² ,   F̂ = (√3/2)k vol_{S²} ,  k constant.
+
+*e = 0.* On S³, `k = 0` by smoothness at a pole. On S¹×S², `k ≠ 0`, and (1.6) gives `(ψ²ff')' = ψ²(1 − k²/f²)`. At a maximum of `f` this yields `f² ≤ k²`, at a minimum `f² ≥ k²`, so `f ≡ |k|`; then the `ss`-equation gives `ψ''/ψ = 1/(4k²) > 0`, impossible for periodic `ψ`.
+
+*e ≠ 0.* The invariant 1-form `A` is `A_s(s)ds`, so `dA = 0`, and `A = 0`, `F̂ = 0` by (1.7). The `ss` and tangential components of (1.9) are
+
+    (7.2)  f''/f + ψ''/ψ = −e²/(4ψ⁴) ,     ff'' + f'² + 2ψ'ff'/ψ + e²f²/(2ψ⁴) = 1 .
+
+Put `U = f²ψ⁶ [ (ff')(ψ'/ψ³)' − (ψ'/ψ³)(ff')' ]`. Then (7.2) implies the identity (check6 (a), exact)
+
+    (7.3)  U' = −4 f²ψ² ψ'² (1 + 2f'²) .
+
+If `H = S³`, `s ∈ [0,ℓ]` and `f(0) = f(ℓ) = 0`, so the smooth function `U` vanishes at both ends; being monotone it is zero, so `ψ' ≡ 0`. Then `Γ` is constant and Theorem 2(b) applies. If `H = S¹×S²`, `U` is periodic and monotone, hence constant, so `ψ' ≡ 0`, and `f''/f = −e²/(4ψ⁴) < 0` contradicts periodicity of `f`. ∎
+
+## 8. e = 0 without U(1)² symmetry: proof of Theorem 4
+
+Let `h` be exact and `e = 0`, with Maxwell field not identically zero. Put `ζ = Γb`. By (1.4)–(1.6)
+
+    (8.1)  dζ = 0 ,   ∇·b = 0 ,   ∇²Γ = −2 + Γ|b|² ,   R_ab = ∇_a∇_bΓ/Γ − ∂_aΓ∂_bΓ/(2Γ²) + |b|²γ_ab − (3/2)b_ab_b .
+
+The equations are invariant under `b → −b`.
+
+**8.1 b₁(H) = 0 (no symmetry).** Then `ζ = dχ` and `∇·(Γ⁻¹∇χ) = 0`. So `χ` is constant, `b = 0`, and the Maxwell field vanishes: there is no solution. (Also in arXiv:2606.26263.) ∎
+
+From now on let U(1) act effectively on `H`, preserving the data, with generator `K` of period 2π.
+
+**8.2 Orbit space and topology.** At a fixed point the isotropy representation is a faithful homomorphism U(1) → SO(3), so it is the rotation about an axis; the fixed points form finitely many circles, the *axes*. At any other point the isotropy group is finite, fixes the direction of the orbit and preserves the orientation, so it is a cyclic group `Z_α` of rotations of the plane orthogonal to the orbit.
+Hence `B = H/U(1)` is a compact oriented surface; `∂B` is the set of axes, and the exceptional orbits (`α ≥ 2`) are finitely many interior cone points, of orders `α₁,…,α_k`. Let `g` be the genus of `B` and `h₀` the number of boundary circles. If `h₀ ≥ 1` then
+
+    (8.2)  H = #^p (S¹×S²) # L(α₁,β₁) # … # L(α_k,β_k) ,   p = b₁(H) = 2g + h₀ − 1 .
+
+(This is known [S] (F. Raymond's classification of circle actions; the original was not opened). Short argument: the preimage of a properly embedded arc of `B` that avoids the cone points is a 2-sphere. If the arc separates `B` into `B'` and `B''`, then `H = H'#H''`, where `H', H''` are the U(1)-manifolds over `B', B''` obtained by gluing in 3-balls with their rotation; if it does not separate, `H = H'#(S¹×S²)` with `H'` over the surface cut open.
+After `2g+h₀−1` non-separating cuts and further separating ones there remain discs with at most one cone point. Over a disc without cone point `H` is S³. Over a disc with one cone point `H` is a union of two solid tori, and `π₁(H) = Z_α`, because the regular fibre is `α` times the core of the one solid torus and bounds a disc in the other; so `H` is a lens space.)
+So `H` is prime if and only if `p + k ≤ 1` [S] (`S¹×S²` and lens spaces with `α ≥ 2` have non-trivial fundamental groups, and `π₁` of a prime 3-manifold is not a non-trivial free product).
+
+**8.3 Reduction.** On `H* = {K ≠ 0}` let `V = |K|`, `η = K♭/V²`, `v = ln V`, `φ = ln Γ`. Write `γ = V²η² + γ_B`; `γ_B` is a metric on the interior of `B` (smooth in the sense of orbifolds at the cone points; for its behaviour at `∂B` see Section 8.6), `dη = κ vol_B`, orientation `η∧vol_B`. As `𝓛_Kζ = 0` and `dζ = 0`, `c := ζ(K)` is a constant. As `𝓛_K⋆b = 0` and `d⋆b = 0`, the horizontal 1-form `a := ι_K⋆b` is closed. One finds
+`ζ = cη + (Γ/V)⋆_Ba`, `|b|² = c²/(ΓV)² + |a|²/V²`, and (8.1) is equivalent to `da = 0` and (check8 (a), for arbitrary `V, Γ, γ_B, η, a, c`; gradients, products, divergence, Laplacian `Δ` and scalar curvature `R_B` are those of `γ_B`)
+
+    (8.3)  d(ΓV³κ) = 3c a
+    (8.4)  div((Γ/V)a) = −cκ
+    (8.5)  (ΓV)⁻¹div(ΓV∇v) = ½κ²V² + c²/(2Γ²V²) − |a|²/V²
+    (8.6)  (ΓV)⁻¹div(ΓV∇φ) = −2/Γ + c²/(Γ²V²) + |a|²/V²
+    (8.7)  R_B = −½|dφ|² − 2⟨dφ,dv⟩ + |a|²/(2V²) + (3/2)κ²V² − 2/Γ + 7c²/(2Γ²V²)
+    (8.8)  the trace-free part of  ∇∇V/V + ∇∇Γ/Γ − ½dφ⊗dφ + (3/2)a⊗a/V²  vanishes.
+
+For an invariant horizontal 1-form `β` on `H*` the divergence on `H` is `∇·β = V⁻¹div(Vβ)`.
+
+**8.4 c = 0.** Suppose `c ≠ 0`. Then `K` has no zeros, `H* = H`. By (8.3), (8.4)
+
+    ∇·( (ΓV³κ)ΓV⁻²a ) = c( 3Γ|a|²/V² − ΓV²κ² ) ,   so   ∫_H Γ|a|²/V² = ⅓∫_H ΓV²κ² .
+
+Equation (8.5) times `Γ` is `∇·(Γ∇v) = Γ(½κ²V² + c²/(2Γ²V²) − |a|²/V²)`. Its integral over `H` is `0 = ∫_H ( (1/6)Γκ²V² + c²/(2ΓV²) ) > 0`, a contradiction. (Both identities: check8 (b).) So `c = 0`.
+
+**8.5 K has zeros.** Suppose `c = 0` and `K` has no zeros. Adding (8.5) and (8.6) and inserting the result in (8.7) gives (check8 (b))
+
+    R_B = Δ(φ+v) + ½|dφ|² + |dv|² + |a|²/(2V²) + κ²V² .
+
+`B` is a closed oriented 2-orbifold and `a ≢ 0` (otherwise `b = 0`), so by the Gauss–Bonnet theorem for orbifolds [S] its orbifold Euler characteristic `2 − 2g − Σ(1−1/α_i)` is positive. So `|B| = S²`. The closed invariant 1-form `a` of `H` has no periods: its period around a cone point is `1/α_i` times a period in a uniformising disc, so 0, and the complement of the cone points in S² has its fundamental group generated by loops around them.
+So `a = dβ̃` with an invariant smooth function `β̃` on `H`, and (8.4) says `∇·(ΓV⁻²∇β̃) = 0` on the closed manifold `H`. So `β̃` is constant, `a = 0`. Contradiction.
+
+So `K` has zeros. The function `V³κ = ⋆(K♭∧dK♭)` is smooth on `H` and vanishes on the axes; by (8.3) with `c = 0`, `ΓV³κ` is constant on the connected set `H*`. So `κ = 0`: `K` is orthogonal to surfaces. By 8.1 `b₁(H) ≥ 1`, and by (8.2) it remains to exclude the case `g = 0, h₀ = 2, k = 0`: `B` is an annulus and the action is free outside of the two axes, `H = S¹×S²`.
+
+**8.6 The annulus: reduction to one harmonic function.** *Regularity at the axes.* In Fermi coordinates `(s,ψ,x₃)` about an axis (`s` the distance to it, `K = ∂_ψ` after a shift of `ψ` that depends on `x₃`) the metric is `ds² + V²(dψ + A dx₃)² + C²dx₃²`, where `A`, `C² > 0` and `V²/s² > 0` are smooth functions of `(s²,x₃)`. So `γ_B = ds² + C²dx₃²`: `B` is a smooth surface with boundary, and `γ_B`, `Γ` and `V` are smooth up to `∂B`, with `V = s·(1 + O(s²))`.
+
+*The potential.* `H = S¹×S²`, and the axes are the circles `S¹×{pole}`; each of them generates `H₁(H)`. So the class of a closed 1-form in `H¹(H;R)` is detected by its integral over an axis; and `a = ι_K⋆b` vanishes on the axes. So `a = dβ̃` with a smooth invariant function `β̃` on `H`, constant on each axis: `β̃ = β₁, β₂`. As `dβ̃ = 0` along the axes, `β̃ − β_i = O(s²)`, `s` the distance to the axis. If `β₁ = β₂`, multiply (8.4) (`div((Γ/V)dβ̃) = 0`) by `β̃ − β₁` and integrate over `B`; the boundary terms vanish (`V ~ s`), so `β̃` is constant, `b = 0`: contradiction.
+Let `2R = β₂ − β₁`; after `b → −b` and adding a constant to `β̃`, `R > 0`, `β̃ = −R` on the first and `β̃ = R` on the second axis.
+
+*The image is a geodesic.* On `H*` the equations (8.5), (8.4) read `∇·(Γ∇lnV) = −Γ|dβ̃|²/V²`, `∇·(ΓV⁻²∇β̃) = 0`. They say that `w = β̃ + iV` is a harmonic map with weight `Γ` into the upper half plane, so they are preserved by the isometries `w ↦ −1/(w±R)`: they also hold for `V_± = V/|w±R|²`, `β̃_± = −(β̃±R)/|w±R|²`. Let
+
+    Ξ = ln(V_+V_−) = ln[ V² / ( (V²+(β̃+R)²)(V²+(β̃−R)²) ) ] ,   ∇·(Γ∇Ξ) = −Γ( |dβ̃_+|²/V_+² + |dβ̃_−|²/V_−² ) ≤ 0
+
+(check8 (b)). `Ξ` extends smoothly over the axes: near the first axis an invariant smooth function is a smooth function of `ϱ² = x₁²+x₂²` and `x₃` in coordinates in which the action is the rotation about the `x₃`-axis [S], so `V² = ϱ²g₁`, `g₁ > 0`, `β̃+R = ϱ²g₂`, and `(β̃+R)²/V² = ϱ²g₂²/g₁` is smooth; the second axis is similar. Integration over `H` gives `dβ̃_± = 0`. At the second axis `β̃_+ = −1/(2R)`; so `β̃_+ = −1/(2R)` everywhere, which is
+
+    V² + β̃² = R² .
+
+So there is a function `θ` on `B`, `0 < θ < π` in the interior, `θ = 0` and `θ = π` on the two boundary circles, with `V = R sin θ`, `β̃ = −R cos θ`, `a = V dθ`; it is smooth up to `∂B`, because `V` is (`θ = arcsin(V/R)` near the first, `π − arcsin(V/R)` near the second circle). Then `|b|² = |dθ|²`, `ζ = Γ⋆_Bdθ`, and (8.4) becomes
+
+    (8.9)  div(Γ∇θ) = 0 .
+
+On the axes `|dV| = 1` (the orbits of `K` have period 2π), so `|dθ| = 1/R` there.
+
+*θ has no critical points.* `∇θ` is non-zero and normal at `∂B`, pointing into `B` at `θ = 0` and out of `B` at `θ = π`. Let `x₀` be an interior critical point. As a non-constant solution of the elliptic equation (8.9), `θ − θ(x₀)` has a finite order of vanishing `m ≥ 2` at `x₀`, and its leading part is, in suitable linear coordinates, a harmonic polynomial of degree `m` [S] (Bers; Hartman–Wintner). So `x₀` is an isolated zero of `∇θ` of index `1 − m ≤ −1`.
+By the Poincaré–Hopf theorem the sum of the indices is `χ(B)` minus the Euler characteristic of the part of the boundary where the field points inwards, i.e. 0. So there is no critical point, and `|dθ| > 0` on `B`.
+
+**8.7 The maximum principle.** Let `Ω = ΓV`, `n = ∇θ/|∇θ|`, and
+
+    (8.10)  ν = R²|ζ|² / ( 4ΓV² + |dΩ|² ) = R²Γ²|dθ|² / ( 4ΓV² + |dΩ|² ) .
+
+The denominator is at least `4ΓV² > 0` in the interior and `Γ²|dV|² = Γ²` on `∂B`; so `ν` is continuous on `B` (up to `∂B`, by the regularity stated in Section 8.6), positive, smooth in the interior, and **`ν = 1` on `∂B`**.
+
+**Lemma 8.1.** In the interior of `B` (more generally on every open set with `dθ ≠ 0`, `V = R sin θ > 0`, where (8.4)–(8.8) hold with `c = κ = 0`, `a = V dθ`)
+
+    (8.11)  Δ ln ν + ⟨∇lnΩ − 2⟨∇lnΩ,n⟩n, ∇ln ν⟩ = (3/Γ)(1−ν)(3ν−1) ,
+
+and at a critical point of `Ω`: `∇∇Ω(n^⊥,n^⊥) = V(3ν−1)`, where `n^⊥` is a unit vector orthogonal to `n`.
+
+*Proof.* Use the metric `q = Vγ_B` and the functions `r = (ΓV)^{1/2}`, `σ = ln tan(θ/2)`, `dσ = dθ/sin θ`. (`r²ds²(AdS₂) + q` is the 4-dimensional Einstein-frame metric obtained by reduction along `K`; its Ricci tensor is `(3/2)∂σ⊗∂σ`, with the scalar field `σ`.) In terms of `q` equations (8.4)–(8.8) are (check8 (c))
+
+    (8.12)  div_q(r²∇σ) = 0 ,  Δ_q r² = −2 ,  ∇∇r = ½(Δ_q r)q − ¾r( dσ² − ½|dσ|²q ) ,  K_q = Δ_q r/r + ¾|dσ|² ,
+
+with the Gauss curvature `K_q`. All operations are now those of `q`. Let `(e₁,e₂)` be the oriented orthonormal frame with `dσ = μ e¹`, `μ > 0`; indices 1, 2 on functions denote derivatives along `e₁, e₂`. Put `ρ = ln r`, `f = |dr|²`, `N = r²μ²`. As `|dσ|²_q = R²|dθ|²_{γ_B}/V³` and `f = |dΩ|²_{γ_B}/(4ΓV²)`,
+
+    (8.13)  ν = N / (4(1+f)) .
+
+By the second and third equation `Δr = −(1+f)/r` and
+
+    (8.14)  ∇∇r(e₁,e₁) = −(1+f)/(2r) − (3/8)rμ² ,   ∇∇r(e₂,e₂) = −(1+f)/(2r) + (3/8)rμ² = (1+f)(3ν−1)/(2r) ,   ∇∇r(e₁,e₂) = 0 .
+
+The last statement of the lemma follows: at a critical point of `Ω = r²`, `f = 0`, `∇∇Ω = 2r∇∇r` is the same bilinear form for `q` and `γ_B`, and `n^⊥ = V^{1/2}e₂`.
+
+Let `Du = Δu − 2(ρ₁u₁ − ρ₂u₂)`. Because `Δ_{γ_B} = VΔ_q` and `r² = ΓV`, the left side of (8.11) is `V·D ln ν`. So (8.11) is equivalent to `D ln ν = 3r⁻²(1−ν)(3ν−1)`. It follows from
+
+    (8.15)  Dρ = −1/r² − 4ρ₁² ,    D ln μ = (3/2)μ² + 6ρ₁² ,    D ln M = μ²[ 3f/(1+f) + (9/16)N/(1+f)² ] ,    M := ½r(1+f) ,
+
+since `ln ν = ln N + ρ − ln(8M)`, `N = r²μ²`, so that `D ln ν = 3Dρ + 2D ln μ − D ln M = 3μ²[1 − 1/N − f/(1+f) − (3/16)N/(1+f)²] = (3μ²/N)(4ν − 1 − 3ν²)`, and `μ²/N = r⁻²`.
+
+*First formula:* `Δρ = Δr/r − |dρ|² = −1/r² − 2|dρ|²`, because `f = r²|dρ|²`.
+*Second:* write `∇e₁ = ω⊗e₂`. Since `dσ` is closed and `div(r²∇σ) = 0`, `ω = (ln μ)₂e¹ − ((ln μ)₁+2ρ₁)e² = −⋆d ln μ − 2ρ₁e²`, and `dω = −K_q vol`. So `Δln μ = K_q − 2div(ρ₁e₁)`, and `div(ρ₁e₁) = ∇∇ρ(e₁,e₁) + ρ₂(ln μ)₂ − ρ₁(ln μ)₁ − 2ρ₁²`, `∇∇ρ(e₁,e₁) = Δr/(2r) − (3/8)μ² − ρ₁²`. With the last equation of (8.12) this gives `Δ ln μ = (3/2)μ² + 6ρ₁² + 2(ρ₁(ln μ)₁ − ρ₂(ln μ)₂)`.
+*Third:* by (8.14) `dM = ½(1+f)dr + r∇∇r(∇r,·) = −(3/8)N(r₁e¹ − r₂e²)`. With `div e₁ = −(ln μ)₁−2ρ₁`, `div e₂ = −(ln μ)₂` and (8.14) one obtains `div(N(r₁e₁ − r₂e₂)) = −N( ¾rμ² + 2f/r )`, so `ΔM = (9/32)Nrμ² + ¾Nf/r`, `DM = (9/32)Nrμ² + (3/2)Nf/r`, and `|dM|² = (9/64)N²f`. ∎
+
+(Independently of this derivation, check8 (c) verifies (8.11) and the Hessian formula exactly in the coordinates `θ, χ`, `dχ = Γ⋆_Bdθ`: the second derivatives of `Γ` and one second derivative of `|dθ|²` are eliminated by the equations, and the difference of the two sides is identically zero in all remaining jets.)
+
+*End of the proof of Theorem 4.* (i) At an interior minimum of `ν` with `ν < 1`, (8.11) gives `(1−ν)(3ν−1) ≥ 0`, so `ν ≥ 1/3`. Hence `ν ≥ 1/3` on `B`. (ii) `u = ln(3ν) ≥ 0` satisfies `Δu + ⟨Y,∇u⟩ = c₀u` with a smooth field `Y` and the continuous function `c₀ = (3/Γ)(1−ν)(e^u−1)/u`. If `u = 0` at an interior point, then `u ≡ 0` by the strong maximum principle (the non-negative function `u` has a zero minimum there, so the sign of `c₀` does not matter), in contradiction to `ν = 1` on `∂B`. So `ν > 1/3` in the interior.
+(iii) `Ω = ΓV` is positive in the interior and zero on `∂B`, so it has a maximum at an interior point. There `∇∇Ω(n^⊥,n^⊥) = V(3ν−1) > 0`. Contradiction. ∎
+
+*Remark.* If `p + k ≥ 2`, the step 8.6 needs that `a` is exact (automatic only for `g = 0`) and that `β̃` takes only two values on the axes, and even if this holds `θ` has critical points (by the same index count, or because of the symmetry at a cone point). There `ν = 0`, the right side of (8.11) is negative, and the argument gives nothing. In fact there are solutions in this case (Theorem 5).
+
+**8.8 Connected sums: numerical solutions [N].** Let `B` be a sphere with `2ℓ` holes centred on the equator, on whose boundaries alternately `θ = 0` and `θ = π`, with the symmetries of the regular `2ℓ`-gon; then `H = #^{2ℓ−1}(S¹×S²)`. Put `R = 1`, `φ = ln Γ`, `P = ln|dθ|²`, `dχ = Γ⋆_Bdθ`, so `γ_B = e^{−P}(dθ² + e^{−2φ}dχ²)`. With `V = sin θ`, `a = V dθ`, `c = κ = 0` equations (8.6)–(8.8) are equivalent to (check8 (e))
+
+    (8.16)  (1/sin θ)(sin θ φ_θ)_θ + ½(e^{2φ})_χχ = 1 − 2e^{−φ−P}
+    (8.17)  sin θ(P_θ/sin θ)_θ + (e^{2φ}P_χ)_χ = 3φ_θ² + 2φ_θP_θ
+    (8.18)  C₁₁ := φ_θθ + ½P_θφ_θ + ¾φ_θ² + cot θ(φ_θ + ½P_θ) − ¼ + e^{2φ}(¼φ_χ² − ½φ_χP_χ) + e^{−φ−P} = 0 ,
+            C₁₂ := φ_θχ + (3/2)φ_θφ_χ + ½(P_θφ_χ + P_χφ_θ) + ½cot θ P_χ = 0 .
+
+A fundamental domain is the rectangle `0≤θ≤π/2`, `0≤χ≤c₁`, with `P = 0` at `θ = 0`, Neumann conditions on the other sides, and `P ~ 2(1−1/ℓ)ln|z|`, `z = π/2−θ + iχ/Γ`, at the corner `(π/2,0)`, which is a pole of the sphere and a critical point of `θ` of order `ℓ`. For given `ℓ` and `c₁` (8.16), (8.17) were solved with hp finite elements (`magnetic/hp_cone.py`; `k` in the program is `ℓ`). `C₁₁` then vanishes at a chosen point for one value of `c₁`, and for this value `C₁₁` and `C₁₂` vanish everywhere up to the truncation error:
+for `ℓ = 2`, `c₁ = 5.90316`, `Γ` between 3.2412 and 4.9653, and `max|C₁₁|` over `0.1 ≤ θ ≤ 1.17` (one-sided limits at the element boundaries included) is `5.4·10⁻³, 1.2·10⁻³, 3.1·10⁻⁴, 7.6·10⁻⁵` for elements of degree 5, 6, 7, 8; for `ℓ = 3`, `c₁ = 9.1749`, `Γ` between 3.396 and 8.084, `max|C₁₁| = 1.1·10⁻², 2.3·10⁻³, 6.0·10⁻⁴` for degree 5, 6, 7. (For larger `θ` the small elements near the pole follow, in which the second derivatives of the finite element functions are less accurate; there `|C₁₁|` decreases with the degree as well, to `1.3·10⁻²` at `3π/8 ≤ θ ≤ 1.2` for `ℓ = 2`, degree 8.)
+An independent spectral code in isothermal coordinates (`magnetic/independent/`) is smooth at the pole and gives the same values of `c₁` and `Γ` to 5 digits for `ℓ = 2` and to 4 digits for `ℓ = 3`; there both components of (8.8) vanish at all interior nodes up to `5.7·10⁻⁸` (`ℓ = 2`) and `1.8·10⁻⁷` (`ℓ = 3`). (All these numbers: `magnetic/evaluate.py`, output `evaluate.txt`.)
+For `ℓ = 2` the existence of the solution is proved in Section 11. For `ℓ = 3` (another horizon on `#⁵(S¹×S²)`, not one of those of Theorem 5) there is only this numerical evidence.
+
+## 9. Relation to the literature
+
+* **0907.0410, Lemma 1** claims: if `ξe ≠ 0`, `F̂ ≢ 0` and `H` is compact, then `ψ = √Γ` is constant. The proof expands `F̃ = ψ²F̂ = Σ f_n^i ω_n^i` in simultaneous eigenforms of the Hodge Laplacian and of `L = d⋆` (`Lω_n^i = β_n^i ω_n^i`) and rewrites `LF̃ = ℓF̃`, `ℓ = 2ξe/ψ²`, as "`f_n^i β_n^i = ℓ f_n^i` (no sum)".
+  This step is valid only if `ℓ` is constant: for a function `ℓ`, the form `ℓω_n^i` is not a combination of `ω_n^i` alone and coefficients cannot be compared. The step assumes the conclusion. As shown in #16545, the Lemma fails at ξ = 1: the family of Section 4, which is that of #16545, contradicts it; #16545 gives the same diagnosis of the proof.
+  (The equation `d⋆F̃ = ℓF̃` with non-constant `ℓ` is a weighted Beltrami equation and has a discrete set of "eigenvalues" for every positive weight.)
+  For `0 < ξ < ½` a counterexample is already in the literature: the `κ = 0` member of the general family of arXiv:2606.26263 is static, has non-zero electric and magnetic fields, and its warp factor `Γ = (c₁y + c₂(1−y))²` is not constant if `c₁ ≠ c₂`. That paper does not comment on the Lemma.
+  (`literature/kappa0_5d.py` evaluates the full 5D equations for this solution in exact arithmetic at three points of the parameter space; they hold.)
+* 0907.0410 uses the lemma to restrict the dyonic case (its Section on the electro-magnetic case and Lemma 2) to constant `ψ`. The review 1306.2517, Proposition with label `prop:staticdyonic`, states it as: any static near-horizon geometry with compact `H`, `ξ ≠ 0` and non-trivial electric and magnetic fields is a direct product AdS₂×H, with `H` not Einstein. This is false at ξ = 1 (#16545).
+  The review adds that no examples are known for ξ = 1 and that possibly none exist. In fact at ξ = 1 no dyonic direct products exist (Theorem 2(b)), and all dyonic horizons with U(1)² symmetry are the warped products of Section 4 (#16545; Theorem 1).
+* 2606.26263, in its list of the near-horizon geometries known in pure Einstein–Maxwell theory (Chern–Simons coupling `λ = 0`; `λ` is our ξ), says that the 2009 family is the most general static one with spherical U(1)²-symmetric cross-sections. For `λ = 0` this is correct; it does not extend to `λ = 1`, by #16545 (Theorem 1 here). The paper reports a static dyonic solution for `0 < λ < ½` only.
+  Its Theorem with label `result:all` classifies, for every `λ` and without assuming any symmetry, the *rotating* horizons with constant non-zero co-rotating electric field. Static horizons are not covered by it.
+* 1812.08285 (Alaee–Khuri–Kunduri) proves that for given topology (S³, S¹×S², lens space) and given electric charge, angular momenta and, for S¹×S², dipole charge there is a near-horizon geometry of minimal supergravity with U(1)² symmetry, possibly with conical singularities, and that it is unique up to isometries of the target space `G₂₍₂₎/SO(4)` of the associated harmonic map (and a translation of its parameter). This does not say which of the solutions are static or free of conical singularities, and gives no explicit list.
+  Theorem 1 is consistent with it. In the conventions of that paper all members of `D` have charge `Q = √3πE`, angular momenta `J₁ = J₂ = 0`, and area `16π²E^{3/2}` [because `√det γ = 4E^{3/2}` in the coordinates `x, φ¹, φ²`; `Q ∝ e∫_H(1+2u)/Γ`, which (1.8) evaluates; `J_i ∝ e∫_H(3+4u)A_i/Γ`, and `2e²τ(3+4u)ψ = (pψ − 2ψ' + 2Kᵀψ)'` with a bracket that vanishes on both axes by (3.9); check3b, `literature/charges_D.py`].
+  So for a given charge the smooth static solutions form the two-parameter set of the members with the same `E`, which contains AdS₂×S³, and by the theorem quoted they are related by isometries of the target space.
+* 1104.2260 (Kunduri–Lucietti) shows with the same harmonic map that `Γ` is a quadratic function of the coordinate `σ`, in agreement with Section 4. It gives no static dyonic solution (for static geometries it refers to 0907.0410).
+* Near-horizon geometries of known black holes at ξ = 1. For the extremal charged and rotating black holes of Chong–Cvetič–Lü–Pope, arXiv:hep-th/0506029, without cosmological constant, the near-horizon geometry is static only if both rotation parameters vanish, and then it is AdS₂×S³ (`literature/cclp_k.py`, `cclp_static_num.py`: the two coefficients of the fibration over AdS₂ are proportional to `a r₀² + b³ + 2b r₀²` and `b r₀² + a³ + 2a r₀²`, with resultant `16(a−b)²(a+b)⁶`, or to the same expressions with `b → −b`). So the other members of `D` do not arise from them.
+  1306.2517 and 2606.26263 also mention a large (up to five parameters) set of near-horizon geometries with `H = S³`: those of the extremal charged Kaluza–Klein black holes of Tomizawa–Mizoguchi, arXiv:1210.6723. *The static ones among them are only AdS₂×(S³/G)*, by the following calculation (`literature/kk_extremal.py`; not used in any proof). These solutions are obtained from a black string with parameters `m, a, b, d, g` by a duality of the theory reduced along `x⁵`, which does not change the four-dimensional Einstein metric `−(Δ₂/W)(dt+ωdφ)² + W( dr²/Δ + dx²/(1−x²) + Δ(1−x²)dφ²/Δ₂ )`, `Δ = r²−2mr+a²`, `Δ₂ = r²−2mr+a²x²`.
+  If the horizon is a double zero `r = m = |a|` of `Δ`, then `∂_rω ≠ 0` there; so the near-horizon geometry has a non-zero rotation coefficient and is not static (if `H` is S³ or a lens space, `h` is exact in the static case, and then there is no such coefficient). In the other extremal limit, `m → 0` with `a = jm`, `|j| ≤ 1`, and fixed charges `Q, q, p` of the black string, the number `I₄ = (16/(3√3))p³Q + (4/3)p²q²` decides. If `I₄ = 0`, the area of the horizon tends to 0, so there is no regular horizon. Let `I₄ ≠ 0`. Then `p ≠ 0`, `|sinh d| ≤ (2/√3)|q/p|`, and `m cosh 2b` tends to a positive constant. If `g` remains bounded, then `I₄ > 0`, and in the limit `W` does not depend on `x` and `ω = 0`. If `|g| → ∞`, then the finiteness of `q` and `Q` gives `sinh d = O(e^{−|g|})`, `sign g = −sign b` and a bound for `m e^{|g|}`; one finds `I₄ < 0`, and at the horizon `W² = |I₄|(1−j²x²)`, `ω = ∓j√|I₄|(1−x²)/r`. So the near-horizon geometry can be static only if the solution is spherically symmetric in four dimensions. Then the near-horizon data have a symmetry group of dimension ≥ 4, and by Theorem 2(c) and Section 12.2 they are AdS₂×(S³/G). So the other members of `D` do not arise from these black holes either. (The seed solution as printed in 1210.6723 contains three misprints; the program states the corrections and verifies the five-dimensional field equations for the corrected form.)
+  We know of no black hole with a dyonic member of `D` as near-horizon geometry. The family itself, with the classification of Theorem 1, is that of the Physics Commons submission #16545.
+* Supersymmetric horizons. By Theorem 1 of Reall, arXiv:hep-th/0211290, the near-horizon geometry of a supersymmetric solution of this theory (ξ = 1) with compact horizon section is locally isometric to flat space, to AdS₃×S² or to the near-horizon geometry of the BMPV black hole, and the section is, respectively, T³, S¹×S² or a quotient of S³ with a round or squashed metric. The data on these sections are homogeneous. In the last case the 1-form `h` satisfies `dh = Δ⋆h` with a constant `Δ ≠ 0`, so the geometry is static only for `h = 0`, that is for AdS₂×(S³/G). So the static ones with non-zero Maxwell field are AdS₃×S² and AdS₂×(S³/G), in agreement with Theorems 1 and 2.
+  All other horizons of this paper are not supersymmetric. For `h` exact and `e ≠ 0` one has `F_{μν}F^{μν} = −(3e²/(2Γ²))(1−4|A|²)`, and the square of the norm of `F∧F` is a constant multiple of `e⁴|A|²/Γ⁴`; if both are constant, then `e²/Γ²` is a zero of a fixed quadratic polynomial, so `Γ` is constant. This excludes the members of `D` with non-constant `Γ` and the horizons of Theorems 3 and 8. The connected sums of Theorem 5 are not among the sections listed.
+* For the electric and magnetic branches with U(1)² the results agree with 0907.0410 and 1306.2517: the electric branch is eq. (inhomS3); there are no purely magnetic AdS₂ horizons; the magnetic branch is AdS₃×S².
+  By the Appendix of 0907.0410 the electric members are near-horizon limits of an extremal Reissner–Nordström black hole in a background electric field, which is generated by a Harrison transformation (this transformation of electrostatic solutions is studied further in arXiv:2111.14809; abstract and introduction read). We did not look for black holes whose near-horizon limit is a dyonic member of `D`.
+* Theorem 2(a). The Killing field of Section 2 is an instance of the theorem of arXiv:2512.10200, which also gives the local warped product with AdS₃. That a solution of 5D Einstein–Maxwell theory with local SO(2,2) symmetry has a further U(1), and the resulting local list, are in Sadeghian–Sheikh-Jabbari–Yavartanoo, arXiv:1409.1635 (Section on the 5d
+  Einstein–Maxwell case); Step 5 re-derives what is needed. What is added here is the global statement: compactness and smoothness of `H` force the warp factor to be constant, without assuming any symmetry. 2512.10200 states this question as open.
+* Direct products of a constant-curvature 2-space with a 3-geometry in this theory were studied in arXiv:1405.0269 and arXiv:1308.6461 (abstract only read for the latter); they have constant warp factor and do not contain the family of Section 4.
+* Theorem 5. In vacuum with `Λ ≥ 0` the section of a degenerate horizon is not a connected sum `M#N` with two non-trivial fundamental groups, except possibly if both are `Z₂` (Khuri–Woolgar–Wylie, arXiv:1804.01220; for D = 5 only spherical spaces, `S¹×S²` and `RP³#RP³` remain, and a solution of the vacuum near-horizon equations on `RP³#RP³` is described there). Theorem 5 shows that this restriction does not extend to the Maxwell field of minimal supergravity. If `h` is not exact (a "rotating" horizon in the terminology of Colling), every compact section has a Killing field that preserves the data, without any symmetry assumption (Colling, arXiv:2512.10200, Theorem 1, for theories that satisfy the null energy condition; for vacuum with a cosmological constant this goes back to Dunajski–Lucietti, arXiv:2306.17512, who prove that the Killing field preserves `h` if `Λ ≤ 0` or `D = 4`; according to a note added there, this has been proved in general since). Theorem 5(b) shows that there is no such rigidity in this theory for `h` exact and a non-zero Maxwell field. (In other settings examples of static horizons with finite symmetry group are elementary: `AdS₂ × Σ_g` with a closed surface of constant curvature and genus `g ≥ 2` in D = 4 Einstein–Maxwell theory with `Λ < 0`, which is in the list of 1306.2517; or, without a Maxwell field and with `Λ = 0`, `h = 0`, `F = 0`, a flat closed 3-manifold without parallel vector fields. Static non-extremal black holes without spatial isometries are known in four-dimensional theories with `Λ < 0` or with a scalar field, see Herdeiro–Radu, arXiv:2006.03522, abstract only read.)
+* Theorem 6. Uniqueness of near-horizon geometries among all nearby ones, without a symmetry assumption, was first proved for the extreme Kerr horizon in 4D vacuum gravity by Chruściel–Szybka–Tod, arXiv:1707.01118. In four dimensions the classification without a symmetry assumption is by now complete: Dunajski–Lucietti, arXiv:2306.17512, for vacuum with a cosmological constant (every non-static horizon on S² is an extremal Kerr horizon), and Colling–Katona–Lucietti, arXiv:2406.07128, for Einstein–Maxwell theory with a cosmological constant (extremal Kerr–Newman horizons).
+  These proofs construct a Killing field from `h`; the construction has been extended to 5D Einstein–Maxwell–Chern–Simons theory in 2512.10200, but it gives nothing if `h` is exact, which is the case of Theorem 6 (the vector field is then zero). We found no uniqueness result without a symmetry assumption for static horizons with a Maxwell field in 5D.
+* Theorem 7. General restrictions on the topology of horizons in five dimensions: sections are of positive Yamabe type (Galloway–Schoen, arXiv:gr-qc/0509107); for stationary asymptotically flat vacuum black holes the horizon is a connected sum of lens spaces and handles `S¹×S²`, or a quotient of S³ by certain finite groups of isometries (Hollands–Holland–Ishibashi, arXiv:1002.0490); both abstract only read. Theorems 2(a), 4 and 7(a) say which of these possibilities occurs in which branch of the static near-horizon geometries with a U(1) symmetry. We found no such statement in the literature. The method of part (b), a Bochner or splitting argument for the m-Bakry–Émery tensor with `m = 2`, is known, also with matter. With `P = Ric + ½𝓛_hγ − ½h⊗h`, which is `(½Δ²+|b|²)γ − (3/2)b⊗b` here, the hypothesis `|b| ≤ |Δ|` is `P ≥ 0`, the energy condition (8) of Khuri–Woolgar, arXiv:1708.03627. Khuri, Woolgar and Wylie (arXiv:1804.01220) prove for vacuum that `π₁(H)` has a subgroup `Z^k`, `k ≤ D−4`, of finite index, so that for D = 5 only spherical spaces, S¹×S² and RP³#RP³ remain; they remark that the theorem holds with matter if `P ≥ 0`, and that purely electric fields of a static horizon satisfy this. (13.11) is their Lemma 4 with `X = h`. If `|b| < |Δ|` everywhere, in particular for electric horizons, `π₁(H)` is finite by the Myers theorem of Limoncu that is quoted in 1708.03627. What (b) adds is the form of the condition in this theory and the exclusion of S¹×S² and RP³#RP³ also when `|b| = |Δ|` occurs; for `|b| ≡ |Δ|` this uses (1.7).
+* Theorem 8. Theorem 5(b) is the corresponding statement for `e = 0`. We found no other existence proof for a static horizon of this theory without continuous symmetry. Computer-assisted proofs for Einstein-type equations that we found concern metrics of cohomogeneity one or toric Kähler–Einstein metrics (for example arXiv:2606.05519, arXiv:2609.32655, abstracts only read).
+* Theorem 9. For purely electric horizons without the assumption of U(1)² symmetry we found one earlier statement: Rogatko, arXiv:hep-th/0606116, concludes that the horizon of a static, electrically charged, degenerate black hole in higher dimensions is round. The 2009 family shows that this does not follow from the near-horizon equations for D = 5 (the conclusions of 0907.0410 note that the family was not found there); in the derivation the trace-free part of the Ricci tensor of the horizon section is missing, which vanishes identically only for sections of dimension 2. We found no uniqueness theorem for electric static near-horizon geometries in five dimensions with fewer than two rotational symmetries.
+* Theorem 10. Compactness arguments with local limits are standard in Riemannian geometry; we found no statement of this kind for near-horizon geometries (search of 31 December 2026).
+* Search for newer work (30 December 2026 to 1 January 2027, last time on 1 January, 05:51–06:12 UTC): the 35 papers citing 0907.0410 on INSPIRE, the papers citing 2512.10200 (9), 2606.26263 (1), 1707.01118 (19) and 1804.01220 (7), and arXiv searches for near-horizon geometries (static, inhomogeneous, without isometries), extremal, extreme and degenerate horizons, connected sums, quasi-Einstein metrics, minimal supergravity and Einstein–Maxwell–Chern–Simons theory (newest entries of 31 December 2026) were checked by title and, where relevant, abstract or full text. None contains
+  a static dyonic near-horizon geometry at ξ = 1, a horizon on a non-trivial connected sum with `b₁ > 0`, a static horizon of this theory without continuous symmetry, or a classification or local uniqueness result without symmetry for *static* horizons of this theory (for rotating horizons see 2606.26263 above). The static dyonic family `D` at ξ = 1 and the classification of Theorem 1 are in the Physics Commons submission #16545.
+
+## 10. Horizons with exactly one U(1): proof of Theorem 3
+
+The proof is computer-assisted: Lemmas 10.1–10.8 and Proposition 10.9 reduce the theorem to finitely many inequalities between real numbers, and these are verified in ball arithmetic (Arb, through python-flint)
+by `one_u1/proof_one_u1.py`. Symbols introduced in this section (`x, y, V, α, t, s, r, L, …`) are independent of Sections 2–9, except for the equations (1.7)–(1.9) and the coordinates `x, y=1−x, φ¹, φ²` on S³ of Section 4.
+Some letters have one meaning in 10.1–10.2 and another in 10.3–10.4: `m` (`|K|²+A(K)² = m²`; later the order in Lemma 10.6), `K` (generator; level), `P` (period; exponent in Lemma 10.6; matrix in 10.4), `A` (1-form; approximate inverse), `Δ` (Laplacian of `γ_B`; the electric potential of Section 1 is not used).
+
+### 10.1 Local reduction
+
+Let `B` be an oriented surface with metric `γ_B` and scalar curvature `R_B`; `V, Γ > 0` and `α` functions on `B`; `k₀` a constant; `K` the generator of a circle or line bundle over `B`; `η` a `K`-invariant 1-form on the bundle with `η(K) = 1`. Put
+
+    (10.1)  γ = V²η² + γ_B ,   A = αη − (Γ/2V)⋆_B dα ,   dη = κ vol_B ,   κ = (k₀ − 3α²)/(ΓV³) ,   orientation η∧vol_B .
+
+So `|K| = V`, `A(K) = α`. With gradients, products and the Laplacian `Δ` of `γ_B`, and `γ_B = ϱ|dz|²` in a local complex coordinate, `T = ΓV`, let
+
+    F₁ = Δ lnΓ + ⟨d lnΓ, d ln(ΓV)⟩ + 2/Γ − 2/Γ² − 4α²/(Γ²V²) − |dα|²/V²
+    F₂ = Δ lnV + ⟨d lnV, d ln(ΓV)⟩ − (k₀−3α²)²/(2Γ²V⁴) + 1/(2Γ²) − 2α²/(Γ²V²) + |dα|²/V²
+    F₃ = Δα + ⟨d ln(Γ/V), dα⟩ − 2α(k₀−3α²)/(Γ²V²) + 4α/Γ²
+    F₄ = −R_B − ½|d lnΓ|² − 2⟨d lnΓ, d lnV⟩ + |dα|²/(2V²) + 3(k₀−3α²)²/(2Γ²V⁴) + 5/(2Γ²) + 14α²/(Γ²V²) − 2/Γ
+    ℋ  = T_zz − (lnϱ)_z T_z − 2Γ_z V_z − ½T(Γ_z/Γ)² + (3/2)(Γ/V)α_z² .
+
+**Lemma 10.1.** (a) The data (10.1) solve (1.7)–(1.9) with `e = 1` if and only if `F₁ = F₂ = F₃ = F₄ = 0` and `ℋ = 0`.
+
+(b) Let `ĝ` be a metric on `B` with scalar curvature `R`, `ĝ = e^{σ̂}|dz|²`, and `m > 0` a constant. Restrict to
+
+    (10.2)  V = m sech r ,   α = m tanh r ,   k₀ = −m² ,   Γ = e^t cosh r ,   γ_B = e^s cosh r · ĝ .
+
+With gradients, products and the Laplacian `Lap` of `ĝ`, and `S = s + σ̂`, let
+
+    (10.3)  G₁ = Lap t + |∇t|² + 2e^{s−t} − 2e^{s−2t} cosh 3r
+            G₂ = Lap r + ⟨∇t,∇r⟩ + 2e^{s−2t} sinh 3r
+            G₃ = Lap s − R − ½|∇t|² + (3/2)|∇r|² − 2e^{s−t} + 4e^{s−2t} cosh 3r
+            𝖧  = e^t ( t_zz + ½t_z² − S_z t_z + (3/2)r_z² ) .
+
+Then, with `ϱ̂ = e^s cosh r`: `ϱ̂(F₁+F₂) = G₁`, `ϱ̂F₂ = −tanh r·G₂`, `ϱ̂F₃ = m sech²r·G₂`, `ϱ̂(F₄+F₂) = G₃`, `ℋ = m𝖧`. Hence `G₁ = G₂ = G₃ = 0`, `𝖧 = 0` imply (1.7)–(1.9).
+
+(c) For arbitrary functions `t, s, r`:  `4∂_z̄𝖧 = ∂_z(e^{t+σ̂}G₁) − e^{t+σ̂}[ (S_z + t_z)G₁ + t_zG₃ − 3r_zG₂ ]`.
+
+*Proof.* (a) Locally `η = dτ + W dY`, `K = ∂_τ`, in isothermal coordinates `X, Y` (a gauge choice), with `W_X = κϱ`. In the frame `V⁻¹∂_τ, ϱ^{-1/2}∂_X, ϱ^{-1/2}(∂_Y − W∂_τ)`, with `D_ij` the difference of the two sides of (1.9): `D₀₀ = −F₂`, `D₀₁ = D₀₂ = 0`, `D₁₁+D₂₂ = −(F₁+F₂+F₄)`,
+`D₁₁−D₂₂ − 2iD₁₂ = −4ℋ/(ϱΓV)`; the difference of the two sides of (1.8) is `ΓF₁`; the difference of the two sides of (1.7) has only a `dX∧dY` component, `−(Γϱ/2V)F₃`. These are identities between rational functions of the 28 independent 2-jet coefficients of `V, Γ, ϱ, α, W` and `k₀`; `check7_one_u1_reduction.py s` verifies them symbolically
+(and a wrong coefficient in `κ` is detected). (b), (c): since `Lap = e^{−σ̂}Δ_flat` and `R = −e^{−σ̂}Δ_flat σ̂`, the product `e^{σ̂}G_i` is the same expression formed with the flat metric `|dz|²` and with `s` replaced by `S = s+σ̂`. In this form (three arbitrary functions `t, S, r`) the relations are symbolic identities,
+`check7_one_u1_reduction.py b`. ∎
+
+The restriction (10.2) says `|K|² + A(K)² = m²` is constant, with `m² = −k₀`. It was discovered on the numerical solutions (Section 10.6); it is a consistent truncation: three functions, three equations. The value of `m` only fixes the normalisation of `K`.
+
+### 10.2 From the reduced equations to a horizon on S³
+
+Fix an integer `n ≥ 2`. On S³ let `K₀ = n∂_{φ¹} + ∂_{φ²}` (the action `(z₁,z₂) → (e^{inτ}z₁, e^{iτ}z₂)`), `L = ny + x`, `ϑ = φ¹ − nφ²` (mod 2π), `θ_s = y dφ¹ + x dφ²`. The `K₀`-invariant functions are the functions of `(x,ϑ)`. Let `dm = dx dϑ/2π` on `[0,1]×R/2πZ`; it is the image of the round probability measure. Define
+
+    (10.4)  ĝ = dx²/(4xy) + (xy/L²)dϑ² ,    g₀ = θ_s² + ĝ .
+
+Facts (check7 (c)): `g₀ = g_{S³} − ((n−1)/L²) θ_s ⊙ ( x(1+L)y dφ¹ − y(n+L)x dφ² )` with the round unit metric `g_{S³}` and the symmetric product `a⊙b = ½(a⊗b+b⊗a)`, and `det g₀ = det g_{S³}`. As `y dφ¹` and `x dφ²` are smooth 1-forms on S³, `g₀` is a smooth Riemannian metric and `ĝ = g₀ − θ_s²` is a smooth symmetric tensor with kernel spanned by `K₀` at every point
+(`θ_s(K₀) = L = |K₀|_{g₀}` and `θ_s = g₀(K₀,·)/L`). On invariant functions the Laplacian of `g₀` is
+
+    (10.5)  D̂f = 4∂_x(xy ∂_x f) + (L²/xy)∂_ϑ²f = Δ_{S³}f − (n−1)²∂_ϑ²f ,     ∫⟨∇f,∇g⟩ dm = −∫f D̂g dm ,     |∇f|_ĝ ≤ |∇f|_{S³} ,
+
+and for `ĝ`: `Lap f = D̂f − ⟨∇lnL,∇f⟩`, `R = 16n/L² − 4(n+1)/L`, `vol_ĝ = dx dϑ/(2L)`, `D̂ lnL = −4(n−1)(ny²−x²)/L²`. The 1-form `θ₀ = θ_s/L` satisfies `θ₀(K₀) = 1`, `dθ₀ = −L⁻²dx∧dϑ = −(2/L)vol_ĝ`. For `0<x<1` the coordinate `z = Z + iϑ`, `Z = ½(n ln x − ln y)`, is isothermal: `ĝ = (xy/L²)|dz|²`.
+
+**Lemma 10.2.** Let `t, s, r` be `K₀`-invariant smooth functions on S³ and `μ` a constant with `G₁ = 0`, `G₂ = 0`, `G₃ = −μ` for the metric `ĝ` of (10.4). Put `J = ∫e^t ∂_x(xy/L²) dm` and `I = ∫₀^{2π}∫₀¹ e^s/(2L) dx dϑ`.
+
+(a) If `J ≠ 0`, then `μ = 0` and `𝖧 = 0`.
+
+(b) If `μ = 0` and `𝖧 = 0`, there is a smooth solution `(γ,Γ,A)` of (1.7)–(1.9) with `e = 1` on S³ (orientation `dx∧dφ¹∧dφ²`), invariant under `K₀`, with `Γ = e^t cosh r`, and `|K| = 2√n sech r`, `A(K) = 2√n tanh r` for `K = (2π/P)K₀`, where `P/2π = (√n/4π) I`. Its volume is `16π²(P/2π)²`.
+
+(c) The solution in (b) is dyonic if and only if `r ≢ 0`. If its volume is not `16π²`, its symmetry group has dimension exactly 1.
+
+*Proof.* (a) *Ends.* The expression `𝖧dz²` does not depend on the choice of the isothermal coordinate: for `z → w(z)` one has `S_z = w'S_w + w''/w'` and `t_zz = w'²t_ww + w''t_w`, so the terms with `w''` cancel in `t_zz − S_zt_z`. Near `x = 0` restrict to the slice `φ¹ = 0`, where `ϑ = −nφ²`: `ζ = e^{z/n} = y^{−1/(2n)} z̄₂` is a smooth coordinate at `z₂ = 0`, invariant smooth functions are smooth functions of `ζ`, and `ĝ = (n²y^{1+1/n}/L²)|dζ|²` has a smooth positive conformal factor.
+So `𝖧 = (ζ/n)²𝖧_ζ` with `𝖧_ζ` bounded, and `𝖧 → 0` as `Z → −∞`. Near `x = 1` use the slice `φ² = 0` and `ζ' = e^{−z} = x^{−n/2} z̄₁`, `ĝ = (x^{n+1}/L²)|dζ'|²`: `𝖧 = ζ'²𝖧_ζ' → 0` as `Z → +∞`. Both limits are uniform in `ϑ`.
+*μ = 0.* By Lemma 10.1(c), `4∂_z̄𝖧 = μ(xy/L²)∂_z(e^t)`. Integrate over the cylinder `|Z| < Z₀` and let `Z₀ → ∞`; `(xy/L²)∂_xe^t` is bounded on `0<x<1`, so the integral of the right side converges. The left side gives `2∫∂_Z𝖧 dZdϑ = 0`. The right side is `½μ∫(xy/L²)∂_Z(e^t)dZdϑ = ½μ∫(xy/L²)∂_x(e^t)dx dϑ = −πμJ`. So `μ = 0`.
+*𝖧 = 0.* Now `𝖧` is holomorphic on the cylinder and tends to 0 at both ends; by the maximum principle `𝖧 = 0`.
+
+(b) Let `m = 2√n` and define `V, α, Γ, γ_B` by (10.2), `k₀ = −m²`. Since `cosh 3r = cosh r(1+4sinh²r)`, the prescribed curvature form is `κ vol_B = −(1/m)e^{s−t}cosh 3r vol_ĝ`. For invariant functions `Lap f = L div_{g₀}(L⁻¹∇f)`, and `vol_ĝ = (π/L)dm`. So `Lap` is an elliptic operator on S³,
+symmetric with respect to `vol_ĝ`, whose kernel is the constants: (∗) `∫Lap(f)vol_ĝ = 0` for all `f`, and `Lap ψ = f` has a smooth invariant solution `ψ` whenever `f` is smooth, invariant and `∫f vol_ĝ = 0`. The equation `e^tG₁ = 0` reads `Lap(e^t) = 2e^{s−t}cosh 3r − 2e^s`, so by (∗) `∫e^{s−t}cosh 3r vol_ĝ = ∫e^s vol_ĝ = I`. Let `P = nI/m = (√n/2)I`. As `∫₀¹dx/L² = 1/n`, the function `f` defined by `κ vol_B − (P/2π)dθ₀ = f vol_ĝ`, i.e. `f = −(1/m)e^{s−t}cosh 3r + P/(πL)`, is smooth, invariant, and `∫f vol_ĝ = 0`.
+Let `Lap ψ = f` as in (∗). Then `β = ⋆_ĝ dψ` satisfies `dβ = f vol_ĝ`; it is a smooth 1-form on S³ because `β = ±ι_{K₀/L}⋆_{g₀}dψ`, and `β(K₀) = 0`. So `η = (P/2π)θ₀ + β` is smooth and invariant, `η(K) = 1`, `dη = κ vol_B`. In the same way `⋆_Bdα = ⋆_ĝdα` is smooth. Hence (10.1) defines smooth `γ, A` on S³.
+`γ` is positive definite: if `γ(v,v) = 0`, then `ĝ(v,v) = 0`, so `v` is a multiple of `K₀`, and `η(v) = 0`, so `v = 0`. By Lemma 10.1 the equations hold for `0<x<1`, so everywhere by continuity. The orientation is `η∧vol_B`, and `θ₀∧dx∧dϑ = dx∧dφ¹∧dφ²`.
+The generic orbits of `K` have period `P`, so the volume is `P∫V e^s cosh r vol_ĝ = PmI = 4P²`.
+
+(c) `A ≡ 0` iff `α ≡ 0` iff `r ≡ 0`. The symmetry group contains the circle generated by `K₀`. If its dimension were at least 2, then by Theorem 2(c), since S³ is simply connected and `e = 1`, the data would be a member of `D(Γ₊,Γ₋,E)` with `E = e² = 1`, or AdS₂×S³ with the round metric, which is `D(1,1,1)`.
+(`Γ = −1/F` and `E = (Δ/F)²` are invariants of the data, so the value `E = 1` is not changed by an isometry.) The volume of `D(Γ₊,Γ₋,E)` is `4π²·∫₀¹(Γ/xy)^{1/2}(16E³xy/Γ)^{1/2}dx = 16π²E^{3/2}`, so it would be `16π²`. ∎
+
+*Remark.* The condition on the volume is needed. The members `D(Γ₊,nΓ₊,1)`, `nΓ₊² ≥ 1`, satisfy `|K|²+A(K)² = 4n` for `K = n∂_{φ¹}+∂_{φ²}` exactly (check7 (c)), so they are solutions of (10.3) with `P = 2π`, and `r ≢ 0` if `nΓ₊² > 1`; they have a second U(1). What separates the horizons of Theorem 3 from them is `P ≠ 2π`.
+
+It remains to solve `G₁ = 0, G₂ = 0, G₃ = −μ` for suitable `n` with `J ≠ 0`, `r ≢ 0` and `P ≠ 2π`.
+
+### 10.3 Polynomial calculus and inequalities
+
+**Levels.** A real function on S³ has *level* `≤ Λ` if it is `K₀`-invariant, even under `ϑ → −ϑ`, and the restriction of a real polynomial of degree `≤ Λ` in `z₁,z₂,z̄₁,z̄₂`. For `j,l ≥ 0` put `k = j(n+1)+2l` and
+
+    (10.6)  μ_jl = k(k+2) − j²(n−1)² ,   e_jl = [(2−δ_{j0})(k+1)]^{1/2} d_jl(x) cos jϑ ,
+            d_jl(x) = [ (l+j+jn)! l! / ((l+j)!(l+jn)!) ]^{1/2} x^{jn/2} y^{j/2} P_l^{(j,jn)}(2x−1) .
+
+Standard facts [S]: `e_jl` is a spherical harmonic of degree `k`; the `e_jl` are an orthonormal basis of the space of even functions in `L²(dm)`, those with `k ≤ Λ` a basis of the functions of level `≤ Λ`; `d_jl` is a matrix element of the unitary spin-`k/2` representation of SU(2) in an orthonormal basis, so `|d_jl| ≤ 1`.
+By (10.5) `D̂e_jl = −μ_jl e_jl`. (The eigenvalue equation and the normalisation are also checked for a few `(j,l)` in check7 (c).) Levels add under products; `x` has level 2; `D̂` preserves levels; `⟨∇f,∇g⟩ = ½(D̂(fg) − fD̂g − gD̂f)` has level `≤ Λ_f+Λ_g`. Since `j ≤ k/(n+1)`,
+
+    (10.7)  μ_jl ≥ c_n k(k+2) ,  c_n = 4n/(n+1)² ;     μ_jl ≥ 8 for (j,l) ≠ (0,0) ;     μ_jl increases with l for fixed j .
+
+(For `j ≥ 1`: `μ_jl ≥ 4nj² + 2j(n+1)`.) Note that `t, s` will be even in `j` and `r` odd in `j`; the equations respect this parity (invariance under `(ϑ,r) → (ϑ+π,−r)`).
+
+**Lemma 10.3 (quadrature).** Let `x_i, w_i` (`i<N_x`) be the Gauss–Legendre nodes and weights on `[0,1]`, `ϑ_a = (2a+1)π/(4N_ϑ)`, `0 ≤ a < N_ϑ`, and `Q(f) = N_ϑ⁻¹Σ w_i f(x_i,ϑ_a)`. If `f` has level `≤ Λ`, contains only even `j`, `Λ/2 ≤ 2N_x−1` and `Λ/(n+1) < 4N_ϑ`, then `∫f dm = Q(f)`.
+
+*Proof.* `f = Σ_j f_j(x)cos jϑ`, `j` even, `j ≤ Λ/(n+1)`, and `f₀` is a polynomial of degree `≤ Λ/2` in `x`. The sum over `a` of `cos jϑ_a` is a quarter of the sum over the `4N_ϑ` equidistant points `(2a+1)π/(4N_ϑ)` of the circle, which vanishes for `0 < j < 4N_ϑ`. Gauss quadrature integrates `f₀` exactly. ∎
+
+**Lemma 10.4 (polynomial replacement of 1/L).** Let `ν = (n−1)/(n+1)`, `ς = √(1−ν²)`, `ρ = (1−ς)/ν`, `L_c = (n+1)/2`. Then `1/L = (L_cς)⁻¹(1 + 2Σ_{i≥1}ρ^iT_i(2x−1))`. For the partial sum `p_d` of degree `d` one has on `[0,1]`: `|1/L − p_d| ≤ e_L = 2ρ^{d+1}/(L_cς(1−ρ))`, `|(1/L)' − p_d'| ≤ e_L' = 4(d+1)²ρ^{d+1}(1+ρ)/(L_cς(1−ρ)³)`.
+
+*Proof.* `L = L_c(1−ν(2x−1))`, the generating function of the `T_i`, `|T_i| ≤ 1`, `|T_i'| ≤ i²`, and `Σ_{i>d}i²ρ^i ≤ (d+1)²ρ^{d+1}Σ_{a≥0}(1+a)²ρ^a`. ∎
+
+We use `d = (K−2)/2`, `K` even. Then `p_d∇x`, `p_d²` enter the equations as polynomials: `⟨p_d∇x,∇f⟩` has level `≤ Λ_f + K`, `p_d²` has level `≤ 2K−4`, `|p_d∇x|²` level `≤ 2K`.
+
+**Lemma 10.5 (maximum from nodes).** Let `f` have level `≤ Λ` and let `|f|` be invariant under `ϑ → π−ϑ` (or consider a pair `f, f'` exchanged by this map, and the larger of the two maxima). Let `u_i = arcsin√x_i`, `δ = max{u_0, ½(u_{i+1}−u_i), π/2−u_{N_x−1}} + π/(4N_ϑ(n+1))`. If `Λδ < π/2`, then `max_{S³}|f| ≤ max_nodes|f| / cos(Λδ)`.
+
+*Proof.* Let `M = |f(q₀)|` be the maximum. From `q₀` one reaches a node orbit by a curve of length `≤ δ`: first along `u ↦ (cos u e^{iφ¹}, sin u e^{iφ²})`, a unit-speed great circle, to some `x = x_i`; then in the torus `x = x_i`, where `|∇ϑ|² = 1/y + n²/x ≥ (n+1)²` (Cauchy–Schwarz), to one of the values `ϑ_a` or its images under the reflections. So a great circle through `q₀` contains a point `q₁` of a node orbit at distance `τ ≤ δ`.
+On it `f` is a trigonometric polynomial of degree `≤ Λ` in arc length, with maximum modulus `M` at `q₀`; by M. Riesz's lemma [S] `|f(q₁)| ≥ M cos(Λτ) ≥ M cos(Λδ)`. ∎
+
+**Lemma 10.6 (exponentials).** Let `P` have level `≤ K` and `|P−c| ≤ B` on S³, `B < 2(m+2)`. There is a function `T` of level `≤ mK` with `|e^P − T| ≤ ε(c,B) := 2e^c e^{B²/(4(m+2))}(B/2)^{m+1} / ( (m+1)!(1 − B/(2(m+2))) )` on S³.
+
+*Proof.* `e^{Bτ} = I₀(B) + 2Σ_{i≥1}I_i(B)T_i(τ)` on `[−1,1]`, `|T_i| ≤ 1`, `I_i(B) ≤ (B/2)^i e^{B²/(4(i+1))}/i!`. Take the partial sum up to `i = m` at `τ = (P−c)/B`. ∎
+
+**Lemma 10.7 (sup norm).** Let `C₁² = max_{j-parity} Σ (2−δ_{j0})(k+1)/μ_jl²`, the sum over `(j,l) ≠ (0,0)` with `j` of the given parity, and `C_∞² = C₁² + 1/16²`. For `f = Σf_jl e_jl` with `j` of one parity: `|f − f₀₀| ≤ C₁‖D̂f‖`, `|f| ≤ C_∞(16²f₀₀² + ‖D̂f‖²)^{1/2}`. (`‖·‖` is the `L²(dm)` norm.) The part of the sum with `k > k₁` is at most `4c_n⁻²( 1/(2(n+1)k₁) + 1/(2k₁²) )`.
+
+*Proof.* `|e_jl|² ≤ (2−δ_{j0})(k+1)` and Cauchy–Schwarz. For the tail: for given `k` the sum of `2−δ_{j0}` over the admissible `j ≤ k/(n+1)` of one parity is at most `k/(n+1)+2`, `μ_jl ≥ c_nk(k+2)`, and `k` runs over integers of one parity. ∎
+
+**Lemma 10.8 (gradients).** `‖⟨∇f,∇g⟩‖ ≤ C_g‖D̂f‖‖D̂g‖`, `C_g = 3C₁/c_n`, for `f, g ∈ H²`, each with `j` of one parity.
+
+*Proof.* On the round S³, for smooth `f` and `f̂ = f − f₀₀`: `∫|∇f|⁴ = −∫f̂(|∇f|²Δf + 2∇∇f(∇f,∇f)) ≤ sup|f̂| (∫|∇f|⁴)^{1/2}(‖Δf‖ + 2‖∇∇f‖)`, and `‖∇∇f‖² = ‖Δf‖² − ∫Ric(∇f,∇f) ≤ ‖Δf‖²` by Bochner. So `‖|∇f|²‖ ≤ 3 sup|f̂| ‖Δ_{S³}f‖ ≤ 3C₁c_n⁻¹‖D̂f‖²`, using (10.7) for the last factor.
+Finally `|⟨∇f,∇g⟩_ĝ| ≤ |∇f|_ĝ|∇g|_ĝ ≤ |∇f|_{S³}|∇g|_{S³}`. By density this holds in `H²`. ∎
+
+### 10.4 The contraction argument
+
+**Spaces.** `Y = L²(dm)³`, with components in the order `(G₁,G₃,G₂)`, the first two even and the third odd in `j`. Let `X` be the space of pairs `h = (v,μ)`, `v = (v_t,v_s,v_r)` with the same parities, `v_s` without `e_01`-component, `μ ∈ R`, and
+
+    ‖h‖² = Σ_c κ_c²v_c² + 8²μ² ,      κ_c = μ_jl for (j,l) ≠ (0,0),  κ_c = 16 for the two constant modes.
+
+`X` is a closed subspace of `H²(S³)³ × R` with an equivalent norm. By (10.7) and Lemma 10.7, `‖v‖_{L²} ≤ ‖h‖/8`, `‖∇v‖_{L²} ≤ ‖h‖/√8 ≤ ‖h‖`, `|v|_{R³} ≤ C_∞‖h‖` pointwise.
+
+**Approximate solution.** The file `one_u1/data/ubar_n<n>.json` contains `Ū = (t̄,s̄,r̄)` and polynomials `Ê_A, Ê_C, Ê_S`, all of level `≤ K`; `t̄, s̄, Ê_A, Ê_C` contain only even `j`, `r̄, Ê_S` only odd `j` (checked by the program); the coefficients, which refer to the functions `d_jl(x) cos jϑ` without the normalisation factor of (10.6), are double-precision numbers, taken as exact rationals. How they were computed is irrelevant for the proof. Put
+
+    𝒢(h) = (G₁, G₃ + μ, G₂)(Ū + v) ,
+
+a smooth map `X → Y` (Lemmas 10.7, 10.8). With `E_A = e^{s̄−t̄}`, `E_C = e^{s̄−2t̄}cosh 3r̄`, `E_S = e^{s̄−2t̄}sinh 3r̄`, its derivative at 0 is `(D̂v_t, D̂v_s + μ, D̂v_r) + 𝖫v`,
+
+    𝖫v = ( ⟨2∇t̄−∇lnL,∇v_t⟩ + (4E_C−2E_A)v_t + (2E_A−2E_C)v_s − 6E_Sv_r ,
+           −⟨∇t̄,∇v_t⟩ − ⟨∇lnL,∇v_s⟩ + 3⟨∇r̄,∇v_r⟩ + (2E_A−8E_C)v_t + (4E_C−2E_A)v_s + 12E_Sv_r ,
+           ⟨∇r̄,∇v_t⟩ + ⟨∇t̄−∇lnL,∇v_r⟩ − 4E_Sv_t + 2E_Sv_s + 6E_Cv_r ) .
+
+Let `𝖫_p` be `𝖫` with `E` replaced by `Ê` and `∇lnL = −(n−1)L⁻¹∇x` by `−(n−1)p_d∇x`.
+
+**Approximate inverse.** Let `F` be the finite set of modes `c = (component; j,l)` with `k ≤ N`; as an index of `X` the slot `(s;0,1)` stands for `μ`. Let `D_FF` be the matrix of `D̂ + 𝖫_p` on `F`, except that the column of the slot `μ` is the unit vector of the constant mode of `G₃`; `A_F` a double-precision matrix (approximately `D_FF⁻¹`), taken as exact; `A : Y → X`, `A = A_F` on `F` and `A = −1/μ_jl` on the modes not in `F` (the tail).
+In the matrix `P` below the column with index `(s;0,1)` is that of the mode `e_01` of `v_s` itself, because `PPᵀ` has to remove all components with `k ≤ N`. In `z_TF` the row and the column of the slot `μ` are 0, because the derivative with respect to `μ` is the constant mode of `G₃` and lies in `F`.
+With `𝖪 = diag(κ_c)` (8 in the slot `μ`), `‖A‖ ≤ max(‖𝖪A_F‖₂, 1)`. Let `μ_min` be the smallest `μ_jl` in the tail.
+
+**Block estimates.** `‖1 − A D𝒢(0)‖ ≤ Z₁ := ‖[[z_FF, z_FT],[z_TF, z_TT]]‖₂ + ‖A‖ℓ`, where
+
+    z_FF = ‖𝖪(1 − A_FD_FF)𝖪⁻¹‖_{Frobenius} ,
+    z_FT² = λ_max( 𝖪A_F(Gram* − PPᵀ)A_Fᵀ𝖪 )/μ_min² ,   Gram*_ac = ⟨𝖫_p*e_a, 𝖫_p*e_c⟩ ,  P_ac = ⟨e_a, 𝖫_pe_c⟩ ,
+    z_TF² = λ_max( 𝖪⁻¹(Gram − PᵀP)𝖪⁻¹ ) ,   Gram_ac = ⟨𝖫_pe_a, 𝖫_pe_c⟩ ,  row and column of the slot μ set to 0,
+    z_TT = Θ₁/√μ_min + Θ₀/μ_min ,
+    ℓ = C_∞( 4ρ_A + 16ρ_C + (√180+2√5)ρ_S ) + (n−1)e_L ,   ρ_A ≥ ‖E_A−Ê_A‖_{L²}, etc.
+
+Indeed, `𝖫_p` maps a finite mode `e_c` to a polynomial, and `Gram − PᵀP` is the Gram matrix of the parts of `𝖫_pe_c` outside `F`; `PPᵀ` and `Gram*` play the same role for the adjoint `𝖫_p*` in `L²(dm)`, where `⟨∇f,∇·⟩* = −⟨∇f,∇·⟩ − D̂f`. On the tail `A` inverts `D̂` exactly, so only `𝖫_p` contributes. In `z_FT` the factor `1/μ_min` comes from `‖w‖_{L²} ≤ ‖w‖_X/μ_min` for `w` in the tail; in `z_TF` and `z_TT` the factor `1/μ_jl` of `A` cancels the weight `κ_c = μ_jl` of the norm of `X`.
+In `z_TT`, `Θ₁` and `Θ₀` are upper bounds for the pointwise Frobenius norms of the first-order and zeroth-order coefficients of `𝖫_p`, and `‖∇w‖ ≤ ‖h‖/√μ_min`, `‖w‖ ≤ ‖h‖/μ_min` for `h = w` in the tail. The number `ℓ` bounds `𝖫 − 𝖫_p`: for example `ρ_A` multiplies `2√2|v_t−v_s| ≤ 4|v|`; `ρ_C` multiplies at most `10|v|`; `ρ_S` at most `(√180+2√5)|v|`.
+
+**Second derivative.** For `‖h‖ ≤ ϱ`: `‖A(D𝒢(h) − D𝒢(0))‖ ≤ Z₂(ϱ)`,
+
+    Z₂(ϱ) = ‖A‖[ 4C_gϱ + √8·S_A(e^{√2C_∞ϱ}−1)·√2/8 + 2√6·S_B(e^{√14C_∞ϱ}−1)·√14/8 ] ,   S_A ≥ sup e^{s̄−t̄} ,  S_B ≥ sup e^{s̄−2t̄±3r̄} .
+
+The gradient terms are `(2⟨∇h_t,∇v_t⟩, −⟨∇h_t,∇v_t⟩+3⟨∇h_r,∇v_r⟩, ⟨∇h_r,∇v_t⟩+⟨∇h_t,∇v_r⟩)`; with Lemma 10.8 their norm is at most `C_g(4+9+1)^{1/2}‖h‖‖v‖`. The terms with `e^{s−t}` appear with coefficients `(2,−2,0)`, those with `e^{s−2t±3r}` through `E_C, E_S` with coefficients `(−2,4)` and `2`; the exponents change by at most `√2C_∞ϱ`, `√14C_∞ϱ`.
+
+**Proposition 10.9.** Let `Y₀ ≥ ‖A𝒢(0)‖`. If `ϱ > 0` satisfies `Z₁ + Z₂(ϱ) < 1` and `Y₀ + (Z₁+Z₂(ϱ))ϱ ≤ ϱ`, then there is exactly one `h` with `‖h‖ ≤ ϱ`, `𝒢(h) = 0`. The functions `Ū + v` are smooth on S³.
+
+*Proof.* `h ↦ h − A𝒢(h)` maps the ball into itself and is a contraction. So `A𝒢(h) = 0` for its fixed point. `A` is injective: on the tail this is obvious, and `z_FF < 1` implies that `A_FD_FF` is invertible, so `A_F` is. Regularity: `U = Ū+v ∈ H²(S³) ⊂ C⁰`, `∇U ∈ L⁶`, and `D̂U` (the Laplacian of the smooth metric `g₀`) is a smooth function of `x, U` plus terms at most quadratic in `∇U`; so `U ∈ W^{2,3}`, `∇U ∈ L^p` for all `p`,
+`U ∈ W^{2,p}`, and the Schauder estimates give smoothness. ∎
+
+Here `Y₀² = Y_F² + ‖𝒢(0)‖²`, `Y_F ≥ ‖𝖪A_FP_F𝒢(0)‖`.
+
+**How the numbers are obtained** (`proof_one_u1.py`; every quantity is a ball, and upper bounds are upper end points). *Part 1:* grid with `Λ = 2mK`. Let `𝒢_p` be `𝒢(0)` with the exponentials replaced by the polynomials of Lemma 10.6 and `1/L` by `p_d`; it has level `≤ mK`, so `‖𝒢_p‖² = Q(|𝒢_p|²)` and `⟨e_c,𝒢_p⟩ = Q(e_c𝒢_p)`. (The exponents `s̄−2t̄+3r̄` and `s̄−2t̄−3r̄`, which are exchanged by `ϑ → ϑ+π`, are treated with the same `c, B`, i.e. with the same polynomial `T`; the numbers `c` are taken from the values at some of the nodes, which is allowed because Lemma 10.6 holds for every `c`, and `B` is computed from all nodes; so the replacements of `E_C` and `E_S` contain only even and only odd `j`, as Lemma 10.3 requires.) At the nodes the program evaluates the true exponentials and balls that contain both `1/L` and `p_d`.
+By Minkowski's inequality for `Q` and for `dm`, `‖𝒢(0)‖ ≤ Q(|·|²)^{1/2} + ε_G`, `ε_G = 2(√8ε_A+2√6ε_B) + e_L((n−1)‖∇Ū‖ + 16n(2+e_L) + 4(n+1))`, and the projections onto `F` change by at most `ε_G` in `ℓ²` (Bessel's inequality for `dm` and for `Q`; the `e_c`, `c ∈ F`, are orthonormal also with respect to `Q`, because `2N ≤ 2mK`). The bounds `ρ_A,ρ_C,ρ_S` are obtained in the same way. `B`, `S_A`, `S_B`, `Θ₁`, `Θ₀` are obtained with Lemma 10.5 (levels `K`, `K`, `K`, `2K`, `2K`),
+`I` and `J` with Lemmas 10.3, 10.4, 10.6: the level condition is `(m+3)K−2 ≤ 2mK`, the error terms are `2π·2[ε_s(1+e_L) + e_L sup e^{s̄}]` for `I(Ū)` and `2[ε_t(1+(n−1)/2+1) + 100n²e_L sup e^{t̄}]` for `J(Ū)`, where `ε_s, ε_t` are the errors of Lemma 10.6 for `e^{s̄}, e^{t̄}`. *Part 2:* grid with `Λ = 2(N+K)`, on which all entries of `D_FF, P, Gram, Gram*` are exact quadratures; `λ_max(S) ≤ ‖S³²‖_F^{1/32}`. In `𝖫_p*` the divergence of `(n−1)p_d∇x` appears; it is evaluated as `−D̂lnL` plus a ball of radius `4(n−1)(e_L+e_L'/4)`. The identity `P = ⟨𝖫_p*e_a,e_c⟩` is evaluated as a consistency check (the program stops if it fails by more than `10⁻¹²`). *Part 3:* `C₁` (with `k₁ = 2000`), `C_g`, `Z₁`, `Y₀`, a radius `ϱ`, and then, with `ε = C_∞ϱ`, the enclosures of `I` (relative error `e^ε−1`) and `J` for the exact solution, `|J−J(Ū)| ≤ sup e^{t̄}(e^ε−1)(1+(n−1)/2)`.
+The Gauss nodes and weights, the numbers `u_i` of Lemma 10.5 and the recurrences for the Jacobi polynomials are computed with 700 bits, everything else with 128 bits. In part 1 the nodes `x_i` are distributed over several processes, whose sums are added and whose maxima are compared at the end. In part 2 the sums over `ϑ_a` are done first: `𝖫_pe_jl` is a combination of `d_jl(x)` and `2√(xy)d_jl'(x)` whose coefficients do not depend on `l`, so the Gram matrices are sums over `i` of products of small matrices.
+The program is fail-closed: it stops if a ball that enters a bound is not finite, if a hypothesis on the data (`p = n`, `q = 1`, level `≤ K`, parity in `j`, finiteness) or a hypothesis of a lemma (`Λδ < π/2`, `B < 2(m+2)`) fails, if a worker process dies, or if parts 1 and 2 were not computed from the present data file by the present version of the program. (SHA-256: the hash of the program is taken when a part starts, that of the data file from the bytes that are read; both are compared with the files again when a part writes its result, and by part 3.) `one_u1/run_all.sh` deletes the results of earlier runs, repeats all three parts for all `n`, and ends with `ALL PROVED` and exit status 0 only if no part failed and every `n` is proved. (Versions used: python-flint 0.9.0 with FLINT 3.6.0, Python 3.12, numpy 2.2.6.)
+
+### 10.5 Result
+
+| n | K, N, m | ‖A‖ ≤ | z_FT ≤ | z_TF ≤ | z_TT ≤ | Z₁ ≤ | Y₀ ≤ | radius ϱ | J | Vol/2π² |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | 520, 150, 22 | 1570 | 0.303 | 0.174 | 0.362 | 0.490 | 2.39e-08 | 7.02e-08 | 0.127182 ± 4.5e-07 | 17.35368 ± 5.0e-06 |
+| 3 | 240, 80, 18 | 228 | 0.127 | 0.0933 | 0.362 | 0.393 | 1.78e-07 | 3.21e-07 | 0.094244 ± 7.4e-07 | 11.02852 ± 2.1e-06 |
+| 4 | 200, 70, 17 | 122 | 0.132 | 0.0747 | 0.352 | 0.381 | 1.71e-07 | 3.03e-07 | 0.072387 ± 7.3e-07 | 9.40424 ± 5.1e-06 |
+| 5 | 200, 60, 17 | 90.2 | 0.154 | 0.0925 | 0.415 | 0.450 | 3.67e-08 | 6.73e-08 | 0.058968 ± 6.1e-07 | 8.750358 ± 3.5e-07 |
+| 6 | 200, 60, 17 | 79.3 | 0.181 | 0.0880 | 0.446 | 0.488 | 2.95e-08 | 5.79e-08 | 0.050585 ± 2.9e-07 | 8.432888 ± 3.7e-07 |
+| 7 | 200, 60, 17 | 79.0 | 0.202 | 0.0865 | 0.508 | 0.552 | 3.73e-08 | 8.36e-08 | 0.044673 ± 6.3e-07 | 8.261244 ± 6.5e-07 |
+| 8 | 200, 60, 17 | 67.3 | 0.202 | 0.0819 | 0.483 | 0.529 | 1.92e-08 | 4.06e-08 | 0.038732 ± 5.5e-07 | 8.161606 ± 2.5e-07 |
+| 9 | 200, 90, 17 | 74.2 | 0.136 | 0.0439 | 0.317 | 0.346 | 3.28e-08 | 5.00e-08 | 0.035492 ± 6.9e-07 | 8.100862 ± 4.9e-07 |
+| 10 | 200, 90, 17 | 76.3 | 0.139 | 0.0409 | 0.319 | 0.350 | 3.48e-08 | 5.35e-08 | 0.032317 ± 7.3e-07 | 8.062596 ± 6.7e-07 |
+| 11 | 200, 90, 17 | 78.6 | 0.149 | 0.0459 | 0.347 | 0.379 | 3.04e-08 | 4.89e-08 | 0.029638 ± 5.3e-07 | 8.038027 ± 3.3e-07 |
+| 12 | 200, 90, 17 | 81.5 | 0.173 | 0.0506 | 0.383 | 0.422 | 2.51e-08 | 4.34e-08 | 0.027357 ± 3.5e-07 | 8.022163 ± 3.0e-07 |
+| 13 | 200, 90, 17 | 84.9 | 0.146 | 0.0530 | 0.350 | 0.382 | 1.34e-08 | 2.16e-08 | 0.025386 ± 4.6e-07 | 8.012022 ± 3.9e-07 |
+| 14 | 200, 90, 17 | 88.9 | 0.147 | 0.0502 | 0.361 | 0.392 | 6.28e-09 | 1.04e-08 | 0.023662 ± 5.1e-07 | 8.0057466 ± 7.7e-08 |
+| 15 | 200, 90, 17 | 94.6 | 0.142 | 0.0541 | 0.384 | 0.412 | 1.30e-09 | 2.20e-09 | 0.0221382 ± 2.3e-08 | 8.0021404 ± 5.7e-08 |
+| 16 | 200, 90, 17 | 116 | 0.121 | 0.0582 | 0.374 | 0.396 | 7.16e-11 | 1.19e-10 | 0.02077807 ± 5.6e-09 | 8.00040825 ± 2.1e-09 |
+
+(In the table upper bounds and radii are rounded up; the program works with the unrounded balls.) For `2 ≤ n ≤ 16` the program verifies: the hypotheses of Proposition 10.9 with the radius `ϱ`; `J ≠ 0`; `Vol ≠ 16π²`; `sup|r̄| > C_∞ϱ`, so `r ≢ 0`. (The outputs are `one_u1/out_n*.txt`; the lines `RESULT n=…: PROVED`.)
+
+*Proof of Theorem 3.* By Proposition 10.9 there are smooth `t,s,r` and `μ` with `G₁ = G₂ = 0`, `G₃ = −μ`. As `J ≠ 0`, Lemma 10.2(a) gives `μ = 0`, `𝖧 = 0`; by (b) there is a smooth solution on S³ with `e = 1` and a volume in the interval listed; as `r ≢ 0` and `Vol ≠ 16π²`, by (c) it is dyonic, with symmetry group of dimension exactly 1.
+`Γ` is not constant, by Theorem 2(b) (if it were, the data would be AdS₂×S³ with the round metric). ∎
+
+The horizons of Theorem 3 are not members of `D(Γ₊,Γ₋,E)`, nor quotients of members (S³ is simply connected). So the U(1)² assumption in Theorem 1 cannot be dropped, and an unconditional classification must contain more than the list of Theorem 1.
+
+*Remark (quotients).* The subgroup `Z_N` of the circle `(z₁,z₂) → (e^{inτ}z₁, e^{iτ}z₂)` acts freely if and only if `gcd(N,n) = 1`; it preserves the data and the orientation, so the quotient is a dyonic horizon on a lens space, again with symmetry group of dimension exactly 1.
+
+### 10.6 Numerical results that are not used in the proof [N]
+
+* *Check against the five-dimensional equations.* `verify_one_u1_5d.py` builds the 5D metric and field strength of Section 1 from the stored functions `t̄, s̄, r̄` of 10.4 with (10.1), (10.2) and evaluates the 5D Einstein and Maxwell equations by exact differentiation of these functions, without the reduced equations. The largest residual at random points (orthonormal scale, Ricci tensor of order 0.1–1) is `3.6·10⁻⁹` (Einstein) and `3.9·10⁻⁷` (Maxwell) for `n = 2`, `2.0·10⁻⁸` and `1.7·10⁻⁶` for `n = 3`, and at most `10⁻⁸` and `2·10⁻⁷` for `n = 4,…,16`, the size of the truncation error; with the opposite orientation the Maxwell residual is between 0.1 and 4.2.
+* *Test of the program.* `proof_one_u1.py` uses the derivative of (10.3), i.e. the operators `𝖫` and `𝖫*`, as derived by hand in 10.4; it could not notice an error made consistently in both. `check15_one_u1_program.py` is an independent implementation in double precision: (10.3) is coded again from the text, its derivatives with respect to the values and the first derivatives of `t, s, r` are obtained with a complex step, and `𝖫*` is not used. For all `n = 2,…,16`
+  the numbers `‖𝖪A_F‖`, `z_FT`, `z_TF`, `I`, `J` agree with those of the program up to relative differences below `10⁻⁶` (for `z_TF` below `5·10⁻⁴`, because the program bounds an eigenvalue by `‖S³²‖_F^{1/32}`), the projections `⟨e_a,𝒢(0)⟩` have the size of the rounding errors in both programs (norm at most `5·10⁻¹³`); `‖𝒢(0)‖` is smaller than its bound by less than 1 per cent, and the pointwise maxima `Θ₁`, `Θ₀` by 3 to 6 per cent (`check_outputs/check15_one_u1_program_all_n.txt`).
+* *How the solutions were found.* The code `one_u1/numerics/u1solver.py` solves the full equations (1.7)–(1.9), with a general coupling `ξ`, on S³ for metrics invariant under one circle action, by the DeTurck method. For `n = 2,…,6` a branch with only one U(1) was found that bifurcates from the electric family at a coupling `ξ_c(n) < 1` and reaches `ξ = 1`; larger `n` were then reached by continuation in `n` at `ξ = 1`. A second code (`one_u1/numerics/capnum.py`) solves the general reduced system of Lemma 10.1(a) (four functions) in the conformal gauge; a third (`one_u1/numerics/capt.py`) solves (10.3). At `ξ = 1`
+  the three codes give for `Vol/2π²` (`numerics/compare_codes.py`): `n = 3`: 11.0285200789, 11.0285197957, 11.0285200301; `n = 4`: 9.4042365500, 9.4042365189, 9.4042365355. The relation `|K|²+A(K)² = 4n` was observed on the solutions of the second code, which does not assume it (maximal relative deviation 1.1·10⁻⁵, 2.5·10⁻⁶, 9.7·10⁻⁷ for `n = 3,4,5`, the size of the truncation error).
+* *n = 2.* The Fourier coefficients decay slowly for small `n` (`max|r̄| = 1.25` for `n = 2`); this is why `K = 520`, `N = 150` are needed for `n = 2`, and why this case takes most of the computing time (about 35 minutes with 10 processes, and about 11 GB of memory; `n = 3,…,16` together take 4 minutes). It also has the smallest room in the inequalities: the proof would still work with `Z₁` larger by a factor 1.14, or `Y₀` or `Z₂` larger by a factor 1.33. The commands with which the data files were made are in `numerics/COMMANDS.txt`.
+* *End of the branch.* The amplitude `max|r|` decreases with `n` (1.254, .916, .746, .632, .547, .480, .423, .375, .331, .291, .254, .217, .180, .140, .093 for `n = 2,…,16`). The linearisation of (10.3) at the electric solution with `r = 0` has a nodeless mode with `j = 1` at the real value `n_c = 16.8647` (`one_u1/numerics/ncrit.py`, two methods), so the branch is expected to end there, and `n ≤ 16` for integers.
+
+## 11. Purely magnetic horizons on connected sums #^p(S¹×S²) # k·RP³: proof of Theorem 5
+
+The numerical solution with `ℓ = 2` of Section 8.8 is turned into an existence proof (11.1–11.8), first for a horizon on `#³(S¹×S²)`; in 11.9 copies of the same solution are glued in other ways, which gives Theorem 5. The scheme: a boundary value problem for three functions on a rectangle whose modulus `a` is free (11.1); an explicit approximate solution and an explicit approximate right inverse of the linearisation, whose defect is bounded by a number `τ < 1` (11.2–11.5); Schauder's fixed point theorem for the unknowns (solution, `a`), where `a` is fixed by the change of sign of one real number `J` (11.6).
+The inequalities needed are verified by programs in ball arithmetic (11.7; directory `connected_sum/`). The algebra is verified in `check9_connected_sum.py`.
+
+**11.1 The boundary value problem.** Let `a > 0`, `D = D_a = (0,a)×(0,1) ∋ (x,Y)`, `w = x+iY`, `y = 1−Y`, `ρ = |w|`, `O = (0,0)`; `∇, Δ, ·` belong to the flat metric. For functions `σ, φ, Λ` on `D` let `V = sech σ`, `κ = −tanh σ`, and
+
+    (11.1)  G₁ = Δσ + ∇φ·∇σ + κ|∇σ|² ,     G₂ = Δφ + |∇φ|² + κ∇σ·∇φ + 2e^{Λ−3φ} − V²|∇σ|² ,
+            G₃ = ΔΛ + (3/2)|∇φ|² − (3/2)V²|∇σ|² + 2e^{Λ−3φ} .
+    (11.2)  x = 0, x = a:  σ_x = φ_x = Λ_x = 0 ;     Y = 0:  σ = 0, φ_Y = Λ_Y = 0 ;
+            Y = 1:  σ − ln y, φ, Λ regular,  Λ = 2φ + 2(σ − ln y) + 2 ln 2 ;     O:  Λ + ln ρ bounded.
+    (11.3)  J = −π/2 − ∫_D [ (3/2)|∇φ|² − (3/2)V²|∇σ|² + 2e^{Λ−3φ} ] dxdY .
+
+The geometric meaning (normalisation `R = 1`): `θ = 2 arctan e^σ`, so `V = sin θ`, `κ = cos θ`, `dθ = V dσ`; `Γ = e^φ`; `γ_B = e^{Λ−2φ}|dw|²`. `D` is one sixteenth of the sphere `B` with four holes: `O` is a pole, the side `Y = 1` a quarter of one boundary circle, the other sides are mirror lines (`θ → π−θ` at `Y = 0`).
+*Regularity class (R).* `σ − ln y, φ, Λ + ln ρ` are continuous on `D̄` and in `W^{2,2}` of every compact subset of `D̄∖({O}∪{Y=1})`; near `O` their gradients are in `L⁴`; near the axis `Y = 1` the functions `φ` and `p := σ − ln y + φ`, as functions of `(x,z) ∈ R×R²`, `|z| = y`, are in `W^{2,2}`, and `Λ` is the sum of a function in `W^{1,2}` and a harmonic function with continuous boundary values.
+
+**Lemma 11.1.** Let `(σ,φ,Λ)` be in the class (R) with `G₁ = G₂ = G₃ = 0`, (11.2) and `J = 0`. Then there are smooth static data on `#³(S¹×S²)` with `h = −d ln Γ`, `e = 0`, `b ≢ 0`, invariant under an effective action of U(1), with `Γ = e^φ` on (a copy of) `D`.
+
+*Proof.* (a) *Interior, mirrors, O.* The reflections in `x = 0`, `x = a` (even) and in `Y = 0` (`σ` odd, `φ, Λ` even) preserve the equations, and by (11.2) the reflected functions are again in `W^{2,2}`. Near a point of `D` or of a mirror line `Δf = F` with `F ∈ L²`, `F` quadratic in the gradients with continuous coefficients; so `∇f ∈ L^q` for all `q < ∞`, `F ∈ L^q`, `f ∈ C^{1,α}`, and by iteration `f` is smooth.
+Near `O` use `z = w^{1/2}`: eight reflected copies of a neighbourhood of `O` in `D` form a disc `|z| < ε`. The equations (11.1) keep their form under conformal maps, with `2e^{Λ−3φ}` replaced by `2e^{Λ−3φ}|dw/dz|² = 8e^{Λ̂−3φ}`, `Λ̂ := Λ + ln|w|` (and `Δ_zΛ̂ = Δ_zΛ`). As `|∇_z f|⁴dA_z = 4|w||∇_w f|⁴dA_w`, the functions `σ, φ, Λ̂` are continuous and in `W^{1,4}` on the punctured disc, so in `W^{1,4}` of the disc, and they solve the equations weakly on the whole disc (a point has capacity zero in `W^{1,2}`). As before they are smooth in `z`.
+
+(b) *Axis.* Here `σ, φ, Λ` denote also the functions reflected in `x = 0` and `x = a`, so that `x ∈ R`. Let `F₁ = Δ₃φ`, `F₂ = Δ₄p` with `Δ₃ = ∂_x²+∂_y²+y^{-1}∂_y`, `Δ₄ = ∂_x²+∂_y²+2y^{-1}∂_y`. From `G₂ = 0` and `G₁+G₂ = 0`, with `σ_r = σ − ln y = p − φ`,
+
+    (11.4)  F₁ = (1−κ)φ_y/y − κ∇σ_r·∇φ − |∇φ|² − 2e^{Λ−3φ} + V²|∇σ|² ,
+            F₂ = F₁ + (1−κ)/y² + 2(1−κ)σ_{r,y}/y − κ|∇σ_r|² − ∇φ·∇σ_r .
+
+`(1−κ)/y²` and `V/y` are smooth functions of `(y,σ_r)`, and `V²|∇σ|² = (V/y)²|y∇σ_r+e_y|²`; so `F₁, F₂` are smooth functions of `(y, φ, p, Λ, ∇φ, ∇p)`, at most quadratic in the gradients. `φ` is a function on (an open set of) `R×R²`, `p` also one on `R×R³` (`|z| = y`), and `Δ₃, Δ₄` are the Laplacians there. Let `L^q(y)`, `L^q(y²)` be the spaces for the measures `y dxdy`, `y²dxdy`.
+By (R) and Sobolev's inequality in dimension 3 `∇φ, ∇p ∈ L⁶(y)`, so `F_i ∈ L³(y) ⊂ L³(y²)`, `φ ∈ W^{2,3}(R×R²)`, `∇φ ∈ L^q(y)` for all `q < ∞`; `p ∈ W^{2,3}(R×R³)`, `∇p ∈ L^{12}(y²)`; so `F₂ ∈ L⁶(y²)`, `p ∈ W^{2,6}(R×R³) ⊂ C^{1,α}`, then `F₁ ∈ L^q(y)` for all `q` and `φ ∈ C^{1,α}`. `Λ` has the boundary values `2p + 2 ln 2 ∈ C^{1,α}` and `ΔΛ` is bounded, so `Λ ∈ C^{1,α}` up to `y = 0`.
+Suppose that `∂_x^kφ, ∂_x^kp, ∂_x^kΛ` are `C^{1,α}`. Then `∂_x^kF_i` and `∂_x^kΔΛ` are Hölder continuous, and by the Schauder estimates (in `R×R²`, `R×R³` and in the half plane) `∂_x^k` of the three functions is `C^{2,α}`; so the induction continues (difference quotients), and all `x`-derivatives are `C^{2,α}` up to `y = 0`. The equations are ordinary differential equations in `y`:
+
+    (11.5)  φ_y = y∫₀¹ t (F₁ − φ_xx)(x,ty) dt ,   p_y = y∫₀¹ t² (F₂ − p_xx)(x,ty) dt ,   Λ_yy = −Λ_xx + ΔΛ ;
+
+by induction on the number of `y`-derivatives `φ, p, Λ` are smooth functions of `(x,y)` up to `y = 0`, and `φ_y = p_y = 0` there.
+
+(c) *The constraint.* Let `∂ = ∂_w`, `t = φ + ln V`, `s = Λ − 2φ + ln V`, `Ω = e^t = ΓV` and
+
+    (11.6)  𝒬 = Ω( 2∂²t + (∂t)² − 2∂s∂t + 3(∂σ)² ) .
+
+`𝒬/(2Ω)` is the (2,0)-part of the tensor in (8.8) (check9 (a)), and `G₁=G₂=G₃=0` implies `∂_w̄𝒬 = 0` (check9 (b)). On the mirror lines the first normal derivatives of `φ, Λ, V` and the mixed second derivatives of `t` vanish and `∂σ` is imaginary, so `𝒬` is real. On the axis, by (b), `𝒬 = ½Γθ_yΛ_y`, real (check9 (b)). Near `O` the quadratic differential `𝒬dw²` is smooth in `z`, so `𝒬 = O(1/|w|)`.
+By the reflection principle `𝒬` extends to a meromorphic function on C with periods `2a`, `2i`, with at most one pole per period cell, which is simple. By the residue theorem there is no pole; so `𝒬` is constant. By Green's formula and `G₃ = 0`, `∫₀^aΛ_Y(x,1)dx = −π/2 + ∫_DΔΛ = J` (`Λ = −ln ρ + …` at `O`). So `∫₀^aΛ_y(x,1)dx = −J = 0`; as `Γθ_y = 2e^{p} > 0` on the axis, the constant `𝒬` is 0, and `Λ_y = 0` on the axis.
+Now all odd `y`-derivatives of `φ, p, Λ` vanish at `y = 0`: if this holds for the orders `≤ 2m−1` (it does for `m = 1`), then the odd derivatives of `F₁, F₂, ΔΛ` of order `≤ 2m−1` vanish, and by `Δ₃φ = F₁`, `Δ₄p = F₂` and the third equation those of `φ, p, Λ` of order `2m+1`. So `φ, p, Λ` are smooth functions of `(x,y²)` near the axis [S].
+
+(d) *Gluing.* Let `𝔊` be the group of order 16 generated by three reflections `r₁` (`x = 0`), `r₂` (`Y = 0`), `r₃` (`x = a`) with the relations `r_i² = (r₁r₂)⁴ = (r₁r₃)² = (r₂r₃)² = 1`, and `B` the union of 16 copies of `D̄` glued along the mirror lines accordingly. Around `O` there are 8 copies with angle π/4 in the coordinate `z`, around `(a,0)` 4 copies with angle π/2; the sides `Y = 1` form 4 circles of 4 sides each. `B` is orientable, with Euler characteristic `(2+4+8+8) − (8+8+8+16) + 16 = −2`: a sphere with four holes.
+`Γ = e^φ`, `γ_B = e^{Λ−2φ}|dw|²` and `θ` (replaced by `π−θ` in the copies `gD̄` for which `g` contains an odd number of `r₂`) are smooth in the interior of `B` by (a); `θ` tends to 0 at two of the circles and to π at the other two. Let `H` be obtained from `B×S¹` by collapsing the circles over `∂B`, `K = ∂_ψ`, `γ = V²dψ² + γ_B`, `ζ = Γ⋆_Bdθ`, `b = ζ/Γ`.
+Near the axis, with `y₁+iy₂ = ye^{iψ}`, `γ = e^{Λ−2φ}(dx²+dy₁²+dy₂²) + y^{-2}(V²/y² − e^{Λ−2φ})(y₁dy₂−y₂dy₁)²`. The functions `V/y` and `e^{Λ−2φ}` are smooth functions of `(x,y²)`, and `V²/y² = 4e^{2σ_r} = e^{Λ−2φ}` at `y = 0` by (11.2); so `γ` is smooth. `ζ = Γ(θ_xdY − θ_Ydx)` with `θ = yϑ(x,y²)` is smooth as well. So `(H,γ,Γ,b)` is smooth.
+By check9 (a) the equations (8.4)–(8.7) with `c = κ = 0`, `a = Vdθ` hold (they are `V G₁`, `κG₁`, `G₂`, `2G₂−G₃` up to factors), (8.8) is `𝒬 = 0`, (8.3) and `da = 0` are trivial. By Section 8.3 the data solve (8.1) where `K ≠ 0`, and by continuity everywhere. `H = #³(S¹×S²)` by (8.2) with `g = 0`, `h₀ = 4`, `k = 0`. ∎
+
+**11.2 Function spaces.** (The letters `Y, s, r, q, K` have several meanings in this section; each is defined where it is used.) `ω = 1−Y²`, `‖f‖² = ∫_Df²ω dxdY`, `μ(D) = ∫_Dω = 2a/3`; norms of gradients and Hessians (`|D²f|² = f_xx²+2f_xY²+f_YY²`) are taken with the same weight. Let
+
+    (11.7)  𝒫₁T = T_xx + T_YY − (2/y)T_Y ,   𝒫₂φ = φ_xx + ω^{-1}(ωφ_Y)_Y ,   𝒫₃Λ = ΔΛ ,
+
+all with Neumann conditions at `x = 0, a`, and `T = 0` at `Y = 0`, `T` regular at `Y = 1`; `φ_Y = 0` at `Y = 0`, `φ` regular at `Y = 1`; `Λ_Y = 0` at `Y = 0`, `Λ = 0` at `Y = 1`. `S₁, S₂, S₃` are the solution operators (`S₂` on functions with `∫gω = 0`, with values in functions with mean zero). `S₁g = y^{-1}𝒢[yg]`, where `𝒢` solves Poisson's equation with Dirichlet conditions at `Y = 0, 1` and Neumann conditions at `x = 0, a`; so its adjoint in the space with norm `‖·‖` is `S₁*f = (1+Y)^{-1}𝒢[(1+Y)f]`. `S₂` is self-adjoint. For `f` on `(0,a)` let `Hf` be the harmonic function on `D` with `Hf = f` at `Y = 1` and Neumann conditions on the other sides.
+`k_m = mπ/a`. `Q_r = D∩{ρ<r}`, `R₀ = 7/10`.
+
+**Lemma 11.2.** Let `a ∈ [1, 1.05]`, `g ∈ L²(D,ω)` (with `∫gω = 0` where `S₂g` occurs) and `T = S₁g`, `φ = S₂g`, `Λ = S₃g`, `U = S₁*g`.
+1. `‖∇T‖² + ∫T(x,1)²dx = −⟨T,g⟩`, `‖∇φ‖² = −⟨φ,g⟩`, `‖∇Λ‖² + ∫_DΛ²dxdY = −⟨Λ,g⟩`, `‖∇U‖² = −⟨U,g⟩`; `‖∇T‖, ‖∇U‖, ‖∇Λ‖ ≤ ½‖g‖`, `‖T(·,1)‖_{L²(0,a)} ≤ ¼‖g‖`, `‖∇φ‖ ≤ (a/π)‖g‖`, `‖φ‖ ≤ (a/π)²‖g‖`.
+2. `‖g‖² = ∫ω(|D²T|² + 4T_Y²/y²) + 2∫T_x(x,1)²dx + 2∫T_Y(x,0)²dx + 2∫_DT_Y²dxdY = ∫ω(|D²φ|² + 2(1+Y²)ω^{-2}φ_Y²) = ∫ω|D²Λ|² + 2∫_DΛ_x²dxdY`. With `B = ω^{-1}(ωφ_Y)_Y`: `‖φ_xx‖² + ‖B‖² ≤ ‖g‖²`; with `B = U_YY + 2U_Y/(1+Y)`: `‖U_xx‖² + ‖B‖² ≤ ‖g‖²`.
+3. `|T|, |φ|, |Λ| ≤ κ₀‖g‖` on `D̄`, `κ₀² = (ln 2)/a + 7.4a/3`; and `S₁, S₂, S₃` are compact operators into `C⁰(D̄)`.
+4. For `v ∈ {T_x, T_Y, φ_x, φ_Y}`: `∫_Dωv⁴ ≤ 2(A²/a + 2AA₁)(4A² + 20AA₂ + 24A₂²)`, `A = ‖v‖`, `A₁ = ‖v_x‖`, `A₂ = ‖v_Y‖`, and `∫_Dv²dxdY ≤ 2A² + 4AA₂` (also for `v ∈ {Λ_x, Λ_Y}`). So `(∫ω|∇T|⁴)^{1/4}, (∫ω|∇φ|⁴)^{1/4} ≤ κ₄‖g‖`, `κ₄⁴ = 280(1/(4a)+1)`, and `(∫_D|∇T|²dxdY)^{1/2}, (∫_D|∇φ|²dxdY)^{1/2} ≤ 1.6‖g‖`.
+
+*Proof.* It suffices to take `g ∈ C_c^∞(D)` (mean zero for `S₂`); then the functions are `C²` up to the boundary (reflection; for `φ` separation of variables: near `Y = 1` each mode solves the homogeneous equation and is `c(1+k²y²/4+O(y³))`), with `T_Y = φ_Y = 0` at `Y = 1`. The identities in 1 and 2 follow by integration by parts (check9 (e) verifies them on families of polynomials with the boundary conditions), and so do `⟨φ_xx,B⟩ = ∫ωφ_xY² ≥ 0`, `⟨U_xx,B⟩ = ∫ωU_xY² ≥ 0`.
+The polynomials `P_i(x/a)P_j^{(1,1)}(Y)`, `i` even and `j` odd (`j` even), are an orthogonal basis of `L²(D,ω)` (even extension in `x`, odd (even) extension in `Y`), and eigenfunctions of
+
+    (11.8)  𝒥u = −((1−x²/a²)u_x)_x − ω^{-1}(ω²u_Y)_Y ,   eigenvalue  λ_ij = i(i+1)/a² + j(j+3) ;    ⟨𝒥u,u⟩ ≤ ‖∇u‖² .
+
+So `‖u‖ ≤ ½‖∇u‖` if `u = 0` at `Y = 0` (`j ≥ 1`), and by the same inequality in `Y` alone (`j ≥ 2`: `λ ≥ 10 > (π/a)²`) and Fourier series in `x`, `‖φ‖ ≤ (a/π)‖∇φ‖` for `φ` with mean zero. With the first identities this gives the rest of 1: e.g. `‖∇T‖² + ∫T(x,1)² ≤ ½‖∇T‖‖g‖`; for `Λ`, `‖Λ‖² ≤ ∫_DΛ²dxdY =: n²` and `‖∇Λ‖² ≤ n‖g‖ − n² ≤ ¼‖g‖²`.
+*3.* Expand in `cos k_mx`: the mode `q = q_m(Y)`, `m ≥ 1`, satisfies by 2 (which holds mode by mode), with `k = k_m` and `n = n_m` the norm of the mode of `g` in `L²((0,1),ω)`: `∫ωq² ≤ n²/k⁴`, `∫ωq_Y² ≤ n²/(2k²)`, `∫ωq_YY² ≤ n²`. For a function `v` on `(0,1)` let `α = ∫yv²`, `β = ∫yv_y²` (note `y ≤ ω`). From `(y²v²)' ` and `(yv²)'` one gets `v(y=1)² ≤ 2α + 2(αβ)^{1/2}` and `∫₀¹v²dy ≤ 2α + 4(αβ)^{1/2}`.
+So `|q|² ≤ q(y=1)² + 2(∫q²∫q_y²)^{1/2} ≤ n²k^{-2}[ 2/k²+√2/k + 2(2/k+2√2)^{1/2}(1/k+2√2)^{1/2} ] ≤ 7.4n²/k²` (`k ≥ π/1.05`). For `m = 0`: `|q| ≤ n/2, n/√2, (ln 2)^{1/2}n` for `T, φ, Λ` (from `4∫ωq_Y²/y² ≤ n²`; `2∫q_Y²/ω ≤ n²` and mean zero; `|q_Y| ≤ n(artanh Y)^{1/2}`). Summation with `Σk_m^{-2} = a²/6` gives the bound. Each mode is a compact map into `C⁰` and the sum over the modes converges in operator norm.
+*4.* For fixed `x` let `α(x) = ∫yv²dy`, `β(x) = ∫yv_y²dy`. Then `∫₀¹v²dy ≤ 2α+4(αβ)^{1/2}`, `yv² ≤ 2α+6(αβ)^{1/2}`, so `∫₀¹yv⁴dy ≤ α(4α+20(αβ)^{1/2}+24β)`, and `α(x) ≤ A²/a + 2AA₁`. Integrate over `x`; `ω ≤ 2y`. By 1 and 2 `A ≤ ½‖g‖`, `A₁, A₂ ≤ ‖g‖`. ∎
+
+**Lemma 11.3 (values near O).** Let `r ≤ R₀`, `f ∈ C²(D̄)` with `f_x = 0` at `x = 0`, `f_Y = 0` at `Y = 0`; let `E = ‖∇f‖_{L²(Q_r)}`, `G_ε = ‖Δf‖_{L²(Q_ε)}` (measure `dxdY`), and `k(ρ) ≥ 0` a bounded function, `k ≤ k_max`. Then
+1. `‖(f−f(O))/ρ‖_{L²(Q_r)} ≤ ½E + (r/√8)G_r`; if `f` is harmonic, `‖(f−f(O))/ρ‖_{L²(Q_r)} ≤ E/√8`.
+2. for `0<ε<r`, `I² = ∫_ε^rk²dρ/ρ`, `A² = ∫_ε^rk²ln(ρ/ε)dρ/ρ`, `k₀ = sup_{ρ<ε}k`, if `A ≥ ½k_max`:  `‖k(f−f(O))/ρ‖_{L²(Q_r)} ≤ [ (k₀εG_ε)²/8 + (½εI G_ε + A E)² ]^{1/2}`.
+3. `|f(O)| ≤ (2/√π)[ ‖f‖_{L²(Q_r)}/r + ‖(f−f(O))/ρ‖_{L²(Q_r)} ]`.
+
+By density these estimates hold also for `f = S₂g` and `f = S₃g` with `g ∈ L²(D,ω)`: both sides are continuous in `g` (Lemma 11.2; `f(O)` by 11.2.3).
+
+*Proof.* Reflect `f` to a disc; let `f̄(ρ)` be the mean over circles. `f−f̄` has only the angular modes `cos 2mα`, `m ≥ 1`, so `‖(f−f̄)/ρ‖ ≤ ½‖∇(f−f̄)‖`. `(ρf̄')' = ρḡ`, `ḡ` the mean of `Δf`, so `f̄(ρ)−f(O) = ∫₀^ρt ln(ρ/t)ḡ(t)dt`, `|f̄(ρ)−f(O)| ≤ ½ρ(∫₀^ρḡ²tdt)^{1/2} ≤ ½ρ(2/π)^{1/2}G_ρ`, and `‖(f̄−f(O))/ρ‖_{L²(Q_ε)} ≤ εG_ε/√8`. For `ρ > ε`, `|f̄(ρ)−f̄(ε)| ≤ (∫_ε^ρf̄'²tdt)^{1/2}(ln(ρ/ε))^{1/2}`. The parts `f̄−f(O)` and `f−f̄` are orthogonal with every radial weight, and so are their gradients; `½k_max ≤ A` shows that the worst case has all the energy `E²` in the radial part. This gives 2, and 1 with `ε = r`, `k = 1`. For a harmonic function `f−f(O) = Σc_mρ^{2m}cos 2mα`, term by term. 3 is the triangle inequality in `L²(Q_r)`, `μ_{dxdY}(Q_r) = πr²/4`. ∎
+
+**Lemma 11.4 (tails).** Let `Π_i` be the orthogonal projection of `L²(D,ω)` onto the span of finitely many of the polynomials `P_i(x/a)P_j^{(1,1)}(Y)` (`j` odd for `i = 1`, even for `i = 2, 3`; the constant is included for `i = 2`), and `R_i²` the smallest eigenvalue `λ_ij` of a polynomial that is left out. If `g_i = (1−Π_i)g_i`, then for `T = S₁g₁`, `φ = S₂g₂`, `Λ = S₃g₃`
+`‖∇T‖ ≤ ‖g₁‖/R₁`, `‖T(·,1)‖_{L²(0,a)} ≤ ‖g₁‖/(2R₁)`, `‖T‖ ≤ C₁‖g₁‖/R₁²`, `‖∇φ‖ ≤ ‖g₂‖/R₂`, `‖φ‖ ≤ C₂‖g₂‖/R₂²`, `‖∇Λ‖ ≤ ‖g₃‖/R₃`, `‖Λ‖ ≤ ‖g₃‖/(2R₃)`, with `C₁ = √2 + ½(4/a²+16)^{1/2}`, `C₂ = √2 + (a/π)(4/a²+4)^{1/2}`.
+
+*Proof.* All bounds are continuous in `g_i ∈ L²(D,ω)`, so we may argue with functions that are `C²` up to the boundary. By (11.8) `‖(1−Π_i)u‖ ≤ ‖∇u‖/R_i`, so e.g. `‖∇T‖² + ∫T(x,1)² = −⟨(1−Π₁)T,g₁⟩ ≤ ‖∇T‖‖g₁‖/R₁`; similarly for `φ` and `Λ`. For the bounds with `R_i^{-2}`: if `u` is `C²` up to the boundary with the parities as above, `⟨𝒥u,e_ij⟩ = λ_ij⟨u,e_ij⟩` for the normalised polynomials `e_ij`, so `‖(1−Π)u‖ ≤ ‖𝒥u‖/R²`. For `u = S₂f`: `𝒥u = −(1−x²/a²)u_xx − ωB + (2x/a²)u_x + 2Yu_Y`, so `‖𝒥u‖ ≤ √2‖f‖ + (4/a²+4)^{1/2}‖∇u‖ ≤ C₂‖f‖`; for `u = S₁*f`: `𝒥u = −(1−x²/a²)u_xx − ωB + (2x/a²)u_x + 2(1+Y)u_Y`, `‖𝒥u‖ ≤ √2‖f‖ + (4/a²+16)^{1/2}½‖f‖` (Lemma 11.2, check9 (e)). Now `⟨T,f⟩ = ⟨g₁,(1−Π₁)S₁*f⟩` and `⟨φ,f⟩ = ⟨g₂,(1−Π₂)S₂f⟩`. ∎
+
+**11.3 The approximate solution.** `a₀ = 1.0400254877`, `δ = 3·10⁻⁸`, `I = [a₀−δ, a₀+δ]`. With Legendre polynomials `P_n` put
+
+    N₀ = 1 ,  N_j = P_{2j+2} − ((2j+2)(2j+3)/((2j)(2j+1))) P_{2j}  (j ≥ 1) ,   T_j = P_{2j+3} − ((2j+3)(2j+4)/((2j+1)(2j+2))) P_{2j+1} ,   D_j = P_{2j+2} − P_{2j}  (j ≥ 0) .
+
+`N_j' , T_j' ` vanish at ±1, `T_j` is odd, `D_j(1) = 0`; moreover `N_j'/(1−Y²)` and `T_j'/(1−Y²)` are multiples of `P''_{2j+1}`, `P''_{2j+2}` (check9 (f)), so no division by `y` is needed in the programs. Let `η = (1−x²/a²)²(1−Y²)²`, `ρ̂ = ρη`. For `|a−a₀| ≤ 1/100` (complex `a` allowed)
+
+    (11.9)  σ̄ = ln((1−Y)/(1+Y)) + Y/2 + σ̃ ,    σ̃ = Σ A_ij N_i(x/a)T_j(Y) + ρ̂YΣ A'_ij (x/a)^{2i}Y^{2j} ,
+            φ̄ = Σ B_ij N_i(x/a)N_j(Y) + ρ̂ Σ B'_ij (x/a)^{2i}Y^{2j} ,
+            Λ̄ = −½ ln[ N(x,Y)/N(x,1) ] + 2φ̄(x,1) + 2σ̃(x,1) + 1 + Λ̄₀ ,   N(x,Y) = ρ²(1−(x²−Y²)/(2a²)) ,
+            Λ̄₀ = Σ C_ij N_i(x/a)D_j(Y) + ρ̂ Σ C'_ij (x/a)^{2i}Y^{2j} ;     0 ≤ i,j < 18 in the first, i+j < 9 in the second sums.
+
+The coefficients are `c₀ + ((a−a₀)/δ)c₁` with the numbers `c₀, c₁ ∈ 2^{-80}Z` of `ubar.json`, except `C'₀₀ := B'₀₀ =: s̄` and `C₀₀`, which is chosen such that
+
+    (11.10)  2 lim_{ρ→0} ρe^{Λ̄−3φ̄} = −s̄ =: 𝐞₀  (> 0) .
+
+So (11.2) holds for `(σ̄,φ̄,Λ̄)`, and by (11.10) and `C'₀₀ = B'₀₀` the terms with `1/ρ` cancel in `G₂` and `G₃` (`Δρ̂ = 1/ρ + O(1)`, `ΔΛ̄` contains no other singular term, because `ln ρ` is harmonic). Notation: `V̄, κ̄, θ̄` belong to `σ̄`; `𝐞 = 2e^{Λ̄−3φ̄}`; `C = Y(3−Y²)/2`, `𝐜 = (C,1,1)ᵀ`; `𝐆 = (G₁+CG₂, G₂, G₃)`, `𝐅_a = 𝐆` of the approximate solution.
+
+**11.4 Linearisation.** The perturbations are written as `σ' = T − Cφ'`, `φ' = φ + sρ̂`, `Λ' = Λ + sρ̂` with a number `s` and with
+
+    X = X_a = { u = (T, φ, Λ) :  T ∈ S₁L² ,  φ ∈ R + S₂L²₀ ,  Λ = Λ₀ + H[2T(·,1)] ,  Λ₀ ∈ S₃L² } .
+
+(As `C(1) = 1`, `C(0) = 0`, `σ' = 0` at `Y = 0` and `Λ' = 2φ'+2σ'` at `Y = 1` hold for `u ∈ X`.) `Y` is the space `L²(D,ω)³`. Norms, with the weights `(w₁,w₂,w₃) = (1,1,½)`:
+
+    ‖g‖_Y² = Σ w_i²‖g_i‖² ,    ‖u‖_X² = w₁²‖𝒫₁T‖² + w₂²(‖𝒫₂φ‖² + μ(D)^{-1}⟨φ,1⟩²) + w₃²‖ΔΛ‖² .
+
+Let `δ_u = Λ−3φ` and `δ_O = δ_u(O)`. The function `2ρe^{Λ−3φ}` has at `O` the limit `𝐞₀e^{δ_O}` for the perturbed functions; so for (11.10) `s̄+s = −𝐞₀e^{δ_O}`, i.e. `s = −𝐞₀(e^{δ_O}−1)`, with linear part `−𝐞₀δ_O`. The derivative of `𝐆` in direction `(T−Cφ,φ,Λ)` is (check9 (c)) `𝓛^f(T,φ,Λ) = 𝒫(T,φ,Λ) + 𝓑(T,φ) + 𝐞(Λ−3φ)𝐜`, where `𝓑(T,φ)` has the components `B_rT·∇T + c_rT T + B_rφ·∇φ + c_rφ φ` (`r = 1,2,3`),
+
+    (11.11)  B₂T = κ̄∇φ̄ − 2V̄²∇σ̄ ,   B₁T = ∇φ̄ + 2κ̄∇σ̄ + (2/y)e_Y + C B₂T ,   B₃T = −3V̄²∇σ̄ ,
+             B₁φ = −2∇C + C∇φ̄ + (1−Cκ̄)∇σ̄ − C²B₂T ,   B₂φ = 2∇φ̄ + κ̄∇σ̄ − (ω'/ω)e_Y − C B₂T ,   B₃φ = 3∇φ̄ + 3CV̄²∇σ̄ ,
+             a₀' = V̄²∇σ̄·∇φ̄ + 2κ̄|∇θ̄|² ,   c₁T = −|∇θ̄|² − Ca₀' ,   c₂T = −a₀' ,   c₃T = −3κ̄|∇θ̄|² ,
+             c₁φ = −ΔC − ∇C·(∇φ̄+2κ̄∇σ̄) + C|∇θ̄|² − C∇C·B₂T + C²a₀' ,   c₂φ = −∇C·B₂T + Ca₀' ,   c₃φ = 3∇C·V̄²∇σ̄ + 3Cκ̄|∇θ̄|² .
+
+All these functions are bounded (at the axis `κ̄∇σ̄ = −e_Y/y + O(y)+…`, `1−Cκ̄ = O(y²)`). With `z := 𝓛^f(0,ρ̂,ρ̂) − (𝐞/𝐞₀)𝐜`, which is bounded, the derivative of `u ↦ 𝐆(σ̄+σ', φ̄+φ', Λ̄+Λ')` at `u = 0` is
+
+    (11.12)  𝓛u = 𝒫u + 𝓑(T,φ) + 𝐞(δ_u−δ_O)𝐜 − 𝐞₀δ_O z ,      𝓛 : X → Y  bounded.
+
+**11.5 The approximate right inverse, a = a₀.** Let `Π = (Π₁,Π₂,Π₃)` be the projection of `Y` onto the polynomials with `λ_ij < 32², 40², 25²` (202+327+127 = 656 dimensions); the numbers `R_i²` of Lemma 11.4 are the smallest excluded eigenvalues (`R = 32.08…, 40.05…, 25.02…`; exact rationals in `finite.json`). `R_N : ΠY → X` is the linear map given by the matrix in `finite.npz` (exact double numbers) with respect to the orthonormal basis of `ΠY` and the 1715 trial functions of `trial.py`: products `N_iT_j` (with `Λ = 2N_i(x/a)T_j(1)`), `N_iN_j`, `N_iD_j`, where each factor with the index `j` is multiplied by a fixed double number `≈ (1+2j)^{−3/2}` (function `scale`), and `ρ̂q` with polynomials `q` (`q(O) = 0` for the second and third component, `q` divisible by `Y` for the first).
+Let `χ = e^{−8ρ²}`, and `h_r ∈ X` the combination of trial functions with the vector `ch` of `finite.npz`; it is an approximate solution of `𝓛h_r = 𝐞₀z + 𝐞(1−χ)𝐜`; `r_h := 𝓛h_r − 𝐞₀z − 𝐞(1−χ)𝐜`. For `g = (1−Π)g` let `S^♯g = (S₁g₁, S₂g₂, S₃g₃+H[2S₁g₁(·,1)])`, `δ_g = δ_O(S^♯g)`, `R_tg = S^♯g + δ_gh_r`, and
+
+    R = R_NΠ + R_t(1−Π) .
+
+By (11.12), for `g = (1−Π)g`, with `δ = δ_u` for `u = S^♯g`,
+
+    (11.13)  𝓛R_tg − g = 𝓑(S₁g₁,S₂g₂) + 𝐞(δ − χδ_g)𝐜 + δ_g r_h .
+
+**Lemma 11.5.** Let `β_T, β_φ` be the suprema over `D` of the operator norms of the 3×2-matrices `(w_rB_rT)_r`, `(w_rB_rφ)_r`; `γ_T, γ_φ` the suprema of `(Σw_r²c_rT²)^{1/2}`, `(Σw_r²c_rφ²)^{1/2}`; `m = 𝐞(w₁²C²+w₂²+w₃²)^{1/2}`; `m_* = sup m(1−χ1_{ρ<R₀})`; `k(ρ) = sup{mρχ}` over the points at distance `ρ`; `m_o = ‖mχ1_{ρ>R₀}‖`; `λ_H² = max_m k_m sinh(2k_mR₀)/(2cosh²k_m)`; `c_H² = (1+2Σ_m cosh^{-2}k_m)/a`; `h_φ, h_Λ` the bounds of Lemma 11.3.2 (`r = R₀`, function `k`) with `E = (1−R₀²)^{-1/2}/R_i`, `G_ε = (1−ε²)^{-1/2}` for `Λ` (`i = 3`), `G_ε = (1−ε²)^{-1/2}(1+2ε/((1−ε²)R₂))` for `φ` (`i = 2`). Put `d₁ = c_H/R₁`, and let `d₂ ≥ 3|φ(O)|`, `d₃ ≥ |Λ₀(O)|` be the bounds of Lemma 11.3.3 for `‖g_i‖ = 1`. (The parameters `ε` in 11.3.2 and `ε, r` in 11.3.3 are free, with `0 < ε < r ≤ R₀` and `A ≥ ½k_max`; every choice gives a valid bound, and the program takes the smallest one for a list of values.) Then `‖𝓛R_tg − g‖_Y ≤ τ₂‖g‖_Y`, `‖R_tg‖_X ≤ (1+(Σd_i²/w_i²)^{1/2}‖h_r‖_X)‖g‖_Y`, `τ₂² = Σ((t_i + d_i‖r_h‖_Y)/w_i)²`,
+
+    t₁ = ( β_T + k_maxλ_H/√8 + (2/3)^{1/2}m_* + m_oc_H )/R₁ + γ_TC₁/R₁² ,
+    t₂ = β_φ/R₂ + (γ_φ+3m_*)C₂/R₂² + 3h_φ + m_od₂ ,      t₃ = m_*/(2R₃) + h_Λ + m_od₃ .
+
+*Proof.* The terms with `𝓑` are estimated with Lemma 11.4. `δ − χδ_g = χ1_{ρ<R₀}(δ−δ_g) + (1−χ1_{ρ<R₀})δ − χ1_{ρ>R₀}δ_g`, and `δ = Λ₀ + f − 3φ`, `f = H[2T(·,1)]`, `‖2T(·,1)‖_{L²(0,a)} ≤ ‖g₁‖/R₁`. For `φ` and `Λ₀` the first part is estimated with Lemma 11.3.2 (`ω ≤ 1`; on `Q_r` `dxdY ≤ (1−r²)^{-1}ω dxdY`; `Δφ = g₂ + (2Y/ω)φ_Y`), the second with `m_*` and Lemma 11.4, the third with `m_o`.
+For `f = f₀ + Σf_m cos(k_mx)cosh(k_mY)/cosh k_m`: `‖f‖² ≤ (2/3)‖2T(·,1)‖²`, `|f(O)| ≤ c_H‖2T(·,1)‖`, `‖∇f‖²_{L²(Q_{R₀})} ≤ ∫_{Y<R₀}|∇f|² ≤ λ_H²‖2T(·,1)‖²`, and Lemma 11.3.1. Since `𝒫S^♯g = g` and `⟨S₂g₂,1⟩ = 0`, `‖S^♯g‖_X = ‖g‖_Y`. Finally the Cauchy–Schwarz inequality. ∎
+
+So with `τ₁ = ‖(𝓛R_N−1)Π‖` and `τ₀ = (τ₁²+τ₂²)^{1/2}`: `‖𝓛R−1‖_{Y→Y} ≤ τ₀`, `‖R‖ ≤ (‖R_N‖² + ‖R_t‖²)^{1/2}`.
+
+**11.6 Dependence on a, remainder, fixed point.** For `a ∈ I` functions on `D_a` are pulled back to `D_{a₀}` by `x ↦ (a₀/a)x`. This maps `X_a` onto `X_{a₀}`: by Lemma 11.2.2 the `x`-part and the `Y`-part of `𝒫₁T, 𝒫₂φ, ΔΛ₀` are separately in `L²(ω)`, and so is `H_xx` for `H = H[2T(·,1)]` (see below), so `𝒫₁, 𝒫₂, Δ` map the pulled back functions into `L²(ω)`, and the solutions of the three boundary value problems are unique; let `𝓛_a, 𝐅_a` denote the pulled back objects, acting between the *fixed* spaces `X = X_{a₀}`, `Y = Y_{a₀}`. In the coordinates `(ξ,s)` with `x = aξ, Y = ξs` (triangle 1: `Y ≤ x/a`) and `Y = ξ, x = aξs` (triangle 2), `ρ = ξr(s)`, `r² = a²+s²` or `1+a²s²`, the functions that enter in `𝓛_a`, `𝐅_a` and `J` (the `B`'s and `c`'s of (11.11), `ρ𝐞`, `z`, the components of `𝐆`) are analytic in `(ξ,s,a)`; the logarithms in `σ̄` and `Λ̄` do not occur in them.
+
+*Dependence on a.* Let `𝓓_a = 𝓛_a − 𝓛_{a₀}`, `r_a = 1/100`, `β = δ/(r_a−δ)`. If `|f| ≤ M` for `|α−a₀| ≤ r_a`, then `|f(a)−f(a₀)| ≤ βM` by Cauchy's estimate. Let `M_B, M_c, M_e, M_z, M_G` be bounds for the components of the `B`'s, for the `c`'s, for `ρ𝐞`, for the components of `z` and of `(G₁+CG₂,G₂,G₃)`, for `|α−a₀| ≤ r_a`, `0 ≤ ξ,s ≤ 1`, and `M_{e0}` one for `𝐞₀`. By Lemma 11.2, for `‖u‖_X = 1` (`‖T‖ ≤ ¼`, `‖φ‖ ≤ (a/π)²+1`; `‖H_xx‖ ≤ 2‖𝒫₁T‖` for `H = H[2T(·,1)]`, because `∫₀¹ω cosh²(kY)/cosh²k dY ≤ 2/k²` and `2∫T_x(x,1)² ≤ ‖𝒫₁T‖²`; `(ρ𝐞)/ρ = ((ρ𝐞)/r(s))/ξ`, `|r(s)| ≥ 1`, `1/ξ ≤ (1+a²)^{1/2}/ρ`)
+
+    (11.14)  ‖𝓓_a‖ ≤ 2.1√6 δ/a₀ + (3/2)β[ 1.01√2 M_B(½+a/π) + M_c(5/4+(a/π)²) + M_e(1+a²)^{1/2}κ_ρ + M_{e0}M_zμ(D)^{1/2}κ_δ ] ,
+
+where `κ_δ`, `κ_ρ` are the constants of (11.17) (these two bounds are linear in `u` and need no smallness). So `‖𝓛_aR−1‖ ≤ τ := τ₀+‖𝓓_a‖‖R‖` for `a ∈ I`. If `τ < 1`, then `𝓡_a = R(𝓛_aR)^{-1}` is a right inverse of `𝓛_a`, depends on `a` continuously in norm (Cauchy's estimate for two points of `I` instead of `a, a₀` shows that `a ↦ 𝓛_a` is continuous in norm), and `‖𝓡_a‖ ≤ K := ‖R‖/(1−τ)`.
+As `𝐅_a` is an analytic function of `a` with values in `Y`, linear interpolation between the ends gives, with `ε_± = ‖𝐅_{a₀±δ}‖_Y`,
+
+    (11.15)  ‖𝐅_a‖_Y ≤ ε_I := max(ε₊,ε₋) + δ²(r_a−δ)^{-2}·(3/2)M_Gμ(D)^{1/2}      (a ∈ I) .
+
+*Remainder.* Let `𝐆(ū+u') = 𝐅_a + 𝓛_au + 𝒩_a(u)` with `u ∈ X`, `u' = (T−Cφ', φ+sρ̂, Λ+sρ̂)`, `s = −𝐞₀(e^{δ_O}−1)`. Let `𝔢(t) = e^t−1−t` and `δ' = δ_u − 2sρ̂` (`= Λ'−3φ'`). The singular terms combine: `𝓛^f(0,ρ̂,ρ̂) = z+(𝐞/𝐞₀)𝐜`, so
+
+    (11.16)  𝒩_a(u) = 𝐐 + 𝐞(𝔢(δ')−𝔢(δ_O))𝐜 − 𝐞₀𝔢(δ_O)z ,     𝐐 = (Q₁+CQ₂, Q₂, Q₃) ,
+      Q₁ = ∇φ'·∇σ' + κ|∇σ'|² + 2(κ−κ̄)∇σ̄·∇σ' + (κ−κ̄+V̄²σ')|∇σ̄|² ,
+      Q₂ = |∇φ'|² + κ∇σ'·∇φ' + (κ−κ̄)(∇σ̄·∇φ'+∇φ̄·∇σ') + (κ−κ̄+V̄²σ')∇σ̄·∇φ̄ − q ,     Q₃ = (3/2)(|∇φ'|² − q) ,
+      q = V²|∇σ'|² + 2(V²−V̄²)∇σ̄·∇σ' + (V²−V̄²−2κ̄V̄²σ')|∇σ̄|²
+
+(check9 (d); here `κ, V` belong to `σ̄+σ'`). With `ℯ = e^{2|σ'|}`: `|κ−κ̄| ≤ ℯV̄²|σ'|`, `|κ−κ̄+V̄²σ'| ≤ ℯV̄²σ'²`, `|V²−V̄²| ≤ 2ℯV̄²|σ'|`, `|V²−V̄²−2κ̄V̄²σ'| ≤ 2ℯV̄²σ'²`, because `V(σ̄+t) ≤ e^{|t|}V̄(σ̄)`; and `V̄|∇σ̄| = |∇θ̄|` is bounded.
+Let `θ₁ = sup|∇θ̄|`, `φ₁ = sup|∇φ̄|`, `ρ₁ = sup ρ̂`, `ρ₂ = sup|∇ρ̂|`, `k₁ = sup mρ`, `z₁ = sup(Σw_r²z_r²)^{1/2}` over `D`, `a ∈ I`. Lemma 11.2 and Lemma 11.3.1 (with `r = R₀` for `φ, Λ₀, H`) give for `‖u‖_X = N` with `N` so small that `2|σ'|, |δ'|, |δ_O| ≤ 0.009`:
+
+    (11.17)  |δ_u| ≤ κ_δN ,  κ_δ = 4κ₀+3(κ₀+μ^{-1/2}) ;   |s| ≤ κ_sN ,  κ_s = 1.01𝐞₀κ_δ ;   |φ'| ≤ κ_φN ,  κ_φ = κ₀+μ^{-1/2}+κ_sρ₁ ;   |σ'| ≤ κ_σN ,  κ_σ = κ₀+κ_φ ;
+             ‖∇φ'‖ ≤ g₂N ,  g₂ = a/π+κ_sρ₂μ^{1/2} ;   ‖∇σ'‖ ≤ h₂N ,  h₂ = ½+g₂+(3/2)κ_φμ^{1/2} ;
+             ‖∇φ'‖_{L⁴} ≤ g₄N ,  g₄ = κ₄+κ_sρ₂μ^{1/4} ;   ‖∇σ'‖_{L⁴} ≤ h₄N ,  h₄ = κ₄+g₄+(3/2)κ_φμ^{1/4} ;
+             ‖(δ_u−δ_O)/ρ‖ ≤ κ_ρN ,  κ_ρ = κ_n+2κ_δμ^{1/2}/R₀ ;   ‖m(δ_u−δ_O)‖ ≤ κ_HN ,  κ_H = k₁κ_n+2m_*κ_δμ^{1/2} ;
+             κ_n = c_ω(½+2R₀/√8) + 3c_ω( a/(2π) + (R₀/√8)(1+2R₀c_ω²a/π) ) + λ_H/(2√8) ,   c_ω = (1−R₀²)^{-1/2} ,   μ = μ(D) .
+
+(`‖ΔΛ₀‖ ≤ 2N`; the first summand of `κ_n` belongs to `Λ₀`, the second to `3φ`, the third to `H`.) Hence `‖𝒩_a(u)‖_Y ≤ qN²` with
+
+    (11.18)  q = 1.01[ ((q₁+q₂)²+q₂²+q₃²/4)^{1/2} + 1.01(κ_δ+2κ_sρ₁)(κ_H+2κ_sk₁μ^{1/2}) + (1.01/2)𝐞₀κ_δ²z₁μ^{1/2} ] ,
+      q₁ = g₄h₄+h₄²+2.02θ₁κ_σh₂+1.01θ₁²κ_σ²μ^{1/2} ,   q' = h₄²+4.04θ₁κ_σh₂+2.02θ₁²κ_σ²μ^{1/2} ,
+      q₂ = g₄²+g₄h₄+1.01κ_σ(φ₁h₂+θ₁g₂)+1.01θ₁φ₁κ_σ²μ^{1/2}+q' ,   q₃ = (3/2)(g₄²+q') .
+
+(The first factor 1.01 covers the change of the norms under the pull-back, which is `1+O(δ)`.)
+
+*Fixed point.* Let `𝔅 = {g ∈ Y : ‖g‖_Y ≤ r}`, `r = 2ε_I`, and assume
+
+    (11.19)  τ < 1 ,    4qK²ε_I < 1 ,    Kr so small that (11.17) applies.
+
+For `(g,a) ∈ 𝔅×I` let `u = 𝓡_ag`, `J(a,g)` the number (11.3) for the functions `ū+u'` on `D_a`, and
+
+    Φ(g,a) = ( −𝐅_a − 𝒩_a(𝓡_ag) ,  P_I(a − J(a,g)) ) ,      P_I : R → I the nearest point map.
+
+`‖𝐅_a+𝒩_a(𝓡_ag)‖ ≤ ε_I + qK²r² ≤ r`, so `Φ` maps `𝔅×I` into itself. It is continuous and its range is relatively compact: if `g_n → g` weakly and `a_n → a`, then `u_n = 𝓡_{a_n}g_n → u` weakly in `X`; so `T_n, φ_n, Λ_n` converge uniformly (Lemma 11.2.3), `∇T_n, ∇φ_n` converge in `L⁴(ω)` (Rellich's theorem and the factor `A` in Lemma 11.2.4), and `𝐞(δ_n−δ_{n,O})` converges in `L²`: on `D∖Q_r` by uniform convergence, and on `Q_r` its norm is at most a constant times `‖∇φ_n‖_{L²(Q_r)}+‖∇Λ_n‖_{L²(Q_r)}+r`, which tends to 0 with `r` uniformly in `n`.
+So `𝒩_{a_n}(u_n)` and `J(a_n,g_n)` converge. By Schauder's theorem `Φ` has a fixed point `(g,a)`. Then `g = −𝐅_a−𝒩_a(u)`, i.e. `𝐆(ū+u') = 𝐅_a+𝓛_au+𝒩_a(u) = 0`. If `J(a,g) > 0`, then `a = a₀−δ`; if `J(a,g) < 0`, then `a = a₀+δ`. At the ends a fixed point satisfies `‖g‖ ≤ ε_±+qK²r‖g‖`, so `‖u‖_X ≤ N_± := Kε_±/(1−qK²r)`, and
+
+    (11.20)  |J(a,g) − J(a,0)| ≤ 1.01 C_J N_± ,
+      C_J = 3φ₁ν_φ+3θ₁ν_σ+3θ₁²κ_σa + 1.01(κ_δ+2κ_sρ₁)k₁(π/2)(1+a²)^{1/2} + (3/2)N_±( l_φ + l_σ + 2.02θ₁²κ_σ²a + 4.04θ₁κ_σν_σ ) ,
+      ν_φ = 1.6√a+κ_sρ₂a ,  ν_σ = 1.6√a+ν_φ+(3/2)κ_φa ,  l_φ = 2(1.6²+κ_s²ρ₂²a) ,  l_σ = 3(1.6²+l_φ+(9/4)κ_φ²a)
+
+(`ν`: bounds of `∫_D|∇φ'|dxdY`, `∫_D|∇σ'|dxdY` for `N = 1`, `l`: those of the squares, by Lemma 11.2.4; `|∇θ|² = V²|∇σ|²`; `∫_D𝐞 ≤ k₁∫_Ddxdy/ρ ≤ k₁(π/2)(1+a²)^{1/2}`). If
+
+    (11.21)  J(a₀−δ,0) + 1.01C_JN₋ < 0 < J(a₀+δ,0) − 1.01C_JN₊ ,
+
+then both alternatives are impossible, so `J(a,g) = 0`.
+
+**11.7 The verified inequalities.** `./run_all.sh 14` in `connected_sum/` computes all bounds in about 8 minutes and ends with `ALL INEQUALITIES VERIFIED` and exit status 0; every program stops with an error (exit status ≠ 0) if a bound is not reached, an inequality fails or a number is not finite. Every partial result is stored with the hashes of the data file, of all programs that compute results and of the earlier results from which it was computed; results that do not belong to the present files are rejected. If a worker process dies, the program stops with an error. `final.py` prints the numbers of the last five lines of the table, and `𝐞₀`, `M_{e0}`.
+
+| quantities | bounds | program |
+|---|---|---|
+| `β_T, γ_T, β_φ, γ_φ, m_*` | `4.45, 11.9, 5.80, 19.67, 2.7` | `sup.py` |
+| `k(ρ)` on 70 intervals of `[0,R₀]` ; `k_max` ; `sup{mρχ : ρ ≥ R₀}` | `sup.json` ; `0.736` ; `0.0692` | `sup.py` |
+| `z₁, φ₁, θ₁, ρ₁, ρ₂, k₁` | `15.53, 2.551, 2.525, 0.3088, 1.0045, 6.876` | `sup2.py` |
+| components of the `B`'s, `c`'s, `ρ𝐞`, components of `z`, on the sets (b), `a = a₀` | `430, 10⁴, 270, 5750` | `cover.py fields` |
+| components of `𝐆`, `(3/2)(\|∇φ̄\|²−\|∇θ̄\|²)`, `ρ𝐞`, on the sets (b), `a ∈ I` | `1.9·10⁴, 10⁴, 874` | `cover.py res` |
+| `M_B, M_c, M_e, M_z, M_G`  (`\|a−a₀\| ≤ 1/100`) ; `𝐞₀` (`a ∈ I`), `M_{e0}` | `16, 60, 5, 40, 2000` ; `0.6059, 0.6067` | `cover.py disc` ; `final.py` |
+| `ε_±` ; `J(a₀−δ,0)` ; `J(a₀+δ,0)` | `9.293·10⁻¹³` ; `≤ −3.3618·10⁻⁸` ; `≥ 3.3597·10⁻⁸` | `residual.py 100` |
+| `τ₁, ‖R_N‖_X, ‖r_h‖_Y, ‖h_r‖_X` | `0.17293, 7.2985, 5.39·10⁻⁸, 1.6871` | `finite.py 125 120` |
+| `C₁, C₂, λ_H, c_H, m_o` ; `d₁, d₂, d₃` ; `t_i/w_i` ; `τ₂` | `3.634, 2.333, 0.7006, 0.9899, 0.0823` ; `0.0309, 0.2145, 0.1764` ; `0.2577, 0.3803, 0.2909` ; `0.54353` | `tailbound.py` |
+| `τ₀, ‖R‖, ‖𝓓_a‖, τ, K` | `0.57037, 7.4935, 0.00332, 0.59517, 18.511` | `final.py` |
+| `κ₀, κ_δ, κ₄, q` | `1.798, 16.19, 4.318, 13618` | |
+| `ε_I, r, Kr` ; `4qK²ε_I` | `2.248·10⁻⁸, 4.496·10⁻⁸, 8.33·10⁻⁷` ; `0.4195` | |
+| `N_±, C_J, 1.01C_JN_±` | `2.18·10⁻¹¹, 773.6, 1.701·10⁻⁸` | |
+
+So (11.19) and (11.21) hold. The programs work as follows.
+
+(a) *Arithmetic.* All numbers are balls (python-flint, 128 bits; 512 bits for the tables of Legendre polynomials in `trial.py`), except for the matrix products in (e). `fields.py` evaluates the functions of 11.3 and 11.4 at `(ξ,s,a)`, where each argument may be a ball, real or complex. The terms that cancel at the axis are cancelled by hand before the evaluation: with `E = e^{σ̄_r}` one has `V̄² = 4y²E²/(1+y²E²)²`, `1−κ̄ = 2y²E²/(1+y²E²)`, and `f_Y/y` is computed for the products `N_iT_j`, `N_iN_j` and for `ρ̂q` without a division (check9 (f)).
+For a ball `t` with centre `c` and radius `ϵ`, `|P_n^{(d)}(t) − P_n^{(d)}(c) − (t−c)P_n^{(d+1)}(c)| ≤ ½ϵ²P_n^{(d+2)}(z)` if `|t'−1|+|t'+1| ≤ 2z` on the ball; indeed, for `t = (u+1/u)/2`, `P_n^{(d)}(t)` is a combination with positive coefficients of the powers `u^{n−d−2j}`, `0 ≤ j ≤ n−d` (generating function `(1−ru)^{−1/2−d}(1−r/u)^{−1/2−d}`), so `|P_n^{(d)}| ≤ P_n^{(d)}(z)` on the ellipse `|t−1|+|t+1| = 2z` and inside.
+
+(b) *Suprema.* A supremum over a compact set is bounded by covering the set with balls in `(ξ,s)` (and arcs of the circle `|a−a₀| = 1/100`) and subdividing until the bounds in the table are reached. Suprema over complex sets are reduced to the following sets by the maximum principle in one variable at a time. Let `𝓔` be the ellipse with foci 0, 1 whose half axes have the sum `ϱ/2`, `ϱ = 3/2`; so `|t| ≤ Z = 25/24` in `𝓔`. The sets are `∂𝓔×[0,1]` and `[0,1]×∂𝓔` for `(ξ,s)`; and `{ξ,s ∈ [0,1], |a−a₀| = 1/100}`.
+`𝐆` and `z` are sums of terms with factors `1/ρ` that cancel at `ξ = 0`; so for `|ξ| ≤ 1/8` (`1/16` in `sup2.py`) they are bounded by their maximum on `|ξ| = 1/8` (`1/16`), which replaces this part of `[0,1]`. (The analyticity needed for `sup2.py` is contained in that verified by `cover.py res`: `|ξ| ≤ 1/8`, `s ∈ 𝓔`, `a ∈ I`.)
+All functions are analytic in the sets that are bounded by these: the only possible singularities are zeros of `1+Y`, `1+y²E²`, `1−(x²−Y²)/(2a²)`, `N(x,1)`, `N(x,1)ρ²/N(x,Y)`, `r(s)²`, `s̄`, `1+1/(2a²)` (denominators and arguments of `ln` and of roots), and `cover.py` verifies on every cell that the real parts of these numbers (of `−s̄` for `s̄`) are positive. By the minimum principle for harmonic functions, applied to one after the other, they are positive inside.
+In `sup.py`, `𝐞(1−χ) ≤ 8ρ·(ρ𝐞)` is used near `O`.
+
+(c) *Quadrature.* Let `Q_n` be the Gauss–Legendre rule with `n` nodes on `[0,1]`. If `f` is analytic in a neighbourhood of `𝓔` and `|f| ≤ M` on it, then the coefficients of the Chebyshev series of `f` satisfy `|a_k| ≤ 2Mϱ^{−k}` [S]; as `Q_n` has positive weights with sum 1 and is exact for the degrees `≤ 2n−1`, the error is at most `4Mϱ^{−2n}/(1−1/ϱ)`. For the tensor product rule on a triangle, in the coordinates `(ξ,s)` with `dxdY = aξdξds`, the errors in the two directions are added, with the bounds for `∂𝓔×[0,1]` and `[0,1]×∂𝓔`. The nodes and weights are balls computed by FLINT.
+In this way `residual.py` computes `‖𝐆‖` and `J` at `a = a₀±δ` (`n = 100` in both directions; `|r(s)|^{-1} ≤ 1.03` for `s ∈ 𝓔`); the quadrature errors are `< 2·10⁻²⁵` for `‖𝐆‖²`-components and `< 4·10⁻³⁰` for `J`.
+
+(d) *The finite part: reduction to matrices.* Let `e_k` be the orthonormal basis of `ΠY`, `t_j` the trial functions, `R_Ne_k = Σ_j(R_N)_{jk}t_j`. `τ₁²` is the largest eigenvalue of the matrix `⟨𝓛R_Ne_k−e_k, 𝓛R_Ne_l−e_l⟩_Y`. `trial.py` computes the values of `𝓛t_j`, `𝒫t_j` and `e_k` at the `2·125·120` nodes. As the integrands are analytic in `𝓔`, the difference between this matrix and the one obtained by quadrature is at most `fac·m_km_l` with `m_k = Σ_jD_j|(R_N)_{jk}|+g_k`, where `D_j`, `g_k` are bounds of `(Σ_iw_i²|(𝓛t_j)_i|²)^{1/2}` and of `|e_k|` on the sets (b) (function `majorants` in `finite.py`: products of the bounds of (b) and values of Legendre polynomials at `Z`; `(δ_u−δ_O)/ρ` is estimated by the gradient on the segment from `O`); so its norm is at most `fac·Σm_k² ≤ 7.2·10⁻¹⁴`. The same is done for `‖R_N‖_X`, `r_h` and `h_r`.
+
+(e) *The finite part: rounding.* The matrix `A` of the values of `𝓛t_j`, multiplied with the square roots of the weights (90000 rows, 1715 columns), and the matrix of the values of the `e_k` are computed in double precision from one-variable tables and coefficients that are balls rounded once. Every entry of `A` is a sum of at most 12 products, each of at most 5 such numbers and exact factors, so its error is at most `40u·Ā`, `u = 2^{−53}`, where `Ā` is the sum of the absolute values of the products. (Differences like `D_j(Y)−D_j(0)` are formed before the rounding.) For the product, `|fl(AR_N)−AR_N| ≤ γ_n|A||R_N|`, `γ_n = nu/(1−nu)` [S]. This gives the bound `3.7·10⁻⁷` for the Frobenius norm of the error of the matrix of the values of `𝓛R_Ne_k−e_k`. The norms of the symmetric matrices `EᵀE` are bounded by `|λ|_max‖QᵀQ‖+‖S−Q diag(λ)Qᵀ‖` with the numerical eigenvectors `Q`.
+
+*Tests.* `check10_program.py` contains a second implementation of the formulas of 11.3 and 11.4, written with mpmath directly from the text (derivatives by finite differences with 70 digits). At random points it agrees with `fields.py` for `𝐆` to `10⁻³⁵`, and the derivative of `u ↦ 𝐆` in the direction of random trial functions, including the term with `s`, agrees with the columns of `A` to `10⁻¹⁵`. The numbers `J(a₀∓δ,0)`, computed from (11.3), (11.9), (11.10) in double precision, agree with the bounds in the table (difference `2·10⁻¹⁵`). The bounds `D_j` are tested at random complex points. The program ends with `ALL OK` only if all these comparisons succeed. `verify_one_u1_5d.py` inserts the approximate solution directly into the 5D Einstein and Maxwell equations: the residuals at random points are at most `2·10⁻¹¹` and `10⁻¹³`.
+
+**11.8 The horizon on #³(S¹×S²).**
+
+**Proposition 11.6 [P, computer-assisted].** There is a smooth static near-horizon datum on `H = #³(S¹×S²)` with `h = −d ln Γ` exact, `Γ` not constant, `e = 0` and `F̂ ≢ 0` (purely magnetic). It is invariant under an effective action of U(1) with four axes and without exceptional orbits, whose orbit space is a sphere with four holes, and its symmetry group has dimension exactly 1.
+
+*Proof.* By 11.7 the assumptions (11.19), (11.21) hold, and Section 11.6 gives `a ∈ I` and `u ∈ X_a` with `𝐆 = 0`, so `G₁ = G₂ = G₃ = 0`, and `J = 0` for `(σ,φ,Λ) = (σ̄+σ', φ̄+φ', Λ̄+Λ')` on `D_a`. These functions satisfy (11.2): for `(σ̄,φ̄,Λ̄)` by 11.3, for the perturbation by 11.4.
+They are in the class (R): `T ∈ S₁L²`, `φ ∈ R+S₂L²₀`, `Λ₀ ∈ S₃L²`, and Lemma 11.2 gives the second derivatives in `L²(ω)`, `T_Y/y, φ_Y/ω ∈ L²(ω)`, the continuity, `∇T, ∇φ ∈ L⁴(ω)` and `∇Λ₀ ∈ L²(D,dxdY)`; `Λ₀` is in `W^{2,2}` near `O`; `H[2T(·,1)]` is harmonic, continuous on `D̄` and smooth outside of the axis; `1−C = (3/2)y²−½y³`, so `p' = σ'+φ' = T+(1−C)φ'` is in `W^{2,2}(R×R²)` near the axis; and `ρ̂` is Lipschitz near `O` and a polynomial in `(x,Y)` times `ρ`, with `ρ̂_Y = 0` at `Y = 1`. By Lemma 11.1 we obtain the data.
+If `Γ` were constant, `VG₁ = ∇·(∇θ) = 0` with the boundary conditions would give `θ = π(1−Y)/2`, and `G₂ = 0` would give `2e^{Λ−3φ} = |∇θ|² = π²/4`, in contradiction with `Λ = −ln ρ+O(1)` at `O`. By Theorem 2(c) and Theorem 1 a datum whose symmetry group has dimension `≥ 2` has `e ≠ 0`; so the dimension is 1. ∎
+
+*Remarks.* 1. So the case `e = 0`, `b₁(H) > 0` is not empty, and the connected sums cannot be removed from Theorem 4. 2. The solution is invariant under the group `𝔊` of 11.1(d) (`r₂`, which maps `θ` to `π−θ`, is lifted to `H` together with `ψ → −ψ`, so that `F̂` is preserved). 3. The proof gives no uniqueness (Schauder's theorem). 4. The solution is the one found numerically in Section 8.8 (`ℓ = 2`): `|a−a₀| ≤ 3·10⁻⁸` and `Γ(O) = e^{φ(O)} ∈ [4.9652, 4.9654]` (`final.py`).
+
+**11.9 Other gluings; proof of Theorem 5.** Let `D = D_a` and `(σ,φ,Λ)` be the solution found in the proof of Proposition 11.6, `θ = 2 arctan e^σ`, `V = sin θ`, `Γ = e^φ`. Parts (a)–(c) of the proof of Lemma 11.1 concern `D` and its mirror images; they do not involve the group `𝔊`. In particular `φ`, `σ − ln y + φ` and `Λ`, reflected in `x = 0` and `x = a`, are near the axis smooth functions of `(x,y²)`, `x ∈ R`, and even about `x = 0` and about `x = a`. In part (d) smoothness needs only that there are eight copies of `D̄` around `O` (angle π/4 in the coordinate `z`) and four copies around `(a,0)` (angle π/2).
+The mirror lines `x = 0` and `x = a` do not meet each other; they meet the axis `Y = 1` at different points. So a boundary circle may consist of any even number of sides `Y = 1`, and no relation between `r₁` and `r₃` is needed.
+
+*The piece P̂.* Let `P` be the union of the eight copies of `D̄` around `O`, a disc. Its boundary consists of four edges `E₀, …, E₃` and four arcs `I₀, …, I₃`; in the direction of the boundary orientation their cyclic order is `E₀, I₀, E₁, I₁, E₂, I₂, E₃, I₃`; an edge consists of two sides `x = a`, which form a smooth curve and meet in a copy of `(a,0)`, the midpoint of the edge; an arc consists of two sides `Y = 1`. `Γ`, `γ_B` and `θ` are defined on `P` as in 11.1(d). As `θ → π−θ` under `r₂` and `θ → θ` under `r₁`, one has `θ = 0` on `I₀, I₂` and `θ = π` on `I₁, I₃`; on each edge `θ` takes the value 0 at one end and π at the other.
+Let `P̂` be the 3-manifold with boundary that is obtained from `P×S¹` by collapsing the circles over the arcs, with the data
+
+    (11.30)  γ = V²dψ² + γ_B ,  Γ ,  F̂ = (√3/2)⋆b = (√3/2)V dψ∧dθ   (b = ⋆_Bdθ) ,  volume form V dψ∧vol_B .
+
+Its boundary consists of four 2-spheres `Ê_μ`, `μ = 0,…,3` (`E_μ×S¹` with the circles over the two ends collapsed). `P̂` is S³ without four open balls: if a half disc is attached to `P` along each edge, `P` becomes a disc `P*`; a half disc times S¹, with the circles over its outer arc collapsed, is a ball; and `P*×S¹` with the circles over `∂P*` collapsed is `S³ = {|z₁|²+|z₂|² = 1}` with `z₂ ∈ P*`, `ψ = arg z₁`.
+
+*The piece Q̂.* `s = (r₁r₂)²` is the rotation of `P` by the angle π about `O`. It preserves `θ`, `Γ`, `γ_B` and the orientation, and maps `E_μ → E_{μ+2}`, `I_μ → I_{μ+2}` (indices mod 4). So `ι: (q,ψ) → (sq,ψ+π)` is an involution of `P̂` that preserves everything in (11.30). It has no fixed points: over the interior of `P` and over the edges the only fixed point of `s` is `O`, where the circle is rotated by π, and the arcs are exchanged in pairs. Let `Q̂ = P̂/ι`. Its boundary consists of two spheres, `Ê₀ = Ê₂` and `Ê₁ = Ê₃`. On S³ (with the half discs permuted by the rotation) `ι` is the map `(z₁,z₂) → (−z₁,−z₂)`; so `Q̂` is RP³ without two open balls.
+
+*The gluing maps.* The reflections and rotations in `⟨r₁,r₂⟩` permute the edges. So for `μ ≠ ν` there are exactly two isometries `E_μ → E_ν`, and both preserve `Γ`: `j⁺`, with `θ∘j⁺ = θ`, and `j⁻`, with `θ∘j⁻ = π−θ`. Let `J⁺(q,ψ) = (j⁺q,ψ)` and `J⁻(q,ψ) = (j⁻q,−ψ)`, maps `Ê_μ → Ê_ν`. In the boundary orientation of `P` the edges `E₀, E₂` lead from an arc with `θ = π` to an arc with `θ = 0`, the edges `E₁, E₃` from an arc with `θ = 0` to one with `θ = π`.
+So, if `μ−ν` is odd, `j⁺` reverses and `j⁻` preserves the boundary orientation of `P`, and both `J⁺` and `J⁻` reverse the boundary orientation of `P̂`.
+
+Glue two different boundary spheres `Ê_μ, Ê_ν`, `μ−ν` odd, of one or two pieces by `J⁺` or `J⁻`. (On `Q̂` we use the parametrisations `Ê₀` and `Ê₁` of the two spheres; those as `Ê₂` and `Ê₃` differ from them by `ψ → ψ+π`.) Then the orientation and the data (11.30) are defined on the result; for `J⁻` note that `V dψ∧dθ` is invariant under `(θ,ψ) → (π−θ,−ψ)`. They are smooth: across the glued edge `Γ, Λ` and `θ` (for `J⁻`: `θ` on one side and `π−θ`, `−ψ` on the other side) are the even extensions from the mirror line `x = a`; around the midpoint of the edge there are four copies of `D̄`; and at the ends of the edge, on the axis, the functions are smooth in `(x,y²)` and even about `x = a`.
+With `h = −d ln Γ`, `F = −1/Γ`, `Δ = 0` the near-horizon equations hold, because this is a local statement, which for `Δ = 0` does not depend on the orientation, and holds on every copy of `D×S¹` (Lemma 11.1), and by continuity everywhere.
+
+*The horizons.* Let `p ≥ 1`, `k ≥ 0`, `p+k ≥ 2`. Take `p−1` copies of `P̂` and `k` copies of `Q̂`, in any order, and call them `X₁, …, X_N`, `N = p−1+k ≥ 1`. Glue the sphere `Ê₀` of `X_i` to `Ê₁` of `X_{i+1}` for `i = 1, …, N` (`X_{N+1} = X₁`), and on each copy of `P̂` glue `Ê₂` to `Ê₃`. Let `H₊` be the result if `J⁺` is used everywhere, and `H₋` the result if `J⁻` is used between `X_N` and `X₁` and `J⁺` everywhere else. `H_±` are closed, connected, oriented 3-manifolds with smooth static data; `e = 0`, `F̂ ≢ 0`, and `Γ` is not constant (Proposition 11.6).
+
+*Topology.* `H_±` arises from `p−1` copies of S³ and `k` copies of RP³ if open balls are removed and the boundary spheres are identified in pairs by orientation-reversing diffeomorphisms. The graph whose vertices are the pieces and whose edges are the gluings is connected and has `N` vertices and `N+p−1` edges. The `N−1` gluings of a spanning tree give the connected sum of the pieces, `k·RP³` (RP³ has an orientation-reversing diffeomorphism, so the orientations of the summands do not matter); each of the other `p` gluings adds a summand `S¹×S²` [S]. So `H_± ≅ #^p(S¹×S²) # k·RP³`.
+
+*Symmetries.* We use [S]: if a compact connected Lie group of dimension `≥ 2` acts effectively on a closed connected orientable 3-manifold `M`, then `π₁(M)` is abelian or finite or `Z₂∗Z₂`. (The group contains U(1)² or is SU(2) or SO(3). In the first case `M` is S³, a lens space, `S¹×S²` or `T³`. In the second case `M` is a quotient of SU(2) by a finite group if there is a three-dimensional orbit, and otherwise, with orbits S², RP² or points, one of S³, RP³, `S¹×S²`, `RP³#RP³`.) In all cases `π₁(M)` has an abelian subgroup of finite index.
+`π₁(H_±)` is the free product of `p` copies of Z and `k` copies of Z₂. As `p ≥ 1` and `p+k ≥ 2`, it contains a non-abelian free group [S], and so does every subgroup of finite index. So for `H_±` and for all their finite coverings, with any metric, the isometry group has dimension at most 1.
+(a) On `H₊` the vector field `∂_ψ` is globally defined. It generates an action of U(1) that preserves the data and is effective (it is effective on each piece). So the isometry group of `(H₊,γ)` has dimension exactly 1. This proves (a).
+(b) On `H₋` the function `θ` changes to `π−θ` along a loop that runs once through `X₁, …, X_N`. So the covering `Ĥ → H₋` of degree 2 on which `θ` is single-valued is connected. On `Ĥ` the Killing field `∂_ψ` is globally defined, because `J⁻` changes `θ` to `π−θ` and `ψ` to `−ψ` at the same time, and all Killing fields of `Ĥ` are multiples of it. The non-trivial deck transformation maps `∂_ψ` to `−∂_ψ`. A Killing field of `(H₋,γ)` lifts to a multiple of `∂_ψ` that is invariant under the deck transformation, so it is 0. The isometry group of `(H₋,γ)` is a compact Lie group, so it is finite. This proves (b), and Theorem 5. ∎
+
+*Remark (parameters).* In the construction one can use `J⁺_α(q,ψ) = (j⁺q,ψ+α)` with constants `α ∈ R/2πZ` instead of `J⁺`, and `J⁻_α(q,ψ) = (j⁻q,−ψ+α)` instead of `J⁻`; the rotation `ψ → ψ+α` preserves (11.30) and is smooth at the axis, and all statements above remain valid. By a change of the origin of `ψ` on the pieces the `N` constants in the chain `X₁, …, X_N` can be reduced to one for `H₊` and to none for `H₋`. The constants in the gluings `Ê₂ ~ Ê₃` of the `p−1` copies of `P̂` are not changed by this. So there remain `p` constants for `H₊` and `p−1` for `H₋`, and every isometry class occurs only for finitely many values of them:
+the axes are determined by the metric, because `∂_ψ` is, up to a factor, the only Killing field of `H₊`, or of the finite coverings of `H₋` on which it is defined (an isometry between two such data lifts to finite coverings of this kind). The directions `ψ = const` in the normal planes are parallel along the axes, because the surfaces `ψ ∈ {ψ₀, ψ₀+π}` are totally geodesic (they consist of fixed points of the local isometry `ψ → 2ψ₀−ψ`). The gluing `Ê₂ ~ Ê₃` closes the arc `I₂` to a closed axis, along which the normal plane is therefore rotated by the angle `±α` of this gluing; for `H₊` the arcs `I₀` of all pieces form another closed axis, with the angle `±(sum of the constants in the chain)`, up to a multiple of π. So the constants are, up to signs and multiples of π, among the finitely many rotation angles of the closed axes, and these are invariants of the metric.
+So for every `H` in Theorem 5 there is a family of data of type (a) with `p` parameters, and for `p ≥ 2` a family of data of type (b) with `p−1` parameters, all with the same volume and locally isometric to each other. In this sense a complete list of the horizons with `e = 0` would have to contain continuous parameters besides the scale. We do not classify the gluings.
+
+The combinatorial statements are also verified by `check14_gluings.py`: the values of `θ` on the arcs, the two isometries between the edges and their effect on `θ` and on the boundary orientation; and, for all `p−1 ≤ 4`, `k ≤ 4` and several orders of the pieces, the numbers of copies around `O` and `(a,0)`, the Euler characteristic of the orbit space, the existence or non-existence of a global `θ` and of a global `∂_ψ`, and the integral homology of `H_±` from an explicit cell complex (`H₁ = Z^p ⊕ Z₂^k`, `H₃ = Z`). It also contains the gluing of 11.1(d), and four wrong gluings as controls.
+
+## 12. Completeness of the family D near its members, without symmetry: proof of Theorem 6
+
+**12.1 Normal form and functional.** A static datum on S³ that is close to a member of `D` has `h` exact (`H¹(S³) = 0`), `F < 0` and `e > 0`. By scaling we assume `e = 1`. As `Γ = −1/F`, `e = −Δ/F` and `A = (Γ/(√3e))⋆F̂`, data that are close in `C⁴` give fields `Γ, γ, A` that are close in `C⁴`. In terms of
+
+    u = ln Γ ,    γ̂ = Γ²γ ,    A
+
+equations (1.7)–(1.9) with `e = 1` are equivalent to (all operations and norms with respect to `γ̂`)
+
+    (12.1)  dA = 2e^{−2u}⋆A ,     ∇²u = −2e^{−3u} + 2e^{−4u} + 4e^{−2u}|A|² ,
+            Ric = (3/2)du⊗du − 6e^{−2u}A⊗A + (2e^{−3u} − (3/2)e^{−4u})γ̂ .
+
+[For `γ̂ = e^{2u}γ` in dimension 3: `⋆̂ = e^{u}⋆` on 1-forms, `∇̂²u = e^{−2u}(∇²u+|du|²) = e^{−3u}∇²Γ`, `|A|²_γ = e^{2u}|A|²_γ̂` and `R̂ic = Ric − ∇∇u + du⊗du − (∇²u+|du|²)γ`; `∇∇Γ/Γ = ∇∇u+du⊗du`. Insert (1.7)–(1.9). Check on `D`: check11 (a).] Let `𝔾, 𝔽, 𝔼` be the left sides minus the right sides of the three equations in (12.1), and
+
+    (12.2)  𝓔(γ̂,u,A) = ∫ [ R − (3/2)|du|² − 2e^{−3u} + (3/2)e^{−4u} + 6e^{−2u}|A|² ] dvol − 3∫ A∧dA ,
+    (12.3)  δ𝓔 = −∫⟨δγ̂, 𝔼 − ½(tr 𝔼)γ̂⟩dvol + 3∫δu 𝔽 dvol − 6∫δA∧𝔾          (check11 (b)).
+
+So the solutions of (12.1) are the critical points of `𝓔`. `𝓔` is invariant under orientation preserving diffeomorphisms and under `A → −A`.
+
+For `q = (ε,c) ∈ R²` let `s_q = (γ̂_q,u_q,A_q)` be the triple of the member of `D` with `E = 1`, `Γ₊ = e^{2ε}(1+c²)^{1/2}`, `Γ₋ = e^{−2ε}(1+c²)^{1/2}`, and `A` as in Section 4 with `c` in the place of `√(Γ₊Γ₋−E²)`. It depends analytically on `(x,q)`. `s_{(ε,−c)}` is the pull-back of `s_{(ε,c)}` under `(φ¹,φ²) → (−φ¹,−φ²)`, which preserves the orientation. So `q ↦ s_q` covers all members with `E = 1`, and `s₀ = (γ₀,0,0)` is AdS₂×S³; `γ₀` is the round metric of radius 2.
+
+For a solution `s` let `𝒟_sX = 𝓛_Xs` (`X` a vector field), `𝒟_s*` its L²-adjoint, `L_s` the (formally self-adjoint) operator of the second variation of `𝓔`, `𝒦_s = ker L_s` on smooth fields `Z = (ĥ,f,α)`, and `N_s = 𝒦_s ∩ ker 𝒟_s*`. By invariance `im 𝒟_s ⊂ 𝒦_s`; and `𝒟_s*𝒟_s` is elliptic, because the symbol of `X ↦ 𝓛_Xγ̂` is injective; so `𝒦_s = im 𝒟_s ⊕ N_s`. We write `𝒟_q, L_q, N_q` for `s = s_q`.
+*N_s is the kernel of an elliptic system.* `L_sZ = 0` is the linearisation of (12.1); we add the exterior derivative of the linearised first equation, `d(2e^{−2u}⋆A)' = 0`, and `𝒟_s*Z = 0`. Let `ξ ≠ 0` be a covector and `(ĥ,f,α)` annihilated by the principal symbols, of the orders 2, 2 (third and second equation) and 1, 1, 1. Then `f = 0`; `|ξ|²ĥ+ξ⊗ξ tr ĥ = ξ⊗ĥ(ξ)+ĥ(ξ)⊗ξ`, so `ĥ = ξ⊗ζ+ζ⊗ξ` for some `ζ`; the first equation gives `α = λξ`, and the derived one determines `λ` in terms of `ζ`. The symbol of `𝒟_s` at `ζ`, that is `(ξ⊗ζ+ζ⊗ξ, 0, A(ζ)ξ)`, satisfies the same equations, so `(ĥ,f,α)` is equal to it, and the last equation gives `ζ = 0`. So `N_s` is finite-dimensional and consists of smooth fields, and there are the usual Schauder estimates [S].
+
+**12.2 A criterion for q ≠ 0.** For `q ≠ 0` the Lie algebra of the symmetry group of `s_q` is `𝔱 = u(1)²`: `Γ_q` is not constant (Proposition 4.1), so the principal orbits of the identity component of this group are the tori `x = const`, on which it acts effectively, by isometries of a flat torus. The projection of `∂_εs_q` and `∂_cs_q` to `N_q` (along `im 𝒟_q`) is injective: if `λ₁∂_εs_q+λ₂∂_cs_q = 𝒟_qX`, then `δu = X(u_q)` vanishes on the two axes, where `du_q = 0`; so `±2λ₁+λ₂c/(1+c²) = 0`, hence `λ₁ = 0` and `λ₂c = 0`; and for `c = 0` the third component of `𝒟_qX` is 0, but `∂_cA_q ≠ 0`. So `dim N_q ≥ 2`.
+
+*(i) If `q₀ ≠ 0` and `dim N_{q₀} = 2`, then every solution of (12.1) that is sufficiently close to `s_{q₀}` in `C⁴` is `ψ*s_q` for some `q` and some diffeomorphism `ψ`.* For `q` near `q₀` also `dim N_q = 2`, and `N_q` depends continuously differentiably on `q`. Let `s` be a solution close to `s_{q₀}`. By the implicit function theorem (for the two expressions below, composed with the projections to the fixed spaces `𝔱^⊥` and `N_{q₀}`) there are `X ⊥ 𝔱` and `q`, close to `(0,q₀)`, such that with `ψ = exp X` the difference `Z = ψ*s−s_q` satisfies `𝒟_q*Z = 0`, `Z ⊥ N_q`: for `s = s_{q₀}` the derivative of these two expressions with respect to `(X,q)` is triangular, with the diagonal entries `𝒟_{q₀}*𝒟_{q₀}` on `𝔱^⊥` (elliptic, self-adjoint, with kernel `𝔱`) and minus the projection of `∂_qs_q` to `N_{q₀}`; both are isomorphisms. As `s_q` and `ψ*s` are solutions, `L_qZ` is quadratic in `Z`, and `‖Z‖_{2,θ} ≤ C(‖L_qZ‖_𝒵 + ‖𝒟_q*Z‖_{1,θ}) ≤ C'‖Z‖²_{2,θ}` with constants independent of `q`; `𝒵` is the space of the `(k,g,β)` with `k,g ∈ C^{0,θ}` and `β, div β ∈ C^{1,θ}`. (`div β` has this regularity because `d𝔾 = −d(2e^{−2u}⋆A)` contains no second derivatives.) So `Z = 0`.
+
+*(ii) `Q₃ = {q ≠ 0 : dim N_q ≥ 3}` is closed in `R²∖{0}`; either `Q₃ = R²∖{0}`, or `Q₃` is locally the common zero set of finitely many analytic functions that do not all vanish identically, so it has measure zero and empty interior.* `N_q` is the kernel of the non-negative self-adjoint operator defined by the quadratic form of the elliptic system (squares of the L² norms of the equations of second order and of the H¹ norms of those of first order), which has discrete spectrum and depends analytically on `q`. By the Feshbach–Schur reduction [S] every `q₀` has a connected neighbourhood `O` with an analytic matrix function `M(q)` on `O`, of size `N = dim N_{q₀}`, such that `dim N_q = N − rank M(q)`. So `Q₃∩O` is the common zero set of the minors of order `N−2` of `M` (empty if `N = 2`). If `Q₃` has an interior point, let `O₁` be the interior; at a boundary point `q₀ ≠ 0` of `O₁` the minors vanish on an open part of `O`, so on `O`, and `q₀ ∈ O₁`. As `R²∖{0}` is connected, `O₁ = R²∖{0}`.
+
+**12.3 Reduction at AdS₂×S³.** At `s₀` the components decouple:
+
+    L₀(ĥ,f,α) = ( −(𝔼'−½(tr 𝔼')γ₀), 3(∇²f+2f), −6(⋆dα−2α) ) ,     𝔼' = δRic(ĥ) − ½ĥ .
+
+`𝔼' = 0` implies `ĥ ∈ im 𝒟₀` (the round metric is infinitesimally rigid as an Einstein metric [S]). So `𝒦_{s₀} = im 𝒟₀ ⊕ N₀` with `N₀ = {(0,f,α) : ∇²f = −2f, dα = 2⋆α}`. Here `f` is a spherical harmonic of degree 2, and `α` belongs to the eigenvalue 4 of `⋆d` on the unit sphere. *Coordinates.* Let `e₁,e₂,e₃` be the left-invariant fields on the unit sphere `S³ = SU(2)`, orthonormal and with `[e_i,e_j] = −2ε_{ijk}e_k`, `θ^i` the dual forms, and `R : S³ → SO(3)` the double covering, `e_kR_{al} = −2ε_{klm}R_{am}`. Then `N₀ = R^{3×3} ⊕ (R³⊗Sym₀(3))`, of dimension 9+15 [S; check11 (d)], by
+
+    (12.4)  f = Σ m_{ak}R_{ak} ,    α = Σ R_{ak}S^a_{kl}θ^l        (S^a symmetric 3×3 matrices, tr S^a = 0) .
+
+SO(4) acts through `(g,g') ∈ SO(3)×SO(3)` by `m → g m g'ᵀ`, `S^a → g_{ab}g'S^bg'ᵀ`. For `ω ∈ R³` we write `ω⊗S` for `S^a = ω_aS`; for the vector `α ∈ R³⊗Sym₀(3)` let `|α|² = Σ_a tr(S^aS^a)`; gradients refer to the Euclidean norm `|m|²+|α|²` (only in (12.5) the pointwise norm `|α|_{γ₀}` of the 1-form occurs).
+
+*Lemma 12.1.* Let `𝒮 = {(ĥ,u,A) ∈ C^{2,θ} : div ĥ = 0}` (with respect to `γ₀`; this is `ker 𝒟₀*`). There is an analytic, SO(4)-equivariant map `w` from a neighbourhood of 0 in `N₀` to `𝒮∩N₀^⊥` with `w(0) = 0`, `Dw(0) = 0`, such that for the analytic, SO(4)-invariant function `W(v) = 𝓔(s₀+v+w(v)) − 𝓔(s₀)`:
+(1) every solution of (12.1) that is sufficiently close to `s₀` in `C⁴` is isometric to `s₀+v+w(v)` for a critical point `v` of `W`, and `v → 0` if the solution tends to `s₀`;
+(2) if `s = s₀+v+w(v)` is a solution whose symmetry group has dimension 2, and `v` is small, then `dim N_s ≤ dim ker D²W(v) − 4`.
+
+*Proof.* Let `Π` be the L²-projection onto `(ker L₀)^⊥`. `(v,w) ↦ Π grad 𝓔(s₀+v+w)` is an analytic map from a neighbourhood of 0 in `N₀×(𝒮∩N₀^⊥)` to `Π𝒵`; its derivative with respect to `w` at 0 is `L₀ : 𝒮∩N₀^⊥ → Π𝒵`, an isomorphism (the components decouple; for the last one, `⋆dα−2α = −β/6` gives `div α = div β/12 ∈ C^{1,θ}` and `⋆dα ∈ C^{1,θ}` if `α ∈ C^{1,θ}`, so `α ∈ C^{2,θ}`; the first one is the standard slice theory of the Einstein equation [S]). The implicit function theorem gives `w`, unique, therefore equivariant.
+(1) For a solution `s` close to `s₀` there is a diffeomorphism `ψ` close to the identity with `ψ*s−s₀ ∈ 𝒮` (slice theorem [S]). Write `ψ*s−s₀ = v+w'`, `v ∈ N₀`, `w' ∈ 𝒮∩N₀^⊥`. By uniqueness `w' = w(v)`, and `dW(v) = D𝓔(ψ*s)∘(1+Dw(v)) = 0`.
+(2) `𝒟₀*𝒟_s` restricted to `so(4)^⊥` is close to `𝒟₀*𝒟₀`, so it is an isomorphism onto the range of `𝒟₀*`. So for `Z ∈ 𝒦_s` there is `X` with `Z−𝒟_sX ∈ 𝒮`; that is `𝒦_s = 𝒦_s∩𝒮 + im 𝒟_s`. If `v'+w' ∈ 𝒦_s∩𝒮` with `v' ∈ N₀`, `w' ⊥ N₀`, then `w' = Dw(v)v'` by the linearised equation for `w`, and `D²W(v)[v',·] = D²𝓔(s)[v'+Dw(v)v', ·+Dw(v)·] = 0`. So `v'+w' ↦ v'` maps `𝒦_s∩𝒮` injectively to `ker D²W(v)`. As SO(4) preserves `s₀` and `𝒮`, `𝒟_sY ∈ 𝒦_s∩𝒮` for `Y ∈ so(4)`, and these fields form a space of dimension at least 6−2 = 4. So `dim N_s = dim 𝒦_s/im 𝒟_s ≤ dim ker D²W(v) − 4`. ∎
+
+*The members of D.* For small `q` let `ψ_q` be the diffeomorphism of the slice theorem with `ψ_q*s_q−s₀ ∈ 𝒮` (`ψ_q = exp X_q`, `X_q ⊥ so(4)`, unique) and `v(q)` the component in `N₀`. By uniqueness `ψ_q` commutes with U(1)², so `v(q)` is fixed by U(1)², which acts (with suitable axes) by the rotations about `e₃` in both factors of SO(3)×SO(3):
+
+    v(q) ∈ P₀ := { (μ e₃⊗e₃, λ e₃⊗S₃) : μ,λ ∈ R } ,     S₃ = diag(1,1,−2) .
+
+The derivative of `v` at `q = 0` is an isomorphism `R² → P₀`: the `f`-component of `∂_εs_q` is `2(x−y) ≠ 0`, that of `∂_cs_q` is 0, and `∂_cA_q ≠ 0`. So `v` maps a neighbourhood of 0 onto a neighbourhood of 0 in `P₀`, and near 0 all points of the cone
+
+    C_D := SO(4)·P₀ = { (μ a⊗b, λ a⊗S_b) : |a| = |b| = 1, μ,λ ∈ R } ,     S_b = 1 − 3b⊗b
+
+are critical points of `W` that belong to members of `D`. *So Theorem 6(a) follows if near 0 all critical points of `W` are in `C_D`.*
+
+**12.4 The expansion of W.** Let `W = Σ_{k≥3}W_k`, `W_k` homogeneous of degree `k` (`W₂ = 0` because `L₀ = 0` on `N₀`). `W_k` is SO(4)-invariant and even in `α`. Let `L_k` be the matrices `(L_k)_{ij} = −ε_{kij}`, `b·L = Σb_kL_k`, `m_a` the rows of `m`, `cof m` the matrix of the cofactors, `⟨S,T⟩ = tr(ST)`, and
+
+    P_{ak} = ½Σε_{abc}⟨S^b,[L_k,S^c]⟩ ,     T^b = Σε_{abc}[m_a·L,S^c] ,
+    I₁ = Σ_{a,b}|[m_a·L,S^b]|² ,   I₂ = Σ_{a,k}|Σ_{b,c}ε_{abc}m_{bk}S^c|² ,   |α∧α|² = Σ_{a<b}(|S^a|²|S^b|²−⟨S^a,S^b⟩²) .
+
+*Lemma 12.2 (check11 (c), (d), (e); exact arithmetic).*
+
+    (12.5)  W₃ = −∫(7f³+12f|α|²_{γ₀})dvol₀ = π²( −112 det m + 8⟨m,P⟩ ) ;   ∂_mW₃ = π²(−112 cof m + 8P) ,  ∂_{S^b}W₃ = 8π²T^b ;
+    (12.6)  W₄ = −π²Σ + 𝓡 ,     Σ = (124/3)|cof m|² + 2I₁ + (2/3)I₂ + (1/3)|α∧α|² ,
+            𝓡 = −⟨cof m,∂_mW₃⟩ − |∂_mW₃|²/(384π²) + 5|∂_αW₃|²/(192π²) ;
+    (12.7)  W₆(0,ω⊗S) = −(4/15)π² Disc(S)   for |ω| = 1 ,     Disc(S) = Π_{i<j}(s_i−s_j)² ,  s_i the eigenvalues of S .
+
+*Proof.* The space of the invariant polynomials that are even in `α` has dimension 2 in degree 3 and 10 in degree 4 (count of weights). `det m, ⟨m,P⟩` and `|cof m|², ⟨cof m,P⟩, I₁, I₂, I₃ = Σ|T^b|², |P|², |α∧α|², |m|⁴, |m|²|α|², |α|⁴` are bases (their values at 18 rational points have rank 2 and 10). The program computes `W₃, W₄` at these 18 points: the second order part `w₂` of `w(v)` has polynomial components of degree ≤ 4 in `x ∈ S³` and is found by solving a linear system over `Q` (on these polynomials `ker L₀` has the dimension `123 = 99+24` expected), and `W₃+W₄` is the part of order ≤ 4 of `𝓔(s₀+v+w₂)−𝓔(s₀)` (a term `𝒟₀X` in `w₂` does not change it, by the invariance of `𝓔`). All 18 values agree with
+`W₄ = π²(38|cof m|² − (10/3)⟨cof m,P⟩ − 2I₁ − (2/3)I₂ + (5/3)I₃ − (1/6)|P|² − (1/3)|α∧α|²)`; insert `P = 14cof m + ∂_mW₃/(8π²)`.
+(12.7): `W₆(0,ω⊗S)` is an invariant polynomial of degree 6 in `S`, so a combination of `⟨S,S⟩³` and `(det S)²`. It vanishes for `S = S₃`, because `W = 0` on `C_D` (see (P1)); so it is a multiple of `Disc(S)`, and one value is enough. For `v = t(0,ω⊗S)` the program solves the equations (12.1) to the order `t³`, by fields `s(t) = (γ₀+t²ĥ₂, t²u₂, tα+t³A₃)` with polynomial components, `u₂` without harmonics of degree 2, and `W₆` is the coefficient of `t⁶` in `𝓔(s(t))`: `s(t)` is, up to a diffeomorphism and terms of the order `t⁴` in `𝒮∩N₀^⊥`, equal to `s₀+v₁+w(v₁)` with `v₁ = v+O(t³)`; the terms of the order `t⁴` change `𝓔` only by `O(t⁸)` (the gradient of `𝓔` at `s₀+v₁+w(v₁)` is orthogonal to them), and `W(v₁)−W(v) = O(t³|∇W(v)|+t⁷) = O(t⁷)`, because `∇W(v) = O(t⁵)` by (P2), (P3) below. ∎
+
+*Symmetry properties.* For every `k`:
+**(P1)** `W_k = 0` and `∇W_k = 0` on `C_D`; because for `v ∈ C_D` the points `tv` (`t` small) are critical points of `W`, so `∇W(tv) = 0` and `W(tv) = W(0) = 0` for all small `t`.
+**(P2)** At points of `Y := {(0,ω⊗S)}` the gradient `∇W_k` is of the form `(0,ω⊗S')`, where `S'` is diagonal in an eigenbasis of `S`. For `S` with distinct eigenvalues this follows because `∇W_k` is fixed by the stabiliser of `(0,ω⊗S)`, which contains the rotations about `ω` in the first factor and the rotations by `π` about the eigenaxes of `S` in the second one: a fixed `m'` is `ω⊗b` with a vector `b` that is fixed by these three rotations, so `b = 0`. For the other `S` by continuity.
+**(P3)** `W_k = 0` on `Y` for `k = 3,4,5`: for `k = 4` by (12.6), and for odd `k` because `(0,ω⊗(−S)) = (0,(−ω)⊗S)` is in the SO(4)-orbit of `(0,ω⊗S)`. By (P2) then also `∇W_k = 0` on `Y` for `k = 3,4,5`.
+
+*Lemma 12.3.* (1) `Σ(v) = 0` if and only if `v ∈ C_D∪Y`. (2) If `v₀ ∈ C_D` has `m ≠ 0`, then `C_D` is a submanifold of dimension 6 near `v₀`, `Σ(v) ≥ c₀ dist(v,C_D)²` near `v₀` with `c₀ > 0`, and `ker D²Σ(v₀) = T_{v₀}C_D`.
+*Proof.* (1) `α∧α = 0` means `α = ω⊗S`, and `cof m = 0` means `m = a⊗b`. If both are not zero, `I₁ = |a|²|ω|²|[b·L,S]|²` and `I₂ = |b|²|S|²|a×ω|²`; so `a ∥ ω` and `S` commutes with the rotations about `b`, `S ∥ S_b`. (2) `Σ` is a sum of squares of quadratic forms `Q_j` that vanish on `C_D`. Let `v₀ = (μe₃⊗e₃, λe₃⊗S₃)`, `μ ≠ 0`, and let `(m',S'^a)` be annihilated by all `dQ_j(v₀)`. `cof m`: `m'_{ab} = 0` for `a,b ≤ 2`. `I₂` (with `k = 3`): `μS'^a = λm'_{a3}S₃` for `a = 1,2`. `I₁` (with `a = b = 3`): `μ[L₃,S'^3]+λ[m'_3·L,S₃] = 0`, which determines `S'^3` up to a multiple of `S₃` by `m'_{31}, m'_{32}`. So the solutions form a space of dimension at most 6 (parameters `m'_{33}, m'_{13}, m'_{23}, m'_{31}, m'_{32}` and the multiple of `S₃`), which contains the 6-dimensional tangent space of `C_D`. (Also check11 (f).) ∎
+
+*Lemma 12.4 (neighbourhood of Y).* For a unit vector `v = (m,α)` let `ω`, `|ω| = 1`, maximise `|S|`, `S := Σω_aS^a`. Put `β^a = S^a−ω_aS`, `c = Σω_am_a`, `m' = m−ω⊗c`; let `d` be the smallest distance of two eigenvalues of `S`, `n` a unit eigenvector for the third eigenvalue, `c = c_∥n+c_⊥`, and
+
+    r² := |β|² + |m'|² + |c_⊥|² + d²c_∥² .
+
+There are `η, c₀, C > 0` such that for all unit vectors `v` with `|m|, |β| ≤ η`:
+(1) `Σ(v) ≥ c₀r²`, `|cof m| ≤ Cr`, `Disc(S) ≥ c₀d²`; and if `r = d = 0`, then `v ∈ C_D`.
+(2) If `G` is an SO(4)-invariant analytic function on a neighbourhood of `{½ ≤ |v| ≤ 2}` with the properties (P1), (P2), then `|G(v)−G(0,ω⊗S)| ≤ Cr²`, `|G(0,ω⊗S)| ≤ Cd²` and `|∇G(v)| ≤ C(r+d)`; if in addition `G = 0` on `Y`, then `|∇G(v)| ≤ Cr`. (`C` depends only on bounds for the derivatives of `G` of order ≤ 4.)
+*Proof.* (1) By the choice of `ω`: `Σω_aβ^a = 0` and `⟨β^a,S⟩ = 0`. As `|v| = 1`, `|S|² ≥ ½` for small `η`. So `|α∧α|² ≥ |S|²|β|²`. Up to terms bounded by `C|m||β|`, `I₂^{1/2}` is `|S||m'|`. Up to terms bounded by `C(|m'|+|m||β|)`, `I₁^{1/2}` is `|[c·L,S]| = (2Σ_kc_k²(s_i−s_j)²)^{1/2}` (`c_k` the components in an eigenbasis, `(i,j,k)` cyclic). Two of the three differences `s_i−s_j` are bounded from below (`tr S = 0`, `|S|² ≥ ½`), and the third one is `±d` and belongs to `c_∥`. So `Σ ≥ c₀r²` for small `η`, and `Disc(S) ≥ c₀d²`. `cof(ω⊗c+m')` has no term of order 0 in `m'`. If `r = d = 0`, then `m = c_∥ω⊗n` and `α = ω⊗S` with `S ∥ S_n`.
+(2) By invariance let `ω = e₃`, `n = e₃`, `S = λS₃+yS₄`, `S₄ = diag(1,−1,0)`, `d = 2|y|`. Put `p(c₃,y) = (c₃e₃⊗e₃, e₃⊗(λS₃+yS₄))`. Then `v−p(c₃,y)` is in the orthogonal complement `V'` of `(e₃⊗e₃,0), (0,e₃⊗S₃), (0,e₃⊗S₄)`, and `|v−p|² = |c_⊥|²+|m'|²+|β|² ≤ r²`. For `y = 0` the point `p` is in `C_D`; for `c₃ = 0` it is in `Y`. So by (P1), (P2) the derivatives of `G` at `p(c₃,y)` in the directions of `V'` and of `(e₃⊗e₃,0)` vanish for `y = 0` and for `c₃ = 0`; so they are bounded by `C|c₃y| ≤ Cr`. The function `g(c₃,y) = G(p(c₃,y))` satisfies `g = ∂_yg = 0` for `y = 0` and `∂_{c₃}g = 0` for `c₃ = 0`; so `∂_{c₃}g` vanishes for `c₃ = 0` and to second order for `y = 0`, and `|g(c₃,y)−g(0,y)| ≤ Cc₃²y² ≤ Cr²`, `|g(0,y)| ≤ Cy²`. Together, `G(v) = g(c₃,y)+O(|c₃y||v−p|)+O(|v−p|²) = g(0,y)+O(r²)`. In the same way the derivatives of `G` at `p` in the directions `(0,e₃⊗S₃)`, `(0,e₃⊗S₄)` are those at `p(0,y)` up to `O(c₃²|y|)`, and those at `p(0,y)` are `O(|y|)`, and 0 if `G = 0` on `Y`. ∎
+
+**12.5 Proof of Theorem 6(a).** Suppose that there are critical points `v_i → 0` of `W` that are not in `C_D`. By the Łojasiewicz gradient inequality for analytic functions [S] `W(v_i) = 0` for large `i`. Let `v_i = t_iν_i`, `|ν_i| = 1`, `t_i → 0`, and `ν_i → ν_∞` (subsequence). We drop the index `i`. Then
+
+    (12.8)  0 = t^{−2}∇W(tν) = ∇W₃(ν) + t∇W₄(ν) + t²∇W₅(ν) + t³∇W₆(ν) + t⁴∇G_t(ν) ,
+    (12.9)  0 = t^{−4}( ⟨v,∇W(v)⟩ − 3W(v) ) = W₄(ν) + 2tW₅(ν) + 3t²W₆(ν) + t³G̃_t(ν) ,
+
+where `G_t, G̃_t` are analytic in `(t,ν)` for small `t` and `|ν| ≤ 2`, SO(4)-invariant, and have (P1), (P2) (they are convergent sums of the `W_k`, `k ≥ 7`). For `t → 0`: `∇W₃(ν_∞) = 0`, `W₄(ν_∞) = 0`; so by (12.6) `Σ(ν_∞) = 0`, and `ν_∞ ∈ C_D∪Y`.
+
+*Case 1: `ν_∞ ∈ C_D`, `m(ν_∞) ≠ 0`.* Let `δ = dist(ν,C_D)`. By (P1) `|W_k(ν)| ≤ Cδ²`, `|∇W_k(ν)| ≤ Cδ`, also for `G_t, G̃_t`. So `|∇W₃(ν)| ≤ Ctδ` by (12.8). As `|cof m| ≤ Cδ`, `|𝓡(ν)| ≤ Ctδ²`. Then (12.9) and Lemma 12.3 give `π²c₀δ² ≤ Ctδ²`, so `δ = 0`, a contradiction.
+
+*Case 2: `ν_∞ ∈ Y`.* We use Lemma 12.4 for `v = ν`. By (P3) `|∇W₄(ν)|, |∇W₅(ν)| ≤ Cr`, so (12.8) gives `|∇W₃(ν)| ≤ C(tr+t³d)`, and
+
+    |𝓡(ν)| ≤ C( r(tr+t³d) + (tr+t³d)² ) ≤ C'( tr² + t⁵d² ) .
+
+Moreover `|W₅(ν)| ≤ Cr²`, `W₆(ν) ≤ −(4/15)π²c₀d²+Cr²`, `|G̃_t(ν)| ≤ C(r²+d²)`. So (12.9) implies
+
+    0 ≤ −(π²c₀ − C''t)r² − ((4/5)π²c₀ − C''t)t²d² .
+
+For small `t > 0` this gives `r = d = 0`, so `ν ∈ C_D`, a contradiction. ∎
+
+**12.6 Proof of Theorem 6(b).** Let `q = (ε,0)`, `ε ≠ 0` small. Then `A_q = 0`, so `v(q) = t v̂`, `v̂ = (±e₃⊗e₃,0)`, `t > 0` small. Let `V = T_{v̂}C_D`, `dim V = 6`, and `H_k = D²W_k(v̂)`. By (P1) `D²W(tv̂)` and all `H_k` vanish on `V`. Let `X ∈ V^⊥`, `X ≠ 0`, `H₃X = 0`. Each term of `𝓡` is a product of two of the expressions `cof m, ∂_mW₃, ∂_αW₃`, which vanish at `v̂`, and in each product the derivative of at least one factor in the direction `X` is 0. So `D²𝓡(v̂)[X,X] = 0` and `H₄[X,X] = −π²D²Σ(v̂)[X,X] < 0` by Lemma 12.3(2). So `H₄` is negative definite on `ker H₃∩V^⊥`, and `D²W(tv̂) = tH₃+t²H₄+O(t³)` is non-degenerate on `V^⊥` for small `t`: if `X_t ∈ V^⊥`, `|X_t| = 1`, is in the kernel, then `X_t = X'_t+O(t)` with `X'_t ∈ ker H₃∩V^⊥`, and the pairing of `D²W(tv̂)X_t = 0` with `X'_t` gives `H₄[X'_t,X'_t] = O(t)`, a contradiction. So `dim ker D²W(v(q)) = 6`, and `dim N_q = 2` by Lemma 12.1(2) and 12.2.
+So `Q₃ ≠ R²∖{0}` in 12.2(ii). Let `𝒫_exc` be the set of the parameters in `𝒫` that correspond after scaling (`E = 1`, `c ≥ 0`) to the points `q ∈ Q₃` outside of a small open disc about 0; for `q` in this disc `s_q` has a `C⁴`-neighbourhood in which part (a) applies. Outside of the disc, 12.2(i) applies. ∎
+
+*Remarks.* 1. A datum close to a quotient `D(p)/G` lifts to a datum close to `D(p)`; so under the same assumptions on `p` it is isometric to a quotient of a member of `D`. 2. Theorem 6 says that a branch of horizons with less symmetry can meet `D` only at parameters in `𝒫_exc`, and not at AdS₂×S³. It says nothing about horizons that are not close to `D`, like those of Theorem 3. (In Theorem 10 the closeness of all fields to AdS₂×S³ is replaced by a condition on `Γ` alone.) 3. `𝒫_exc` is probably not empty: numerically [N] `dim N_q ≥ 3` at isolated points of the electric curve `c = 0`, for example at `e^{2|ε|} = 1.1932` and `1.3567`, where there are perturbations of `γ̂` and `u` with the charges `(3,0)`, `(4,0)` under U(1)² (`search/zero_modes_electric.py`), and at `e^{|ε|} = 1.1123, 1.1711, 1.2045, 1.3543, 1.5843, 1.7232, 1.8027, 1.8612, 1.9076`, where there are additional solutions of `dα = (2/Γ)⋆α` with the charges `(4,−1), (1,−2), (3,0), (4,0), (0,1), (1,−1), (2,−1), (3,−1), (4,−1)` (`search/beltrami_electric.py crossings`: all charges `|m|,|n| ≤ 4` and `e^{|ε|} ≤ 2`; the charges are those for `ε > 0`, i.e. `Γ₊ > Γ₋`, for `ε < 0` the two are exchanged); larger charges give further points. Whether new solutions branch off there is not decided by Theorem 6; Theorem 9 shows that no purely electric solutions with a U(1) symmetry do.
+
+## 13. The topology of H for e ≠ 0. Proof of Theorem 7
+
+Sections 13.1–13.4 prove part (a), Section 13.5 part (b). Let static data with `h` exact and `e ≠ 0` be invariant under an effective action of U(1) with generator `K` (period 2π). The equations (1.7)–(1.9) are preserved by `(γ,Γ,A,e) → (ℓ²γ,ℓ²Γ,ℓA,ℓe)` and by `(e, orientation) → (−e, opposite)`; so let **`e = 1`**. Since `A = (Γ/√3e)⋆F̂`, also `A` is invariant.
+As in Section 8.3 let `H* = {K ≠ 0}`, `V = |K|`, `η = K♭/V²`, `γ = V²η² + γ_B`, `dη = κ vol_B`, orientation `η∧vol_B`, and `v = ln V`, `φ = ln Γ`; put `α = A(K)`. `H*` is the complement of finitely many circles, so it is connected. Gradients, products, `div`, `Δ` and `R_B` without further label are those of `γ_B`.
+For an invariant function `f` and an invariant weight `w` on `H*`, the divergence on `H` is `∇·(w∇f) = V⁻¹div(Vw∇f)`.
+
+**13.1 Reduction.**
+
+**Lemma 13.1.** On `H*` one has `A = αη − (Γ/2V)⋆_Bdα`, and `k₀ := ΓV³κ + 3α²` is constant. So locally on `H*` the data have the form (10.1), and by Lemma 10.1(a) `F₁ = F₂ = F₃ = F₄ = 0`, `ℋ = 0`. If `K` has zeros, then `k₀ = 0`.
+
+*Proof.* Write `A = αη + a` with `a` horizontal. As `𝓛_KA = 0`, (1.7) gives `−dα = ι_KdA = (2/Γ)ι_K⋆A = −(2V/Γ)⋆_Ba`, so `a = −(Γ/2V)⋆_Bdα`. With this `A`, and for an arbitrary function `κ`, the components `(K,X)`, `X` horizontal, of (1.9) are equivalent to `d(ΓV³κ + 3α²) = 0`
+(check12 (a): symbolic, for arbitrary `V, Γ, γ_B, η, α`; there also the other components are recomputed). The functions `V³κ = ⋆(K♭∧dK♭)` and `α = A(K)` are smooth on `H` and vanish at the zeros of `K`. ∎
+
+Let `X = k₀ − 3α² = ΓV³κ`.
+
+**13.2 K without zeros.** Then `H* = H`, `B = H/U(1)` is a closed oriented 2-orbifold, and `H → B` is a Seifert fibration. `F₂ = 0` and `F₃ = 0` read (check12 (b))
+
+    (13.1)  ∇·(Γ∇v) = Γ⁻¹( X²/(2V⁴) − ½ + 2α²/V² ) − Γ|dα|²/V²
+    (13.2)  ∇·(ΓV⁻²∇α) = Γ⁻¹( 2αX/V⁴ − 4α/V² ) .
+
+Twice (13.1) plus `(3/2)α` times (13.2) is the identity
+
+    (13.3)  k₀X/(ΓV⁴) = ½Γ|dα|²/V² + (1 + 2α²/V²)/Γ + ∇·( 2Γ∇v + (3/2)αΓV⁻²∇α ) .
+
+Integrate it over `H`. As `X/(ΓV⁴) = κ/V`, and the orbits have length `2πV`, the left side gives `2πk₀∫_Bκ vol_B`; the right side is positive. So `∫_Bdη ≠ 0`: **the Euler number of the Seifert fibration, `∓(1/2π)∫_Bdη`, is not zero.**
+Next, eliminate `2/Γ` from `F₄ = 0` by means of `F₁ + F₂ = 0` (check12 (b)):
+
+    (13.4)  R_B = Δ(φ+v) + ½|dφ|² + |dv|² + |dα|²/(2V²) + X²/(Γ²V⁴) + 1/Γ² + 8α²/(Γ²V²) .
+
+So `∫_BR_B > 0`, and by the Gauss–Bonnet theorem for orbifolds [S] the orbifold Euler characteristic of `B` is positive. A closed oriented Seifert manifold over an oriented base with positive orbifold Euler characteristic and with non-zero Euler number is a spherical space form `S³/G` [S]. (If `B` has at most two cone points, which includes the bad orbifolds, `H` is a union of two solid tori with finite `H₁(H)`, so S³ or a lens space; the other cases are three cone points of orders (2,2,n), (2,3,3), (2,3,4), (2,3,5).)
+
+**13.3 K with zeros: the maximum principle.** Now `k₀ = 0`. On `H*/U(1)` use the metric `q = Vγ_B` and
+
+    r = (ΓV)^{1/2} ,   ρ = ln r ,   z = α + iV ,   𝗁 = (dα² + dV²)/V² ,   𝖴 = ¼( 9α⁴/V³ + 3V + 12α²/V ) ;
+
+`𝗁` is the pull-back of the metric of the hyperbolic plane by `z`. With all operations taken in the metric `q`, the equations of Lemma 13.1 with `k₀ = 0` are equivalent to (check12 (c))
+
+    (13.5)  Δr² = −2 + 2𝖴/r² ,   ∇∇r = ½(Δr)q − ¾r( 𝗁 − ½(tr𝗁)q ) ,   K_q = Δr/r + ¾tr𝗁 + 𝖴/r⁴ ,
+    (13.6)  Δv + 2⟨dρ,dv⟩ + |dα|²/V² = −(2/3)V∂_V𝖴/r⁴ ,    V²div(V⁻²∇α) + 2⟨dρ,dα⟩ = −(2/3)V²∂_α𝖴/r⁴ .
+
+(13.6) says that `z` is a harmonic map with weight `r²` and potential `𝖴` into the hyperbolic plane. (In the case `e = 0`, `K` with zeros, of Section 8.6 the same equations hold with `𝖴 = 0` and `z = β̃ + iV`.)
+
+Let `ω` be a closed 1-form on an open subset of `H*/U(1)` with `ω ≠ 0` and `div(r²ω) = 0`. For its lift to `H` this means `dω = 0`, `ω(K) = 0`, `∇·(Γω) = 0`. Let `(e₁,e₂)` be the `q`-orthonormal oriented frame with `ω = μe¹`, `μ > 0`; indices 1, 2 denote derivatives or components with respect to it. As in Section 8.7 let `Du = Δu − 2(ρ₁u₁ − ρ₂u₂)`.
+
+**Lemma 13.2.** Let `Φ = ½ln[ |ω|²(1 + α²/V²) ]` (norm of `γ`), `V' = V/(V²+α²)`, `α' = −α/(V²+α²)`, `v' = ln V'`. Then
+
+    (13.7)  DΦ = (3/2)𝗁₁₁ + 2ρ₁v'₁ + 6ρ₁² + |dα'|²/(2V'²) + 1/(2V'r⁴)  ≥  1/(2V'r⁴)  >  0 .
+
+*Proof.* (i) The derivation of the second formula in (8.15) used only that `ω = dσ` is closed, that `div(r²ω) = 0`, and the expressions for `∇∇r` and `K_q`. With (13.5) in place of (8.12) it gives: `∇e₁ = ϖ⊗e₂` with `ϖ = (ln μ)₂e¹ − ((ln μ)₁+2ρ₁)e²`, `dϖ = −K_q vol`, so `Δ ln μ = K_q − 2div(ρ₁e₁)`; `div(ρ₁e₁) = ∇∇ρ(e₁,e₁) + ρ₂(ln μ)₂ − ρ₁(ln μ)₁ − 2ρ₁²`; and `∇∇ρ(e₁,e₁) = Δr/(2r) − ¾(𝗁₁₁ − ½tr𝗁) − ρ₁²`. Hence
+
+    (13.8)  D ln μ = (3/2)𝗁₁₁ + 6ρ₁² + 𝖴/r⁴ .
+
+(ii) `z ↦ z' = −1/z = α' + iV'` is an isometry of the hyperbolic plane. So `𝗁 = (dα'²+dV'²)/V'²`, and (13.6) holds for `(v',α')` with `𝖴` expressed by `z'`, which is `𝖴 = ¾( 1/V' + 3α'²/V'³ )`. The first equation becomes (check12 (c))
+
+    (13.9)  Dv' = −|dα'|²/V'² − 4ρ₁v'₁ + ½( 1/V' + 9α'²/V'³ )/r⁴ .
+
+(iii) `|ω|²_q = |ω|²/V`, so `e^{2Φ} = |ω|²(V²+α²)/V² = μ²/V'` and `Φ = ln μ − ½v'`. Subtract half of (13.9) from (13.8); the terms with `r⁻⁴` add up to `1/(2V'r⁴)`. This is the formula in (13.7). Since `𝗁₁₁ ≥ (v'₁)²` and the quadratic form `(3/2)x² + 2xy + 6y²` is positive definite, the inequality follows. ∎
+
+(Independently, check12 (d) verifies the formula in coordinates `(h,k)` with `ω = dh`, `dk = r²⋆ω`, `γ_B = |ω|⁻²(dh² + r⁻⁴dk²)`, as an identity between rational functions of the 2-jets of `V, Γ, |ω|², α` modulo the equations `F_i = 0`, `ℋ = 0`.)
+
+In terms of `γ`, for invariant functions `u` and with `ω̂ = ω/|ω|`,
+
+    (13.10)  V·Du = ∇²u + ⟨dφ,du⟩ − 4⟨dρ,ω̂⟩⟨ω̂,du⟩ ,   dρ = ½(dφ+dv) ,    and (13.7) reads   V·DΦ ≥ (1 + α²/V²)/(2Γ²) .
+
+[`V·Δ_q = Δ`, `∇²u = Δu + ⟨dv,du⟩`, and `V/(2V'r⁴) = (V²+α²)/(2Γ²V²)`.]
+
+**Proposition 13.3.** If `K` has zeros, then `b₁(H) = 0`.
+
+*Proof.* Suppose not, and let `ω` be the minimiser of `∫_HΓ|ω|²` in a non-zero class of `H¹(H;R)`. It is smooth, it is the only closed 1-form in its class with `∇·(Γω) = 0`, and so it is invariant under the connected group U(1), which acts trivially on cohomology. `ω(K)` is constant because `d(ω(K)) = 𝓛_Kω − ι_Kdω = 0`, and it vanishes at a zero of `K`; so `ω(K) = 0`. Lemma 13.2 applies where `K ≠ 0`, `ω ≠ 0`.
+
+Let `f = |ω|²(1 + α²/V²)`. Near an axis, invariant smooth functions are smooth functions of `ϱ²` and of the coordinate along the axis (Section 8.6), `V² = ϱ²g₁` with `g₁ > 0`, and `α`, which vanishes on the axis, is `ϱ²g₂`; so `α²/V² = ϱ²g₂²/g₁`, and `f` is smooth on `H`. Let `p` be a point where `f` is maximal; `f(p) > 0`, so `ω(p) ≠ 0` and `Φ = ½ln f` is smooth near `p`. The orbit of `p` is not exceptional: at a point with isotropy group `Z_α`, `α ≥ 2`, the covector `ω(p)` vanishes on `K` and is invariant under a non-trivial rotation of the plane orthogonal to `K`, so it is 0.
+The coefficients of (13.10) are smooth near `p`, also if `p` lies on an axis: `⟨dv,ω̂⟩ = ⟨d(V²),ω̂⟩/(2V²)`, and the numerator is a smooth invariant function that vanishes on the axis, so it is `ϱ²` times a smooth function. By continuity the inequality in (13.10) holds at `p`: `∇²Φ + ⟨dφ,dΦ⟩ − 4⟨dρ,ω̂⟩⟨ω̂,dΦ⟩ > 0` at `p`. But at a maximum `dΦ = 0` and `∇²Φ ≤ 0`. Contradiction. ∎
+
+**13.4 End of the proof of Theorem 7(a).** Let `K` have zeros. By Proposition 13.3 and (8.2), `H = L(α₁,β₁)#…#L(α_k,β_k)`, `α_i ≥ 2`, and `H = S³` if `k = 0`. Suppose `k ≥ 2`. Then `π₁(H) = Z_{α₁} * … * Z_{α_k}`. Let `N` be the kernel of the homomorphism onto the finite group `Q = Z_{α₁} × … × Z_{α_k}`. It meets all conjugates of the factors trivially, so it is a free group (Kurosh [S]),
+of rank `1 + |Q|(k − 1 − Σ1/α_i)` by the multiplicativity of the Euler characteristic [S]; as `Σ1/α_i ≤ k/2 ≤ k−1`, the rank is at least 1. Let `Ĥ → H` be the finite covering with group `π₁(Ĥ) = N`; so `b₁(Ĥ) ≥ 1`. The data and `K` lift to `Ĥ`. The flow of the lifted field `K̂` at time `2π` is a deck transformation that fixes the zeros of `K̂`, so it is the identity. So `K̂` generates an effective circle action with fixed points, which preserves the lifted data. This contradicts Proposition 13.3 for `Ĥ`. So `k ≤ 1`, and `H` is S³ or a lens space. ∎
+
+*Remarks.* 1. Both cases, `K` with and without zeros, occur among the members of `D`: `K = ∂_{φ¹}` has zeros and `K = ∂_{φ¹}+∂_{φ²}` has none. (check12 (e) evaluates (13.3) and (13.7) on members of `D`.) Every spherical space form occurs in Theorem 7(a): AdS₂×(S³/G) has `e ≠ 0`, and a finite group `G` that acts freely by isometries on S³ is conjugate in O(4) to a subgroup of U(2) [S], so it commutes with a circle of isometries.
+2. With Theorem 2(a) and Theorem 4 the topology of `H` tells which branch occurs, as soon as there is one U(1) symmetry: `[h] ≠ 0` if and only if `H = S¹×S²`; `h` exact and `e ≠ 0` if and only if `H` is a spherical space form; `h` exact and `e = 0` if and only if `H` is a non-trivial connected sum (then `b₁(H) ≥ 1`). All three cases occur, the last one by Theorem 5.
+
+**13.5 Without symmetry: proof of Theorem 7(b).** Now `e ≠ 0` is arbitrary, `φ = ln Γ`, all operations are those of `γ`, and `Δ = e/Γ` is the electric potential of Section 1. Let `h` be exact and `|b| ≤ |Δ|` on `H`. As `A = Γb/(2e)`, this means `4u ≤ 1`, `u = |A|²`. (Invariantly: `𝓕_mn𝓕^mn = (3/2)(|b|²−Δ²) ≤ 0`.) Let `ω` be a closed 1-form with `∇·(Γω) = 0`. Then `∇ω` is symmetric and `∇·ω = −⟨dφ,ω⟩`, and Bochner's formula and (1.9) give (check13 (a), (b))
+
+    (13.11)  ½( ∇² + ⟨dφ,d·⟩ )|ω|² = |∇ω|² + Ric(ω,ω) − (∇∇φ)(ω,ω)
+                                  = |∇ω|² + ½⟨dφ,ω⟩² + (e²/2Γ²)( (1+8u)|ω|² − 12⟨A,ω⟩² )  ≥  |∇ω|² + (e²/2Γ²)(1−4u)|ω|² .
+
+The left side, multiplied by `Γ`, is the divergence `½∇·(Γ∇|ω|²)`, so its integral over `H` vanishes. So `∇ω = 0`, `(1−4u)|ω|² = 0` and `⟨A,ω⟩² = u|ω|²`. If `ω ≢ 0`, then `|ω|` is a positive constant, `u ≡ ¼` and `A = ±ω/(2|ω|)` with a constant sign; so `dA = 0`, which contradicts (1.7) because `A ≠ 0`. So `ω = 0`, and `b₁(H) = 0`, because every class in `H¹(H;R)` contains a form `ω` of this kind (if `θ` is a closed form in the class, take `θ + df` with `∇·(Γ∇f) = −∇·(Γθ)`; this equation is solvable because its right side has mean value zero).
+The data lift to every finite covering of `H`, and the hypothesis holds there too. So `b₁(Ĥ) = 0` for every finite covering `Ĥ → H`.
+`H` is of positive Yamabe type: the trace of (1.9) is `R = ∇²φ + ½|dφ|² + (3+12u)e²/(2Γ²)` (check13 (b)), so for every smooth `f ≢ 0`
+
+    ∫_H( 8|df|² + Rf² ) = ∫_H( 8|df|² − 2f⟨dφ,df⟩ + ½|dφ|²f² + (3+12u)e²f²/(2Γ²) )  ≥  ∫_H( 6|df|² + 3e²f²/(2Γ²) )  >  0 .
+
+(This step does not use `|b| ≤ |Δ|`. For horizons in general it is the theorem of Galloway and Schoen; for degenerate horizons the same computation is in 1306.2517, Section "Horizon topology theorem".) A closed oriented 3-manifold of positive Yamabe type is a connected sum of spherical space forms and of copies of S¹×S² [K] (Schoen–Yau, Gromov–Lawson, Perelman; quoted from arXiv:1804.01220, Introduction, and arXiv:2208.02962, Section 1; the original papers were not opened). As `b₁(H) = 0`, `H = S³/G₁ # … # S³/G_k` with non-trivial finite groups `G_i`, or `H = S³`. If `k ≥ 2`, then as in 13.4 the kernel of the homomorphism of `π₁(H) = G₁ * … * G_k` onto `Q = G₁ × … × G_k` is a free group of rank `1 + |Q|(k − 1 − Σ1/|G_i|) ≥ 1`; it belongs to a covering of finite degree `|Q|` with `b₁ ≥ 1`. Contradiction. So `k ≤ 1`. ∎
+
+*Remarks.* 1. (13.11) is the usual argument for a non-negative Bakry–Émery tensor: `Ric − ∇∇φ − ½dφ⊗dφ ≥ ((1−4u)e²/(2Γ²))γ`. The hypothesis of (b) holds for all electric horizons, but not for all members of `D`: there `u` has its maximum on the axes, where `4u = 4(Γ₊Γ₋−E²)/E²`, because `u(axis) − u(x) = xy(4Γ₊Γ₋−E²)(Γ₊Γ₋−E²)/(E³Γ)`. So `D(Γ₊,Γ₋,E)` satisfies it if and only if `4Γ₊Γ₋ ≤ 5E²` (check13 (c)); for `4Γ₊Γ₋ = 5E²` one has `|b| = |Δ|` exactly on the two axes.
+2. With the function `|ω|²` alone the hypothesis cannot be dropped: if `4u > 1` at a point, `⟨dφ,A⟩ = 0` there (which holds on `D`), and `ω = A`, `∇ω = 0` at this point, then the left side of (13.11) is negative there. This does not exclude other functions; the one used in 13.3 contains `A`.
+
+## 14. What remains open
+
+Not covered by Theorems 1–10: a classification of the data with `h` exact, `Γ` non-constant and symmetry group of dimension `≤ 1`, for `e ≠ 0`, or for `e = 0` with `b₁(H) > 0`.
+
+* `e ≠ 0`. The list of Theorem 1 is not complete (Theorem 3), but it is complete, up to finite quotients, if `max Γ ≤ (1+δ) min Γ` (Theorem 10), and near the members `D(p)`, `p ∉ 𝒫_exc` (Theorem 6). An explicit value of `δ` is not known; it would need a quantitative version of the compactness argument of Section 17.2 and explicit constants in the proof of Theorem 6(a). With a U(1) symmetry `H` is a spherical space form (Theorem 7(a)), and also without symmetry if `|b| ≤ |Δ|` (Theorem 7(b)); without any continuous symmetry, if `|b| > |Δ|` somewhere, we only know that `H` is a connected sum of spherical space forms and copies of S¹×S² (Section 13.5; the general theorem on degenerate horizons). Horizons without any continuous symmetry exist (Theorem 8; two numerical examples are described below); how many there are is not known. Apart from scaling, reversal of the orientation and finite quotients we have no proof that there are further horizons with one U(1). In particular it is open whether every dyonic horizon with a U(1) symmetry that has fixed points is a quotient of a member of `D`: for purely electric horizons this is true (Theorem 9), the horizons of Theorem 3 do not have such a symmetry (their circle actions have no fixed points), and the numerical search described in (ii) below found no counterexample (weak evidence). Also, we do not claim that purely electric horizons (`A = 0`) other than quotients of the 2009 family and round ones exist; their symmetry group would be finite by Theorem 9, and there is numerical evidence for one (see below).
+* `e ≠ 0` with one U(1), numerical information [N] (programs and outputs in `search/`; not used in any proof).
+  (i) *Linear.* With a general coupling `ξ` equation (1.7) is `dA = (2ξe/Γ)⋆A`, and the electric members `D(a²,b²,ab)` are solutions for every `ξ`. On them the linear equation for `A` has non-zero solutions with the charges `(m₁,m₂)` under U(1)² for couplings `ξ = ξ_j(a/b)`, `j = 0,1,…`. A branch with less symmetry is expected to leave the electric family only at critical points of these functions, because at other points the modulus `a/b` would have to change at first order. (At `a = b` the electric member is AdS₂×S³ with the symmetry group SO(4), and this argument does not apply: the horizon of Theorem 8 was found on a branch of solutions with finite symmetry group that leaves AdS₂×S³ at `ξ = 3/4`.)
+  A scan of the charges `0 ≤ m₁ ≤ 6`, `|m₂| ≤ 9` for `0.0144 ≤ a/b ≤ 1` and `ξ < 1.9` (`crit_xi.py`; the exchange of the two axes covers `a/b > 1`) finds only minima. Those with `ξ < 1` have the charges `(1,−n)`, `n = 2,…,9`; the horizons of Theorem 3 come from this series, which ends at `n_c = 16.865` (Section 10.6). For `m₁m₂ > 0` and `a ≠ b` all critical values found are larger than 1; the smallest is 1.141, for the charges `(1,2)`. (At `a = b` the charges `(1,1)` have the critical value 1, by the symmetry `a ↔ b`; there Theorem 6(a) applies.) For `m₁m₂ = 0`, the charges that are compatible with a Killing field with fixed points, there is no critical point.
+  (ii) *Non-linear.* The reduced equations of Lemma 10.1(a) were solved by least squares from random starting functions, for `K = ∂_{φ¹}` (`run_search.py`: 18 089 starts, 12 674 with a residual below `10⁻³`) and for `K = p∂_{φ¹}+q∂_{φ²}`, `(p,q) = (1,1), (2,1), (3,1), (4,1), (3,2), (5,2)` (`run_pq.py`: 6 116 starts, 4 146 with a residual below 0.3). A result was counted as a member of `D` if its volume is `16π²` (for `e = 1`) and if it has a second Killing field. (The volume alone does not suffice: by (12.1) and (1.8) the functional (12.2) is equal to the volume at every solution with `e = 1`, so the volume is constant along any curve of solutions that leaves `D`.)
+  All but 39 of the 16 820 results were recognised as members of `D` in this way, 181 of them after an increase of the resolution. The remaining 39 were solved again with a higher resolution and, where this was not sufficient, with the exact Hessian of the sum of squares (`refine.py`): 34 of them are members of `D`, one ran into AdS₂×S³ (`1.0001 < Γ < 1.0004`, residual `2·10⁻⁸`; there Theorem 6(a) applies), and in 4 cases the minimisation did not converge (they are discussed at the end of the next paragraph). So no other solution was found. This is weak evidence: at the resolution of the search (radial degree 9 or 10, five angular modes) the horizons of Theorem 3 are not represented either (`calib.py`: their residuals are of order 1), so other solutions with steep gradients would have been missed as well.
+  *The sign of `k₀`.* Let `K` have no zeros, and let `e > 0`, scaled to `e = 1`. By (13.3) the constant `k₀` of Lemma 13.1 has the sign of `∫_Bκ vol_B`; so its sign is determined by the circle action and the orientation of `H`. On the members of `D` with `E = 1` one has `k₀ = −4pq` for `K = p∂_{φ¹}+q∂_{φ²}`: `k₀` is constant, and at `x = 1` the metric and `A` of Section 4 give `ΓV³κ = Γ⋆(K♭∧dK♭) = −4pq − 12q²(Γ₊Γ₋−1)/Γ₊²` and `3α² = 3A(K)² = 12q²(Γ₊Γ₋−1)/Γ₊²` (check12 (e) tests `k₀ = −4` for two members with `p = q = 1`). So on S³, oriented as in Section 4, `k₀ < 0` if `pq > 0` and `k₀ > 0` if `pq < 0`, for every horizon that is invariant under `K`. The horizons of Theorem 3 have `k₀ < 0`, and the searches described so far cover `k₀ ≤ 0`. For `k₀ > 0` no horizon outside `D` and its quotients is known, and we have no proof that there is none. In (i) this is the case `m₁m₂ > 0`, where no critical value in the range of the scan is smaller than 1. For `k₀ > 0` we also looked for zero modes at electric and dyonic members of `D` on a grid of parameters (`zero_modes_plus.py`): for `K = p∂_{φ¹}−q∂_{φ²}` with 13 real ratios `p/q` from 1 to 10 (the exchange of the axes covers `p/q < 1`) the linearised equations at `D(Γ₊,Γ₋,1)` were solved by shooting, for perturbations that are invariant under `K` and have the real charges `(m₁,m₂) = (kq,kp)`, `0.2 < kq < 4.1`. The grid has 3 575 members (for every ratio 25 values of `(pΓ₊/qΓ₋)^{1/2}` between 0.05 and 20 and 11 values of `(Γ₊Γ₋)^{1/2}` between 1 and 20). This program finds sign changes of a determinant between neighbouring values of `k`, so it can miss zeros that coincide or are close to each other; a second program (`zero_modes_eig.py`), written independently by a referee of the run (a subagent of the same model), computes all `k` at once from an eigenvalue problem. The result for the whole grid is as follows. Two kinds of zero modes with a known origin occur: infinitesimal coordinate changes, which have `m₁ = 1` or `m₂ = 1`, and at AdS₂×S³ itself (`p = q`, `Γ₊ = Γ₋ = 1`), because of its larger symmetry group, further zero modes with the charges (1,1), which only the second program shows; there Theorem 6(a) applies. Every other zero mode found by either program has a charge below 1: the largest value of `min(m₁,m₂)` on the grid is 0.99, for `p = q` next to AdS₂×S³, where it tends to 1, and 0.78 for `p = 2q`. So no other zero mode with integer charges was found, and nothing indicates that a branch of horizons with `k₀ > 0` leaves `D`. For `k₀ < 0` the same scan finds, for each of the 13 ratios, members that have zero modes with both charges above 1. The random search described above, with `K = p∂_{φ¹}−q∂_{φ²}` and the same six pairs `(p,q)` (`CHIR=1 python3 run_pq.py`; outputs `run_pq_plus.txt`, `refine_plus.txt`) had 2 956 starts, of which 1 935 reached a residual below 0.3. Of these, 1 929 are members of `D`. In the other 6, and in the 4 cases left open above, the minimisation had not converged; ten more minutes for each of them (`continue_undecided.py`) lowered the residuals from 0.095–0.298 to 0.028–0.081. None of them had converged by then; `max Γ` had grown by factors between 1.3 and 5.6, and `|k₀|` had decreased. Where these runs end is not decided. So no other solution was found; for the reason given above this is weak evidence.
+* `e ≠ 0` without any continuous symmetry, a second example, numerical only [N] (directory `nosym/`, without the subdirectories `proof/` and `data_generation/`; not used in any proof). Along the branch `H₆(ξ)` of horizons with one U(1), which leads to the horizon with `n = 6` of Theorem 3 at `ξ = 1` (Section 10.6), the linearised equations have a zero mode of charge 4 under `K = 6∂_{φ¹}+∂_{φ²}` at `ξ* = 0.98871`, which is not an infinitesimal change of coordinates. The solutions that branch off there are not invariant under `K`; the branch goes to larger `ξ` and passes `ξ = 1`.
+  At `ξ = 1` the equations (1.7)–(1.9) with `e = 1` were solved on S³ by Newton's method (DeTurck gauge, spherical harmonics up to degree 72, 36 128 unknowns; imposed are only the rotation by a quarter of the period of `K` and the reflection `φ → −φ`, `A → −A`). Result: `Vol/2π² = 8.43282739` and mean value of `Γ` 1.6076714 (both change by less than `10⁻⁹` between the degrees 64 and 72), `0.666 ≤ Γ ≤ 2.910`. The horizon with `n = 6` of Theorem 3 has the values 8.43288790 and 1.6101682, so this is a different solution.
+  Independent checks: the 5D Einstein and Maxwell equations, evaluated from the list of coefficients at 1000 random points without any formula of the solver, hold up to `3·10⁻⁵` (median `4·10⁻⁸`; the part invariant under `K` alone fails by `7·10⁻³` in the median) (`verify_nosym_5d.py`). The minimum of `∫(|L_Xγ|²+|L_XΓ|²+|L_XA|²)` over vector fields `X` with `∫|X|² = 1` is `1.6·10⁻³` (`X` of degree `≤ 8`; converged), while it vanishes to 14 digits for the horizon of Theorem 3 (`no_killing.py`). So the symmetry group of this solution is finite.
+* `e ≠ 0`, `A = 0` (purely electric), without any continuous symmetry: numerical evidence [N] (directory `electric/`; not used in any proof). For `A = 0` the equations (15.1), (15.2) are `Ric(g) = (3/2)dφ⊗dφ + V₁g`, `Δφ = −2z³+2z⁴`, `z = e^{−φ} = 1/Γ`, `V₁ = 2z³−(3/2)z⁴`. Replace the exponent 4 by a parameter `β`: `V₁ = (βz³−3z^β)/(2(β−3))`, `Δφ = β(z^β−z³)/(2(β−3))`. On the constant solution `z = 1`, `g` round of radius 2, the linear equation for `φ` has a zero mode of degree `k` at `β = k(k+2)/2`. We followed the branch of solutions that leaves the constant solution at `β = 7.5` in the direction of the harmonic polynomial of degree 3 that is invariant under the rotation group of a regular 4-simplex (order 60), to `β = 4`.
+  At `β = 4` the root mean square of the residual is `2.8·10⁻²`, `1.3·10⁻²`, `4.7·10⁻³`, `6.9·10⁻⁴`, `9.5·10⁻⁵`, `1.2·10⁻⁵` with spherical harmonics up to degree 20, 26, 32, 40, 48, 56; after a change of coordinates and Newton's method with other programs the weighted residual is `5·10⁻⁹` at degree 72 (`electric/data_generation/`, with the output in `log/`). Properties of the solution (`e = 1`): `Vol/2π² = 7.7137` (every member of `D` has 8), `Γ` between 0.3818, at the five vertices of the simplex, and 1.2471; so `max Γ/min Γ = 3.27`. `electric/verify_electric_5d.py` inserts the solution into the five-dimensional Einstein and Maxwell equations, without any formula of the solver: largest residual `9.3·10⁻⁹` at 200 random points (largest component of the Ricci tensor 6.9); a change of `z` by one per cent is detected.
+* `e = 0`, `b₁(H) > 0`. With a U(1) symmetry `H` must be a non-trivial connected sum (Theorem 4). Such horizons exist on `#^p(S¹×S²) # k·RP³` for all `p ≥ 1`, `p+k ≥ 2` (Theorem 5(a)), in families with `p` continuous parameters besides the scale (Remark in Section 11.9). On which connected sums with other lens spaces they exist, and which other local solutions there are, is open (Section 8.8 contains numerical evidence for a second local solution). Without any continuous symmetry they exist as well (Theorem 5(b)), for `p ≥ 2` in families with `p−1` parameters; the examples have a Killing field locally. A classification is open in both cases.
+
+Obstructions met: without a Killing field the integral identity for `ψ(|∇ψ|²+1+ψ⁻²)`, `ψ = √Γ`, in the electric case contains the Gauss curvature of the level sets of `Γ`, which has no sign. More generally, consider all vector fields `J = w cof(∇²ψ)dψ + g ∇²ψ(dψ) + f dψ`, where `cof` is the cofactor matrix and `w, g, f` are arbitrary functions of `ψ` and `|∇ψ|²` (their divergence contains no third derivatives of `ψ`). If `div J` has one sign for all values of `∇²ψ` that are compatible with (16.1), and vanishes on the 2009 family, then `div J = 0` identically, and `J` is a constant multiple of the vector field whose flux through a level set of `ψ` is the integral of its Gauss curvature (check19, exact). So the method of Section 16 has no analogue of this type without a Killing field. With a Killing field `K` positive identities exist (Lemmas 16.3 and 16.4), but they are formed with `d ln|K|`; the integral identities for the magnetic case without symmetry contain the trace-free second fundamental form of the leaves of `ker b` with the wrong sign. Because of Theorem 3, a pointwise or integral identity that forces U(1)² symmetry in the dyonic case for a Killing field without zeros must use a property that the horizons of Theorem 3 do not have, for example `k₀ > 0` (they have `k₀ < 0`), other weights of the circle action than `(n,1)`, `2 ≤ n ≤ 16`, or a bound on `max Γ/min Γ`.
+
+## 15. A dyonic horizon on S³ without Killing fields: proof of Theorem 8
+
+The proof has the same structure as that of Theorem 3: an explicit approximate solution, an estimate for the inverse of the linearised equations, and a fixed point argument; but now for partial differential equations on S³. The finitely many inequalities marked **[C]** are verified by programs with rigorous error bounds (Section 15.10); everything else is proved in the text. The programs and their data are in `nosym/proof/`, their output is in `nosym/proof/out/`.
+
+*Letters.* `|·|` is the Euclidean norm of components (for a 2-tensor `(Σh_ij²)^{1/2}`), except that bounds with a star for matrices and linear maps (`P_*`, `(s|N|)_*`, `Z_*`, `(C₂₁)_*`, `H_*`) are bounds of the operator norm. `K_*` is a bound of curvatures (Lemma 15.6), whereas `K̃, K̂, K₀, K_B` are matrices (approximate inverses); `M = CY^{−1}` and `𝖬 = diag(1,…,1,m)`; `P = sY`, `P̂ = S−¼tr S`, `Π` is a projection and `P₂, P₁` are the radii of the ball in the fixed point argument; `H` is the matrix `g^{−1}` in the proof of Lemma 15.8, under the heading "Regularity" in Section 15.7 and in the proof of Lemma 15.10, and the horizon section in the words "since `H = S³`" in Section 15.8; `Y` is the matrix of Section 15.2, also in the integral `∫ẑ³/det Y dμ` of Section 15.8, but otherwise a vector field in Section 15.8; `G₀, G₁` are numbers in (15.17) and diagonal matrices in Section 15.10.
+
+### 15.1 The equations in the Einstein frame
+
+Let `e = 1` and let `(Γ,γ,A)` be as in (1.7)–(1.9). Put `g = Γ²γ`, `φ = ln Γ`, `z = 1/Γ = e^{−φ}`. From now on `∇`, `Δ` (= `∇^a∇_a`), `⋆` and `|·|` belong to `g` (this `Δ` is not the electric field of Section 1). In dimension 3 one has for `γ = z²g`
+
+    Ric(γ) = Ric(g) + ∇²φ + dφ⊗dφ + (Δφ − |dφ|²)g ,   (∇²)^γΓ/Γ = ∇²φ + 3dφ⊗dφ − |dφ|²g ,   Δ_γΓ = z^{−3}Δφ ,   ⋆_γA = z⋆A ,   u = z^{−2}|A|² ,
+
+and with these formulas (1.7)–(1.9) become
+
+    (15.1)  Ric(g) = S ,    S := (3/2)dφ⊗dφ + V₁g − 6z²A⊗A ,   V₁ := 2z³ − (3/2)z⁴ ,
+    (15.2)  Δφ = T ,        T := −2z³ + 2z⁴ + 4z²|A|² ,
+    (15.3)  ⋆dA = 2z²A .
+
+[(1.8) gives (15.2). (1.9) gives `Ric(g) = (3/2)dφ⊗dφ − Δφ g + (½z⁴ + 4z²|A|²)g − 6z²A⊗A`; insert (15.2).] Conversely, every smooth solution `(g,φ,A)` of (15.1)–(15.3) on S³ gives static data with `h = −dφ`, `Γ = e^φ`, `e = 1`, `F̂ = (√3/2)dA` (Section 1; `∇·(A/Γ) = 0` in the metric `γ` follows from (1.7)). They are dyonic if `A ≢ 0`.
+
+### 15.2 Symmetric fields and the approximate solution
+
+*The sphere.* `S³ ⊂ C²`, `z₁ = sin θ e^{iφ₁}`, `z₂ = cos θ e^{iφ₂}`. `E₃ = ∂_{φ₁}+∂_{φ₂}`, `E₁ − iE₂ = −2i( z̄₂∂_{z₁} − z̄₁∂_{z₂} )`: a frame of left-invariant fields, orthonormal for the round metric of radius 1, with `[E_a,E_b] = −2ε_abcE_c`; S³ is oriented so that `(E₁,E₂,E₃)` is negative (the opposite of the orientation as the boundary of the unit ball in C²; the choice of the orientation is free, it is absorbed in the sign of `e`). `μ` is the invariant measure of total mass 1; the `E_a` are antisymmetric in `L²(μ)`. `V_l` is the space of restrictions of harmonic homogeneous polynomials of degree `l`; `−ΣE_a² = l(l+2)` on `V_l`, `dim V_l = (l+1)²`, and by invariance `sup|f| ≤ (l+1)‖f‖` for `f ∈ V_l` (also for functions with values in a Euclidean space). `𝒫_n = ⊕_{l≤n}V_l`. The norm `‖·‖` without index is that of `L²(μ)`; `‖Eu‖² = Σ_a‖E_au‖²`.
+
+*The group.* `𝖥` is the group of order 16 generated by
+
+    a: (z₁,z₂) → (i z₁,z₂) ,   b: (z₁,z₂) → (z₁,−z₂) ,   c: (z₁,z₂) → (z̄₁,z̄₂) ,
+
+and `ε: 𝖥 → {±1}` is the homomorphism with `ε(a) = ε(b) = ε(c) = −1`. All elements preserve the orientation and map the `E_a` to linear combinations of the `E_a` with constant coefficients (rotations). A tuple of a symmetric 2-tensor `h`, a function `f`, a 1-form `a` and a function `q` is called *𝖥-symmetric* if `ρ*h = h`, `ρ*f = f`, `ρ*a = ε(ρ)a`, `ρ*q = ε(ρ)q` for all `ρ ∈ 𝖥`. Then `(h,f)` has only components of even degree and `(a,q)` only components of odd degree (apply `a²b`, the antipodal map). If `(g,φ,A,q)` is 𝖥-symmetric, so are the expressions `𝓔₁,…,𝓔₄` below. All function spaces below consist of 𝖥-symmetric tuples.
+
+*The approximate solution* `Û = (ĝ,φ̂,Â)` is given by polynomials of degree ≤ 88: a positive symmetric matrix `Y = (Y_ia)`, a positive function `z` (we write `ẑ` when confusion is possible) and `A_a`:
+
+    e_i := Y_iaE_a  is an orthonormal frame of ĝ ,   φ̂ = −ln z ,   Â(E_a) = A_a .
+
+Their coefficients in the orthonormal basis of Section 15.10 are the double precision numbers in the file `data.npz`; the file contains also a polynomial `s` of degree 16. Only 𝖥-symmetric basis fields occur, with real coefficients (Section 15.10); so `Û` is exactly 𝖥-symmetric, and `s` is an 𝖥-invariant function. They were found by Newton's method, starting from a numerical solution that was obtained by continuation in the coupling `ξ` from AdS₂×S³ at `ξ = 3/4` (programs and commands: `nosym/data_generation/`); how they were found plays no role in the proof. On S³ [C]
+
+    (15.4)  0.3515 ≤ z ≤ 0.7268 ,   3.571 ≤ s ≤ 12.51 ,   0.9206 ≤ sY ≤ 3.094 ,   0.5374 ≤ ς_h := s(det Y)^{1/2} ≤ 0.8604 .
+
+Components of tensors refer to the frame `e_i` if nothing else is said. Let `∇̂` be the Levi-Civita connection of `ĝ` and write `∇̂_{e_i}e_j = ε_jklN_ile_k`. With `C_lc = ε_lijY_iaE_aY_jc − ε_lijε_abcY_iaY_jb` and `M = CY^{−1}` one has `[e_i,e_j] = ε_lijM_lke_k` and `N = ½(tr M)1 − M^T`. On a tensor with components `u` the connection is `∇̂_iu = e_iu + N_ilJ_lu`, where `J_l` are the (antisymmetric) generators of the rotations acting on the components, `ΣJ_l^TJ_l = j(j+1)` with `j = 2,0` for the traceless part and the trace of symmetric 2-tensors, `j = 0` for functions, `j = 1` for 1-forms.
+
+### 15.3 The gauge-fixed system
+
+For a metric `g` near `ĝ` let `C(g) = Γ(g) − Γ(ĝ)` be the difference of the connections, `V^c = g^{ab}C^c_ab`, and
+
+    (15.5)  𝒱 := V − 3(φ−φ̂)∇̂φ̂     (index raised with ĝ).
+
+The system for `U = (g,φ,A,q)`, `q` a function, is `𝓔(U) = 0` with
+
+    (15.6)  𝓔₁ = Ric(g) − ½L_𝒱g − S ,   𝓔₂ = −½(Δφ + 𝒱φ − T) ,   𝓔₃ = ⋆dA − 2z²A + dq ,   𝓔₄ = −z^{−2}∇·(z²A) .
+
+The second term in (15.5) is chosen because it removes all first derivatives of `φ−φ̂` from the linearisation of `𝓔₁` and simplifies that of `𝓔₂`.
+
+**Lemma 15.1.** Let `(g,φ,A,q)` be a smooth 𝖥-symmetric solution of `𝓔 = 0`. Then `q = 0`, (15.3) holds, and
+
+    (15.7)  ∇*∇𝒱 + (3/2)(𝒱φ)∇φ − V₁𝒱 + 6z²A(𝒱)A = ½(L_𝒱g)(𝒱,·)     (vectors and 1-forms identified by g).
+
+If `𝒱 = 0`, then (15.1)–(15.3) hold.
+
+*Proof.* The divergence of `𝓔₃ = 0` and `𝓔₄ = 0` give `Δq = 0`, so `q` is constant, and `q∘a = −q` gives `q = 0`. For a symmetric tensor put `B(k) = ∇·k − ½d tr k`. Then `B(Ric(g)) = 0` and `B(L_𝒱g) = −∇*∇𝒱 + Ric(𝒱)`. By (15.3), `ι_AdA = 0`, so `∇_AA = ½d|A|²`, and `∇·(z²A) = 0`; hence `B(−6z²A⊗A) = −3z²d|A|² + 3d(z²|A|²) = −6z²|A|²dφ`. Further `B((3/2)dφ⊗dφ) = (3/2)Δφ dφ` and `B(V₁g) = −½dV₁ = (3z³−3z⁴)dφ`. The sum is `B(S) = (3/2)(Δφ − T)dφ = −(3/2)(𝒱φ)dφ`, by `𝓔₂ = 0`. So `𝓔₁ = 0` gives `∇*∇𝒱 − Ric(𝒱) + 3(𝒱φ)dφ = 0`; insert `Ric(𝒱) = S(𝒱) + ½(L_𝒱g)(𝒱,·)`. ∎
+
+If `X` is a vector field with `L_Xg = 0` and `Xφ = 0` for a solution of (15.1)–(15.3), then `∇*∇X = Ric(X) = S(X)`, i.e.
+
+    (15.8)  ∇*∇X + (3/2)(Xφ)∇φ − V₁X + 6z²A(X)A = 0 .
+
+### 15.4 The linearised operator
+
+Write `g = ĝ + h`, `φ = φ̂ + f`, `A = Â + a`. The following weights are used (`ĝ` denotes also the determinant: `√ĝ = 1/det Y` is the density of the volume of `ĝ` with respect to `μ`):
+
+    (15.9)  h = ς_hh̃ ,  f = ς_hf̃/4 ,  a = ς₁ã ,  q = ς₁q̃ ,     ς_h = s(det Y)^{1/2} ,  ς₁ = 8z^{−3}s^{−1}(det Y)^{1/2} ;
+            rows:  w₂𝓔₁ ,  4w₂𝓔₂ ,  ϱ₁𝓔₃ ,  ϱ₁𝓔₄ ,                w₂ = s(det Y)^{−1/2} ,  ϱ₁ = (1/8)s²z³(det Y)^{−1/2} .
+
+So `w₂ς_h = s²`, `ϱ₁ς₁ = s`, `ϱ₁ = w₂sz³/8`. The unknown is `u = (w,b)`, `w = (h̃,f̃)` with values in R⁷ (components of `h̃` in an orthonormal basis of the symmetric matrices, so `|h̃|` is the norm of the tensor), `b = (ã,q̃)` with values in R⁴. `𝓕(u) = (𝓕₂,𝓕₁)` denotes the weighted rows, `𝓕₂ = (w₂𝓔₁,4w₂𝓔₂)`, `𝓕₁ = (ϱ₁𝓔₃,ϱ₁𝓔₄)`. Put `φ_i = e_iφ̂`, `s_i = e_is`, `F = ∇̂²φ̂`, `P = sY` and
+
+    (15.10)  D_iu := P_iaE_au + sN_ilJ_lu + κ_iu ,     κ_i = s_i + ½s( E_aY_ia − ε_ijlN_jl ) .
+
+Since `e_i ln det Y = E_aY_ia − ε_ijlN_jl` (both sides express the divergence of `e_i` with respect to `√ĝμ`), `D_iu = ĝ^{1/4}∇̂_i(ς_hu)`. Therefore, for all `v, w`,
+
+    (15.11)  ∫ ⟨v, w₂·½∇̂*∇̂(ς_hw)⟩ dμ = ∫ ½⟨D_iv,D_iw⟩ dμ ,     ∫|D_iw|² dμ = ∫|∇̂(ς_hw)|² dv_ĝ ,  dv_ĝ := √ĝ μ .
+
+For the first-order part let `σ_i` be the constant 4×4 matrices with `(σ_iX_i)_k = −ε_kijX_i^j + X_k^q`, `(σ_iX_i)_q = −X_i^i` for `X_i = (X_i^a,X_i^q)`; so `σ_i∇̂_i(a,q) = (⋆̂da+dq, −∇̂·a)`. They are antisymmetric, and `σ_iσ_j+σ_jσ_i = −2δ_ij`. The linearisation at `Û`, with `Ric(ĝ)`, `⋆̂dÂ` replaced by `S`, `2z²Â` (the differences are components of the residual `𝓔(Û)` and are treated as a part of the remainder), is `Lu = (L₂u,L₁u)`:
+
+    (15.12)  ⟨v,L₂u⟩ = ∫ ½⟨D_iv,D_iw⟩ + ⟨v, Zw + C₂₁b⟩ dμ     (weak form) ,
+             L₁u = σ_iD_ib + C₁₁b + C₁₂w + C_iD_iw ,
+
+with the following pointwise linear maps (`(h,f)`, `(a,q)` are the arguments, `P̂ := S − ¼tr S`, `S`, `V₁` are taken at `Û`, `V₁' = −6z³+6z⁴` is the derivative with respect to `φ`):
+
+    Z(h,f)_h = s²[ −⟨P̂,h⟩1 − (tr h)P̂ + P̂h + hP̂ + ½(Sh+hS) − V₁h ] + ¼s²f[ 3F − V₁'1 − 12z²Â⊗Â ] ,
+    Z(h,f)_f = 4s²[ ½⟨h,F⟩ − 2z²h(Â,Â) ] + s²f[ (3/2)|dφ̂|² + 3z³ − 4z⁴ − 4z²|Â|² ] ,
+    C₂₁(a,q) = ( 48z^{−1}(Â⊗a+a⊗Â) , 128z^{−1}⟨Â,a⟩ ) ,
+    C₁₁(a,q) = σ_i(3sφ_i−2s_i)(a,q) + ( −2sz²a , 2s⟨dφ̂,a⟩ ) ,
+    C₁₂(h,f) = (s³z³/8)( 2z²(hÂ−½(tr h)Â) + z²fÂ , ⟨h, ∇̂Â−2dφ̂⊗Â⟩ ) ,
+    C_iX_i = (s²z³/8)( 0 , X^h_{i,ij}Â_j − ½(tr X^h_i)Â_i + ½X^f_iÂ_i ) .
+
+*Derivation.* By the formula of DeTurck and Shi ((15.24) below) the linear part of `Ric(g) − ½L_Vg` is `½∇̂*∇̂h + ½(hR̂ic+R̂ic h) − 𝖱(h)`, `𝖱(h)_bp = h_cdR̂_bcpd`, and in dimension 3 `𝖱(h) = ⟨P̂,h⟩1+(tr h)P̂−P̂h−hP̂` with `P̂ = R̂ic − ¼R̂`. The term `(3/2)L_{f∇̂φ̂}g` contributes `3fF + (3/2)(df⊗dφ̂+dφ̂⊗df)`, and its second part cancels against the linear part of `−(3/2)dφ⊗dφ`. The rest is the derivative of the algebraic expressions. For `𝓔₂`: `Δφ + 𝒱φ = g^{ab}∇̂²_abφ − 3f⟨dφ̂,dφ⟩_ĝ`. For `𝓔₃`: `⋆dA = det(1+h)^{−1/2}(1+h)⋆̂dA`. For `𝓔₄`: `∇·A = g^{ab}∇̂_aA_b − V^cA_c`. The weights are inserted with (15.11), `ϱ₁σ_i∇̂_i(ς₁b) = σ_i( D_i + s e_i ln(ς₁/ς_h) )b`, `ς₁/ς_h = 8z^{−3}s^{−2}`, and `∇̂_i(ς_hh̃) = ĝ^{−1/4}D_ih̃`. The formulas (15.12) are also compared with the derivative of the full nonlinear map by the complex step method (`tests/test_linear.py`). ∎
+
+`L` maps `H²×H¹` to `L²×L²`. Its principal part is `(½Σ D_i^*D_i , σ_iD_i)`; the first operator is self-adjoint, the second is self-adjoint up to terms of order zero because the `σ_i` are antisymmetric; both are elliptic. All other terms are compact from `H²×H¹` to `L²×L²`. All these operators map 𝖥-symmetric tuples to 𝖥-symmetric tuples (`ς_h, s, ẑ, det Y` are 𝖥-invariant functions, and the group acts by isometries of `ĝ` and constant signs), so the same is true for their restrictions to 𝖥-symmetric tuples; there, too, the principal part is self-adjoint up to compact terms. So `L`, as an operator between the spaces of 𝖥-symmetric tuples, is a Fredholm operator of index 0.
+
+### 15.5 The inverse of L
+
+Let `𝖬 = diag(1,…,1,m)` on R⁷ (`m` for the component `f̃`) and
+
+    t = 4.5 ,   r = 1.13 ,   m = 0.6 ,   η = 0.02 ,   λ² = 494 .
+
+**Lemma 15.2 [C].** At every point of S³ and for all `y ∈ R^{3×11}`, `u = (w,b) ∈ R^{11}`, with `D_iu` replaced by `P_iay_a + sN_ilJ_lu + κ_iu`,
+
+    (15.13)  t[ ½Σ⟨D_iw,𝖬 D_iw⟩ + ⟨w,𝖬(Zw+C₂₁b)⟩ ] + r[ Σ|D_ib|² + s²S(ã,ã) − (1+η)|C₁₁b+C₁₂w+C_iD_iw|² ] − |y|² + λ²|u|² ≥ 0 .
+
+**Lemma 15.3.** Let `u ∈ H²×H¹`, `Lu = ψ = (ψ₂,ψ₁) ∈ L²`. Then
+
+    (15.14)  ‖Eu‖² ≤ t⟨ψ₂,𝖬w⟩ + r(1+1/η)‖ψ₁‖² + λ₁²‖u‖² ,     λ₁² := λ² + r sup s²|Ric(ĝ)−S| .
+
+*Proof.* By (15.12) with `v = 𝖬w` the integral of the first bracket of (15.13), `y_a = E_au`, is `⟨ψ₂,𝖬w⟩`. Put `B = ς_hb = (B_a,B_q)`, a 1-form and a function. By (15.11) and since `⋆̂dB_a` is orthogonal to `dB_q`, the Bochner formula gives
+
+    ‖σ_iD_ib‖² = ∫ |⋆̂dB_a+dB_q|² + (∇̂·B_a)² dv_ĝ = ∫ |∇̂B_a|² + R̂ic(B_a,B_a) + |dB_q|² dv_ĝ = ∫ Σ|D_ib|² + s²R̂ic(ã,ã) dμ .
+
+As `σ_iD_ib = ψ₁ − (C₁₁b+C₁₂w+C_iD_iw)`, the left-hand side is at most `(1+1/η)‖ψ₁‖² + (1+η)‖C₁₁b+C₁₂w+C_iD_iw‖²`. Insert both into the integral of (15.13). ∎
+
+*Low degrees.* Put `ν = 20`, `‖u‖_X² = ‖Eu‖²+ν‖u‖² = Σ_l(l(l+2)+ν)‖u_l‖²`. Let `𝒰_n` be the space of 𝖥-symmetric `u` with components in `𝒫_n`, and let `a(v,u) = ⟨v,Lu⟩` be the bilinear form (weak form in the second-order rows) of `L`. The coefficient functions of `a(v,u) = ∫Σ(E_{k'}v)^T𝒳_{k'k}(E_ku)dμ` (`E₀ = 1`) are replaced by polynomials `𝒳̃` of degree 52; this defines `ã`, and [C], for all `v = (v_w,v_b) ∈ H¹×L²` and `u = (w,b) ∈ H¹×H¹` (it is a consequence of pointwise bounds of `𝒳−𝒳̃`),
+
+    (15.15)  |a(v,u) − ã(v,u)| ≤ Σ_{i,j}ε_ij|v|_i|u|_j ,     |v|_i ∈ (‖Ev_w‖,‖v_w‖,‖v_b‖) ,  |u|_j ∈ (‖Ew‖,‖w‖,‖Eb‖,‖b‖)
+
+with constants `ε_ij` (Section 15.9). For `v ∈ 𝒰₃₆` the functional `ã(v,·)` is represented by a polynomial of degree ≤ 88, denoted by `L̃*v ∈ 𝒰₈₈`; the matrix of `ã` on `𝒰₃₆×𝒰₈₈` (12246 × 165113) is computed exactly up to rounding errors.
+
+**Lemma 15.4.** Let `K̃: 𝒰₃₄ → 𝒰₃₆` be a linear map and let `σ`, `k_{Ew}, k_w, k_b` be constants with
+
+    ‖p − L̃*K̃p‖ ≤ σ‖p‖_X ,   |K̃p|_i ≤ k_i‖p‖_X     for p ∈ 𝒰₃₄ .
+
+Put `Λ = 35·37+ν`, `δ_d = Σ_ik_i(ε_{i,Ew}+ε_{i,Eb})`, `δ₀ = Σ_ik_i(ε_{i,w}+ε_{i,b})`. If `x₀ > 0` satisfies
+
+    (15.16)  max_{0≤α≤1} [ α((σ+δ₀)x₀+δ_d) + (1−α²)/Λ ] ≤ x₀² ,
+
+then every `u ∈ H¹` with `a(v,u) = 0` for all `v ∈ 𝒰₃₆` satisfies `‖u‖ ≤ x₀‖u‖_X`.
+
+*Proof.* Let `‖u‖_X = 1`, `x = ‖u‖`, `p` the projection of `u` to `𝒰₃₄`, `α = ‖p‖_X`. Then `‖u−p‖² ≤ (1−α²)/Λ` and `‖p‖² = ⟨u,p⟩ = ⟨u,p−L̃*K̃p⟩ + ã(K̃p,u)`, where `ã(K̃p,u) = (ã−a)(K̃p,u)`. So `x² ≤ α(σx+δ_d+δ₀x) + (1−α²)/Λ`. For fixed `α` the right-hand side divided by `x²` is a decreasing function of `x`; so `x > x₀` contradicts (15.16). ∎
+
+*Two levels.* Let `Π` be the orthogonal projection to `𝒰₃₆`, `L_V` the matrix of `a` on `𝒰₃₆×𝒰₃₆`, `K̂` an approximate inverse. Since `‖1−L_VK̂‖ < 1` [C], `K₀ := L_V^{−1} = K̂(1+Σ_{k≥1}(1−L_VK̂)^k)` exists. *Bounds of `K₀`.* The programs certify bounds `k̂_{jc}` of the blocks of `K̂` (`|K̂ψ|_j ≤ Σ_ck̂_{jc}‖ψ_c‖`, `j ∈ {Ew,w,Eb,b}`, `c ∈ {2,1}` for the second-order and the first-order rows), bounds `d_{c'c}` of the blocks of `(1−Π)L̃K̂`, and `‖1−L̃_VK̂‖ ≤ ρ̃`, where `L̃_V` is the matrix of `ã` on `𝒰₃₆×𝒰₃₆`. Since `‖Ev‖ ≤ (36·38)^{1/2}‖v‖` for `v ∈ 𝒰₃₆`, (15.15) shows that the blocks of `1−L_VK̂` are bounded by the numbers `D_{c'c} = ρ̃+Σ_je_{c'j}k̂_{jc}`, `e_{2j} = (36·38)^{1/2}ε_{Ew,j}+ε_{w,j}`, `e_{1j} = ε_{b,j}`. With the 2×2 matrix `𝖭 = (1−D)^{−1} = ΣD^k` the Neumann series gives `|K₀ψ|_j ≤ Σ(k̂𝖭)_{jc}‖ψ_c‖`, and `‖[(1−Π)L̃K₀ψ]_{c'}‖ ≤ Σ(d𝖭)_{c'c}‖ψ_c‖`. For `ψ = (ψ₂,ψ₁) ∈ L²` let `u₀ = K₀Πψ`. If `u ∈ H²×H¹` and `Lu = ψ`, then `u' = (w',b') := u−u₀` satisfies `a(v,u') = 0` for `v ∈ 𝒰₃₆`, so `‖u'‖ ≤ x₀‖u'‖_X` by Lemma 15.4. The first bracket of (15.13), integrated with `y_a = E_au'`, is `a₂(𝖬w',u') = a₂((1−Π)𝖬w',u')`, where `a₂` is the part of `a` that belongs to the second-order rows; and `L₁u' = (1−Π)(ψ₁−L₁u₀)`. Write `a = ã+(a−ã)` in the terms with `u₀`, use (15.15), `m ≤ 1` and `‖(1−Π)v‖ ≤ ‖v‖`, `‖E(1−Π)v‖ ≤ ‖Ev‖`. As in the proof of Lemma 15.3 one obtains
+
+    (15.17)  ‖u'‖_X² ≤ t[ G₂‖u'‖ + G₀‖u'‖_X ] + r(1+1/η)G₁² + (λ₁²+ν)‖u'‖² ,   ‖u'‖ ≤ x₀‖u'‖_X ,
+
+    G₂ = ‖ψ₂‖ + ‖[(1−Π)L̃u₀]₂‖ + Σ_jε_{w,j}|u₀|_j ,   G₁ = ‖ψ₁‖ + ‖[(1−Π)L̃u₀]₁‖ + Σ_jε_{b,j}|u₀|_j ,   G₀ = Σ_jε_{Ew,j}|u₀|_j .
+
+Here `|u₀|_j` and `‖[(1−Π)L̃u₀]_c‖` are bounded as described above. If
+
+    (15.18)  (λ₁²+ν)x₀² < 1 ,
+
+then (15.17) gives `‖u'‖_X ≤ 𝖷 := [β₁+(β₁²+4α₁γ₁)^{1/2}]/(2α₁)` with `α₁ = 1−(λ₁²+ν)x₀²`, `β₁ = t(G₂x₀+G₀)`, `γ₁ = r(1+1/η)G₁²`, and `‖u'‖ ≤ x₀𝖷`. For `ψ = 0` one obtains `u₀ = 0`, `u' = 0`: `L` is injective, hence bijective. The bounds of `|u₀|_j` plus `x₀𝖷` (for `j = w, b`) or `𝖷` (for `j = Ew, Eb`) are constants (evaluated by `final.py`) with
+
+    (15.19)  ‖ψ₂‖ ≤ P₂ , ‖ψ₁‖ ≤ P₁   ⇒   ‖w‖ ≤ W , ‖b‖ ≤ B , ‖Ew‖ ≤ W' , ‖Eb‖ ≤ B'   for u = (w,b) = L^{−1}ψ .
+
+### 15.6 The nonlinear terms
+
+In this section `ψ ∈ L²` with `‖ψ₂‖ ≤ P₂`, `‖ψ₁‖ ≤ P₁` is given, `u = (w,b) = L^{−1}ψ`, `(h,f,a,q)` are the corresponding fields (15.9), and `𝒯 := (h,4f)` (with values in R⁷). A star denotes a certified bound for the supremum on S³ of the function in question. By (15.10)
+
+    ‖D w‖ ≤ J := P_*W' + (√6(s|N|)_*+κ_*)W ,   ‖D b‖ ≤ P_*B' + (√2(s|N|)_*+κ_*)B ,   ‖D b‖ + |3sφ_i−2s_i|_*B ≤: J_b ,
+
+where `J² ≥ ∫|∇̂𝒯|²dv_ĝ` by (15.11), and `J_b ≥ ‖ϱ₁∇̂a‖` because `ϱ₁∇̂_i(ς₁ã) = D_iã + s e_i ln(ς₁/ς_h)ã`. The rough Laplacian of `𝒯` is known from the equation `Lu = ψ`: `w₂·½∇̂*∇̂𝒯 = ψ₂ − Zw − C₂₁b`, so
+
+    (15.20)  ‖w₂∇̂*∇̂𝒯‖ ≤ 2R ,     R := P₂ + Z_*W + (C₂₁)_*B .
+
+**Lemma 15.5 (supremum).** Let `p₀ > 0` be a lower bound of the eigenvalues of `sY` on S³ (15.4). For every `β > 0`
+
+    sup|𝒯| ≤ 𝒮 := C(β)[ 2(ς_h)_*²R/(p₀² min ς_h) + (1+β²)(ς_h)_*W ] ,     C(β)² = π coth(πβ)/(4β) .
+
+*Proof.* `𝒯 ∈ H²`; so `v = |𝒯|` is continuous and in `H¹`, and by Kato's inequality `−Δ̂v ≤ |∇̂*∇̂𝒯|` in the sense of distributions. With respect to `μ` this is `−E_a(a^{ab}E_bv) ≤ G := √ĝ|∇̂*∇̂𝒯|`, `a^{ab} = √ĝ ĝ^{ab}`, i.e. `a = (det Y)^{−1}Y² ≥ p₀²/(s² det Y) = p₀²/ς_h² ≥ ϑ := p₀²/(ς_h)_*²`. Let `v*(m)`, `G*(m)`, `0 < m < 1`, be the decreasing rearrangements, and let `I(m)` be the isoperimetric profile of S³ for the metric of radius 1 and the measure `μ`; it is attained by geodesic balls [K]. Testing the inequality with `min((v−τ)₊,δ)/δ` and letting `δ → 0` one gets, by the co-area formula, the Cauchy–Schwarz inequality and the isoperimetric inequality (Talenti's argument), that `v*` is locally absolutely continuous and
+
+    −ϑI(m)²(dv*/dm) ≤ ∫₀^m G*      for almost all m .
+
+Let `κ = 1+β²` and `Θ := ϑ^{−1}G* + κv*`, considered as a function on S³ whose value at a point `x` is taken at the measure `m` of the geodesic ball with centre `N` (a fixed point) and radius `dist(N,x)`. Let `ω` be the solution of `−ΣE_a²ω + κω = Θ`. It is a function of `m` as well, and integration over the ball gives `−I²dω/dm = ∫₀^m(Θ−κω)`. So `𝒟(m) := ∫₀^m(v*−ω)` satisfies `I²𝒟'' ≥ κ𝒟` almost everywhere, `𝒟(0) = 0`, `𝒟(1) = −κ^{−1}ϑ^{−1}∫G ≤ 0`. If `𝒟` had a positive maximum at `m₀`, then `𝒟'(m₀) = 0` and `𝒟'' > 0` almost everywhere near `m₀`, which is impossible. Hence `𝒟 ≤ 0`, so `𝒟'(0) ≤ 0`, i.e. `sup v = v*(0) ≤ ω(N)`. Finally `ω(N) = ∫k(N,·)Θ dμ ≤ ‖k(N,·)‖‖Θ‖`, where `k` is the kernel of `(−ΣE_a²+κ)^{−1}`,
+
+    ‖k(N,·)‖² = Σ_{n≥1} n²/(n²+β²)² = π coth(πβ)/(4β) − π²/(4 sinh²(πβ)) ≤ C(β)² ,
+
+and `‖Θ‖ ≤ ϑ^{−1}‖G‖ + κ‖v‖`, where `G = w₂|∇̂*∇̂𝒯|/ς_h`, so `‖G‖ ≤ 2R/min ς_h`, and `v = ς_h|w|`, so `‖v‖ ≤ (ς_h)_*W`. ∎
+
+**Lemma 15.6 (second derivatives).** Let `N₂ := ‖w₂|∇̂²𝒯|‖`, `s_* := sup|ds|_ĝ`, let `K_*` be a bound for `s²` times the absolute value of the sectional curvatures of `ĝ`, and `s²R̂ic ≥ −ρ_*`. Then
+
+    N₂² ≤ (2R)² + 4s_*JR + (ρ_*+3K_*)J² + 6K_*²W² + 2√6 s_*K_*JW + 2s_*JN₂ .
+
+*Proof.* `w₂²μ = s²dv_ĝ`. Let `R_ij` be the curvature acting on `𝒯`. Integrating by parts twice,
+
+    ∫s²|∇̂²𝒯|² = ∫s²|∇̂*∇̂𝒯|² − 2∫s s_j⟨∇̂_j𝒯,∇̂*∇̂𝒯⟩ − ∫s²[ R̂ic_ij⟨∇̂_i𝒯,∇̂_j𝒯⟩ + ⟨∇̂_j𝒯,R_ij∇̂_i𝒯⟩ − ½|R_ij𝒯|² ] + 2∫s s_i⟨∇̂_j𝒯,R_ij𝒯⟩ − 2∫s s_i⟨∇̂_j𝒯,∇̂_i∇̂_j𝒯⟩
+
+(all integrals with `dv_ĝ`; signs of the curvature terms are irrelevant for the estimate). In dimension 3 `R_ij = ±ε_ijkϱ_klJ_l`, where the eigenvalues of the symmetric matrix `ϱ` are the sectional curvatures, `|ϱ| ≤ K`. As `Σ|J_l𝒯|² = 6|𝒯_0|²` for the traceless part and 0 for the other components, `Σ_ij|R_ij𝒯|² ≤ 12K²|𝒯|²` and `|s_iR_ij𝒯| ≤ √6K|ds||𝒯|`. The operator `(X_i) → (R_ijX_i)_j` is `±Σϱ_klL_k⊗J_l` with the generators `L_k` of the rotations of the index `i`; in a basis in which `ϱ` is diagonal its norm is a convex function of the eigenvalues, so it is maximal for eigenvalues `±K`; by rotations by π one can achieve that all three signs are equal, and `ΣL_k⊗J_k` has the eigenvalues `½(2+6−j(j+1)) ∈ {3,1,−2}`, `j = 1,2,3` (the generators are antisymmetric, `ΣL_k² = −2`, `ΣJ_k² = −6`); so the norm is at most `3K`. With `|𝒯|²dv_ĝ = s²|w|²μ` and the Cauchy–Schwarz inequality the assertion follows. ∎
+
+**Lemma 15.7 (first derivatives).** `G₄ := ‖w₂|∇̂𝒯|²‖ ≤ 𝒮( 2R + 2N₂ + 2s_*J )`.
+
+*Proof.* `∫s²|∇̂𝒯|⁴ = −∫⟨𝒯,∇̂_i(s²|∇̂𝒯|²∇̂_i𝒯)⟩ ≤ 𝒮∫( s²|∇̂𝒯|²|∇̂*∇̂𝒯| + 2s²|∇̂𝒯|²|∇̂²𝒯| + 2s|ds||∇̂𝒯|³ )dv_ĝ`; use the Cauchy–Schwarz inequality and divide by `G₄`. ∎
+
+The sharp interpolation inequality on the sphere, `‖u‖_{L^p}² ≤ ((p−2)/3)‖Eu‖² + ‖u‖²` on S³ for `2 < p ≤ 6` and the measure `μ` [K; inequality (1) of Dolbeault, Esteban, Kowalczyk, Loss, arXiv:1210.1853, with references to the proofs of Bidaut-Véron–Véron and Beckner], gives for `p = 4`
+
+    (15.20′)  ‖|X|²‖ ≤ (2/3)‖EX‖² + ‖X‖²     for functions X with values in R^N ;   in particular ‖|ã|²‖ ≤ a₄² := (2/3)B'² + B² .
+
+**Lemma 15.8 (remainder).** Let `𝓠(u) := 𝓕(u) − 𝓕(0) − Lu`, `‖𝓕₂(0)‖ ≤ η₂`, `‖𝓕₁(0)‖ ≤ η₁`, and `𝒮 ≤ 10^{−3}`, `𝒮_f := 𝒮/4`, `o := 1/(1−𝒮)`, `ϵ := e^{2𝒮_f}`. Then `‖𝓠₂‖² ≤ q₁² + 16q₂²`, `‖𝓠₁‖² ≤ q₃²+q₄²` with
+
+    (15.21)  q₁ = ½𝒮oN₂ + 4o𝒮K_*W + (9/4)o²G₄ + (3/2)[ 𝒮_fp_*J + 2𝒮_fH_*W + ½𝒮p_*J ] + (3/32)G₄
+                  + ¼[ (√3/2)𝒮_fv''_* + 𝒮(v'_*+𝒮_fv''_*) ]W + 6[ ½𝒮_fϵβ_*W + 32𝒮_fϵα_*B + ϵA_*a₄² ] + (13/2)𝒮η₂ ,
+             q₂ = ½o𝒮H_*W + ⅛o𝒮N₂ + ⅜𝒮_fp_*J + (1/16)𝒮_fτ_*W + 2[ ½𝒮_fϵβ_*W + 2𝒮_fϵ(16α_*B+β_*W) + oϵ(A_*a₄²+16𝒮α_*B+𝒮β_*W) ] ,
+             q₃ = (2/5)𝒮γ_*W + 1.87√2𝒮J_b + ⅛𝒮_fϵγ_*W + 4𝒮_fϵζ_*B + 1.87𝒮η₁ ,
+             q₄ = o𝒮J_b + ⅛o𝒮g_*W + 1.33((ς_h)_*G₄)^{1/2}a₄ + (2.9/8)𝒮δ_*J + ½o((ς_h)_*G₄)^{1/2}a₄ + 2o𝒮p_*B + (1/16)o𝒮δ_*J ,
+
+where the constants with a star bound the following functions on S³: `p: s|dφ̂|`, `H: s²|F|` (operator norm), `v': s²|V₁'|`, `v'': sup_{|x|≤10^{−3}} s²|18z³e^{−3x}−24z⁴e^{−4x}|`, `τ: sup_{|x|≤10^{−3}} s²|18z³e^{−3x}−32z⁴e^{−4x}|`, `β: s²z²|Â|²`, `α: |Â|/z`, `A: 64z^{−4}ς_h/s²`, `γ: s³z⁵|Â|`, `ζ: sz²`, `g: s³z³|sym(∇̂Â−2dφ̂⊗Â)|`, `δ: s²z³|Â|`.
+
+*Proof.* Everything is done at a point, in the frame `e_i`. Put `H := g^{−1} = (1+h)^{−1}`; then `|H| ≤ o` (operator norm), `|H−1| ≤ o|h|`, and `H−1+h = h²(1+h)^{−1}` is a non-negative matrix of trace `≤ o|h|²`. Always `|h| ≤ 𝒮`, `|f| ≤ 𝒮_f`, `|df| ≤ ¼|∇̂𝒯|`, `|∇̂²f| ≤ ¼|∇̂²𝒯|`. The weights enter through
+
+    w₂|h| = s²|h̃| ,  w₂|f| = ¼s²|f̃| ,  w₂² μ = s² dv_ĝ ,  w₂ς₁ = 8z^{−3} ,  w₂ς₁² = 64z^{−6}ς_h/s² ,  ϱ₁ = (sz³/8)w₂ = (s²z³/8)(dv_ĝ/μ)^{1/2} ,  ϱ₁ς₁ = s ,  s² = ς_hw₂ ,
+
+e.g. `‖w₂|dφ̂||∇̂𝒯|‖ ≤ p_*J`, `‖w₂|df|²‖ ≤ G₄/16`, `‖s|∇̂𝒯||ã|‖ ≤ ‖s²|∇̂𝒯|²‖^{1/2}‖|ã|²‖^{1/2} ≤ ((ς_h)_*G₄)^{1/2}a₄`.
+
+*Row 1.* The formula of DeTurck and Shi reads
+
+    (15.24)  Ric(g) − ½L_Vg = −½H^{cd}∇̂_c∇̂_dh + ½( g𝖱(H)+𝖱(H)g ) + Q ,   𝖱(H)_bp = H^{cd}R̂_bcpd ,
+             Q_ij = −¼H^{ab}H^{pq}( ∇̂_ih_pa∇̂_jh_qb + 2∇̂_ah_jp∇̂_qh_ib − 2∇̂_ah_jp∇̂_bh_iq − 2∇̂_jh_pa∇̂_bh_iq − 2∇̂_ih_pa∇̂_bh_jq )
+
+(`R̂ic_bp = ĝ^{cd}R̂_bcpd`) [S; verified for random 2-jets in exact arithmetic in `check_identities.py`]. Its nonlinear part is `−½(H−1)^{cd}∇̂_c∇̂_dh + 𝖱(H−1+h) + ½(h𝖱(H−1)+𝖱(H−1)h) + Q`. In a basis in which `ϱ` (Lemma 15.6) is diagonal one sees `|𝖱(X)| ≤ 2K|X|`; the five products in `Q` have norm `≤ o²|∇̂h|²` each, so `|Q| ≤ (9/4)o²|∇̂h|²`. This gives the first three terms of `q₁`. The nonlinear part of `(3/2)L_{f∇̂φ̂}g − (3/2)dφ⊗dφ` is
+
+    (3/2)[ f∇̂_{∇̂φ̂}h + f(hF+Fh) + df⊗h(∇̂φ̂) + h(∇̂φ̂)⊗df − df⊗df ] ;
+
+that of `−V₁g` is `−[V₁(φ̂+f)−V₁−V₁'f]1 − [V₁(φ̂+f)−V₁]h`, with `d²V₁/dφ² = 18z³−24z⁴` and `|1| = √3`; that of `6z²A⊗A` is `6ẑ²[(e^{−2f}−1+2f)Â⊗Â + (e^{−2f}−1)(Â⊗a+a⊗Â) + e^{−2f}a⊗a]`, with `|e^{−2f}−1+2f| ≤ 2ϵf²`, `|e^{−2f}−1| ≤ 2ϵ|f|`. Finally the replacement of `R̂ic` by `S` in `L` contributes, with `𝒟R := R̂ic−S` and `|𝒟R−¼tr𝒟R| ≤ |𝒟R|`, at most `(1+2√3+2)|𝒟R||h| ≤ (13/2)|𝒟R||h|`, and `‖w₂𝒟R‖ ≤ η₂`.
+
+*Row 2.* As `Δφ + 𝒱φ = H^{ab}∇̂²_abφ − 3f⟨dφ̂,dφ⟩_ĝ`, the nonlinear part of `𝓔₂` is `−½(H−1+h)^{ab}F_ab − ½(H−1)^{ab}∇̂²_abf + (3/2)f⟨dφ̂,df⟩ + ½T_nl`. The part of `T_nl` from `−2z³+2z⁴` is at most `½f²` times the supremum of `|18z³−32z⁴|` between `φ̂` and `φ̂+f`; the part from `4z²|A|²_g` is `4ẑ²` times
+
+    (e^{−2f}−1+2f)|Â|² + (e^{−2f}−1)( 2⟨Â,a⟩ − h(Â,Â) ) + e^{−2f}[ H(a,a) + 2(H−1)(Â,a) + (H−1+h)(Â,Â) ] .
+
+*Row 3.* `⋆dA = D(h)⋆̂dA`, `D(h) = det(1+h)^{−1/2}(1+h)`. If `x_i` are the eigenvalues of `h` and `y_i = ln(1+x_i)`, those of `D(h)` are `exp(c_i)`, `c_i = y_i−½Σ_jy_j`; the matrix `(δ_ij−½)` has the eigenvalues `1, 1, −½`, so `|c| ≤ |y|` and `|c−(x_i−½Σ_jx_j)_i| ≤ |y−x|`. Since `|y_i−x_i| ≤ 0.501x_i²` and `|e^{c_i}−1−c_i| ≤ 0.501c_i²`, one gets for `|h| ≤ 10^{−3}`: `|D(h)−1−h+½tr h| ≤ (0.502+0.502)|h|² ≤ 1.6|h|²` and `|D(h)−1| ≤ 1.87|h|`. The nonlinear part of `𝓔₃` is `[D(h)−1−h+½tr h](2ẑ²Â) + [D(h)−1](⋆̂dÂ−2ẑ²Â) + [D(h)−1]⋆̂da − 2ẑ²[(e^{−2f}−1+2f)Â+(e^{−2f}−1)a]`, and `|⋆̂da| ≤ √2|∇̂a|`.
+
+*Row 4.* `V^c = H^{cd}H^{ab}X_{a,bd}'`, `X'_{a,bd} := ∇̂_ah_bd−½∇̂_dh_ab`. For `H = 1` this is a linear map `V_lin` of `∇̂h` of norm `√7/2`, and `|H'^{ab}X'_{a,bd}| ≤ (3/2)|H'||∇̂h|` for every matrix `H'`; so `|V−V_lin| ≤ (√7/2+(3/2)(1+o|h|))o|h||∇̂h| ≤ 2.9|h||∇̂h|` and `|V| ≤ 1.33|∇̂h|`. The nonlinear part of `−𝓔₄ = H^{ab}∇̂_aA_b − V^cA_c − 2H(dφ,A)` is
+
+    (H−1)^{ab}∇̂_aa_b + (H−1+h)^{ab}(∇̂_aÂ_b−2φ_aÂ_b) − (V−V_lin)(Â) − V(a) − 2[ H(df,a) + (H−1)(dφ̂,a) + (H−1)(df,Â) ] .
+
+Estimate every term and multiply by `ϱ₁`. ∎
+
+The bounds of this proof are also tested pointwise with the exact nonlinear map and random perturbations (`tests/test_quadratic.py`).
+
+### 15.7 Existence
+
+Suppose that the numbers `P₂, P₁` can be chosen such that
+
+    (15.22)  η₂ + (q₁²+16q₂²)^{1/2} ≤ P₂ ,     η₁ + (q₃²+q₄²)^{1/2} ≤ P₁     [C].
+
+Let `𝓑 = {ψ ∈ L² : ‖ψ₂‖ ≤ P₂, ‖ψ₁‖ ≤ P₁}` and `Φ(ψ) = −𝓕(0) − 𝓠(L^{−1}ψ)`. By (15.19) and Lemmas 15.5–15.8, `Φ(𝓑) ⊂ 𝓑`. `Φ` is continuous for the weak topology of `L²` on `𝓑` (which is metrisable): if `ψ_n → ψ` weakly, then `L^{−1}ψ_n → L^{−1}ψ` weakly in `H²×H¹`; so the corresponding `𝒯_n` converge uniformly and in `W^{1,4}`, the `(a_n,q_n)` in `L⁴`; and `𝓠` is a sum of products of a continuous function of `𝒯` with one of `∇̂²𝒯`, `∇̂a`, `∇̂𝒯∗∇̂𝒯`, `∇̂𝒯∗a`, `a∗a`, `∇̂𝒯`, `a`, `𝒯`, and converges weakly. `𝓑` is convex and weakly compact. By the fixed point theorem of Schauder–Tychonoff there is `ψ ∈ 𝓑` with `Φ(ψ) = ψ`, and `u = L^{−1}ψ` satisfies `𝓕(u) = 𝓕(0)+Lu+𝓠(u) = 0`. So there is an 𝖥-symmetric solution `U = Û+(h,f,a,q)` of `𝓔(U) = 0` with `(h,f) ∈ H²`, `(a,q) ∈ H¹`, for which all bounds of Section 15.6 hold; in particular
+
+    (15.23)  |h|²+16f² ≤ 𝒮²   on S³ .
+
+*Regularity.* `𝒯 ∈ C^{0,1/2}`, `∇̂𝒯, a ∈ L⁶`. The equations `𝓔₁ = 𝓔₂ = 0` have the form `H^{cd}∇̂_c∇̂_d𝒯 =` (terms at most quadratic in `∇̂𝒯`, `a`) `∈ L³`, so `𝒯 ∈ W^{2,3}` and `∇̂𝒯 ∈ L^p` for all `p < ∞`; then the first-order elliptic system `𝓔₃ = 𝓔₄ = 0` gives `a, q ∈ W^{1,p}`, the second-order one `𝒯 ∈ W^{2,p}`, and the usual bootstrap gives smoothness [S].
+
+### 15.8 The gauge term vanishes; no Killing fields
+
+For vector fields `X = ς_hX̃`, `Y = ς_hỸ` put, with `(g,φ,A)` of the solution, `z = e^{−φ}`,
+
+    (15.25)  𝖻_U(X,Y) := ½∫ [ ⟨∇X,∇Y⟩ + (3/2)(Xφ)(Yφ) − V₁⟨X,Y⟩ + 6z²A(X)A(Y) ] dv_g ,
+
+and let `𝖻(X̃,Ỹ)` be the same expression with `Û` instead of `U`; by (15.10)
+
+    𝖻(X̃,Ỹ) = ½∫ Σ⟨D_iX̃,D_iỸ⟩ + s²[ (3/2)(X̃φ̂)(Ỹφ̂) − V₁⟨X̃,Ỹ⟩ + 6ẑ²Â(X̃)Â(Ỹ) ] dμ .
+
+Let `‖X̃‖₁² = ‖EX̃‖²+‖X̃‖²`, and let `𝒳_±` be the spaces of the vector fields which are invariant under `a` and `b` and satisfy `c_*X = ±X`.
+
+**Lemma 15.9.** Let `κ₀ = 0.01`. If `X̃ ∈ 𝒳_+ ∪ 𝒳_−`, `X̃ ∈ H¹`, satisfies `|𝖻(X̃,Ỹ)| ≤ κ₀‖X̃‖₁‖Ỹ‖₁` for all `Ỹ` in the same space, then `X̃ = 0`.
+
+*Proof.* As in Lemma 15.2 one verifies the pointwise inequality [C]
+
+    t_B·½[ Σ|P_iay_a+sN_ilJ_lX+κ_iX|² + s²( (3/2)(Xφ̂)² − V₁|X|² + 6ẑ²Â(X)² ) ] − |y|² + λ_B²|X|² ≥ 0     (y ∈ R^{3×3}, X ∈ R³),   t_B = 4.5 , λ_B² = 75 ,
+
+so `‖EX̃‖² ≤ t_B𝖻(X̃,X̃) + λ_B²‖X̃‖²`. Let `𝖻̃` be the form with coefficients replaced by polynomials of degree 52, `|𝖻(X̃,Ỹ)−𝖻̃(X̃,Ỹ)| ≤ c_e‖X̃‖₁‖Ỹ‖₁` [C]. For fields `p` of degree ≤ 22 a linear map `K_B` into the fields of degree ≤ 24 is given with `‖p−𝖻̃(K_Bp,·)‖ ≤ σ_B‖p‖_X`, `‖K_Bp‖₁ ≤ k_B‖p‖_X` [C] (`‖p‖_X² = ‖Ep‖²+20‖p‖²`, `𝖻̃(K_Bp,·)` is represented by a polynomial field). If `p` is the projection of `X̃` to the fields of degree ≤ 22, then `‖p‖² = ⟨X̃,p−𝖻̃(K_Bp,·)⟩ + 𝖻̃(K_Bp,X̃)` and `|𝖻̃(K_Bp,X̃)| ≤ (κ₀+c_e)k_B‖p‖_X‖X̃‖_X`; as in Lemma 15.4 it follows that `‖X̃‖ ≤ x_B‖X̃‖_X` if `x_B` satisfies
+
+    max_{0≤α≤1} [ α(σ_Bx_B+(κ₀+c_e)k_B) + (1−α²)/(23·25+20) ] ≤ x_B² .
+
+Hence `‖X̃‖_X² ≤ t_Bκ₀‖X̃‖₁² + (λ_B²+20)‖X̃‖² ≤ [ t_Bκ₀ + (λ_B²+20)x_B² ]‖X̃‖_X²`, and the number in the bracket is < 1 [C]. ∎
+
+**Lemma 15.10.** (a) For the solution of Section 15.7 and `X̃, Ỹ ∈ H¹`: `|𝖻_U(X,Y)−𝖻(X̃,Ỹ)| ≤ κ₁‖X̃‖₁‖Ỹ‖₁` with
+
+    κ₁ = ½{ c_g(c_D+c_C)² + 2c_Dc_C + c_C² } + ¾{ (ρ−1)p_*² + ρ(2p_*c_f+c_f²) }
+         + ½{ 𝒮_f(v'_*+½𝒮_fv''_*)(1+𝒮)ρ + ((1+𝒮)ρ−1)(v₁)_* } + 3{ (ρϵ−1)β_* + ρϵ(2β_*^{1/2}c_a+c_a²) } ,
+
+`ρ = (1+𝒮)^{3/2}`, `c_g = (1+𝒮)^{5/2}/(1−𝒮) − 1`, `c_D² = P_*²+(√2(s|N|)_*+κ_*)²`, `c_C = (3/2)o((ς_h)_*G₄)^{1/2}`, `c_f = ¼((ς_h)_*G₄)^{1/2}`, `c_a = ((ς_h)_*A_*)^{1/2}a₄`, `v₁ = s²|V₁|`.
+(b) `|𝖻_U(𝒱,Y)| ≤ κ₂‖𝒱̃‖₁‖Ỹ‖₁` for all `Ỹ ∈ H¹`, `𝒱 = ς_h𝒱̃`, with
+
+    κ₂ = ½(1+𝒮)ρ(ς_h)_*s_max·(1/s_min){ 1.33N₂ + 3√3o³G₄ + ¾p_*J + (3√3/4)H_*W + (3/2)o( 1.33G₄ + 3𝒮_fp_*J ) } .
+
+(c) `κ₁+κ₂ ≤ κ₀` [C]. Consequently `𝒱 = 0`, and there is no `X ∈ 𝒳_+ ∪ 𝒳_−`, `X ≠ 0`, with `L_Xg = 0`, `Xφ = 0`.
+
+*Proof.* Norms of tensors are taken with respect to `ĝ`. For `X = ς_hX̃` one has `|X|²dv_ĝ = s²|X̃|²μ`, `‖∇̂X‖_{L²(dv_ĝ)} = ‖DX̃‖ ≤ c_D‖X̃‖₁`, and by (15.20′)
+
+    ∫|∇̂𝒯|²|X|²dv_ĝ = ∫s²|∇̂𝒯|²|X̃|²dμ ≤ (ς_h)_*G₄‖X̃‖₁² ,   ∫ẑ²|a|²|X|²dv_ĝ = ∫s²ẑ²ς₁²|ã|²|X̃|²dμ ≤ (ς_h)_*A_*a₄²‖X̃‖₁² .
+
+(a) `∇X = ∇̂X+C(X)`, and by the triangle inequality `|C(X)| ≤ (3/2)o|∇̂h||X|`, so `‖C(X)‖_{L²(dv_ĝ)} ≤ c_C‖X̃‖₁`. The quadratic form `g^{ab}g_cdT_a^cT_b^d(det(1+h))^{1/2}` differs from `|T|²` by at most `c_g|T|²`. `Xφ = Xφ̂+Xf` with `‖Xφ̂‖_{L²(dv_ĝ)} ≤ p_*‖X̃‖`, `‖Xf‖_{L²(dv_ĝ)} ≤ c_f‖X̃‖₁`; `det(1+h)^{1/2} ≤ ρ`; `z² = ẑ²e^{−2f}`. Insert this into (15.25).
+
+(b) By (15.7), `𝖻_U(𝒱,Y) = ¼∫(L_𝒱g)(𝒱,Y)dv_g`, and `|(L_𝒱g)(𝒱,Y)| ≤ 2(1+𝒮)|∇𝒱||𝒱||Y|`. By (15.20′) `∫|𝒱|²|Y|²dv_ĝ = ∫ς_h²s²|𝒱̃|²|Ỹ|²dμ ≤ ((ς_h)_*s_max)²‖𝒱̃‖₁²‖Ỹ‖₁²`. It remains to show that `‖∇𝒱‖_{L²(dv_ĝ)}` is at most `1/s_min` times the brace. By (15.5) `𝒱 = V−3f∇̂φ̂`, and with the notation of the proof of Lemma 15.8, Row 4, `∇̂V` consists of a term with `∇̂²h`, at most `1.33|∇̂²h|`, and of the terms in which a factor `H` is differentiated; as `|∇̂H| ≤ o²|∇̂h|`, these are at most `(√3+√3/2+1+1/2)o³|∇̂h|² ≤ 3√3o³|∇̂h|²`. Furthermore `|∇̂(f∇̂φ̂)| ≤ |df||dφ̂|+√3|f|‖F‖`, and `|C(𝒱)| ≤ (3/2)o|∇̂h|(1.33|∇̂h|+3𝒮_f|dφ̂|)`. Finally `s_min‖∇̂²𝒯‖_{L²(dv_ĝ)} ≤ N₂`, `s_min‖|∇̂𝒯|²‖_{L²(dv_ĝ)} ≤ G₄`, `s_min‖|dφ̂||df|‖_{L²(dv_ĝ)} ≤ ¼p_*J`, `s_min‖f‖F‖‖_{L²(dv_ĝ)} ≤ ¼H_*W`.
+
+(c) `𝒱` is 𝖥-invariant, i.e. in `𝒳_+`; it is smooth, and by (a), (b) `𝒱̃` satisfies the hypothesis of Lemma 15.9. For `X` as in (c), (15.8) gives `𝖻_U(X,Y) = 0` for all `Y`, and (a) gives the hypothesis of Lemma 15.9. ∎
+
+So `𝒱 = 0`, and by Lemma 15.1 `U` is a smooth solution of (15.1)–(15.3). It is dyonic: at a point where `φ` is minimal `0 ≤ Δφ = −2z³(1−z)+4z²|A|²`, and `z ≤ e^{𝒮/4} max ẑ < 1` by (15.4); so `A ≠ 0` there.
+
+**No Killing fields.** Let `𝔨` be the Lie algebra of the vector fields with `L_Xg = 0`, `Xφ = 0`. It is the Lie algebra of the symmetry group of the data (Section 0): the flow `ψ_t` of `X ∈ 𝔨` preserves `g`, `φ` and `Ric(g)`, so by (15.1) also `z²A⊗A` and `A⊗A`; hence `ψ_t^*A = ±A` at every point, with the sign + because it is so at `t = 0` and the sign cannot jump where `A ≠ 0`. So `ψ_t` preserves `A`, and with `Γ`, `γ`, `A` also `h`, `F`, `Δ`, `F̂`. 𝖥 acts on `𝔨`.
+
+(i) *`dim 𝔨 ≤ 1`.* Otherwise, by Theorem 2(c) and since `H = S³` and `e = 1`, the data are a member of `D(Γ₊,Γ₋,1)` (AdS₂×S³ included), and the volume of `(S³,γ)` is `16π²` (Section 4). But `Vol(γ)/(2π²) = ∫z³(det g)^{1/2}dμ`, where `det g` is taken in the frame `E_a`, differs by at most a factor `e^{±3𝒮/4}(1±𝒮)^{±3/2}` from `∫ẑ³/det Y dμ`, which lies in the interval [9.9018, 9.9266] [C]; so it is not 8.
+
+(ii) *`dim 𝔨 ≠ 1`.* Let `𝔨 = RX`. Then `ρ_*X = χ(ρ)X` with a homomorphism `χ: 𝖥 → {±1}`. Let `C₁ = {z₁ = 0}`, the fixed point set of the isometry `a`, a closed geodesic of `g`. At `p ∈ C₁` the differential of `a` is the identity on `T_pC₁` and has no real eigenvalue on the normal plane. If `χ(a) = −1`, then `X(p)` is an eigenvector for the eigenvalue −1, so `X(p) = 0`; `(∇X)(p)`, a skew endomorphism, i.e. an axial vector, is multiplied by −1 as well, so it is 0; then `X ≡ 0`. So `χ(a) = 1`, and at the points of `C₁` both `X` and the axial vector `ω` of `∇X` are tangent to `C₁`. `X|_{C₁}` is a Killing field of the circle, so its length is constant and it has no zeros unless it vanishes identically; if `X|_{C₁} = 0`, then `ω|_{C₁}` is parallel along `C₁` and not zero. `b` acts on `C₁` as a rotation and preserves the orientation of S³; so it maps the oriented unit tangent vectors of `C₁`, and the axial vectors along `C₁`, to themselves, and `χ(b) = 1`. `c` maps `C₁` to itself and reverses its direction; it preserves the orientation of S³, so also `ω` is mapped to its negative; hence `χ(c) = −1`. So `X ∈ 𝒳_−`, and `X = 0` by Lemma 15.10(c), a contradiction. ∎
+
+So `𝔨 = 0`, and the symmetry group of the data, a compact Lie group, is finite. (It contains the subgroup `ker ε` of 𝖥 of order 8; the other elements of 𝖥 map `F̂` to `−F̂`.) By Theorem 2(b) `Γ` is not constant. This proves Theorem 8.
+
+### 15.9 The verified numbers
+
+All numbers are rounded in the safe direction. Each number that follows from others by the formulas of the text has been computed from the *printed* values of these others, and rounded before its next use; so the chain of inequalities can be checked from this page alone (`tests/chain.py`, written independently of `final.py` and `closeness.py`, which use the unrounded numbers and give slightly smaller values). The constants in (15.4) and the following bounds of the coefficient functions are certified (`supnorms.json`; `v''_*`, `τ_*`, `A_*`: `final.json`; `(C₂₁)_* = 160α_*`; `ρ_*` and `K_*` are the bounds for the tensor `S` of (15.1) in `supnorms.json` plus `2 sup s²|Ric(ĝ)−S|`, because the sectional curvature of the plane normal to a unit vector `n` is `½tr R̂ic−R̂ic(n,n)`, so it changes by at most `(½√3+1)|Ric(ĝ)−S|`):
+
+    (s|N|)_* = 3.076 ,  κ_* = 0.9946 ,  |s_i|_* = s_* = 2.626 ,  p_* = 1.289 ,  |3sφ_i−2s_i|_* = 3.788 ,  β_*^{1/2} = 2.423 ,  α_* = 1.016 ,
+    γ_* = 15.68 ,  g_* = 18.48 ,  H_* = 7.170 ,  δ_* = 6.154 ,  ζ_* = 2.614 ,  min sẑ² = 0.9294 ,  (v₁)_* = sup s²|V₁| = 10.61 ,  v'_* = 27.99 ,  v''_* = 70.90 ,  τ_* = 52.31 ,
+    ρ_* = 22.67 ,  K_* = 20.38 ,  Z_* = 59.70 ,  (C₂₁)_* = 162.6 ,  A_* = 64(ς_h)_*/(min sẑ²)² = 63.75 ,  (sẑ³)_* = 1.851 .
+
+*The inverse of L* (`linear.json`, `pointwise.json`). Lemma 15.2 holds with `λ² = 494`. In (15.15), with the order of the text,
+
+    ε = ( 7.1·10⁻⁶, 2.6·10⁻⁴, 0, 0 ; 2.6·10⁻⁴, 0.0053, 0, 7.2·10⁻⁵ ; 3.6·10⁻⁵, 3.7·10⁻⁴, 3.3·10⁻⁶, 1.4·10⁻⁴ ) ,
+    σ = 0.01240 ,  (k_{Ew},k_w,k_b) = (0.926, 0.464, 3.71) ,  x₀ = 1/32.05 ,  (λ₁²+ν)x₀² = 0.5004 < 1 .
+
+Bounds `k̂_{jc}`, `d_{c'c}` for the norms of the blocks of `K̂` and of `(1−Π)L̃K̂` as maps from `ψ₂` (`c = 2`, first row) and `ψ₁` (`c = 1`, second row):
+
+| | `j = Ew` | `j = w` | `j = Eb` | `j = b` | `c' = 2` | `c' = 1` |
+|---|---|---|---|---|---|---|
+| `ψ₂` | 2.46 | 2.10 | 0.583 | 0.104 | 0.396 | 0.0123 |
+| `ψ₁` | 26.5 | 16.9 | 7.22 | 1.05 | 1.79 | 0.322 |
+
+`‖1−L̃_VK̂‖ ≤ ρ̃ = 3.2·10⁻⁶`; so `D = (D_{c'c}) = ( 0.0327, 0.267 ; 8.86·10⁻⁴, 0.00739 )` (rows `c' = 2, 1`, columns `c = 2, 1`), and `‖1−L_VK̂‖ ≤ ‖D‖ < 0.3`.
+
+*Residual* (`residual.json`): the `L²(μ)` norms of `s²𝓔₁`, `s²𝓔₂`, `s²𝓔₃`, `s²𝓔₄` at `Û` are at most 5.57·10⁻⁸, 3.41·10⁻⁹, 6.87·10⁻¹⁰, 2.57·10⁻⁹ (this includes 3.7·10⁻⁸, 5.5·10⁻¹⁰, 1.5·10⁻¹⁰, 1.9·10⁻⁹ for the errors of the auxiliary polynomials and of the evaluation), and `sup s²|Ric(ĝ)−S| ≤ 3.3·10⁻⁴`. Since `w₂ = s²/ς_h` and `ϱ₁ = s²·sẑ³/(8ς_h)`,
+
+    η₂ = 1.068·10⁻⁷ ,   η₁ = 1.146·10⁻⁹ .
+
+*Fixed point argument* (`final.json`). Choose `P₂ = 2η₂`, `P₁ = 2η₁`, and `β = 8.8` in Lemma 15.5. Then
+
+    W = 5.12·10⁻⁷ ,  B = 2.95·10⁻⁸ ,  W' = 7.34·10⁻⁷ ,  B' = 2.70·10⁻⁷ ,  J = 6.64·10⁻⁶ ,  J_b = 1.11·10⁻⁶ ,  R = 3.56·10⁻⁵ ,
+    𝒮 = 4.49·10⁻⁵ ,  N₂ = 1.32·10⁻⁴ ,  G₄ = 1.67·10⁻⁸ ,  a₄ = 2.23·10⁻⁷ ,  q₁ = 4.51·10⁻⁸ ,  q₂ = 1.39·10⁻⁹ ,  q₃ = 2.91·10⁻¹⁰ ,  q₄ = 9.36·10⁻¹⁰ ,
+
+and (15.22) holds: `1.523·10⁻⁷ ≤ 2.136·10⁻⁷` and `2.127·10⁻⁹ ≤ 2.292·10⁻⁹`. (With the unrounded numbers: `1.512·10⁻⁷ ≤ 2.131·10⁻⁷` and `2.111·10⁻⁹ ≤ 2.288·10⁻⁹`.)
+
+*Gauge vector and Killing fields* (`gk_pointwise.json`, `gauge_killing.json`, `closeness.json`). `c_e = 0.0013`; for `𝒳_−`: `σ_B = 0.0202`, `k_B = 0.619`, `x_B = 1/10.59`, bracket `0.893 < 1`; for `𝒳_+`: `σ_B = 0.00984`, `k_B = 0.220`, `x_B = 1/18.12`, bracket `0.335 < 1`; and `κ₁ = 0.00661`, `κ₂ = 2.82·10⁻⁴`, so `κ₁+κ₂ ≤ 0.00690 < κ₀ = 0.01`.
+
+*Volume* (`volume.json`): `∫ẑ³/det Y dμ ∈ [9.9018, 9.9266]`; so `Vol(S³,γ)/(2π²) ∈ [9.900, 9.929]` for the solution.
+
+### 15.10 How the inequalities marked [C] are verified
+
+The programs work with IEEE double precision and the ball arithmetic of FLINT/Arb (through python-flint). `run_all.sh` runs all of them, in a new or empty directory; the run whose output is stored in `nosym/proof/out/` took 1 h 42 min with 8 threads, on a machine with other jobs, and needs about 30 GB of main memory (`programs.md5` contains the checksums of the programs and data that were used; they are those in `nosym/proof/`). The inequalities at the nodes are enforced by `assert` statements; so the programs refuse to run under `python -O`. `summary.py` reads the output files and tests again each inequality on which Theorem 8 rests, among them (15.4) and the interval for the volume, and prints `ALL VERIFIED` only if all are true.
+
+*Representation of fields.* The functions `x^{|n|/2}(1−x)^{|m|/2}P_j^{(|m|,|n|)}(2x−1)e^{i(mφ₁+nφ₂)}`, `x = cos²θ`, `|m|+|n|+2j = l`, suitably normalised, form an orthonormal basis of the complexification of `V_l`, in which the operators `E_a` have simple explicit coefficients. The components of an 𝖥-symmetric tensor along `E₃` and `E₁∓iE₂` contain only the exponents `mφ₁+nφ₂ = αt₁+βt₂−𝗊(φ₁+φ₂)`, where `t₁ = 2φ₁−φ₂`, `t₂ = 2φ₂`, `α, β ∈ Z`, the parity of `α` is fixed and `𝗊` is the charge of the component under rotations about `E₃`. So after a rotation of the frame by the angle `φ₁+φ₂` about `E₃` all components are functions of `(θ,t₁,t₂)` (`wigner.py`, `grids.py`). The values of the basis functions at the nodes are computed with 200 bits and rounded; the errors of the sums are bounded a priori by `2(n+20)u` times the sum of the absolute values, `u = 2^{−53}`, `n` the number of terms in the longest chain of additions.
+
+**Lemma 15.11 (covering).** Let `T` be a real polynomial of degree ≤ D on S³ (or a function `ξ·T` with a tensor field `T` whose components in the frame `E_a` are such polynomials and a constant vector `ξ`), and let `|T| ≤ m` at all points with
+
+    θ = (i+½)π/(2N_θ) ,  t₁ = (i+½)π/(2N₁) ,  t₂ = (i+½)2π/N₂     (i ∈ Z).
+
+If `D < 2N_θ, 4N₁, N₂`, then `|T| ≤ Λm` on S³ with `Λ^{−1} = cos(Dπ/(4N_θ)) cos(Dπ/(8N₁)) cos(Dπ/(2N₂))`.
+
+*Proof.* Claim: if `τ` is a real trigonometric polynomial (of period 2π after a change of scale) with frequencies ≤ N and `|τ| ≤ τ(s₀) = 1`, then `τ(s₀+s) ≥ cos Ns` for `|s| ≤ π/N`. Let `N` be an integer and suppose that `τ(s₀+s₁) < cos Ns₁` with `0 < s₁ < π/N`. The function `δ(s) = cos N(s−s₀)−τ(s)` has a zero of order ≥ 2 at `s₀`, `δ(s₀+s₁) > 0`, and `(−1)^kδ(s₀+kπ/N) ≥ 0` for `k = 1,…,2N−1`. So it has a zero in `(s₀+s₁,s₀+π/N]` and one in each of the `2N−2` following intervals of length `π/N`; if a zero is a common end point of two intervals, then `τ = ±1` there, so `τ' = 0`, and the zero has order ≥ 2. Together these are at least `2N+1` zeros in a period, so `δ ≡ 0`, a contradiction. The case `s₁ < 0` is symmetric, and frequencies which are not integers are rescaled.
+As a function of `θ`, of `t₁` and of `t₂` (the others fixed) a polynomial of degree ≤ D is a trigonometric polynomial with frequencies ≤ `D`, `D/2`, `D/2`, because `e^{i(mφ₁+nφ₂)} = e^{i(m/2)t₁+i((m+2n)/4)t₂}`. Let `𝗆 = sup|T|` be attained at a point `p`. On the `θ`-line through `p` (the other two coordinates fixed) `|T|` is maximal at `p`; so by the claim, applied to `±T/𝗆`, `|T| ≥ 𝗆 cos(Dπ/(4N_θ))` at the point `p'` of this line whose coordinate `θ` is the node nearest to `θ(p)` (distance ≤ `π/(4N_θ)`). On the `t₁`-line through `p'` move first to a point where `|T|` is maximal on this line (the value is not smaller than at `p'`), and then to the nearest node (distance ≤ `π/(4N₁)`); by the claim at most the factor `cos(Dπ/(8N₁))` is lost. The same step for `t₂` (distance ≤ `π/N₂`) leads to a point all of whose coordinates are nodes and at which `|T| ≥ Λ^{−1}𝗆`. ∎
+
+For 𝖥-symmetric fields it is sufficient to use the nodes with `0 < θ < π/2`, `0 < t₁ < π/2`, `0 ≤ t₂ < 2π`: the maps `θ → −θ`, `θ → π−θ` (which change `φ₁` or `φ₂` by π), `a` (`t₁ → t₁+π`), `b` (`(t₁,t₂) → (t₁−π,t₂+2π)`) and `c` (`(t₁,t₂) → (−t₁,−t₂)`) preserve the set of nodes, `a` and `b` generate the translations of `(t₁,t₂)` by `(π,0)` and `(0,2π)`, and the quantities that are bounded (norms of tensors, matrix inequalities that commute with rotations of the frame) are invariant.
+
+*Function balls* (`fballs.py`). A coefficient function `f` (a tensor field) is represented by a polynomial field `p` with explicit double precision coefficients and a number `ε ≥ sup|f−p|` (Euclidean norm of the components). A product or a sum of such objects is again represented in this way: `p` is computed by an approximate projection, and `ε` is a bound for the defect, a polynomial, obtained on the nodes of a covering grid with Lemma 15.11, plus the influence of the errors of the factors. Quotients are treated through their defects: `w̃ ≈ 1/z` through `|1/z−w̃| ≤ sup|1−zw̃|/min z`, `M̃ ≈ CY^{−1}` through `|M−M̃| ≤ sup|C−M̃Y|·sup|Y^{−1}|`. Polynomials are truncated with `sup|f_l| ≤ (l+1)‖f_l‖`. In this way `coef_fields.py` encloses `sY, sN, κ_i, sφ_i, sẑÂ_i, s²V₁, s²V₁', s²(3ẑ³−4ẑ⁴), s²F, Â_i/ẑ, s²ẑ³Â_i, s³ẑ⁵Â_i, s³ẑ³sym(∇̂Â−2dφ̂⊗Â), s_i, sẑ²` by polynomials of degree 40 (working degree 68) and of degree 64 (working degree 80), `bilinear.py` the coefficient functions of `a(v,u)`, which are quadratic in these fields, by polynomials of degree 52, and `supnorms.py` computes the bounds marked with a star.
+
+*Matrix inequalities* (`pointwise.py`, `gauge_killing.py pointwise`). After introducing 4 additional variables for the square of the vector `C₁₁b+C₁₂w+C_iD_iw`, (15.13) says that a symmetric 48×48 matrix `𝖰` (12×12 for Lemma 15.9) is non-negative whose entries are quadratic in the fields above. Replace the fields by the polynomials of degree 40; for a constant vector `ξ`, `ξ^T𝖰ξ` is then a polynomial of degree ≤ 80. Let `G₀ ≤ G₁` be diagonal matrices which are constant on the blocks (`E_aw`, `E_ab`, `w`, `b`, additional variables). (i) On a coarse grid `0 ≤ 𝖰 ≤ (1+δ_c)^{−1}G₁`, `δ_c = (Λ_c−1)/2`; by Lemma 15.11 for `ξ^T𝖰ξ−½(1+δ_c)^{−1}ξ^TG₁ξ` this gives `𝖰 ≤ G₁` on S³. (ii) On a fine grid `𝖰 ≥ G₀`; since `𝖰 ≤ G₁`, the lemma for `ξ^T𝖰ξ−½ξ^T(G₀+G₁)ξ` gives `𝖰 ≥ G₀−½(Λ−1)(G₁−G₀)` on S³. `G₀` is chosen such that the right-hand side is at least `10^{−6}` plus a bound for the influence of the errors of the fields. The inequalities at the nodes are proved by Cholesky factorisation; the rounding errors of the entries and of the factorisation are below `10^{−8}` (errors of the field values: < `10^{−10}`, checked). The fine grid for (15.13) has 640·320·1280 nodes. For Lemma 15.9 both inequalities are checked on the same grid (400·200·800 nodes).
+
+*Matrices* (`galerkin.py`, `linear_bounds.py`, `gauge_killing.py matrix`). The matrix elements of `ã` are integrals over S³ of products of three basis functions; the integrals over the angles are evaluated exactly (selection rules), those over `x` by Gauss–Legendre quadrature, which is exact for these polynomials. The rounding errors of the entries are bounded by the same matrix computed with absolute values: `|δã(v,u)| ≤ ϱ‖v‖_{H¹}‖u‖_{H¹}`, `ϱ < 2·10^{−10}`, for `ã` on `𝒰₃₆×𝒰₈₈` and for its transpose; with `‖v‖²_{H¹} = ‖Ev‖²+‖v‖² ≤ (n(n+2)+1)‖v‖²` for degree ≤ n these errors are added to all bounds, so the numbers in `linear.json` belong to the exact form `ã`. Matrix products satisfy `|fl(AB)−AB| ≤ γ_n|A||B|`. An upper bound `s` of a norm `‖A‖` is proved by a Cholesky factorisation `s²−A^TA = CC^T+R` with a bound for `R`. The matrix `K̃` in Lemma 15.4 is (an approximation of) the one that minimises `‖p−L̃*K̃p‖`; its construction plays no role in the proof.
+
+*Residual* (`residual.py`). `ĝ, φ̂, Â` are polynomial or given by quotients of polynomials. `Ric(ĝ)` is a polynomial in `Y`, `M = CY^{−1}` and their first derivatives. The program computes polynomials `M̃, p̃_i, b̃_i, ζ̃` of degree 124 near `M, φ_i, ẑÂ_i, ẑ²`, bounds their errors and those of their first derivatives on S³ by the defects of `MY = C`, `ẑφ_i = −Y_iaE_aẑ` etc. (the defects are below `2·10^{−11}`, the resulting errors of `M̃` and of its derivatives below `10^{−9}`), and computes the integrals of the squares of the resulting polynomial expressions, multiplied by `s⁴`, by a quadrature formula that is exact for them (degree 664; the largest degree occurs in `s⁴𝓔₄²`, `𝓔₄` contains the products `N·(YA)`, `p̃·(YA)` of degree 124+176).
+
+*Final inequalities* (`final.py`, `closeness.py`): the formulas of Sections 15.5–15.8, evaluated in ball arithmetic. `tests/chain.py` evaluates the same formulas again, from the rounded numbers printed in Section 15.9 (`tests/printed.json`), and `tests/compare_printed.py` compares each printed number that is used in the proof with the output of the run, in the direction in which it is used.
+
+*Tests without influence on the proof* (`tests/`): `test_linear.py` compares the matrix of `ã` and that of `𝖻̃` with integrals in which the derivative of the exact nonlinear map (an independent program, complex step method) is used; `test_quadratic.py` compares the bounds of Lemma 15.8 with the exact nonlinear map. Results: the bilinear forms agree up to `10^{−12}` for random fields of degree ≤ 5; at 3367 points all quotients `|𝓠|/bound` are ≤ 1.0001 (where the quotient is 1, the bound is an equality for the perturbation used, and the excess over 1 is a rounding error of the test). The numerical value `Vol/2π² = 9.91418038` of the approximate solution agrees with that of the solution of degree 52, computed in a different gauge by other programs, from which it was started.
+
+## 16. Purely electric horizons with one continuous symmetry. Proof of Theorem 9
+
+Let static data with `h = −d ln Γ`, `e ≠ 0` and `F̂ = 0` be given that are invariant under an effective action of U(1). As in Section 13 we may assume `e = 1`; the hypotheses are invariant under this scaling. Write `Γ = ψ²`, `ψ > 0`. With `A = 0` the equations (1.8), (1.9) are
+
+    (16.1)  ψ∇²ψ = ψ⁻² − 1 − |∇ψ|² ,     R_ab = (2/ψ)∇_a∇_bψ + ½ψ⁻⁴γ_ab .
+
+If `ψ` is constant, the data are round by Theorem 2(b); so let `ψ` be non-constant. We show that then the symmetry group contains a torus U(1)². The proof has two steps. First, an exact divergence identity with a non-negative right side shows that two quantities `N`, `ω` vanish, which measure the deviation from the 2009 family; if `K` has no zeros, this is Lemma 16.3, if `K` has zeros, Lemma 16.4. Then there is a second Killing field, and Theorem 1 applies (16.5). The derivations are by hand, except the last polynomial identity in the proof of Lemma 16.3 and Lemma 16.4: there the right side is a positive definite quadratic form in 1086 polynomials, which is given in a data file, and both the identity and the positive definiteness are verified in exact arithmetic (`check20_electric_certificate.py`). All other identities are verified symbolically: (16.12), the two forms of `D` in 16.4 and the last formula of Remark 1 by check20, the others by `check16_electric.py`, which starts from the 3-dimensional metric in coordinates.
+
+**16.1 Notation.** The symmetry group is a compact Lie group; if its dimension is positive, it contains a circle. Let `K` be the Killing field that generates the given effective action of U(1). As in Section 13: `H* = {K ≠ 0}`, `V = |K|`, `η = K♭/V²`, `γ = V²η² + g`, `dη = κ vol_g`, orientation `η∧vol_g`. `H* = H`, or `H∖H*` is a finite union of circles. Invariant functions and invariant horizontal tensors on `H*` are treated as functions and tensors on the local quotients `(B,g)` of dimension 2; from now on `∇`, `Δ`, `div`, norms and products are those of `g`, except that `∇²` denotes the Laplacian of `γ`. Indices refer to oriented orthonormal frames of `g`. Let
+
+    p = dψ ,   u = d ln V ,   X = |p|² ,   S = ⟨p,u⟩ ,   U = |u|² ,   D = (ψ⁻² − 1 − X)/ψ ,
+    (Jv)₁ = −v₂ ,  (Jv)₂ = v₁ ,     ω = ⟨Jp,u⟩ = p₁u₂ − p₂u₁ .
+
+For 1-forms `a, b` let `a⊙b = ½(a⊗b + b⊗a)`; `T°` is the trace-free part of a symmetric tensor, and `|T|² = T_ijT_ij`. Note `ωJp = Xu − Sp`, `ωJu = Su − Up`, and `JT = −TJ` for symmetric trace-free `T`. By Lemma 13.1 (with `A = 0`) `k = ψ²V³κ` is constant, and `k = 0` if `K` has zeros. Let `δ = k²/(2ψ⁴V⁴) ≥ 0`.
+
+For an invariant function `f` one has `∇²f = Δf + ⟨u,df⟩`; the Hessian of `f` with respect to `γ` has the horizontal part `∇∇f` and the value `V²⟨u,df⟩` on `(K,K)`. The Ricci tensor of `γ` has the horizontal part `K_g g − V^{−1}∇∇V − ½V²κ²g`, `K_g` the Gauss curvature of `g`, and `Ric(K,K) = V²(−V^{−1}ΔV + ½V²κ²)`. As `V²κ² = 2δ`, (16.1) gives
+
+    (16.2)  Δψ = D − S ,    V^{−1}ΔV = −2S/ψ − ½ψ⁻⁴ + δ ,    (∇∇V)° = −(2V/ψ)(∇∇ψ)° ,    K_g = (D−2S)/ψ + ¼ψ⁻⁴ + (3/2)δ .
+
+Define the symmetric trace-free tensor `N` and two tensors `M_±` (acting on 1-forms by `(Mv)_i = M_ijv_j`; `J_12 = −1`, `J_21 = 1`) by
+
+    (16.3)  N = (∇∇ψ − p⊙u)° ,    M_+ = N + ½ωJ ,    M_− = N − (3/2)ωJ .
+
+**16.2 The divergence of `N`, and a proof without computer if `max Γ ≤ (18/11)² min Γ`.** Of this part only Lemma 16.1 with its proof and the estimates near the zeros of `K` at the end are used in the proof.
+
+**Lemma 16.1.** Let `q = 2u + (3/ψ)p = d ln(V²ψ³)`. Then `∇_j( N + (3/2)ωJ )_ij = −(M_+q)_i`.
+
+*Proof.* Let `m = u + (2/ψ)p`, `ν = V^{−1}ΔV`. By (16.2) and (16.3), `∇p = N + (p⊙u)° + ½(D−S)g` and `∇u = V^{−1}∇∇V − u⊗u = −(2/ψ)(N + (p⊙u)°) + ½ν g − u⊗u`.
+
+(i) `∇ω = −(∇p)Ju + (∇u)Jp`. Insert this and use `TJ = −JT` for `T = N, (p⊙u)°`, and `⟨u,Jp⟩ = ω`:
+`∇ω = J[ (N + (p⊙u)°)m − ½(D−S)u + ½ν p ] − ωu`. Since `(p⊙u)°m = ½Up + (X/ψ)u`,
+
+    (16.4)  ∇ω = J(Nm + 𝒮) − ωu ,     𝒮 = ½(U+ν)p + ( X/ψ − ½D + ½S )u .
+
+(ii) `∇_j(∇∇ψ)°_ij = ½∇_iΔψ + K_gp_i` and `∇_j(p⊙u)°_ij = ½( (div p)u_i + (div u)p_i )` (`p` and `u` are closed), with `div p = D−S`, `div u = ν−U`. Moreover `∇D = −(D/ψ + 2ψ⁻⁴)p − (2/ψ)(∇p)p` and `∇S = (∇p)u + (∇u)p`. Inserting these and the values of `ν` and `K_g` from (16.2) one finds
+`div N = −½Nu + [¼U − (3/8)ψ⁻⁴ + ¾δ]p + [(5/4)S − ¾D]u`, that is
+
+    (16.5)  div N = −½Nu + (3/2)𝒮 + ½ωJu − (3/(2ψ))ωJp .
+
+(iii) `∇_j(ωJ_ij) = (J∇ω)_i = −(Nm + 𝒮)_i − ω(Ju)_i`. Add `(3/2)` times this to (16.5): `𝒮` cancels, and what remains is `−N(2u + (3/ψ)p) − ½ωJ(2u + (3/ψ)p)`. ∎
+
+**Lemma 16.2.** On `H*`
+
+    (a)  div( −½V³ψ⁵ M_−u ) = V³ψ⁴( |N|² − 3ω² ) ,
+    (b)  div( −⅓V³ψ³ M_−(p + 2ψu) ) = V³ψ³( |N|² − (11/6)ω² ) .
+
+*Proof.* Let `v` be a 1-form and `curl v = ∇₁v₂ − ∇₂v₁`. The transpose of `M_−` is `N + (3/2)ωJ`; so by Lemma 16.1 `div(M_−v) = −⟨M_+q,v⟩ + (M_−)_ij∇_iv_j`, and
+
+    (16.6)  div( V²ψ³M_−v ) = V²ψ³[ ⟨N,(∇v)°⟩ + (3/2)ω curl v − ω⟨q,Jv⟩ ] ,
+
+because `⟨q,M_−v⟩ − ⟨M_+q,v⟩ = ω⟨Jq,v⟩ = −ω⟨q,Jv⟩`; here `(∇v)°` is the trace-free part of the symmetrised `∇v`.
+For `v = ψ²Vu = ψ²dV`: `(∇v)° = ψ²(∇∇V)° + 2ψV(p⊙u)° = −2ψVN`, `curl v = 2ψVω`, `⟨q,Jv⟩ = 3ψV⟨p,Ju⟩ = −3ψVω`. So the bracket in (16.6) is `−2ψV( |N|² − 3ω² )`, which is (a).
+For `v = V(p+2ψu) = Vdψ + 2ψdV`: `(∇v)° = V(∇∇ψ)° + 3V(p⊙u)° + 2ψ(∇∇V)° = −3VN`, `curl v = −Vω + 2Vω = Vω`, `⟨q,Jv⟩ = V( 2⟨u,Jp⟩ + 6⟨p,Ju⟩ ) = −4Vω`. The bracket is `−3V( |N|² − (11/6)ω² )`, which is (b). ∎
+
+Suppose `max Γ ≤ (18/11)² min Γ` (`= 2.677… min Γ`), that is `max ψ ≤ (18/11) min ψ`, and choose a constant `c` with `max ψ ≤ c ≤ (18/11) min ψ`. Let `Z = −⅓c V³ψ³M_−(p+2ψu) + ½V³ψ⁵M_−u`. Then `W = V^{−1}Z`, a horizontal invariant vector field on `H*`, has with respect to `γ` the divergence `V^{−1}div Z`, so by Lemma 16.2
+
+    (16.7)  ∇·W = V²ψ³[ (c − ψ)|N|² + (3ψ − (11/6)c)ω² ] ,
+
+and both coefficients are non-negative; the first vanishes at most where `ψ = max ψ`, the second at most where `ψ = min ψ`. If `H* = H`, integrate (16.7) over `H`. If `K` has zeros, let `H_ε` be the set of points with distance ≥ ε from the zeros of `K`. The Hessian of `ψ` with respect to `γ` is bounded, and so is `|∇V| = V|u|` near the zeros (`V` is, up to a factor `1+O(ϱ²)`, a constant multiple of the distance `ϱ`); hence `|N| + |ω| ≤ C/V`, `|W| ≤ C`, and the area of `∂H_ε` is `O(ε)`. In both cases `∫_{H*}∇·W dvol = 0`, so the right side of (16.7) vanishes identically. Therefore `N = 0` and `ω = 0` where `ψ` is different from `max ψ` and `min ψ`, and by continuity on the closure of this set; in the interior of `{ψ = max ψ}` and of `{ψ = min ψ}` one has `p = 0`, `∇p = 0`, so `N = 0` and `ω = 0` by definition. So `N = 0` and `ω = 0` on `H*`, and 16.5 applies.
+
+**16.3 A third identity, and the case that `K` has no zeros.** *Complex notation.* With respect to an oriented orthonormal frame of `g` write a 1-form `v` as the complex number `v₁ − iv₂` and a symmetric trace-free tensor `T` as `T₁₁ − iT₁₂`; real and complex functions are written as they are. If the frame is rotated by the angle `θ`, such a quantity is multiplied by `e^{isθ}`, where the weight `s` is 1 for 1-forms, 2 for tensors, 0 for functions, and changes its sign under complex conjugation; weights add up in products. All equations below are between quantities of the same weight, so they do not depend on the frame. Let `∂ = ∇₁ − i∇₂`, `∂̄ = ∇₁ + i∇₂`; they raise and lower the weight by 1, obey the product rule, and `∂̄(f̄)` is the complex conjugate of `∂f`. In this notation
+
+    Jv ↔ −iv ,   Tv ↔ Tv̄ ,   ⟨v,v'⟩ = Re(vv̄') ,   ⟨Jv,v'⟩ = Im(vv̄') ,   (v⊙v')° ↔ ½vv' ,   |T|² = 2TT̄ ,
+    df ↔ ∂f ,   div v = Re(∂̄v) ,   div T ↔ ∂̄T ,   and for a closed 1-form v:  ∂̄v = div v ,  ∂v ↔ 2(∇v)° .
+
+Let
+
+    a = p/ψ = d ln ψ ,    n = N/ψ ,    w = iω/ψ = ½(aū − āu) ,    Φ = −2𝒮/ψ ,    σ = ψ⁻² ,
+
+with `𝒮` from (16.4). So `a, u, n, Φ` have the weights 1, 1, 2, 1, `w` is a purely imaginary function, `w̄ = −w`, and inserting `ν = −2S/ψ − ½σ² + δ`, `D/ψ = σ² − σ − |a|²` one gets
+
+    (16.8)  Φ = σ²(u + ½a) − σu − δa − |u|²a + 2Re(aū)a − 3|a|²u − Re(aū)u .
+
+**Structure equations.** (16.2), (16.3), (16.5), (16.4) and `δ = k²/(2ψ⁴V⁴)` become
+
+    (16.9)  ∂a = 2n + au − a² ,            ∂̄a = σ² − σ − 2|a|² − Re(aū) ,
+            ∂u = −4n − 2au − u² ,          ∂̄u = δ − ½σ² − 2Re(aū) − |u|² ,
+            ∂̄σ = −2āσ ,                    ∂̄δ = −4(ā+ū)δ ,
+            ∂̄n = −(ā+½ū)n − ¾Φ − ½wu + (3/2)wa ,
+            ∂̄w = −(2a+u)n̄ + ½Φ̄ − (ā+ū)w .
+
+Indeed `∇a = ψ^{−1}∇p − a⊗a` and `∇u = V^{−1}∇∇V − u⊗u` are known from the proof of Lemma 16.1; (16.5) divided by `ψ` gives `∂̄n + ān = −½ūn − ¾Φ − ½wu + (3/2)wa`; and (16.4) says `∂ω = −i(Nm̄ + 𝒮) − ωu` with `m = u + 2a`, so `∂w = n(ū+2ā) − ½Φ − w(u+a)`, of which the last line is the complex conjugate with the opposite sign.
+
+**Lemma 16.3.** Let
+
+    (16.10)  𝒥 = n[ ā(4|a|² + 4|u|² + 4σ + 3σ² + 2δ) + 2ū(|a|² + σ − σ²) + 3w(ā − 2ū) ]
+                 + w[ 6(|a|² + σ + σ²)a − 2Φ + w(3a + 5u) ] ,
+
+a quantity of weight 1, i.e. a 1-form. On `H*`
+
+    (16.11)  div( Vψ⁸𝒥 ) = Vψ⁸𝒬 ,     𝒬 = Σ_{i,j} Q_ij Re(z_i z̄_j) + |n|²(14σ² + 4δ) + |w|²( (15/4)σ + ½δ ) ,
+
+where `z = (nā, nū, Φ, wa, wu)` and `Q` is the symmetric matrix with
+
+             (  16  −12    6  −12    0 )
+             ( −12  112    0    2  −72 )
+        8Q = (   6    0    4   −6   −6 )
+             ( −12    2   −6   14   13 )
+             (   0  −72   −6   13   76 ) .
+
+`Q` is positive definite: the leading principal minors of `8Q` are 16, 1648, 2560, 9232, 99072.
+
+*Proof.* As `∂ln(Vψ⁸) = u + 8a`, the left side of (16.11) is `Vψ⁸d[𝒥]` with `d[A] = Re( ∂̄A + (8ā+ū)A )`. By (16.9) and the product rule `d[𝒥]` is a polynomial in `a, ā, u, ū, n, n̄, σ, δ`; `∂̄ā` and `∂̄ū` are the complex conjugates of `∂a` and `∂u`, and `∂̄Φ` follows from (16.8). Comparing coefficients proves (16.11); this is done exactly by `check16_electric.py`, once in this way and once from the 3-dimensional metric. For a check by hand one can split the calculation: `𝒥 = 4A₁ + 4A₂ − 2A₃ + 3A₄ + 5A₅ + 3A₆ − 6A₇`, and
+
+    A₁ = (|a|²+σ+σ²)(ān + (3/2)wa) :     d[A₁] = |n|²(4|a|²+2σ+2σ²) + 2Re(nā²w̄) − |w|²(2|a|²+½σ+½σ²)
+    A₂ = n( ā(|u|²−¼σ²+½δ) + ½ū(|a|²+σ−σ²) ) :
+             d[A₂] = |n|²(−2|a|²−3Re(aū)+2|u|²−2σ+(3/2)σ²+δ) + (3/8)|Φ|² + Re(nΦ̄(−ā+¼ū)) + Re(nw̄(2ā²+2āū−¼ū²))
+                     − |w|²(3|a|²+(3/2)Re(aū)+⅛|u|²+(3/2)σ−(23/16)σ²−⅛δ)
+    A₃ = wΦ :     d[A₃] = ½|Φ|² − Re(nΦ̄(2ā+ū)) − Re(nw̄(4ā²−2āū+ū²)) − |w|²(9|a|²+Re(aū)+(5/2)|u|²+σ+(5/4)σ²+(7/2)δ)
+    A₄ = w²a :    d[A₄] = −Re(nw̄(4ā²+2āū)) + |w|²(−|a|²+3Re(aū)+2σ−2σ²)
+    A₅ = w²u :    d[A₅] = −Re(nw̄(4āū+2ū²)) + |w|²(−2Re(aū)+|u|²+σ²−2δ)
+    A₆ = wān :    d[A₆] = −|n|²(2|a|²+Re(aū)) + ½Re(nāΦ̄) − Re(nw̄(5ā²+½āū)) + |w|²(¾|a|²+(5/4)Re(aū)+¾σ−¾σ²)
+    A₇ = wūn :    d[A₇] = −|n|²(2Re(aū)+|u|²) + ½Re(nūΦ̄) − Re(nw̄(4āū−(3/2)ū²)) + |w|²(−¼|u|²+(3/8)σ²−¾δ) .
+
+The sum is
+
+    |n|²(2|a|²−3Re(aū)+14|u|²+14σ²+4δ) + ½|Φ|² + (3/2)Re(nāΦ̄) + Re(nw̄(−3ā²+½āū−18ū²))
+      + |w|²( −(11/4)|a|² − (5/4)Re(aū) + 11|u|² + (9/4)σ + ¾σ² + 2δ ) ,
+
+and this is `𝒬`, because (16.8) and `w = ½(aū−āu)` give `Re(Φw̄ā) = |w|²(3|a|²+Re(aū)+σ−σ²)` and `Re(Φw̄ū) = |w|²(2Re(aū)−|u|²+½σ²−δ)`. ∎
+
+*(The coefficients of `𝒥` were found by solving the linear system for all currents of this degree and a small semidefinite problem. Nothing in the proof depends on how they were found.)*
+
+Now let `K` have no zeros. Then `V` is a positive smooth function on `H* = H`, and `W = ψ⁸𝒥` is a smooth horizontal invariant vector field on `H` with `∇·W = V^{−1}div(VW) = ψ⁸𝒬`. The integral over `H` is zero, and all terms of `𝒬` are non-negative, since `δ ≥ 0`; so `𝒬 = 0`. As `σ > 0`, this gives `n = 0` and `w = 0`, i.e.
+
+    N = 0  and  ω = 0  on H .
+
+(Exceptional orbits of the action play no role: `p`, `u`, `N`, `ω` are tensors on `H`, and (16.11) is a local identity on the quotient by the local flow of `K`.)
+
+**16.4 The case that `K` has zeros.** Then `k = 0`, so `δ = 0`, and (16.9) holds on `H*` with `δ = 0`. Let
+
+    v = a + 2u ,     M = |v|² + σ ,     Q = V²ψ³M ,     Θ = (σ² − 2āu)v − 2σu ,
+    D = |v|² + 6Re(av̄) + 16(|a|² + σ + σ²) = |v + 3a|² + 7|a|² + 16(σ + σ²) .
+
+(The letters `Q` and `D` of 16.1–16.3 do not occur in 16.4; in 16.5 `D` has again the meaning of 16.1.) `v` and `Θ` have weight 1, and `M`, `Q`, `D` are positive functions on `H*`. From the definitions and (16.9)
+
+    (16.12)  wM = ¼( v̄Θ − vΘ̄ ) ,        M ∂̄ ln Q = ∂̄M + (2ū+3ā)M = −6(n̄v + ½wv̄) .
+
+On the 2009 family `n = 0`, `w = 0`, so `Q` is constant, and there `Θ = 0` (check20); this is the reason for the choice of these quantities, but in the proof only (16.12) is used. We call `n, w` (degree 2, weights 2, 0) and `Θ, Θ̄, Φ, Φ̄` (degree 3, weights 1, −1, 1, −1) the *defects*. `a, ā, v, v̄` have degree 1, `σ` and `σ²` are both given the degree 2, and their roots `r₂ = ψ^{−1}`, `r₄ = ψ^{−2}` the degree 1.
+
+**Lemma 16.4.** There are 220 rational numbers `c_i`, products `𝒟_i` of two defects (not both equal to `n`) and a monomial in `a, ā, v, v̄, σ, σ²`, each of weight 1 and degree 11, and 28 positive definite symmetric matrices `G_b` with rational entries, such that for
+
+    (16.13)  𝒦 = −( nv̄ + (3/2)wv )M²D² + Σ_i c_i 𝒟_i
+
+one has on `H*`, if `k = 0`,
+
+    (16.14)  div( V³ψ⁵Q^{17/16}M^{−2}D^{−2}𝒦 ) = V³ψ⁵Q^{17/16}M^{−3}D^{−3}𝒫 ,     𝒫 = Σ_b Σ_{i,j} (G_b)_ij z_{b,i} z̄_{b,j} .
+
+Here the components of the vectors `z_b` are linear combinations of products of one defect with a monomial in `a, ā, v, v̄, r₂, r₄`; the degree is 8, the weight is the same for all components of one vector; and `ψ^{−6}n` and `ψ^{−5}Θ` are, up to constant factors, two of the components. All these numbers and vectors are listed in `electric_u1/certificate.json`; the sizes of the matrices are between 5 and 100.
+
+*Proof.* Let `s = 17/16`. By the product rule the left side of (16.14) is `V³ψ⁵Q^sM^{−3}D^{−3}` times
+
+    (16.15)  Re{ MD ∂̄𝒦 + [ MD(3ū+5ā) − 2D ∂̄M − 2M ∂̄D + sD( ∂̄M + (2ū+3ā)M ) ]𝒦 } .
+
+With `u = ½(v−a)` and (16.9) this is a polynomial in `n, n̄, a, ā, v, v̄, r₂, r₄` (with `∂̄r₂ = −ār₂`, `∂̄r₄ = −2ār₄`). The derivative `∂n`, about which (16.9) says nothing, does not occur, since `𝒦` does not contain `n̄`. The program `check20_electric_certificate.py` computes (16.15) and the right side of (16.14) from the list in exact rational arithmetic; the two polynomials have the same 1927 coefficients (`r₂` and `r₄` are treated as independent variables). It also checks the degrees and weights of the list and that `ψ^{−6}n` and `ψ^{−5}Θ` are among the components, and it shows in integer arithmetic that all leading principal minors of the 28 matrices are positive. ∎
+
+The program uses only the standard library of Python (about 20 seconds). It also computes the left side of (16.14) a second time, directly from the metric `V²dφ² + e^{2λ}(dx²+dy²)` by exact Taylor expansions at random points, without (16.9), and it rejects changed certificates. *(The certificate was found by solving a semidefinite problem numerically (maximise the smallest eigenvalue of the `G_b`) and correcting the rounded numbers exactly, `electric_u1/make_certificate.py`. Nothing in the proof depends on how it was found.)*
+
+Now let `K` have zeros, and let `ϱ` be the distance from the set of the zeros, a finite union of circles. There `∇K` is an infinitesimal rotation of the normal planes with constant speed `κ₀ ≠ 0` on each circle; `V²` is smooth, and `V² = κ₀²ϱ² + O(ϱ³)`, `d(V²) = 2κ₀²ϱdϱ + O(ϱ²)`, so `|u| = ϱ^{−1} + O(1)`. `C` and `c` denote positive constants. `|a|` and `σ` are bounded above, `σ` also from below, and `|n| + |w| ≤ C/ϱ`, as in 16.2. So for small `ϱ`
+
+    |v| = 2ϱ^{−1} + O(1) ,     cϱ^{−2} ≤ M ≤ Cϱ^{−2} ,     cϱ^{−2} ≤ D ≤ Cϱ^{−2} ,     c ≤ Q ≤ C ,     |Θ| + |Φ| ≤ Cϱ^{−2} ,
+
+because every term of `Θ` and of `Φ` (16.8) contains at most two factors `u`, `ū`, `v`. Hence the first term of `𝒦` is at most `Cϱ^{−2}·ϱ^{−8}`. A defect of degree `d` is at most `Cϱ^{−(d−1)}`, and a monomial of degree `d` at most `Cϱ^{−d}`; so `|𝒟_i| ≤ Cϱ^{−9}`, and
+
+    (16.16)  W' = V²ψ⁵Q^{17/16}M^{−2}D^{−2}𝒦     satisfies     |W'| ≤ Cϱ²·ϱ⁸·ϱ^{−10} = C .
+
+`W'` is a smooth horizontal invariant vector field on `H*` (exceptional orbits play no role, as in 16.3) with `∇·W' = V^{−1}div(VW') = V²ψ⁵Q^{17/16}M^{−3}D^{−3}𝒫 ≥ 0`. With `H_ε = {ϱ ≥ ε}` the integral of `∇·W'` over `H_ε` is the flux of `W'` through `∂H_ε`, and this is at most `C` times the area of `∂H_ε`, i.e. `O(ε)`. For `ε → 0` it follows that `𝒫 = 0` on `H*`. As the `G_b` are positive definite, all components of all `z_b` vanish; so `n = 0` and `Θ = 0`, and `w = 0` by (16.12), as `M > 0`. That is, again
+
+    N = 0  and  ω = 0  on H* .
+
+**16.5 The second Killing field.** Let `ξ = V^{−1}Jp`, a vector field on `B`; its horizontal lift is `ξ^h = V^{−2}K×∇ψ` (vector product of `(H,γ)`), so `ξ^h` is defined and smooth on all of `H*`. By (16.3), `∇_ip_k − u_ip_k = N_ik + ½(D−2S)g_ik − ½(u_ip_k − p_iu_k)`, and the last term is `±½ω` times the volume form; as `N = 0` and `ω = 0`,
+
+    (16.17)  ∇_iξ_j = V^{−1}J_jk( ∇_ip_k − u_ip_k ) = ½V^{−1}(D−2S)J_ji ,
+
+which is antisymmetric. So `ξ` is a Killing field of `g`, and `ξ(ψ) = V^{−1}⟨Jp,p⟩ = 0`, `ξ(V) = ⟨Jp,u⟩ = ω = 0`. The field `ξ^h` is invariant under `K`. The 1-form `β = ι_{ξ^h}dη` is basic and closed, because `dη = kψ^{−2}V^{−3}vol_g` is invariant under `ξ`. If `K` has zeros, then `k = 0`, `β = 0`; let `λ = 0`. If `K` has no zeros, then `H* = H` and `b₁(H) = 0` by Theorem 7(a), so `β = −dλ` with a smooth function `λ` on `H`, and `K(λ) = −β(K) = 0`. In both cases let
+
+    L = ξ^h + λK .
+
+`L` commutes with `K`; `L(ψ) = L(V) = 0`; `𝓛_Lη = ι_Ldη + d(η(L)) = β + dλ = 0`; and `𝓛_L` of the horizontal tensor `g` is the lift of `𝓛_ξg = 0`. So `𝓛_Lγ = 0` on `H*`. (Without assumptions on `N` and `ω` the horizontal part of `𝓛_{ξ^h}γ` is `V^{−1}(2JN − ωg)`, see check16.)
+
+If `K` has zeros, `L` extends to a smooth Killing field on `H`: a Killing field together with its covariant derivative is a parallel section of `TH⊕Λ²T*H` for a certain linear connection [S]. Let `B'` be a small convex ball around a zero of `K`; the zeros of `K` in `B'` form a segment of a geodesic. Take the value of `(L,∇L)` at a point `x₁ ∈ B'` with `K(x₁) ≠ 0` and transport it parallelly along the geodesics from `x₁`. This gives a smooth section on `B'` which coincides with `(L,∇L)` at all points that can be reached from `x₁` without meeting a zero of `K`; these points are dense in `B'`. By continuity it coincides with `(L,∇L)` on `B'∩H*`.
+
+So `L` is a Killing field of `(H,γ)` with `L(ψ) = 0`; it preserves `Γ`, and hence `h`, `F`, the electric potential `Δ = e/Γ` of Section 1, and `F̂ = 0`. It is not a constant multiple of `K`, since its horizontal part `ξ^h` does not vanish where `dψ ≠ 0`. As `[K,L] = 0`, the closure of the group generated by the flows of `K` and `L` in the (compact) symmetry group of the data is a torus of dimension ≥ 2. So the data are invariant under an effective action of U(1)², and by Theorem 1 they are those of Theorem 1(2), since `h` is exact; `F̂ = 0` means `E² = Γ₊Γ₋`. As `Γ` is not constant, the identity component of the symmetry group is U(1)² (Section 4). This proves Theorem 9. ∎
+
+*Remarks.* 1. On `D(Γ₊,Γ₋,(Γ₊Γ₋)^{1/2})` one has `ω = 0` for every Killing field `K` generated by U(1)², because `ψ` and `V` depend on `x` only, and then `N = 0` by (a), integrated over `H`. The meaning of `N` and `ω` is that `P = ψ(X + 1 + ψ⁻²)` and `Y = V² + 4ψ⁴V²U + k²/V²` are constant on these horizons, and that in general `dP = 2ψM_+p` and `dY = −16ψ³V²M_+u` (check16). For `k = 0`, in the letters of 16.4, `P = ψ³(|a|²+σ+σ²)`, `Y = V²ψ⁴(4|u|²+σ²)` and `PYQ − Y² − Q² = V⁴ψ¹⁰|Θ|²` (check20).
+2. *The two cases.* The field `W = ψ⁸𝒥` of 16.3 is not integrable up to the zeros of `K`: with the distance `ϱ` from the axis and the arc length `z` along it, its component in the direction of increasing `ϱ` is `−12ψ⁸(∂_z ln ψ)²ϱ⁻³ + O(ϱ⁻²)`, so the flux through `∂H_ε` tends to infinity unless `ψ` is constant on the axes. Therefore 16.4 uses a field with the factor `V²Q^{17/16} = O(ϱ²)`, which is homogeneous in `V` of the degree 33/8; the other factors `ψ⁵M^{−2}D^{−2}𝒦` are together `O(ϱ^{−2})`, so `W'` is bounded. Conversely, Lemma 16.4 is proved only for `k = 0`.
+3. Along the 2009 family there are members at which the linearised equations have solutions that are purely electric, invariant under one Killing field only and not tangent to the family (the charges (3,0), (4,0) in Remark 3 of Section 12.6 [N]). This is no contradiction, because the right sides of (16.11) and (16.14) are quadratic in the defects. What follows is that a perturbation with first order terms `(N₁,ω₁) ≠ 0` is not tangent to a smooth curve of electric solutions invariant under `K`: along such a curve the term of second order of the integrated identity gives `N₁ = 0`, `ω₁ = 0`.
+4. A Killing field is needed for the definition of `N` and `ω`, so the argument says nothing about electric horizons without continuous symmetry (Section 14).
+5. *Numerical test [N]* (directory `search/u2d/`; not used in the proof). Before Lemma 16.4 was found, we looked for further electric horizons on S³ with a Killing field with zeros, and found none. If the exponent 4 of the theory is replaced by a parameter `β` (as in Section 14), solutions that are not in the 2009 family exist: branches that leave the constant solution (they turn back at `β = 4.667, 5.333, 5.992, 6.698` for 1, 2, 3, 4 minima of `Γ` on the axis), and branches that leave the family at `β = 4` and exist for `β < 4`, with `β − 4 ≈ −14.4a², −7.2a², −5.0a², −4.0a²` for 3, 4, 5, 6 minima (`a` is the maximum of the first-order change of `|ln Γ|`); they start at the members with `max Γ/min Γ = 1.424, 1.841, 2.253, 2.663` and `Γ` smaller on the axis (the first two are those of Remark 3). None of the branches that were followed reaches `β = 4` at a positive amplitude. This agrees with Theorem 9, and it suggests that an identity like (16.14) cannot exist for `β` in an interval that contains values below 4.
+
+## 17. Warp factor close to a constant, without symmetry. Proof of Theorem 10
+
+The proof is by contradiction and compactness. In the metric `Γ²γ` the Ricci tensor contains no second derivatives of `Γ`; this makes the static equations elliptic in local coordinates of controlled size, so sequences of solutions have smooth local limits. If `max Γ/min Γ → 1`, all these limits have constant `Γ`, and the computation of Section 7.1, which is local, shows that they are round. So the data are close to AdS₂×(S³/G) with all derivatives, and Theorem 6(a) applies to the universal covering. The algebraic parts are checked by `check18_gap.py`.
+
+**17.1 The equations in the metric g = Γ²γ, and local limits.** Let static data with `h = −d ln Γ`, `F₀ = −1` be given (Section 1), with the 1-form `b` as in (1.4)–(1.6). `e = 0` is allowed. Since the exponential function occurs below, the constant `e` of Section 1 is denoted by `q` in this section. Let `u = ln Γ` and `g = Γ²γ`; norms, `⋆` and `∇` now belong to `g`. As in Section 12.1, (1.4)–(1.6) are equivalent to
+
+    (17.1)  d(e^{u}b) = 2q e^{−u}⋆b ,    d(e^{−u}⋆b) = 0 ,
+            ∇²u = −2f₀e^{−3u} + 2q²e^{−4u} + |b|² ,
+            Ric = (3/2)( du⊗du − b⊗b ) + ( 2f₀e^{−3u} − (3/2)q²e^{−4u} )g
+
+with `f₀ = 1` (check18 (a)). If `g` is replaced by `M²g` with a constant `M > 0`, while the function `u` and the 1-form `b` are kept, (17.1) holds with `q/M` and `f₀/M²` in the place of `q` and `f₀` (check18 (b)). Therefore we consider (17.1) with arbitrary constants `q, f₀ ≥ 0`.
+
+**Lemma 17.1.** Let `(g,u,b)` be a solution of (17.1) with `f₀ = 1`, `q ≥ 0` on a connected oriented 3-manifold, not necessarily complete, and let `u ≡ 0`. Then `b = 0`, `q = 1`, and `g` has constant sectional curvature ¼.
+
+*Proof.* The third equation gives `|b|² = 2−2q²`, a constant. Suppose `b ≠ 0`. We are in the situation of Section 7.1 with `Γ = 1` and `n = b/|b|`, except that now `q = 0` is possible. The argument is the same: by the first two equations `curl n = κ₀n`, `κ₀ = 2q`, and `div n = 0`; so `∇_n n = 0` and `∇n = D+½κ₀J`, where `D` is symmetric and trace-free on `n^⊥`, with eigenvalues `±μ`, and `J` is the rotation of `n^⊥`.
+The last equation of (17.1) gives `Ric(n,n) = 2−(3/2)q²−(3/2)|b|² = ½q²−½|b|²`, and `Ric(n,n) = −tr((∇n)²) = ½κ₀²−2μ²`; so `μ² = ¼(3q²+|b|²)` is a positive constant. In a local orthonormal frame `e₀ = n`, `De₁ = μe₁`, `De₂ = −μe₂` one has `Ric(e₁,e₂) = 0`, which gives `∇_{e₀}e₁ = ∇_{e₀}e₂ = 0`, and then `Ric(n,e₁) = Ric(n,e₂) = 0`, which gives `⟨∇_{e₁}e₁,e₂⟩ = ⟨∇_{e₂}e₂,e₁⟩ = 0`. The Ricci tensor of such a frame is `diag(½κ₀²−2μ²,0,0)` (check18 (c)). But the last equation of (17.1) gives `Ric(e₁,e₁) = 2−(3/2)q² = ½q²+|b|² > 0`, a contradiction.
+So `b = 0`, hence `q = 1` and `Ric = ½g`; in dimension three the sectional curvatures are then ¼. ∎
+
+**Lemma 17.2 (local limits).** Let `(H_i,g_i)` be closed oriented Riemannian 3-manifolds and `(g_i,u_i,b_i)` solutions of (17.1) on `H_i` with constants `q_i, f_{0,i} ∈ [0,1]`. Let `sup|u_i| → 0`, and let `|du_i|+|b_i| ≤ M` with a constant `M` that does not depend on `i`. Let `x_i ∈ H_i`. Then there are a ball `B ⊂ R³` about 0 and orientation preserving local diffeomorphisms `Φ_i : B → H_i`, `Φ_i(0) = x_i`, such that for a subsequence `q_i → q`, `f_{0,i} → f₀`, and `Φ_i*(g_i,u_i,b_i)` converge on `B`, with all derivatives, to a solution `(g,0,b)` of (17.1) with the constants `q, f₀`.
+
+*Proof.* By the last equation of (17.1) `|Ric(g_i)| ≤ C(M)`, and in dimension three the Ricci tensor determines the curvature tensor; so the sectional curvatures lie in `[−Λ,Λ]` with a number `Λ = Λ(M)`. Let `ρ = π/(2√Λ)`, and let `U_i` be the ball `|v| < ρ` in `T_{x_i}H_i = R³` with the metric `ĝ_i = exp*_{x_i}g_i`; `exp_{x_i}` is a local diffeomorphism on it.
+*The injectivity radius of `ĝ_i` at a point `y` with `|y| ≤ ρ/8` is at least `ρ/4`.* The geodesics from `y` of length `< 7ρ/8` stay in `U_i`, and `exp_y` is a local diffeomorphism on the ball of radius `7ρ/8` in `T_yU_i`. Suppose that two vectors `w₁, w₂ ∈ T_yU_i` of length `< ρ/4` have the same image under `exp_y`. The two geodesics form a closed curve `c` at `y` of length `< ρ/2`. The contractions `v → (1−s)v`, `0 ≤ s ≤ 1`, of `U_i` do not increase lengths, because `|J(r)|/sin(√Λ r)` is non-decreasing for the Jacobi fields with `J(0) = 0` normal to a radial geodesic (Rauch [S]) and `sin(√Λ r)` increases for `r < ρ`. So the closed curves `c_s` that go radially from `y` to `(1−s)y`, run through `(1−s)c` and go back to `y` have lengths `< ρ/2+2|y| ≤ 3ρ/4`. They have lifts through `exp_y` that start at 0; the end point of the lift depends continuously on `s` and lies in the discrete set `exp_y^{−1}(y)`, so it is constant, and for `s = 1` it is 0. But the lift of `c = c_0` is the segment from 0 to `w₁`, followed by a lift of the second geodesic, run through backwards, that ends at 0; this is the segment from `w₂` to 0. So `w₁ = w₂`.
+So there are harmonic coordinates on a ball about 0 whose radius depends only on `Λ`, in which the metric is uniformly equivalent to the Euclidean one and its components are bounded in `C^{1,θ}`, with bounds that depend only on `Λ` and `θ` [S]. (This theorem is local: it uses the bounds for the curvature and for the injectivity radius only at the points of a ball with compact closure in `U_i`. No lower bound for the injectivity radius of `H_i` is needed.) After a translation and, if necessary, a reflection of the coordinates the origin corresponds to `x_i` and the map into `H_i` preserves the orientation.
+In these coordinates (17.1) is elliptic: the Ricci tensor is `−½g^{kl}∂_k∂_lg_{ij}` plus terms that contain only the metric and its first derivatives; the third equation is the Laplace equation for `u` with a bounded right side; and the first two equations, `db = −du∧b+2q e^{−2u}⋆b`, `d⋆b = du∧⋆b`, form an elliptic system of first order for `b` with bounded right side. By the interior L^p and Schauder estimates [S], applied alternately to `b`, `u` and `g_{ij}` on concentric balls whose radii decrease to half of the original radius, the derivatives of every order of these fields are bounded on the ball `B` of half the radius, uniformly in `i` (for large `i`, so that `sup|u_i| ≤ 1`; the bounds depend on the order and on `M`). The theorem of Arzelà and Ascoli gives the subsequence, and the limit satisfies (17.1) with `u = lim u_i = 0`. ∎
+
+**17.2 Proof of Theorem 10.** Suppose that there is no such `δ`. Then there are static data with `h` exact on closed connected oriented manifolds `H_i`, with `max Γ_i/min Γ_i → 1`, for which the conclusion of the theorem is false. The homothety `(γ,Γ,q) → (λ²γ,λ²Γ,λq)`, `b` unchanged, `λ > 0` a constant, maps solutions of (1.4)–(1.6) with `F₀ = −1` to such solutions. By such a scaling let `max Γ_i = 1`, and by the choice of the orientation let `q_i ≥ 0`. At a maximum of `Γ_i` equation (1.5) gives `2q_i²+|b_i|² ≤ 2`, so `q_i ≤ 1`. We have solutions `(g_i,u_i,b_i)` of (17.1) with `f₀ = 1`, and `sup|u_i| → 0`.
+
+*Step 1: `|du_i|+|b_i|` is bounded, uniformly in `i`.* Let `M_i = max(|du_i|+|b_i|)`, attained at `x_i`, and suppose `M_i → ∞` for a subsequence. The metrics `M_i²g_i` with the same `u_i, b_i` solve (17.1) with the constants `q_i/M_i → 0` and `1/M_i² → 0`; with respect to these metrics `|du_i|+|b_i| ≤ 1`, with equality at `x_i`. By Lemma 17.2 there is a limit `(g,0,b)` which solves (17.1) with `q = f₀ = 0`, and `|b|(0) = 1`, because `du_i → 0`. But for `u = 0`, `q = f₀ = 0` the third equation of (17.1) is `0 = |b|²`. Contradiction.
+
+*Step 2: `q_i → 1`, and `du_i`, `b_i`, `Ric(g_i)−½g_i` and all their covariant derivatives of any fixed order tend to 0, uniformly on `H_i`.* Otherwise there are points `x_i ∈ H_i` and a subsequence for which one of these quantities has at `x_i` a norm bounded from below by a positive number (or `|q_i−1|` is bounded from below). By Step 1 and Lemma 17.2 a further subsequence has a limit at `x_i`, which is a solution of (17.1) with `u = 0`, `f₀ = 1`, `q = lim q_i`. By Lemma 17.1 it has `b = 0`, `q = 1`, `Ric = ½g`. Contradiction.
+
+*Step 3: conclusion.* By Step 2 the sectional curvatures of `g_i` tend to ¼, uniformly on `H_i`. So for large `i` the universal covering `(H̃_i,g̃_i)` is compact (Myers) and simply connected, and its sectional curvatures lie in `(¼−ε_i,¼+ε_i)`, `ε_i → 0`; its diameter is bounded, and by Klingenberg's theorem its injectivity radius is at least `π(¼+ε_i)^{−1/2}` [S]. All covariant derivatives of the curvature tensors are bounded. By the compactness theorem of Cheeger and Gromov [S] there are, for a subsequence, a closed Riemannian manifold `(N,g_∞)` and diffeomorphisms `ψ_i : N → H̃_i` such that `ψ_i*g̃_i → g_∞` with all derivatives. `N` is simply connected and `g_∞` has constant curvature ¼; so it is `(S³,γ₀)`, the round sphere of radius 2, and the `ψ_i` may be chosen orientation preserving, because `(S³,γ₀)` has an isometry that reverses the orientation. By Step 2 and `sup|u_i| → 0` also `ψ_i*u_i → 0` and `ψ_i*b_i → 0` with all derivatives.
+Let `A_i = Γ_ib_i/(2q_i)` as in Section 1; then `ψ_i*A_i → 0`. Finally apply the homothety with `λ = 1/q_i`, so that the electric constant becomes 1 (`A_i` is multiplied by `1/q_i`); since `q_i → 1` the limits do not change. So the triples `(g_i, u_i, A_i)`, lifted to `H̃_i ≅ S³`, are solutions of (12.1) that converge with all derivatives to `s₀ = (γ₀,0,0)`, and the data themselves, `γ = e^{−2u_i}g_i`, `h = −du_i`, `−F = Δ = e^{−u_i}`, `F̂ = (√3/2)dA_i`, converge with all derivatives to those of AdS₂×S³. By Theorem 6(a) they are isometric to members of `D` for large `i`. So `q_i ≠ 0` and the conclusion of Theorem 10 holds for these data, up to the last statement on the symmetry group, which is proved in 17.3 for all quotients of members of `D`. This is a contradiction. ∎
+
+**17.3 The quotients.** Conversely every quotient of a member of `D` by a finite group `G` of isometries that acts freely and preserves the data and the orientation is a static horizon with `h` exact. *The symmetry group of such a quotient has dimension ≥ 1.* For the round member, `G` is a finite subgroup of SO(4) that acts freely on S³; it is conjugate in O(4) to a subgroup of U(2) [S], so it commutes with a circle of rotations, which acts on the quotient. For a member with non-constant `Γ` the identity component of the symmetry group is `T = U(1)²` (Section 12.2). So the elements of `G` normalise `T` and act on the orbit space, the interval `0 ≤ x ≤ 1` with the metric `Γdx²/(xy)`, by the identity or by the reflection.
+An element that acts by the identity maps every torus `x = const` to itself; as the curves `φ¹, φ² = const` are orthogonal to the tori and the two circle subgroups with fixed points are preserved, it is of the form `(φ¹,φ²) → (±φ¹+a,±φ²+b)` with constants `a,b`, and the two signs are equal because the orientation is preserved. With two minus signs the map has fixed points. So these elements are in `T`. An element that acts by the reflection exchanges the two circle subgroups with fixed points; so it acts on `T` by `(a,b) → ±(b,a)` (equal signs, again because of the orientation). Both signs do not occur in `G` together, because a product would be an element with two minus signs of the first kind. So `G` commutes with the circle `{(a,a)}` or `{(a,−a)}` in `T`, which acts on the quotient. ∎
+
+*Remarks.* 1. The proof gives no value for `δ`. An upper bound follows from Theorem 8: its horizon has a finite symmetry group, so it is not a quotient of a member of `D`, and `max Γ/min Γ < 2.07` by (15.4) and (15.23) (`Γ = 1/z`, where `z/ẑ` is between `e^{−𝒮/4}` and `e^{𝒮/4}`, `𝒮 ≤ 10^{−3}`, and `0.7268/0.3515 < 2.068`). So the statement is false for `δ ≥ 1.07`. Numerically [N] smaller ratios occur: `max Γ/min Γ = 1.382` for the horizon with `n = 2` of Theorem 3 (`3.994 ≤ Γ ≤ 5.519` for `e = 1`; `one_u1/gamma_range.py`; the ratio increases with `n`, to 15.75 for `n = 16`) and 1.532 for the horizon on `#³(S¹×S²)` of Theorem 5 (`magnetic/evaluate.txt`). The first of these numbers is the smallest one that we know for a horizon that is not a quotient of a member of `D`; so the statement is false for `δ ≥ 0.39` [N].
+2. The proof does not use Theorem 2(b), which is contained in Theorem 10 as the case of a constant `Γ`; but Theorem 2(b) has the elementary proof of Section 7.

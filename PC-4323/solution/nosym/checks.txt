@@ -1,0 +1,22 @@
+coef_nosym.npz: 1000 random points, imaginary parts 1.7e-16
+  Einstein       max 2.7e-05, median 4.3e-08  (scale of the Ricci tensor 3.4)
+  Maxwell-CS     max 8.0e-06, median 7.3e-09   orientation used in the solver
+  control, opposite orientation: Maxwell-CS max 6.5e+00, median 7.9e-01
+  control, g33 changed by 1 per cent of x^2: Einstein max 3.1e-01, median 9.2e-03
+  control, only the part invariant under K=6d1+d2: Einstein max 1.1e-01, median 6.5e-03
+coef_H6.npz: 1000 random points, imaginary parts 5.5e-17
+  Einstein       max 5.3e-05, median 3.7e-07  (scale of the Ricci tensor 3.2)
+  Maxwell-CS     max 3.2e-05, median 4.9e-08   orientation used in the solver
+  control, opposite orientation: Maxwell-CS max 6.8e+00, median 8.0e-01
+  control, g33 changed by 1 per cent of x^2: Einstein max 2.6e-01, median 9.1e-03
+  control, only the part invariant under K=6d1+d2: Einstein max 5.3e-05, median 3.7e-07
+coef_nosym.npz L=2: smallest eigenvalues of Q 4.695e-03 8.485e-01 8.485e-01 9.529e-01 1.920e+00 2.090e+00 3.053e+00 3.053e+00  t=73
+coef_nosym.npz L=4: smallest eigenvalues of Q 2.099e-03 5.823e-01 5.823e-01 8.173e-01 1.629e+00 1.629e+00 1.645e+00 1.788e+00  t=102
+coef_nosym.npz L=6: smallest eigenvalues of Q 1.614e-03 5.727e-01 5.727e-01 8.123e-01 1.454e+00 1.454e+00 1.616e+00 1.753e+00  t=177
+coef_nosym.npz L=8: smallest eigenvalues of Q 1.576e-03 5.723e-01 5.723e-01 8.115e-01 1.445e+00 1.445e+00 1.616e+00 1.752e+00  t=654
+coef_H6.npz L=2: smallest eigenvalues of Q -2.076e-15 8.431e-01 8.431e-01 9.499e-01 2.000e+00 2.000e+00 3.032e+00 3.032e+00  t=9
+coef_H6.npz L=4: smallest eigenvalues of Q 6.744e-15 5.792e-01 5.792e-01 8.157e-01 1.623e+00 1.623e+00 1.713e+00 1.713e+00  t=30
+coef_H6.npz L=6: smallest eigenvalues of Q 1.215e-14 5.719e-01 5.719e-01 8.126e-01 1.450e+00 1.450e+00 1.683e+00 1.683e+00  t=89
+ALL OK (17 conditions)
+exit status 0
+Thu Dec 31 05:29:02 UTC 2026

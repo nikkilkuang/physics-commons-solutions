@@ -1,0 +1,15 @@
+(a) seed 1 : E_ij = residual(Riceq): True | E_{+-} = residual(Feq): True | Maxwell (rational part, eps part) for the two orientations: [(True, False), (True, True)]
+(a) seed 2 : E_ij = residual(Riceq): True | E_{+-} = residual(Feq): True | Maxwell (rational part, eps part) for the two orientations: [(True, False), (True, True)]
+(a) seed 3 : E_ij = residual(Riceq): True | E_{+-} = residual(Feq): True | Maxwell (rational part, eps part) for the two orientations: [(True, False), (True, True)]
+(b) V^T(V) components = const*r*(F-hat+sqrt3/2 Delta)(dDelta-h Delta): const -1 True True
+(b2) static => V^Ric(V)=0 (geometry only), Ric(V) nonzero: [(True, True), (True, True), (True, True)]
+(b3) contracted Bianchi identity: [True, True, True, True]
+(c) seed 1 Ricci rhs identity, F0 identity: (True, True)
+(c) seed 2 Ricci rhs identity, F0 identity: (True, True)
+(c) seed 3 Ricci rhs identity, F0 identity: (True, True)
+(d) seed 1 e = 0 : (1.6), (1.5), d(Gam b)=2e*b, div b=0: (True, True, True, True)
+(d) seed 2 e = 0 : (1.6), (1.5), d(Gam b)=2e*b, div b=0: (True, True, True, True)
+(d) seed 3 e = 5/3 : (1.6), (1.5), d(Gam b)=2e*b, div b=0: (True, True, True, True)
+(d) seed 4 e = -2 : (1.6), (1.5), d(Gam b)=2e*b, div b=0: (True, True, True, True)
+time 6.2s
+ALL OK (43 conditions)

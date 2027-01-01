@@ -1,0 +1,4 @@
+(a) {'lam11': True, 'lam22': True, 'psi1': True, 'psi2': True, 'p': True, 'lam12': True}
+(b) power series to order 14 equal for 5 random axis data: [True, True, True, True, True]
+time 0.6s
+ALL OK (11 conditions)

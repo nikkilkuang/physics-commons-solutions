@@ -1,0 +1,2 @@
+n=1 beta 4.020 start 2 t 5: V 8.00000008 Gam [0.99858,1.00426] ratio 1.0057 axis(0,pi/n) 1.0043 1.0043 centre 0.9986 | hol 1e-12 angtail 2e-16 tails 7e-16 7e-17 
+n=1 beta 4.020 seed 31: 639 starts, t 601 s; {'round': 130, 'div': 405, 'radial': 0, 'new': 103, 'bad': 0} distinct candidates 1

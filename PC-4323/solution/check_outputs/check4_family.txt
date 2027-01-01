@@ -1,0 +1,12 @@
+det lam = 16 E^3 xy/Gam          : True
+u(x=0) = (Gp Gm-E^2)/E^2          : True
+u(x=1) = (Gp Gm-E^2)/E^2          : True
+Gamma equation                   : True
+Maxwell dA=(2e/Gam)*A, orientation +1: True
+Maxwell dA=(2e/Gam)*A, orientation -1: False
+Ricci^i_j equations              : [True, True, True, True]
+Ricci^x_x equation               : True
+lam11/(4y)=Gp, lam22=4E^3/Gp^2 at x=1; lam22/(4x)=Gm, lam11=4E^3/Gm^2 at x=0; Gam(1)=Gp, Gam(0)=Gm: True True True True True True
+E^2=GpGm: Gam=(a x+b y)^2, A=0 : True True ; metric = (inhomS3) of 0907.0410: True True
+time 0.7s
+ALL OK

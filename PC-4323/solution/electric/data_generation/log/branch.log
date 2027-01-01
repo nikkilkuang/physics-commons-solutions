@@ -1,0 +1,22 @@
+19:05:54 branch.py simplex 3 -1 16 900 0.1 60 4.0 sx16
+group order (mod -1) 60, N=16: scalars 36, tensors 147, unknowns 219, points 900, t=7.6
+f0: max 1.000 min -0.987  <f^3>/<f^2> 0.0180
+     gn 0 |R| 2.889e-02 |Q^T R| 2.89e-02
+     gn 1 |R| 1.540e-03 |Q^T R| 1.54e-03
+     gn 2 |R| 2.158e-04 |Q^T R| 2.16e-04
+     gn 3 |R| 3.722e-05 |Q^T R| 3.69e-05
+     gn 4 |R| 4.944e-06 |Q^T R| 6.36e-09
+     gn 5 |R| 4.944e-06 |Q^T R| 6.51e-16
+start s 7.223500 res 6.5e-16 V 8.0033843 Gam [0.9408,1.0430] ratio 1.109 mean 1.00104 DeT 2e-07 maxres 1.7e-05 rms 4.9e-06 g/4 [1.00,1.00] aniso 1.00
+  0 s 6.83514 it 6 res 2e-11  V 8.0033633 Gam [0.8934,1.0663] ratio 1.194 mean 1.00303 DeT 5e-06 maxres 5.7e-04 rms 1.5e-04 g/4 [0.99,1.01] aniso 1.01 t=17
+  1 s 6.45816 it 6 res 3e-10  V 8.0009023 Gam [0.8492,1.0851] ratio 1.278 mean 1.00547 DeT 2e-05 maxres 4.9e-03 rms 1.0e-03 g/4 [0.98,1.02] aniso 1.01 t=18
+  2 s 6.08886 it 4 res 2e-10  V 7.9992011 Gam [0.8064,1.1024] ratio 1.367 mean 1.00807 DeT 2e-04 maxres 2.1e-02 rms 3.8e-03 g/4 [0.96,1.04] aniso 1.01 t=19
+  3 s 5.57627 it 5 res 4e-10  V 8.0180684 Gam [0.7521,1.1251] ratio 1.496 mean 1.01050 DeT 1e-03 maxres 7.3e-02 rms 1.2e-02 g/4 [0.92,1.05] aniso 1.02 t=19
+  4 s 4.87674 it 6 res 4e-10  V 8.1172586 Gam [0.6778,1.1572] ratio 1.707 mean 1.01006 DeT 4e-03 maxres 1.9e-01 rms 3.4e-02 g/4 [0.86,1.08] aniso 1.04 t=20
+  5 s 4.23272 it 11 res 1e-05  V 8.3412758 Gam [0.5960,1.1913] ratio 1.999 mean 1.00359 DeT 7e-03 maxres 3.7e-01 rms 6.2e-02 g/4 [0.76,1.12] aniso 1.06 t=27
+halved 0.09799999999999999 res 5.1e-05
+halved 0.048999999999999995 res 1.9e-05
+  8 s 4.09664 it 7 res 4e-10  V 8.4092855 Gam [0.5730,1.2002] ratio 2.094 mean 1.00160 DeT 9e-03 maxres 4.4e-01 rms 6.9e-02 g/4 [0.73,1.13] aniso 1.07 t=41
+  9 s 3.96012 it 5 res 7e-10  V 8.5141001 Gam [0.5540,1.2082] ratio 2.181 mean 0.99795 DeT 1e-02 maxres 4.8e-01 rms 7.7e-02 g/4 [0.71,1.14] aniso 1.08 t=42
+passed 4.0
+phi 1e-01 6e-02 8e-03 1e-03 3e-04 | g 4e+00 2e-01 4e-02 6e-03 6e-04

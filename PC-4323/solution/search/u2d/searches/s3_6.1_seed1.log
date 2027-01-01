@@ -1,0 +1,5 @@
+n=3 beta 6.100 start 45 t 17: V 7.90925189 Gam [0.43822,1.22407] ratio 2.7933 axis(0,pi/n) 0.4382 1.2241 centre 0.8430 | hol 1e-01 angtail 5e-03 tails 2e-08 2e-03 (not resolved)
+n=3 beta 6.100 start 185 t 77: V 7.91021073 Gam [0.40692,1.21394] ratio 2.9832 axis(0,pi/n) 1.2139 0.4069 centre 0.8517 | hol 9e-05 angtail 1e-08 tails 4e-07 4e-09 
+<run root>/scripts/u2dtest/u2d.py:51: RuntimeWarning: invalid value encountered in log
+  E3[B.bd]=(u-np.log(2*v))[B.bd]; o=[E1,E2,E3]
+n=3 beta 6.100 seed 1: 674 starts, t 300 s; {'round': 273, 'div': 375, 'radial': 0, 'new': 25, 'bad': 0} distinct candidates 2

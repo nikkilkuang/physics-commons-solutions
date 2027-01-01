@@ -1,0 +1,17 @@
+restart beta 6.792437 it 1 3e-11 V 7.96233665 Gam [0.61641,1.19397] ratio 1.9370 axis(0,pi/n) 1.1940 0.6164 centre 0.8713 | hol 7e-10 angtail 2e-10
+  0 beta 6.664911 db/ds -0.630 it 2 V 7.95460382 Gam [0.58618,1.20018] ratio 2.0474 axis(0,pi/n) 1.2002 0.5862 centre 0.8652 | hol 9e-10 angtail 2e-10 ds 0.010 t 19 
+  1 beta 6.491169 db/ds -0.607 it 3 V 7.94267617 Gam [0.54107,1.20781] ratio 2.2322 axis(0,pi/n) 1.2078 0.5411 centre 0.8580 | hol 2e-09 angtail 2e-10 ds 0.014 t 31 
+  2 beta 6.258687 db/ds -0.558 it 3 V 7.92421062 Gam [0.46999,1.21474] ratio 2.5846 axis(0,pi/n) 1.2147 0.4700 centre 0.8514 | hol 7e-08 angtail 1e-10 ds 0.020 t 42 
+  angle 0.80 halved ds 0.0098
+  4 beta 6.152688 db/ds -0.508 it 3 V 7.91495070 Gam [0.43021,1.21513] ratio 2.8245 axis(0,pi/n) 1.2151 0.4302 centre 0.8508 | hol 4e-07 angtail 1e-10 ds 0.010 t 64 
+  5 beta 6.060322 db/ds -0.401 it 3 V 7.90661157 Gam [0.38640,1.21191] ratio 3.1364 axis(0,pi/n) 1.2119 0.3864 centre 0.8532 | hol 5e-06 angtail 1e-10 ds 0.010 t 75 
+  angle 0.85 halved ds 0.0049
+  7 beta 6.025070 db/ds -0.306 it 2 V 7.90342109 Gam [0.36365,1.20848] ratio 3.3232 axis(0,pi/n) 1.2085 0.3637 centre 0.8560 | hol 1e-05 angtail 9e-11 ds 0.005 t 96 
+  8 beta 6.001022 db/ds -0.172 it 3 V 7.90127545 Gam [0.34075,1.20369] ratio 3.5324 axis(0,pi/n) 1.2037 0.3408 centre 0.8599 | hol 6e-05 angtail 9e-11 ds 0.005 t 108 
+  9 beta 5.991828 db/ds -0.009 it 3 V 7.90047548 Gam [0.31866,1.19774] ratio 3.7587 axis(0,pi/n) 1.1977 0.3187 centre 0.8648 | hol 2e-04 angtail 1e-09 ds 0.005 t 118 
+ 10 beta 5.999378 db/ds +0.159 it 3 V 7.90109573 Gam [0.29838,1.19115] ratio 3.9920 axis(0,pi/n) 1.1911 0.2984 centre 0.8704 | hol 5e-04 angtail 2e-08 ds 0.005 t 130 
+ 11 beta 6.022812 db/ds +0.309 it 3 V 7.90293274 Gam [0.28044,1.18456] ratio 4.2239 axis(0,pi/n) 1.1846 0.2804 centre 0.8761 | hol 2e-03 angtail 2e-07 ds 0.005 t 140 
+ 12 beta 6.059588 db/ds +0.430 it 3 V 7.90565523 Gam [0.26471,1.17847] ratio 4.4520 axis(0,pi/n) 1.1785 0.2647 centre 0.8815 | hol 5e-03 angtail 1e-06 ds 0.005 t 151 
+ 13 beta 6.106919 db/ds +0.525 it 3 V 7.90895579 Gam [0.25067,1.17317] ratio 4.6801 axis(0,pi/n) 1.1732 0.2507 centre 0.8864 | hol 9e-03 angtail 7e-06 ds 0.005 t 162 
+ 14 beta 6.162424 db/ds +0.598 it 3 V 7.91260454 Gam [0.23766,1.16880] ratio 4.9180 axis(0,pi/n) 1.1688 0.2377 centre 0.8906 | hol 2e-02 angtail 3e-05 ds 0.005 t 177 
+ 15 beta 6.224188 db/ds +0.653 it 3 V 7.91644356 Gam [0.22493,1.16550] ratio 5.1816 axis(0,pi/n) 1.1655 0.2249 centre 0.8939 | hol 7e-02 angtail 8e-05 ds 0.005 t 189 

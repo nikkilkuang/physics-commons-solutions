@@ -1,0 +1,5 @@
+n=2 beta 4.020 start 2 t 3: V 8.00000008 Gam [0.99858,1.00426] ratio 1.0057 axis(0,pi/n) 0.9986 1.0043 centre 0.9986 | hol 3e-12 angtail 3e-10 tails 2e-15 2e-10 
+<run root>/scripts/u2d/u2d.py:51: RuntimeWarning: invalid value encountered in log
+  E3[B.bd]=(u-np.log(2*v))[B.bd]; o=[E1,E2,E3]
+   not confirmed (start 4616): coarse grid V 5.54764680 Gam [0.09211,2.24435] ratio 24.3658 axis(0,pi/n) 2.0645 2.1976 centre 0.3484 | hol 1e+01 angtail 2e-01 -> finer grid no convergence (6e+00)
+n=2 beta 4.020 seed 42: 8004 starts, t 3000 s; {'round': 2477, 'div': 3477, 'radial': 0, 'new': 2048, 'bad': 1} distinct candidates 1

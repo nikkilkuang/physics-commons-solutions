@@ -1,0 +1,44 @@
+{
+ "prog": "finite.py",
+ "programs_and_data": {
+  "ubar.json": "46a7c2eb855444aaf1e12f74",
+  "fields.py": "e9b8a28f5c3a30dcb5e86af1",
+  "sup.py": "9d778fb59749e5cb28b33515",
+  "cover.py": "1b17101cebc57c6d29b0882c",
+  "sup2.py": "e3bf6d6aae84397e5efe4c22",
+  "residual.py": "e88ce4ccbcbe9fa8b8823e4e",
+  "trial.py": "9bfcb32e71022d7fccb19242",
+  "finite.py": "3f11a403d9a4b1baba1d75cc",
+  "tailbound.py": "b960f7e82223527ae1acaad5"
+ },
+ "used": {
+  "finite.npz": "904a645fd6b964186e847e4d",
+  "cover_fields.json": "c8ffc043dbc44a7d16a7a1a8"
+ },
+ "beta": 8,
+ "w": [
+  1,
+  1,
+  0.5
+ ],
+ "tau1": 0.1729233359543956,
+ "RN_X": 7.298461359434613,
+ "rh": 5.3810485919928235e-08,
+ "hX": 1.68709710193388,
+ "n1": 125,
+ "n2": 120,
+ "tail": [
+  [
+   111377399798089800599712,
+   108165301506562285129
+  ],
+  [
+   173518546532577481091352,
+   108165301506562285129
+  ],
+  [
+   67743341758561823860702,
+   108165301506562285129
+  ]
+ ]
+}

@@ -1,0 +1,18 @@
+largest residuals of the 5D Einstein and Maxwell-Chern-Simons equations at random points, orthonormal scale
+Theorem 3, n= 2 (K=520): Einstein 3.6e-9   Maxwell 3.9e-7   | Ricci >= 0.14   max|d_theta A(K)| 1.0    | controls: opposite orientation 0.53    gamma_B changed by 1% 0.0051  | ok
+Theorem 3, n= 3 (K=240): Einstein 2.0e-8   Maxwell 1.7e-6   | Ricci >= 0.085  max|d_theta A(K)| 1.5    | controls: opposite orientation 1.6     gamma_B changed by 1% 0.0036  | ok
+Theorem 3, n= 4 (K=200): Einstein 2.8e-9   Maxwell 1.1e-7   | Ricci >= 0.098  max|d_theta A(K)| 0.26   | controls: opposite orientation 0.55    gamma_B changed by 1% 0.004   | ok
+Theorem 3, n= 5 (K=200): Einstein 4.2e-9   Maxwell 1.2e-7   | Ricci >= 0.11   max|d_theta A(K)| 1.7    | controls: opposite orientation 2.3     gamma_B changed by 1% 0.0052  | ok
+Theorem 3, n= 6 (K=200): Einstein 1.6e-9   Maxwell 1.7e-7   | Ricci >= 0.15   max|d_theta A(K)| 0.99   | controls: opposite orientation 1.3     gamma_B changed by 1% 0.0039  | ok
+Theorem 3, n= 7 (K=200): Einstein 9.4e-9   Maxwell 1.9e-7   | Ricci >= 0.13   max|d_theta A(K)| 1.9    | controls: opposite orientation 4.1     gamma_B changed by 1% 0.0072  | ok
+Theorem 3, n= 8 (K=200): Einstein 1.9e-9   Maxwell 7.6e-8   | Ricci >= 0.13   max|d_theta A(K)| 1.7    | controls: opposite orientation 4.2     gamma_B changed by 1% 0.0048  | ok
+Theorem 3, n= 9 (K=200): Einstein 1.7e-9   Maxwell 1.3e-7   | Ricci >= 0.11   max|d_theta A(K)| 0.41   | controls: opposite orientation 0.67    gamma_B changed by 1% 0.0074  | ok
+Theorem 3, n=10 (K=200): Einstein 5.1e-10  Maxwell 3.4e-8   | Ricci >= 0.099  max|d_theta A(K)| 0.085  | controls: opposite orientation 0.11    gamma_B changed by 1% 0.0061  | ok
+Theorem 3, n=11 (K=200): Einstein 1.7e-9   Maxwell 6.9e-8   | Ricci >= 0.13   max|d_theta A(K)| 0.79   | controls: opposite orientation 1.6     gamma_B changed by 1% 0.014   | ok
+Theorem 3, n=12 (K=200): Einstein 3.5e-9   Maxwell 5.4e-8   | Ricci >= 0.21   max|d_theta A(K)| 1.1    | controls: opposite orientation 2.9     gamma_B changed by 1% 0.0052  | ok
+Theorem 3, n=13 (K=200): Einstein 4.6e-10  Maxwell 4.0e-8   | Ricci >= 0.072  max|d_theta A(K)| 0.11   | controls: opposite orientation 0.3     gamma_B changed by 1% 0.0011  | ok
+Theorem 3, n=14 (K=200): Einstein 1.9e-10  Maxwell 9.4e-9   | Ricci >= 0.081  max|d_theta A(K)| 0.084  | controls: opposite orientation 0.13    gamma_B changed by 1% 0.0081  | ok
+Theorem 3, n=15 (K=200): Einstein 9.1e-11  Maxwell 3.4e-9   | Ricci >= 0.08   max|d_theta A(K)| 0.038  | controls: opposite orientation 0.91    gamma_B changed by 1% 0.017   | ok
+Theorem 3, n=16 (K=200): Einstein 4.7e-12  Maxwell 1.3e-10  | Ricci >= 0.079  max|d_theta A(K)| 0.3    | controls: opposite orientation 0.74    gamma_B changed by 1% 0.0067  | ok
+Theorem 5:             Einstein 2.0e-11  Maxwell 1.0e-13  | Ricci >= 0.27   | control: gamma_B changed by 1% 0.003   | ok
+ALL OK

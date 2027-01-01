@@ -1,0 +1,12 @@
+n=3 beta 3.900 start 0 t 1: V 7.99300978 Gam [0.75587,1.20534] ratio 1.5946 axis(0,pi/n) 0.7559 0.9022 centre 1.2053 | hol 3e-09 angtail 3e-09 tails 6e-15 1e-09 
+   depends on |w| only (start 29): coarse grid V 7.48288272 Gam [0.34462,2.48797] ratio 7.2195 axis(0,pi/n) 2.4879 2.4879 centre 0.3446 | hol 4e-02 angtail 2e-16
+n=3 beta 3.900 start 66 t 27: V 7.94961419 Gam [0.50092,1.64304] ratio 3.2800 axis(0,pi/n) 0.7014 0.7014 centre 1.6430 | hol 6e-07 angtail 1e-07 tails 1e-11 3e-08 
+<run root>/scripts/u2dtest/u2d.py:51: RuntimeWarning: invalid value encountered in log
+  E3[B.bd]=(u-np.log(2*v))[B.bd]; o=[E1,E2,E3]
+n=3 beta 3.900 start 134 t 56: V 7.90516172 Gam [0.39313,1.97242] ratio 5.0173 axis(0,pi/n) 0.5965 0.3931 centre 1.9724 | hol 2e-03 angtail 5e-05 tails 1e-09 1e-05 
+   depends on |w| only (start 247): coarse grid V 7.12467879 Gam [0.17591,4.92705] ratio 28.0086 axis(0,pi/n) 0.1759 0.1759 centre 4.9270 | hol 2e+00 angtail 5e-16
+n=3 beta 3.900 start 349 t 138: V 7.86505514 Gam [0.33106,2.24691] ratio 6.7869 axis(0,pi/n) 0.5288 0.5291 centre 2.2469 | hol 3e-02 angtail 5e-04 tails 1e-08 1e-04 (not resolved)
+   depends on |w| only (start 362): coarse grid V 7.48288272 Gam [0.34462,2.48797] ratio 7.2195 axis(0,pi/n) 2.4879 2.4879 centre 0.3446 | hol 4e-02 angtail 2e-16
+   depends on |w| only (start 399): coarse grid V 7.12467879 Gam [0.17591,4.92705] ratio 28.0086 axis(0,pi/n) 0.1759 0.1759 centre 4.9270 | hol 2e+00 angtail 7e-16
+   depends on |w| only (start 574): coarse grid V 7.48288272 Gam [0.34462,2.48797] ratio 7.2195 axis(0,pi/n) 2.4879 2.4879 centre 0.3446 | hol 4e-02 angtail 2e-16
+n=3 beta 3.900 seed 1: 792 starts, t 300 s; {'round': 142, 'div': 472, 'radial': 5, 'new': 172, 'bad': 0} distinct candidates 4

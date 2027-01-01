@@ -1,0 +1,17 @@
+n =  2   min Gamma = 3.9939 (x = 0.753, theta = 0.00)   max Gamma = 5.5191 (x = 0.000, theta = 0.00)   ratio 1.3819
+n =  3   min Gamma = 1.8401 (x = 1.000, theta = 0.00)   max Gamma = 3.5136 (x = 0.000, theta = 0.00)   ratio 1.9094
+n =  4   min Gamma = 1.1851 (x = 1.000, theta = 0.00)   max Gamma = 3.0511 (x = 0.000, theta = 0.00)   ratio 2.5747
+n =  5   min Gamma = 0.8745 (x = 1.000, theta = 0.00)   max Gamma = 2.9217 (x = 0.000, theta = 0.00)   ratio 3.3412
+n =  6   min Gamma = 0.6942 (x = 1.000, theta = 0.00)   max Gamma = 2.9204 (x = 0.000, theta = 0.00)   ratio 4.2067
+n =  7   min Gamma = 0.5777 (x = 1.000, theta = 0.00)   max Gamma = 2.9801 (x = 0.000, theta = 0.00)   ratio 5.1589
+n =  8   min Gamma = 0.4967 (x = 1.000, theta = 0.00)   max Gamma = 3.0711 (x = 0.000, theta = 0.00)   ratio 6.1825
+n =  9   min Gamma = 0.4376 (x = 1.000, theta = 0.00)   max Gamma = 3.1785 (x = 0.000, theta = 0.00)   ratio 7.2633
+n = 10   min Gamma = 0.3926 (x = 1.000, theta = 0.00)   max Gamma = 3.2941 (x = 0.000, theta = 0.00)   ratio 8.3900
+n = 11   min Gamma = 0.3573 (x = 1.000, theta = 0.00)   max Gamma = 3.4136 (x = 0.000, theta = 0.00)   ratio 9.5539
+n = 12   min Gamma = 0.3288 (x = 1.000, theta = 0.00)   max Gamma = 3.5344 (x = 0.000, theta = 0.00)   ratio 10.7483
+n = 13   min Gamma = 0.3054 (x = 1.000, theta = 0.00)   max Gamma = 3.6549 (x = 0.000, theta = 0.00)   ratio 11.9684
+n = 14   min Gamma = 0.2857 (x = 1.000, theta = 0.00)   max Gamma = 3.7743 (x = 0.000, theta = 0.00)   ratio 13.2104
+n = 15   min Gamma = 0.2690 (x = 1.000, theta = 0.00)   max Gamma = 3.8921 (x = 0.000, theta = 0.00)   ratio 14.4712
+n = 16   min Gamma = 0.2545 (x = 1.000, theta = 0.00)   max Gamma = 4.0080 (x = 0.000, theta = 0.00)   ratio 15.7485
+numbers of Section 17, Remark 1: n = 2: 3.994 to 5.519, ratio 1.382; n = 16: 15.75; the ratio increases with n: [True, True, True, True, True]
+ALL OK

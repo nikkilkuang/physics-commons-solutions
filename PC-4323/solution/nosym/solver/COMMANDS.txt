@@ -1,0 +1,9 @@
+How the numerical horizon without Killing field (../coef_nosym.npz) was computed (30 Dec 2026).  All programs are run in one directory; outputs of the runs are the .txt files here.
+OPENBLAS_NUM_THREADS=5
+python3 run_kb.py 6 32 0.6452 0.88445 0.15 12 1.02           -> kb6.txt, kb_n6_K32.pkl      branch H_6(xi) (invariant under K=6d1+d2) from the electric family to xi>1; sign of the determinant and singular values of the linearisation in the sectors of charge j=1..12 under K
+python3 nullv.py 6 32 48 4                                   -> nv6_4b.txt                  the two zero modes with j=4: coupling xi*, linearised DeTurck vector (tends to 0: not a gauge artefact), part that is not a Lie derivative
+python3 br3.py 6 32 32 4 1 4 0.06 12                         -> br_6_32.txt, br_n6_K32_j4_1.pkl   branch with broken K from xi*=0.98871
+python3 at1.py br_n6_K32_j4_1.pkl 1.0 32,4 40,5 48,6 56,7    -> at1_n6.txt                  Newton's method at xi=1, increasing resolution (degree K of the harmonics, number of Fourier modes along K)
+python3 at2.py nosym_br_n6_K32_j4_1_K56_S7.npz 64,8 72,9     -> at2_n6.txt                  continued to K=64, 72
+python3 h6.py                                                -> H6_K64.npz                  H_6 at xi=1 with the same code
+python3 export.py nosym_n6_j4_K72_S9.npz ../coef_nosym.npz ; python3 export.py H6_K64.npz ../coef_H6.npz        lists of coefficients

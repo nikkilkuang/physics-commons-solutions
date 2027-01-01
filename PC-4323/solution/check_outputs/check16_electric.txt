@@ -1,0 +1,40 @@
+OK    equations (1.8), (1.9) with A = 0 determine all second derivatives except the trace-free part h of Hess psi
+OK    d(psi^2 V^3 kap) = 0  (kap = k/(psi^2 V^3), k constant)
+OK    (16.2) Gauss curvature of B
+OK    (16.2) Lap_B psi and Lap_B V
+OK    (16.2) trace-free Hessian of V = -(2V/psi) (trace-free Hessian of psi)
+OK    (16.4) gradient of omega
+OK    (16.5) div N
+OK    Remark 1: dP = 2 psi M+ p
+OK    Remark 1: dY = -16 psi^3 V^2 M+ u
+OK    identity (a) of Lemma 16.2
+OK       control: a changed coefficient (1 per cent) is detected in (a)
+OK    identity (b) of Lemma 16.2
+OK       control: a changed coefficient (1 per cent) is detected in (b)
+OK    (16.7) divergence of W, c an arbitrary constant
+OK       control: 3 psi replaced by 2 psi is detected
+OK    (16.6) (and so Lemma 16.1) for v = al p + be u, al, be arbitrary functions of (psi,V)
+OK    Lemma 16.3: leading principal minors of 8Q = 16, 1648, 2560, 9232, 99072
+OK    (16.8): Phi = -2 S/psi with the vector S of (16.4)
+OK    (16.9), 1st line: derivatives of a
+OK    (16.9), 2nd line: derivatives of u
+OK    (16.9), 3rd line: derivatives of sigma and delta
+OK    (16.9), 4th line: derivative of n
+OK    (16.9), 5th line: derivative of w
+OK    (16.11) from the 3-dimensional metric: divergence of W = psi^8 J
+OK       control: 13 replaced by 13.1 in 8Q is detected
+OK       control: 15/4 replaced by 3.74 is detected
+OK    (16.9), 5th line follows from w = (a ubar - abar u)/2 and the other lines
+OK    Lemma 16.3, table: d[A_1], ..., d[A_7]
+OK    J = 4 A_1 + 4 A_2 - 2 A_3 + 3 A_4 + 5 A_5 + 3 A_6 - 6 A_7
+OK    Lemma 16.3, the sum of the table
+OK    Lemma 16.3, the two relations for Re(Phi wbar abar), Re(Phi wbar ubar)
+OK    (16.11) from the structure equations (16.9)
+OK       control: the coefficient 5 of w^2 u in J replaced by 4 is detected
+OK    (16.17) gradient of xi (for general N, omega)
+OK    16.5: Lie derivative of gamma along the horizontal lift of xi: horizontal part = (2 J N - omega g)/V
+OK    16.5: its KK part = 2 V xi(V) = 2 V omega, its mixed part = V^2 iota_xi d eta
+OK    family: P = b + 1/b, Y = 4 b^4
+OK    family: equations on B (metric dl^2 + W^2 dtheta^2) and N = 0 (psi_ll - psi_l W_l/W = psi_l V_l/V)
+OK    family, general K: N = 0, i.e. psi_ll - psi_l W_l/W = psi_l V_l/V
+ALL OK

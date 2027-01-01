@@ -1,0 +1,24 @@
+{
+ "prog": "cover.py",
+ "programs_and_data": {
+  "ubar.json": "46a7c2eb855444aaf1e12f74",
+  "fields.py": "e9b8a28f5c3a30dcb5e86af1",
+  "sup.py": "9d778fb59749e5cb28b33515",
+  "cover.py": "1b17101cebc57c6d29b0882c",
+  "sup2.py": "e3bf6d6aae84397e5efe4c22",
+  "residual.py": "e88ce4ccbcbe9fa8b8823e4e",
+  "trial.py": "9bfcb32e71022d7fccb19242",
+  "finite.py": "3f11a403d9a4b1baba1d75cc",
+  "tailbound.py": "b960f7e82223527ae1acaad5"
+ },
+ "used": {},
+ "rho": 1.5,
+ "data": {
+  "G": 1999.5023422241213,
+  "B": 15.99978691339493,
+  "c": 59.99726015329362,
+  "er": 4.999274320900441,
+  "z": 39.97860455513001,
+  "ra": 0.01
+ }
+}

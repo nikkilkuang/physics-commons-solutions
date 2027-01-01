@@ -1,0 +1,75 @@
+Re-run by the submitter (2027-01-01) from an empty copy of the shipped `solution/`, in a new virtual environment made
+from `solution/requirements.txt` (Python 3.12.12; llvmlite 0.44.0, mpmath 1.3.0, numba 0.61.2, numpy 2.2.6, python-flint 0.9.0, scipy 1.15.3, sympy 1.14.0), with HOME and TMPDIR set to empty folders, on 8 cores of a
+shared machine, with the venv first in PATH (so that `python3` is the venv's Python):
+  1. `./run_short_checks.sh` in `solution/`;
+  2. `./run_all.sh 8 3 4 5 6 7 8 9 10 11 12 13 14 15 16` in `solution/one_u1/` (Theorem 3 for n = 3..16; n = 2 needs about 45 min and
+     11 GB and was re-run in our review).
+
+venv and pip install: exit status 0
+
+## 1. run_short_checks.sh: exit status 0, 387 s
+
+25 programs and runs: 24 as recorded, 1 as recorded up to digits of printed numbers, 0 different. Its output:
+
+```
+as recorded: check1_equations.py 
+as recorded: check2_no_symmetry.py 
+as recorded: check3_u1sq_reduction.py 
+as recorded: check3b_symbolic.py 
+as recorded: check4_family.py 
+as recorded: check4_family.py control
+as recorded: check5_completeness.py 
+as recorded: check6_so3.py 
+as recorded: verify_family_5d.py 
+as recorded: check7_one_u1_reduction.py 
+as recorded: check8_magnetic_one_u1.py 
+as recorded: check9_connected_sum.py 
+as recorded: connected_sum/check10_program.py 
+as recorded: check11_local.py 
+as recorded: check12_dyonic_topology.py 
+as recorded: check13_weak_magnetic.py 
+as recorded: check14_gluings.py 
+as recorded: check15_one_u1_program.py  (digits differ)
+as recorded: check16_electric.py 
+as recorded: check17_theorem8_run.py 
+as recorded: check18_gap.py 
+as recorded: check19_electric_currents.py 
+as recorded: check20_electric_certificate.py 
+as recorded: verify_one_u1_5d.py 
+as recorded: one_u1/gamma_range.py 
+ALL VERDICTS AS RECORDED, some digits differ
+```
+
+Program marked "(digits differ)", run again with the same settings: `check15_one_u1_program`; difference from the recorded output (`<` recorded, `>` re-run; time stamps removed):
+
+```
+42c42
+<    adjoint    1.21e-15 < 1e-09   ok
+---
+>    adjoint    1.22e-15 < 1e-09   ok
+```
+
+## 2. one_u1/run_all.sh: exit status 0, 185 s
+
+| n | last line of out_n<n>.txt | equal to the shipped out_n<n>.txt without the time stamps | ... and without the number of parts of part 1 |
+|---|---|---|---|
+| 3 | RESULT n=3: PROVED | no | yes |
+| 4 | RESULT n=4: PROVED | no | yes |
+| 5 | RESULT n=5: PROVED | no | yes |
+| 6 | RESULT n=6: PROVED | no | yes |
+| 7 | RESULT n=7: PROVED | no | yes |
+| 8 | RESULT n=8: PROVED | no | yes |
+| 9 | RESULT n=9: PROVED | no | yes |
+| 10 | RESULT n=10: PROVED | no | yes |
+| 11 | RESULT n=11: PROVED | no | yes |
+| 12 | RESULT n=12: PROVED | no | yes |
+| 13 | RESULT n=13: PROVED | no | yes |
+| 14 | RESULT n=14: PROVED | no | yes |
+| 15 | RESULT n=15: PROVED | no | yes |
+| 16 | RESULT n=16: PROVED | no | yes |
+
+Last line of run_all.sh: ALL PROVED
+
+The rewritten files `one_u1/data/part1_n*.json`, `part2_n*.json`, `part2_n*.npy` for n = 3..16: 28 byte for byte equal to the shipped ones, 14 different (part1_n10.json, part1_n11.json, part1_n12.json, part1_n13.json, part1_n14.json, part1_n15.json, part1_n16.json, part1_n3.json, part1_n4.json, part1_n5.json, part1_n6.json, part1_n7.json, part1_n8.json, part1_n9.json), 0 missing. (The stored files were written with 10 processes, these with 8: part 1 is split into parts whose number depends on the number of processes, so its ball enclosures differ in their last digits; part 2 and the printed results do not depend on it.)
+
+Result: both end as expected.

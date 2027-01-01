@@ -1,0 +1,16 @@
+OK      (a) (1.5) = e^{3u} * third equation of (17.1)
+OK      (a) (1.6) = fourth equation of (17.1) + (third equation) g
+OK      (a) star_gamma = e^{-u} star_g on 1-forms
+OK      (a) div_gamma b = e^{2u}( div_g b - <du,b>_g ), so div_gamma b = 0 iff d(e^{-u} star_g b) = 0
+OK      (b) (17.1) is invariant under g -> M^2 g, e -> e/M, f0 -> f0/M^2
+OK      (c) the frame has curl n = kappa0 n, div n = 0, nabla_n n = 0
+OK      (c) Ric(n,n) = kappa0^2/2 - 2 mu^2
+OK      (c) <R(e1,n)n,e2> = -2 mu tau (and symmetric), <R(e1,n)n,e1> = <R(e2,n)n,e2>
+OK      (c) <R(e1,n)n,e2> = Ric(e1,e2)
+OK      (c) with tau = 0: {Ric(n,e1), Ric(n,e2)} = {+-2 mu p2, +-2 mu p1}
+OK      (c) with tau = p1 = p2 = 0: Ric = diag(kappa0^2/2 - 2 mu^2, 0, 0)
+OK      (c) third equation of (17.1) for u = 0: 0 = -2 + 2 e^2 + |b|^2
+OK      (c) mu^2 = (3 e^2 + |b|^2)/4 > 0 and Ric(e1,e1) = e^2/2 + |b|^2 > 0 (from (17.1)), a contradiction to Ric(e1,e1) = 0 for every e >= 0
+OK      (c) b = 0: e^2 = 1, Ric = g/2, all sectional curvatures (Ric_ii + Ric_jj - Ric_kk)/2 = 1/4
+OK      (d) wrong coefficients are detected in (a) and (c)
+ALL OK

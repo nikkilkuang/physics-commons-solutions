@@ -1,0 +1,39 @@
+# python3 run_search.py 900 r3 9 8   (numpy warnings removed)
+Wed Dec 30 23:11:40 UTC 2026
+m=1 dyonic=False {'n': 3019, 'conv': 2497, 'D': 2462, 'D_refined': 35, 'vol': 0, 'cand': 0, 'bad': 0}
+m=1 dyonic=True {'n': 1630, 'conv': 1122, 'D': 1117, 'D_refined': 5, 'vol': 0, 'cand': 0, 'bad': 0}
+m=2 dyonic=False {'n': 4221, 'conv': 3124, 'D': 3124, 'D_refined': 0, 'vol': 0, 'cand': 0, 'bad': 0}
+m=2 dyonic=True {'n': 2062, 'conv': 1276, 'D': 1261, 'D_refined': 9, 'vol': 6, 'cand': 0, 'bad': 0}
+m=3 dyonic=False {'n': 1808, 'conv': 1469, 'D': 1372, 'D_refined': 78, 'vol': 0, 'cand': 0, 'bad': 19}
+m=3 dyonic=True {'n': 1666, 'conv': 1018, 'D': 988, 'D_refined': 28, 'vol': 0, 'cand': 0, 'bad': 2}
+m=4 dyonic=False {'n': 3683, 'conv': 2168, 'D': 2168, 'D_refined': 0, 'vol': 0, 'cand': 0, 'bad': 0}
+all {'n': 18089, 'conv': 12674, 'D': 12492, 'D_refined': 155, 'vol': 6, 'cand': 0, 'bad': 21}
+bad m=3 dyonic=True res 1.2e-04 -> 6.6e-05 {'vol': 0.9999992, 'G': (0.9641, 1.0962), 'aV': 0.233785, 'br': 0.4258005, 'tail': 0.0918311}
+bad m=3 dyonic=False res 2.0e-05 -> 1.0e-06 {'vol': 1.0000001, 'G': (0.8388, 1.1926), 'aV': 0.0, 'br': 0.1267275, 'tail': 0.1761372}
+bad m=3 dyonic=False res 2.0e-05 -> 1.2e-06 {'vol': 1.0000001, 'G': (0.8387, 1.1926), 'aV': 0.0, 'br': 0.1473548, 'tail': 0.1761465}
+bad m=3 dyonic=False res 2.0e-05 -> 1.2e-06 {'vol': 1.0000001, 'G': (0.8388, 1.1926), 'aV': 0.0, 'br': 0.1454486, 'tail': 0.1761416}
+bad m=3 dyonic=False res 2.0e-05 -> 1.2e-06 {'vol': 1.0000001, 'G': (0.8388, 1.1926), 'aV': 0.0, 'br': 0.1260056, 'tail': 0.1761091}
+bad m=3 dyonic=False res 2.0e-05 -> 1.0e-06 {'vol': 1.0000001, 'G': (0.8389, 1.1926), 'aV': 0.0, 'br': 0.1113926, 'tail': 0.1761102}
+bad m=3 dyonic=False res 2.0e-05 -> 1.0e-06 {'vol': 1.0000001, 'G': (0.8389, 1.1926), 'aV': 0.0, 'br': 0.1077819, 'tail': 0.1761013}
+bad m=3 dyonic=True res 2.0e-05 -> 1.2e-06 {'vol': 1.0000001, 'G': (0.8389, 1.1925), 'aV': 1.18e-05, 'br': 0.1124174, 'tail': 0.1760858}
+bad m=3 dyonic=False res 2.0e-05 -> 1.1e-06 {'vol': 1.0000001, 'G': (0.8389, 1.1925), 'aV': 0.0, 'br': 0.108272, 'tail': 0.1760876}
+bad m=3 dyonic=False res 2.0e-05 -> 1.1e-06 {'vol': 1.0000001, 'G': (0.8386, 1.1927), 'aV': 0.0, 'br': 0.1749424, 'tail': 0.1762298}
+bad m=3 dyonic=False res 2.0e-05 -> 1.1e-06 {'vol': 1.0000001, 'G': (0.8389, 1.1925), 'aV': 0.0, 'br': 0.100654, 'tail': 0.1760731}
+bad m=3 dyonic=False res 2.0e-05 -> 1.0e-06 {'vol': 1.0000001, 'G': (0.8389, 1.1925), 'aV': 0.0, 'br': 0.0976911, 'tail': 0.1760761}
+bad m=3 dyonic=False res 2.0e-05 -> 1.1e-06 {'vol': 1.0000001, 'G': (0.8389, 1.1925), 'aV': 0.0, 'br': 0.0996715, 'tail': 0.1760661}
+bad m=3 dyonic=False res 2.0e-05 -> 1.0e-06 {'vol': 1.0000001, 'G': (0.8389, 1.1925), 'aV': 0.0, 'br': 0.0941776, 'tail': 0.1760715}
+bad m=3 dyonic=False res 2.0e-05 -> 1.1e-06 {'vol': 1.0000001, 'G': (0.839, 1.1925), 'aV': 0.0, 'br': 0.0927864, 'tail': 0.17606}
+bad m=3 dyonic=False res 2.0e-05 -> 1.0e-06 {'vol': 1.0000001, 'G': (0.839, 1.1925), 'aV': 0.0, 'br': 0.0898437, 'tail': 0.1760554}
+bad m=3 dyonic=False res 2.0e-05 -> 1.0e-06 {'vol': 1.0000001, 'G': (0.839, 1.1925), 'aV': 0.0, 'br': 0.0874285, 'tail': 0.176048}
+bad m=3 dyonic=False res 2.1e-05 -> 1.1e-06 {'vol': 1.0000002, 'G': (0.8388, 1.1926), 'aV': 0.0, 'br': 0.1381639, 'tail': 0.1761507}
+bad m=3 dyonic=False res 2.1e-05 -> 1.3e-06 {'vol': 1.0000002, 'G': (0.8389, 1.1925), 'aV': 0.0, 'br': 0.1141593, 'tail': 0.1760671}
+bad m=3 dyonic=False res 2.3e-05 -> 2.8e-06 {'vol': 1.0000004, 'G': (0.839, 1.1923), 'aV': 0.0, 'br': 0.1306825, 'tail': 0.1758633}
+bad m=3 dyonic=False res 5.3e-05 -> 1.5e-05 {'vol': 1.0000014, 'G': (0.8401, 1.1906), 'aV': 0.0, 'br': 0.175511, 'tail': 0.1744912}
+vol m=2 dyonic=True res 7.8e-04 -> 2.4e-05 {'vol': 0.9999986, 'G': (0.8487, 1.2731), 'aV': 0.2835244, 'br': 0.6725908, 'tail': 0.2414922}
+vol m=2 dyonic=True res 8.3e-04 -> 2.4e-05 {'vol': 0.9999986, 'G': (0.8485, 1.2732), 'aV': 0.2832354, 'br': 0.6714989, 'tail': 0.2415121}
+vol m=2 dyonic=True res 7.7e-04 -> 2.4e-05 {'vol': 0.9999987, 'G': (0.8486, 1.2731), 'aV': 0.2833036, 'br': 0.6530836, 'tail': 0.241492}
+vol m=2 dyonic=True res 7.9e-04 -> 2.4e-05 {'vol': 0.9999987, 'G': (0.8485, 1.2732), 'aV': 0.2830906, 'br': 0.6447043, 'tail': 0.2415017}
+vol m=2 dyonic=True res 7.7e-04 -> 2.3e-05 {'vol': 0.9999996, 'G': (0.8491, 1.2731), 'aV': 0.2831223, 'br': 0.3245885, 'tail': 0.2414703}
+vol m=2 dyonic=True res 7.7e-04 -> 2.3e-05 {'vol': 0.9999997, 'G': (0.8491, 1.2731), 'aV': 0.2829341, 'br': 0.2753557, 'tail': 0.2414472}
+exit status 0
+Wed Dec 30 23:41:46 UTC 2026

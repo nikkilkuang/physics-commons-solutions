@@ -1,0 +1,29 @@
+amplitude 0.060: beta-4 = -5.056e-03 (/a^2 = -1.4044) it 2 8e-11 V 7.98703816 Gam [0.29872,3.13611] ratio 10.4986 axis(0,pi/n) 0.3370 0.2987 centre 3.1361 | hol 3e-06 angtail 7e-17
+amplitude 0.090: beta-4 = -1.133e-02 (/a^2 = -1.3986) it 3 3e-10 V 7.97092909 Gam [0.28830,3.13250] ratio 10.8653 axis(0,pi/n) 0.3457 0.2883 centre 3.1325 | hol 5e-06 angtail 1e-16
+  0 beta 3.977056 db/ds -0.066 it 2 V 7.94101714 Gam [0.27447,3.12565] ratio 11.3878 axis(0,pi/n) 0.3563 0.2745 centre 3.1256 | hol 9e-06 angtail 1e-16 tails 8e-08 6e-17 ds 0.010 t 0
+  1 beta 3.955851 db/ds -0.084 it 2 V 7.88615597 Gam [0.25549,3.11252] ratio 12.1828 axis(0,pi/n) 0.3694 0.2555 centre 3.1125 | hol 1e-05 angtail 3e-14 tails 8e-08 7e-15 ds 0.014 t 1
+  2 beta 3.919649 db/ds -0.098 it 3 V 7.79178142 Gam [0.23007,3.08813] ratio 13.4223 axis(0,pi/n) 0.3847 0.2301 centre 3.0881 | hol 2e-05 angtail 6e-12 tails 8e-08 2e-12 ds 0.020 t 1
+  grid 28 x 28 lam 1.00 kap 0.3: beta 3.919649 it 2 3e-10 tails 7e-09 4e-17 V 7.79178144 Gam [0.23007,3.08816] ratio 13.4225 axis(0,pi/n) 0.3847 0.2301 centre 3.0882 | hol 2e-06 angtail 2e-16
+  3 beta 3.862696 db/ds -0.106 it 3 V 7.64175783 Gam [0.19727,3.04414] ratio 15.4313 axis(0,pi/n) 0.4012 0.1973 centre 3.0441 | hol 9e-06 angtail 1e-13 tails 3e-08 3e-14 ds 0.027 t 4
+  4 beta 3.781709 db/ds -0.102 it 3 V 7.42627676 Gam [0.15695,2.96687] ratio 18.9030 axis(0,pi/n) 0.4177 0.1570 centre 2.9669 | hol 6e-05 angtail 2e-10 tails 6e-08 4e-11 ds 0.038 t 5
+  grid 36 x 36 lam 1.00 kap 0.3: beta 3.781709 it 2 1e-09 tails 7e-10 5e-14 V 7.42627676 Gam [0.15695,2.96690] ratio 18.9032 axis(0,pi/n) 0.4177 0.1570 centre 2.9669 | hol 9e-07 angtail 2e-13
+  5 beta 3.706993 db/ds -0.090 it 3 V 7.22725478 Gam [0.12225,2.87415] ratio 23.5101 axis(0,pi/n) 0.4291 0.1223 centre 2.8741 | hol 7e-06 angtail 2e-10 tails 6e-09 4e-11 ds 0.038 t 13
+  6 beta 3.644171 db/ds -0.071 it 3 V 7.06224201 Gam [0.09211,2.76802] ratio 30.0504 axis(0,pi/n) 0.4370 0.0921 centre 2.7680 | hol 1e-04 angtail 4e-08 tails 3e-08 8e-09 ds 0.038 t 17
+  grid 44 x 44 lam 1.00 kap 0.3: beta 3.644171 it 2 1e-09 tails 1e-09 2e-10 V 7.06224199 Gam [0.09211,2.76803] ratio 30.0504 axis(0,pi/n) 0.4370 0.0921 centre 2.7680 | hol 5e-06 angtail 1e-09
+  7 beta 3.600667 db/ds -0.037 it 3 V 6.95160918 Gam [0.06511,2.65021] ratio 40.7038 axis(0,pi/n) 0.4422 0.0651 centre 2.6502 | hol 4e-04 angtail 3e-07 tails 1e-08 6e-08 ds 0.038 t 39
+  grid 52 x 52 lam 1.00 kap 0.3: beta 3.600667 it 2 1e-09 tails 1e-09 6e-09 V 6.95160916 Gam [0.06511,2.65021] ratio 40.7039 axis(0,pi/n) 0.4422 0.0651 centre 2.6502 | hol 4e-05 angtail 3e-08
+  grid 52 x 52 lam 0.60 kap 0.15: beta 3.600667 it 2 2e-09 tails 1e-11 8e-13 V 6.95160917 Gam [0.06511,2.65020] ratio 40.7038 axis(0,pi/n) 0.4422 0.0651 centre 2.6502 | hol 5e-08 angtail 4e-12
+  8 beta 3.592276 db/ds -0.007 it 3 V 6.93110274 Gam [0.05331,2.59482] ratio 48.6706 axis(0,pi/n) 0.4436 0.0533 centre 2.5948 | hol 1e-06 angtail 7e-10 tails 1e-10 1e-10 ds 0.019 t 139
+  *** turning point near beta 3.5947
+  9 beta 3.597040 db/ds +0.033 it 3 V 6.94219898 Gam [0.04185,2.54593] ratio 60.8278 axis(0,pi/n) 0.4440 0.0419 centre 2.5459 | hol 2e-04 angtail 8e-08 tails 1e-09 2e-08 ds 0.019 t 159
+  grid 52 x 52 lam 0.20 kap 0.08: beta 3.597040 it 3 2e-09 tails 1e-10 8e-12 V 6.94219898 Gam [0.04185,2.54591] ratio 60.8274 axis(0,pi/n) 0.4440 0.0419 centre 2.5459 | hol 1e-07 angtail 9e-12
+ 10 beta 3.602155 db/ds +0.031 it 3 V 6.95394033 Gam [0.03834,2.53400] ratio 66.0868 axis(0,pi/n) 0.4437 0.0383 centre 2.5340 | hol 6e-07 angtail 9e-12 tails 1e-10 8e-12 ds 0.010 t 249
+ 11 beta 3.608761 db/ds +0.038 it 3 V 6.96893292 Gam [0.03508,2.52525] ratio 71.9917 axis(0,pi/n) 0.4433 0.0351 centre 2.5253 | hol 1e-06 angtail 9e-12 tails 2e-10 8e-12 ds 0.010 t 267
+ 12 beta 3.616551 db/ds +0.043 it 3 V 6.98644045 Gam [0.03204,2.51982] ratio 78.6375 axis(0,pi/n) 0.4426 0.0320 centre 2.5198 | hol 7e-06 angtail 9e-12 tails 3e-10 8e-12 ds 0.010 t 287
+ 13 beta 3.625214 db/ds +0.047 it 3 V 7.00574882 Gam [0.02921,2.51766] ratio 86.1874 axis(0,pi/n) 0.4418 0.0292 centre 2.5177 | hol 1e-05 angtail 2e-11 tails 2e-09 9e-12 ds 0.010 t 308
+ 14 beta 3.638321 db/ds +0.050 it 4 V 7.03474051 Gam [0.02549,2.52004] ratio 98.8664 axis(0,pi/n) 0.4404 0.0255 centre 2.5200 | hol 1e-04 angtail 5e-10 tails 4e-09 1e-10 ds 0.013 t 333
+ 15 beta 3.651847 db/ds +0.050 it 4 V 7.06450012 Gam [0.02195,2.52849] ratio 115.1948 axis(0,pi/n) 0.4388 0.0219 centre 2.5285 | hol 5e-04 angtail 2e-08 tails 2e-08 3e-09 ds 0.013 t 360
+ 16 beta 3.665020 db/ds +0.047 it 4 V 7.09345247 Gam [0.01844,2.54293] ratio 137.9237 axis(0,pi/n) 0.4369 0.0184 centre 2.5429 | hol 5e-03 angtail 4e-07 tails 6e-08 7e-08 ds 0.013 t 386
+  grid 60 x 56 lam 0.20 kap 0.08: beta 3.665020 it 3 7e-09 tails 1e-08 3e-08 V 7.09345242 Gam [0.01844,2.54294] ratio 137.9246 axis(0,pi/n) 0.4369 0.0184 centre 2.5429 | hol 2e-03 angtail 2e-07
+ 17 beta 3.676727 db/ds +0.037 it 4 V 7.11927457 Gam [0.01472,2.56344] ratio 174.1310 axis(0,pi/n) 0.4350 0.0147 centre 2.5634 | hol 5e-02 angtail 3e-06 tails 3e-08 5e-07 ds 0.013 t 501
+[('turn', np.float64(3.5946580015229808), np.float64(0.04185465082056953)), ('steps', np.float64(3.6767266635641964))]

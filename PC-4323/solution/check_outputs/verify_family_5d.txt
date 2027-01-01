@@ -1,0 +1,7 @@
+Gp,Gm,E/g= 21/10 27/10 0.93 x= 0.13 | Einstein resid 5.42e-54 (Ricci scale 6.56) | Maxwell resid (two orientations) ['0.432', '4.49e-56']
+Gp,Gm,E/g= 21/10 27/10 0.93 x= 0.71 | Einstein resid 1.2e-54 (Ricci scale 3.07) | Maxwell resid (two orientations) ['0.404', '2.11e-56']
+Gp,Gm,E/g= 19/5 3/5 0.69 x= 0.13 | Einstein resid 7.08e-54 (Ricci scale 17.6) | Maxwell resid (two orientations) ['7.87', '1.23e-55']
+Gp,Gm,E/g= 19/5 3/5 0.69 x= 0.71 | Einstein resid 2.92e-55 (Ricci scale 4.26) | Maxwell resid (two orientations) ['0.572', '1.36e-55']
+Gp,Gm,E/g= 2 4/5 0.3 x= 0.13 | Einstein resid 1.26e-54 (Ricci scale 14.0) | Maxwell resid (two orientations) ['4.25', '2.39e-55']
+Gp,Gm,E/g= 2 4/5 0.3 x= 0.71 | Einstein resid 3.16e-54 (Ricci scale 4.06) | Maxwell resid (two orientations) ['0.497', '2.31e-55']
+ALL OK (6 points; the opposite orientation fails, as it must)

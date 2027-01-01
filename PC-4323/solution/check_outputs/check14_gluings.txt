@@ -1,0 +1,9 @@
+(A) theta on the arcs I_0..I_3 is 0,pi,0,pi                                      OK
+    edges E_0..E_3 lead from pi to 0, 0 to pi, pi to 0, 0 to pi                  OK
+    two isometries E_k -> E_l for all k,l; effect on theta and orientation       OK
+    s (rotation by pi) keeps theta and maps E_k to E_(k+2)                       OK
+p=1 k=1: 2 gluings ok; p=1 k=2: 2 gluings ok; p=1 k=3: 2 gluings ok; p=1 k=4: 2 gluings ok; p=2 k=0: 2 gluings ok; p=2 k=1: 4 gluings ok; p=2 k=2: 6 gluings ok; p=2 k=3: 6 gluings ok; p=2 k=4: 8 gluings ok; p=3 k=0: 2 gluings ok; p=3 k=1: 6 gluings ok; p=3 k=2: 6 gluings ok; p=3 k=3: 8 gluings ok; p=3 k=4: 6 gluings ok; p=4 k=0: 2 gluings ok; p=4 k=1: 6 gluings ok; p=4 k=2: 8 gluings ok; p=4 k=3: 8 gluings ok; p=4 k=4: 10 gluings ok; p=5 k=0: 2 gluings ok; p=5 k=1: 6 gluings ok; p=5 k=2: 10 gluings ok; p=5 k=3: 10 gluings ok; p=5 k=4: 10 gluings ok
+(B) 134 gluings H_+, H_-, p <= 5, k <= 4: permutations, theta, d/dpsi, homology   OK
+(C) group of order 16: #^3(S1xS2), orbit space a sphere with 4 holes           sides per boundary circle [4, 4, 4, 4]  OK
+(D) controls (4 wrong gluings) detected                                        [True, True, True, True]  OK
+ALL OK

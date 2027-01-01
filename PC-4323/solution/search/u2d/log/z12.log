@@ -1,0 +1,23 @@
+amplitude 0.060: beta-4 = -7.552e-03 (/a^2 = -2.0978) it 2 5e-11 V 7.99009592 Gam [0.41576,2.25474] ratio 5.4232 axis(0,pi/n) 0.4691 0.4158 centre 2.2547 | hol 7e-05 angtail 9e-17
+amplitude 0.090: beta-4 = -1.688e-02 (/a^2 = -2.0843) it 3 4e-11 V 7.97779355 Gam [0.40124,2.25411] ratio 5.6179 axis(0,pi/n) 0.4811 0.4012 centre 2.2541 | hol 1e-04 angtail 6e-17
+  grid 28 x 28 lam 1.00 kap None: beta 3.983116 it 2 5e-11 tails 3e-07 9e-17 V 7.97779193 Gam [0.40124,2.25411] ratio 5.6179 axis(0,pi/n) 0.4811 0.4012 centre 2.2541 | hol 2e-05 angtail 9e-17
+  grid 28 x 28 lam 1.00 kap 0.6: beta 3.983116 it 1 2e-11 tails 7e-10 4e-17 V 7.97779197 Gam [0.40124,2.25411] ratio 5.6179 axis(0,pi/n) 0.4811 0.4012 centre 2.2541 | hol 3e-08 angtail 1e-16
+  0 beta 3.965931 db/ds -0.099 it 2 V 7.95494862 Gam [0.38193,2.25281] ratio 5.8985 axis(0,pi/n) 0.4959 0.3819 centre 2.2528 | hol 3e-08 angtail 2e-16 tails 5e-10 9e-17 ds 0.010 t 5
+  1 beta 3.933934 db/ds -0.128 it 2 V 7.91177331 Gam [0.35470,2.24996] ratio 6.3433 axis(0,pi/n) 0.5146 0.3547 centre 2.2500 | hol 6e-08 angtail 7e-17 tails 1e-09 9e-17 ds 0.014 t 5
+  2 beta 3.877734 db/ds -0.155 it 3 V 7.83393179 Gam [0.31684,2.24340] ratio 7.0805 axis(0,pi/n) 0.5371 0.3168 centre 2.2434 | hol 3e-07 angtail 3e-16 tails 3e-09 1e-16 ds 0.020 t 7
+  3 beta 3.786810 db/ds -0.171 it 3 V 7.70271702 Gam [0.26579,2.22779] ratio 8.3818 axis(0,pi/n) 0.5626 0.2658 centre 2.2278 | hol 1e-06 angtail 1e-12 tails 6e-09 2e-13 ds 0.027 t 8
+  4 beta 3.692415 db/ds -0.169 it 3 V 7.56005689 Gam [0.21829,2.20316] ratio 10.0927 axis(0,pi/n) 0.5823 0.2183 centre 2.2032 | hol 4e-06 angtail 3e-10 tails 2e-08 7e-11 ds 0.027 t 9
+  5 beta 3.602289 db/ds -0.156 it 3 V 7.41867885 Gam [0.17496,2.16831] ratio 12.3933 axis(0,pi/n) 0.5973 0.1750 centre 2.1683 | hol 4e-05 angtail 2e-08 tails 8e-08 5e-09 ds 0.027 t 11
+  grid 36 x 36 lam 1.00 kap 0.6: beta 3.602289 it 1 8e-11 tails 9e-10 3e-11 V 7.41867885 Gam [0.17496,2.16832] ratio 12.3933 axis(0,pi/n) 0.5973 0.1750 centre 2.1683 | hol 6e-07 angtail 1e-10
+  6 beta 3.521660 db/ds -0.133 it 3 V 7.28935034 Gam [0.13581,2.12225] ratio 15.6271 axis(0,pi/n) 0.6084 0.1358 centre 2.1222 | hol 4e-06 angtail 2e-08 tails 7e-09 4e-09 ds 0.027 t 19
+  grid 44 x 44 lam 1.00 kap 0.6: beta 3.521660 it 2 3e-10 tails 2e-10 8e-11 V 7.28935033 Gam [0.13581,2.12225] ratio 15.6271 axis(0,pi/n) 0.6084 0.1358 centre 2.1222 | hol 2e-07 angtail 4e-10
+  7 beta 3.457085 db/ds -0.095 it 3 V 7.18558528 Gam [0.10098,2.06492] ratio 20.4493 axis(0,pi/n) 0.6157 0.1010 centre 2.0649 | hol 2e-05 angtail 6e-08 tails 2e-09 1e-08 ds 0.027 t 41
+  grid 52 x 52 lam 1.00 kap 0.6: beta 3.457085 it 2 4e-10 tails 7e-11 8e-10 V 7.18558528 Gam [0.10098,2.06492] ratio 20.4493 axis(0,pi/n) 0.6157 0.1010 centre 2.0649 | hol 2e-06 angtail 4e-09
+  grid 52 x 52 lam 0.60 kap 0.6: beta 3.457085 it 2 3e-10 tails 1e-10 1e-14 V 7.18558528 Gam [0.10098,2.06492] ratio 20.4493 axis(0,pi/n) 0.6157 0.1010 centre 2.0649 | hol 2e-07 angtail 7e-14
+  8 beta 3.421808 db/ds -0.035 it 3 V 7.13012944 Gam [0.07337,2.00559] ratio 27.3337 axis(0,pi/n) 0.6190 0.0734 centre 2.0056 | hol 4e-06 angtail 3e-10 tails 2e-09 5e-11 ds 0.027 t 133
+  *** turning point near beta 3.4194
+  9 beta 3.417007 db/ds +0.002 it 3 V 7.12282369 Gam [0.06122,1.97606] ratio 32.2766 axis(0,pi/n) 0.6192 0.0612 centre 1.9761 | hol 3e-05 angtail 1e-08 tails 5e-09 2e-09 ds 0.014 t 179
+ 10 beta 3.423510 db/ds +0.045 it 3 V 7.13230003 Gam [0.05019,1.94946] ratio 38.8403 axis(0,pi/n) 0.6182 0.0502 centre 1.9495 | hol 4e-04 angtail 3e-07 tails 3e-08 5e-08 ds 0.014 t 200
+  grid 60 x 56 lam 0.60 kap 0.6: beta 3.423510 it 2 4e-10 tails 3e-09 2e-08 V 7.13230002 Gam [0.05019,1.94946] ratio 38.8404 axis(0,pi/n) 0.6182 0.0502 centre 1.9495 | hol 1e-04 angtail 1e-07
+ 11 beta 3.442460 db/ds +0.088 it 3 V 7.15900416 Gam [0.04036,1.92964] ratio 47.8118 axis(0,pi/n) 0.6159 0.0404 centre 1.9296 | hol 5e-03 angtail 2e-06 tails 2e-08 4e-07 ds 0.014 t 291
+[('turn', np.float64(3.419407272594283), np.float64(0.06122287013473043)), ('steps', np.float64(3.4424601161435766))]

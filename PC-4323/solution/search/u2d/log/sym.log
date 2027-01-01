@@ -1,0 +1,8 @@
+E_aa + V e^{-2u} E1 = 0
+(E_xx+E_yy)/2 + E3 + E1/(2V) = 0
+E_ax, E_ay = 0, 0
+Lap phi e^{2u} - (L p + DV.Dp/V) = 0
+trace-free part + 2 Phi (real, imaginary part) = 0, 0
+dbar Phi modulo the equations (real, imaginary part) = 0, 0
+on r = 1, V = 0: Im(w^2 Phi) + (1/2) V_r d_psi(ln|V_r| - u) = 0
+ALL OK

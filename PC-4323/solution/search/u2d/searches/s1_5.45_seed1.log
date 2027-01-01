@@ -1,0 +1,8 @@
+n=1 beta 5.450 start 38 t 33: V 8.01421732 Gam [0.94016,1.21152] ratio 1.2886 axis(0,pi/n) 1.2115 1.2115 centre 0.9402 | hol 4e-12 angtail 2e-16 tails 1e-11 1e-16 
+n=1 beta 5.450 start 73 t 75: V 7.92068456 Gam [0.41885,1.23617] ratio 2.9513 axis(0,pi/n) 1.1424 1.2107 centre 0.8794 | hol 5e-02 angtail 7e-04 tails 4e-07 3e-04 (not resolved)
+   not confirmed (start 93): coarse grid V 7.93037556 Gam [0.38843,1.28778] ratio 3.3153 axis(0,pi/n) 1.2580 1.2878 centre 0.8478 | hol 3e-01 angtail 3e-02 -> fine grid no convergence (1e+00)
+n=1 beta 5.450 start 111 t 132: V 8.01417698 Gam [0.88238,1.21819] ratio 1.3806 axis(0,pi/n) 0.8824 0.9930 centre 0.9367 | hol 2e-11 angtail 3e-15 tails 1e-11 2e-15 
+   not confirmed (start 344): coarse grid V 7.86406678 Gam [0.19393,1.25668] ratio 6.4802 axis(0,pi/n) 0.6984 1.1718 centre 0.9012 | hol 6e+00 angtail 2e-01 -> fine grid V 7.89008209 Gam [0.13786,1.23786] ratio 8.9791 axis(0,pi/n) 0.7266 1.1295 centre 0.9141 | hol 2e+01 angtail 3e-01
+   not confirmed (start 438): coarse grid V 7.94495020 Gam [0.41930,1.34657] ratio 3.2115 axis(0,pi/n) 1.3464 1.3274 centre 0.8088 | hol 2e-01 angtail 1e-02 -> fine grid no convergence (2e-01)
+   not confirmed (start 544): coarse grid V 7.94495020 Gam [0.41930,1.34657] ratio 3.2115 axis(0,pi/n) 1.3464 1.3274 centre 0.8088 | hol 2e-01 angtail 1e-02 -> fine grid no convergence (2e-01)
+n=1 beta 5.450 seed 1: 571 starts, t 601 s; {'round': 97, 'div': 425, 'radial': 0, 'new': 44, 'bad': 4} distinct candidates 3

@@ -1,0 +1,40 @@
+== reduced equations (computer algebra), solver test, self-similar profile
+== branches from the constant solution
+== zero modes along the 2009 family
+== branches from there
+== turning points on two grids
+n1, grid 34x44: turning point beta = 4.666545, Gamma_min 0.2175, V 7.945416, max Gamma 1.2889 ; last three beta 4.667723 4.666549 4.667463 ; |Phi| 5e-03, mu 3e-06
+n1, grid 42x58: turning point beta = 4.666551, Gamma_min 0.2175, V 7.945417, max Gamma 1.2895 ; last three beta 4.667663 4.666597 4.666943 ; |Phi| 4e-05, mu 1e-06
+n2, grid 38x60: turning point beta = 5.333484, Gamma_min 0.2808, V 7.908498, max Gamma 1.2099 ; last three beta 5.334692 5.333496 5.334257 ; |Phi| 2e-03, mu -4e-06
+n2, grid 44x72: turning point beta = 5.333468, Gamma_min 0.2798, V 7.908497, max Gamma 1.2084 ; last three beta 5.333847 5.333548 5.334867 ; |Phi| 9e-05, mu -1e-06
+n3, grid 48x48: turning point beta = 5.991802, Gamma_min 0.3176, V 7.900473, max Gamma 1.1972 ; last three beta 5.992771 5.991811 5.993178 ; |Phi| 2e-05, mu 0e+00
+n4, grid 40x40: turning point beta = 6.698064, Gamma_min 0.3729, V 7.890850, max Gamma 1.1210 ; last three beta 6.700358 6.698123 6.702065 ; |Phi| 2e-07, mu 0e+00
+n4, grid 48x48: turning point beta = 6.698086, Gamma_min 0.3729, V 7.890851, max Gamma 1.1217 ; last three beta 6.701346 6.698207 6.699322 ; |Phi| 3e-06, mu 0e+00
+m3, grid 44x40: turning point beta = 2.413923, Gamma_min 0.0332, V 7.409086, max Gamma 1.3864 ; last three beta 2.414306 2.414024 2.415493 ; |Phi| 6e-06, mu 0e+00
+m3, grid 52x52: turning point beta = 2.413922, Gamma_min 0.0332, V 7.409084, max Gamma 1.3868 ; last three beta 2.414306 2.413992 2.415238 ; |Phi| 2e-08, mu 0e+00
+m4, grid 44x40: turning point beta = 2.714973, Gamma_min 0.0454, V 7.354313, max Gamma 1.4435 ; last three beta 2.716145 2.714974 2.716341 ; |Phi| 3e-05, mu 0e+00
+m4, grid 52x52: turning point beta = 2.714973, Gamma_min 0.0454, V 7.354313, max Gamma 1.4441 ; last three beta 2.716249 2.714976 2.716038 ; |Phi| 4e-07, mu 0e+00
+m5, grid 44x40: turning point beta = 2.919730, Gamma_min 0.0540, V 7.315206, max Gamma 1.5056 ; last three beta 2.920196 2.920152 2.923657 ; |Phi| 2e-06, mu 0e+00
+m5, grid 52x52: turning point beta = 2.919725, Gamma_min 0.0540, V 7.315197, max Gamma 1.5077 ; last three beta 2.920438 2.919844 2.922081 ; |Phi| 1e-07, mu 0e+00
+m6, grid 44x40: turning point beta = 3.062143, Gamma_min 0.0592, V 7.281316, max Gamma 1.5801 ; last three beta 3.064288 3.062145 3.064556 ; |Phi| 1e-05, mu 0e+00
+m6, grid 52x52: turning point beta = 3.062144, Gamma_min 0.0592, V 7.281315, max Gamma 1.5806 ; last three beta 3.063487 3.062144 3.063432 ; |Phi| 3e-09, mu 0e+00
+m8, grid 52x48: turning point beta = 3.241204, Gamma_min 0.0632, V 7.221161, max Gamma 1.7199 ; last three beta 3.243079 3.241211 3.243570 ; |Phi| 7e-07, mu 0e+00
+m12, grid 52x48: turning point beta = 3.417032, Gamma_min 0.0618, V 7.122844, max Gamma 1.9851 ; last three beta 3.421808 3.417393 3.418000 ; |Phi| 4e-06, mu 0e+00
+m16, grid 52x48: turning point beta = 3.503809, Gamma_min 0.0581, V 7.045777, max Gamma 2.2016 ; last three beta 3.505973 3.503816 3.506481 ; |Phi| 2e-05, mu 0e+00
+m24, grid 52x48: turning point beta = 3.592027, Gamma_min 0.0511, V 6.930494, max Gamma 2.5933 ; last three beta 3.595043 3.592203 3.592836 ; |Phi| 4e-06, mu 0e+00
+== independent check of the states at the turning points
+ok     2009 family (a = 1.3): residual 3.3e-15 for b = 4, 1.4e-02 for b = 4.01 (control)
+ok     n1_42x58: b = 4.667663, 4.666597, 4.666943 ; min Gamma on the axis 0.2308, 0.2202, 0.2098 ; residual 3.7e-03 (largest component of Ric 637; with b+0.01: 1.3e+01); smoothness at the axis |2v e^-u-1| 6e-09
+ok     n2_44x72: b = 5.333847, 5.333548, 5.334867 ; min Gamma on the axis 0.2851, 0.2773, 0.2695 ; residual 5.5e-02 (largest component of Ric 413; with b+0.01: 8.2e+00); smoothness at the axis |2v e^-u-1| 4e-07
+ok     n3_48x48: b = 5.992771, 5.991811, 5.993178 ; min Gamma on the axis 0.3248, 0.3169, 0.3092 ; residual 2.8e-02 (largest component of Ric 327; with b+0.01: 5.8e+00); smoothness at the axis |2v e^-u-1| 8e-08
+ok     n4_48x48: b = 6.701346, 6.698207, 6.699322 ; min Gamma on the axis 0.3842, 0.3751, 0.3661 ; residual 3.6e-03 (largest component of Ric 291; with b+0.01: 3.9e+00); smoothness at the axis |2v e^-u-1| 3e-09
+ok     m3_52x52: b = 2.414306, 2.413992, 2.415238 ; min Gamma on the axis 0.0360, 0.0320, 0.0283 ; residual 3.6e-04 (largest component of Ric 21734; with b+0.01: 3.5e+02); smoothness at the axis |2v e^-u-1| 6e-11
+ok     m4_52x52: b = 2.716249, 2.714976, 2.716038 ; min Gamma on the axis 0.0510, 0.0456, 0.0406 ; residual 3.4e-02 (largest component of Ric 23520; with b+0.01: 2.4e+02); smoothness at the axis |2v e^-u-1| 3e-08
+ok     m5_52x52: b = 2.920438, 2.919844, 2.922081 ; min Gamma on the axis 0.0583, 0.0523, 0.0469 ; residual 1.4e-03 (largest component of Ric 14431; with b+0.01: 2.8e+02); smoothness at the axis |2v e^-u-1| 1e-12
+ok     m6_52x52: b = 3.063487, 3.062144, 3.063432 ; min Gamma on the axis 0.0653, 0.0593, 0.0537 ; residual 1.1e-04 (largest component of Ric 24296; with b+0.01: 3.3e+02); smoothness at the axis |2v e^-u-1| 6e-13
+ok     m8_52x48: b = 3.243079, 3.241211, 3.243570 ; min Gamma on the axis 0.0704, 0.0628, 0.0558 ; residual 1.2e-02 (largest component of Ric 18660; with b+0.01: 5.8e+01); smoothness at the axis |2v e^-u-1| 1e-11
+ok     m12_52x48: b = 3.421808, 3.417393, 3.418000 ; min Gamma on the axis 0.0734, 0.0649, 0.0570 ; residual 1.1e-02 (largest component of Ric 6444; with b+0.01: 1.3e+02); smoothness at the axis |2v e^-u-1| 2e-08
+ok     m16_52x48: b = 3.505973, 3.503816, 3.506481 ; min Gamma on the axis 0.0652, 0.0577, 0.0506 ; residual 5.1e-02 (largest component of Ric 9562; with b+0.01: 2.1e+02); smoothness at the axis |2v e^-u-1| 5e-07
+ok     m24_52x48: b = 3.595043, 3.592203, 3.592836 ; min Gamma on the axis 0.0590, 0.0530, 0.0471 ; residual 4.6e-01 (largest component of Ric 82945; with b+0.01: 1.1e+02); smoothness at the axis |2v e^-u-1| 8e-08
+ALL OK
+ALL DONE

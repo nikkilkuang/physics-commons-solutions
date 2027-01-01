@@ -1,0 +1,5 @@
+(1) residual at 12 random points: largest difference program - independent code 1.1e-36
+    J at a0-delta, a0+delta computed from the text: -3.36180e-08, 3.35977e-08 ; largest difference to the bounds in residual.json 2e-15
+(2) derivative of G along 40 random trial functions at random nodes: largest relative difference to the matrix A 7.0e-16 ; relative to the sum of the absolute values of the terms 3.7e-16
+(3) |L t_j|/D_j at 60 random points of the ellipses: largest quotient 1.19e-03 (must be <1)
+ALL OK

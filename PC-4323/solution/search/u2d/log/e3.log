@@ -1,0 +1,13 @@
+restart beta 5.559922 it 2 9e-12 V 7.93194957 Gam [0.45564,1.23436] ratio 2.7091 axis(0,pi/n) 1.2093 1.1364 centre 0.8886 | hol 2e-04 angtail 8e-12
+  0 beta 5.513344 db/ds -0.280 it 3 V 7.92727086 Gam [0.43280,1.23558] ratio 2.8548 axis(0,pi/n) 1.2105 1.1394 centre 0.8848 | hol 2e-04 angtail 8e-12 ds 0.008 t 28 mu -9e-06
+  1 beta 5.459951 db/ds -0.249 it 3 V 7.92174678 Gam [0.40320,1.23540] ratio 3.0640 axis(0,pi/n) 1.2100 1.1419 centre 0.8810 | hol 2e-04 angtail 7e-11 ds 0.010 t 40 mu -1e-05
+  2 beta 5.413357 db/ds -0.211 it 3 V 7.91683220 Gam [0.37470,1.23308] ratio 3.2908 axis(0,pi/n) 1.2071 1.1426 centre 0.8787 | hol 1e-04 angtail 3e-09 ds 0.010 t 52 mu -9e-06
+  3 beta 5.375237 db/ds -0.164 it 3 V 7.91279932 Gam [0.34466,1.22846] ratio 3.5643 axis(0,pi/n) 1.2017 1.1415 centre 0.8781 | hol 1e-04 angtail 1e-07 ds 0.010 t 63 mu -8e-06
+  4 beta 5.347674 db/ds -0.105 it 4 V 7.90992669 Gam [0.31711,1.22164] ratio 3.8525 axis(0,pi/n) 1.1934 1.1381 centre 0.8795 | hol 9e-05 angtail 2e-06 ds 0.010 t 78 mu -6e-06
+  5 beta 5.334018 db/ds -0.024 it 3 V 7.90855002 Gam [0.28748,1.21199] ratio 4.2159 axis(0,pi/n) 1.1820 1.1322 centre 0.8833 | hol 1e-03 angtail 3e-05 ds 0.010 t 89 mu -4e-06
+  6 beta 5.341695 db/ds +0.107 it 4 V 7.90925355 Gam [0.25611,1.19903] ratio 4.6817 axis(0,pi/n) 1.1670 1.1232 centre 0.8901 | hol 1e-02 angtail 2e-04 ds 0.010 t 104 mu -1e-05
+  angle 0.61 halved ds 0.0050
+  8 beta 5.356608 db/ds +0.175 it 4 V 7.91055589 Gam [0.24166,1.19187] ratio 4.9319 axis(0,pi/n) 1.1587 1.1180 centre 0.8945 | hol 3e-02 angtail 6e-04 ds 0.005 t 141 mu -2e-04
+  9 beta 5.375455 db/ds +0.181 it 4 V 7.91211773 Gam [0.23229,1.18560] ratio 5.1039 axis(0,pi/n) 1.1519 1.1141 centre 0.8985 | hol 9e-02 angtail 9e-04 ds 0.005 t 154 mu -1e-03
+ 10 beta 5.397271 db/ds +0.258 it 3 V 7.91384739 Gam [0.22691,1.18007] ratio 5.2006 axis(0,pi/n) 1.1457 1.1102 centre 0.9023 | hol 2e-01 angtail 7e-04 ds 0.005 t 165 mu -2e-03
+ 11 beta 5.427886 db/ds +0.327 it 4 V 7.91617003 Gam [0.21737,1.17452] ratio 5.4033 axis(0,pi/n) 1.1388 1.1041 centre 0.9068 | hol 3e-01 angtail 7e-04 ds 0.005 t 179 mu -2e-04

@@ -1,0 +1,14 @@
+OK      div cof(S) = tr(SG)p - GSp  (explicit metric, one point)
+OK      contracted Bianchi identity div Ric = dR/2 (polynomial identity in S)
+OK      2009 family: trace condition, mu = 0, |sigma|^2 = X/(2 psi^4) + L^2/8, P = psi(X+1+psi^-2) constant
+      so for every psi > 0, X > 0 there is a member (a^(1/2)+a^(-1/2) = P >= psi+1/psi >= 2) with these values of psi and X, and there |sigma|^2 > 0, mu = 0, v = 0.
+OK      1. coefficient of mu^3 = (3w + 2X w_X)/4 ; a polynomial of one sign has no cubic part, so w = w0(psi) X^(-3/2)
+OK         then Q has degree 2 in (mu, v, sigma)
+OK      2. on mu = v = 0, Q = c |sigma|^2 + const vanishes at a positive value of |sigma|^2, so c = 0: g = (psi w0' - 4 w0)/(2 psi sqrt X), and then the constant term vanishes
+OK      3. no term linear in mu: f = f0(psi) + an explicit function
+OK         then Q = w0'/(2 sqrt X) (mu^2+|v|^2) + constant term
+OK      4. sqrt(X)*constant term is a polynomial in sqrt X with lowest coefficients -(psi^2-1)^2 w0'/(8 psi^6), -(psi^2-1) f0/psi^3
+      so w0' = 0 and f0 = 0 .
+OK      5. w0 = 1, f0 = 0: div J = 0 identically and J.n = Gauss curvature of the level sets
+OK      control: a wrong coefficient in div cof(S) is detected
+ALL OK

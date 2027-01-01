@@ -1,0 +1,66 @@
+19:23:25 conv_e.py gc_b_N56.npz 60 E56.npz
+phi at the two orbits -0.9629892744943941 0.22083928186259874
+nodes (53, 29, 58) Gamma 0.38402457730188033 1.2469853432146378 eig g 1.0561631558887108 8.830211370424596
+Y: 9e-01 9e-02 2e-02 6e-03 2e-03 8e-04 3e-04 1e-04 4e-05 1e-05 5e-06 2e-06 6e-07 2e-07 8e-08 2e-08
+ z: 1e+00 1e-01 4e-02 1e-02 5e-03 2e-03 6e-04 2e-04 8e-05 3e-05 1e-05 4e-06 1e-06 5e-07 2e-07 3e-08
+ A: 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00
+reproduction error at the nodes: Y 6.8e-07 z 2.0e-06
+weighted residual |F| = 3.174e-04 max 9.9e-03 V 7.7137112821311336
+19:29:47 newton3.py E56.npz 60 24 N60.npz 2
+[0] grid (69, 38, 76) 199272
+[3] weight: scale 0.992, largest 1.149
+[18] preconditioner ready, size 3887
+[18] unknowns 54319
+[33] step 0 weighted residual |F| = 3.151e-04 max 1.1e-02
+[39] projected residual 1.450e-04 pbar 1.50 sbar 1.22
+[45] gmres 4 rel 1.4e-03 |u| 1.31e-06
+[46] sup |h| 7.5e-06, |q| 0.0e+00
+[61] step 1 weighted residual |F| = 2.490e-04 max 1.1e-02
+[67] projected residual 1.137e-05 pbar 1.50 sbar 1.22
+[72] gmres 4 rel 1.1e-03 |u| 5.36e-09
+[73] sup |h| 1.7e-07, |q| 0.0e+00
+[88] final weighted residual |F| = 2.525e-04 max 1.1e-02
+Y: 9e-01 9e-02 2e-02 6e-03 2e-03 8e-04 3e-04 1e-04 4e-05 1e-05 5e-06 2e-06 6e-07 2e-07 8e-08 2e-08
+ z: 1e+00 1e-01 4e-02 1e-02 5e-03 2e-03 6e-04 2e-04 8e-05 3e-05 1e-05 4e-06 1e-06 5e-07 1e-07 3e-08
+ A: 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00
+19:31:16 remap_e.py N60.npz 0.4,8 56 R56.npz
+Y: 9e-01 2e-01 3e-02 7e-03 2e-03 3e-04 5e-05 8e-06 1e-06 1e-07 1e-08 2e-08 2e-08 2e-08 3e-09
+ z: 1e+00 2e-01 3e-02 5e-03 9e-04 1e-04 9e-06 4e-07 3e-07 7e-08 3e-08 4e-08 4e-08 3e-08 2e-09
+ A: 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00
+weighted residual |F| = 1.112e-04 max 5.6e-03 V 7.713710807194181
+19:31:41 newton3.py R56.npz 56 24 M56.npz 2
+[0] grid (66, 36, 72) 171072
+[4] weight: scale 0.998, largest 1.137
+[17] preconditioner ready, size 3887
+[17] unknowns 44399
+[31] step 0 weighted residual |F| = 1.108e-04 max 6.6e-03
+[36] projected residual 1.091e-04 pbar 1.79 sbar 1.32
+[43] gmres 5 rel 8.5e-04 |u| 7.35e-08
+[44] sup |h| 3.0e-06, |q| 0.0e+00
+[58] step 1 weighted residual |F| = 1.962e-05 max 2.3e-04
+[63] projected residual 1.668e-05 pbar 1.79 sbar 1.32
+[70] gmres 5 rel 1.7e-03 |u| 7.57e-09
+[71] sup |h| 1.1e-07, |q| 0.0e+00
+[85] final weighted residual |F| = 4.065e-06 max 8.9e-05
+Y: 9e-01 2e-01 3e-02 7e-03 2e-03 3e-04 5e-05 8e-06 1e-06 1e-07 1e-08 4e-09 8e-09 7e-09 2e-09
+ z: 1e+00 2e-01 3e-02 5e-03 9e-04 1e-04 9e-06 4e-07 3e-07 6e-08 1e-08 2e-09 3e-10 2e-10 3e-10
+ A: 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00
+19:33:07 newton3.py M56.npz 72 24 M72.npz 2
+[0] grid (78, 42, 84) 275184
+[3] weight: scale 0.998, largest 1.137
+[16] preconditioner ready, size 3887
+[16] unknowns 92699
+[39] step 0 weighted residual |F| = 4.065e-06 max 9.6e-05
+[47] projected residual 4.065e-06 pbar 1.79 sbar 1.32
+[59] gmres 5 rel 2.7e-03 |u| 1.86e-09
+[60] sup |h| 4.4e-08, |q| 0.0e+00
+[82] step 1 weighted residual |F| = 1.244e-08 max 3.3e-07
+[90] projected residual 1.116e-08 pbar 1.79 sbar 1.32
+[105] gmres 6 rel 9.7e-04 |u| 4.36e-12
+[107] sup |h| 9.4e-11, |q| 0.0e+00
+[129] final weighted residual |F| = 5.100e-09 max 1.0e-07
+Y: 9e-01 2e-01 3e-02 7e-03 2e-03 3e-04 5e-05 8e-06 1e-06 1e-07 1e-08 4e-09 8e-09 7e-09 2e-09 1e-10 2e-11 3e-12 4e-13
+ z: 1e+00 2e-01 3e-02 5e-03 9e-04 1e-04 9e-06 4e-07 3e-07 6e-08 1e-08 2e-09 3e-10 3e-10 3e-10 7e-11 3e-12 1e-12 2e-13
+ A: 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00
+19:35:18 mkdata.py M72.npz 16 data.npz
+degree 72 scale 0.9982220467504146 largest s*min eig Y 1.1386653981420212

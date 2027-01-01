@@ -1,0 +1,5 @@
+<run root>/scripts/u2d/u2d.py:51: RuntimeWarning: invalid value encountered in log
+  E3[B.bd]=(u-np.log(2*v))[B.bd]; o=[E1,E2,E3]
+   not confirmed (start 3132): coarse grid V 5.63033681 Gam [0.07943,2.24779] ratio 28.2988 axis(0,pi/n) 2.2186 0.1367 centre 0.3486 | hol 2e+01 angtail 1e-01 -> finer grid no convergence (5e+00)
+   depends on |w| only (start 3360): coarse grid V 8.04290103 Gam [0.47944,2.18550] ratio 4.5584 axis(0,pi/n) 2.1855 2.1855 centre 0.4794 | hol 3e-02 angtail 3e-16
+n=3 beta 4.020 seed 53: 5606 starts, t 1700 s; {'round': 3771, 'div': 1832, 'radial': 1, 'new': 0, 'bad': 1} distinct candidates 0

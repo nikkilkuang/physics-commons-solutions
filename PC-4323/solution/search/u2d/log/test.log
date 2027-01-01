@@ -1,0 +1,4 @@
+<run root>/staging/deliver28/u2d/u2d.py:78: RuntimeWarning: invalid value encountered in scalar divide
+  v,p,u=B.split(U); G=np.exp(p); dv=B.W*B.rho*v*np.exp(2*u-3*p); g=G.reshape(B.Nr,B.Na); c=g@B.Ci.T; e0=c[0]@np.cos(B.k*0.); e1=c[0]@np.cos(B.k*np.pi/B.n); cv=lambda f: np.abs(f.reshape(B.Nr,B.Na)@B.Ci.T); q=cv(p); ang=q[:,-3:].max()/q.max()
+round: residual 9.1e-07 V 8.00000000 Gam [1.00000,1.00000] ratio 1.0000 axis(0,pi/n) 1.0000 1.0000 centre 1.0000 | hol 1e-11 angtail nan
+jacobian: 2.7e-03 of 2.8e+01

@@ -1,0 +1,37 @@
+{
+ "prog": "residual.py",
+ "programs_and_data": {
+  "ubar.json": "46a7c2eb855444aaf1e12f74",
+  "fields.py": "e9b8a28f5c3a30dcb5e86af1",
+  "sup.py": "9d778fb59749e5cb28b33515",
+  "cover.py": "1b17101cebc57c6d29b0882c",
+  "sup2.py": "e3bf6d6aae84397e5efe4c22",
+  "residual.py": "e88ce4ccbcbe9fa8b8823e4e",
+  "trial.py": "9bfcb32e71022d7fccb19242",
+  "finite.py": "3f11a403d9a4b1baba1d75cc",
+  "tailbound.py": "b960f7e82223527ae1acaad5"
+ },
+ "used": {
+  "cover_res.json": "071b1729bfeaccc8303605a4"
+ },
+ "-1": {
+  "eps": 9.282805043812201e-13,
+  "comp": [
+   6.096334919038898e-13,
+   2.813980812895021e-13,
+   2.863429194768235e-13
+  ],
+  "Jlo": -3.3618020504686096e-08,
+  "Jup": -3.361802050468608e-08
+ },
+ "+1": {
+  "eps": 9.28281205446307e-13,
+  "comp": [
+   6.09634209687833e-13,
+   2.813986008347343e-13,
+   2.863436981278921e-13
+  ],
+  "Jlo": 3.359770781879231e-08,
+  "Jup": 3.359770781879232e-08
+ }
+}

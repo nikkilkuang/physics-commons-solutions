@@ -1,0 +1,9 @@
+b = 27/10: s = 3, Q/z^s -> 9/2, V_1/z^s -> -9/2
+b = 29/10: s = 3, Q/z^s -> 29/2, V_1/z^s -> -29/2
+b = 7/2: s = 7/2, Q/z^s -> 7/2, V_1/z^s -> -3
+b = 4: s = 4, Q/z^s -> 2, V_1/z^s -> -3/2
+the profile phi=(2/s)ln r+const, R=r/sqrt(1-6/s^2) solves the equations: [0, 0, 0]
+perturbations r^t: a = -3/(s*t) h ; phi equation = (t^2+t+2-12/s^2) h, angular equation = 3/(s t) times this; differences: [0, 0]
+exponents t = (-s -+ sqrt(48-7s^2))/(2s): differences [0, 0]
+48-7s^2 < 0 for s >= 3, so they are complex for every b; for b < 3 they are [-1/2 - sqrt(15)*I/6, -1/2 + sqrt(15)*I/6]
+ALL OK

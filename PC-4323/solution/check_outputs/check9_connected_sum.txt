@@ -1,0 +1,49 @@
+(a)
+ok   (8.9) = V G1
+ok   (8.5) = kappa G1
+ok   (8.6) = G2
+ok   (8.7) = 2 G2 - G3
+ok   (2,0)-part of (8.8) = Q/(2 Omega)
+     [0s]
+(b)
+ok   dbar(Omega q)=0 when G=0
+     value of Q on the axis: l1*exp(p0 + s0)
+ok   Q|_axis = Gamma e^{s0} Lam_y = (1/2) Gamma theta_y Lam_y
+     [14s]
+(c)
+ok   linearisation, row 1
+ok   linearisation, row 2
+ok   linearisation, row 3
+     [14s]
+(d)
+ok   remainder of G1
+ok   bracket
+ok   remainder of |dphi|^2+kappa dsigma.dphi
+ok   kappa'=-V^2, kappa''=-2 kappa V^2, (V^2)'=2 kappa V^2, (V^2)''=4kappa^2V^2-2V^4
+     [15s]
+(e)
+ok   S1 first
+ok   S1 second
+ok   S2 first
+ok   S2 second
+ok   S3 first
+ok   S3 second
+ok   adjoint: <P1 T,U>=<T,P1* U>
+ok   S1* first
+ok   S1*: <U_xx,B>=int om U_xY^2
+ok   S2: <P_xx,B>=int om P_xY^2
+ok   J on P_i P_j^(1,1)
+ok   J u in terms of u_xx and B (S2)
+ok   J u in terms of u_xx and B* (S1*)
+     [71s]
+(f)
+ok   N_j'=-(4j+3)/(2j(2j+1)) (1-Y^2)P''_{2j+1}, j<=18
+ok   T_j'=-(4j+5)/((2j+1)(2j+2)) (1-Y^2)P''_{2j+2}, j<=18
+ok   N_j(0)=0 derivative, T_j(0)=0
+ok   D_j(1)=0, D_j'(0)=0
+ok   Laplacian of the explicit part of Lam
+ok   Neumann conditions of the explicit part: x=0, x=a, Y=0
+ok   explicit part vanishes at Y=1
+ok   ln tan(theta/2) for the explicit part: sigma0(0)=0, d_Y(sigma0-ln y)(1)=0
+     [77s]
+ALL ZERO

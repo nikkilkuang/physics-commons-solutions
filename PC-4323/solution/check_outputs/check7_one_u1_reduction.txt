@@ -1,0 +1,30 @@
+(b) F1+F2-G1 = 0
+(b) F2+tanh(r)G2 = 0
+(b) F3-m sech(r)^2 G2 = 0
+(b) F4+F2-G3 = 0
+(b) H(general)-m H = 0
+(b) 4 d_zbar H-[d_z(p G1)-p(S_z+t_z)G1-p t_z G3+3 p r_z G2], p=e^t = 0
+(a) seed 1 all residuals zero: True   [size of F1..F4: -20.9, 3.1, -11, 6.62]
+(a) seed 2 all residuals zero: True   [size of F1..F4: -27.1, -7.04, 26.6, 29.5]
+(a) seed 3 all residuals zero: True   [size of F1..F4: -2.5, 0.311, 0.921, 5.61]
+(a) seed 4 all residuals zero: True   [size of F1..F4: -2.6, -1.22, 5.9, -3.71]
+(a) seed 5 all residuals zero: True   [size of F1..F4: 13.2, 10.2, 4.91, -38.7]
+(a) seed 6 all residuals zero: True   [size of F1..F4: -249, -2.17e+04, -2.08e+03, 6.58e+04]
+(a) negative control (3 -> 14/5 in the twist): nonzero residuals: ['E00', 'E01', 'E02', 'trace', 'Max12']
+(c) det g0 - det round = 0
+(c) g0-round+((n-1)/L^2) theta_s*(...) = [0]
+(c) Lap_{g0} f - D^ f = 0
+(c) Lap_{S3} f-(p-q)^2 f_thth - D^ f = 0
+(c) R(g^)-(16pq/L^2-4(p+q)/L) = 0
+(c) sqrt det g^ - 1/(2L) = 0
+(c) D^ ln L + 4(p-q)(p y^2-q x^2)/L^2 = 0
+(c) theta_0-(dphi1/p+b dth) = [0, 0]
+(c) int d theta_0 + 2pi/(pq) = 0
+(c) theta_0(K0)-1 = 0
+(c) eigenfunctions/normalisation, failures = []
+(c) Vol D(G+,G-,E)/(2 pi^2) - 8 E^(3/2) = 0
+(c) |K|^2+A(K)^2-4n on D(Gp,n Gp,1) = 0
+(s) symbolic, 28 indeterminates: identities that hold: {'E00': True, 'E01': True, 'E02': True, 'trace': True, 'HR': True, 'HI': True, 'Gamma': True, 'Max01': True, 'Max02': True, 'Max12': True}  [number of terms of F1..F4: 9, 11, 9, 16]
+(s) negative control (3 -> 14/5 in the twist): identities that fail: ['E00', 'E01', 'E02', 'trace', 'Max12']
+time 6.1s
+ALL OK (91 conditions)

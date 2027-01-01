@@ -1,0 +1,4 @@
+n=7 side +1: kernel 1, fit 5.9e-14
+  crossing: b 4.00000000 Gamma(centre)/Gamma(axis) = 3.070401 (ratio 3.070403, sqrt 1.752256); singular values 3.1e-10 2.3e-04 ; angular content of the null vector (cos n j phi, j=0..) [0. 1. 0.]
+  crossing: b 3.99999996 Gamma(centre)/Gamma(axis) = 5.885744 (ratio 5.885744, sqrt 2.426055); singular values 1.8e-08 2.0e-04 ; angular content of the null vector (cos n j phi, j=0..) [0. 0. 1.]
+  last: b-4 9.5e-07 ratio 9.551 tail 1e-06 ; crossings 2

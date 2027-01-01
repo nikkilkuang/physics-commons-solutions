@@ -1,0 +1,21 @@
+[0] degrees 36 88 dimensions 12246 165113
+[6] tables 46 x-nodes; fields 65
+[42] assembled (12246, 165113) max number of terms 118
+[42] rounding error of the matrix entries: relative to H1 x H1 norms (Frobenius) 1.3e-10 {'Nx': 46, 'terms': 118, 'J': 27}
+[47] tables 46 x-nodes; fields 65
+[88] assembled (12246, 165113) max number of terms 38
+[178] Gram matrix
+[197] K~
+[374] sigma 0.01239 (rounding 6.4e-09)
+[400] norms of K~ from X: {'Ew': 0.9253731278204987, 'w': 0.4638325531576998, 'b': 3.70335794300415, 'Eb': 16.8183697322453}
+[438] Galerkin inverse, |1-L_V K^| <= 2.9e-06
+[469] norms of the Galerkin inverse {'w<-f2': 2.0993617705920533, 'w<-f1': 16.833832917384232, 'b<-f2': 0.10389474819797714, 'b<-f1': 1.0463802961446673, 'Ew<-f2': 2.4577276350856696, 'Ew<-f1': 26.447965660860945, 'Eb<-f2': 0.5826950274778268, 'Eb<-f1': 7.212889524980359}
+[477] tables 46 x-nodes; fields 65
+[519] assembled (165113, 12246) max number of terms 118
+[519] rounding error of the transposed matrix 1.3e-10
+[527] tables 46 x-nodes; fields 65
+[583] assembled (165113, 12246) max number of terms 38
+[754] rows2 defects {'f2': np.float64(0.3952123141230161), 'f1': np.float64(1.7808662842723186)} (rounding 3.4e-07, 6.1e-07)
+[848] rows1 defects {'f2': np.float64(0.012207615414755681), 'f1': np.float64(0.32138438966388694)} (rounding 7.0e-09, 6.1e-07)
+[848] sigma 0.012395, |1-L_V K^| <= 3.19e-06 (including the rounding errors of the matrix)
+[848] written <run root>/staging/run4/linear.json

@@ -1,0 +1,20 @@
+(a) seed 1 : difference 0  (value 2.596)
+(a) seed 2 : difference 0  (value 1.942)
+(a) seed 3 : difference 0  (value 12.15)
+(a) seed 4 : difference 0  (value 7.072)
+(a) seed 5 : difference 0  (value 3.724)
+(a) seed 6 : difference 0  (value 10.44)
+(a) control, div(Gam^2 om)=0: differences [-0.13056174978437052, -0.18761825637536703]
+(b) trace of (1.9) minus the formula for R: 0
+(b) second line of (13.11), seed 1 : difference 0 ; minus (1/2)<dphi,om>^2 minus the lower bound: 14.63 (0 iff om parallel to A) ok=True
+(b) second line of (13.11), seed 2 : difference 0 ; minus (1/2)<dphi,om>^2 minus the lower bound: 16.28 (0 iff om parallel to A) ok=True
+(b) second line of (13.11), seed 3 : difference 0 ; minus (1/2)<dphi,om>^2 minus the lower bound: 0 (0 iff om parallel to A) ok=True
+(b) second line of (13.11), seed 4 : difference 0 ; minus (1/2)<dphi,om>^2 minus the lower bound: 0.2295 (0 iff om parallel to A) ok=True
+(b) second line of (13.11), seed 5 : difference 0 ; minus (1/2)<dphi,om>^2 minus the lower bound: 0.06668 (0 iff om parallel to A) ok=True
+(b) second line of (13.11), seed 6 : difference 0 ; minus (1/2)<dphi,om>^2 minus the lower bound: 0 (0 iff om parallel to A) ok=True
+(c) D(2,3,12/5): 4u on the axes 0.166667 (formula), 0.166667 (limit x->0); max over 39 interior points 0.156305
+(c) D(2,3,11/5): 4u on the axes 0.958678 (formula), 0.958678 (limit x->0); max over 39 interior points 0.891106
+(c) D(2,3,2): 4u on the axes 2.000000 (formula), 2.000000 (limit x->0); max over 39 interior points 1.840066
+(c) D(1,1,1/3): 4u on the axes 32.000000 (formula), 32.000000 (limit x->0); max over 39 interior points 24.586558
+(c) |b|<=|Delta| on all of H iff 4 Gp Gm<=5E^2; both cases occur in the list: True
+ALL OK
