@@ -1,0 +1,38 @@
+{
+ "d4": {
+  "n": 233,
+  "max": 3.15,
+  "maxlab": "(b2); all modes, n0 = 150, and prior of k^(2 - 2 alpha) centred at -0.2 in both models",
+  "n2": 11,
+  "n3": 2,
+  "mmax": 2.83,
+  "mmaxlab": "slow term k^0.2, amplitude from skewness and powers (full likelihood); fast exponent 1.51 +- 0.15, blocks >= 2",
+  "m2": 6,
+  "m3": 0,
+  "amax": 2.19
+ },
+ "d5": {
+  "n": 133,
+  "max": 2.93,
+  "maxlab": "form (a), slow term 0.1 k^0.5 fixed in both models",
+  "n2": 4,
+  "n3": 0,
+  "mmax": 2.93,
+  "mmaxlab": "form (a), slow term 0.1 k^0.5 fixed in both models",
+  "m2": 4,
+  "m3": 0,
+  "amax": 0
+ },
+ "d6": {
+  "n": 136,
+  "max": 3.01,
+  "maxlab": "k^2 and one cubic term, k <= 1",
+  "n2": 5,
+  "n3": 1,
+  "mmax": 2.45,
+  "mmaxlab": "form (a), slow term 0.1 k^0.7 fixed in both models",
+  "m2": 4,
+  "m3": 0,
+  "amax": 0
+ }
+}

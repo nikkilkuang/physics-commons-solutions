@@ -1,0 +1,38 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-8758",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-31T06:40:15Z",
+  "ended": "2027-01-01T06:24:58Z",
+  "events": 6393,
+  "events_with_time": 6393,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the run is included, from its first message (2026-12-31T06:40Z) to its last event (2027-01-01T06:24Z); the run ended by itself and was not restarted. The runner prompt (the first user message of the session file, 8,057 characters) is not included as a record. Each of the 30 compaction summaries had a section that copies the user messages of the session (the runner prompt and the Stop-hook messages); its body was replaced by a marker (259,610 characters in all), and so was the body of the section \"Primary Request and Intent\", which restates the prompt (112,874 characters in all). In the rest of the summaries the deadline, due times and the prescribed cadence of status.json are replaced by short markers (51 places). Quotations of the runner's instructions (passages in double quotes that contain 6 consecutive words that also occur in them but not in the public task.md) are replaced by a marker inside the quotation marks (58 places, 4,936 words), and so is every remaining run of words of the instructions (9 or more consecutive words that also occur in them but not in task.md), with the quotation it stands in (17 places, 153 words); some of these passages are the run's own wording that repeats the prompt's statement of the question or a citation in the same words. In 8 records (process listings) the command line of the runner process, which holds the runner's message, was replaced by a marker (2,628 characters removed). The focus note that the stop hook appends to its \"Time remaining\" message (a part of the runner instructions) was replaced by a marker in each of its 37 occurrences in the session file (6 Stop-hook messages and the hook's status records); the generic text of the hook messages is kept. The bodies of the memory notes that the run wrote (the state note restates the runner instructions) are replaced by markers (3 copies). Other messages of the tool environment are kept as they are. The 13 subagents that the main agent launched (its referees) are converted separately, in subagents/ of this folder; their prompts and final reports are also part of this session as tool calls and results.",
+    "In the kept parts of the compaction summaries, 38 sentence(s) that restate the runner instructions (they share a run of 4 words with them that is not in task.md) were replaced by a marker (7,888 characters).",
+    "11 tool output(s) that show a memory note of the run (read back with a shell command) were replaced by a marker.",
+    "The paragraph \"Exact target\" of plan.md, a restatement of the aims set in the runner instructions, was replaced by a marker wherever the plan is shown or written (46 places, 16,326 characters), and so were its sentences where a printout shows them without the heading (16 places, 9,597 characters); the question itself is the one of the public task.md.",
+    "143 line(s) or sentence(s) that note the tool environment of the run were replaced by a marker (24,100 characters), and 123 due time(s) of intermediate steps set in the runner instructions by \"[due time removed]\".",
+    "3 label(s) of intermediate steps written with their due time in parentheses were replaced by a marker, and 1 mention(s) of the status cadence set in the runner instructions by \"[cadence removed]\".",
+    "241 passage(s) in which the run restates rules of the runner instructions (recognised by the sha256 of a few short phrases) were replaced by a marker.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (1265 outputs, 6,382,975 characters), outputs that are mostly numbers (tables) to 400 characters (970 outputs, 2,799,555 characters), and string fields of tool inputs (commands, code) to 2000 characters (495 inputs, 905,776 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (26,637 replacements in 12,240 records of the session file), before the other steps.",
+    "Dropped before conversion: 10,466 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 8 status records of type system (stop-hook summaries, notices of the tool environment and similar) are not converted by pc_trace.py; the messages themselves are kept.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 2658 reasoning blocks of the session file, 2215 are stored without text and do not appear; the other 443 are included."
+  ],
+  "removed": {
+    "home directory": 116
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "f8aaa555dbd7e8ab768f3747043be63d1b0f4459966d437fabff0ce0ee61b604",
+      "records": 8616
+    }
+  ]
+}

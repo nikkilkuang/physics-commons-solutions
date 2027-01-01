@@ -1,0 +1,38 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-8758",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2027-01-01T02:43:28Z",
+  "ended": "2027-01-01T03:03:58Z",
+  "events": 195,
+  "events_with_time": 195,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of one subagent of the run, a referee (agent id abaceca55a881cf85), from its brief (written by the main agent) to its last event; it writes its report as reviews/review_delta2a.md, which is also in the materials (reviews/). The main session is ../../session.jsonl.gz.",
+    "8 passage(s) with words of the runner's instructions (quotations with 6, or runs of 9 or more consecutive words that also occur in them but not in the public task.md) were replaced by a marker (875 words).",
+    "The session has 1 compaction summary; its sections that copy the user messages and restate the request (\"All user messages\", \"Primary Request and Intent\") were replaced by markers (3,947 characters).",
+    "In the kept parts of the compaction summaries, 1 sentence(s) that restate the runner instructions (they share a run of 4 words with them that is not in task.md) were replaced by a marker (217 characters).",
+    "2 tool output(s) that show a memory note of the run (read back with a shell command) were replaced by a marker.",
+    "8 line(s) or sentence(s) that note the tool environment of the run were replaced by a marker (2,179 characters), and 2 due time(s) of intermediate steps set in the runner instructions by \"[due time removed]\".",
+    "7 passage(s) in which the run restates rules of the runner instructions (recognised by the sha256 of a few short phrases) were replaced by a marker.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (52 outputs, 440,661 characters), outputs that are mostly numbers (tables) to 400 characters (38 outputs, 184,032 characters), and string fields of tool inputs (commands, code) to 2000 characters (8 inputs, 25,903 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (715 replacements in 321 records of the session file), before the other steps.",
+    "Dropped before conversion: 148 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 0 status records of type system (stop-hook summaries, notices of the tool environment and similar) are not converted by pc_trace.py; the messages themselves are kept.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 47 reasoning blocks of the session file, 47 are stored without text and do not appear; the other 0 are included."
+  ],
+  "removed": {
+    "home directory": 6
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "b151a0e2c8b40724920db76f4aea5a83baa907f69250de94ecfa505f154e9013",
+      "records": 242
+    }
+  ]
+}

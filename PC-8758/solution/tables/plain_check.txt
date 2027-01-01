@@ -1,0 +1,6 @@
+| width w2 of | plain program, first runs (number) | plain program, later runs (number) | plain program, all | chi^2 of all plain runs | fast program, data used | fast program, later runs | plain minus data used, in errors |
+|---|---|---|---|---|---|---|---|
+| random sites, d = 4, L = 12 | 0.6253(19) (4) | - | 0.6253(19) | 14.6/3 | 0.6252(5) | - | +0.1 |
+| random sites, d = 4, L = 16 | 0.7257(22) (5) | 0.7163(19) (16) | 0.7200(18) | 39.6/20 | 0.7175(12) | 0.7170(10) | +1.2 |
+| polymer, sum of two energies, d = 5, L = 8 | 69.694(11) (3) | - | 69.694(11) | 2.0/2 | 69.693(8) | - | +0.0 |
+| polymer, sum of two energies, d = 6, L = 8 | 64.621(23) (4) | 64.728(17) (12) | 64.690(19) | 26.4/15 | 64.697(15) | 64.701(8) | -0.3 |

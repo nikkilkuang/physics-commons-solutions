@@ -1,0 +1,9 @@
+d=4, models ['1', '0'], sizes {'1': [24, 32, 48, 64, 96, 128], '0': [24, 32, 48, 64, 96, 128, 192]}, k <= 0.8, true alpha 0.2500, slow term of width 0.0, true correlations: est, 160 data sets, 318 s
+| n2max | n0 | ndf | (a): mean deviation | scatter | quoted error | within 1 / 2 errors | chi^2/ndf | (b2): mean deviation | scatter | quoted error | within 1 / 2 errors | chi^2/ndf |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 66 | 150 | 1211 | +0.0002(0.0001) | 0.0014 | 0.0015 | 0.72 / 0.97 | 1.06 | +0.0010(0.0004) | 0.0053 | 0.0061 | 0.71 / 0.98 | 1.06 |
+| 1000 | 1000 | 2299 | +0.0001(0.0001) | 0.0014 | 0.0015 | 0.67 / 0.98 | 1.02 | +0.0008(0.0004) | 0.0050 | 0.0058 | 0.74 / 0.99 | 1.02 |
+
+| n2max, n0 against the first variant | (a): mean difference | scatter of the difference | (b2): mean difference | scatter of the difference | (b2): distance from 1/d in errors above 2 in the second variant |
+|---|---|---|---|---|---|
+| 1000, 1000 | -0.0000 | 0.0005 | -0.0002 | 0.0022 | 0.006 |

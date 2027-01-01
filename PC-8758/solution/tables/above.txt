@@ -1,0 +1,40 @@
+| d | errors above 1/d | alpha | variation | section |
+|---|---|---|---|---|
+| 4 | +3.1 | 0.2692(61) | (b2); all modes, n0 = 150, and prior of k^(2 - 2 alpha) centred at -0.2 in both models | only here |
+| 4 | +3.1 | 0.2694(63) | (b2); all modes, n0 = 1000, and prior of k^(2 - 2 alpha) centred at -0.2 in both models | only here |
+| 4 | +2.8 | 0.2797(105) | slow term k^0.2, amplitude from skewness and powers (full likelihood); fast exponent 1.51 +- 0.15, blocks >= 2 | appendix 9 |
+| 4 | +2.6 | 0.2542(16) | form (a), slow term 0.1 k^0.5 fixed in both models | main text 4 |
+| 4 | +2.5 | 0.2540(16) | form (a), slow term 0.1 k^0.35 fixed in both models | main text 4 |
+| 4 | +2.4 | 0.2648(61) | (b2); all modes, n0 = 150, and prior of k^(2 - 2 alpha) centred at -0.1 in both models | only here |
+| 4 | +2.4 | 0.2649(63) | (b2); all modes, n0 = 1000, and prior of k^(2 - 2 alpha) centred at -0.1 in both models | only here |
+| 4 | +2.4 | 0.2653(65) | (b2), prior of k^(2 - 2 alpha) centred at -0.2 in both models | main text 5 |
+| 4 | +2.2 | 0.2624(57) | form (b2), two higher cubic terms; all modes, k <= 0.8, n0 = 150 | appendix 6c |
+| 4 | +2.1 | 0.2633(63) | slow term k^0.35, amplitude from skewness and powers (full likelihood); fast exponent 1.51 +- 0.15, blocks >= 2 | appendix 9 |
+| 4 | +2.0 | 0.2664(81) | (b2) with k^0.35, w tied to alpha in the likelihood | only here |
+| 4 | +1.9 | 0.2613(59) | common b, no prior, two higher cubic terms; all modes, k <= 0.8, n0 = 150 | appendix 6c |
+| 4 | +1.9 | 0.2531(16) | form (a), slow term 0.1 k^0.7 fixed in both models | main text 4 |
+| 4 | +1.9 | 0.2621(64) | (b2), prior of k^(2 - 2 alpha) centred at -0.2 for m = 0 only | main text 5 |
+| 4 | +1.8 | 0.2603(56) | slow term k^0.5, amplitude from skewness and powers (full likelihood); fast exponent 1.51 +- 0.15, blocks >= 2, p- = 1/64 only | appendix 9 |
+| 4 | +1.8 | 0.2623(67) | (b2), d4m0_L192_b0 alone, blocks of 1.5 L^z | appendix 12 |
+| 4 | +1.8 | 0.2766(145) | alpha with one free slow amplitude b, w = 1.7 fixed, prior of k^w none | appendix 6i |
+| 4 | +1.8 | 0.2715(118) | slow term k^0.2, amplitude from skewness and powers (simple calculation); fast exponent 1.51 +- 0.15, blocks >= 2 | appendix 9 |
+| 4 | +1.8 | 0.2590(50) | slow term k^0.5, amplitude from skewness and powers (full likelihood); fast exponent 1.51 +- 0.15, blocks >= 2, evaporation amplitude -0.68 | appendix 9 |
+| 4 | +1.8 | 0.2604(58) | form (b2), two higher cubic terms, w tied to alpha in the likelihood | main text 5 |
+| 4 | +1.8 | 0.2585(48) | slow term k^0.5, amplitude from skewness and powers (full likelihood); fast exponent 1.51, blocks >= 4 | appendix 9 |
+| 4 | +1.7 | 0.2606(61) | form (b2), w tied to alpha in the likelihood | main text 5 |
+| 4 | +1.7 | 0.2767(155) | alpha with one free slow amplitude b, w = 1.6 fixed, prior of k^w none | appendix 6i |
+| 4 | +1.7 | 0.2604(61) | form (b2); all modes, k <= 0.8, n0 = 150 | appendix 6c |
+| 4 | +1.7 | 0.2610(64) | (b2), prior of k^(2 - 2 alpha) centred at -0.1 in both models | main text 5 |
+| 4 | +1.7 | 0.2606(62) | form (b2); all modes, k <= 0.8, n0 = 1000 | appendix 6c |
+| 4 | +1.7 | 0.2571(42) | slow term k^0.5, amplitude from skewness and powers (full likelihood); fast exponent 1.51, blocks >= 2 | appendix 9 |
+| 5 | +2.9 | 0.2120(41) | form (a), slow term 0.1 k^0.5 fixed in both models | main text 4 |
+| 5 | +2.9 | 0.2119(41) | form (a), slow term 0.1 k^0.7 fixed in both models | main text 4 |
+| 5 | +2.6 | 0.2108(41) | form (a), slow term 0.1 k^0.35 fixed in both models | main text 4 |
+| 5 | +2.0 | 0.2049(25) | k^2 only, only sizes up to 48 (fit behind a forecast) | appendix 7 |
+| 6 | +3.0 | 0.1748(27) | k^2 and one cubic term, k <= 1 | main text 7 |
+| 6 | +2.4 | 0.1893(92) | form (a), slow term 0.1 k^0.7 fixed in both models | main text 4 |
+| 6 | +2.4 | 0.1885(92) | form (a), slow term 0.1 k^0.5 fixed in both models | main text 4 |
+| 6 | +2.2 | 0.1866(92) | form (a), slow term 0.1 k^0.35 fixed in both models | main text 4 |
+| 6 | +2.1 | 0.1876(98) | k^2 only, only sizes up to 32 (fit behind a forecast) | appendix 8 |
+| 6 | +1.8 | 0.1767(55) | k^2 and one cubic term, k <= 0.8 | main text 7 |
+| 6 | +1.7 | 0.1789(74) | form (a), k <= 1 | main text 7 |

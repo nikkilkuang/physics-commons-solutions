@@ -1,0 +1,21 @@
+1 width_ratio 0.65493 skew +0.42985 kurt -0.24235
+2 width_ratio 0.62232 skew +0.11313 kurt -0.18898
+3 width_ratio 0.76613 skew -0.22873 kurt +0.01067
+4 width_ratio 0.89580 skew -0.45224 kurt +0.34706
+5 width_ratio 0.98221 skew -0.58744 kurt +0.63005
+6 width_ratio 1.03319 skew -0.66532 kurt +0.83006
+7 width_ratio 1.06433 skew -0.71271 kurt +0.95955
+8 width_ratio 1.08167 skew -0.73750 kurt +1.03336
+9 width_ratio 1.09182 skew -0.75782 kurt +1.10702
+10 width_ratio 1.10068 skew -0.77422 kurt +1.15639
+11 width_ratio 1.10734 skew -0.78453 kurt +1.18627
+12 width_ratio 1.11084 skew -0.78785 kurt +1.18758
+13 width_ratio 1.11238 skew -0.78076 kurt +1.14416
+14 width_ratio 1.10745 skew -0.77041 kurt +1.12528
+15 width_ratio 1.10372 skew -0.76865 kurt +1.11974
+16 width_ratio 1.10327 skew -0.77000 kurt +1.12756
+17 width_ratio 1.10416 skew -0.77293 kurt +1.13894
+18 width_ratio 1.10590 skew -0.77438 kurt +1.13241
+19 width_ratio 1.10598 skew -0.77122 kurt +1.12912
+20 width_ratio 1.10441 skew -0.77416 kurt +1.14487
+# K=10 N=10000000 start u time 204 s

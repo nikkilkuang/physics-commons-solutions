@@ -1,0 +1,40 @@
+sets [('0', 16), ('0', 24), ('0', 32), ('0', 48), ('0', 64), ('1', 16), ('1', 24), ('1', 32), ('1', 48), ('1', 64)] rows 427
+primary terms
+   w=0.4 alpha=0.2018(0.0083) dREML=28.4 weight 0.00 chi2/ndf=385/337 sd=0.020
+   w=0.6 alpha=0.2019(0.0087) dREML=16.5 weight 0.00 chi2/ndf=356/337 sd=0.020
+   w=0.8 alpha=0.2018(0.0080) dREML=8.7 weight 0.01 chi2/ndf=365/337 sd=0.015
+   w=1.0 alpha=0.2013(0.0070) dREML=3.3 weight 0.08 chi2/ndf=358/337 sd=0.015
+   w=1.2 alpha=0.2009(0.0059) dREML=0.5 weight 0.31 chi2/ndf=357/337 sd=0.015
+   w=1.4 alpha=0.2007(0.0049) dREML=0.0 weight 0.41 chi2/ndf=360/337 sd=0.015
+   w=1.6 alpha=0.2006(0.0040) dREML=1.7 weight 0.18 chi2/ndf=366/337 sd=0.015
+   w=1.8 alpha=0.2006(0.0034) dREML=5.6 weight 0.02 chi2/ndf=375/337 sd=0.015
+   w=2.0 alpha=0.2006(0.0032) dREML=11.1 weight 0.00 chi2/ndf=367/337 sd=0.020
+   w=2.4 alpha=0.2021(0.0035) dREML=28.6 weight 0.00 chi2/ndf=396/337 sd=0.020
+   w=2.8 alpha=0.2039(0.0037) dREML=63.2 weight 0.00 chi2/ndf=440/337 sd=0.020
+   averaged over w with REML weights: alpha = 0.2008 +- 0.0053 ; mean w = 1.35 +- 0.19
+primary terms, iw flat-ish (prior 1)
+   w=0.4 alpha=0.2293(0.0325) dREML=27.3 weight 0.00 chi2/ndf=384/337 sd=0.020
+   w=0.6 alpha=0.2139(0.0233) dREML=16.6 weight 0.00 chi2/ndf=355/337 sd=0.020
+   w=0.8 alpha=0.2095(0.0176) dREML=9.3 weight 0.00 chi2/ndf=365/337 sd=0.015
+   w=1.0 alpha=0.2057(0.0141) dREML=4.1 weight 0.04 chi2/ndf=358/337 sd=0.015
+   w=1.2 alpha=0.2039(0.0117) dREML=1.1 weight 0.19 chi2/ndf=356/337 sd=0.015
+   w=1.4 alpha=0.2033(0.0099) dREML=0.0 weight 0.33 chi2/ndf=359/337 sd=0.015
+   w=1.6 alpha=0.2032(0.0084) dREML=0.4 weight 0.27 chi2/ndf=365/337 sd=0.015
+   w=1.8 alpha=0.2030(0.0068) dREML=1.9 weight 0.13 chi2/ndf=373/337 sd=0.015
+   w=2.0 alpha=0.2006(0.0032) dREML=4.7 weight 0.03 chi2/ndf=367/337 sd=0.020
+   w=2.4 alpha=0.2043(0.0054) dREML=27.2 weight 0.00 chi2/ndf=394/337 sd=0.020
+   w=2.8 alpha=0.2054(0.0046) dREML=63.8 weight 0.00 chi2/ndf=439/337 sd=0.020
+   averaged over w with REML weights: alpha = 0.2034 +- 0.0097 ; mean w = 1.47 +- 0.23
+free n-dependence (sd=0.3)
+   w=0.4 alpha=0.1969(0.0091) chi2/ndf=283/337 sd=0.300
+   w=0.6 alpha=0.1959(0.0095) chi2/ndf=279/337 sd=0.300
+   w=0.8 alpha=0.1955(0.0088) chi2/ndf=276/337 sd=0.300
+   w=1.0 alpha=0.1955(0.0077) chi2/ndf=274/337 sd=0.300
+   w=1.2 alpha=0.1959(0.0066) chi2/ndf=274/337 sd=0.300
+   w=1.4 alpha=0.1964(0.0055) chi2/ndf=274/337 sd=0.300
+   w=1.6 alpha=0.1968(0.0046) chi2/ndf=276/337 sd=0.300
+   w=1.8 alpha=0.1971(0.0039) chi2/ndf=279/337 sd=0.300
+   w=2.0 alpha=0.1972(0.0037) chi2/ndf=284/337 sd=0.300
+   w=2.4 alpha=0.1978(0.0041) chi2/ndf=298/337 sd=0.300
+   w=2.8 alpha=0.1993(0.0045) chi2/ndf=332/337 sd=0.300
+   (no average over w: with a fixed large width of d_n the restricted likelihoods of different w are not comparable)

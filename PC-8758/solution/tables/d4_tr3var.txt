@@ -1,0 +1,12 @@
+| d = 4, width of the common change 0.1: variation | alpha(4) | 95 % limit | published value higher by | width of the change of the half difference | chi^2/ndf |
+|---|---|---|---|---|---|
+| **changes k and k^2** | 0.2461(0.0040) | 0.2527 | 1.8 errors | 0.037 | 796/710 |
+| changes k^0.5 and k^2 | 0.2476(0.0070) | 0.2591 | 0.9 errors | 0.035 | 796/710 |
+| k <= 0.6 | 0.2448(0.0042) | 0.2517 | 2.1 errors | 0.038 | 320/312 |
+| k <= 1.0 | 0.2450(0.0035) | 0.2508 | 2.4 errors | 0.042 | 1165/1019 |
+| L >= 48 | 0.2425(0.0048) | 0.2503 | 2.3 errors | 0.036 | 722/644 |
+| reference d = 2 with L >= 64 only | 0.2467(0.0041) | 0.2534 | 1.7 errors | 0.036 | 795/710 |
+| alpha(2) = 0.3889(3) (from growth exponents) | 0.2482(0.0040) | 0.2549 | 1.3 errors | 0.037 | 795/710 |
+| three models, m = 0, 1, 3 | 0.2464(0.0041) | 0.2531 | 1.8 errors | 0.058 | 920/813 |
+| m = 0 alone | 0.2429(0.0048) | 0.2509 | 2.2 errors | 0.021 | 334/271 |
+| m = 1 alone | 0.2515(0.0063) | 0.2619 | 0.3 errors | 0.037 | 274/271 |

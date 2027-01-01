@@ -1,0 +1,4 @@
+| amplitude of the k^(2 - 2 alpha) term | T, w = 2 - 2 alpha | T, w free | w |
+|---|---|---|---|
+| prior of width 0.1 | -6.7 | -3.2 | 1.35 |
+| free | -2.8 | -0.8 | 1.35 |

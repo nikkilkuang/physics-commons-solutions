@@ -1,0 +1,7 @@
+| d | shift of alpha in form (a) | shift of alpha in form (b2) | part of the slow term that form (b2) removes |
+|---|---|---|---|
+| 2 | -0.027 b | -0.002 b | 94 % |
+| 3 | -0.054 b | -0.003 b | 94 % |
+| 4 | -0.084 b | -0.010 b | 88 % |
+| 5 | -0.114 b | -0.067 b | 41 % |
+| 6 | -0.132 b | -0.119 b | 10 % |

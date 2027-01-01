@@ -1,0 +1,28 @@
+sets {'1:8': 64, '1:12': 64, '1:16': 128, '1:24': 128, '1:32': 256, '1:48': 660, '1:64': 428, '1:96': 131, '1:128': 155, '0:8': 64, '0:12': 64, '0:16': 128, '0:24': 128, '0:32': 256, '0:48': 1296, '0:64': 504, '0:96': 151, '0:128': 155, '0:192': 32}
+PRIMARY                            alpha=0.2458 +- 0.0016 (stat 0.0012) (alpha-1/d)/err=-2.7 chi2/ndf=1397/1211 sd=0.05 w=1.508 rows=1385
+    A[0]=0.084(0.002) i2[1]=-0.019(0.055) i2[0]=0.057(0.055) i4[1]=0.033(0.014) i4[0]=0.018(0.013) cw[1]=0.615(0.009) cw[0]=0.647(0.009) c4[1]=-0.061(0.011) c4[0]=-0.099(0.011) iw[1]=0.044(0.051) iw[0]=0.104(0.051)
+k<=0.6                             alpha=0.2456 +- 0.0017 (alpha-1/d)/err=-2.6 chi2/ndf=565/525 sd=0.02 w=1.509 rows=603
+k<=1.0                             alpha=0.2459 +- 0.0013 (alpha-1/d)/err=-3.1 chi2/ndf=2769/2037 sd=0.07 w=1.508 rows=2354
+smallest size dropped              alpha=0.2452 +- 0.0016 (alpha-1/d)/err=-2.9 chi2/ndf=1369/1189 sd=0.05 w=1.510 rows=1363
+L>=16                              alpha=0.2461 +- 0.0015 (alpha-1/d)/err=-2.6 chi2/ndf=1408/1221 sd=0.05 w=1.508 rows=1395
+largest size dropped               alpha=0.2459 +- 0.0017 (alpha-1/d)/err=-2.4 chi2/ndf=1202/1044 sd=0.05 w=1.508 rows=1218
+model 1 alone                      alpha=0.2469 +- 0.0026 (alpha-1/d)/err=-1.2 chi2/ndf=461/438 sd=0.05 w=1.506 rows=609
+model 0 alone                      alpha=0.2455 +- 0.0020 (alpha-1/d)/err=-2.3 chi2/ndf=721/605 sd=0.05 w=1.509 rows=776
+terms i2,cw only                   alpha=0.2438 +- 0.0003 (alpha-1/d)/err=-19.4 chi2/ndf=1652/1211 sd=0.05 w=1.512 rows=1385
+k^w,cubic,d_n: w=2 (k^2 kept)      alpha=0.2435 +- 0.0006 (alpha-1/d)/err=-11.1 chi2/ndf=1411/1211 sd=0.1 w=2.000 rows=1385
+extra terms q,h                    alpha=0.2458 +- 0.0015 (alpha-1/d)/err=-2.7 chi2/ndf=1252/1211 sd=0.01 w=1.508 rows=1385
+iw prior .05                       alpha=0.2445 +- 0.0011 (alpha-1/d)/err=-5.0 chi2/ndf=1399/1211 sd=0.05 w=1.511 rows=1385
+iw prior .2                        alpha=0.2471 +- 0.0019 (alpha-1/d)/err=-1.5 chi2/ndf=1394/1211 sd=0.05 w=1.506 rows=1385
+slow term k^1 prior .05            alpha=0.2472 +- 0.0021 (alpha-1/d)/err=-1.3 chi2/ndf=1395/1211 sd=0.05 w=1.506 rows=1385
+|n|>=2                             alpha=0.2454 +- 0.0016 (alpha-1/d)/err=-2.8 chi2/ndf=1358/1176 sd=0.05 w=1.509 rows=1347
+|n|>=2.4                           alpha=0.2452 +- 0.0017 (alpha-1/d)/err=-2.9 chi2/ndf=1336/1140 sd=0.05 w=1.510 rows=1308
+sd=0.03 fixed                      alpha=0.2464 +- 0.0016 (alpha-1/d)/err=-2.3 chi2/ndf=1662/1211 sd=0.03 w=1.507 rows=1385
+sd=0.005 fixed                     alpha=0.2484 +- 0.0015 (alpha-1/d)/err=-1.1 chi2/ndf=3461/1211 sd=0.005 w=1.503 rows=1385
+--- additional variations, not part of the protocol fixed at 08:59
+d_n width ~ (2/|n|)^1              alpha=0.2476 +- 0.0016 (alpha-1/d)/err=-1.6 chi2/ndf=2285/1211 sd=0.05 w=1.505 rows=1385
+d_n width ~ (2/|n|)^2              alpha=0.2491 +- 0.0016 (alpha-1/d)/err=-0.6 chi2/ndf=3264/1211 sd=0.05 w=1.502 rows=1385
+d_n nearly free (sd=0.1)           alpha=0.2454 +- 0.0016 (alpha-1/d)/err=-2.9 chi2/ndf=1240/1211 sd=0.1 w=1.509 rows=1385
+no d_n (sd=0)                      alpha=0.2487 +- 0.0015 (alpha-1/d)/err=-0.9 chi2/ndf=4084/1211 sd=1e-06 w=1.503 rows=1385
+k^w,cubic,d_n: w=1.0 (k^2 kept)    alpha=0.2469 +- 0.0027 (alpha-1/d)/err=-1.2 chi2/ndf=1392/1211 sd=0.04 w=1.000 rows=1385
+k^w,cubic,d_n: w=1.3 (k^2 kept)    alpha=0.2463 +- 0.0020 (alpha-1/d)/err=-1.8 chi2/ndf=1341/1211 sd=0.05 w=1.300 rows=1385
+k<=0.8, |n|<=4                     alpha=0.2454 +- 0.0017 (alpha-1/d)/err=-2.7 chi2/ndf=243/235 sd=0.02 w=1.509 rows=263

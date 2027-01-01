@@ -1,0 +1,5 @@
+d=3 pure ['0', '1'] ev ['0e5', '1e5'] Delta=-0.32 S q=[2, 3, 4, 6, 8, 12] blocks>=4 slow k^0.63 fast x^1.39 Lmin 24 kmax 0.5 iw .1 w 1.3801: alpha(rho=0) 0.3054(0.0011), slope d alpha/d rho -0.0178
+  S only   rho -0.34(0.24)  b_pure +0.110(0.076)  alpha 0.3116(0.0044)  chi2(rho=0)-min 2.5  chi2min 26
+  P only   rho -0.18(0.18)  b_pure +0.057(0.058)  alpha 0.3086(0.0034)  chi2(rho=0)-min 0.9  chi2min 348
+  S and P  rho -0.25(0.15)  b_pure +0.081(0.047)  alpha 0.3099(0.0029)  chi2(rho=0)-min 2.9  chi2min 375
+  moving w, full likelihood: rho -0.26(0.15)  b_pure +0.084(0.047)  alpha 0.3101(0.0029)

@@ -1,0 +1,6 @@
+| d | model | sizes | form of w_n(L) | alpha | chi2/ndf | omega | C |
+|---|---|---|---|---|---|---|---|
+| 4 | m=1r | 8-32 | published, no constant | 0.2547(0.0035) | 3.8/7 | 1.12(0.05) | - |
+| 4 | m=1r | 8-32 | with short-scale part | 0.3203(0.0728) | 3.7/5 | 2-2 alpha | 0.235(0.229) |
+| 4 | m=1r | 12-32 | published, no constant | 0.2592(0.0094) | 3.3/4 | 1.14(0.18) | - |
+| 4 | m=1r | 12-32 | with short-scale part | no stable minimum | - | - | - |

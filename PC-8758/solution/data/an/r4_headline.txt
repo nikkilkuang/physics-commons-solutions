@@ -1,0 +1,20 @@
+protocol {'alpha': 0.29862, 'err': 0.00486, 'dev': 10.0, 'upper95': 0.3066, 'lower95': 0.2906, 'pub_dev': np.float64(-9.12), 'chi2': 102.7, 'ndf': 92, 'sd': 0.015, 'stat': 0.00325, 'w': 1.4028}
+kw_free {'alpha': 0.31806, 'err': 0.00971, 'dev': 7.01, 'upper95': 0.334, 'lower95': 0.3021, 'pub_dev': np.float64(-6.6), 'chi2': 96.8, 'ndf': 90, 'sd': 0.015}
+k1_03 {'alpha': 0.31805, 'err': 0.01128, 'dev': 6.03, 'upper95': 0.3366, 'lower95': 0.2995, 'pub_dev': np.float64(-5.69), 'chi2': 98.4, 'ndf': 92, 'sd': 0.015}
+k1_01 {'alpha': 0.30427, 'err': 0.00727, 'dev': 7.47, 'upper95': 0.3162, 'lower95': 0.2923, 'pub_dev': np.float64(-6.92), 'chi2': 100.9, 'ndf': 92, 'sd': 0.015}
+k1_free {'alpha': 0.32729, 'err': 0.0133, 'dev': 5.81, 'upper95': 0.3492, 'lower95': 0.3054, 'pub_dev': np.float64(-5.52), 'chi2': 96.8, 'ndf': 90, 'sd': 0.015}
+k05_03 {'alpha': 0.32478, 'err': 0.01815, 'dev': 4.12, 'upper95': 0.3546, 'lower95': 0.2949, 'pub_dev': np.float64(-3.91), 'chi2': 99.6, 'ndf': 92, 'sd': 0.015}
+k14_03 {'alpha': 0.30914, 'err': 0.00778, 'dev': 7.61, 'upper95': 0.3219, 'lower95': 0.2963, 'pub_dev': np.float64(-7.09), 'chi2': 99.1, 'ndf': 92, 'sd': 0.015}
+protocol_k06 {'alpha': 0.29668, 'err': 0.00473, 'dev': 9.87, 'upper95': 0.3045, 'lower95': 0.2889, 'pub_dev': np.float64(-8.96), 'chi2': 37.3, 'ndf': 43, 'sd': 0.005}
+k1_03_k06 {'alpha': 0.30139, 'err': 0.01289, 'dev': 3.99, 'upper95': 0.3226, 'lower95': 0.2802, 'pub_dev': np.float64(-3.69), 'chi2': 36.8, 'ndf': 43, 'sd': 0.005}
+protocol_k10 {'alpha': 0.29856, 'err': 0.00453, 'dev': 10.71, 'upper95': 0.306, 'lower95': 0.2911, 'pub_dev': np.float64(-9.74), 'chi2': 213.5, 'ndf': 166, 'sd': 0.02}
+k1_03_k10 {'alpha': 0.31172, 'err': 0.01076, 'dev': 5.74, 'upper95': 0.3294, 'lower95': 0.294, 'pub_dev': np.float64(-5.38), 'chi2': 211.7, 'ndf': 166, 'sd': 0.02}
+protocol_qh {'alpha': 0.29876, 'err': 0.00486, 'dev': 10.03, 'upper95': 0.3068, 'lower95': 0.2908, 'pub_dev': np.float64(-9.14), 'chi2': 90.7, 'ndf': 92, 'sd': 0.015}
+kw_free_qh {'alpha': 0.31872, 'err': 0.00973, 'dev': 7.06, 'upper95': 0.3347, 'lower95': 0.3027, 'pub_dev': np.float64(-6.66), 'chi2': 85.2, 'ndf': 90, 'sd': 0.015}
+k1_03_qh {'alpha': 0.3184, 'err': 0.01129, 'dev': 6.06, 'upper95': 0.337, 'lower95': 0.2998, 'pub_dev': np.float64(-5.72), 'chi2': 87.0, 'ndf': 92, 'sd': 0.015}
+k05_03_qh {'alpha': 0.3248, 'err': 0.01816, 'dev': 4.12, 'upper95': 0.3547, 'lower95': 0.2949, 'pub_dev': np.float64(-3.91), 'chi2': 88.4, 'ndf': 92, 'sd': 0.015}
+kwonly_qh {'alpha': 0.32588, 'err': 0.00278, 'dev': 27.3, 'upper95': 0.3305, 'lower95': 0.3213, 'pub_dev': np.float64(-24.96), 'chi2': 86.9, 'ndf': 92, 'sd': 0.015}
+k2only_qh {'alpha': 0.28406, 'err': 0.00216, 'dev': 15.74, 'upper95': 0.2876, 'lower95': 0.2805, 'pub_dev': np.float64(-13.16), 'chi2': 107.0, 'ndf': 92, 'sd': 0.02}
+k2only {'alpha': 0.28482, 'err': 0.00207, 'dev': 16.83, 'upper95': 0.2882, 'lower95': 0.2814, 'pub_dev': np.float64(-14.03), 'chi2': 112.3, 'ndf': 92, 'sd': 0.02}
+kwonly {'alpha': 0.32867, 'err': 0.00263, 'dev': 29.92, 'upper95': 0.333, 'lower95': 0.3243, 'pub_dev': np.float64(-27.28), 'chi2': 103.9, 'ndf': 92, 'sd': 0.015}
+onepower {'alpha': 0.31191, 'err': 0.00711, 'dev': 8.71, 'upper95': 0.3236, 'lower95': 0.3002, 'pub_dev': np.float64(-8.14), 'chi2': 98.8, 'ndf': 92, 'sd': 0.015, 'q': 1.541, 'eq': 0.09}

@@ -1,0 +1,7 @@
+| d | exponent of the slow term | alpha for given b | change of -2 ln L for b = 0.05, 0.1, 0.2, 0.3 (w and the width of d_n fixed) | amplitude needed for the published value | amplitude at which alpha = 1/d | measured amplitude (skewness and powers) |
+|---|---|---|---|---|---|---|
+| 2 | 0.77 | 0.3865 + 0.027 b, error 0.0007 | +1.2, +4.3, +16.0, +35.1 | 0.3869(4): b = +0.014(32) | - | -0.033(32) |
+| 3 | 0.63 | 0.3052 + 0.053 b, error 0.0009 | -1.4, -0.9, +5.7, +19.6 | 0.3135(15): b = +0.158(34) | - | +0.071(40) |
+| 4 | 0.5 | 0.2458 + 0.082 b, error 0.0016 | -2.0, -3.1, -2.8, +0.9 | 0.2537(8): b = +0.097(22) | b = +0.051(19) | +0.113(53) |
+| 5 | 0.5 | 0.2006 + 0.113 b, error 0.0040 | -0.1, -0.1, +0.1, +0.6 | 0.232(7): b = +0.277(71) | b = -0.006(35) | not measured |
+| 6 | 0.5 | 0.1753 + 0.132 b, error 0.0091 | -0.0, -0.0, +0.0, +0.1 | 0.197(8): b = +0.164(92) | b = -0.065(69) | not measured |

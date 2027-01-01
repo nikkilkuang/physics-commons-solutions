@@ -1,0 +1,16 @@
+| d | site energies | sizes | form of w^2(L) | alpha at the minima of chi^2 (chi^2) | degrees of freedom | alpha with chi^2 within 1 of the lowest value | within 4 |
+|---|---|---|---|---|---|---|---|
+| 5 | uniform, 16 levels | 8-32 | constant | 0.018 (20.6) | 2 | 0.01 to 0.03 | below 0.01 to 0.04 |
+| 5 | uniform, 16 levels | 8-32 | correction factor | 0.012 (20.7), 0.506 (19.9) | 2 | 0.012, 0.506 | 0.012, 0.506 |
+| 5 | uniform, 16 levels | 8-32 | constant and correction factor | 0.267 (7.4) | 1 | 0.19 to 0.35 | 0.12 to 0.42 |
+| 5 | uniform, 16 levels | 12-32 | constant | 0.144 (0.1) | 1 | 0.11 to 0.17 | 0.08 to 0.20 |
+| 5 | uniform, 16 levels | 12-32 | correction factor | 0.014 (0.1), 0.504 (0.3) | 1 | 0.014, 0.504 | 0.014, 0.504 |
+| 5 | sum of two | 8-32 | constant | 0.103 (2.2) | 2 | 0.09 to 0.11 | 0.08 to 0.12 |
+| 5 | sum of two | 8-32 | correction factor | 0.059 (4.8), 0.525 (1.0) | 2 | 0.525 | 0.059, 0.525 |
+| 5 | sum of two | 8-32 | constant and correction factor | 0.223 (0.0), 0.451 (0.0) | 1 | 0.14 to 0.52 | 0.07 to 0.58 |
+| 5 | sum of two | 12-32 | constant | 0.142 (0.0) | 1 | 0.11 to 0.17 | 0.09 to 0.20 |
+| 5 | sum of two | 12-32 | correction factor | 0.063 (0.1), 0.524 (0.0) | 1 | 0.061 to 0.065, 0.524 | 0.059 to 0.068, 0.520 to 0.527 |
+| 6 | uniform, 16 levels | 8-24 | constant | below 0.01 (0.4) | 1 | below 0.01 to 0.04 | below 0.01 to 0.09 |
+| 6 | uniform, 16 levels | 8-24 | correction factor | 0.004 (0.3), 0.502 (0.4) | 1 | 0.004, 0.502 | 0.004, 0.502 |
+| 6 | sum of two | 8-24 | constant | 0.009 (2.4) | 1 | below 0.01 to 0.05 | below 0.01 to 0.08 |
+| 6 | sum of two | 8-24 | correction factor | 0.032 (2.2), 0.517 (2.5) | 1 | 0.032, 0.517 | 0.028 to 0.036, 0.515 to 0.519 |

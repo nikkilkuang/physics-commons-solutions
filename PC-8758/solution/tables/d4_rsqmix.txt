@@ -1,0 +1,7 @@
+| small sizes | changed up to | alpha, L = 8 to 128 | alpha, L = 12 to 128 |
+|---|---|---|---|
+| sublattices, as measured | - | 0.2540(5), chi^2 44.2/19 | 0.2538(11), chi^2 14.1/16 |
+| amplitude of random sites | L = 32 | 0.2500(5), chi^2 189.6/19 | 0.2450(11), chi^2 90.1/16 |
+| amplitude of random sites | L = 64 | 0.2534(5), chi^2 64.8/19 | 0.2522(11), chi^2 26.2/16 |
+| amplitude smaller by the same factor | L = 32 | 0.2579(5), chi^2 63.0/19 | 0.2615(10), chi^2 42.0/16 |
+| amplitude smaller by the same factor | L = 64 | 0.2546(5), chi^2 45.2/19 | 0.2553(11), chi^2 20.5/16 |

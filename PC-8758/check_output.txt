@@ -1,0 +1,44 @@
+# Re-run of the fits for the submission (added by us, the submitter; not part of the run)
+# 2027-01-01T07:52:43Z to 2027-01-01T07:53:26Z UTC, in an empty copy of these materials, with a new virtual environment made from
+# solution/code/requirements.txt (numpy==2.2.6 scipy==1.15.3 ) on Linux x86_64, 8 threads:
+#   PYTHON="<the new venv>/bin/python -I" bash solution/code/repro_fits.sh
+# exit status 0. Output:
+
+python 3.12.16 numpy 2.2.6 scipy 1.15.3
+d = 4: python3 src/headline.py 4 1,0 24 0.8: exit 0, 13 s, output solution/tables/headline_d4.json
+d = 5: python3 src/headline.py 5 1,0 16 0.8: exit 0, 5 s, output solution/tables/headline_d5.json
+d = 6: python3 src/headline.py 6 1,0 12 0.8: exit 0, 2 s, output solution/tables/headline_d6.json
+d = 2: python3 src/headline.py 2 1,0 32 0.8: exit 0, 2 s, output solution/tables/headline_d2.json
+d = 3: python3 src/headline.py 3 1,0 24 0.8: exit 0, 17 s, output solution/tables/headline_d3.json
+
+d = 4: 48 fields; every stored field identical to the stored headline_d4.json
+  sizes L: m = 0: [24, 32, 48, 64, 96, 128, 192]; m = 1: [24, 32, 48, 64, 96, 128]; published value 0.2537(0.0008)
+  (a)  k^2, k^(2-2 alpha), fixed in advance        alpha = 0.24582 +- 0.00158   (alpha - 1/d)/err = -2.65   (published - alpha)/combined err = +4.46   chi2 = 1396.6/1211
+  (b)  (a) + k^1 per model, prior 0.3              alpha = 0.25024 +- 0.00310   (alpha - 1/d)/err = +0.08   (published - alpha)/combined err = +1.08   chi2 = 1390.4/1211
+  (b2) (a) + k^0.5 per model, prior 0.3 (main form) alpha = 0.25683 +- 0.00642   (alpha - 1/d)/err = +1.06   (published - alpha)/combined err = -0.48   chi2 = 1385.1/1211
+
+d = 5: 48 fields; every stored field identical to the stored headline_d5.json
+  sizes L: m = 0: [16, 24, 32, 48, 64]; m = 1: [16, 24, 32, 48, 64]; published value 0.232(0.007)
+  (a)  k^2, k^(2-2 alpha), fixed in advance        alpha = 0.20064 +- 0.00401   (alpha - 1/d)/err = +0.16   (published - alpha)/combined err = +3.89   chi2 = 366.0/337
+  (b)  (a) + k^1 per model, prior 0.3              alpha = 0.20468 +- 0.01201   (alpha - 1/d)/err = +0.39   (published - alpha)/combined err = +1.97   chi2 = 364.6/337
+  (b2) (a) + k^0.5 per model, prior 0.3 (main form) alpha = 0.20635 +- 0.01905   (alpha - 1/d)/err = +0.33   (published - alpha)/combined err = +1.26   chi2 = 364.5/337
+
+d = 6: 48 fields; every stored field identical to the stored headline_d6.json
+  sizes L: m = 0: [12, 16, 24, 32, 48]; m = 1: [12, 16, 24, 32]; published value 0.197(0.008)
+  (a)  k^2, k^(2-2 alpha), fixed in advance        alpha = 0.17527 +- 0.00914   (alpha - 1/d)/err = +0.94   (published - alpha)/combined err = +1.79   chi2 = 89.7/97
+  (b)  (a) + k^1 per model, prior 0.3              alpha = 0.17773 +- 0.02446   (alpha - 1/d)/err = +0.45   (published - alpha)/combined err = +0.75   chi2 = 89.7/97
+  (b2) (a) + k^0.5 per model, prior 0.3 (main form) alpha = 0.17675 +- 0.02835   (alpha - 1/d)/err = +0.36   (published - alpha)/combined err = +0.69   chi2 = 89.7/97
+
+d = 2: 48 fields; every stored field identical to the stored headline_d2.json; not in the stored file: ['k05_iwfree.eiw0', 'k05_iwfree.eiw1', 'k05_iwfree.iw0', 'k05_iwfree.iw1']
+  sizes L: m = 0: [32, 48, 64, 96, 128, 192, 256]; m = 1: [32, 48, 64, 96, 128, 192, 256]; published value 0.3869(0.0004)
+  (a)  k^2, k^(2-2 alpha), fixed in advance        alpha = 0.38654 +- 0.00074   (alpha - 1/d)/err = -153.27   (published - alpha)/combined err = +0.43   chi2 = 737.0/454
+  (b)  (a) + k^1 per model, prior 0.3              alpha = 0.38639 +- 0.00099   (alpha - 1/d)/err = -114.97   (published - alpha)/combined err = +0.48   chi2 = 734.8/454
+  (b2) (a) + k^0.5 per model, prior 0.3 (main form) alpha = 0.38632 +- 0.00290   (alpha - 1/d)/err = -39.21   (published - alpha)/combined err = +0.20   chi2 = 729.3/454
+
+d = 3: 48 fields; every stored field identical to the stored headline_d3.json; not in the stored file: ['k05_iwfree.eiw0', 'k05_iwfree.eiw1', 'k05_iwfree.iw0', 'k05_iwfree.iw1']
+  sizes L: m = 0: [24, 32, 48, 64, 96, 128]; m = 1: [24, 32, 48, 64, 96, 128]; published value 0.3135(0.0015)
+  (a)  k^2, k^(2-2 alpha), fixed in advance        alpha = 0.30516 +- 0.00095   (alpha - 1/d)/err = -29.73   (published - alpha)/combined err = +4.70   chi2 = 1496.8/1016
+  (b)  (a) + k^1 per model, prior 0.3              alpha = 0.30617 +- 0.00150   (alpha - 1/d)/err = -18.12   (published - alpha)/combined err = +3.46   chi2 = 1494.7/1016
+  (b2) (a) + k^0.5 per model, prior 0.3 (main form) alpha = 0.30959 +- 0.00388   (alpha - 1/d)/err = -6.12   (published - alpha)/combined err = +0.94   chi2 = 1489.9/1016
+
+result: every stored field reproduced exactly

@@ -1,0 +1,1 @@
+d=4 blocks>=2 slow 0.5 fast 1.51: f = response of 1e5 / response of 0e5 in S_q: 1.47(0.26) (best 1.4); in ln P: 1.08(0.15); rho -0.20(0.20); chi2min 9 for 68 points; chi2(f=1)-min 4.0; chi2(f=1.08)-min 1.9

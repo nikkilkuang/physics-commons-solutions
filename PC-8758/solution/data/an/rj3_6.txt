@@ -1,0 +1,4 @@
+d=3 pure ['0', '1'] ev ['0e5', '1e5'] Delta=-0.32 S q=[2, 3, 4, 6, 8, 12] blocks>=6 slow k^0.63 fast x^1.39 Lmin 24 kmax 0.5: alpha(rho=0) 0.3054(0.0011), slope d alpha/d rho -0.0181
+  S only   rho -0.52(0.20)  b_pure +0.166(0.064)  alpha 0.3146(0.0037)  chi2(rho=0)-min 6.6  chi2min 20
+  P only   rho -0.22(0.18)  b_pure +0.071(0.058)  alpha 0.3094(0.0034)  chi2(rho=0)-min 1.4  chi2min 348
+  S and P  rho -0.36(0.14)  b_pure +0.114(0.044)  alpha 0.3118(0.0027)  chi2(rho=0)-min 6.7  chi2min 370

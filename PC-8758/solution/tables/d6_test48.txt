@@ -1,0 +1,12 @@
+d=6: fit of L = 12, 16, 24, 32, forecast of ln P_n at L=48; averages: 12 orbits with 3 <= |n|^2 <= 9; all orbits: 13 values, k <= 0.8
+| form | alpha of the fit | m=0: 100 x (measured - predicted), z | chi^2 of these averages | all orbits: chi^2/number | ln of the predictive density, relative to form (a) |
+|---|---|---|---|---|---|
+| (a) k^2 + k^w (.1) | 0.1871(127) | -1.02(0.74), -1.4 | 1.9 for 1 | 12/13 | +0.0 |
+| k^2 + k^w free | 0.1689(595) | -0.85(0.86), -1.0 | 1.0 for 1 | 12/13 | -0.7 |
+| (b) = (a) + k^1 (.3) | 0.1848(295) | -0.97(0.77), -1.3 | 1.6 for 1 | 12/13 | +0.1 |
+| (b2) = (a) + k^0.5 (.3) | 0.1859(311) | -0.97(0.77), -1.3 | 1.6 for 1 | 12/13 | +0.1 |
+| k^2 only | 0.1876(98) | -1.05(0.71), -1.5 | 2.2 for 1 | 13/13 | -0.1 |
+| k^w only | 0.1975(115) | -1.00(0.72), -1.4 | 1.9 for 1 | 13/13 | -0.2 |
+| k^1.6 only | 0.1977(115) | -1.00(0.72), -1.4 | 1.9 for 1 | 13/13 | -0.2 |
+| k^1.07 only | 0.2217(174) | -0.86(0.77), -1.1 | 1.3 for 1 | 14/13 | -1.2 |
+| published alpha 0.197 +- 0.008 with a common slow term, b = +0.069 | 0.1969 | -1.05(0.72), -1.5 | 2.1 for 1 | 13/13 | -0.2 |

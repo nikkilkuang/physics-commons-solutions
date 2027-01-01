@@ -1,0 +1,5 @@
+# Added for the submission: the versions of the run's container (Python 3.12.16). The fits need only numpy and scipy.
+numpy==2.2.6
+scipy==1.15.3
+# Also used by the run, not needed for the fits: matplotlib==3.11.2 (figures, solution/code/figure_*.py) and
+# ziglang==0.17.1 (C compiler of the simulations, `python3 -m ziglang cc`, see solution/code/build3.sh).

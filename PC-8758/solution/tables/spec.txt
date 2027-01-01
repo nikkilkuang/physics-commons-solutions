@@ -1,0 +1,152 @@
+# d=5
+d5_protocol | python3 src/protocol.py 5 1,0
+d5_forms | python3 src/forms.py 5 1,0 16 0.8
+d5_slowp | python3 src/slowp.py 5 1,0 16 0.8
+d5_omega | python3 src/omega_scan.py 5
+d5_data | python3 src/mk_data_table.py 5
+d5_aeff | python3 src/aeff_exp.py 5 1,0 16 0.8 16:32,24:48,32:64
+d5_permode | python3 src/permode_tab.py 5 1,0 16
+d5_velocity | python3 src/vjoint.py 5 1,0 6,8 | head -16
+d5_isoamp | python3 src/isoamp.py 5 0,1,2,3,0p3,1p1,1p3,1p7,2p3,2p7,0f2q8,1f2q8,0f3q16,1f3q16 16 0.8 16,24,32,48,64
+d5_pubfit | for m in 1 0; do python3 src/pubfit4.py 5 $m 8,12,16 2>/dev/null; done
+d5_joint | python3 src/jointfit.py 5 0,1 16 0.8 --Lp=16,24,32,48,64 --Lmint=8
+# d=2 validation
+d2_val | python3 src/headline.py 2 1,0 32 0.8 >/dev/null 2>&1; python3 src/valtab.py 2 0.3869 0.0004
+d2_protocol | python3 src/protocol.py 2 1,0 16,24,32,48,64,96,128,192,256
+d2_protocol3 | python3 src/protocol.py 2 1,0,3 16,24,32,48,64,96,128,192,256
+d2_formsa | python3 src/forms.py 2 1,0 16 0.8 "" 0.3869 48
+d2_formsb | python3 src/forms.py 2 1,0 32 0.8 "" 0.3869
+d2_errlike | python3 src/errlike.py
+d2_slowp | python3 src/slowp.py 2 1,0,3 32 0.8 32,48,64,96,128,192,256 0.3869
+d5_resp | python3 src/resptab.py 5 16,24,32,48,64 0.6,0.8,1.0 0e6:0 1e6:1 0f2q8:0 1f2q8:1 0f3q16:0 1f3q16:1 1:0 2:0 3:0 3:1
+d5_pubtab | python3 src/pubtab.py 5:1:8,12,16 5:0:8,12,16
+# d=4
+d4_pubtab | REDDIR=./data/red_w python3 src/pubtab.py 4:1:8,12,16,24 4:0:8,12,16,24
+d4_protocol | python3 src/protocol.py 4 1,0
+d4_forms | python3 src/forms.py 4 1,0 24 0.8
+d4_slowp | python3 src/slowp.py 4 1,0 24 0.8
+d4_data | python3 src/mk_data_table.py 4
+d4_aeff | python3 src/aeff_exp.py 4 1,0 24 0.8 24:48,32:64,48:96,64:128,96:192
+d4_isoamp | python3 src/isoamp.py 4 0,1,2,3,0p3,1p1,1p3,1p7,2p3,2p7 24 0.8 24,32,48,64,96,128,192
+d4_velocity | python3 src/vjoint.py 4 1,0 8,12 | head -16
+d4_resp | python3 src/resptab.py 4 24,32,48,64,96,128,192 0.6,0.8,1.0 1:0 2:0 3:0 3:1
+# d=6
+d6_protocol | python3 src/protocol.py 6 1,0
+d6_forms | python3 src/forms.py 6 1,0 12 0.8
+d6_slowp | python3 src/slowp.py 6 1,0 12 0.8
+d6_data | python3 src/mk_data_table.py 6
+d6_aeff | python3 src/aeff_exp.py 6 1,0 12 0.8 12:24,16:32,24:48
+d6_isoamp | python3 src/isoamp.py 6 0,1,2,3,0p3,1p1,1p3,1p7,2p3,2p7 12 0.8 12,16,24,32,48
+d6_velocity | python3 src/vjoint.py 6 1,0 6,8 | head -16
+d6_resp | python3 src/resptab.py 6 12,16,24,32,48 0.6,0.8,1.0 1:0 2:0 3:0 3:1
+d6_pubtab | python3 src/pubtab.py 6:1:8,12 6:0:12
+# d=3 validation
+d3_protocol | python3 src/protocol.py 3 1,0
+d3_forms | python3 src/forms.py 3 1,0 24 0.8 "" 0.3135
+d5_dmer | python3 src/dmer.py 5 0
+# exponent of the isotropic correction from model ratios; skewness of block averages
+d5_ratq | for k in 0.6 0.8 1.0; do echo "k <= $k"; python3 src/ratq.py 5 $k 16,24,32,48,64 0:1 2:1 3:1 3:0; done
+d4_ratq | for k in 0.6 0.8 1.0; do echo "k <= $k"; python3 src/ratq.py 4 $k 16,24,32,48,64,96,128,192 0:1 2:1 3:1 3:0; done
+d6_ratq | for k in 0.6 0.8 1.0; do echo "k <= $k"; python3 src/ratq.py 6 $k 12,16,24,32,48 0:1 2:1 3:1 3:0; done
+d5_skew | python3 src/skewtab.py 5 0,1,2,3 2,3,4,6,8 2,4 0e6:0 1e6:1
+d4_skew | REDDIR=./data/red_w python3 src/skewtab.py 4 0,1 2,3,4,6,8 2,4
+skew_uni | python3 src/skewuni_tab.py 5:0:1:2,3,4,6:2 4:0:1:2,4,8:2
+# added after the third review
+d5_many | python3 src/manyfit.py 5 0,1,2,3,0p3,1p1,1p3,1p7,2p3,2p7,0f2q8,1f2q8,0f3q16,1f3q16 16 0.8
+d5_respwin | python3 src/respwin.py 5 16,24,32,48,64 0.4 0.6,0.8,1.0 0.05,0.5 0e6:0 1e6:1 1:0 2:0 3:0 3:1 0f2q8:0 1f2q8:1 0f3q16:0 1f3q16:1
+d2_respwin | python3 src/respwin.py 2 32,48,64,96,128,192,256 0.77 0.2,0.3,0.4,0.6 0.05,5 0e5:0 1e5:1 0e4:0 1:0 3:0
+dyn_tab | echo '| d | L | C | alpha + z, both models | chi^2/ndf | m = 0 | m = 1 | without the k^(2 - 2 alpha) term | chi^2/ndf |'; echo '|---|---|---|---|---|---|---|---|---|'; python3 src/dyn_tab.py 5 8,12,16,24,32; python3 src/dyn_tab.py 2 32,48,64,96,128
+ratq01 | python3 src/ratq01.py 3 4 5 6
+slowdim | python3 src/slowdim.py 2:32:0.3869:0.0004:1,0.7 3:24:0.3135:0.0015:1,0.63 4:24:0:0:1,0.54 5:16:0:0:1,0.5 6:12:0:0:1,0.5
+d4_pred96 | python3 src/predsave.py 4 1,0 24 0.8 64 96 3 12 data
+d4_pred128 | python3 src/predsave.py 4 1,0 24 0.8 64 128 3 12 data
+d4_respwin | python3 src/respwin.py 4 16,24,32,48,64,96,128 0.5 0.6,0.8,1.0 0.05,5 0e6:0 1e6:1 1:0 2:0 3:0 2:1 3:1 0p3:0 1p1:1 1p3:1 1p7:1 2p3:2 2p7:2
+d3_val | python3 src/headline.py 3 1,0 24 0.8 >/dev/null 2>&1; python3 src/valtab.py 3 0.3135 0.0015
+d3_data | python3 src/mk_data_table.py 3
+d3_ratq | for k in 0.6 0.8 1.0; do echo "k <= $k"; python3 src/ratq.py 3 $k 16,24,32,48,64,96,128 0:1; done
+d4_qh | python3 src/qhforms.py 4 1,0 24 0.8
+d5_qh | python3 src/qhforms.py 5 1,0 16 0.8
+d6_qh | python3 src/qhforms.py 6 1,0 12 0.8
+d4_pubjoint | REDDIR=./data/red_w python3 src/pubjoint.py 4 1,0 8,12,16,24
+d5_pubjoint | python3 src/pubjoint.py 5 1,0 8,12,16
+d2_errlike4 | python3 src/errlike.py 1,0 4 24 192
+# correction measured where alpha is known (added 2026-12-31 14:50)
+d4_transfer | python3 src/transfer.py 4 1,0 24 192
+d5_transfer | python3 src/transfer.py 5 1,0 16 64
+d4_tr3 | python3 src/transfer3.py 4 1,0 24 192 1 2:32:0.3869:0.0004
+d5_tr3 | python3 src/transfer3.py 5 1,0 16 64 1 2:32:0.3869:0.0004
+d3_tr3 | python3 src/transfer3.py 3 1,0 24 128 1 2:32:0.3869:0.0004
+d4_tr3var | python3 src/tr3var.py 4 0.1
+d5_tr3var | python3 src/tr3var.py 5 0.1
+dimchange | python3 src/dimchange.py 0,1,3 2:32:0.3869:0.0004 "3:24:0.3135:0.0015:known" "4:24:fit:0.0004:this work" "4:24:0.2537:0.0004:published" "5:16:fit:0.0004:this work" "5:16:0.232:0.0004:published"
+dimchange3 | python3 src/dimchange.py 0,1,3 3:24:0.3135:0.0015 "4:24:fit:0.0004:this work" "4:24:0.2537:0.0004:published" "5:16:fit:0.0004:this work" "5:16:0.232:0.0004:published"
+dimlin | python3 src/dimlin.py 0:1,0:3,3:1 2:32 3:24 4:24 5:16
+d3_slowp | python3 src/slowp.py 3 1,0 24 0.8 24,32,48,64,96,128 0.3135
+d3_transfer | python3 src/transfer.py 3 1,0 24 128
+d3_dimdiff | python3 src/dimdiff.py 1,0 2:32:0.3869:0.0004 3:24:0.3135:0.0015
+d3_dimdiffb | python3 src/dimdiff.py 1,0 2:32:0.3869:0.0004 3:24:0.312:0.002
+d3_qh | python3 src/qhforms.py 3 1,0 24 0.8
+d4_pred96_128 | python3 src/predsave.py 4 1,0 24 0.8 96 128 3 12 data
+d4_pred96_192 | FITMAX=96 python3 src/predsave.py 4 1,0 24 0.8 96 192 3 12 data
+d3_pubtab | python3 src/pubtab.py 3:1:16,24,32,48 3:0:16,24,32,48
+d3_pubjoint | python3 src/pubjoint.py 3 1,0 16,24,32
+d3_flex | python3 src/flex.py 3 1,0 24 0.8 0.3135
+d2_flex | python3 src/flex.py 2 1,0 32 0.8 0.3869
+d4_flex | python3 src/flex.py 4 1,0 24 0.8 0.2537
+d5_flex | python3 src/flex.py 5 1,0 16 0.8 0.232
+d3_respwin | python3 src/respwin.py 3 16,24,32,48,64,96,128 0.63 0.4,0.6,0.8 0.05 1:0 3:0 3:1
+d6_pred32 | python3 src/predsave.py 6 1,0 12 0.8 24 32 3 9 data
+d6_pred48 | python3 src/predsave.py 6 1,0 12 0.8 24 48 3 9 data
+d6_pred32_48 | python3 src/predsave.py 6 1,0 12 0.8 32 48 3 9 data
+s1s2 | echo '| d | published alpha | alpha without slow term | b that the published alpha needs | T, the same w in both (1.1 to 1.7): k^w amplitude with prior 0.1; free | T, w = 2 - 2 alpha: prior 0.1; free | T, w free: prior 0.1; free | possible separation (standard errors) |'; echo '|---|---|---|---|---|---|---|---|'; python3 src/s1s2.py 2 1,0 32 0.8 0.3869 0.0004 q=0.77 lo=.01 hi=.01 row=1; python3 src/s1s2.py 3 1,0 24 0.8 0.3135 0.0015 q=0.63 row=1; python3 src/s1s2.py 4 1,0 24 0.8 0.2537 0.0008 q=0.5 row=1; python3 src/s1s2.py 5 1,0 16 0.8 0.232 0.007 q=0.5 lo=.066 hi=.026 row=1; python3 src/s1s2.py 6 1,0 12 0.8 0.197 0.008 q=0.5 lo=.066 hi=.026 row=1
+d3_slowscan | bash src/slowscan.sh 4
+d3_tilt | echo 'd = 3, L = 32, 18 slopes per model, 2 runs each (src/q_tilt3.py 45), fits of v(u)/v(0) = 1 - a u^2 + b u^4 + c sum u_i^4 + higher orders (src/tilt_fit2.py 3 m D 32)'; python3 src/tilt_fit2.py 3 1 D 32; python3 src/tilt_fit2.py 3 0 D 32
+tiltresp | python3 src/tiltresp.py
+widthexp | python3 src/widthexp.py
+slowshare | python3 src/slowshare.py
+powprof | python3 src/powprof.py
+# forecast tests with the covariance of forecast and measurement (added 2026-12-31 23:10, after a remark of referee A)
+d2_test256 | python3 src/predtest.py 2 1,0 32 0.8 256 3 12
+d4_test96 | python3 src/predtest.py 4 1,0 24 0.8 96 3 12
+d4_test128 | python3 src/predtest.py 4 1,0 24 0.8 128 3 12
+d4_test192 | FITMAX=128 python3 src/predtest.py 4 1,0 24 0.8 192 3 12
+d4_test192b | FITMAX=96 python3 src/predtest.py 4 1,0 24 0.8 192 3 12
+d5_test64 | python3 src/predtest.py 5 1,0 16 0.8 64 3 12
+d6_test32 | python3 src/predtest.py 6 1,0 12 0.8 32 3 9
+d6_test48 | python3 src/predtest.py 6 1,0 12 0.8 48 3 9
+# number of modes in the fits at d=4 (added 2026-12-31 23:35, when L=128 brought in more modes than blocks)
+modesel | python3 src/modesel.py
+modesel2 | python3 src/modesel2.py
+modesel2_L128 | python3 src/modesel2.py 4 1,0 24 128
+tallmodes | python3 src/tallmodes.py
+covtest_class | python3 src/covtest.py 4 1,0 24,32,48,64,96,128 24 .8 48 2 class 1000:150 1000:1000 1000:1000000 66:150 66:1000 66:1000000 36:150
+covtest_fin | DIFF=1 python3 src/covtest.py 4 1,0 24,32,48,64,96,128,192 24 .8 160 4 est 66:150 1000:1000
+covtest_est | python3 src/covtest.py 4 1,0 24,32,48,64,96,128 24 .8 48 2 est 1000:150 1000:1000 1000:1000000 66:150 66:1000 66:1000000 36:150
+# slow amplitude at d=4 in different windows, and the likelihood comparison for each fixed exponent w (added 2027-01-01, after the data with L=128 had been seen)
+d4_win | python3 src/winscan.py 4 1,0 24 .4,.5,.6,.7,.8,1.0
+d4_tfix | for v in 0.1 free; do python3 src/s1s2.py 4 1,0 24 0.8 0.2537 0.0008 q=0.5 iw=$v fix=1.1,1.2,1.3,1.4,1.5,1.6,1.7 brieftab=1 lo=.0165 hi=.0585 na=76; done
+# distance of the models with evaporation from the transition to the smooth phase (added 2027-01-01)
+evtrans3 | python3 src/evtrans.py 3 16,32,64
+evtrans4 | python3 src/evtrans.py 4 8,16,32
+slowcal_d4 | python3 src/slowcal.py 4 1,0 24,32,48,64,96,128,192 24 .8 300 3 0,0.1 1.77
+lmaxdep | python3 src/lmaxdep.py
+d6_top48 | python3 src/topcheck.py 6 0 48 12
+d5_top64 | python3 src/topcheck.py 5 1 64 16
+d4_top192 | python3 src/topcheck.py 4 0 192 24
+# after the last check (2027-01-01 03:06): window table for d=5, single powers with a k^4 term, two changes at once, and the list of all variations near or beyond the limit of the rule (made from the other tables, so it comes last)
+d5_win | python3 src/winscan.py 5 1,0 16 .5,.65,.8,1.0
+onepw4 | python3 src/onepw4.py
+combo4 | python3 src/combo4.py
+above | python3 src/above.py
+k2simple | python3 src/k2simple.py
+d4_rsq | python3 src/rsqtab.py
+d4_rsqfit | REDDIR=./data/rsq/red python3 src/pubtab.py 4:1r:8,12
+d4_rsqmix | REDDIR=./data/red_w python3 src/rsqmix.py
+polymer_w2 | python3 src/dptab.py 5:dp0 5:dp3 6:dp0 6:dp3
+polymer_prof | python3 src/dpprof.py 5:dp0:8,12 5:dp3:8,12 6:dp0:8 6:dp3:8
+plain_check | python3 src/chkplain.py
+polymer_start | python3 src/dpstart.py
+runscatter | python3 src/runscatter.py
+d4_top32 | python3 src/topcheck.py 4 1 32 24
+lowerr | python3 src/lowerr.py 4 5 6
+blocklen | python3 src/blocklen.py
