@@ -1,0 +1,33 @@
+Part 1: Tr (T W)^m, coefficients of the invariants (d_a = sum_b f_ab^2)
+  m=2  sum f^2              n - 1       n->1: 0
+  m=3  Tr f^3               n - 3       n->1: -2
+  m=3  sum f^3              -2          n->1: -2
+  m=4  Tr f^4               n - 1       n->1: 0
+  m=4  sum f_ab^2 (f.f)_ab  0           n->1: 0
+  m=4  sum f_ab^4           0           n->1: 0
+  m=4  sum_a d_a^2          0           n->1: 0
+  m=4  (sum f^2)^2          3           n->1: 3
+Part 2: coefficients l_m, time lattice N=96, extrapolated in j (corrections ln^k j/j, ln^k j/j^2), and from the graphs (dyn_loops_graphs.py)
+  m=0       2.000        2.000
+  m=1       0.000        0.000
+  m=2      -3.290       -3.290
+  m=3      -0.000        0.000
+  m=4      19.486       19.482
+  m=5     158.191      158.184
+  m=6     930.807      930.869
+  lattice N/4 with half the Runge-Kutta step: largest relative change of 2-L_B 2.6e-03
+  growth of 2-L_B per unit |lambda| at time 12, |lambda|=6..8, 8..12, 12..16: [3.1316 3.1287 3.1286]
+  [2-L_B(-|lambda|)]/(zeta(2) lambda^2) at times [24, 48, 96]
+   |lambda|=  0.5 [0.916 0.93  0.937]
+   |lambda|=  1.0 [0.838 0.86  0.872]
+   |lambda|=  2.0 [0.7   0.744 0.773]
+   |lambda|=  4.0 [0.475 0.528 0.568]
+   |lambda|=  8.0 [0.265 0.302 0.331]
+  kappa(y) at times [24, 48, 96]
+   y= 0.01 [0.976 0.989 0.995]
+   y= 0.25 [0.878 0.897 0.907]
+   y= 0.50 [0.773 0.805 0.825]
+   y= 1.00 [0.607 0.651 0.681]
+   y= 2.00 [0.41  0.453 0.484]
+   y= 4.00 [0.242 0.274 0.297]
+   y= 8.00 [0.132 0.152 0.165]

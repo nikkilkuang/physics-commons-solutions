@@ -1,0 +1,39 @@
+d = 3, r = -0.65: <g> above h_c, L = 64 and L = 128:  +0.005: 0.730 nan  +0.000: 0.722 0.723  -0.004: 0.714 0.715  -0.006: 0.709 0.711
+   last <g> below h_c:  h=-0.200 (L=128): -0.892 (0.000)  h=-0.120 (L=128): -0.839 (0.000)  h=-0.080 (L=128): -0.807 (0.000)  h=-0.055 (L=128): -0.785 (0.000)  h=-0.040 (L=128): -0.771 (0.000)  h=-0.030 (L=128): -0.760 (0.000)  h=-0.024 (L=128): -0.754 (0.000)  h=-0.020 (L=128): -0.190 (0.145)  h=-0.018 (L=256): -0.627 (0.065)  h=-0.020 (L=256): -0.748 (0.000)
+   h_c=-0.0155: x = 0.0085 0.0145 0.0245 0.0395   D = 1.462 1.481 1.506 1.539   local exponent 0.025 0.032 0.045   half the slope of D at the largest x: 1.10
+      without a regular part: 1/delta = +0.033, rms deviation 0.0039
+      with a regular part 2cx, c free (0.81): 1/delta = +0.012, rms deviation 0.0002
+      with a regular part 2cx, c=0.5: 1/delta = +0.020, rms deviation 0.0015
+      with a regular part 2cx, c=0.75: 1/delta = +0.013, rms deviation 0.0003
+      with a regular part 2cx, c=1.0: 1/delta = +0.007, rms deviation 0.0010
+   h_c=-0.0158: x = 0.0082 0.0142 0.0242 0.0392   D = 1.461 1.480 1.505 1.538   local exponent 0.025 0.031 0.045   half the slope of D at the largest x: 1.10
+      without a regular part: 1/delta = +0.033, rms deviation 0.0039
+      with a regular part 2cx, c free (0.80): 1/delta = +0.012, rms deviation 0.0002
+      with a regular part 2cx, c=0.5: 1/delta = +0.020, rms deviation 0.0015
+      with a regular part 2cx, c=0.75: 1/delta = +0.014, rms deviation 0.0003
+      with a regular part 2cx, c=1.0: 1/delta = +0.007, rms deviation 0.0011
+   h_c=-0.0161: x = 0.0139 0.0239 0.0389   D = 1.479 1.505 1.538   local exponent 0.031 0.045   half the slope of D at the largest x: 1.10
+      without a regular part: 1/delta = +0.038, rms deviation 0.0024
+      with a regular part 2cx, c free (0.85): 1/delta = +0.010, rms deviation 0.0000
+      with a regular part 2cx, c=0.5: 1/delta = +0.022, rms deviation 0.0010
+      with a regular part 2cx, c=0.75: 1/delta = +0.014, rms deviation 0.0003
+      with a regular part 2cx, c=1.0: 1/delta = +0.006, rms deviation 0.0004
+d = 4, 5: shift of h_c above the mean field of the largest drop as in lattice_jumps.out; x = 0.005 0.01 0.02 0.04 0.08 0.13
+d = 4, L = 32, r = -2.65: D = 1.839 2.071 2.300 2.522 2.743 2.894   local exponent 0.172(12) 0.151(8) 0.133(2) 0.121(1) 0.110(0)
+      h_c lower / higher by 0.001: 0.182 0.156 0.134 0.122 0.111 / 0.163 0.147 0.132 0.120 0.110
+      0.01 < x < 0.1 with a regular part 2cx, c free (-0.89): 1/delta = 0.154, rms deviation 0.0026
+d = 4, L = 32, r = -2.70: D = 2.010 2.198 2.390 2.590 2.795 2.938   local exponent 0.129(13) 0.121(5) 0.116(2) 0.110(1) 0.103(1)
+      h_c lower / higher by 0.001: 0.136 0.124 0.118 0.111 0.103 / 0.119 0.118 0.114 0.109 0.103
+      0.01 < x < 0.1 with a regular part 2cx, c free (-0.36): 1/delta = 0.123, rms deviation 0.0011
+d = 4, L = 32, r = -2.75: D = 2.186 2.315 2.476 2.654 2.844 2.980   local exponent 0.083(4) 0.097(5) 0.100(2) 0.100(1) 0.096(1)
+      h_c lower / higher by 0.001: 0.088 0.099 0.102 0.101 0.096 / 0.084 0.096 0.099 0.099 0.096
+      0.01 < x < 0.1 with a regular part 2cx, c free (+0.01): 1/delta = 0.099, rms deviation 0.0011
+d = 5, L = 16, r = -2.00: D = 1.279 1.453 1.670 1.913 2.174 2.366   local exponent 0.184(5) 0.201(5) 0.196(3) 0.185(2) 0.175(2)
+      h_c lower / higher by 0.001: 0.177 0.203 0.196 0.185 0.175 / 0.184 0.203 0.196 0.185 0.174
+      0.01 < x < 0.1 with a regular part 2cx, c free (-0.57): 1/delta = 0.211, rms deviation 0.0012
+d = 5, L = 16, r = -2.04: D = 1.404 1.558 1.751 1.977 2.225 2.409   local exponent 0.151(5) 0.168(3) 0.175(3) 0.171(1) 0.164(1)
+      h_c lower / higher by 0.001: 0.155 0.172 0.176 0.171 0.164 / 0.148 0.167 0.174 0.170 0.164
+      0.01 < x < 0.1 with a regular part 2cx, c free (-0.07): 1/delta = 0.174, rms deviation 0.0014
+d = 5, L = 16, r = -2.08: D = 1.546 1.679 1.844 2.048 2.278 2.453   local exponent 0.119(6) 0.135(3) 0.151(4) 0.154(2) 0.153(1)
+      h_c lower / higher by 0.001: 0.120 0.140 0.153 0.154 0.153 / 0.113 0.133 0.150 0.153 0.153
+      0.01 < x < 0.1 with a regular part 2cx, c free (+0.38): 1/delta = 0.138, rms deviation 0.0025

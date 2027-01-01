@@ -1,0 +1,122 @@
+$ python3 dyn_loops_log.py grid 16 6,6,6 0.5,0.25,0.125,0.0625 0.05
+  spacing 0.5: 145 points, 3 s, largest correction of the row sums per step 5.6e-11
+  spacing 0.25: 283 points, 9 s, largest correction of the row sums per step 1.8e-10
+  spacing 0.125: 559 points, 43 s, largest correction of the row sums per step 3.8e-10
+  spacing 0.0625: 1113 points, 323 s, largest correction of the row sums per step 1.8e-09
+  x        2-L_B(-x) for each spacing
+    0.5     0.4806    0.4231    0.3975    0.3866
+    1.0     1.6961    1.5521    1.4846    1.4547
+    2.0     5.9622    5.6465    5.4679    5.3808
+    3.0    11.8031   11.4196   11.1067   10.9205
+    4.0    18.3507   18.0103   17.5384   17.1852
+    6.0    32.2044   32.2265   31.4849   30.6810
+    8.0    46.3225   46.9077   46.0281   44.7882
+   12.0    74.6330   76.4702   75.4779   73.4941
+   16.0   102.9478  106.0525  104.9801  102.2930
+  slope between x=4 and 8:    6.993    7.224    7.122    6.901
+  slope between x=8 and 16:    7.078    7.393    7.369    7.188
+  kappa(y) for each spacing
+   0.25     1.121    0.995    0.939    0.914
+   0.50     0.986    0.909    0.870    0.853
+   1.00     0.818    0.779    0.754    0.740
+   2.00     0.603    0.592    0.577    0.564
+   4.00     0.390    0.392    0.384    0.375
+   8.00     0.227    0.232    0.229    0.223
+  16.00     0.123    0.127    0.126    0.123
+  32.00     0.064    0.067    0.066    0.065
+
+$ python3 dyn_loops_log.py grid 32 10,10,10 0.5 0.05
+  spacing 0.5: 209 points, 19 s, largest correction of the row sums per step 3.8e-10
+  x        2-L_B(-x) for each spacing
+    0.5     0.5037
+    1.0     1.7337
+    2.0     6.0430
+    3.0    11.9272
+    4.0    18.5181
+    6.0    32.4510
+    8.0    46.6498
+   12.0    75.1146
+   16.0   103.5871
+   24.0   160.5091
+   32.0   217.4902
+  slope between x=4 and 8:    7.033
+  slope between x=8 and 16:    7.117
+  slope between x=16 and 24:    7.115
+  slope between x=24 and 32:    7.123
+  kappa(y) for each spacing
+   0.25     1.181
+   0.50     1.013
+   1.00     0.831
+   2.00     0.610
+   4.00     0.393
+   8.00     0.228
+  16.00     0.124
+  32.00     0.065
+
+$ python3 dyn_loops_log.py grid 32 8,8,8 0.25 0.05
+  spacing 0.25: 347 points, 40 s, largest correction of the row sums per step 7.3e-10
+  x        2-L_B(-x) for each spacing
+    0.5     0.4328
+    1.0     1.5759
+    2.0     5.7205
+    3.0    11.5639
+    4.0    18.2344
+    6.0    32.6235
+    8.0    47.4861
+   12.0    77.3965
+   16.0   107.3430
+   24.0   167.2325
+   32.0   227.1458
+  slope between x=4 and 8:    7.313
+  slope between x=8 and 16:    7.482
+  slope between x=16 and 24:    7.486
+  slope between x=24 and 32:    7.489
+  kappa(y) for each spacing
+   0.25     1.019
+   0.50     0.924
+   1.00     0.790
+   2.00     0.600
+   4.00     0.397
+   8.00     0.235
+  16.00     0.129
+  32.00     0.068
+
+$ python3 dyn_loops_log.py chain cub 24,48,96,192 1.0
+  slope s(u) = (1+u)^-3; coarsening factor 1.0
+        N     Lam    kappa_eff, (2-F)/Lam for chi = Lam    the same for chi = 3 Lam
+       24   3.734   1.2968   0.4933           0.6951   2.3797     (15 sources, 25 slots, 3 s)
+       48   4.438   1.3001   0.5344           0.6872   2.5422     (19 sources, 49 slots, 9 s)
+       96   5.136   1.2812   0.5639           0.6656   2.6366     (23 sources, 97 slots, 62 s)
+      192   5.832   1.2463   0.5845           0.6402   2.7023     (27 sources, 193 slots, 366 s)
+
+$ python3 dyn_loops_log.py chain cub 64,400,3000,22000,160000 1.5
+  slope s(u) = (1+u)^-3; coarsening factor 1.5
+        N     Lam    kappa_eff, (2-F)/Lam for chi = Lam    the same for chi = 3 Lam
+       64   4.728   1.5560   0.6586           0.8514   3.2431     (19 sources, 19 slots, 4 s)
+      400   6.567   1.3133   0.6568           0.6810   3.0652     (31 sources, 28 slots, 11 s)
+     3000   8.583   1.0792   0.6365           0.5340   2.8341     (43 sources, 38 slots, 35 s)
+    22000  10.576   0.9273   0.6340           0.4434   2.7279     (53 sources, 48 slots, 92 s)
+   160000  12.560   0.8205   0.6402           0.3814   2.6783     (65 sources, 58 slots, 357 s)
+
+$ python3 dyn_loops_log.py chain cub 400,3000,22000 1.25
+  slope s(u) = (1+u)^-3; coarsening factor 1.25
+        N     Lam    kappa_eff, (2-F)/Lam for chi = Lam    the same for chi = 3 Lam
+      400   6.567   1.3197   0.6599           0.7103   3.1969     (31 sources, 44 slots, 27 s)
+     3000   8.583   1.0949   0.6457           0.5640   2.9937     (43 sources, 62 slots, 113 s)
+    22000  10.576   0.9490   0.6488           0.4699   2.8912     (53 sources, 80 slots, 267 s)
+
+$ python3 dyn_loops_log.py chain const 64,400,3000,22000 1.5
+  slope s(u) = 1; coarsening factor 1.5
+        N     Lam    kappa_eff, (2-F)/Lam for chi = Lam    the same for chi = 3 Lam
+       64   4.728   0.3231   4.9772           0.1269  17.5912     (19 sources, 19 slots, 2 s)
+      400   6.567   0.2820   6.0826           0.1076  20.8901     (31 sources, 28 slots, 10 s)
+     3000   8.583   0.2288   6.4601           0.0849  21.5813     (43 sources, 38 slots, 47 s)
+    22000  10.576   0.1915   6.6633           0.0698  21.8507     (53 sources, 48 slots, 162 s)
+
+$ python3 dyn_loops_log.py chain exp 64,400,3000,22000 1.5
+  slope s(u) = exp(-2u); coarsening factor 1.5
+        N     Lam    kappa_eff, (2-F)/Lam for chi = Lam    the same for chi = 3 Lam
+       64   4.728   1.5472   0.8514           0.8024   3.9736     (19 sources, 19 slots, 3 s)
+      400   6.567   1.3100   0.8402           0.6476   3.7379     (31 sources, 28 slots, 8 s)
+     3000   8.583   1.0722   0.7993           0.5077   3.4061     (43 sources, 38 slots, 27 s)
+    22000  10.576   0.9161   0.7826           0.4207   3.2343     (53 sources, 48 slots, 78 s)

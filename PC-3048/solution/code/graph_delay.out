@@ -1,0 +1,39 @@
+$ python3 graph_delay.py graph 2e5 51 1e-3,3e-4,1e-4,3e-5,1e-5,3e-6 .1 -2.1       (values of c in separate processes)
+graph N=200000 seed 51 r=-2.1  c=1e-03 dt=0.1: v=1.702e-02   t_d=1.3979 (scatter of 10 parts 0.0078)   jumping sites only 1.3762   h=-0.3470 ... -0.3920   12 s
+graph N=200000 seed 51 r=-2.1  c=3e-04 dt=0.1: v=6.881e-03   t_d=1.4150 (scatter of 10 parts 0.0046)   jumping sites only 1.3941   h=-0.3353 ... -0.3695   29 s
+graph N=200000 seed 51 r=-2.1  c=1e-04 dt=0.1: v=2.792e-03   t_d=1.4257 (scatter of 10 parts 0.0032)   jumping sites only 1.4055   h=-0.3312 ... -0.3596   86 s
+graph N=200000 seed 51 r=-2.1  c=3e-05 dt=0.1: v=9.371e-04   t_d=1.4321 (scatter of 10 parts 0.0019)   jumping sites only 1.4126   h=-0.3294 ... -0.3550   148 s
+graph N=200000 seed 51 r=-2.1  c=1e-05 dt=0.1: v=3.187e-04   t_d=1.4335 (scatter of 10 parts 0.0011)   jumping sites only 1.4154   h=-0.3289 ... -0.3540   456 s
+graph N=200000 seed 51 r=-2.1  c=3e-06 dt=0.1: v=9.631e-05   t_d=1.4252 (scatter of 10 parts 0.0025)   jumping sites only 1.4117   h=-0.3288 ... -0.3537   988 s
+
+$ python3 graph_delay.py graph 2e5 51 1e-4,1e-3 .05 -2.1       (half the time step)
+graph N=200000 seed 51 r=-2.1  c=1e-04 dt=0.05: v=2.794e-03   t_d=1.4136 (scatter of 10 parts 0.0030)   jumping sites only 1.3978   h=-0.3311 ... -0.3595   163 s
+graph N=200000 seed 51 r=-2.1  c=1e-03 dt=0.05: v=1.714e-02   t_d=1.3862 (scatter of 10 parts 0.0078)   jumping sites only 1.3691   h=-0.3470 ... -0.3920   21 s
+
+$ python3 graph_delay.py graph 2e5 21 1e-3,1e-4,3e-5 .1 -2.2       (r of test 2 (b))
+graph N=200000 seed 21 r=-2.2  c=1e-03 dt=0.1: v=1.777e-02   t_d=1.4298 (scatter of 10 parts 0.0092)   jumping sites only 1.4087   h=-0.4090 ... -0.4520   12 s
+graph N=200000 seed 21 r=-2.2  c=1e-04 dt=0.1: v=3.064e-03   t_d=1.4533 (scatter of 10 parts 0.0039)   jumping sites only 1.4336   h=-0.3924 ... -0.4182   94 s
+graph N=200000 seed 21 r=-2.2  c=3e-05 dt=0.1: v=1.109e-03   t_d=1.4573 (scatter of 10 parts 0.0026)   jumping sites only 1.4382   h=-0.3905 ... -0.4121   151 s
+
+$ python3 graph_delay.py inf 1e5 1.38 1e-3,3e-4,1e-4,3e-5,1e-5,3e-6 .1 -2.1
+infinite range N=100000 sig=1.38 r=-2.1: mean slope of the static branch in the window 0.0399
+   share of the change of m made by jumps 0.5745; predicted growth of t_d per unit of ln(1/v) for v -> 0: share/(2 sqrt(3 g_c)) = 0.2241
+inf  c=1e-03 dt=0.1: v=1.413e-02   t_d=1.6640 (scatter of 10 parts 0.0194)   jumping sites only 1.6448   h=-0.2115 ... -0.2665   5 s
+inf  c=3e-04 dt=0.1: v=5.632e-03   t_d=1.8394 (scatter of 10 parts 0.0211)   jumping sites only 1.8219   h=-0.2012 ... -0.2435   16 s
+inf  c=1e-04 dt=0.1: v=2.258e-03   t_d=2.0277 (scatter of 10 parts 0.0220)   jumping sites only 2.0112   h=-0.1973 ... -0.2325   44 s
+inf  c=3e-05 dt=0.1: v=7.436e-04   t_d=2.2674 (scatter of 10 parts 0.0256)   jumping sites only 2.2516   h=-0.1955 ... -0.2277   31 s
+inf  c=1e-05 dt=0.1: v=2.515e-04   t_d=2.5070 (scatter of 10 parts 0.0297)   jumping sites only 2.4917   h=-0.1949 ... -0.2267   84 s
+inf  c=3e-06 dt=0.1: v=7.577e-05   t_d=2.7747 (scatter of 10 parts 0.0314)   jumping sites only 2.7597   h=-0.1947 ... -0.2263   204 s
+   growth of t_d per unit of ln(1/v) from one rate to the next: [0.191 0.206 0.216 0.221 0.223]
+
+$ python3 graph_delay.py kicks 2e5 51 -0.3431 -2.1
+kicks: N=200000 seed 51 r=-2.1 h=-0.3431: <g>=0.001;  sum of a = 1.797
+   a     1.0e-05  3.2e-05  1.0e-04  3.2e-04  1.0e-03  3.2e-03  1.0e-02  3.2e-02  1.0e-01
+   N(a)   1165.0    558.4    287.6    170.0     69.6     42.0     20.1      8.1      6.1
+   N(a) ~ a^-psi between 1e-5 and 1e-1: psi = 0.57
+
+$ python3 graph_delay.py kicks 2e5 51 -0.425 -2.24
+kicks: N=200000 seed 51 r=-2.24 h=-0.425: <g>=-0.577;  sum of a = 1.682
+   a     1.0e-05  3.2e-05  1.0e-04  3.2e-04  1.0e-03  3.2e-03  1.0e-02  3.2e-02  1.0e-01
+   N(a)    872.3    427.7    250.4    126.8     58.9     40.1     14.7      7.2      6.1
+   N(a) ~ a^-psi between 1e-5 and 1e-1: psi = 0.54

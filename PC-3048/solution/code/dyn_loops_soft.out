@@ -1,0 +1,87 @@
+$ python3 dyn_loops_soft.py exact
+  N=1, arbitrary phi(t_i,t_j) = ['-15/7']: W D_j = 0: True; (D_i,D_j) = 0: True; dual fields exist, their response part = recursion: True; Phi_ij of the linear equations = recursion: True
+  N=2, arbitrary phi(t_i,t_j) = ['1', '-1', '0']: W D_j = 0: True; (D_i,D_j) = 0: True; dual fields exist, their response part = recursion: True; Phi_ij of the linear equations = recursion: True
+  N=3, arbitrary phi(t_i,t_j) = ['7/3', '8/3', '28/9', '0', '5/4', '-9/4']: W D_j = 0: True; (D_i,D_j) = 0: True; dual fields exist, their response part = recursion: True; Phi_ij of the linear equations = recursion: True
+  N=4, arbitrary phi(t_i,t_j) = ['0', '23/7', '0', '10/9', '-21/4', '5/2', '25/7', '-3/4', '-15/4', '19/3']: W D_j = 0: True; (D_i,D_j) = 0: True; dual fields exist, their response part = recursion: True; Phi_ij of the linear equations = recursion: True
+
+$ python3 dyn_loops_soft.py direct
+  N=2 g=-ln t: directly calculated slope -dF/dy = 1.000000,  soft modes C = 1.000000
+  N=3 g=-ln t: directly calculated slope -dF/dy = 1.523148,  soft modes C = 1.523148
+  N=4 g=-ln t: directly calculated slope -dF/dy = 1.877893,  soft modes C = 1.877894
+  N=6 g=-ln t: directly calculated slope -dF/dy = 2.358474,  soft modes C = 2.358475
+  N=8 g=-ln t: directly calculated slope -dF/dy = 2.686139,  soft modes C = 2.686137
+  N=2 arbitrary g: directly calculated slope -dF/dy = 1.440557,  soft modes C = 1.440556
+  N=3 arbitrary g: directly calculated slope -dF/dy = 1.988496,  soft modes C = 1.988495
+  N=4 arbitrary g: directly calculated slope -dF/dy = 2.934603,  soft modes C = 2.934600
+  N=6 arbitrary g: directly calculated slope -dF/dy = 2.857434,  soft modes C = 2.857435
+  N=2, three coupled sites, different g: directly calculated slopes [0.426248 0.435669 0.293465]  soft modes [0.426248 0.435668 0.293465]
+  N=4, three coupled sites, different g: directly calculated slopes [0.810059 0.909542 0.744712]  soft modes [0.810059 0.909542 0.74471 ]
+  N=6, three coupled sites, different g: directly calculated slopes [1.035618 1.262925 1.196185]  soft modes [1.035618 1.262924 1.196182]
+
+$ python3 dyn_loops_soft.py integral
+  integrand simplifies: True
+  <J> = 1.64493396   zeta(2) = 1.64493407
+
+$ python3 dyn_loops_soft.py chain 1000
+  k, Phi(k), Phi(k)+ln k: 1 -0.50000 -0.50000; 2 -0.79167 -0.09852; 3 -1.00347 0.09514; 4 -1.17159 0.21471; 8 -1.63295 0.44649; 16 -2.16350 0.60909; 32 -2.74839 0.71735; 64 -3.37283 0.78605; 128 -4.02414 0.82789; 256 -4.69264 0.85254; 512 -5.37164 0.86668
+  N, C_N: 2 1.00000; 3 1.52315; 4 1.87789; 6 2.35848; 8 2.68614; 16 3.42798; 32 4.09539; 64 4.67826; 128 5.16853; 256 5.56393; 512 5.86952; 1000 6.08973
+  fit C_N = C + (ln^3..1)/N, N >= 83: C = 6.5812, largest residual 2e-06;  4 zeta(2) = 6.5797
+  fit C_N = C + (ln^3..1)/N, (ln,1)/N^2, N >= 83: C = 6.5801, largest residual 4e-08;  4 zeta(2) = 6.5797
+  fit C_N = C + (ln^3..1)/N, N >= 167: C = 6.5809, largest residual 5e-07;  4 zeta(2) = 6.5797
+  fit C_N = C + (ln^3..1)/N, (ln,1)/N^2, N >= 167: C = 6.5799, largest residual 2e-09;  4 zeta(2) = 6.5797
+
+$ python3 dyn_loops_soft.py grid 6,6,6 0.5 0.25 0.125
+  range [6.0, 6.0, 6.0], spacing 0.5: 72 points, slope for x -> infinity 7.0787
+  range [6.0, 6.0, 6.0], spacing 0.25: 141 points, slope for x -> infinity 7.3957
+  range [6.0, 6.0, 6.0], spacing 0.125: 279 points, slope for x -> infinity 7.3761
+
+$ python3 dyn_loops_soft.py grid 8,8,8 0.5 0.25 0.125
+  range [8.0, 8.0, 8.0], spacing 0.5: 88 points, slope for x -> infinity 7.1410
+  range [8.0, 8.0, 8.0], spacing 0.25: 173 points, slope for x -> infinity 7.4858
+  range [8.0, 8.0, 8.0], spacing 0.125: 343 points, slope for x -> infinity 7.4775
+
+$ python3 dyn_loops_soft.py grid 10,10,10 0.5
+  range [10.0, 10.0, 10.0], spacing 0.5: 104 points, slope for x -> infinity 7.1179
+
+$ python3 dyn_loops_soft.py lattice 24,32,48,64,96
+  N, D_N(x) at x = 0.5 1.0 1.5 2.0 3.0 4.0 6.0 8.0 12.0 16.0
+    24 0.3772 1.3793 2.8412 4.6053 8.5102 12.4758 20.2313 27.8907 43.1798 58.4672
+    32 0.3801 1.3969 2.9007 4.7409 8.8745 13.1123 21.4222 29.6225 45.9827 62.3400
+    48 0.3833 1.4157 2.9663 4.8955 9.3074 13.8888 22.9171 31.8233 49.5784 67.3282
+    64 0.3845 1.4249 3.0023 4.9848 9.5699 14.3722 23.8766 33.2562 51.9464 70.6289
+    96 0.3861 1.4350 3.0416 5.0844 9.8720 14.9414 25.0407 35.0210 54.8986 74.7645
+
+$ python3 dyn_loops_soft.py kappa
+  four grids, terms h ln^2 h, h ln h, h: slope for x -> infinity 6.393 instead of 4 zeta(2) = 6.580
+  x                                    0.5      1.0      2.0      3.0      4.0      6.0      8.0     12.0     16.0
+  D, grids                           0.381    1.439    5.348   10.798   16.732   28.784   41.092   66.406   91.950
+  D, grids, slope corrected          0.474    1.626    5.722   11.359   17.480   29.906   42.588   68.651   94.943
+  D, lattice, (ln,1)/N, 1/N^2        0.388    1.456    5.372   10.832   16.851   29.215   41.555   66.107   90.623
+  D, lattice, (ln^2,ln,1)/N          0.388    1.455    5.385   10.903   17.035   29.759   42.524   67.933   93.298
+  adopted (x <= 1.5: exact series, dyn_loops_series.py): x, D, error: 0.5 0.3877 0; 1 1.4546 0; 1.5 3.143 0.003; 2 5.36 0.02; 3 10.83 0.1; 4 16.95 0.3; 6 29.3 0.6; 8 41.8 0.9; 12 67.3 1.5; 16 93.2 2
+  y        0.1000   0.2500   0.5000   1.0000   2.0000   4.0000   8.0000  16.0000  32.0000
+  kappa    0.9657   0.9169   0.8518   0.7328   0.5477   0.3538   0.2061   0.1126   0.0592
+  lower    0.9657   0.9167   0.8500   0.7271   0.5396   0.3472   0.2025   0.1112   0.0587
+  upper    0.9657   0.9170   0.8536   0.7386   0.5558   0.3604   0.2097   0.1141   0.0596
+  2/y     20.0000   8.0000   4.0000   2.0000   1.0000   0.5000   0.2500   0.1250   0.0625
+
+$ python3 dyn_loops_soft.py grid 6,6,6 0.0625
+  range [6.0, 6.0, 6.0], spacing 0.0625: 556 points, slope for x -> infinity 7.2013
+$ python3 dyn_loops_soft.py walk
+        q0       z |  var(t')     cov      var(t)  | var of the difference   4+4z-2z/(1+z)    4z
+      0.00   0.010 |   -0.9600   -2.9901   -1.0000  |      4.02020           4.02020       0.040
+      0.00   0.100 |   -0.6000   -2.9091   -1.0000  |      4.21818           4.21818       0.400
+      0.00   0.500 |    1.0000   -2.6667   -1.0000  |      5.33333           5.33333       2.000
+      0.00   1.013 |    3.0520   -2.4968   -1.0000  |      7.04554           7.04554       4.052
+      0.00   2.030 |    7.1200   -2.3300   -1.0000  |     10.78007          10.78007       8.120
+      0.00   5.070 |   19.2800   -2.1647   -1.0000  |     22.60949          22.60949      20.280
+      0.00  20.300 |   80.2000   -2.0469   -1.0000  |     83.29390          83.29390      81.200
+      0.00 101.700 |  405.8000   -2.0097   -1.0000  |    408.81947         408.81947     406.800
+     -3.00   0.010 |  -12.9600  -14.9901  -13.0000  |      4.02020           4.02020       0.040
+     -3.00   0.100 |  -12.6000  -14.9091  -13.0000  |      4.21818           4.21818       0.400
+     -3.00   0.500 |  -11.0000  -14.6667  -13.0000  |      5.33333           5.33333       2.000
+     -3.00   1.013 |   -8.9480  -14.4968  -13.0000  |      7.04554           7.04554       4.052
+     -3.00   2.030 |   -4.8800  -14.3300  -13.0000  |     10.78007          10.78007       8.120
+     -3.00   5.070 |    7.2800  -14.1647  -13.0000  |     22.60949          22.60949      20.280
+     -3.00  20.300 |   68.2000  -14.0469  -13.0000  |     83.29390          83.29390      81.200
+     -3.00 101.700 |  393.8000  -14.0097  -13.0000  |    408.81947         408.81947     406.800

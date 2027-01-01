@@ -1,0 +1,430 @@
+# 1. Largest drop of the static branch (stored output)
+$ python3 lattice_jumps.py scan 5 8 0.12 2 1 6 0.0 -0.5 -1.75,-1.8,-1.85,-1.9,-1.95,-2.0
+d=5 L=8 J=0.12 r=-1.75: largest jump 0.1513 (0.0368)  at h=-0.15432 (0.00159), step 1.2e-05, 6 s
+d=5 L=8 J=0.12 r=-1.8: largest jump 0.2548 (0.0392)  at h=-0.17472 (0.00162), step 1.2e-05, 6 s
+d=5 L=8 J=0.12 r=-1.85: largest jump 0.4095 (0.0962)  at h=-0.19434 (0.00133), step 1.2e-05, 9 s
+d=5 L=8 J=0.12 r=-1.9: largest jump 0.6051 (0.1182)  at h=-0.21792 (0.00097), step 1.2e-05, 8 s
+d=5 L=8 J=0.12 r=-1.95: largest jump 0.7695 (0.1285)  at h=-0.24008 (0.00120), step 1.2e-05, 7 s
+d=5 L=8 J=0.12 r=-2.0: largest jump 0.9110 (0.1495)  at h=-0.26388 (0.00100), step 1.2e-05, 7 s
+$ python3 lattice_jumps.py scan 5 8 0.12 1 1 6 -0.15 -0.40 -2.05,-2.1,-2.15
+d=5 L=8 J=0.12 r=-2.05: largest jump 1.1803 (0.0793)  at h=-0.29000 (0.00104), step 6.2e-06, 6 s
+d=5 L=8 J=0.12 r=-2.1: largest jump 1.5110 (0.0422)  at h=-0.31717 (0.00083), step 6.2e-06, 6 s
+d=5 L=8 J=0.12 r=-2.15: largest jump 1.5522 (0.0265)  at h=-0.34579 (0.00089), step 6.3e-06, 6 s
+$ python3 lattice_jumps.py scan 5 12 0.12 3 1 4 0.0 -0.5 -1.75,-1.8,-1.85,-1.9,-1.95,-2.0
+d=5 L=12 J=0.12 r=-1.75: largest jump 0.0336 (0.0056)  at h=-0.15740 (0.00149), step 1.2e-05, 78 s
+d=5 L=12 J=0.12 r=-1.8: largest jump 0.0294 (0.0091)  at h=-0.17424 (0.00265), step 1.2e-05, 78 s
+d=5 L=12 J=0.12 r=-1.85: largest jump 0.0472 (0.0150)  at h=-0.19634 (0.00119), step 1.2e-05, 88 s
+d=5 L=12 J=0.12 r=-1.9: largest jump 0.1195 (0.0089)  at h=-0.21711 (0.00084), step 1.2e-05, 86 s
+d=5 L=12 J=0.12 r=-1.95: largest jump 0.3056 (0.0210)  at h=-0.23863 (0.00059), step 1.2e-05, 97 s
+d=5 L=12 J=0.12 r=-2.0: largest jump 0.6528 (0.0693)  at h=-0.26193 (0.00038), step 1.2e-05, 125 s
+$ python3 lattice_jumps.py scan 5 12 0.12 3 1 4 -0.15 -0.40 -2.05,-2.1,-2.15
+d=5 L=12 J=0.12 r=-2.05: largest jump 1.0621 (0.0642)  at h=-0.28674 (0.00044), step 6.2e-06, 131 s
+d=5 L=12 J=0.12 r=-2.1: largest jump 1.2985 (0.0181)  at h=-0.31336 (0.00042), step 6.3e-06, 98 s
+d=5 L=12 J=0.12 r=-2.15: largest jump 1.3932 (0.0181)  at h=-0.34098 (0.00054), step 6.3e-06, 78 s
+$ python3 lattice_jumps.py scan 5 16 0.12 4 1 2 -0.15 -0.40 -2.0,-2.05,-2.1
+d=5 L=16 J=0.12 r=-2.0: largest jump 0.5782 (0.0057)  at h=-0.26059 (0.00021), step 6.3e-06, 807 s
+d=5 L=16 J=0.12 r=-2.05: largest jump 0.9890 (0.0132)  at h=-0.28548 (0.00006), step 6.3e-06, 743 s
+d=5 L=16 J=0.12 r=-2.1: largest jump 1.2155 (0.0113)  at h=-0.31187 (0.00003), step 6.3e-06, 860 s
+$ python3 lattice_jumps.py scan 4 16 0.15 3 1 6 -0.42 -0.76 -2.4,-2.5,-2.6,-2.7
+d=4 L=16 J=0.15 r=-2.4: largest jump 0.2119 (0.0523)  at h=-0.51209 (0.00178), step 8.5e-06, 7 s
+d=4 L=16 J=0.15 r=-2.5: largest jump 0.3809 (0.0229)  at h=-0.57538 (0.00085), step 8.5e-06, 7 s
+d=4 L=16 J=0.15 r=-2.6: largest jump 1.1616 (0.1210)  at h=-0.63989 (0.00079), step 8.5e-06, 9 s
+d=4 L=16 J=0.15 r=-2.7: largest jump 1.5672 (0.0973)  at h=-0.70843 (0.00117), step 8.5e-06, 9 s
+$ python3 lattice_jumps.py scan 4 16 0.15 2 1 8 -0.60 -0.80 -2.65,-2.7,-2.75
+d=4 L=16 J=0.15 r=-2.65: largest jump 1.4869 (0.0730)  at h=-0.67337 (0.00080), step 5.0e-06, 8 s
+d=4 L=16 J=0.15 r=-2.7: largest jump 1.5701 (0.0817)  at h=-0.70819 (0.00100), step 5.0e-06, 9 s
+d=4 L=16 J=0.15 r=-2.75: largest jump 1.6582 (0.0771)  at h=-0.74395 (0.00088), step 5.0e-06, 8 s
+$ python3 lattice_jumps.py scan 4 24 0.15 4 1 4 -0.42 -0.76 -2.4,-2.5,-2.6,-2.7
+d=4 L=24 J=0.15 r=-2.4: largest jump 0.1311 (0.0265)  at h=-0.50990 (0.00141), step 8.5e-06, 42 s
+d=4 L=24 J=0.15 r=-2.5: largest jump 0.1294 (0.0585)  at h=-0.57134 (0.00046), step 8.5e-06, 43 s
+d=4 L=24 J=0.15 r=-2.6: largest jump 0.6389 (0.1801)  at h=-0.63732 (0.00060), step 8.5e-06, 57 s
+d=4 L=24 J=0.15 r=-2.7: largest jump 1.4475 (0.1955)  at h=-0.70517 (0.00069), step 8.5e-06, 63 s
+(L = 32 in d = 4, L = 16 at r = -2.04 in d = 5: see "drop at hi" in part 6)
+
+# 2. Relaxations (results in ../data/lattice_*.npz)
+$ python3 lattice_jumps.py run 4 32 0.15 -2.65 -0.6703 4 1 8 0.1,0.03,0.01 1000 0.1 1.0 ../data/lattice_d4_L32_r265
+$ python3 lattice_jumps.py run 4 32 0.15 -2.7 -0.7045 8 1 8 0.1,0.03,0.01,0.003,1e-5 1200 0.1 1.0 ../data/lattice_d4_L32_r270
+$ python3 lattice_jumps.py run 4 32 0.15 -2.75 -0.7393 4 1 8 0.1,0.03,0.01 1000 0.1 1.0 ../data/lattice_d4_L32_r275
+$ python3 lattice_jumps.py add 4 1e-5 200 0.1 1.0 ../data/lattice_d4_L32_r265_s?.npz     (the same for r275)
+$ python3 lattice_jumps.py run 5 16 0.12 -2.04 -0.2810 8 1 8 0.1,0.03,0.01 1000 0.1 0.7 ../data/lattice_d5_L16_r204
+$ python3 lattice_jumps.py add 4 1e-5 200 0.1 0.7 ../data/lattice_d5_L16_r204_s?.npz
+$ python3 lattice_jumps.py run 5 16 0.12 -2.0 -0.2605 4 1 4 0.1 5 0.1 0.7 ../data/lattice_d5_L16_r200     (static branch only; the same for r = -2.08 with -0.3010, prefix lattice_d5_L16_r208; 8 min)
+$ python3 lattice_jumps.py add 4 1e-5 130 0.1 0.7 ../data/lattice_d5_L16_r200_s?.npz     (the same for r208)
+$ python3 lattice_jumps.py big 5 24 0.12 -2.04 1 -0.3101,-0.2901 600 0.1 -1.05 ../data/lattice_d5_L24_r204_s1.npz     (the same with seeds 2, 3; NUMBA_NUM_THREADS=4)
+$ python3 lattice_jumps.py big 5 24 0.12 -2.0 1 -0.3598,-0.2898,-0.2698 420 0.1 -1.0 ../data/lattice_d5_L24_r200_s1.npz
+$ python3 lattice_jumps.py big 5 24 0.12 -2.08 1 -0.4003,-0.3303,-0.3103 420 0.1 -1.1 ../data/lattice_d5_L24_r208_s1.npz
+$ python3 lattice_jumps.py big 5 32 0.12 -2.04 1 -0.38,-0.31,-0.29,-0.28 420 0.1 -1.05 ../data/lattice_d5_L32_r204_s1.npz     (NUMBA_NUM_THREADS=8, 30 min)
+$ python3 lattice_jumps.py big 4 32 0.15 -2.75 1 -0.7369 250 0.1 -3 ../data/lattice_d4_L32_r275hc_s1.npz     (seeds 1 to 8)
+$ python3 lattice_jumps.py big 5 16 0.12 -2.04 1 -0.2795 250 0.1 -3 ../data/lattice_d5_L16_r204hc_s1.npz     (seeds 1 to 6)
+$ python3 lattice_jumps.py bisect 4 24 0.25 -1.15 -0.002 -0.014 -0.2 4 1 4 0.03,0.01,0.003 400 ../data/lattice_d4_a8_L24_r115
+d=4 L=24 J=0.25 r=-1.15 seed 3: critical field -0.00772 (+-0.00009), last <g> above it -0.126 (l=394), 8 relaxations, then 0.03: end <g>=-0.850, 0.01: end <g>=-0.786, 0.003: end <g>=-0.743; 142 s
+d=4 L=24 J=0.25 r=-1.15 seed 1: critical field -0.00997 (+-0.00009), last <g> above it +0.477 (l=150), 8 relaxations, then 0.03: end <g>=-0.857, 0.01: end <g>=-0.801, 0.003: end <g>=-0.772; 148 s
+d=4 L=24 J=0.25 r=-1.15 seed 2: critical field -0.00809 (+-0.00009), last <g> above it -0.088 (l=394), 8 relaxations, then 0.03: end <g>=-0.850, 0.01: end <g>=-0.778, 0.003: end <g>=-0.711; 170 s
+d=4 L=24 J=0.25 r=-1.15 seed 4: critical field -0.00866 (+-0.00009), last <g> above it -0.101 (l=394), 8 relaxations, then 0.03: end <g>=-0.849, 0.01: end <g>=-0.786, 0.003: end <g>=-0.757; 185 s
+$ python3 lattice_jumps.py bisect 4 24 0.25 -1.19 -0.006 -0.018 -0.2 4 1 4 0.03,0.01,0.003 400 ../data/lattice_d4_a8_L24_r119
+d=4 L=24 J=0.25 r=-1.19 seed 2: critical field -0.01397 (+-0.00009), last <g> above it +0.511 (l=173), 8 relaxations, then 0.03: end <g>=-0.901, 0.01: end <g>=-0.854, 0.003: end <g>=-0.832; 132 s
+d=4 L=24 J=0.25 r=-1.19 seed 3: critical field -0.01153 (+-0.00009), last <g> above it +0.091 (l=394), 8 relaxations, then 0.03: end <g>=-0.899, 0.01: end <g>=-0.847, 0.003: end <g>=-0.824; 150 s
+d=4 L=24 J=0.25 r=-1.19 seed 1: critical field -0.01509 (+-0.00009), last <g> above it +0.494 (l=188), 8 relaxations, then 0.03: end <g>=-0.904, 0.01: end <g>=-0.861, 0.003: end <g>=-0.842; 152 s
+d=4 L=24 J=0.25 r=-1.19 seed 4: critical field -0.01284 (+-0.00009), last <g> above it -0.137 (l=394), 8 relaxations, then 0.03: end <g>=-0.899, 0.01: end <g>=-0.847, 0.003: end <g>=-0.825; 172 s
+$ python3 lattice_jumps.py bisect 4 24 0.25 -1.23 -0.012 -0.026 -0.2 4 1 4 0.03,0.01,0.003 400 ../data/lattice_d4_a8_L24_r123
+d=4 L=24 J=0.25 r=-1.23 seed 1: critical field -0.02020 (+-0.00011), last <g> above it -0.007 (l=394), 8 relaxations, then 0.03: end <g>=-0.947, 0.01: end <g>=-0.912, 0.003: end <g>=-0.898; 144 s
+d=4 L=24 J=0.25 r=-1.23 seed 2: critical field -0.01911 (+-0.00011), last <g> above it +0.108 (l=394), 8 relaxations, then 0.03: end <g>=-0.945, 0.01: end <g>=-0.910, 0.003: end <g>=-0.893; 170 s
+d=4 L=24 J=0.25 r=-1.23 seed 3: critical field -0.01692 (+-0.00011), last <g> above it +0.319 (l=394), 8 relaxations, then 0.03: end <g>=-0.943, 0.01: end <g>=-0.907, 0.003: end <g>=-0.888; 172 s
+d=4 L=24 J=0.25 r=-1.23 seed 4: critical field -0.01714 (+-0.00011), last <g> above it +0.043 (l=394), 8 relaxations, then 0.03: end <g>=-0.942, 0.01: end <g>=-0.903, 0.003: end <g>=-0.882; 199 s
+$ python3 lattice_jumps.py big 4 64 0.15 -2.7 1 -0.7335,-0.7135,-0.7035 800 0.1 -1.6 ../data/lattice_d4_L64_r270_s1.npz     (NUMBA_NUM_THREADS=10)
+
+# 3. Final states: one power law on both sides of h_c; shift: h_c above the mean field of the largest drop (extrapolation of this field with L^(-beta delta/nu), exponent 1.9 in d = 4, 2.3 in d = 5)
+$ python3 lattice_jumps.py branch 0,0.0011 0.01 0.1 ../data/lattice_d4_L32_r265_s?.npz
+d=4 L=32 r=-2.65, 8 sample(s), hc=-0.67031 (shift +0.0000), 0.01 < |h-hc| < 0.1: gc=-0.779 (0.020)  A+=2.70  A-=1.15  1/delta=0.133 (0.003)  rms 0.0058;  with 1/delta=1/3: gc=-0.49 rms 0.162
+d=4 L=32 r=-2.65, 8 sample(s), hc=-0.66921 (shift +0.0011), 0.01 < |h-hc| < 0.1: gc=-0.728 (0.021)  A+=2.61  A-=1.22  1/delta=0.131 (0.003)  rms 0.0051;  with 1/delta=1/3: gc=-0.46 rms 0.164
+$ python3 lattice_jumps.py branch 0,0.0014 0.01 0.1 ../data/lattice_d4_L32_r270_s?.npz
+d=4 L=32 r=-2.7, 8 sample(s), hc=-0.70425 (shift +0.0000), 0.01 < |h-hc| < 0.1: gc=-0.832 (0.012)  A+=2.68  A-=1.07  1/delta=0.116 (0.002)  rms 0.0029;  with 1/delta=1/3: gc=-0.48 rms 0.181
+d=4 L=32 r=-2.7, 8 sample(s), hc=-0.70285 (shift +0.0014), 0.01 < |h-hc| < 0.1: gc=-0.772 (0.014)  A+=2.59  A-=1.14  1/delta=0.114 (0.002)  rms 0.0024;  with 1/delta=1/3: gc=-0.45 rms 0.183
+$ python3 lattice_jumps.py branch 0,0.0019 0.01 0.1 ../data/lattice_d4_L32_r275_s?.npz
+d=4 L=32 r=-2.75, 8 sample(s), hc=-0.73881 (shift +0.0000), 0.01 < |h-hc| < 0.1: gc=-0.885 (0.010)  A+=2.68  A-=1.00  1/delta=0.102 (0.002)  rms 0.0015;  with 1/delta=1/3: gc=-0.47 rms 0.198
+d=4 L=32 r=-2.75, 8 sample(s), hc=-0.73691 (shift +0.0019), 0.01 < |h-hc| < 0.1: gc=-0.816 (0.010)  A+=2.58  A-=1.08  1/delta=0.099 (0.001)  rms 0.0008;  with 1/delta=1/3: gc=-0.44 rms 0.201
+$ python3 lattice_jumps.py branch 0.0011 0.01 0.1 ../data/lattice_d5_L16_r200_s?.npz
+d=5 L=16 r=-2.0, 4 sample(s), hc=-0.25960 (shift +0.0011), 0.01 < |h-hc| < 0.1: gc=-0.265 (0.008)  A+=2.01  A-=1.54  1/delta=0.193 (0.002)  rms 0.0030;  with 1/delta=1/3: gc=-0.21 rms 0.085
+$ python3 lattice_jumps.py branch 0,0.0011 0.01 0.1 ../data/lattice_d5_L16_r204_s?.npz
+d=5 L=16 r=-2.04, 8 sample(s), hc=-0.28063 (shift +0.0000), 0.01 < |h-hc| < 0.1: gc=-0.359 (0.007)  A+=2.08  A-=1.37  1/delta=0.174 (0.002)  rms 0.0016;  with 1/delta=1/3: gc=-0.26 rms 0.101
+d=5 L=16 r=-2.04, 8 sample(s), hc=-0.27953 (shift +0.0011), 0.01 < |h-hc| < 0.1: gc=-0.325 (0.007)  A+=2.03  A-=1.41  1/delta=0.172 (0.002)  rms 0.0010;  with 1/delta=1/3: gc=-0.24 rms 0.102
+$ python3 lattice_jumps.py branch 0.0011 0.01 0.1 ../data/lattice_d5_L16_r208_s?.npz
+d=5 L=16 r=-2.08, 4 sample(s), hc=-0.30033 (shift +0.0011), 0.01 < |h-hc| < 0.1: gc=-0.393 (0.013)  A+=2.04  A-=1.28  1/delta=0.150 (0.002)  rms 0.0025;  with 1/delta=1/3: gc=-0.27 rms 0.121
+
+# 4. At the critical field: local exponent
+$ python3 lattice_jumps.py crit d1e-05 -0.63,-0.73,-0.83 ../data/lattice_d4_L32_r265_s?.npz
+d=4 L=32 r=-2.65, 8 sample(s), d1e-05:
+   l            5.5    11.9    26.0    56.8   123.9
+   <g>       +1.252  +1.050  +0.864  +0.681  +0.492
+   gc=-0.63   0.151   0.147   0.158   0.180   0.231
+   gc=-0.73   0.143   0.139   0.148   0.167   0.212
+   gc=-0.83   0.136   0.131   0.139   0.156   0.196
+$ python3 lattice_jumps.py crit d1e-05 -0.67,-0.77,-0.87 ../data/lattice_d4_L32_r270_s?.npz
+d=4 L=32 r=-2.7, 8 sample(s), d1e-05:
+   l            5.3    10.8    22.1    45.0    91.6   186.6   380.3   774.7
+   <g>       +1.275  +1.096  +0.933  +0.779  +0.629  +0.473  +0.292  +0.103
+   gc=-0.67   0.143   0.135   0.138   0.146   0.163   0.212   0.261   0.305
+   gc=-0.77   0.136   0.128   0.130   0.137   0.152   0.195   0.237   0.270
+   gc=-0.87   0.130   0.122   0.122   0.129   0.142   0.181   0.216   0.243
+$ python3 lattice_jumps.py crit h-0.7035 -0.67,-0.77,-0.87 ../data/lattice_d4_L64_r270_s1.npz
+d=4 L=64 r=-2.7, 1 sample(s), h-0.7035:
+   l            5.4    11.5    24.6    52.3   111.5   237.4   505.7
+   <g>       +1.271  +1.082  +0.912  +0.752  +0.597  +0.439  +0.275
+   gc=-0.67   0.142   0.135   0.137   0.145   0.162   0.193   0.259
+   gc=-0.77   0.135   0.128   0.129   0.135   0.150   0.177   0.234
+   gc=-0.87   0.129   0.121   0.122   0.127   0.139   0.164   0.214
+$ python3 lattice_jumps.py crit d1e-05 -0.72,-0.82,-0.92 ../data/lattice_d4_L32_r275_s?.npz
+d=4 L=32 r=-2.75, 8 sample(s), d1e-05:
+   l            5.5    11.9    26.0    56.8   123.9
+   <g>       +1.283  +1.095  +0.929  +0.778  +0.642
+   gc=-0.72   0.134   0.124   0.122   0.123   0.127
+   gc=-0.82   0.128   0.118   0.115   0.115   0.119
+   gc=-0.92   0.122   0.112   0.109   0.109   0.111
+$ python3 lattice_jumps.py crit h-0.7369 -0.72,-0.82,-0.92 ../data/lattice_d4_L32_r275hc_s?.npz
+d=4 L=32 r=-2.75, 8 sample(s), h-0.7369:
+   l            5.6    12.7    29.0    66.1   150.9
+   <g>       +1.280  +1.085  +0.918  +0.773  +0.657
+   gc=-0.72   0.132   0.121   0.115   0.107   0.091
+   gc=-0.82   0.126   0.115   0.108   0.100   0.085
+   gc=-0.92   0.120   0.109   0.103   0.094   0.079
+$ python3 lattice_jumps.py crit d1e-05 -0.17,-0.27,-0.37 ../data/lattice_d5_L16_r200_s?.npz
+d=5 L=16 r=-2.0, 4 sample(s), d1e-05:
+   l            5.3    10.6    21.2    42.3    84.8
+   <g>       +1.074  +0.872  +0.700  +0.550  +0.420
+   gc=-0.17   0.267   0.258   0.264   0.280   0.293
+   gc=-0.27   0.247   0.235   0.237   0.246   0.251
+   gc=-0.37   0.230   0.216   0.215   0.219   0.219
+$ python3 lattice_jumps.py crit d1e-05 -0.29,-0.39,-0.49 ../data/lattice_d5_L16_r208_s?.npz
+d=5 L=16 r=-2.08, 4 sample(s), d1e-05:
+   l            5.3    10.6    21.2    42.3    84.8
+   <g>       +1.105  +0.912  +0.752  +0.616  +0.503
+   gc=-0.29   0.228   0.210   0.203   0.200   0.184
+   gc=-0.39   0.213   0.194   0.185   0.180   0.164
+   gc=-0.49   0.199   0.180   0.170   0.164   0.147
+$ python3 lattice_jumps.py crit d1e-05 -0.23,-0.33,-0.43 ../data/lattice_d5_L16_r204_s?.npz
+d=5 L=16 r=-2.04, 8 sample(s), d1e-05:
+   l            5.5    11.9    26.0    56.8   123.9
+   <g>       +1.078  +0.860  +0.679  +0.525  +0.396
+   gc=-0.23   0.245   0.233   0.234   0.239   0.246
+   gc=-0.33   0.228   0.213   0.211   0.211   0.212
+   gc=-0.43   0.212   0.197   0.192   0.189   0.186
+$ python3 lattice_jumps.py crit h-0.2795 -0.23,-0.33,-0.43 ../data/lattice_d5_L16_r204hc_s?.npz
+d=5 L=16 r=-2.04, 6 sample(s), h-0.2795:
+   l            5.6    12.7    29.0    66.1   150.9
+   <g>       +1.074  +0.848  +0.665  +0.516  +0.407
+   gc=-0.23   0.242   0.228   0.223   0.211   0.170
+   gc=-0.33   0.225   0.209   0.201   0.186   0.147
+   gc=-0.43   0.210   0.193   0.182   0.167   0.130
+$ python3 lattice_jumps.py crit h-0.28 -0.23,-0.33,-0.43 ../data/lattice_d5_L32_r204_s1.npz
+d=5 L=32 r=-2.04, 1 sample(s), h-0.28:
+   l            5.5    11.8    25.6    55.5   120.3   260.7
+   <g>       +1.080  +0.865  +0.687  +0.538  +0.412  +0.302
+   gc=-0.23   0.244   0.230   0.228   0.230   0.234   0.262
+   gc=-0.33   0.227   0.211   0.206   0.203   0.203   0.220
+   gc=-0.43   0.212   0.194   0.188   0.182   0.178   0.190
+(a = 8)
+$ python3 lattice_jumps.py crit crit -0.10,-0.25,-0.40 ../data/lattice_d4_a8_L24_r115_s?.npz
+d=4 L=24 r=-1.15, 4 sample(s), crit:
+   l            5.3    11.0    22.8    47.0    97.1
+   <g>       +0.812  +0.701  +0.617  +0.541  +0.462
+   gc=-0.10   0.227   0.155   0.153   0.165   0.188
+   gc=-0.25   0.195   0.130   0.127   0.134   0.149
+   gc=-0.40   0.171   0.113   0.108   0.112   0.123
+$ python3 lattice_jumps.py crit crit -0.10,-0.25,-0.40 ../data/lattice_d4_a8_L24_r119_s?.npz
+d=4 L=24 r=-1.19, 4 sample(s), crit:
+   l            5.4    11.5    24.4    51.9   110.2
+   <g>       +0.841  +0.742  +0.671  +0.604  +0.533
+   gc=-0.10   0.196   0.121   0.120   0.124   0.154
+   gc=-0.25   0.169   0.103   0.100   0.102   0.125
+   gc=-0.40   0.149   0.089   0.086   0.087   0.105
+$ python3 lattice_jumps.py crit crit -0.10,-0.25,-0.40 ../data/lattice_d4_a8_L24_r123_s?.npz
+d=4 L=24 r=-1.23, 4 sample(s), crit:
+   l            5.4    11.5    24.5    52.1   110.9   235.9
+   <g>       +0.872  +0.786  +0.730  +0.675  +0.615  +0.531
+   gc=-0.10   0.171   0.094   0.088   0.093   0.122   0.523
+   gc=-0.25   0.148   0.080   0.075   0.078   0.101   0.415
+   gc=-0.40   0.131   0.070   0.065   0.067   0.086   0.343
+
+# 5. Below it: fit of the exponents by the collapse of the curves, -0.8 < y < 1 (last argument but the lists: upper end of the window; for the r closest to r_c also 2 and 0.5); gc from part 3; distances from h_c with the shifts of part 3 (d = 5, L = 24, 32: h_c = -0.2597, -0.2795, -0.2998 for r = -2.00, -2.04, -2.08)
+$ python3 lattice_jumps.py collapse -0.8 1 -0.68,-0.73,-0.78 0.1011:d0.1:../data/lattice_d4_L32_r265_s?.npz 0.0311:d0.03:../data/lattice_d4_L32_r265_s?.npz 0.0111:d0.01:../data/lattice_d4_L32_r265_s?.npz
+   D = 0.1011 d0.1 ../data/lattice_d4_L32_r265_s?.npz
+   D = 0.0311 d0.03 ../data/lattice_d4_L32_r265_s?.npz
+   D = 0.0111 d0.01 ../data/lattice_d4_L32_r265_s?.npz
+   gc free  gc=-0.964  1/delta=0.189  phi=0.961  theta=1/(delta phi)=0.196   rms spread of ln l 0.0037
+   gc fixed gc=-0.680  1/delta=0.190  phi=0.931  theta=1/(delta phi)=0.204   rms spread of ln l 0.0062
+   gc fixed gc=-0.730  1/delta=0.186  phi=0.936  theta=1/(delta phi)=0.198   rms spread of ln l 0.0058
+   gc fixed gc=-0.780  1/delta=0.182  phi=0.941  theta=1/(delta phi)=0.194   rms spread of ln l 0.0053
+   gc fixed gc=-0.730, all distances shifted by -0.0010: 1/delta=0.179  phi=0.902  theta=0.199   rms spread of ln l 0.0172
+   gc fixed gc=-0.730, all distances shifted by +0.0010: 1/delta=0.191  phi=0.969  theta=0.197   rms spread of ln l 0.0051
+   gc fixed gc=-0.730, shift of the distances free: +0.0005  1/delta=0.189  phi=0.954  theta=0.198   rms spread of ln l 0.0013
+   gc fixed gc=-0.730, mean field 1/3, 1/6: rms spread of ln l 0.855
+   gc fixed gc=-0.730, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.302
+   gc fixed gc=-0.730, 1/delta=1/3, phi free (0.94): rms spread of ln l 0.016
+$ python3 lattice_jumps.py collapse -0.8 1 -0.72,-0.77,-0.82 0.1014:d0.1:../data/lattice_d4_L32_r270_s?.npz 0.0314:d0.03:../data/lattice_d4_L32_r270_s?.npz 0.0114:d0.01:../data/lattice_d4_L32_r270_s?.npz
+   D = 0.1014 d0.1 ../data/lattice_d4_L32_r270_s?.npz
+   D = 0.0314 d0.03 ../data/lattice_d4_L32_r270_s?.npz
+   D = 0.0114 d0.01 ../data/lattice_d4_L32_r270_s?.npz
+   gc free  gc=-0.923  1/delta=0.140  phi=0.984  theta=1/(delta phi)=0.143   rms spread of ln l 0.0014
+   gc fixed gc=-0.720  1/delta=0.148  phi=0.969  theta=1/(delta phi)=0.153   rms spread of ln l 0.0020
+   gc fixed gc=-0.770  1/delta=0.144  phi=0.972  theta=1/(delta phi)=0.148   rms spread of ln l 0.0019
+   gc fixed gc=-0.820  1/delta=0.141  phi=0.976  theta=1/(delta phi)=0.144   rms spread of ln l 0.0017
+   gc fixed gc=-0.770, all distances shifted by -0.0010: 1/delta=0.139  phi=0.937  theta=0.148   rms spread of ln l 0.0111
+   gc fixed gc=-0.770, all distances shifted by +0.0010: 1/delta=0.149  phi=1.006  theta=0.148   rms spread of ln l 0.0113
+   gc fixed gc=-0.770, shift of the distances free: -0.0001  1/delta=0.144  phi=0.970  theta=0.148   rms spread of ln l 0.0018
+   gc fixed gc=-0.770, mean field 1/3, 1/6: rms spread of ln l 0.886
+   gc fixed gc=-0.770, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.339
+   gc fixed gc=-0.770, 1/delta=1/3, phi free (0.98): rms spread of ln l 0.018
+$ python3 lattice_jumps.py collapse -0.8 1 -0.72,-0.77,-0.82 0.1014:d0.1:../data/lattice_d4_L32_r270_s?.npz 0.0314:d0.03:../data/lattice_d4_L32_r270_s?.npz 0.0114:d0.01:../data/lattice_d4_L32_r270_s?.npz 0.0044:d0.003:../data/lattice_d4_L32_r270_s?.npz
+   D = 0.1014 d0.1 ../data/lattice_d4_L32_r270_s?.npz
+   D = 0.0314 d0.03 ../data/lattice_d4_L32_r270_s?.npz
+   D = 0.0114 d0.01 ../data/lattice_d4_L32_r270_s?.npz
+   D = 0.0044 d0.003 ../data/lattice_d4_L32_r270_s?.npz
+   gc free  gc=-0.879  1/delta=0.134  phi=0.986  theta=1/(delta phi)=0.136   rms spread of ln l 0.0080
+   gc fixed gc=-0.720  1/delta=0.133  phi=0.974  theta=1/(delta phi)=0.137   rms spread of ln l 0.0090
+   gc fixed gc=-0.770  1/delta=0.131  phi=0.978  theta=1/(delta phi)=0.134   rms spread of ln l 0.0087
+   gc fixed gc=-0.820  1/delta=0.131  phi=0.982  theta=1/(delta phi)=0.133   rms spread of ln l 0.0083
+   gc fixed gc=-0.770, all distances shifted by -0.0010: 1/delta=0.116  phi=0.908  theta=0.128   rms spread of ln l 0.0351
+   gc fixed gc=-0.770, all distances shifted by +0.0010: 1/delta=0.147  phi=1.040  theta=0.142   rms spread of ln l 0.0414
+   gc fixed gc=-0.770, shift of the distances free: -0.0002  1/delta=0.128  phi=0.965  theta=0.133   rms spread of ln l 0.0044
+   gc fixed gc=-0.770, mean field 1/3, 1/6: rms spread of ln l 1.098
+   gc fixed gc=-0.770, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.425
+   gc fixed gc=-0.770, 1/delta=1/3, phi free (0.98): rms spread of ln l 0.023
+$ python3 lattice_jumps.py collapse -0.8 1 -0.77,-0.82,-0.87 0.1019:d0.1:../data/lattice_d4_L32_r275_s?.npz 0.0319:d0.03:../data/lattice_d4_L32_r275_s?.npz 0.0119:d0.01:../data/lattice_d4_L32_r275_s?.npz
+   D = 0.1019 d0.1 ../data/lattice_d4_L32_r275_s?.npz
+   D = 0.0319 d0.03 ../data/lattice_d4_L32_r275_s?.npz
+   D = 0.0119 d0.01 ../data/lattice_d4_L32_r275_s?.npz
+   gc free  gc=-0.979  1/delta=0.107  phi=1.027  theta=1/(delta phi)=0.104   rms spread of ln l 0.0098
+   gc fixed gc=-0.770  1/delta=0.110  phi=1.016  theta=1/(delta phi)=0.108   rms spread of ln l 0.0112
+   gc fixed gc=-0.820  1/delta=0.105  phi=1.019  theta=1/(delta phi)=0.103   rms spread of ln l 0.0109
+   gc fixed gc=-0.870  1/delta=0.102  phi=1.021  theta=1/(delta phi)=0.099   rms spread of ln l 0.0105
+   gc fixed gc=-0.820, all distances shifted by -0.0010: 1/delta=0.102  phi=0.983  theta=0.104   rms spread of ln l 0.0043
+   gc fixed gc=-0.820, all distances shifted by +0.0010: 1/delta=0.108  phi=1.053  theta=0.102   rms spread of ln l 0.0209
+   gc fixed gc=-0.820, shift of the distances free: -0.0009  1/delta=0.102  phi=0.987  theta=0.104   rms spread of ln l 0.0041
+   gc fixed gc=-0.820, mean field 1/3, 1/6: rms spread of ln l 0.922
+   gc fixed gc=-0.820, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.385
+   gc fixed gc=-0.820, 1/delta=1/3, phi free (1.02): rms spread of ln l 0.023
+$ python3 lattice_jumps.py collapse -0.8 2 -0.77,-0.82,-0.87 0.1019:d0.1:../data/lattice_d4_L32_r275_s?.npz 0.0319:d0.03:../data/lattice_d4_L32_r275_s?.npz 0.0119:d0.01:../data/lattice_d4_L32_r275_s?.npz
+   D = 0.1019 d0.1 ../data/lattice_d4_L32_r275_s?.npz
+   D = 0.0319 d0.03 ../data/lattice_d4_L32_r275_s?.npz
+   D = 0.0119 d0.01 ../data/lattice_d4_L32_r275_s?.npz
+   gc free  gc=-0.992  1/delta=0.113  phi=1.028  theta=1/(delta phi)=0.110   rms spread of ln l 0.0126
+   gc fixed gc=-0.770  1/delta=0.129  phi=1.017  theta=1/(delta phi)=0.126   rms spread of ln l 0.0134
+   gc fixed gc=-0.820  1/delta=0.125  phi=1.020  theta=1/(delta phi)=0.122   rms spread of ln l 0.0134
+   gc fixed gc=-0.870  1/delta=0.120  phi=1.022  theta=1/(delta phi)=0.118   rms spread of ln l 0.0132
+   gc fixed gc=-0.820, all distances shifted by -0.0010: 1/delta=0.120  phi=0.984  theta=0.122   rms spread of ln l 0.0062
+   gc fixed gc=-0.820, all distances shifted by +0.0010: 1/delta=0.129  phi=1.054  theta=0.122   rms spread of ln l 0.0227
+   gc fixed gc=-0.820, shift of the distances free: -0.0011  1/delta=0.120  phi=0.981  theta=0.122   rms spread of ln l 0.0061
+   gc fixed gc=-0.820, mean field 1/3, 1/6: rms spread of ln l 0.945
+   gc fixed gc=-0.820, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.408
+   gc fixed gc=-0.820, 1/delta=1/3, phi free (1.05): rms spread of ln l 0.038
+$ python3 lattice_jumps.py collapse -0.8 0.5 -0.77,-0.82,-0.87 0.1019:d0.1:../data/lattice_d4_L32_r275_s?.npz 0.0319:d0.03:../data/lattice_d4_L32_r275_s?.npz 0.0119:d0.01:../data/lattice_d4_L32_r275_s?.npz
+   D = 0.1019 d0.1 ../data/lattice_d4_L32_r275_s?.npz
+   D = 0.0319 d0.03 ../data/lattice_d4_L32_r275_s?.npz
+   D = 0.0119 d0.01 ../data/lattice_d4_L32_r275_s?.npz
+   gc free  gc=-0.969  1/delta=0.106  phi=1.026  theta=1/(delta phi)=0.103   rms spread of ln l 0.0081
+   gc fixed gc=-0.770  1/delta=0.094  phi=1.017  theta=1/(delta phi)=0.092   rms spread of ln l 0.0093
+   gc fixed gc=-0.820  1/delta=0.092  phi=1.020  theta=1/(delta phi)=0.090   rms spread of ln l 0.0089
+   gc fixed gc=-0.870  1/delta=0.092  phi=1.022  theta=1/(delta phi)=0.090   rms spread of ln l 0.0085
+   gc fixed gc=-0.820, all distances shifted by -0.0010: 1/delta=0.091  phi=0.984  theta=0.092   rms spread of ln l 0.0040
+   gc fixed gc=-0.820, all distances shifted by +0.0010: 1/delta=0.094  phi=1.054  theta=0.089   rms spread of ln l 0.0193
+   gc fixed gc=-0.820, shift of the distances free: -0.0007  1/delta=0.091  phi=0.993  theta=0.092   rms spread of ln l 0.0026
+   gc fixed gc=-0.820, mean field 1/3, 1/6: rms spread of ln l 0.912
+   gc fixed gc=-0.820, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.375
+   gc fixed gc=-0.820, 1/delta=1/3, phi free (1.02): rms spread of ln l 0.018
+$ python3 lattice_jumps.py collapse -0.8 1 -0.22,-0.27,-0.32 0.1001:h-0.3598:../data/lattice_d5_L24_r200_s1.npz 0.0301:h-0.2898:../data/lattice_d5_L24_r200_s1.npz 0.0101:h-0.2698:../data/lattice_d5_L24_r200_s1.npz
+   D = 0.1001 h-0.3598 ../data/lattice_d5_L24_r200_s1.npz
+   D = 0.0301 h-0.2898 ../data/lattice_d5_L24_r200_s1.npz
+   D = 0.0101 h-0.2698 ../data/lattice_d5_L24_r200_s1.npz
+   gc free  gc=-0.230  1/delta=0.238  phi=0.883  theta=1/(delta phi)=0.270   rms spread of ln l 0.0020
+   gc fixed gc=-0.220  1/delta=0.241  phi=0.881  theta=1/(delta phi)=0.273   rms spread of ln l 0.0020
+   gc fixed gc=-0.270  1/delta=0.229  phi=0.891  theta=1/(delta phi)=0.257   rms spread of ln l 0.0021
+   gc fixed gc=-0.320  1/delta=0.219  phi=0.900  theta=1/(delta phi)=0.243   rms spread of ln l 0.0022
+   gc fixed gc=-0.270, all distances shifted by -0.0010: 1/delta=0.220  phi=0.856  theta=0.257   rms spread of ln l 0.0130
+   gc fixed gc=-0.270, all distances shifted by +0.0010: 1/delta=0.238  phi=0.924  theta=0.257   rms spread of ln l 0.0110
+   gc fixed gc=-0.270, shift of the distances free: +0.0000  1/delta=0.230  phi=0.892  theta=0.257   rms spread of ln l 0.0020
+   gc fixed gc=-0.270, mean field 1/3, 1/6: rms spread of ln l 0.837
+   gc fixed gc=-0.270, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.264
+   gc fixed gc=-0.270, 1/delta=1/3, phi free (0.90): rms spread of ln l 0.018
+$ python3 lattice_jumps.py collapse -0.8 1 -0.28,-0.33,-0.38 0.1011:d0.1:../data/lattice_d5_L16_r204_s?.npz 0.0306:h-0.3101:../data/lattice_d5_L24_r204_s?.npz 0.0106:h-0.2901:../data/lattice_d5_L24_r204_s?.npz
+   D = 0.1011 d0.1 ../data/lattice_d5_L16_r204_s?.npz
+   D = 0.0306 h-0.3101 ../data/lattice_d5_L24_r204_s?.npz
+   D = 0.0106 h-0.2901 ../data/lattice_d5_L24_r204_s?.npz
+   gc free  gc=-0.013  1/delta=0.266  phi=0.847  theta=1/(delta phi)=0.314   rms spread of ln l 0.0037
+   gc fixed gc=-0.280  1/delta=0.184  phi=0.894  theta=1/(delta phi)=0.206   rms spread of ln l 0.0063
+   gc fixed gc=-0.330  1/delta=0.173  phi=0.900  theta=1/(delta phi)=0.192   rms spread of ln l 0.0065
+   gc fixed gc=-0.380  1/delta=0.163  phi=0.905  theta=1/(delta phi)=0.180   rms spread of ln l 0.0065
+   gc fixed gc=-0.330, all distances shifted by -0.0010: 1/delta=0.166  phi=0.866  theta=0.192   rms spread of ln l 0.0154
+   gc fixed gc=-0.330, all distances shifted by +0.0010: 1/delta=0.179  phi=0.933  theta=0.192   rms spread of ln l 0.0102
+   gc fixed gc=-0.330, shift of the distances free: +0.0002  1/delta=0.174  phi=0.907  theta=0.192   rms spread of ln l 0.0060
+   gc fixed gc=-0.330, mean field 1/3, 1/6: rms spread of ln l 0.837
+   gc fixed gc=-0.330, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.274
+   gc fixed gc=-0.330, 1/delta=1/3, phi free (0.91): rms spread of ln l 0.026
+$ python3 lattice_jumps.py collapse -0.8 2 -0.28,-0.33,-0.38 0.1011:d0.1:../data/lattice_d5_L16_r204_s?.npz 0.0306:h-0.3101:../data/lattice_d5_L24_r204_s?.npz 0.0106:h-0.2901:../data/lattice_d5_L24_r204_s?.npz
+   D = 0.1011 d0.1 ../data/lattice_d5_L16_r204_s?.npz
+   D = 0.0306 h-0.3101 ../data/lattice_d5_L24_r204_s?.npz
+   D = 0.0106 h-0.2901 ../data/lattice_d5_L24_r204_s?.npz
+   gc free  gc=+0.000  1/delta=0.267  phi=0.843  theta=1/(delta phi)=0.317   rms spread of ln l 0.0053
+   gc fixed gc=-0.280  1/delta=0.206  phi=0.897  theta=1/(delta phi)=0.229   rms spread of ln l 0.0122
+   gc fixed gc=-0.330  1/delta=0.197  phi=0.903  theta=1/(delta phi)=0.218   rms spread of ln l 0.0131
+   gc fixed gc=-0.380  1/delta=0.188  phi=0.909  theta=1/(delta phi)=0.207   rms spread of ln l 0.0137
+   gc fixed gc=-0.330, all distances shifted by -0.0010: 1/delta=0.189  phi=0.869  theta=0.218   rms spread of ln l 0.0159
+   gc fixed gc=-0.330, all distances shifted by +0.0010: 1/delta=0.204  phi=0.936  theta=0.217   rms spread of ln l 0.0171
+   gc fixed gc=-0.330, shift of the distances free: -0.0001  1/delta=0.196  phi=0.899  theta=0.218   rms spread of ln l 0.0130
+   gc fixed gc=-0.330, mean field 1/3, 1/6: rms spread of ln l 0.874
+   gc fixed gc=-0.330, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.313
+   gc fixed gc=-0.330, 1/delta=1/3, phi free (0.94): rms spread of ln l 0.057
+$ python3 lattice_jumps.py collapse -0.8 0.5 -0.28,-0.33,-0.38 0.1011:d0.1:../data/lattice_d5_L16_r204_s?.npz 0.0306:h-0.3101:../data/lattice_d5_L24_r204_s?.npz 0.0106:h-0.2901:../data/lattice_d5_L24_r204_s?.npz
+   D = 0.1011 d0.1 ../data/lattice_d5_L16_r204_s?.npz
+   D = 0.0306 h-0.3101 ../data/lattice_d5_L24_r204_s?.npz
+   D = 0.0106 h-0.2901 ../data/lattice_d5_L24_r204_s?.npz
+   gc free  gc=-0.037  1/delta=0.249  phi=0.853  theta=1/(delta phi)=0.292   rms spread of ln l 0.0041
+   gc fixed gc=-0.280  1/delta=0.166  phi=0.894  theta=1/(delta phi)=0.185   rms spread of ln l 0.0058
+   gc fixed gc=-0.330  1/delta=0.156  phi=0.901  theta=1/(delta phi)=0.173   rms spread of ln l 0.0061
+   gc fixed gc=-0.380  1/delta=0.150  phi=0.906  theta=1/(delta phi)=0.165   rms spread of ln l 0.0064
+   gc fixed gc=-0.330, all distances shifted by -0.0010: 1/delta=0.152  phi=0.866  theta=0.175   rms spread of ln l 0.0173
+   gc fixed gc=-0.330, all distances shifted by +0.0010: 1/delta=0.160  phi=0.933  theta=0.171   rms spread of ln l 0.0071
+   gc fixed gc=-0.330, shift of the distances free: +0.0004  1/delta=0.158  phi=0.915  theta=0.172   rms spread of ln l 0.0036
+   gc fixed gc=-0.330, mean field 1/3, 1/6: rms spread of ln l 0.824
+   gc fixed gc=-0.330, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.260
+   gc fixed gc=-0.330, 1/delta=1/3, phi free (0.90): rms spread of ln l 0.017
+$ python3 lattice_jumps.py collapse -0.8 1 -0.28,-0.33,-0.38 0.1005:h-0.38:../data/lattice_d5_L32_r204_s1.npz 0.0305:h-0.31:../data/lattice_d5_L32_r204_s1.npz 0.0105:h-0.29:../data/lattice_d5_L32_r204_s1.npz
+   D = 0.1005 h-0.38 ../data/lattice_d5_L32_r204_s1.npz
+   D = 0.0305 h-0.31 ../data/lattice_d5_L32_r204_s1.npz
+   D = 0.0105 h-0.29 ../data/lattice_d5_L32_r204_s1.npz
+   gc free  gc=-0.036  1/delta=0.257  phi=0.849  theta=1/(delta phi)=0.303   rms spread of ln l 0.0048
+   gc fixed gc=-0.280  1/delta=0.186  phi=0.892  theta=1/(delta phi)=0.209   rms spread of ln l 0.0062
+   gc fixed gc=-0.330  1/delta=0.176  phi=0.898  theta=1/(delta phi)=0.196   rms spread of ln l 0.0063
+   gc fixed gc=-0.380  1/delta=0.167  phi=0.904  theta=1/(delta phi)=0.184   rms spread of ln l 0.0063
+   gc fixed gc=-0.330, all distances shifted by -0.0010: 1/delta=0.169  phi=0.864  theta=0.195   rms spread of ln l 0.0161
+   gc fixed gc=-0.330, all distances shifted by +0.0010: 1/delta=0.182  phi=0.931  theta=0.196   rms spread of ln l 0.0090
+   gc fixed gc=-0.330, shift of the distances free: +0.0003  1/delta=0.178  phi=0.908  theta=0.196   rms spread of ln l 0.0052
+   gc fixed gc=-0.330, mean field 1/3, 1/6: rms spread of ln l 0.836
+   gc fixed gc=-0.330, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.271
+   gc fixed gc=-0.330, 1/delta=1/3, phi free (0.91): rms spread of ln l 0.026
+$ python3 lattice_jumps.py collapse -0.8 1 -0.34,-0.39,-0.44 0.1005:h-0.4003:../data/lattice_d5_L24_r208_s1.npz 0.0305:h-0.3303:../data/lattice_d5_L24_r208_s1.npz 0.0105:h-0.3103:../data/lattice_d5_L24_r208_s1.npz
+   D = 0.1005 h-0.4003 ../data/lattice_d5_L24_r208_s1.npz
+   D = 0.0305 h-0.3303 ../data/lattice_d5_L24_r208_s1.npz
+   D = 0.0105 h-0.3103 ../data/lattice_d5_L24_r208_s1.npz
+   gc free  gc=-0.470  1/delta=0.114  phi=0.924  theta=1/(delta phi)=0.124   rms spread of ln l 0.0101
+   gc fixed gc=-0.340  1/delta=0.139  phi=0.915  theta=1/(delta phi)=0.152   rms spread of ln l 0.0106
+   gc fixed gc=-0.390  1/delta=0.128  phi=0.919  theta=1/(delta phi)=0.139   rms spread of ln l 0.0106
+   gc fixed gc=-0.440  1/delta=0.118  phi=0.922  theta=1/(delta phi)=0.128   rms spread of ln l 0.0103
+   gc fixed gc=-0.390, all distances shifted by -0.0010: 1/delta=0.123  phi=0.883  theta=0.139   rms spread of ln l 0.0170
+   gc fixed gc=-0.390, all distances shifted by +0.0010: 1/delta=0.132  phi=0.952  theta=0.139   rms spread of ln l 0.0143
+   gc fixed gc=-0.390, shift of the distances free: +0.0001  1/delta=0.128  phi=0.922  theta=0.139   rms spread of ln l 0.0105
+   gc fixed gc=-0.390, mean field 1/3, 1/6: rms spread of ln l 0.862
+   gc fixed gc=-0.390, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.298
+   gc fixed gc=-0.390, 1/delta=1/3, phi free (0.93): rms spread of ln l 0.031
+(a = 8: no collapse at these distances)
+$ python3 lattice_jumps.py collapse -0.8 1 -0.10,-0.25,-0.40 0.03:d0.03:../data/lattice_d4_a8_L24_r119_s?.npz 0.01:d0.01:../data/lattice_d4_a8_L24_r119_s?.npz 0.003:d0.003:../data/lattice_d4_a8_L24_r119_s?.npz
+   D = 0.03 d0.03 ../data/lattice_d4_a8_L24_r119_s?.npz
+   D = 0.01 d0.01 ../data/lattice_d4_a8_L24_r119_s?.npz
+   D = 0.003 d0.003 ../data/lattice_d4_a8_L24_r119_s?.npz
+   gc free  gc=-0.331  1/delta=0.126  phi=0.730  theta=1/(delta phi)=0.173   rms spread of ln l 0.0586
+   gc fixed gc=-0.100  1/delta=0.067  phi=0.725  theta=1/(delta phi)=0.092   rms spread of ln l 0.0450
+   gc fixed gc=-0.250  1/delta=0.065  phi=0.729  theta=1/(delta phi)=0.089   rms spread of ln l 0.0525
+   gc fixed gc=-0.400  1/delta=9.739  phi=0.718  theta=1/(delta phi)=13.567   rms spread of ln l 0.0492
+   gc fixed gc=-0.250, all distances shifted by -0.0010: 1/delta=0.063  phi=0.626  theta=0.101   rms spread of ln l 0.0873
+   gc fixed gc=-0.250, all distances shifted by +0.0010: 1/delta=9.685  phi=0.812  theta=11.930   rms spread of ln l 0.0203
+   gc fixed gc=-0.250, shift of the distances free: +0.0018  1/delta=0.066  phi=0.885  theta=0.075   rms spread of ln l 0.0272
+   gc fixed gc=-0.250, mean field 1/3, 1/6: rms spread of ln l 0.648
+   gc fixed gc=-0.250, mean-field statics with jumps 1/3, 2/3: rms spread of ln l 0.090
+   gc fixed gc=-0.250, 1/delta=1/3, phi free (0.73): rms spread of ln l 0.057
+
+# 6. Slope and times, dependence on the size (width and height by the 20 % criterion jump when the shape of the curve changes slightly; they are not used in the text)
+$ python3 lattice_jumps.py ana -0.68 0.4 ../data/lattice_d4_L32_r265_s?.npz
+d=4 L=32 J=0.15 r=-2.65, 8 sample(s), mc=-0.68, a=0.4, hi=-0.67031 (scatter 0.00057), drop at hi 0.707 (0.114), centre -0.671
+   delta=0.1000: slope 6.968e-02 (6e-04)  width   34.0 (0.2)  height 2.249 (0.010)  W   11.8 (0.1)  l*   32.8 (0.1)  delta/slope 1.435
+   delta=0.0300: slope 1.849e-02 (3e-04)  width  103.2 (0.8)  height 1.872 (0.017)  W   45.2 (0.5)  l*   99.4 (0.5)  delta/slope 1.623
+   delta=0.0100: slope 5.746e-03 (1e-04)  width  260.4 (10.1)  height 1.536 (0.052)  W  144.1 (1.8)  l*  256.7 (4.0)  delta/slope 1.740
+   exponents 0.1000 -> 0.0300:  slope +1.102 (0.007)  width -0.923 (0.010)  height +0.152 (0.010)  W -1.113 (0.005)  l* -0.921 (0.003)
+   exponents 0.0300 -> 0.0100:  slope +1.064 (0.017)  width -0.842 (0.031)  height +0.180 (0.027)  W -1.056 (0.009)  l* -0.863 (0.010)
+$ python3 lattice_jumps.py ana -0.68 0.4 ../data/lattice_d4_L32_r270_s?.npz
+d=4 L=32 J=0.15 r=-2.7, 8 sample(s), mc=-0.68, a=0.4, hi=-0.70425 (scatter 0.00057), drop at hi 1.131 (0.098), centre -0.679
+   delta=0.1000: slope 7.057e-02 (4e-04)  width   35.2 (0.2)  height 2.301 (0.009)  W   11.7 (0.1)  l*   33.7 (0.1)  delta/slope 1.417
+   delta=0.0300: slope 1.877e-02 (3e-04)  width  112.5 (1.7)  height 1.992 (0.026)  W   44.1 (0.7)  l*  104.6 (0.7)  delta/slope 1.598
+   delta=0.0100: slope 6.109e-03 (2e-04)  width  300.3 (5.3)  height 1.736 (0.021)  W  136.4 (4.2)  l*  279.0 (5.0)  delta/slope 1.637
+   delta=0.0030: slope 2.202e-03 (2e-04)  width  397.9 (73.1)  height 0.832 (0.085)  W  389.1 (29.7)  l*  719.8 (25.9)  delta/slope 1.362
+   exponents 0.1000 -> 0.0300:  slope +1.100 (0.011)  width -0.964 (0.011)  height +0.120 (0.010)  W -1.105 (0.008)  l* -0.942 (0.004)
+   exponents 0.0300 -> 0.0100:  slope +1.022 (0.025)  width -0.894 (0.012)  height +0.125 (0.015)  W -1.027 (0.018)  l* -0.893 (0.011)
+   exponents 0.0100 -> 0.0030:  slope +0.847 (0.057)  width -0.234 (0.149)  height +0.611 (0.094)  W -0.871 (0.041)  l* -0.787 (0.019)
+$ python3 lattice_jumps.py ana -0.68 0.4 ../data/lattice_d4_L32_r275_s?.npz
+d=4 L=32 J=0.15 r=-2.75, 8 sample(s), mc=-0.68, a=0.4, hi=-0.73881 (scatter 0.00061), drop at hi 1.475 (0.042), centre -0.661
+   delta=0.1000: slope 7.143e-02 (6e-04)  width   24.7 (0.7)  height 1.652 (0.037)  W   11.5 (0.1)  l*   34.6 (0.1)  delta/slope 1.400
+   delta=0.0300: slope 1.905e-02 (3e-04)  width   83.8 (3.8)  height 1.484 (0.050)  W   43.4 (0.6)  l*  110.3 (0.5)  delta/slope 1.575
+   delta=0.0100: slope 6.370e-03 (2e-04)  width  194.3 (25.0)  height 1.143 (0.116)  W  131.0 (3.3)  l*  305.4 (3.4)  delta/slope 1.570
+   exponents 0.1000 -> 0.0300:  slope +1.098 (0.009)  width -1.013 (0.028)  height +0.089 (0.023)  W -1.100 (0.008)  l* -0.964 (0.003)
+   exponents 0.0300 -> 0.0100:  slope +0.997 (0.021)  width -0.766 (0.096)  height +0.238 (0.079)  W -1.005 (0.013)  l* -0.927 (0.007)
+$ python3 lattice_jumps.py anabig -0.68 0.4 -0.7034 ../data/lattice_d4_L64_r270_s1.npz
+d=4 L=64 J=0.15 r=-2.7, 1 sample(s), mc=-0.68, a=0.4, hc=-0.7034
+   delta=0.0301: slope 1.826e-02 (0e+00)  width  113.1 (0.0)  height 1.962 (0.000)  W   45.4 (0.0)  l*  106.2 (0.0)  delta/slope 1.648
+   delta=0.0101: slope 5.521e-03 (0e+00)  width  303.8 (0.0)  height 1.655 (0.000)  W  152.0 (0.0)  l*  289.5 (0.0)  delta/slope 1.829
+   exponents 0.0301 -> 0.0101:  slope +1.096 (0.000)  width -0.905 (-0.000)  height +0.156 (0.000)  W -1.106 (-0.000)  l* -0.918 (-0.000)
+$ python3 lattice_jumps.py ana -0.35 0.3 ../data/lattice_d5_L16_r204_s?.npz
+d=5 L=16 J=0.12 r=-2.04, 8 sample(s), mc=-0.35, a=0.3, hi=-0.28063 (scatter 0.00052), drop at hi 0.949 (0.054), centre -0.352
+   delta=0.1000: slope 7.323e-02 (3e-04)  width   24.7 (0.1)  height 1.725 (0.006)  W    8.4 (0.0)  l*   23.8 (0.0)  delta/slope 1.366
+   delta=0.0300: slope 2.020e-02 (2e-04)  width   74.6 (0.3)  height 1.411 (0.013)  W   30.6 (0.3)  l*   69.5 (0.3)  delta/slope 1.485
+   delta=0.0100: slope 7.134e-03 (2e-04)  width  114.4 (9.7)  height 0.760 (0.041)  W   88.0 (2.8)  l*  176.5 (2.0)  delta/slope 1.402
+   exponents 0.1000 -> 0.0300:  slope +1.070 (0.006)  width -0.920 (0.003)  height +0.167 (0.006)  W -1.077 (0.006)  l* -0.891 (0.002)
+   exponents 0.0300 -> 0.0100:  slope +0.948 (0.020)  width -0.389 (0.080)  height +0.562 (0.055)  W -0.962 (0.020)  l* -0.848 (0.007)
+$ python3 lattice_jumps.py anabig -0.35 0.3 -0.2800 ../data/lattice_d5_L24_r204_s?.npz
+d=5 L=24 J=0.12 r=-2.04, 3 sample(s), mc=-0.35, a=0.3, hc=-0.28
+   delta=0.0301: slope 1.977e-02 (9e-05)  width   75.7 (1.0)  height 1.405 (0.013)  W   31.2 (0.1)  l*   70.5 (0.3)  delta/slope 1.522
+   delta=0.0101: slope 6.766e-03 (5e-05)  width  127.7 (5.1)  height 0.796 (0.026)  W   92.8 (0.6)  l*  182.7 (1.7)  delta/slope 1.493
+   exponents 0.0301 -> 0.0101:  slope +0.982 (0.007)  width -0.479 (0.034)  height +0.520 (0.028)  W -0.997 (0.004)  l* -0.871 (0.005)
+$ python3 lattice_jumps.py anabig -0.35 0.3 -0.2800 ../data/lattice_d5_L32_r204_s1.npz
+d=5 L=32 J=0.12 r=-2.04, 1 sample(s), mc=-0.35, a=0.3, hc=-0.28
+   delta=0.1000: slope 7.266e-02 (0e+00)  width   24.8 (0.0)  height 1.724 (0.000)  W    8.4 (0.0)  l*   23.9 (0.0)  delta/slope 1.376
+   delta=0.0300: slope 1.963e-02 (0e+00)  width   75.6 (0.0)  height 1.396 (0.000)  W   31.4 (0.0)  l*   70.7 (0.0)  delta/slope 1.528
+   delta=0.0100: slope 6.619e-03 (0e+00)  width  201.4 (0.0)  height 1.213 (0.000)  W   95.0 (0.0)  l*  183.3 (0.0)  delta/slope 1.511
+   exponents 0.1000 -> 0.0300:  slope +1.087 (0.000)  width -0.925 (-0.000)  height +0.175 (0.000)  W -1.095 (-0.000)  l* -0.900 (-0.000)
+   exponents 0.0300 -> 0.0100:  slope +0.990 (0.000)  width -0.893 (-0.000)  height +0.128 (0.000)  W -1.006 (-0.000)  l* -0.867 (-0.000)
+
+# 7. The nearly straight part of the decay
+$ python3 lattice_jumps.py straight 0.15 0.1:d0.1:../data/lattice_d4_L32_r275_s?.npz 0.03:d0.03:../data/lattice_d4_L32_r275_s?.npz 0.01:d0.01:../data/lattice_d4_L32_r275_s?.npz 0.1:d0.1:../data/lattice_d5_L16_r204_s?.npz 0.0301:h-0.3101:../data/lattice_d5_L24_r204_s?.npz 0.0101:h-0.2901:../data/lattice_d5_L24_r204_s?.npz
+   d0.1 ../data/lattice_d4_L32_r275_s?.npz: slope within +-15% for <g> from +1.17 to -1.17 (height 2.34), l from 5.6 to 42.2 (ratio 7.6), slope/delta 0.637
+   d0.03 ../data/lattice_d4_L32_r275_s?.npz: slope within +-15% for <g> from +0.89 to -1.14 (height 2.04), l from 17.6 to 137.0 (ratio 7.8), slope/delta 0.570
+   d0.01 ../data/lattice_d4_L32_r275_s?.npz: slope within +-15% for <g> from +0.72 to -1.13 (height 1.85), l from 46.4 to 383.1 (ratio 8.3), slope/delta 0.555
+   d0.1 ../data/lattice_d5_L16_r204_s?.npz: slope within +-15% for <g> from +0.89 to -0.74 (height 1.63), l from 6.2 to 29.5 (ratio 4.8), slope/delta 0.726
+   h-0.3101 ../data/lattice_d5_L24_r204_s?.npz: slope within +-15% for <g> from +0.60 to -0.74 (height 1.34), l from 18.8 to 91.6 (ratio 4.9), slope/delta 0.611
+   h-0.2901 ../data/lattice_d5_L24_r204_s?.npz: slope within +-15% for <g> from +0.48 to -0.70 (height 1.18), l from 43.1 to 238.5 (ratio 5.5), slope/delta 0.601

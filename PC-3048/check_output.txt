@@ -1,0 +1,71 @@
+Re-run of the reproduction commands of the README (section "Reproduction"), by the packager of this submission
+when: 2027-01-01T08:25:09Z to 2027-01-01T08:29:35Z (UTC)
+where: a fresh copy of the shipped solution/code (without __pycache__) and solution/data, with an empty solution/figures/, on a Linux compute node with 8 cores (thread variables 8)
+env: a fresh virtual environment from solution/code/requirements.txt (Python 3.12.12, numpy 2.2.6, scipy 1.15.3, sympy 1.14.0, mpmath 1.3.0, numba 0.61.2, python-flint 0.9.0, matplotlib 3.11.2); python in isolated mode (-I), with the code directory on sys.path
+stored .out files of solution/code unchanged by the re-run: yes
+result: all 19 commands exit 0 and print nothing on stderr; of the 18 printed outputs, 9 are identical to the stored `.out` file of the script, 5 occur line for line in it (the stored file also holds the outputs of other commands of the script), 2 differ only in printed running times, 1 differs only in the last printed digit of a number (dyn_loops_mass), and 1 differs in a few numbers (dyn_loops_rest: -7.131 against -7.115, 2.035 against 2.024, 5.981 against 5.98 stored, in 2 lines); `figures.py` writes the 6 figures again, 6 of them pixel-identical to the shipped ones.
+
+== python3 class4_checks.py
+   exit 0, 6 s, 0 lines on stderr
+   against code/class4_checks.out: contained {"block_start_line": 1}
+== python3 dyn_loops_spectrum.py 8
+   exit 0, 2 s, 0 lines on stderr
+   against code/dyn_loops_spectrum.out: times {"block_start_line": 1}
+== python3 dyn_loops_soft.py exact
+   exit 0, 3 s, 0 lines on stderr
+   against code/dyn_loops_soft.out: contained {"block_start_line": 1}
+== python3 dyn_loops_mass.py speed
+   exit 0, 13 s, 0 lines on stderr
+   against code/dyn_loops_mass.out: last_digit {"block_start_line": 11}
+== python3 two_time_field.py
+   exit 0, 136 s, 0 lines on stderr
+   against code/two_time_field.out: identical {}
+== python3 dyn_loops_rest.py
+   exit 0, 15 s, 0 lines on stderr
+   against code/dyn_loops_rest.out: different {"block_start_line": 1, "lines": 47, "differing": [{"line": 22, "rerun": "  8     300       0        -356      -87.99      -7.131        1895        555.6", "stored": "  8     300       0        -356      -87.99      -7.115        1895        555.6"}, {"line": 23, "rerun": "  8     300      25      -363.4      -117.2       2.035       5.981       0.8218", "stored": "  8     300      25      -363.4      -117.2       2.024        5.98       0.8218"}], "n_differing": 2}
+== python3 run_hs.py 300 0.2
+   exit 0, 12 s, 0 lines on stderr
+   against code/run_hs.out: times {"block_start_line": 1}
+== python3 a3_scales.py ../data/a3_msa_d03.npz
+   exit 0, 3 s, 0 lines on stderr
+   against code/a3_scales.out: identical {}
+== python3 cas_checks.py
+   exit 0, 6 s, 0 lines on stderr
+   against code/cas_checks.out: identical {}
+== python3 exact_checks.py
+   exit 0, 40 s, 0 lines on stderr
+   against code/exact_checks.out: identical {}
+== python3 log_window.py ../data/path_r0_L64.npz
+   exit 0, 2 s, 0 lines on stderr
+   against code/log_window.out: identical {}
+== python3 phi_fit.py -0.056 ../data/relax_r065_L128.npz ../data/relax_r065_L256.npz
+   exit 0, 2 s, 0 lines on stderr
+   against code/phi_fit.out: identical {}
+== python3 phi_shift.py
+   exit 0, 8 s, 0 lines on stderr
+   against code/phi_shift.out: identical {}
+== python3 graph_jumps.py ana 1.7 ../data/graph_jumps_r224_s31.npz ../data/graph_jumps_r224_s32.npz ../data/graph_jumps_r224_s33.npz ../data/graph_jumps_r224_s34.npz ../data/graph_jumps_r224_s35.npz ../data/graph_jumps_r224_s36.npz ../data/graph_jumps_r224_s37.npz ../data/graph_jumps_r224_s38.npz
+   exit 0, 1 s, 0 lines on stderr
+   against code/graph_jumps.out: contained {"block_start_line": 70}
+== python3 graph_jumps.py ana 1.7 ../data/graph_jumps_r220_s21.npz ../data/graph_jumps_r220_s22.npz ../data/graph_jumps_r220_s23.npz ../data/graph_jumps_r220_s24.npz ../data/graph_jumps_r220_s25.npz ../data/graph_jumps_r220_s26.npz ../data/graph_jumps_r220_s27.npz ../data/graph_jumps_r220_s28.npz ../data/graph_jumps_r220_s29.npz
+   exit 0, 2 s, 0 lines on stderr
+   against code/graph_jumps.out: contained {"block_start_line": 2}
+== python3 lattice_jumps.py branch 0.0019 0.01 0.1 ../data/lattice_d4_L32_r275_s1.npz ../data/lattice_d4_L32_r275_s2.npz ../data/lattice_d4_L32_r275_s3.npz ../data/lattice_d4_L32_r275_s4.npz ../data/lattice_d4_L32_r275_s5.npz ../data/lattice_d4_L32_r275_s6.npz ../data/lattice_d4_L32_r275_s7.npz ../data/lattice_d4_L32_r275_s8.npz
+   exit 0, 1 s, 0 lines on stderr
+   against code/lattice_jumps.out: contained {"block_start_line": 85}
+== python3 above_critical.py
+   exit 0, 2 s, 0 lines on stderr
+   against code/above_critical.out: identical {}
+== python3 final_states.py
+   exit 0, 1 s, 0 lines on stderr
+   against code/final_states.out: identical {}
+== python3 figures.py
+   exit 0, 11 s, 0 lines on stderr
+   fig1.png: pixel-identical True, byte-identical True, max pixel difference 0
+   fig2.png: pixel-identical True, byte-identical True, max pixel difference 0
+   fig3.png: pixel-identical True, byte-identical True, max pixel difference 0
+   fig4.png: pixel-identical True, byte-identical True, max pixel difference 0
+   fig5.png: pixel-identical True, byte-identical True, max pixel difference 0
+   fig6.png: pixel-identical True, byte-identical True, max pixel difference 0
+
+Not re-run (documented with their running times in solution/code/README.md): the simulations behind solution/data/ and the other commands listed there, from minutes to hours each, for example relax.py for d = 3 with L = 256 (1 h per field) and L = 512 (7 h), dyn_loops_two.py (45 min), dyn_loops_three_ld.py (30 min, 2.5 h for N = 12) and graph_jumps.py run (1 h per graph).

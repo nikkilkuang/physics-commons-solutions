@@ -1,0 +1,155 @@
+$ python3 dyn_loops_two.py test
+one site, random background: explicit replicas 0.649232810104904 0.4047624058984217 
+                              tensor algebra    0.6492328101049041 0.40476240589842194
+two sites, one loop: explicit replicas [-6.7904472  -9.02058042]  this code [-6.7904472  -9.02058042]
+two sites, one loop: explicit replicas [0.73210002 0.51397079]  this code [0.73210002 0.51397079]
+
+$ python3 dyn_loops_two.py coeff
+N=2: coefficients of chi_q^4 chi_p chi_r, chi_q^3 chi_p^2 chi_r (+ p<->r), chi_q^2 chi_p^3 chi_r (+ p<->r), chi_q^2 chi_p^2 chi_r^2: [0. 4. 2. 8.]
+  masses (1, 1, 1): F2 term of order phi^0  0.0e+00, of order phi^2 divided by -J: 19.999998
+  masses (1, 2, 1): F2 term of order phi^0  0.0e+00, of order phi^2 divided by -J: 6.250000
+  masses (2, 1, 1): F2 term of order phi^0  0.0e+00, of order phi^2 divided by -J: 4.000000
+  masses (1, 2, 3): F2 term of order phi^0  1.4e-15, of order phi^2 divided by -J: 0.898148
+  masses (1.5, 1, 2): F2 term of order phi^0  2.5e-14, of order phi^2 divided by -J: 2.333334
+  masses (1, 1, 3): F2 term of order phi^0  2.9e-15, of order phi^2 divided by -J: 3.407407
+N=3: coefficients of chi_q^4 chi_p chi_r, chi_q^3 chi_p^2 chi_r (+ p<->r), chi_q^2 chi_p^3 chi_r (+ p<->r), chi_q^2 chi_p^2 chi_r^2: [0. 4. 2. 8.]
+N=5: coefficients of chi_q^4 chi_p chi_r, chi_q^3 chi_p^2 chi_r (+ p<->r), chi_q^2 chi_p^3 chi_r (+ p<->r), chi_q^2 chi_p^2 chi_r^2: [0. 4. 2. 8.]
+d=3: int int (12 chi^3 chi^2 chi + 8 chi^2 chi^2 chi^2) = 23/(1728 pi^2 M^6) = 0.0952 at M^2=0.242; square well: one loop 0.0151, two loops 0.00078
+     check of the integral at M=1 in position space: 0.0013486037137389153 0.0013486037174616718
+
+$ python3 dyn_loops_two.py hier
+   2 times, blocks of  2, g = [-0.31 -0.82 -2.06]..: row sums 6e-17  F-2 =  8.4e-13  F2 =  2.6e-11
+   2 times, blocks of  2, g = [-0.08 -0.2  -0.32]..: row sums 0e+00  F-2 =  1.5e-13  F2 = -8.5e-12
+   3 times, blocks of  2, g = [-1.36 -2.32 -3.13]..: row sums 0e+00  F-2 = -1.1e-11  F2 = -3.3e-10
+   3 times, blocks of  2, g = [ 0.2  -0.85  0.31]..: row sums 1e-16  F-2 =  2.7e-13  F2 =  2.5e-10
+   5 times, blocks of  2, g = [-1.3  -2.02 -2.84]..: row sums 9e-16  F-2 = -1.5e-11  F2 =  1.0e-09
+   5 times, blocks of  2, g = [ 0.15 -0.49  0.02]..: row sums 1e-16  F-2 = -1.7e-12  F2 =  1.9e-10
+   7 times, blocks of  2, g = [-0.27 -0.95 -1.26]..: row sums 4e-16  F-2 =  2.7e-11  F2 = -5.0e-09
+   7 times, blocks of  2, g = [ 0.34  0.1  -0.19]..: row sums 6e-17  F-2 =  1.5e-11  F2 =  3.3e-11
+  12 times, blocks of  2, g = [-0.84 -1.21 -2.03]..: row sums 4e-15  F-2 = -6.4e-10  F2 = -8.3e-09
+  12 times, blocks of  2, g = [0.16 0.07 0.77]..: row sums 9e-16  F-2 = -7.2e-11  F2 =  6.3e-09
+   8 times, blocks of  3, g = [-1.17 -2.42 -3.69]..: row sums 2e-15  F-2 =  7.7e-12  F2 = -1.4e-09
+   8 times, blocks of  3, g = [-0.32 -0.06 -0.24]..: row sums 1e-16  F-2 = -5.9e-12  F2 =  1.9e-10
+  15 times, blocks of  4, g = [-0.39 -0.96 -1.6 ]..: row sums 2e-15  F-2 =  5.5e-10  F2 =  2.1e-09
+  15 times, blocks of  4, g = [-0.14  0.03 -0.23]..: row sums 3e-17  F-2 = -1.1e-10  F2 =  5.3e-11
+  10 times, blocks of 99, g = [-0.51 -1.58 -2.3 ]..: row sums 4e-16  F-2 =  2.2e-10  F2 =  1.8e-09
+  10 times, blocks of 99, g = [-0.17  0.65  0.31]..: row sums 6e-17  F-2 = -5.7e-12  F2 =  9.9e-10
+
+$ python3 dyn_loops_two.py second
+  N=2: two loops, one site: order 0 0e+00, order 1 -3e-05, order 2 divided by -J: 20.00001
+  N=2: order 0 minus 2 chi_xx 2e-14, order 1 3e-11; order 2, numerical: [-0.18978 -0.30476 -0.29198]  formula: [-0.18978 -0.30476 -0.29198]
+  N=4: two loops, one site: order 0 0e+00, order 1 4e-03, order 2 divided by -J: 19.99953
+  N=4: order 0 minus 2 chi_xx 1e-13, order 1 9e-07; order 2, numerical: [-0.89394 -0.5826  -1.34297]  formula: [-0.89394 -0.5826  -1.34297]
+  N=6: two loops, one site: order 0 0e+00, order 1 8e-04, order 2 divided by -J: 19.99999
+  N=6: order 0 minus 2 chi_xx 8e-13, order 1 9e-07; order 2, numerical: [-0.57133  1.74189 -2.09388]  formula: [-0.57133  1.74189 -2.09388]
+
+$ python3 dyn_loops_two.py const 4,8,12,16,24,32 0.01,0.1,0.25,0.5,1,2,4,16
+  N=  4 l0= 1.833 chi=  0.010  F=   1.99973 F2=  0.002685  kappa= 0.99940 kappa2= 0.986284  F2/y=  0.2685   asymmetry of G 5e-15, 0 s
+  N=  4 l0= 1.833 chi=  0.100  F=   1.97385 F2=  0.225896  kappa= 0.96063 kappa2= 0.829821  F2/y=  2.2590   asymmetry of G 3e-14, 0 s
+  N=  4 l0= 1.833 chi=  0.250  F=   1.85466 F2=  0.983045  kappa= 0.85427 kappa2= 0.577790  F2/y=  3.9322   asymmetry of G 1e-13, 0 s
+  N=  4 l0= 1.833 chi=  0.500  F=   1.52993 F2=  2.201841  kappa= 0.69072 kappa2= 0.323536  F2/y=  4.4037   asymmetry of G 2e-13, 0 s
+  N=  4 l0= 1.833 chi=  1.000  F=   0.69222 F2=  3.584920  kappa= 0.48041 kappa2= 0.131691  F2/y=  3.5849   asymmetry of G 3e-12, 0 s
+  N=  4 l0= 1.833 chi=  2.000  F=  -1.15819 F2=  4.574787  kappa= 0.29004 kappa2= 0.042013  F2/y=  2.2874   asymmetry of G 2e-11, 0 s
+  N=  4 l0= 1.833 chi=  4.000  F=  -4.93294 F2=  5.118058  kappa= 0.15917 kappa2= 0.011751  F2/y=  1.2795   asymmetry of G 3e-11, 0 s
+  N=  4 l0= 1.833 chi= 16.000  F= -27.51743 F2=  5.528973  kappa= 0.04236 kappa2= 0.000793  F2/y=  0.3456   asymmetry of G 9e-10, 0 s
+  N=  8 l0= 2.593 chi=  0.010  F=   1.99970 F2=  0.002999  kappa= 0.99944 kappa2= 0.991779  F2/y=  0.2999   asymmetry of G 1e-14, 0 s
+  N=  8 l0= 2.593 chi=  0.100  F=   1.97079 F2=  0.261682  kappa= 0.96603 kappa2= 0.865468  F2/y=  2.6168   asymmetry of G 2e-13, 0 s
+  N=  8 l0= 2.593 chi=  0.250  F=   1.83391 F2=  1.188268  kappa= 0.87890 kappa2= 0.628798  F2/y=  4.7531   asymmetry of G 6e-13, 0 s
+  N=  8 l0= 2.593 chi=  0.500  F=   1.44047 F2=  2.806804  kappa= 0.74022 kappa2= 0.371320  F2/y=  5.6136   asymmetry of G 2e-12, 0 s
+  N=  8 l0= 2.593 chi=  1.000  F=   0.35632 F2=  4.852217  kappa= 0.54362 kappa2= 0.160478  F2/y=  4.8522   asymmetry of G 9e-12, 0 s
+  N=  8 l0= 2.593 chi=  2.000  F=  -2.17184 F2=  6.517725  kappa= 0.34494 kappa2= 0.053891  F2/y=  3.2589   asymmetry of G 8e-11, 0 s
+  N=  8 l0= 2.593 chi=  4.000  F=  -7.48387 F2=  7.571139  kappa= 0.19604 kappa2= 0.015650  F2/y=  1.8928   asymmetry of G 5e-10, 0 s
+  N=  8 l0= 2.593 chi= 16.000  F= -39.70856 F2=  8.497753  kappa= 0.05388 kappa2= 0.001098  F2/y=  0.5311   asymmetry of G 1e-08, 0 s
+  N= 12 l0= 3.020 chi=  0.010  F=   1.99969 F2=  0.003097  kappa= 0.99945 kappa2= 0.993845  F2/y=  0.3097   asymmetry of G 2e-14, 1 s
+  N= 12 l0= 3.020 chi=  0.100  F=   1.96984 F2=  0.274672  kappa= 0.96782 kappa2= 0.881471  F2/y=  2.7467   asymmetry of G 5e-13, 1 s
+  N= 12 l0= 3.020 chi=  0.250  F=   1.82688 F2=  1.271720  kappa= 0.88893 kappa2= 0.652988  F2/y=  5.0869   asymmetry of G 3e-12, 0 s
+  N= 12 l0= 3.020 chi=  0.500  F=   1.40541 F2=  3.073562  kappa= 0.76325 kappa2= 0.394544  F2/y=  6.1471   asymmetry of G 4e-12, 0 s
+  N= 12 l0= 3.020 chi=  1.000  F=   0.20509 F2=  5.447422  kappa= 0.57602 kappa2= 0.174817  F2/y=  5.4474   asymmetry of G 4e-11, 0 s
+  N= 12 l0= 3.020 chi=  2.000  F=  -2.67222 F2=  7.465645  kappa= 0.37485 kappa2= 0.059896  F2/y=  3.7328   asymmetry of G 3e-10, 0 s
+  N= 12 l0= 3.020 chi=  4.000  F=  -8.80928 F2=  8.799744  kappa= 0.21681 kappa2= 0.017650  F2/y=  2.1999   asymmetry of G 5e-09, 0 s
+  N= 12 l0= 3.020 chi= 16.000  F= -46.29685 F2= 10.034228  kappa= 0.06054 kappa2= 0.001258  F2/y=  0.6271   asymmetry of G 6e-08, 0 s
+  N= 16 l0= 3.318 chi=  0.010  F=   1.99968 F2=  0.003145  kappa= 0.99945 kappa2= 0.994963  F2/y=  0.3145   asymmetry of G 6e-14, 1 s
+  N= 16 l0= 3.318 chi=  0.100  F=   1.96938 F2=  0.281623  kappa= 0.96871 kappa2= 0.890964  F2/y=  2.8162   asymmetry of G 1e-12, 1 s
+  N= 16 l0= 3.318 chi=  0.250  F=   1.82327 F2=  1.319033  kappa= 0.89458 kappa2= 0.667679  F2/y=  5.2761   asymmetry of G 6e-12, 1 s
+  N= 16 l0= 3.318 chi=  0.500  F=   1.38580 F2=  3.230503  kappa= 0.77725 kappa2= 0.408811  F2/y=  6.4610   asymmetry of G 2e-11, 1 s
+  N= 16 l0= 3.318 chi=  1.000  F=   0.11347 F2=  5.809304  kappa= 0.59684 kappa2= 0.183788  F2/y=  5.8093   asymmetry of G 2e-10, 1 s
+  N= 16 l0= 3.318 chi=  2.000  F=  -2.99143 F2=  8.052703  kappa= 0.39478 kappa2= 0.063690  F2/y=  4.0264   asymmetry of G 9e-10, 1 s
+  N= 16 l0= 3.318 chi=  4.000  F=  -9.67967 F2=  9.568825  kappa= 0.23094 kappa2= 0.018920  F2/y=  2.3922   asymmetry of G 6e-09, 1 s
+  N= 16 l0= 3.318 chi= 16.000  F= -50.72225 F2= 11.010448  kappa= 0.06515 kappa2= 0.001361  F2/y=  0.6882   asymmetry of G 2e-07, 1 s
+  N= 24 l0= 3.734 chi=  0.010  F=   1.99968 F2=  0.003193  kappa= 0.99945 kappa2= 0.996172  F2/y=  0.3193   asymmetry of G 1e-13, 8 s
+  N= 24 l0= 3.734 chi=  0.100  F=   1.96893 F2=  0.289091  kappa= 0.96960 kappa2= 0.902064  F2/y=  2.8909   asymmetry of G 2e-12, 7 s
+  N= 24 l0= 3.734 chi=  0.250  F=   1.81956 F2=  1.372328  kappa= 0.90088 kappa2= 0.685142  F2/y=  5.4893   asymmetry of G 2e-11, 7 s
+  N= 24 l0= 3.734 chi=  0.500  F=   1.36387 F2=  3.412626  kappa= 0.79397 kappa2= 0.425943  F2/y=  6.8253   asymmetry of G 9e-11, 8 s
+  N= 24 l0= 3.734 chi=  1.000  F=   0.00335 F2=  6.243378  kappa= 0.62302 kappa2= 0.194815  F2/y=  6.2434   asymmetry of G 6e-10, 8 s
+  N= 24 l0= 3.734 chi=  2.000  F=  -3.39378 F2=  8.770236  kappa= 0.42076 kappa2= 0.068415  F2/y=  4.3851   asymmetry of G 5e-09, 8 s
+  N= 24 l0= 3.734 chi=  4.000  F= -10.80773 F2= 10.516269  kappa= 0.24978 kappa2= 0.020509  F2/y=  2.6291   asymmetry of G 2e-08, 8 s
+  N= 24 l0= 3.734 chi= 16.000  F= -56.58974 F2= 12.225377  kappa= 0.07141 kappa2= 0.001490  F2/y=  0.7641   asymmetry of G 2e-06, 8 s
+  N= 32 l0= 4.027 chi=  0.010  F=   1.99968 F2=  0.003216  kappa= 0.99945 kappa2= 0.996828  F2/y=  0.3216   asymmetry of G 2e-13, 28 s
+  N= 32 l0= 4.027 chi=  0.100  F=   1.96870 F2=  0.293126  kappa= 0.97004 kappa2= 0.908530  F2/y=  2.9313   asymmetry of G 2e-12, 25 s
+  N= 32 l0= 4.027 chi=  0.250  F=   1.81763 F2=  1.402350  kappa= 0.90437 kappa2= 0.695442  F2/y=  5.6094   asymmetry of G 4e-11, 25 s
+  N= 32 l0= 4.027 chi=  0.500  F=   1.35158 F2=  3.517975  kappa= 0.80390 kappa2= 0.436151  F2/y=  7.0360   asymmetry of G 2e-10, 26 s
+  N= 32 l0= 4.027 chi=  1.000  F=  -0.06283 F2=  6.503914  kappa= 0.63936 kappa2= 0.201585  F2/y=  6.5039   asymmetry of G 9e-10, 25 s
+  N= 32 l0= 4.027 chi=  2.000  F=  -3.64688 F2=  9.210442  kappa= 0.43756 kappa2= 0.071368  F2/y=  4.6052   asymmetry of G 1e-08, 25 s
+  N= 32 l0= 4.027 chi=  4.000  F= -11.53736 F2= 11.101315  kappa= 0.26224 kappa2= 0.021505  F2/y=  2.7753   asymmetry of G 6e-08, 24 s
+  N= 32 l0= 4.027 chi= 16.000  F= -60.47670 F2= 12.979851  kappa= 0.07564 kappa2= 0.001571  F2/y=  0.8112   asymmetry of G 5e-06, 24 s
+
+$ python3 dyn_loops_two.py cub 4,6,8,12,16,24,32,48 1
+  N=  4 l0= 1.833 chi=  1.833  F=   1.40038 F2=  3.128326  kappa= 1.18619 kappa2= 0.618854  (2-F)/l0= 0.3271 F2/l0= 1.7064   asymmetry of G 1e-12, 0 s
+  N=  6 l0= 2.283 chi=  2.283  F=   1.14174 F2=  4.301631  kappa= 1.23806 kappa2= 0.620523  (2-F)/l0= 0.3759 F2/l0= 1.8839   asymmetry of G 2e-11, 0 s
+  N=  8 l0= 2.593 chi=  2.593  F=   0.95066 F2=  5.031850  kappa= 1.25652 kappa2= 0.602528  (2-F)/l0= 0.4047 F2/l0= 1.9407   asymmetry of G 5e-11, 0 s
+  N= 12 l0= 3.020 chi=  3.020  F=   0.67036 F2=  5.915079  kappa= 1.27396 kappa2= 0.566738  (2-F)/l0= 0.4403 F2/l0= 1.9587   asymmetry of G 8e-10, 0 s
+  N= 16 l0= 3.318 chi=  3.318  F=   0.46411 F2=  6.459235  kappa= 1.28312 kappa2= 0.539620  (2-F)/l0= 0.4629 F2/l0= 1.9466   asymmetry of G 1e-09, 1 s
+  N= 24 l0= 3.734 chi=  3.734  F=   0.16488 F2=  7.147074  kappa= 1.29196 kappa2= 0.503169  (2-F)/l0= 0.4914 F2/l0= 1.9139   asymmetry of G 6e-09, 7 s
+  N= 32 l0= 4.027 chi=  4.027  F=  -0.05177 F2=  7.596054  kappa= 1.29492 kappa2= 0.479405  (2-F)/l0= 0.5095 F2/l0= 1.8862   asymmetry of G 1e-08, 24 s
+  N= 48 l0= 4.438 chi=  4.438  F=  -0.36030 F2=  8.188608  kappa= 1.29380 kappa2= 0.448858  (2-F)/l0= 0.5318 F2/l0= 1.8451   asymmetry of G 4e-08, 186 s
+
+$ python3 dyn_loops_two.py sites 4,8,12,16,24,32,48
+  two sites: 1/chi = X/l0, slopes a (1+u/b)^-3 with a=[1.0, 2.0], b=[1.0, 0.4]
+    N=  4 l0= 1.833  (2 chi - L1)/l0^2 per site:  0.11749  0.05920   divided by 2 chi^3 |J|:   1.745   4.577
+    N=  8 l0= 2.593  (2 chi - L1)/l0^2 per site:  0.14084  0.05652   divided by 2 chi^3 |J|:   1.791   4.620
+    N= 12 l0= 3.020  (2 chi - L1)/l0^2 per site:  0.15170  0.05579   divided by 2 chi^3 |J|:   1.798   4.642
+    N= 16 l0= 3.318  (2 chi - L1)/l0^2 per site:  0.15873  0.05591   divided by 2 chi^3 |J|:   1.802   4.710
+    N= 24 l0= 3.734  (2 chi - L1)/l0^2 per site:  0.16771  0.05660   divided by 2 chi^3 |J|:   1.806   4.850
+    N= 32 l0= 4.027  (2 chi - L1)/l0^2 per site:  0.17338  0.05726   divided by 2 chi^3 |J|:   1.805   4.962
+    N= 48 l0= 4.438  (2 chi - L1)/l0^2 per site:  0.18035  0.05821   divided by 2 chi^3 |J|:   1.797   5.113
+  weakly coupled: 1/chi = X/l0, slopes a (1+u/b)^-3 with a=[1.0, 0.2], b=[1.0, 2.0]
+    N=  4 l0= 1.833  (2 chi - L1)/l0^2 per site:  0.21376  0.02187   divided by 2 chi^3 |J|:   1.246   1.506
+    N=  8 l0= 2.593  (2 chi - L1)/l0^2 per site:  0.26428  0.02903   divided by 2 chi^3 |J|:   1.319   1.516
+    N= 12 l0= 3.020  (2 chi - L1)/l0^2 per site:  0.28814  0.03269   divided by 2 chi^3 |J|:   1.340   1.518
+    N= 16 l0= 3.318  (2 chi - L1)/l0^2 per site:  0.30346  0.03511   divided by 2 chi^3 |J|:   1.352   1.520
+    N= 24 l0= 3.734  (2 chi - L1)/l0^2 per site:  0.32300  0.03830   divided by 2 chi^3 |J|:   1.365   1.520
+    N= 32 l0= 4.027  (2 chi - L1)/l0^2 per site:  0.33543  0.04042   divided by 2 chi^3 |J|:   1.370   1.520
+    N= 48 l0= 4.438  (2 chi - L1)/l0^2 per site:  0.35091  0.04323   divided by 2 chi^3 |J|:   1.372   1.516
+  ring of four: 1/chi = X/l0, slopes a (1+u/b)^-3 with a=[1.0, 2.0, 0.5, 1.5], b=[1.0, 0.4, 1.5, 0.3]
+    N=  4 l0= 1.833  (2 chi - L1)/l0^2 per site:  0.06998  0.05859  0.04921  0.03687   divided by 2 chi^3 |J|:   2.497   5.571   3.254  15.294
+    N=  8 l0= 2.593  (2 chi - L1)/l0^2 per site:  0.08179  0.05751  0.05938  0.03693   divided by 2 chi^3 |J|:   2.499   5.781   3.115  17.309
+    N= 12 l0= 3.020  (2 chi - L1)/l0^2 per site:  0.08723  0.05729  0.06428  0.03724   divided by 2 chi^3 |J|:   2.483   5.863   3.051  18.329
+    N= 16 l0= 3.318  (2 chi - L1)/l0^2 per site:  0.09080  0.05764  0.06748  0.03771   divided by 2 chi^3 |J|:   2.477   5.973   3.015  19.192
+    N= 24 l0= 3.734  (2 chi - L1)/l0^2 per site:  0.09538  0.05856  0.07156  0.03859   divided by 2 chi^3 |J|:   2.467   6.172   2.968  20.548
+    N= 32 l0= 4.027  (2 chi - L1)/l0^2 per site:  0.09828  0.05933  0.07413  0.03928   divided by 2 chi^3 |J|:   2.458   6.325   2.933  21.552
+    N= 48 l0= 4.438  (2 chi - L1)/l0^2 per site:  0.10182  0.06041  0.07726  0.04023   divided by 2 chi^3 |J|:   2.437   6.528   2.878  22.942
+
+$ python3 dyn_loops_two.py const 48 0.1,0.25,0.5,1,2,4,16
+  N= 48 l0= 4.438 chi=  0.100  F=   1.96848 F2=  0.297484  kappa= 0.97046 kappa2= 0.915965  F2/y=  2.9748   asymmetry of G 7e-12, 251 s
+  N= 48 l0= 4.438 chi=  0.250  F=   1.81565 F2=  1.435888  kappa= 0.90820 kappa2= 0.707385  F2/y=  5.7436   asymmetry of G 6e-11, 262 s
+  N= 48 l0= 4.438 chi=  0.500  F=   1.33787 F2=  3.638411  kappa= 0.81549 kappa2= 0.448113  F2/y=  7.2768   asymmetry of G 5e-10, 278 s
+  N= 48 l0= 4.438 chi=  1.000  F=  -0.14130 F2=  6.814193  kappa= 0.65932 kappa2= 0.209812  F2/y=  6.8142   asymmetry of G 9e-09, 358 s
+  N= 48 l0= 4.438 chi=  2.000  F=  -3.96008 F2=  9.748457  kappa= 0.45878 kappa2= 0.075040  F2/y=  4.8742   asymmetry of G 3e-08, 375 s
+  N= 48 l0= 4.438 chi=  4.000  F= -12.46538 F2= 11.820394  kappa= 0.27837 kappa2= 0.022747  F2/y=  2.9551   asymmetry of G 1e-07, 373 s
+  N= 48 l0= 4.438 chi= 16.000  F= -65.54522 F2= 13.908512  kappa= 0.08124 kappa2= 0.001673  F2/y=  0.8693   asymmetry of G 2e-05, 392 s
+
+$ python3 dyn_loops_two.py const 4,6,8,12,16,24,32 32,64
+  N=  4 l0= 1.833 chi= 32.000  F= -57.57676 F2=  5.597455  kappa= 0.02137 kappa2= 0.000201  F2/y=  0.1749   asymmetry of G 2e-08, 0 s
+  N=  4 l0= 1.833 chi= 64.000  F=-117.67652 F2=  5.631749  kappa= 0.01073 kappa2= 0.000051  F2/y=  0.0880   asymmetry of G 8e-08, 0 s
+  N=  6 l0= 2.283 chi= 32.000  F= -72.53619 F2=  7.431769  kappa= 0.02487 kappa2= 0.000248  F2/y=  0.2322   asymmetry of G 5e-08, 0 s
+  N=  6 l0= 2.283 chi= 64.000  F=-148.01239 F2=  7.495685  kappa= 0.01251 kappa2= 0.000063  F2/y=  0.1171   asymmetry of G 3e-07, 0 s
+  N=  8 l0= 2.593 chi= 32.000  F= -82.69095 F2=  8.668168  kappa= 0.02735 kappa2= 0.000280  F2/y=  0.2709   asymmetry of G 3e-07, 0 s
+  N=  8 l0= 2.593 chi= 64.000  F=-168.65027 F2=  8.755311  kappa= 0.01378 kappa2= 0.000071  F2/y=  0.1368   asymmetry of G 3e-06, 0 s
+  N= 12 l0= 3.020 chi= 32.000  F= -96.35105 F2= 10.269509  kappa= 0.03082 kappa2= 0.000322  F2/y=  0.3209   asymmetry of G 1e-06, 1 s
+  N= 12 l0= 3.020 chi= 64.000  F=-196.46487 F2= 10.391220  kappa= 0.01555 kappa2= 0.000081  F2/y=  0.1624   asymmetry of G 6e-06, 1 s
+  N= 16 l0= 3.318 chi= 32.000  F=-105.56106 F2= 11.290897  kappa= 0.03323 kappa2= 0.000349  F2/y=  0.3528   asymmetry of G 2e-06, 1 s
+  N= 16 l0= 3.318 chi= 64.000  F=-215.25313 F2= 11.431904  kappa= 0.01678 kappa2= 0.000088  F2/y=  0.1786   asymmetry of G 1e-05, 2 s
+  N= 24 l0= 3.734 chi= 32.000  F=-117.82005 F2= 12.566046  kappa= 0.03651 kappa2= 0.000383  F2/y=  0.3927   asymmetry of G 7e-06, 9 s
+  N= 24 l0= 3.734 chi= 64.000  F=-240.31022 F2= 12.752465  kappa= 0.01846 kappa2= 0.000097  F2/y=  0.1993   asymmetry of G 4e-05, 9 s
+  N= 32 l0= 4.027 chi= 32.000  F=-125.97561 F2= 13.359070  kappa= 0.03874 kappa2= 0.000404  F2/y=  0.4175   asymmetry of G 2e-05, 30 s
+  N= 32 l0= 4.027 chi= 64.000  F=-257.01572 F2= 13.600368  kappa= 0.01960 kappa2= 0.000103  F2/y=  0.2125   asymmetry of G 2e-04, 30 s

@@ -1,0 +1,33 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-3048",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-31T06:26:05Z",
+  "ended": "2027-01-01T06:19:43Z",
+  "events": 4456,
+  "events_with_time": 4456,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The session of the main agent of the run is included in full, from its first message (2026-12-31T06:26Z) to its last event (2027-01-01T06:19Z); the run ended by itself and was not restarted. The runner prompt (the first user message of the session file, 8,875 characters) is not included as a record. Each of the 25 compaction summaries had a section that copies the user messages of the session (the runner prompt and the Stop-hook messages); its body was replaced by a marker (309,691 characters in all), and so was the body of the section \"Primary Request and Intent\", which restates the prompt (36,861 characters in all); in 4 place(s) where a tool output prints these sections of a summary, the same was done (4,728 characters). In the rest of the summaries the deadline, due times and the prescribed cadence of status.json are replaced by short markers (22 places). Quotations of the runner's instructions (passages in double quotes that contain 6 consecutive words that also occur in them but not in the public task.md) are replaced by a marker inside the quotation marks (50 places, 1,091 words), and so is every remaining run of words of the instructions (9 or more consecutive words that also occur in them but not in task.md), with the quotation it stands in (58 places, 662 words); some of these passages are the run's own wording that repeats the prompt's statement of the question. In 10 records (process listings) the command line of the runner process, which holds the runner's message, was replaced by a marker (20,062 characters removed). The focus note that the stop hook appends to its \"Time remaining\" message (a part of the runner instructions) was replaced by a marker in each of its 30 occurrences in the session file (5 Stop-hook messages and the hook's status records); the generic text of the hook messages is kept. The run wrote no memory notes. Messages of the tool environment (output-token limits and similar notices) are kept as they are. The 18 subagents that the main agent launched (its referees) are converted separately, in subagents/ of this folder; their prompts and final reports are also part of this session as tool calls and results.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (815 outputs, 5,987,881 characters), outputs that are mostly numbers (tables) to 400 characters (626 outputs, 1,166,284 characters), and string fields of tool inputs (commands, code) to 2000 characters (363 inputs, 955,247 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (26,720 replacements in 9,431 records of the session file), before the other steps.",
+    "Dropped before conversion: 8,454 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 7 status records of type system (stop-hook summaries, notices of the tool environment and similar) are not converted by pc_trace.py; the messages themselves are kept.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 1757 reasoning blocks of the session file, 1408 are stored without text and do not appear; the other 349 are included."
+  ],
+  "removed": {
+    "home directory": 84,
+    "email": 1
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "35c619afdb71682a51d145f562ade1f29f1f93159d2c5eaf596040756744a2c8",
+      "records": 5870
+    }
+  ]
+}

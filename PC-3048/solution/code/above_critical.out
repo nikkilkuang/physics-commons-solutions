@@ -1,0 +1,48 @@
+d = 4, r = -2.75, 8 samples, gc = -0.82, 1/delta = 0.099
+   D = 0.100: runs end at l = 57 to 94 with <g> = 1.2336; static branch 1.2330, i.e. y = 2.579
+   D = 0.030: runs end at l = 126 to 279 with <g> = 1.0031; static branch 1.0024, i.e. y = 2.579
+   D = 0.010: runs end at l = 221 to 297 with <g> = 0.8193; static branch 0.8176, i.e. y = 2.583
+   y at D^1.02 l = 0.5 1 2 4 8
+      D = 0.100:  2.752  2.641  2.591  2.580  2.579     l = 5 10 21 42 84
+      D = 0.030:  2.721  2.628  2.588  2.580  2.580     l = 18 36 72 143 286
+      D = 0.010:  2.698  2.619  2.589  2.586  2.586     l = 55 110 219 439 877
+   y at D^0.98 l = 0.5 1 2 4 8
+      D = 0.100:  2.774  2.652  2.595  2.581  2.579     l = 5 10 19 38 76
+      D = 0.030:  2.747  2.642  2.593  2.581  2.580     l = 16 31 62 124 249
+      D = 0.010:  2.729  2.634  2.594  2.586  2.586     l = 46 91 182 365 730
+   equal height, h_c lower by 0: y = 2.8 2.75 2.7 2.65 2.62:  largest/smallest D^1.02 l  1.43  1.36  1.33  1.29  1.25;  best phi = 0.896(9), standard deviation in ln l 1.9 %
+   equal height, h_c lower by 0.001: y = 2.8 2.75 2.7 2.65 2.62:  largest/smallest D^1.02 l  1.45  1.41  1.41  1.42  1.47;  best phi = 0.859(5), standard deviation in ln l 1.3 %
+   h_c = field of the largest drop + 0.0019: gc = -0.814, 1/delta = 0.099, A+ = 2.57, A- = 1.08;  phi above 0.889(30), below 1.018(5)
+   h_c = field of the largest drop + 0.0009: gc = -0.848, 1/delta = 0.101, A+ = 2.63, A- = 1.04;  phi above 0.923(26), below 0.985(5)
+   h_c = field of the largest drop + 0.0000: gc = -0.885, 1/delta = 0.102, A+ = 2.68, A- = 1.00;  phi above 0.946(34), below 0.954(4)
+   time at which (<g> - <g>_final)/D^(1/delta) = 0.3 0.2 0.1 0.05 0.03
+      D = 0.100:     2.8     4.7     7.9    11.8    15.0
+      D = 0.030:     8.7    13.3    23.3    35.4    45.7
+      D = 0.010:    22.3    34.4    60.5    92.0   119.0
+      phi between D = 0.100 and 0.030:  0.94(0)  0.87(1)  0.90(1)  0.91(1)  0.93(1)
+      phi between D = 0.030 and 0.010:  0.85(4)  0.86(5)  0.87(6)  0.87(8)  0.87(9)
+   h_c lower by 0.001:
+      phi between D = 0.101 and 0.031:  0.96(0)  0.88(1)  0.92(1)  0.93(1)  0.94(1)
+      phi between D = 0.031 and 0.011:  0.90(4)  0.91(5)  0.92(6)  0.92(8)  0.92(10)
+d = 5, r = -2.04, 8 samples, gc = -0.33, 1/delta = 0.172
+   D = 0.100: runs end at l = 54 to 80 with <g> = 1.0352; static branch 1.0347, i.e. y = 2.028
+   D = 0.030: runs end at l = 127 to 160 with <g> = 0.7834; static branch 0.7831, i.e. y = 2.035
+   D = 0.010: runs end at l = 215 to 297 with <g> = 0.5924; static branch 0.5921, i.e. y = 2.036
+   y at D^0.9 l = 0.5 1 2 4 8
+      D = 0.100:  2.352  2.151  2.057  2.031  2.029     l = 4 8 16 32 64
+      D = 0.030:  2.325  2.145  2.058  2.036  2.035     l = 12 23 47 94 188
+      D = 0.010:  2.303  2.133  2.052  2.037  2.037     l = 32 63 126 252 505
+   equal height, h_c lower by 0: y = 2.6 2.4 2.3 2.2 2.1:  largest/smallest D^0.9 l  1.12  1.14  1.14  1.10  1.10;  best phi = 0.851(8), standard deviation in ln l 1.3 %
+   equal height, h_c lower by 0.001: y = 2.6 2.4 2.3 2.2 2.1:  largest/smallest D^0.9 l  1.13  1.16  1.18  1.16  1.23;  best phi = 0.829(7), standard deviation in ln l 1.9 %
+   h_c = field of the largest drop + 0.0011: gc = -0.324, 1/delta = 0.172, A+ = 2.02, A- = 1.41;  phi above 0.849(14), below 0.901(3)
+   h_c = field of the largest drop + 0.0001: gc = -0.356, 1/delta = 0.173, A+ = 2.07, A- = 1.37;  phi above 0.871(12), below 0.872(4)
+   h_c = field of the largest drop + 0.0000: gc = -0.359, 1/delta = 0.173, A+ = 2.08, A- = 1.37;  phi above 0.872(12), below 0.870(4)
+   time at which (<g> - <g>_final)/D^(1/delta) = 0.3 0.2 0.1 0.05 0.03
+      D = 0.100:     4.2     5.7     9.0    12.7    15.8
+      D = 0.030:    11.4    15.9    24.9    35.0    43.1
+      D = 0.010:    28.4    39.7    62.0    86.3   104.1
+      phi between D = 0.100 and 0.030:  0.82(1)  0.85(1)  0.85(1)  0.84(1)  0.83(2)
+      phi between D = 0.030 and 0.010:  0.83(2)  0.83(1)  0.83(1)  0.82(2)  0.80(2)
+   h_c lower by 0.001:
+      phi between D = 0.101 and 0.031:  0.83(1)  0.86(1)  0.86(1)  0.85(1)  0.85(2)
+      phi between D = 0.031 and 0.011:  0.87(2)  0.88(2)  0.88(2)  0.87(2)  0.85(3)

@@ -1,0 +1,40 @@
+$ python3 dyn_loops_mass.py check
+  g=-y ln t, m = 1+e exp(-ln t), loop at the last of N steps, expanded in e: coefficients of e and e^2 from perturbation theory (own) and from the solver
+  N=2 y=1:    0.41374   -1.78188       0.41374   -1.78188
+  N=2 y=5:    8.32211  -13.64114       8.32211  -13.64113
+  N=3 y=1:    1.24641   -3.02090       1.24641   -3.02090
+  N=3 y=5:   13.19821  -21.00311      13.19821  -21.00310
+  N=4 y=1:    1.69776   -3.67072       1.69776   -3.67072
+  N=4 y=5:   16.33923  -25.73494      16.33922  -25.73494
+$ python3 dyn_loops_mass.py ratio
+  L1, g=4/l^2 (scaled units), rho_q = l^4 R(q l^2), 32 s R' + (s^2+112) R = 1:  rho/chi at q=0: 0.42857 (3/7 = 0.42857);  d=3: int rho_q^2 / int chi_q^2 = 0.7638
+$ python3 dyn_loops_mass.py speed
+  u1=2, N=32, Lam=4.027, mass at the first step / at the last = 5.06, C_N=4.095.  All in units of chi = 1/m at the last step
+        y    rho/chi |   direct    formula   difference | with rho D_i    with the static chi
+      1.22   0.4784  |    0.9398   -0.2025    1.1423   |   -1.7398      -7.6005
+      4.90   0.2916  |   -0.2722   -1.3405    1.0683   |   -2.5847     -30.4019
+     19.59   0.2232  |   -3.9820   -5.0381    1.0561   |   -6.0580    -121.6077
+     78.34   0.2041  |  -18.2635  -19.3165    1.0530   |  -20.2625    -486.4310
+    313.38   0.1992  |  -75.2152  -76.2673    1.0522   |  -77.1935   -1945.7240
+  u1=2, N=64, Lam=4.728, mass at the first step / at the last = 5.06, C_N=4.678.  All in units of chi = 1/m at the last step
+        y    rho/chi |   direct    formula   difference | with rho D_i    with the static chi
+      1.44   0.4754  |    0.8626   -0.4176    1.2802   |   -2.1900      -9.6917
+      5.75   0.2897  |   -0.6011   -1.8059    1.2049   |   -3.2531     -38.7669
+     23.00   0.2226  |   -5.2870   -6.4815    1.1945   |   -7.6824    -155.0677
+     91.98   0.2039  |  -23.4832  -24.6758    1.1926   |  -25.7961    -620.2706
+    367.93   0.1991  |  -96.1010  -97.2931    1.1921   |  -98.3919   -2481.0825
+  u1=1, N=32, Lam=4.027, mass at the first step / at the last = 16.00, C_N=4.095.  All in units of chi = 1/m at the last step
+        y    rho/chi |   direct    formula   difference | with rho D_i    with the static chi
+      0.82   0.4120  |    0.9874    0.7332    0.2543   |   -1.0062      -5.9277
+      3.26   0.1845  |    0.4528    0.2648    0.1880   |   -0.8073     -23.7110
+     13.06   0.0964  |   -0.0540   -0.2809    0.2269   |   -0.8815     -94.8439
+     52.23   0.0712  |   -1.2360   -1.4806    0.2446   |   -1.9243    -379.3758
+    208.92   0.0647  |   -5.7005   -5.9501    0.2496   |   -6.3516   -1517.5030
+  u1=4, N=64, Lam=4.728, mass at the first step / at the last = 2.44, C_N=4.678.  All in units of chi = 1/m at the last step
+        y    rho/chi |   direct    formula   difference | with rho D_i    with the static chi
+      2.40   0.5686  |   -0.4528   -3.0088    2.5560   |   -4.5379     -14.0366
+      9.58   0.4582  |   -7.6254  -10.2557    2.6303   |  -11.7870     -56.1465
+     38.33   0.4224  |  -35.9382  -38.5833    2.6452   |  -40.0798    -224.5859
+    153.30   0.4129  | -148.9922 -151.6403    2.6480   | -153.1244    -898.3435
+    613.21   0.4104  | -601.1476 -603.7963    2.6486   | -605.2771   -3593.3739
+

@@ -1,0 +1,11 @@
+A3 point phi=0.544841 u0/kT=5.52043;  max|f/(1-f)-F|=2.1e-09  |A1 a - a|=9.0e-12  |a* A1 - a*|=5.3e-14  sum a*a=1.00000000 sum a*a^2=1.00000000
+mu3: sum a* a^3 = 1.28309, 2 sum a* a X = -0.96950, -2 sum a* A2[a,X] = -0.20510; total 0.10849
+d sigma/d ln n = 0.99928, d sigma/d ln u = 0.17378;   d mu1/d ln n = -2.87129, d mu1/d ln u = -0.79544   (mu1 = coefficient of g)
+  determinant of d(sigma,mu1)/d(ln n, ln u) = -0.2959084748359072
+noise strength (2.6): Dsig2=0.0158 g0=1.2389 sigma_G=0.2063 xi0=0.719 l0=3.498  (d ln n for sigma=sigma_G: 0.206)  unit of r along sigma=0: d ln n=0.0978, d ln u=-0.562
+  state points (change of ln n and ln u from the MCT singularity, linear):
+    sigma = -0.1 sigma_G, mu1 = 0 mu3 g0^2: d ln n = -0.055, d ln u = +0.200
+    sigma = -0.016 sigma_G, mu1 = -0.65 mu3 g0^2: d ln n = -0.072, d ln u = +0.398
+    sigma = -0.12 sigma_G, mu1 = -0.65 mu3 g0^2: d ln n = -0.130, d ln u = +0.606
+    sigma = -0.2 sigma_G, mu1 = -0.65 mu3 g0^2: d ln n = -0.174, d ln u = +0.766
+    sigma = -0.1 sigma_G by density alone: d ln n = -0.021, which changes mu1 by +0.36 mu3 g0^2

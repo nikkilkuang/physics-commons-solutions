@@ -1,0 +1,12 @@
+PASS linearisation of the reference-state equations
+PASS 2dp-dq is a left eigenvector, eigenvalue (S-F)^2 dM/dF (critical)
+PASS dp-dq is a left eigenvector, eigenvalue (S-F)(S-2F) dM/dF (not critical)
+PASS free diagonal: var(2 eta_p - eta_q) = 2F(2S-F)
+PASS fixed diagonal: 2F(2S-F)(1-f)^2
+PASS replicas, fixed diagonal: -(m2+m3) term = 2F(2S-F)/(S^2 chi^2)
+PASS replicas, free diagonal: 2F(2S-F)/chi^4
+PASS one hard species + soft mode: A^2 S0 + hard part = A^2 S0^2/F0 (bound saturated)
+square well A3 (MSA, width 0.03): density part (dsdn)^2 n S0 = 0.01505; hard modes 0.00074302 (fixed diagonal 0.0001169); sum 0.01580; right side of the bound (2.7) with MCT f0, (dsdn)^2 n S0^2/F0 = 0.01698; [(dsdn)^2 n F0 = 0.01335]; ladder temperature T = 0.0001548
+   d=3 scales with sum: g0=1.239 sigma_G=0.2063 xi0=0.719 l0=3.498  mu3 g0^2 T/Dsig2=0.0016
+   d=3 scales with lower bound: g0=1.269 sigma_G=0.2217 xi0=0.702 l0=3.457  mu3 g0^2 T/Dsig2=0.0016
+hard spheres A2 (PY): density part (dsdn)^2 n S0 = 0.03222; hard modes 0.094124 (fixed diagonal 0.02211); sum 0.12634; right side of the bound (2.7) with MCT f0, (dsdn)^2 n S0^2/F0 = 0.07447; [(dsdn)^2 n F0 = 0.01394]; ladder temperature T = 0.01893

@@ -1,0 +1,6 @@
+v=4.5 N=160 T=10.0 h=0.0625 | f pred 0.66667 x pred 0.66667 | predictions causal 0.66667 static -1.33333 | iterations 23
+  t= 9.69 F0=0.67257 F1(+)=0.56857 F1(-)=0.56857 | F2 static: brute -0.50794 pert -0.50794 | F2 causal 0.54875
+v=6.0 N=160 T=10.0 h=0.0625 | f pred 0.78868 x pred 0.28868 | predictions causal 0.10566 static -0.14434 | iterations 23
+  t= 9.69 F0=0.78869 F1(+)=0.28843 F1(-)=0.28843 | F2 static: brute -0.14216 pert -0.14216 | F2 causal 0.10618
+v=9.0 N=160 T=10.0 h=0.0625 | f pred 0.87268 x pred 0.14907 | predictions causal 0.02546 static -0.02981 | iterations 17
+  t= 9.69 F0=0.87268 F1(+)=0.14907 F1(-)=0.14907 | F2 static: brute -0.02981 pert -0.02981 | F2 causal 0.02546

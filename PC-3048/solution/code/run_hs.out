@@ -1,0 +1,4 @@
+M=300 h=0.2 kmax=59.9: phi_c=0.51586676 E=0.9999999837 lambda=0.73611 C0=dsigma/dlnn=1.5443 g=sqrt(C0/(1-lam))=2.4191
+   Gamma=0.09719  xi0=sqrt(Gamma/(2 g (1-lam)))=0.2759
+   S(0)=0.013308 f(0)=0.432588 Fc(0)=0.005757 mu=-0.010992  dsdn(full)=1.56746 dsdn(fixed c)=0.60025
+   for comparison: (dsigma/dn at fixed c)^2 n Fc(0) = 0.0020436; formula of 2512.13092, mu^2 n Fc(0) = 6.853e-07   [97.5s]

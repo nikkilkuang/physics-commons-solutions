@@ -1,0 +1,32 @@
+$ python3 dyn_loops_series.py 128 13 5 series_128.pkl      (the series itself: 10 min with 6 processes; the last line gives only the time of the evaluation)
+Part 1: l_m from a time lattice of 128 steps, 400 bits, extrapolated to an unlimited range of ln t
+  m= 2  p_max=11    -3.2898681336964528729   change with the points used  5.0e-27   closed form -3.2898681336964528729, difference 4.3e-27
+  m= 3  p_max= 2  5.1659950410310487608e-110   change with the points used 1.4e-109   closed form 0.0, difference 5.2e-110
+  m= 4  p_max=11     19.481818206800487447   change with the points used  1.7e-22   closed form 19.481818206800487447, difference 7.6e-23
+  m= 5  p_max=11     158.18434802378368946   change with the points used  1.6e-20   closed form 158.18434802378368946, difference 4.5e-20
+  m= 6  p_max=11     930.86890171577096281   change with the points used  4.1e-17   closed form 930.86890171577096284, difference -2.6e-17
+  m= 7  p_max=11      6102.323171322343708   change with the points used  3.5e-15   closed form 6102.3231713223437188, difference -1.1e-14
+  m= 8  p_max= 9     54272.893543154174293   change with the points used  1.2e-10
+  m= 9  p_max= 8     574247.64684623039117   change with the points used   1.6e-6
+  m=10  p_max= 7     6547196.8564828930625   change with the points used  0.00054
+  m=11  p_max= 5     79960524.592936267094   change with the points used     0.13
+  m=12  p_max= 6     1053108677.5096627596   change with the points used    0.094
+  m=13  p_max= 5     14924100667.829911977   change with the points used     69.0
+Part 2: integer relation (l_7/120, zeta(7), zeta(2)zeta(5), zeta(3)zeta(4)): [1, 0, -26, -5]
+Part 3: sum of the series; range over the approximants with n(numerator)-n(denominator) = p+1 +-1 (growth of 2-L_B between constant and x^2)
+  8 approximants without poles on 0 < x < 40
+  x=0.25  2-L_B(-x) =   0.1007 ...   0.1007    divided by zeta(2) x^2: 0.9792 ... 0.9792
+  x=0.50  2-L_B(-x) =   0.3877 ...   0.3877    divided by zeta(2) x^2: 0.9427 ... 0.9427
+  x=1.00  2-L_B(-x) =   1.4545 ...   1.4547    divided by zeta(2) x^2: 0.8842 ... 0.8843
+  x=1.50  2-L_B(-x) =   3.1406 ...   3.1463    divided by zeta(2) x^2: 0.8486 ... 0.8501
+  x=2.00  2-L_B(-x) =   5.3431 ...   5.3930    divided by zeta(2) x^2: 0.8121 ... 0.8196
+  x=2.50  2-L_B(-x) =   7.8426 ...   8.0530    divided by zeta(2) x^2: 0.7628 ... 0.7833
+  x=3.00  2-L_B(-x) =  10.3971 ...  10.9777    divided by zeta(2) x^2: 0.7023 ... 0.7415
+  x=4.00  2-L_B(-x) =  14.9957 ...  17.2098    divided by zeta(2) x^2: 0.5698 ... 0.6539
+  kappa(0.05) = 0.9898 ... 0.9898
+  kappa(0.1) = 0.9709 ... 0.9709
+  kappa(0.25) = 0.9175 ... 0.9179
+  kappa(0.5) = 0.8461 ... 0.8543
+  kappa(0.75) = 0.7695 ... 0.7962
+  kappa(1.0) = 0.6831 ... 0.7395
+63 s

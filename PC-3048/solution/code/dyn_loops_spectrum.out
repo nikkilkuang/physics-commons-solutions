@@ -1,0 +1,29 @@
+$ python3 dyn_loops_spectrum.py 8
+  test 1, N=1, k=3, 10 pairs of replicas: characteristic polynomial = product of the sectors: True
+  test 1, N=2, k=3, 36 pairs of replicas: characteristic polynomial = product of the sectors: True
+  test 1, N=3, k=3, 78 pairs of replicas: characteristic polynomial = product of the sectors: True
+  test 1, N=2, k=4, 55 pairs of replicas: characteristic polynomial = product of the sectors: True
+  test 2, N=1, k=-1: A: dimension 1, eigenvalue 0 1 times, each m_ij 4 times and nothing else: True; dim ker W, W^2, W^3 = [1, 1, 1]; every B_j: 0 twice without Jordan block, each m_ij with this j twice, nothing else: True
+  test 2, N=2, k=-1: A: dimension 7, eigenvalue 0 3 times, each m_ij 4 times and nothing else: True; dim ker W, W^2, W^3 = [2, 3, 3]; every B_j: 0 twice without Jordan block, each m_ij with this j twice, nothing else: True
+  test 2, N=3, k=-1: A: dimension 17, eigenvalue 0 5 times, each m_ij 4 times and nothing else: True; dim ker W, W^2, W^3 = [3, 5, 5]; every B_j: 0 twice without Jordan block, each m_ij with this j twice, nothing else: True
+  test 2, N=4, k=-1: A: dimension 31, eigenvalue 0 7 times, each m_ij 4 times and nothing else: True; dim ker W, W^2, W^3 = [4, 7, 7]; every B_j: 0 twice without Jordan block, each m_ij with this j twice, nothing else: True
+  test 2, N=5, k=-1: A: dimension 49, eigenvalue 0 9 times, each m_ij 4 times and nothing else: True; dim ker W, W^2, W^3 = [5, 9, 9]; every B_j: 0 twice without Jordan block, each m_ij with this j twice, nothing else: True
+  test 2, N=6, k=-1: A: dimension 71, eigenvalue 0 11 times, each m_ij 4 times and nothing else: True; dim ker W, W^2, W^3 = [6, 11, 11]; every B_j: 0 twice without Jordan block, each m_ij with this j twice, nothing else: True
+  test 2, N=7, k=-1: A: dimension 97, eigenvalue 0 13 times, each m_ij 4 times and nothing else: True; dim ker W, W^2, W^3 = [7, 13, 13]; every B_j: 0 twice without Jordan block, each m_ij with this j twice, nothing else: True
+  test 2, N=8, k=-1: A: dimension 127, eigenvalue 0 15 times, each m_ij 4 times and nothing else: True; dim ker W, W^2, W^3 = [8, 15, 15]; every B_j: 0 twice without Jordan block, each m_ij with this j twice, nothing else: True
+  test 3, N=2: operator on functions of one replica for the last group: m_Nj [2] times, 0 1 time, rest of degree 0
+  test 3, N=3: operator on functions of one replica for the last group: m_Nj [2, 2] times, 0 1 time, rest of degree 0
+  test 3, N=4: operator on functions of one replica for the last group: m_Nj [2, 2, 2] times, 0 1 time, rest of degree 0
+  test 3, N=5: operator on functions of one replica for the last group: m_Nj [2, 2, 2, 2] times, 0 1 time, rest of degree 0
+  test 3, N=6: operator on functions of one replica for the last group: m_Nj [2, 2, 2, 2, 2] times, 0 1 time, rest of degree 0
+  test 3, N=7: operator on functions of one replica for the last group: m_Nj [2, 2, 2, 2, 2, 2] times, 0 1 time, rest of degree 0
+  test 3, N=8: operator on functions of one replica for the last group: m_Nj [2, 2, 2, 2, 2, 2, 2] times, 0 1 time, rest of degree 0
+  test 4, N=1: dimension_C: True, null_space_2N: True, N_null_functions: True, isotropic: True, single_step_values: True, WE_equals_4PhiD: True, Phi_equals_recursion: True
+  test 4, N=2: dimension_C: True, null_space_2N: True, N_null_functions: True, isotropic: True, single_step_values: True, WE_equals_4PhiD: True, Phi_equals_recursion: True
+  test 4, N=3: dimension_C: True, null_space_2N: True, N_null_functions: True, isotropic: True, single_step_values: True, WE_equals_4PhiD: True, Phi_equals_recursion: True
+  test 4, N=4: dimension_C: True, null_space_2N: True, N_null_functions: True, isotropic: True, single_step_values: True, WE_equals_4PhiD: True, Phi_equals_recursion: True
+  test 4, N=5: dimension_C: True, null_space_2N: True, N_null_functions: True, isotropic: True, single_step_values: True, WE_equals_4PhiD: True, Phi_equals_recursion: True
+  test 4, N=6: dimension_C: True, null_space_2N: True, N_null_functions: True, isotropic: True, single_step_values: True, WE_equals_4PhiD: True, Phi_equals_recursion: True
+  test 4, N=7: dimension_C: True, null_space_2N: True, N_null_functions: True, isotropic: True, single_step_values: True, WE_equals_4PhiD: True, Phi_equals_recursion: True
+  test 4, N=8: dimension_C: True, null_space_2N: True, N_null_functions: True, isotropic: True, single_step_values: True, WE_equals_4PhiD: True, Phi_equals_recursion: True
+  3.0 s

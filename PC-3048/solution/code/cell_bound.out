@@ -1,0 +1,15 @@
+d=1 a=0.1250: mean int eta^2 g^2 = 0.4062
+   c=0.02: P(cell)=0.00015 <= 0.1575;  P(two neighbours)=0.000000 <= 0.02481 
+   c=0.05: P(cell)=0.00527 <= 0.3940;  P(two neighbours)=0.000198 <= 0.15527 
+   c=0.10: P(cell)=0.02987 <= 0.7899;  P(two neighbours)=0.003502 <= 0.62390 
+   c=0.20: P(cell)=0.11413 <= 1.5941;  P(two neighbours)=0.027146 <= 2.54119  (bound > 1)
+d=1 a=0.0312: mean int eta^2 g^2 = 0.4068
+   c=0.02: P(cell)=0.00020 <= 0.1575;  P(two neighbours)=0.000000 <= 0.02481 
+   c=0.05: P(cell)=0.00598 <= 0.3940;  P(two neighbours)=0.000206 <= 0.15527 
+   c=0.10: P(cell)=0.02955 <= 0.7899;  P(two neighbours)=0.003555 <= 0.62390 
+   c=0.20: P(cell)=0.11382 <= 1.5941;  P(two neighbours)=0.026665 <= 2.54119  (bound > 1)
+d=2 a=0.1250: mean int eta^2 g^2 = 0.1748
+   c=0.02: P(cell)=0.00000 <= 0.3150;  P(two neighbours)=0.000000 <= 0.09923 
+   c=0.05: P(cell)=0.00159 <= 0.7878;  P(two neighbours)=0.000000 <= 0.62060 
+   c=0.10: P(cell)=0.05756 <= 1.5774;  P(two neighbours)=0.008247 <= 2.48805  (bound > 1)
+   c=0.20: P(cell)=0.27325 <= 3.1691;  P(two neighbours)=0.119172 <= 10.04301  (bound > 1)
