@@ -1,0 +1,12 @@
+p=1600 alpha=46 l=3 start localmax t=best step 1 U=16384 ns=15 eps=0.5 K=3
+  step 0: B_3 = -0.1323(0.0007), contact 2.87 2.44 2.17 2.03, empty 34, min 1.1  t 15
+     gradient: mean square 1.07e-04 (noise 1.2e-05), weights of the noisiest modes 0.8 0.0 0.8 0.0 0.6, beta 0.00; line search 0.4: +0.0016  0.8: +0.0024  1.5: +0.0009  2.5: -0.0073  4: -0.0337  6: -0.1005 -> t = 0.85, gain 0.0023(0.0009)
+  step 1: B_3 = -0.1290(0.0007), contact 2.87 2.52 2.28 2.12, empty 34, min 1.1  t 113
+     gradient: mean square 4.34e-05 (noise 1.2e-05), weights of the noisiest modes 0.6 0.3 0.0 0.0 0.0, beta 0.32; line search 0.4: +0.0000  0.8: +0.0000  1.5: +0.0003  2.5: -0.0014  4: -0.0035  6: -0.0106 -> t = 0.66, gain 0.0001(0.0008)
+  step 2: B_3 = -0.1282(0.0007), contact 2.75 2.49 2.29 2.13, empty 34, min 1.1  t 211
+     gradient: mean square 1.67e-05 (noise 1.2e-05), weights of the noisiest modes 0.4 0.0 0.0 0.0 0.0, beta 0.00; line search 0.4: +0.0009  0.8: +0.0007  1.5: +0.0015  2.5: +0.0002  4: -0.0020  6: -0.0042 -> t = 1.24, gain 0.0012(0.0007)
+  step 3: B_3 = -0.1288(0.0007), contact 2.66 2.45 2.27 2.12, empty 34, min 1.1  t 312
+     gradient: mean square 8.43e-07 (noise 1.2e-05), weights of the noisiest modes 0.0 0.0 0.3 0.0 0.0, beta 0.34; line search 0.4: +0.0005  0.8: -0.0005  1.5: -0.0000  2.5: +0.0003  4: -0.0003  6: -0.0031 -> t = 2.56, gain 0.0002(0.0005)
+  step 4: B_3 = -0.1295(0.0007), contact 2.57 2.41 2.24 2.10, empty 34, min 1.1  t 408
+     gradient: mean square 3.29e-05 (noise 1.5e-05), weights of the noisiest modes 0.6 0.0 0.0 0.0 0.3, beta 0.00; line search 0.4: +0.0000  0.8: +0.0011  1.5: +0.0005  2.5: -0.0015  4: -0.0076  6: -0.0234 -> t = 0.97, gain 0.0008(0.0006)
+  step 5: B_3 = -0.1276(0.0007), contact 2.67 2.47 2.29 2.14, empty 34, min 1.1  t 502

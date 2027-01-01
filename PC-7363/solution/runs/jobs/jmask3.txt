@@ -1,0 +1,12 @@
+16 28.7 soft 0 0 4 ../runs/rough/mask160.jsonl 160 16384 50
+16 36 soft 0 0 2 ../runs/rough/mask160.jsonl 160 8192 50
+16 28.7 random 2 0 6 ../runs/rough/mask160.jsonl 160 4096 30
+30 63.7 soft 0 0 4 ../runs/rough/mask300.jsonl 300 16384 50
+30 80 soft 0 0 2 ../runs/rough/mask300.jsonl 300 8192 50
+30 63.7 random 2 0 6 ../runs/rough/mask300.jsonl 300 4096 30
+20 37.6 soft 0 0 4 ../runs/rough/mask2.jsonl 200 16384 50
+20 45.5 soft 0 0 2 ../runs/rough/mask2.jsonl 200 8192 50
+20 37.6 random 1 300 24 ../runs/rough/mask2.jsonl 200 4096 30
+20 37.6 random 2 300 12 ../runs/rough/mask2.jsonl 200 4096 30
+20 37.6 soft 5 0 8 ../runs/rough/mask2.jsonl 200 4096 45
+20 37.6 soft 15 0 8 ../runs/rough/mask2.jsonl 200 4096 45

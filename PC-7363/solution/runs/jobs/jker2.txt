@@ -1,0 +1,4 @@
+file:../runs/fa4.npy 200 39.3 131072 80 40 1 ../runs/fixval.jsonl
+file:../runs/fa4.npy 200 39.3 131072 80 40 2 ../runs/fixval.jsonl
+file:../runs/fS_full.npy 200 31.4 131072 80 40 1 ../runs/fixval.jsonl
+file:../runs/fS_full.npy 200 31.4 131072 80 40 2 ../runs/fixval.jsonl

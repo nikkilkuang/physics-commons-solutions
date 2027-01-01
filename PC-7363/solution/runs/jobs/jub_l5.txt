@@ -1,0 +1,15 @@
+sh run_to.sh ../runs/ubl5_0.log python3 ubmax.py 200 34.0 5 3 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_1.log python3 ubmax.py 200 34.5 5 3 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_2.log python3 ubmax.py 200 35.25 5 3 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_3.log python3 ubmax.py 200 35.5 5 3 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_4.log python3 ubmax.py 200 36.5 5 2.5 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_5.log python3 ubmax.py 200 37.0 5 2.5 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_6.log python3 ubmax.py 200 38.3 5 2.5 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_7.log python3 ubmax.py 200 39.25 5 2.5 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_8.log python3 ubmax.py 200 39.5 5 2.5 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_9.log python3 ubmax.py 200 40.0 5 2.5 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_10.log python3 ubmax.py 200 40.5 5 2.5 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_11.log python3 ubmax.py 200 41.0 5 2.5 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_12.log python3 ubmax.py 200 41.5 5 2.5 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_13.log python3 ubmax.py 200 42.0 5 2.5 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4
+sh run_to.sh ../runs/ubl5_14.log python3 ubmax.py 200 38.9 5 2.5 32768 50 0.4 1 ../runs/ubmax5.jsonl 131072 4

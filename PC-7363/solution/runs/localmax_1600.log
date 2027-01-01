@@ -1,0 +1,8 @@
+p=1600 alpha=37.70 l=6 t=best start: contact 16.50 contact mass 0.0206
+  step 0: B_6 = 0.2769(0.0031)  contact 16.50, next 2.65 2.14 1.82, min 1.1  t 6
+     gradient (per step h) contact 0.0032(0.0011)  next -0.0004(0.0006)  next2 -0.0008(0.0007)  next3 -0.0010(0.0006)  e.05 -0.0016(0.0006)  e.2 -0.0013(0.0007)  e.6 -0.0002(0.0005)  e2 -0.0006(0.0006)  cos 0.0037(0.0007)  cos2 0.0040(0.0007)  2theta 0.0009(0.0002)  multiples 0.0009(0.0002)
+     predicted gain 0.0023, move contact -0.01 next -0.03 next2 -0.07 next3 -0.11 e.05 -0.05 e.2 -0.02 e.6 -0.01 e2 -0.03 cos +0.02 cos2 +0.02 2theta +0.08 multiples +0.05
+  step 1: B_6 = 0.2780(0.0041)  contact 17.01, next 2.46 1.92 1.59, min 1.1  t 194
+     gradient (per step h) contact -0.0006(0.0013)  next 0.0001(0.0004)  next2 -0.0001(0.0005)  next3 -0.0003(0.0003)  e.05 -0.0009(0.0005)  e.2 -0.0003(0.0005)  e.6 -0.0010(0.0006)  e2 -0.0025(0.0005)  cos 0.0006(0.0009)  cos2 -0.0022(0.0008)  2theta 0.0005(0.0003)  multiples 0.0011(0.0001)
+     predicted gain 0.0006, move contact -0.01 next +0.02 next2 -0.01 next3 -0.04 e.05 -0.05 e.2 +0.03 e.6 +0.01 e2 -0.03 cos +0.01 cos2 -0.00 2theta +0.06 multiples +0.05
+  step 2: B_6 = 0.2728(0.0032)  contact 16.95, next 2.47 1.89 1.52, min 1.1  t 365

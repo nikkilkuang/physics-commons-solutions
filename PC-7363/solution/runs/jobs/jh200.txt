@@ -1,0 +1,60 @@
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.96 22 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.945 22 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.93 22 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.915 22 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.90 22 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.885 22 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.93 17 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.915 17 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.90 17 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.885 17 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.87 17 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.855 17 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.90 11.5 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.88 11.5 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.86 11.5 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.84 11.5 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.82 11.5 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.80 11.5 131072 16 24 1 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.96 22 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.945 22 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.93 22 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.915 22 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.90 22 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.885 22 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.93 17 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.915 17 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.90 17 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.885 17 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.87 17 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.855 17 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.90 11.5 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.88 11.5 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.86 11.5 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.84 11.5 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.82 11.5 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.80 11.5 131072 16 24 2 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.96 22 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.945 22 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.93 22 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.915 22 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.90 22 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h90 file:../runs/rough/h90_p200.npy 200 0.885 22 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.93 17 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.915 17 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.90 17 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.885 17 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.87 17 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h85 file:../runs/rough/h85_p200.npy 200 0.855 17 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.90 11.5 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.88 11.5 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.86 11.5 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.84 11.5 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.82 11.5 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 qrun.py h75 file:../runs/rough/h75_p200.npy 200 0.80 11.5 131072 16 24 3 ../runs/rough/final_h.jsonl
+python3 decay2.py h90 file:../runs/rough/h90_p200.npy 200 21.7 65536 500 7 ../runs/rough/decay_h.log
+python3 decay2.py h90 file:../runs/rough/h90_p200.npy 200 22.05 65536 500 7 ../runs/rough/decay_h.log
+python3 decay2.py h85 file:../runs/rough/h85_p200.npy 200 16.5 65536 500 7 ../runs/rough/decay_h.log
+python3 decay2.py h85 file:../runs/rough/h85_p200.npy 200 16.8 65536 500 7 ../runs/rough/decay_h.log
+python3 decay2.py h75 file:../runs/rough/h75_p200.npy 200 11.2 65536 500 7 ../runs/rough/decay_h.log
+python3 decay2.py h75 file:../runs/rough/h75_p200.npy 200 11.5 65536 500 7 ../runs/rough/decay_h.log

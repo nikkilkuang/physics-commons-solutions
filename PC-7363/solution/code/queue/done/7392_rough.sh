@@ -1,0 +1,6 @@
+# two contributions to the gap of M_3 that had not been measured (last check, L5): bin-to-bin directions (rough3.py) and the choice of the pattern of empty bins (pat3.py); R = ../runs, run inside code/; 15 processes
+R=../runs; export OPENBLAS_NUM_THREADS=1; I="$R/rough/ub3.jsonl $R/rough/ub3loc.jsonl"
+if [ "$1" = pat ]; then for a in "3200 40 100 8192" "1600 40 42 16384" "800 40 16 16384" "3200 37.6 110 8192" "1600 37.6 45 16384" "800 37.6 18 16384"; do set -- $a; sh job.sh python3 pat3.py $1 $2 $3 28 200000 $4 24 15 $R/rough/pt3 $R/rough/pat3.jsonl $I; done; fi
+if [ "$1" = crit ]; then for a in "3200 40 100 8192" "1600 40 42 16384" "800 40 16 16384"; do for n in 20 80; do set -- $a; ANN=$n sh job.sh python3 pat3.py $1 $2 $3 14 200000 $4 24 15 $R/rough/pt3 $R/rough/pat3.jsonl $I; done; done; fi
+# rough: steps s = .05 (16 seeds, 32 at p = 3200) and, to see the terms of higher order, s = .1 (8 seeds) with the same directions
+if [ "$1" = rough ]; then for a in "800 40 16384 16 .05" "1600 40 16384 16 .05" "3200 40 8192 32 .05" "800 40 16384 8 .1" "1600 40 16384 8 .1" "3200 40 8192 8 .1"; do set -- $a; LABEL=localmax sh job.sh python3 rough3.py $1 $2 3 $3 56 $4 $5 14 $R/rough/rough3.jsonl $I; done; fi

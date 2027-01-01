@@ -1,0 +1,3 @@
+sh run_to.sh ../runs/rough/ub3_so5_800_44_16_2.log python3 ubmax.py 800 44 3 ../runs/rough/so5_800_16_2.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3_so5_800_44_18_1.log python3 ubmax.py 800 44 3 ../runs/rough/so5_800_18_1.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3_so3_800_44_9_3.log python3 ubmax.py 800 44 3 ../runs/rough/so3_800_3.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3

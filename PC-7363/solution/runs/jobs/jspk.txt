@@ -1,0 +1,10 @@
+200 39.0 0 spike:12:8 16384 70 0.4 2 ../runs/ubstart.jsonl 131072 2
+200 39.0 0 spike:15:8 16384 70 0.4 2 ../runs/ubstart.jsonl 131072 2
+200 39.0 0 spike:20:8 16384 70 0.4 2 ../runs/ubstart.jsonl 131072 2
+200 39.0 0 spike:30:8 16384 70 0.4 2 ../runs/ubstart.jsonl 131072 2
+200 39.0 0 spike:50:8 16384 70 0.4 2 ../runs/ubstart.jsonl 131072 2
+200 39.0 0 spike:70:8 16384 70 0.4 2 ../runs/ubstart.jsonl 131072 2
+200 39.0 0 spike:100:12 16384 70 0.4 2 ../runs/ubstart.jsonl 131072 2
+200 39.0 0 spike:20,50,80:6 16384 70 0.4 2 ../runs/ubstart.jsonl 131072 2
+200 39.0 0 spike:11,12,13:4 16384 70 0.4 2 ../runs/ubstart.jsonl 131072 2
+200 39.0 0 spike:21,31,41,51,61:4 16384 70 0.4 2 ../runs/ubstart.jsonl 131072 2

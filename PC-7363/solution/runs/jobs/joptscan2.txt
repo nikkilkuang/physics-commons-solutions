@@ -1,0 +1,9 @@
+python3 optscan.py 3200 80 80 37.6 8192 5 ../runs/rough/rsopt.jsonl
+python3 optscan.py 3200 90 90 37.6 8192 5 ../runs/rough/rsopt.jsonl
+python3 optscan.py 3200 100 100 37.6 8192 5 ../runs/rough/rsopt.jsonl
+python3 optscan.py 3200 120 120 37.6 8192 5 ../runs/rough/rsopt.jsonl
+python3 optscan.py 1600 34 34 37.6 16384 5 ../runs/rough/rsopt.jsonl
+python3 optscan.py 1600 39 39 37.6 16384 5 ../runs/rough/rsopt.jsonl
+python3 optscan.py 1600 50 50 37.6 16384 5 ../runs/rough/rsopt.jsonl
+python3 optscan.py 800 12 12 37.6 16384 5 ../runs/rough/rsopt.jsonl
+python3 optscan.py 800 14 14 37.6 16384 5 ../runs/rough/rsopt.jsonl

@@ -1,0 +1,41 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-7363",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-31T06:39:25Z",
+  "ended": "2027-01-01T05:54:22Z",
+  "events": 5865,
+  "events_with_time": 5865,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole session of the main agent of the run is included, from its first message (2026-12-31T06:39Z) to its last event (2027-01-01T05:54Z), when the run ended by itself; the runner resumed the agent automatically twice after API errors, in the same session (at 2026-12-31 14:15 UTC and 2027-01-01 02:01 UTC). The runner prompt (the first user message of the session file, 8,773 characters) is not included as a record. Each of the 19 compaction summaries had a section that copies the user messages of the session (the runner prompt, the restart messages and the Stop-hook messages); its body was replaced by a marker (16,459 characters in all), and so was the body of the section \"Primary Request and Intent\", which restates the prompt (133,059 characters in all). Quotations of the runner's instructions (passages in double quotes that contain 6 consecutive words that also occur in them but not in the public task.md) are replaced by a marker inside the quotation marks (22 places, 749 words), and so is every remaining run of words of the instructions (9 or more consecutive words that also occur in them but not in task.md), with the quotation it stands in (26 places, 1,348 words); some of these passages are the run's own wording that repeats the prompt's statement of the question. In 3 records (process listings) the command line of the runner process, which holds the runner's message, was replaced by a marker (18,942 characters removed). The focus note that the stop hook appends to its \"Time remaining\" message (a part of the runner instructions) was replaced by a marker in each of its 126 occurrences in the session file (18 Stop-hook messages and the hook's status records); the generic text of the hook messages is kept. Other messages of the tool environment are kept as they are, among them the notices that a response was stopped by a safety classifier. The 9 subagents that the main agent launched (its referees) are converted separately, in subagents/ of this folder; their prompts and final reports are also part of this session as tool calls and results.",
+    "The runner resumed the agent automatically 2 time(s) after API errors, in the same session; the runner's message at each restart restates the deadline and was replaced by a marker (17 copies in the session file, with the copies in internal records).",
+    "In the kept parts of the compaction summaries, 15 sentence(s) that restate the runner instructions (they share a run of 4 words with them that is neither in task.md nor in the run's own write-up, or one of a few short phrases of them) were replaced by a marker (3,797 characters).",
+    "The description and body of the memory note that the run wrote (it restates the runner instructions) were replaced by a marker (5 copies, 6,538 characters), and 9 tool output(s) of commands that read the memory folder were replaced by a marker.",
+    "The section of plan.md in which the run restates the target set in the runner instructions was replaced by a marker wherever the plan is shown or written (33 places, 19,286 characters); the question itself is the one of the public task.md.",
+    "54 line(s) or sentence(s) that note the rules of the runner for the tool environment (which sites may be used) were replaced by a marker (6,216 characters).",
+    "3 printed deadline(s) of the run (or times relative to it) were replaced by \"[deadline removed]\", 94 due time(s) of intermediate steps and of the next status update set in the runner instructions (in status.json and in the text) by \"[due time removed]\", 0 label(s) of intermediate steps written with their due time by a marker, and 23 mention(s) of the status cadence set in the instructions by \"[cadence removed]\" (all patterns case-insensitive).",
+    "45 clause(s) in which the run restates what the target or fallback of its instructions asks for were replaced by a marker (2,472 characters).",
+    "89 passage(s) in which the run repeats a citation count that it took from its instructions, or says where that count came from, were replaced by a marker (7,414 characters).",
+    "32 passage(s) in which the run restates other rules of the runner instructions (on reviews before a claim is raised, on side results, on the target) were replaced by a marker.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (898 outputs, 4,493,971 characters), outputs that are mostly numbers (tables) to 400 characters (692 outputs, 1,244,996 characters), and string fields of tool inputs (commands, code) to 2000 characters (347 inputs, 540,298 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (25,963 replacements in 11,600 records of the session file), before the other steps.",
+    "Dropped before conversion: 10,296 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 30 status records of type system (stop-hook summaries, notices of the tool environment and similar) are not converted by pc_trace.py; the messages themselves are kept.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 2303 reasoning blocks of the session file, 1871 are stored without text and do not appear; the other 432 are included."
+  ],
+  "removed": {
+    "home directory": 74
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "33148fe7b636629de4c5b58d2d0e756b27aaa8e4ad868a025f79355b8aeb0d23",
+      "records": 7766
+    }
+  ]
+}

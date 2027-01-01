@@ -1,0 +1,15 @@
+38.0 2.5 16384 40 0.4 3 ../runs/bound0.jsonl 200
+38.3 2.5 16384 40 0.4 3 ../runs/bound0.jsonl 200
+38.9 2.5 16384 40 0.4 3 ../runs/bound0.jsonl 200
+40 2.5 16384 40 0.4 3 ../runs/bound0.jsonl 200
+42 2.5 16384 40 0.4 3 ../runs/bound0.jsonl 200
+45 2.5 16384 40 0.4 3 ../runs/bound0.jsonl 200
+48 2.5 16384 40 0.4 3 ../runs/bound0.jsonl 200
+37.7 2.5 8192 60 0.4 3 ../runs/bound0.jsonl 400
+37.7 5 8192 60 0.4 4 ../runs/bound0.jsonl 400
+39.0 2.5 8192 60 0.4 3 ../runs/bound0.jsonl 400
+39.0 5 8192 60 0.4 4 ../runs/bound0.jsonl 400
+37.7 2.5 8192 60 0.4 3 ../runs/bound0.jsonl 800
+37.7 5 8192 60 0.4 4 ../runs/bound0.jsonl 800
+39.0 2.5 8192 60 0.4 3 ../runs/bound0.jsonl 800
+39.0 5 8192 60 0.4 4 ../runs/bound0.jsonl 800

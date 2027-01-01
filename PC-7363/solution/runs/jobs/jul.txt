@@ -1,0 +1,15 @@
+1600 37.7 1 3 5 32768 4 ../runs/ubmax.jsonl 0
+1600 37.7 1 3 5 32768 4 ../runs/ubmax.jsonl 1
+1600 37.7 1 3 5 32768 4 ../runs/ubmax.jsonl 1.5
+1600 37.7 1 3 5 32768 4 ../runs/ubmax.jsonl 2
+1600 37.7 1 3 5 32768 4 ../runs/ubmax.jsonl 3
+800 37.7 1 3 5 65536 4 ../runs/ubmax.jsonl 0
+800 37.7 1 3 5 65536 4 ../runs/ubmax.jsonl 1
+800 37.7 1 3 5 65536 4 ../runs/ubmax.jsonl 1.5
+800 37.7 1 3 5 65536 4 ../runs/ubmax.jsonl 2
+800 37.7 1 3 5 65536 4 ../runs/ubmax.jsonl 3
+400 37.7 1 3 5 65536 4 ../runs/ubmax.jsonl 0
+400 37.7 1 3 5 65536 4 ../runs/ubmax.jsonl 1
+400 37.7 1 3 5 65536 4 ../runs/ubmax.jsonl 1.5
+400 37.7 1 3 5 65536 4 ../runs/ubmax.jsonl 2
+400 37.7 1 3 5 65536 4 ../runs/ubmax.jsonl 3

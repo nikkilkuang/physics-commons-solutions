@@ -1,0 +1,3 @@
+p = 5, f = (0, 1.700, 0.800, 0.800, 1.700), degree law [0.25, 0.4, 0.35], mean 1.10
+l = 1 (15 messages in P_l): explicit part 0.007249140, with the terms k <= 1..1: 0.022298798; finite differences of B_l 0.022298798
+l = 2 (1891 messages in P_l): explicit part 0.000339763, with the terms k <= 1..2: 0.001120023, 0.001810400; finite differences of B_l 0.001810400

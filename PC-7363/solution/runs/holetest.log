@@ -1,0 +1,18 @@
+f*: B0=0.4092(0.0019)
+bin 11          change of B0 for factor .5,.1,.01,1e-4,0: -0.0429  -0.1809  -0.2492  -0.2624  -0.2607
+bin 12          change of B0 for factor .5,.1,.01,1e-4,0: -0.0247  -0.1253  -0.1760  -0.1854  -0.1833
+bin 15          change of B0 for factor .5,.1,.01,1e-4,0: -0.0164  -0.0833  -0.1150  -0.1215  -0.1203
+bin 30          change of B0 for factor .5,.1,.01,1e-4,0: -0.0112  -0.0723  -0.1042  -0.1126  -0.1106
+bin 70          change of B0 for factor .5,.1,.01,1e-4,0: -0.0140  -0.0730  -0.1059  -0.1119  -0.1127
+bin 100         change of B0 for factor .5,.1,.01,1e-4,0: -0.0054  -0.0298  -0.0373  -0.0394  -0.0390
+bins 50-51      change of B0 for factor .5,.1,.01,1e-4,0: -0.0533  -0.2701  -0.4051  -0.4301  -0.4307
+bins 60-64      change of B0 for factor .5,.1,.01,1e-4,0: -0.2193  -1.0980  -1.6187  -1.7234  -1.7232
+every 10th bin  change of B0 for factor .5,.1,.01,1e-4,0: -0.2405  -2.0427  -3.1888  -3.4216  -3.4256
+every 4th bin   change of B0 for factor .5,.1,.01,1e-4,0: -0.8919  -6.3429  -9.6193  -10.2926  -10.3046
+every 2nd bin   change of B0 for factor .5,.1,.01,1e-4,0: -2.0542  -15.0062  -24.4896  -26.5486  -26.5879
+random 5%       change of B0 for factor .5,.1,.01,1e-4,0: -0.0813  -0.6200  -1.0197  -1.1056  -1.1069
+random 20%      change of B0 for factor .5,.1,.01,1e-4,0: -0.3290  -2.6556  -4.0946  -4.3868  -4.3923
+contact bin     change of B0 for factor .5,.1,.01,1e-4,0: -0.2229  -0.6226  -0.6800  -0.6816  -0.6834
+Thu Dec 31 08:43:07 UTC 2026
+
+[exited with code 0]

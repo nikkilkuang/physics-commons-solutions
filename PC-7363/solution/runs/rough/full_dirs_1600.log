@@ -1,0 +1,17 @@
+p=1600 alpha=40 l=3 start localmax t=best step 0 U=16384 x 30 eps=0.5: B 0.3896, t 21
+   sum g^2 over the 675 free pairs (noise removed): explicit 2.68e-03, implicit k=1 4.39e-04, implicit k=2 3.88e-04, implicit k=3 1.39e-04, total 1.69e-04, noise of the mean 3.20e-05
+   finite differences s=0.05: mean square of the odd part 9.87e-04, noise of it 1.51e-04
+      explicit           correlation 0.868, slope of measured on predicted 0.54, mean square residual 7.84e-04
+      explicit + k<=1    correlation 0.916, slope of measured on predicted 0.87, mean square residual 1.49e-04
+      explicit + k<=2    correlation 0.841, slope of measured on predicted 1.49, mean square residual 3.27e-04
+      explicit + k<=3    correlation 0.382, slope of measured on predicted 0.81, mean square residual 8.25e-04
+   finite differences s=0.025: mean square of the odd part 4.15e-04, noise of it 1.71e-04
+      explicit           correlation 0.479, slope of measured on predicted 0.21, mean square residual 2.01e-03
+      explicit + k<=1    correlation 0.605, slope of measured on predicted 0.39, mean square residual 6.64e-04
+      explicit + k<=2    correlation 0.757, slope of measured on predicted 0.86, mean square residual 1.72e-04
+      explicit + k<=3    correlation 0.624, slope of measured on predicted 0.80, mean square residual 2.56e-04
+   finite differences s=0: mean square of the odd part 4.90e-04, noise of it 3.20e-04
+      explicit           correlation 0.205, slope of measured on predicted 0.10, mean square residual 2.68e-03
+      explicit + k<=1    correlation 0.334, slope of measured on predicted 0.23, mean square residual 1.10e-03
+      explicit + k<=2    correlation 0.547, slope of measured on predicted 0.66, mean square residual 3.86e-04
+      explicit + k<=3    correlation 0.582, slope of measured on predicted 0.80, mean square residual 3.32e-04

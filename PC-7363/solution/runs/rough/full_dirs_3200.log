@@ -1,0 +1,7 @@
+p=3200 alpha=40 l=3 start localmax t=best step 2 U=8192 x 60 eps=0.5: B 0.6142, t 54
+   sum g^2 over the 1337 free pairs (noise removed): explicit 2.05e-03, implicit k=1 4.19e-04, implicit k=2 3.31e-04, implicit k=3 9.10e-05, total 4.10e-05, noise of the mean 2.85e-05
+   finite differences s=0.05: mean square of the odd part 6.41e-04, noise of it 1.67e-04
+      explicit           correlation 0.693, slope of measured on predicted 0.41, mean square residual 9.81e-04
+      explicit + k<=1    correlation 0.701, slope of measured on predicted 0.75, mean square residual 3.34e-04
+      explicit + k<=2    correlation 0.610, slope of measured on predicted 1.78, mean square residual 4.34e-04
+      explicit + k<=3    correlation -0.123, slope of measured on predicted -0.67, mean square residual 8.23e-04

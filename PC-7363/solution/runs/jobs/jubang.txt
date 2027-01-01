@@ -1,0 +1,16 @@
+sh run_to.sh ../runs/uba30_0.log env QD=30 BW=256 python3 ubmax.py 300 62 3 3 32768 50 0.4 1 ../runs/ubang.jsonl 65536 3
+sh run_to.sh ../runs/uba30_1.log env QD=30 BW=256 python3 ubmax.py 300 63 3 3 32768 50 0.4 1 ../runs/ubang.jsonl 65536 3
+sh run_to.sh ../runs/uba30_2.log env QD=30 BW=256 python3 ubmax.py 300 64 3 3 32768 50 0.4 1 ../runs/ubang.jsonl 65536 3
+sh run_to.sh ../runs/uba30_3.log env QD=30 BW=256 python3 ubmax.py 300 65 3 3 32768 50 0.4 1 ../runs/ubang.jsonl 65536 3
+sh run_to.sh ../runs/uba30_4.log env QD=30 BW=256 python3 ubmax.py 300 66 3 3 32768 50 0.4 1 ../runs/ubang.jsonl 65536 3
+sh run_to.sh ../runs/uba30_5.log env QD=30 BW=256 python3 ubmax.py 300 68 3 3 32768 50 0.4 1 ../runs/ubang.jsonl 65536 3
+sh run_to.sh ../runs/uba30_6.log env QD=30 BW=256 python3 ubmax.py 300 70 3 3 32768 50 0.4 1 ../runs/ubang.jsonl 65536 3
+sh run_to.sh ../runs/uba30_7.log env QD=30 BW=256 python3 ubmax.py 300 72 3 3 32768 50 0.4 1 ../runs/ubang.jsonl 65536 3
+sh run_to.sh ../runs/uba16_0.log env QD=16 python3 ubmax.py 160 28 3 2.5 32768 50 0.4 1 ../runs/ubang.jsonl 131072 3
+sh run_to.sh ../runs/uba16_1.log env QD=16 python3 ubmax.py 160 28.5 3 2.5 32768 50 0.4 1 ../runs/ubang.jsonl 131072 3
+sh run_to.sh ../runs/uba16_2.log env QD=16 python3 ubmax.py 160 29 3 2.5 32768 50 0.4 1 ../runs/ubang.jsonl 131072 3
+sh run_to.sh ../runs/uba16_3.log env QD=16 python3 ubmax.py 160 29.5 3 2.5 32768 50 0.4 1 ../runs/ubang.jsonl 131072 3
+sh run_to.sh ../runs/uba16_4.log env QD=16 python3 ubmax.py 160 30 3 2.5 32768 50 0.4 1 ../runs/ubang.jsonl 131072 3
+sh run_to.sh ../runs/uba16_5.log env QD=16 python3 ubmax.py 160 31 3 2.5 32768 50 0.4 1 ../runs/ubang.jsonl 131072 3
+sh run_to.sh ../runs/uba16_6.log env QD=16 python3 ubmax.py 160 32 3 2.5 32768 50 0.4 1 ../runs/ubang.jsonl 131072 3
+sh run_to.sh ../runs/uba16_7.log env QD=16 python3 ubmax.py 160 33 3 2.5 32768 50 0.4 1 ../runs/ubang.jsonl 131072 3

@@ -1,0 +1,12 @@
+p=800 alpha=37.6 l=3 fullgrad(localmax t=best step 1) step 1: 18 empty pairs, U=16384, 60 seeds
+  B_l = 0.4019; all refilled: eps 0.001: -0.0044(0.0002)  eps 0.01: -0.0289(0.0004)  eps 0.05: -0.1432(0.0006)  eps 0.2: -0.2957(0.0006)   t 19
+p=800 alpha=40 l=3 fullgrad(fullgrad(localmax t=best step 2) step 2) step 1: 16 empty pairs, U=16384, 60 seeds
+  B_l = 0.2056; all refilled: eps 0.001: -0.0045(0.0002)  eps 0.01: -0.0259(0.0004)  eps 0.05: -0.1186(0.0007)  eps 0.2: -0.2543(0.0006)   t 19
+p=1600 alpha=37.6 l=3 fullgrad(localmax t=best step 2) step 2: 45 empty pairs, U=16384, 60 seeds
+  B_l = 0.5986; all refilled: eps 0.001: -0.0093(0.0002)  eps 0.01: -0.0730(0.0006)  eps 0.05: -0.3433(0.0009)  eps 0.2: -0.5238(0.0006)   t 42
+p=1600 alpha=40 l=3 fullgrad(fullgrad(localmax t=best step 0) step 3) step 5: 42 empty pairs, U=16384, 60 seeds
+  B_l = 0.3955; all refilled: eps 0.001: -0.0086(0.0002)  eps 0.01: -0.0645(0.0006)  eps 0.05: -0.3222(0.0008)  eps 0.2: -0.5037(0.0006)   t 43
+p=3200 alpha=37.6 l=3 localmax t=best step 1: 110 empty pairs, U=8192, 60 seeds
+  B_l = 0.8157; all refilled: eps 0.001: -0.0144(0.0005)  eps 0.01: -0.1425(0.0015)  eps 0.05: -0.6623(0.0011)  eps 0.2: -0.8051(0.0009)   t 56
+p=3200 alpha=40 l=3 fullgrad(pt3_3200_40_100_500_ann80.npy) step 3: 100 empty pairs, U=8192, 60 seeds
+  B_l = 0.6226; all refilled: eps 0.001: -0.0136(0.0005)  eps 0.01: -0.1210(0.0011)  eps 0.05: -0.5809(0.0012)  eps 0.2: -0.7451(0.0008)   t 59

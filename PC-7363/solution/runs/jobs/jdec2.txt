@@ -1,0 +1,15 @@
+fa4 file:../runs/fa4.npy 200 38.95 65536 900 31 ../runs/decay2.log
+fa4 file:../runs/fa4.npy 200 38.70 65536 900 32 ../runs/decay2.log
+fa4 file:../runs/fa4.npy 200 39.13 65536 500 33 ../runs/decay2.log
+fS4 file:../runs/fS4.npy 200 32.58 65536 900 31 ../runs/decay2.log
+fS4 file:../runs/fS4.npy 200 32.74 65536 500 33 ../runs/decay2.log
+fS file:../runs/fS_full.npy 200 31.00 65536 900 31 ../runs/decay2.log
+fS file:../runs/fS_full.npy 200 31.16 65536 500 33 ../runs/decay2.log
+f1 c=2.5 200 38.46 65536 900 41 ../runs/decay2.log
+f1 c=2.5 200 38.57 65536 500 42 ../runs/decay2.log
+f2 c=4.6 200 32.59 65536 900 41 ../runs/decay2.log
+f2 c=4.6 200 32.70 65536 500 42 ../runs/decay2.log
+fopt opt 200 37.67 65536 900 41 ../runs/decay2.log
+fopt opt 200 37.79 65536 500 42 ../runs/decay2.log
+flat c=1.0 200 34.57 65536 900 41 ../runs/decay2.log
+flat c=1.0 200 34.69 65536 500 42 ../runs/decay2.log

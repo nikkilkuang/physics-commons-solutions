@@ -1,0 +1,25 @@
+> AI reviews by fresh-context subagents of the same model (Claude Opus 5.6) during the run; not independent, not human. This file is the author's response to one of them. (Header added by the submitter; absolute paths of the run's container made relative, see `EDITS.md`.)
+
+# Response to the review of the searches over the parameter boxes (reviews/review_box_search.md)
+
+Reviewed version: reviews/reviewed_versions/final_5 (solution.md, README.md, status.json, plan.md; installed 2027-01-01 00:51 UTC). Scope: only the searches over the two parameter boxes (5.3, 6.1); stored data, no new runs. Verdict on all five questions: PASS WITH CORRECTIONS; "no gap that changes the answer 'no', a bound, or the claim 'partial result'". All 13 points are accepted. The numbers used in the corrections were recomputed from the stored data first, except the estimates of the reviewer, which are quoted as such.
+
+| finding | action |
+|---|---|
+| X1 best raw member of (F) left out of the direct runs | 6.1 and 5.3 now say how many admissible members the condition alpha_KS >= 1.05 alpha_d leaves out (7 and 11) and name the important one of each. Both were run directly (six overlaps x three seeds, as the other candidates): (F), (5.677, -.298, -.387, -.012): alpha_d = 37.672(7), Sigma_d = .1106(7), below g_1 (37.722(5)). p = 200, (2.541, .167, -.475, -.006), ratio 1.008: 39.002(5), .0731(5), equal to fa4 (39.010(6)) within the errors. Both are rows of the tables, marked "added". The deviation from the rule is recorded in plan.md. |
+| X2 150 older members not mentioned | 5.3 mentions the two earlier scans, why one of their members matters, and that they are not counted. This member, (2.614, -.083, -.308, -.012), was run directly: 38.931(6), .1048(7) (single fold 39.08). The caption of figure 1 gives 658 members, 27 of them, from the earlier scans, outside the box. |
+| X3 test 1 not reported, "passed" not true for one fit | 6.1 has a paragraph "Test of the two older fits" with these numbers (.17 against .13; 13 members with alpha_KS < 39.5: .35; the other 72: .11), 5.3 a sentence for p = 200. plan.md is corrected. |
+| X4 tolerance .1 instead of .05 at p = 200 | The deviation from the rule and its reason (errors of single folds of up to .15 for selected members) are stated in 5.3. The tolerance .1 stays. |
+| X5 reach of the test of M_3 | 5.3 has a paragraph on what the test can show and what it cannot (distance .014 to .06, smooth weights without empty bins, densities up to 39.0, starts of the ascents from the same family); Sec. 8 has the same in one sentence. |
+| X6 two versions of the kernel in one set | Said in 5.3 and in Sec. 4, "Window bias". |
+| X7 errors of single folds and surfaces | 5.3 has a paragraph "Errors of these single folds". The shared error of the cubic was estimated again from the seven stored complete curves (runs/fullcurve.jsonl): -.03 to +.05 in alpha_d; the reviewer's value (up to +.08) is given too. The leave-one-out errors of the new surfaces are given in 5.3 and 6.1, and the text says that the bootstrap errors do not contain the misfit of the polynomials. |
+| X8 members at the edge of the window | The sentence now gives Sigma at the lowest point of the cubic and a limit for the further increase (less than .05 for a fold up to .5 lower; e <= .09 for these members). The member for which the cubic fails is described (fold inside the window, 35.98, .34). |
+| X9 coverage of the earlier reviews | Secs. 0 and 8 and README say that the first review covers item 1 without the search. The runs of the search are named in (e) in Sec. 0, README and Sec. 8, and this check is added with its scope. |
+| X10 "no larger values within about" | Replaced in Sec. 0 and README ("no value that is larger by more than about .1 in alpha_d or .01 in Sigma_d"); the largest Sigma_d found for (F), .4245(9), is given in Sec. 0, and g_1, g_2 are called the maximizers found with response surfaces. |
+| X11 range of thresholds of the weights with the largest complexities | The sentences now speak of the directly simulated weights. |
+| X12 Sec. 10 and list (e) | The job script is called a record that is not meant to be run again; surf.py, figure.py and boxtab are in the list; U = 16384 is given in 6.1. |
+| X13 (a) one member with U = 65536, (b) equality with fa4, (c) column "by the fit" | (a), (b) corrected; (c) the column is now called "predicted" and explained in 5.3. The cut of boxtop.py to predicted thresholds between 25 and 40 is in its description; it removed no point (checked again). |
+
+The largest values over the box given by the reviewer's own surfaces (38.98 to 39.01 and .451 to .456 at p = 200; 37.71 to 37.74 and .424 to .428 for (F)) are quoted in 5.3 and 6.1. Without knowing the results of the direct runs, the reviewer predicted 38.96(1), .105(1) and 37.65(2), .109(1) for the first two added members; the runs gave 38.931(6), .1048(7) and 37.672(7), .1106(7).
+
+No run of the search was repeated by the reviewer, and the numerics review named in Sec. 8 is still missing. The claim stays "partial result".

@@ -1,0 +1,40 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-7363",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2027-01-01T00:52:58Z",
+  "ended": "2027-01-01T01:35:20Z",
+  "events": 242,
+  "events_with_time": 242,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of one subagent of the run, a referee (agent id a0f52bf58038fd950), from its brief (written by the main agent) to its last event; it writes its report as reviews/review_box_search.md of the run. The main session is ../../session.jsonl.gz.",
+    "2 passage(s) with words of the runner's instructions (quotations with 6, or runs of 9 or more consecutive words that also occur in them but not in the public task.md) were replaced by a marker (36 words).",
+    "The session has 1 compaction summary; its sections that copy the user messages and restate the request (\"All user messages\", \"Primary Request and Intent\") were replaced by markers (3,508 characters).",
+    "In the kept parts of the compaction summaries, 1 sentence(s) that restate the runner instructions (they share a run of 4 words with them that is neither in task.md nor in the run's own write-up, or one of a few short phrases of them) were replaced by a marker (35 characters).",
+    "The section of plan.md in which the run restates the target set in the runner instructions was replaced by a marker wherever the plan is shown or written (2 places, 2,176 characters); the question itself is the one of the public task.md.",
+    "2 line(s) or sentence(s) that note the rules of the runner for the tool environment (which sites may be used) were replaced by a marker (262 characters).",
+    "0 printed deadline(s) of the run (or times relative to it) were replaced by \"[deadline removed]\", 4 due time(s) of intermediate steps and of the next status update set in the runner instructions (in status.json and in the text) by \"[due time removed]\", 0 label(s) of intermediate steps written with their due time by a marker, and 0 mention(s) of the status cadence set in the instructions by \"[cadence removed]\" (all patterns case-insensitive).",
+    "6 clause(s) in which the run restates what the target or fallback of its instructions asks for were replaced by a marker (296 characters).",
+    "3 passage(s) in which the run repeats a citation count that it took from its instructions, or says where that count came from, were replaced by a marker (274 characters).",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (67 outputs, 521,104 characters), outputs that are mostly numbers (tables) to 400 characters (34 outputs, 198,168 characters), and string fields of tool inputs (commands, code) to 2000 characters (16 inputs, 32,220 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (1,301 replacements in 369 records of the session file), before the other steps.",
+    "Dropped before conversion: 153 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 0 status records of type system (stop-hook summaries, notices of the tool environment and similar) are not converted by pc_trace.py; the messages themselves are kept.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 68 reasoning blocks of the session file, 60 are stored without text and do not appear; the other 8 are included."
+  ],
+  "removed": {
+    "home directory": 10
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "4e216a99f6e8729f8a42a030a108864a94c2a52527ade8c71b4a4bb234a77bd3",
+      "records": 302
+    }
+  ]
+}

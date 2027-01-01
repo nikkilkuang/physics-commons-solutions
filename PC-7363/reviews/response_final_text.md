@@ -1,0 +1,27 @@
+> AI reviews by fresh-context subagents of the same model (Claude Opus 5.6) during the run; not independent, not human. This file is the author's response to one of them. (Header added by the submitter; absolute paths of the run's container made relative, see `EDITS.md`.)
+
+# Response to the check of the last changes (reviews/review_final_text.md)
+
+Reviewed version: reviews/reviewed_versions/final_4 (solution.md, README.md, status.json, response_corrections.md, response_last_changes.md; installed 2026-12-31 19:24 UTC, two passages still open). Scope: only what had changed since final_3; no simulations. Verdicts: the full derivative (item 2) PASS, the four other items PASS WITH CORRECTIONS. "No finding changes the answer, a bound or a margin." All 15 points are accepted.
+
+| finding | action |
+|---|---|
+| F1 "first-order conditions over all weights" is more than was tested | The sentence is replaced, along the lines proposed by the reviewer: to an accuracy of about .001 the weights are stationary with respect to the values of the occupied bins. The second stage has now been made at every density of the table on all four grids. At alpha = 40 it was repeated with the corrected derivative (F4); at the other densities the statement holds along the derivative as first computed, and 6.2 says so. The test of the empty bins was run (reopen.py, six entries) and is described separately in 6.2, with the densities tested; response L5 is worded in the same way. The sign of the derivative at an empty bin is no longer used as an argument. |
+| F2 the estimate of rough3.py was not mentioned | Right. The estimates of rough3.py are now given in 6.2. With a finite step they contain the term of third order in the step, which on the finer grids is larger than the derivative. So they were made with two steps and extrapolated to step 0, before and after the second stage (p = 800, 1600; the direct test proposed by the reviewer), and are compared with the derivative itself (table in 6.2). After the second stage at most .003 and .005 of B_3 (p = 800, 1600) is left in these directions. |
+| F3 patterns not compared at equal profile | The row of the pattern of the best weight with the smooth profile is added to the table, the differences are given in the text, and Sec. 8 and status.json give both numbers (.0005(7) for single changes and .004(2) for other patterns with the same smooth profile). From the best pattern annealed for the density 80 an ascent with the full derivative was made at p = 3200. It ends at the same value as from the pattern used before (6.2). |
+| F4 test of the population code | runs/rough/full_dirs_800.log is stored now, and those for p = 1600 and 3200. The old full_test_3200.log, in which the noise of the directions had counted as signal, is replaced by a new test along the parts of the derivative, in which directions and predictions come from different samples (all three grids); the other old log (a single eps, no extrapolation) was removed. The new test showed an error, not of the formula, but of the population code: the responses were extrapolated linearly to eps = 0, although they grow nearly exponentially with eps, and the term k = 3 came out at about half of its value. The slope of 1.5 at p = 1600 noticed by the reviewer does not remain: with the corrected derivative and finite differences extrapolated to step 0 it is .80, at a correlation of .58, where the noise allows at most .59. The extrapolation is corrected (fullgrad.combine, fullgrad_eps.py). With the corrected code all tests were repeated and agree (Sec. 4), and the ascents at alpha = 40 were repeated: no further rise beyond the errors (6.2). No bound changes. |
+| F5 .139 | .140. |
+| F6 different lists of what nobody else has reviewed | One list of scripts, used in Sec. 8 and status.json; contactmax.py, mkstart5.py and bcheck_more.py added. |
+| F7 start weight of the exchange test at p = 800 | It was the weight of step 2 of the second stage, evaluated again by a script that is not part of the deliverables. The test was repeated from the stored weight; the numbers are the same, and the label is now the one of ub3loc.jsonl. |
+| F8 status.json | Rewritten; the three places are corrected. |
+| F9 .698(2) | .698(5). |
+| F10 double rounding | The table is rounded once, from the stored values. |
+| F11 where .009 comes from | Said in 6.2 (-.0979 -> -.0891 at p = 3200, alpha = 48, counted from the start weight evaluated again), with the errors of the entries and the reason why a third value can lie below the second one. |
+| F12 meaning of N in the table of k | Explained below the table: only the best k was improved, so values with and without N are not comparable. |
+| F13 wording of the derivation | (a) to (e) corrected; the reviewer's own exact tests are cited. |
+| F14 values of the second reviewer | "found until then". |
+| F15 small references | ub3loc.jsonl added to the raw data of 5.4; rough3.py names fullgrad.py; number of patterns per density in the table; "drawn with repetition". |
+
+Changes of code and data after this check, not reviewed by anybody else: ubfull.py (mode "test": directions and predictions from different samples), fullgrad.py (extrapolation in eps; choice of the stored measurements), fullgrad_eps.py (new), reopen.py (only the values of B_3, no derivative), soltables.py (rounding, new derived texts), the runs named under F1 to F4 and F7.
+
+The claim stays "partial result".

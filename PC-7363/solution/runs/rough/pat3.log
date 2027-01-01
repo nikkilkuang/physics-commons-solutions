@@ -1,0 +1,63 @@
+p=3200 alpha=40 k=100: 28 patterns annealed at density 40 (51 s), EN 0.2510 to 0.2513 (stored pattern, k=100: 0.2511); B_3 with the smooth profile: mean 0.6137, smallest 0.6113, largest 0.6162, error of one value 0.0013, scatter between patterns 0.0002, correlation with EN -0.23
+   stored weight 0.6138(0.0015); its pattern with the smooth profile 0.6134(0.0013), difference -0.0004(0.0016)
+   pattern 506: EN 0.2510, B_3 0.6162 -> new seeds 0.6151(0.0009)
+   pattern 519: EN 0.2510, B_3 0.6160 -> new seeds 0.6143(0.0010)
+   pattern 516: EN 0.2511, B_3 0.6153 -> new seeds 0.6138(0.0011)
+   pattern 502: EN 0.2511, B_3 0.6145 -> new seeds 0.6146(0.0008)
+   t 223
+p=1600 alpha=40 k=42: 28 patterns annealed at density 40 (49 s), EN 0.2916 to 0.2920 (stored pattern, k=42: 0.2918); B_3 with the smooth profile: mean 0.3902, smallest 0.3880, largest 0.3914, error of one value 0.0009, scatter between patterns 0.0006, correlation with EN -0.11
+   stored weight 0.3948(0.0009); its pattern with the smooth profile 0.3935(0.0008), difference -0.0013(0.0010)
+   pattern 507: EN 0.2918, B_3 0.3914 -> new seeds 0.3918(0.0007)
+   pattern 512: EN 0.2918, B_3 0.3914 -> new seeds 0.3916(0.0006)
+   pattern 506: EN 0.2918, B_3 0.3912 -> new seeds 0.3921(0.0007)
+   pattern 519: EN 0.2919, B_3 0.3912 -> new seeds 0.3913(0.0007)
+   t 185
+p=800 alpha=40 k=16: 28 patterns annealed at density 40 (40 s), EN 0.4234 to 0.4236 (stored pattern, k=16: 0.4235); B_3 with the smooth profile: mean 0.1882, smallest 0.1859, largest 0.1903, error of one value 0.0010, scatter between patterns 0.0010, correlation with EN 0.06
+   stored weight 0.2020(0.0010); its pattern with the smooth profile 0.1905(0.0011), difference -0.0115(0.0008)
+   pattern 514: EN 0.4234, B_3 0.1903 -> new seeds 0.1903(0.0007)
+   pattern 517: EN 0.4234, B_3 0.1901 -> new seeds 0.1919(0.0008)
+   pattern 501: EN 0.4234, B_3 0.1899 -> new seeds 0.1911(0.0007)
+   pattern 500: EN 0.4235, B_3 0.1897 -> new seeds 0.1905(0.0007)
+   t 110
+p=3200 alpha=40 k=100: 14 patterns annealed at density 20 (21 s), EN 0.2537 to 0.2545 (stored pattern, k=100: 0.2511); B_3 with the smooth profile: mean 0.6063, smallest 0.6026, largest 0.6103, error of one value 0.0014, scatter between patterns 0.0013, correlation with EN -0.44
+   stored weight 0.6138(0.0015); its pattern with the smooth profile 0.6134(0.0013), difference -0.0004(0.0016)
+   pattern 506: EN 0.2541, B_3 0.6103 -> new seeds 0.6067(0.0011)
+   pattern 501: EN 0.2537, B_3 0.6078 -> new seeds 0.6090(0.0010)
+   pattern 513: EN 0.2537, B_3 0.6077 -> new seeds 0.6084(0.0011)
+   pattern 510: EN 0.2541, B_3 0.6070 -> new seeds 0.6062(0.0012)
+   t 146
+p=3200 alpha=40 k=100: 14 patterns annealed at density 80 (25 s), EN 0.2540 to 0.2551 (stored pattern, k=100: 0.2511); B_3 with the smooth profile: mean 0.6144, smallest 0.6118, largest 0.6163, error of one value 0.0013, scatter between patterns 0.0005, correlation with EN -0.08
+   stored weight 0.6138(0.0015); its pattern with the smooth profile 0.6134(0.0013), difference -0.0004(0.0016)
+   pattern 503: EN 0.2547, B_3 0.6163 -> new seeds 0.6152(0.0008)
+   pattern 505: EN 0.2550, B_3 0.6157 -> new seeds 0.6160(0.0008)
+   pattern 500: EN 0.2550, B_3 0.6157 -> new seeds 0.6174(0.0010)
+   pattern 509: EN 0.2540, B_3 0.6156 -> new seeds 0.6168(0.0010)
+   t 141
+p=1600 alpha=40 k=42: 14 patterns annealed at density 20 (22 s), EN 0.2940 to 0.2950 (stored pattern, k=42: 0.2918); B_3 with the smooth profile: mean 0.3861, smallest 0.3840, largest 0.3883, error of one value 0.0009, scatter between patterns 0.0008, correlation with EN -0.58
+   stored weight 0.3948(0.0009); its pattern with the smooth profile 0.3935(0.0008), difference -0.0013(0.0010)
+   pattern 503: EN 0.2940, B_3 0.3883 -> new seeds 0.3893(0.0006)
+   pattern 502: EN 0.2945, B_3 0.3877 -> new seeds 0.3885(0.0007)
+   pattern 511: EN 0.2942, B_3 0.3876 -> new seeds 0.3890(0.0007)
+   pattern 513: EN 0.2950, B_3 0.3866 -> new seeds 0.3854(0.0007)
+   t 116
+p=1600 alpha=40 k=42: 14 patterns annealed at density 80 (18 s), EN 0.2941 to 0.2962 (stored pattern, k=42: 0.2918); B_3 with the smooth profile: mean 0.3912, smallest 0.3898, largest 0.3929, error of one value 0.0009, scatter between patterns 0 (variance -4.1e-07), correlation with EN 0.32
+   stored weight 0.3948(0.0009); its pattern with the smooth profile 0.3935(0.0008), difference -0.0013(0.0010)
+   pattern 505: EN 0.2951, B_3 0.3929 -> new seeds 0.3929(0.0008)
+   pattern 510: EN 0.2952, B_3 0.3918 -> new seeds 0.3927(0.0007)
+   pattern 500: EN 0.2946, B_3 0.3917 -> new seeds 0.3914(0.0007)
+   pattern 504: EN 0.2950, B_3 0.3915 -> new seeds 0.3923(0.0006)
+   t 106
+p=800 alpha=40 k=16: 14 patterns annealed at density 20 (19 s), EN 0.4247 to 0.4262 (stored pattern, k=16: 0.4235); B_3 with the smooth profile: mean 0.1877, smallest 0.1859, largest 0.1898, error of one value 0.0008, scatter between patterns 0.0009, correlation with EN -0.25
+   stored weight 0.2020(0.0010); its pattern with the smooth profile 0.1905(0.0011), difference -0.0115(0.0008)
+   pattern 513: EN 0.4252, B_3 0.1898 -> new seeds 0.1914(0.0007)
+   pattern 504: EN 0.4250, B_3 0.1888 -> new seeds 0.1893(0.0008)
+   pattern 509: EN 0.4254, B_3 0.1886 -> new seeds 0.1912(0.0007)
+   pattern 511: EN 0.4256, B_3 0.1883 -> new seeds 0.1900(0.0008)
+   t 58
+p=800 alpha=40 k=16: 14 patterns annealed at density 80 (18 s), EN 0.4251 to 0.4263 (stored pattern, k=16: 0.4235); B_3 with the smooth profile: mean 0.1875, smallest 0.1855, largest 0.1893, error of one value 0.0009, scatter between patterns 0.0008, correlation with EN -0.73
+   stored weight 0.2020(0.0010); its pattern with the smooth profile 0.1905(0.0011), difference -0.0115(0.0008)
+   pattern 510: EN 0.4252, B_3 0.1893 -> new seeds 0.1897(0.0008)
+   pattern 509: EN 0.4251, B_3 0.1891 -> new seeds 0.1906(0.0008)
+   pattern 504: EN 0.4256, B_3 0.1884 -> new seeds 0.1902(0.0007)
+   pattern 505: EN 0.4258, B_3 0.1881 -> new seeds 0.1887(0.0008)
+   t 57

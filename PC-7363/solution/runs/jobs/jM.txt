@@ -1,0 +1,7 @@
+37.9 ../runs/Mstar_200_38.6.npy ../runs/Mcurve.jsonl 65536 18 1.5 300 200 weak
+38.2 ../runs/Mstar_200_38.6.npy ../runs/Mcurve.jsonl 65536 18 1.5 301 200 weak
+38.53 ../runs/Mstar_200_38.6.npy ../runs/Mcurve.jsonl 65536 18 1.5 302 200 weak
+39.0 ../runs/Mstar_200_38.6.npy ../runs/Mcurve.jsonl 65536 18 1.5 303 200 weak
+39.5 ../runs/Mstar_200_38.6.npy ../runs/Mcurve.jsonl 65536 18 1.5 304 200 weak
+40.0 ../runs/Mstar_200_38.6.npy ../runs/Mcurve.jsonl 65536 18 1.5 305 200 weak
+40.5 ../runs/Mstar_200_38.6.npy ../runs/Mcurve.jsonl 65536 18 1.5 306 200 weak

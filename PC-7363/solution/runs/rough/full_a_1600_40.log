@@ -1,0 +1,10 @@
+Thu Dec 31 17:51:35 UTC 2026
+p=1600 alpha=40 l=3 start localmax t=best step 0 U=16384 ns=15 eps=0.5 K=3
+  step 0: B_3 = 0.3893(0.0007), contact 2.42 1.91 1.80 1.78, empty 42, min 0.94  t 15
+     gradient: mean square 1.22e-04 (noise 3.1e-05), beta 0.00; line search 0.4: +0.0010  0.8: +0.0042  1.5: +0.0051  2.5: +0.0025  4: -0.0089  6: -0.0484 -> t = 1.63, gain 0.0048(0.0009)
+  step 1: B_3 = 0.3938(0.0007), contact 2.41 2.24 2.13 1.98, empty 42, min 1  t 84
+     gradient: mean square 5.97e-05 (noise 3.8e-05), beta 0.86; line search 0.4: +0.0000  0.8: -0.0003  1.5: -0.0048  2.5: -0.0211  4: -0.0745  6: -0.2125 -> t = 0.39, gain 0.0005(0.0006)
+  step 2: B_3 = 0.3941(0.0007), contact 2.45 2.36 2.22 2.06, empty 42, min 1.1  t 146
+     gradient: mean square 3.33e-05 (noise 2.7e-05), beta 0.00; line search 0.4: -0.0011  0.8: -0.0000  1.5: -0.0029  2.5: -0.0072  4: -0.0172  6: -0.0354 -> t = 0.00, gain -0.0000(0.0000)
+  step 3: B_3 = 0.3942(0.0007), contact 2.45 2.36 2.22 2.06, empty 42, min 1.1  t 211
+Thu Dec 31 17:55:06 UTC 2026

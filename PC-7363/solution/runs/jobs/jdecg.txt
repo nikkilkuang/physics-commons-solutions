@@ -1,0 +1,6 @@
+python3 decay2.py g1 cont:5.827,-0.286,-0.581,0.014,0.05 3200 37.5 16384 700 1 ../runs/rough/decay_g1.log
+python3 decay2.py g1 cont:5.827,-0.286,-0.581,0.014,0.05 3200 37.5 16384 700 2 ../runs/rough/decay_g1.log
+python3 decay2.py g1 cont:5.827,-0.286,-0.581,0.014,0.05 1600 37.5 32768 700 1 ../runs/rough/decay_g1.log
+python3 decay2.py g1 cont:5.827,-0.286,-0.581,0.014,0.05 1600 37.5 32768 700 2 ../runs/rough/decay_g1.log
+python3 decay2.py g1 cont:5.827,-0.286,-0.581,0.014,0.05 800 37.5 65536 700 1 ../runs/rough/decay_g1.log
+python3 decay2.py g1 cont:5.827,-0.286,-0.581,0.014,0.05 400 37.5 65536 700 1 ../runs/rough/decay_g1.log

@@ -1,0 +1,15 @@
+38.6 ../runs/fS_full.npy ../runs/fixa_more.jsonl 16384 75 3 501 200 weak
+38.6 ../runs/fS4.npy ../runs/fixa_more.jsonl 16384 75 3 502 200 weak
+38.6 ../runs/fa4.npy ../runs/fixa_more.jsonl 16384 75 3 503 200 weak
+38.6 1.0 ../runs/fixa_more.jsonl 16384 75 3 504 200 weak
+38.6 8.0 ../runs/fixa_more.jsonl 16384 75 3 505 200 weak
+39.6 wild:31 ../runs/fixa_more.jsonl 16384 75 3 506 200 weak
+39.6 wild:32 ../runs/fixa_more.jsonl 16384 75 3 507 200 weak
+39.6 wild:33 ../runs/fixa_more.jsonl 16384 75 3 508 200 weak
+39.6 wild:34 ../runs/fixa_more.jsonl 16384 75 3 509 200 weak
+39.6 ../runs/fS_full.npy ../runs/fixa_more.jsonl 16384 75 3 510 200 weak
+40.5 wild:35 ../runs/fixa_more.jsonl 16384 75 3 511 200 weak
+40.5 wild:36 ../runs/fixa_more.jsonl 16384 75 3 512 200 weak
+40.5 wild:37 ../runs/fixa_more.jsonl 16384 75 3 513 200 weak
+40.5 wild:38 ../runs/fixa_more.jsonl 16384 75 3 514 200 weak
+40.5 ../runs/fS_full.npy ../runs/fixa_more.jsonl 16384 75 3 515 200 weak

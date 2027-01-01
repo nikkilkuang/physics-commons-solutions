@@ -1,0 +1,11 @@
+p=3200 alpha=40 l=3 start localmax t=best step 2 U=8192 ns=15 eps=0.5 K=3
+  step 0: B_3 = 0.6137(0.0010), contact 2.19 1.96 1.91 1.80, empty 100, min 1.1  t 16
+     gradient: mean square 1.44e-04 (noise 8.4e-05), beta 0.00; line search 0.4: +0.0007  0.8: +0.0017  1.5: +0.0000  2.5: -0.0050  4: -0.0195  6: -0.0512 -> t = 0.76, gain 0.0013(0.0015)
+  step 1: B_3 = 0.6157(0.0010), contact 2.27 2.11 2.05 1.94, empty 100, min 1.1  t 107
+     gradient: mean square 9.96e-05 (noise 1.2e-04), beta 0.00; line search 0.4: +0.0020  0.8: +0.0019  1.5: -0.0044  2.5: -0.0314  4: -0.1076  6: -0.2946 -> t = 0.55, gain 0.0024(0.0013)
+  step 2: B_3 = 0.6187(0.0010), contact 2.42 2.28 2.20 2.08, empty 100, min 1.1  t 189
+     gradient: mean square 4.85e-05 (noise 7.8e-05), beta 0.80; line search 0.4: +0.0008  0.8: +0.0011  1.5: -0.0013  2.5: -0.0071  4: -0.0219  6: -0.0725 -> t = 0.44, gain 0.0001(0.0015)
+  step 3: B_3 = 0.6199(0.0010), contact 2.47 2.37 2.28 2.16, empty 100, min 1.1  t 264
+     gradient: mean square 1.62e-04 (noise 6.8e-05), beta 0.00; line search 0.4: -0.0070  0.8: -0.0054  1.5: -0.0175  2.5: -0.0358  4: -0.0756  6: -0.1399 -> t = 0.00, gain -0.0000(0.0000)
+  step 4: B_3 = 0.6184(0.0010), contact 2.47 2.37 2.28 2.16, empty 100, min 1.1  t 347
+Thu Dec 31 18:00:54 UTC 2026

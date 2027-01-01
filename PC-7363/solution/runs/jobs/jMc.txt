@@ -1,0 +1,13 @@
+38.3 ../runs/Mstart2_400.npy ../runs/Mcont.jsonl 65536 24 1.5 401 400 weak
+38.3 ../runs/Mstart2_800.npy ../runs/Mcont.jsonl 32768 36 1.5 402 800 weak
+38.3 ../runs/Mstart2_1600.npy ../runs/Mcont.jsonl 32768 36 1.5 403 1600 weak
+37.6 ../runs/Mstart2_400.npy ../runs/Mcont.jsonl 65536 24 1.5 404 400 weak
+37.6 ../runs/Mstart2_800.npy ../runs/Mcont.jsonl 32768 36 1.5 405 800 weak
+37.6 ../runs/Mstart2_1600.npy ../runs/Mcont.jsonl 32768 36 1.5 406 1600 weak
+38.3 sp3.5 ../runs/Mcont.jsonl 16384 60 2 407 800 weak
+38.3 sp1.2 ../runs/Mcont.jsonl 16384 60 2 408 800 weak
+38.3 sp2.2 ../runs/Mcont.jsonl 16384 60 2 409 1600 weak
+39.0 ../runs/Mstart2_800.npy ../runs/Mcont.jsonl 32768 36 1.5 410 800 weak
+39.0 ../runs/Mstart2_1600.npy ../runs/Mcont.jsonl 32768 36 1.5 411 1600 weak
+38.0 ../runs/Mstart2_800.npy ../runs/Mcont.jsonl 32768 36 1.5 412 800 weak
+38.0 ../runs/Mstart2_1600.npy ../runs/Mcont.jsonl 32768 36 1.5 413 1600 weak

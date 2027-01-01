@@ -1,0 +1,14 @@
+sh run_to.sh ../runs/rough/ub3t_400_43_0.log python3 ubmax.py 400 43 3 ../runs/rough/so3_400_0.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_43_1.log python3 ubmax.py 400 43 3 ../runs/rough/so3_400_1.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_43_2.log python3 ubmax.py 400 43 3 ../runs/rough/so3_400_2.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_43_3.log python3 ubmax.py 400 43 3 ../runs/rough/so3_400_3.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_43_4.log python3 ubmax.py 400 43 3 ../runs/rough/su3_400_41_0.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_43_5.log python3 ubmax.py 400 43 3 ../runs/rough/su3_400_41_1.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_43_6.log python3 ubmax.py 400 43 3 ../runs/rough/su3_400_41_2.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_44_0.log python3 ubmax.py 400 44 3 ../runs/rough/so3_400_0.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_44_1.log python3 ubmax.py 400 44 3 ../runs/rough/so3_400_1.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_44_2.log python3 ubmax.py 400 44 3 ../runs/rough/so3_400_2.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_44_3.log python3 ubmax.py 400 44 3 ../runs/rough/so3_400_3.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_44_4.log python3 ubmax.py 400 44 3 ../runs/rough/su3_400_41_0.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_44_5.log python3 ubmax.py 400 44 3 ../runs/rough/su3_400_41_1.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3
+sh run_to.sh ../runs/rough/ub3t_400_44_6.log python3 ubmax.py 400 44 3 ../runs/rough/su3_400_41_2.npy 16384 35 0.4 1 ../runs/rough/ub3.jsonl 32768 3

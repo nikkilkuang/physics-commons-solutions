@@ -1,0 +1,8 @@
+p=400 alpha=37.60 l=3 t=best start: contact 5.04 contact mass 0.0252
+  step 0: B_3 = 0.2945(0.0021)  contact 5.04, next 1.56 1.29 1.18, min 1.1  t 1
+     gradient (per step h) contact 0.0127(0.0011)  next -0.0005(0.0003)  e.2 -0.0015(0.0003)  e.6 -0.0018(0.0004)  e2 -0.0020(0.0006)  cos 0.0045(0.0006)  cos2 0.0036(0.0005)  2theta -0.0006(0.0001)  multiples -0.0000(0.0002)
+     predicted gain 0.0030, move contact +0.04 next -0.08 e.2 -0.04 e.6 -0.01 e2 -0.01 cos +0.01 cos2 +0.01 2theta -0.06 multiples +0.02
+  step 1: B_3 = 0.3025(0.0028)  contact 5.36, next 1.39 1.25 1.15, min 1  t 16
+     gradient (per step h) contact -0.0025(0.0008)  next -0.0004(0.0003)  e.2 0.0002(0.0004)  e.6 0.0004(0.0002)  e2 0.0003(0.0003)  cos -0.0000(0.0008)  cos2 -0.0006(0.0006)  2theta -0.0004(0.0002)  multiples -0.0003(0.0002)
+     predicted gain 0.0001, move contact -0.01 next -0.02 e.2 +0.01 e.6 +0.01 e2 -0.01 cos +0.00 cos2 +0.00 2theta -0.04 multiples -0.01
+  step 2: B_3 = 0.3017(0.0022)  contact 5.32, next 1.38 1.27 1.16, min 0.99  t 31

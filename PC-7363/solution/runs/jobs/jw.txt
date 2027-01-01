@@ -1,0 +1,15 @@
+38.6 ../runs/cont_wild2.npy ../runs/fixa_wild2.jsonl 16384 60 3 72 200 weak
+38.6 ../runs/cont_wild5.npy ../runs/fixa_wild2.jsonl 16384 60 3 75 200 weak
+38.6 ../runs/cont_wild8.npy ../runs/fixa_wild2.jsonl 16384 60 3 78 200 weak
+38.6 ../runs/cont_wild11.npy ../runs/fixa_wild2.jsonl 16384 60 3 81 200 weak
+38.6 ../runs/cont_wild14.npy ../runs/fixa_wild2.jsonl 16384 60 3 84 200 weak
+38.6 wild:17 ../runs/fixa_wild2.jsonl 16384 75 3 87 200 weak
+38.6 wild:20 ../runs/fixa_wild2.jsonl 16384 75 3 90 200 weak
+38.6 wild:23 ../runs/fixa_wild2.jsonl 16384 75 3 93 200 weak
+38.6 wild:26 ../runs/fixa_wild2.jsonl 16384 75 3 96 200 weak
+38.6 wild:29 ../runs/fixa_wild2.jsonl 16384 75 3 99 200 weak
+38.6 wild:16 ../runs/fixa_wild2.jsonl 16384 75 3 86 200 weak
+38.6 wild:18 ../runs/fixa_wild2.jsonl 16384 75 3 88 200 weak
+38.6 wild:19 ../runs/fixa_wild2.jsonl 16384 75 3 89 200 weak
+38.6 wild:21 ../runs/fixa_wild2.jsonl 16384 75 3 91 200 weak
+38.6 wild:22 ../runs/fixa_wild2.jsonl 16384 75 3 92 200 weak

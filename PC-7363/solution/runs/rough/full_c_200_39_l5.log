@@ -1,0 +1,6 @@
+p=200 alpha=39 l=5 start fullgrad(2.5) step 1 U=32768 ns=15 eps=0.5 K=3
+  step 0: B_5 = 0.2060(0.0006), contact 3.13 1.22 1.11 1.09, empty 0, min 1.1  t 4
+     gradient: mean square 1.13e-06 (noise 8.8e-07), weights of the noisiest modes 0.0 0.3 0.1 0.0 0.0, beta 0.00; line search 0.4: +0.0000  0.8: +0.0001  1.5: +0.0000  2.5: -0.0000  4: -0.0001  6: -0.0003 -> t = 1.11, gain 0.0001(0.0000)
+  step 1: B_5 = 0.2064(0.0006), contact 3.13 1.22 1.11 1.08, empty 0, min 1.1  t 25
+     gradient: mean square 1.60e-07 (noise 6.4e-07), weights of the noisiest modes 0.0 0.0 0.0 0.0 0.3, beta 0.00; line search 0.4: -0.0000  0.8: -0.0000  1.5: -0.0000  2.5: -0.0001  4: -0.0001  6: -0.0001 -> t = 0.00, gain 0.0000(0.0000)
+  step 2: B_5 = 0.2073(0.0006), contact 3.13 1.22 1.11 1.08, empty 0, min 1.1  t 46

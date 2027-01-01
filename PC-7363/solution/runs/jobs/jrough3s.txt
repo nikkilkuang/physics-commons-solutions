@@ -1,0 +1,12 @@
+sh run_to.sh ../runs/rough/ub3s_400_37.6.log python3 ubmax.py 400 37.6 3 ../runs/rough/sm6_400.npy 16384 35 0.3 1 ../runs/rough/ub3.jsonl 32768 4
+sh run_to.sh ../runs/rough/ub3s_400_38.log python3 ubmax.py 400 38 3 ../runs/rough/sm6_400.npy 16384 35 0.3 1 ../runs/rough/ub3.jsonl 32768 4
+sh run_to.sh ../runs/rough/ub3s_400_38.5.log python3 ubmax.py 400 38.5 3 ../runs/rough/sm6_400.npy 16384 35 0.3 1 ../runs/rough/ub3.jsonl 32768 4
+sh run_to.sh ../runs/rough/ub3s_800_37.6.log python3 ubmax.py 800 37.6 3 ../runs/rough/sm6_800.npy 16384 35 0.3 1 ../runs/rough/ub3.jsonl 32768 4
+sh run_to.sh ../runs/rough/ub3s_800_38.log python3 ubmax.py 800 38 3 ../runs/rough/sm6_800.npy 16384 35 0.3 1 ../runs/rough/ub3.jsonl 32768 4
+sh run_to.sh ../runs/rough/ub3s_800_38.5.log python3 ubmax.py 800 38.5 3 ../runs/rough/sm6_800.npy 16384 35 0.3 1 ../runs/rough/ub3.jsonl 32768 4
+sh run_to.sh ../runs/rough/ub3s_1600_37.6.log python3 ubmax.py 1600 37.6 3 ../runs/rough/sm6_1600.npy 16384 35 0.3 1 ../runs/rough/ub3.jsonl 32768 4
+sh run_to.sh ../runs/rough/ub3s_1600_38.log python3 ubmax.py 1600 38 3 ../runs/rough/sm6_1600.npy 16384 35 0.3 1 ../runs/rough/ub3.jsonl 32768 4
+sh run_to.sh ../runs/rough/ub3s_1600_38.5.log python3 ubmax.py 1600 38.5 3 ../runs/rough/sm6_1600.npy 16384 35 0.3 1 ../runs/rough/ub3.jsonl 32768 4
+sh run_to.sh ../runs/rough/ub3s_3200_37.6.log python3 ubmax.py 3200 37.6 3 ../runs/rough/sm6_3200.npy 8192 35 0.3 1 ../runs/rough/ub3.jsonl 16384 4
+sh run_to.sh ../runs/rough/ub3s_3200_38.log python3 ubmax.py 3200 38 3 ../runs/rough/sm6_3200.npy 8192 35 0.3 1 ../runs/rough/ub3.jsonl 16384 4
+sh run_to.sh ../runs/rough/ub3s_3200_38.5.log python3 ubmax.py 3200 38.5 3 ../runs/rough/sm6_3200.npy 8192 35 0.3 1 ../runs/rough/ub3.jsonl 16384 4

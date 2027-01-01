@@ -1,0 +1,14 @@
+flat c=1.0 200 36.5 65536 0.03 1 ../runs/fullcurve.jsonl
+fopt opt 200 40.0 65536 0.03 1 ../runs/fullcurve.jsonl
+f1 c=2.5 200 41.0 65536 0.03 1 ../runs/fullcurve.jsonl
+f2 c=4.6 200 35.0 65536 0.03 1 ../runs/fullcurve.jsonl
+fa4 file:../runs/fa4.npy 200 41.0 65536 0.03 1 ../runs/fullcurve.jsonl
+fS4 file:../runs/fS4.npy 200 35.0 65536 0.03 1 ../runs/fullcurve.jsonl
+fS file:../runs/fS_full.npy 200 33.0 65536 0.03 1 ../runs/fullcurve.jsonl
+flat c=1.0 200 36.5 65536 0.03 2 ../runs/fullcurve.jsonl
+fopt opt 200 40.0 65536 0.03 2 ../runs/fullcurve.jsonl
+f1 c=2.5 200 41.0 65536 0.03 2 ../runs/fullcurve.jsonl
+f2 c=4.6 200 35.0 65536 0.03 2 ../runs/fullcurve.jsonl
+fa4 file:../runs/fa4.npy 200 41.0 65536 0.03 2 ../runs/fullcurve.jsonl
+fS4 file:../runs/fS4.npy 200 35.0 65536 0.03 2 ../runs/fullcurve.jsonl
+fS file:../runs/fS_full.npy 200 33.0 65536 0.03 2 ../runs/fullcurve.jsonl

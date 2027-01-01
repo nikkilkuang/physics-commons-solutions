@@ -1,0 +1,8 @@
+../runs/fa4.npy 39.3 20000 160 80 1
+../runs/fa4.npy 39.3 20000 160 80 2
+../runs/fa4.npy 39.3 20000 160 80 3
+../runs/fa4.npy 38.7 20000 260 20 4
+../runs/fS_full.npy 31.4 20000 160 80 1
+../runs/fS_full.npy 31.4 20000 160 80 2
+../runs/fS_full.npy 31.4 20000 160 80 3
+../runs/fS_full.npy 30.8 20000 260 20 4

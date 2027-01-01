@@ -1,0 +1,10 @@
+env SEED=1 BLLIB=libbl_p8192.so LOG=../runs/rough/plant6400.log python3 plant.py step400 ../runs/rough/h80_p400.npy 16 8192 40 21 20.5 22
+env SEED=2 BLLIB=libbl_p8192.so LOG=../runs/rough/plant6400.log python3 plant.py step400 ../runs/rough/h80_p400.npy 16 8192 40 21 20.5 22
+env SEED=1 BLLIB=libbl_p8192.so LOG=../runs/rough/plant6400.log python3 plant.py step400 ../runs/rough/h80_p400.npy 8 16384 40 21 20.5 22
+env SEED=2 BLLIB=libbl_p8192.so LOG=../runs/rough/plant6400.log python3 plant.py step400 ../runs/rough/h80_p400.npy 8 16384 40 21 20.5 22
+env SEED=1 BLLIB=libbl_p8192.so LOG=../runs/rough/plant6400.log python3 plant.py step400 ../runs/rough/h80_p400.npy 4 16384 40 21 20.5 22
+env SEED=2 BLLIB=libbl_p8192.so LOG=../runs/rough/plant6400.log python3 plant.py step400 ../runs/rough/h80_p400.npy 4 16384 40 21 20.5 22
+env SEED=1 BLLIB=libbl_p8192.so LOG=../runs/rough/plant6400.log python3 plant.py step400 ../runs/rough/h80_p400.npy 2 32768 40 21 20.5 22
+env SEED=2 BLLIB=libbl_p8192.so LOG=../runs/rough/plant6400.log python3 plant.py step400 ../runs/rough/h80_p400.npy 2 32768 40 21 20.5 22
+env SEED=1 BLLIB=libbl_p8192.so LOG=../runs/rough/plant6400.log python3 plant.py step400 ../runs/rough/h80_p400.npy 1 32768 40 21 20.5 22
+env SEED=2 BLLIB=libbl_p8192.so LOG=../runs/rough/plant6400.log python3 plant.py step400 ../runs/rough/h80_p400.npy 1 32768 40 21 20.5 22

@@ -1,0 +1,2 @@
+sh run_to.sh ../runs/ubl6_60.log python3 ubmax.py 3200 37.95 6 22 8192 40 0.4 1 ../runs/ubmax6.jsonl 16384 4
+sh run_to.sh ../runs/ubl6_61.log python3 ubmax.py 3200 38.7 6 22 8192 40 0.4 1 ../runs/ubmax6.jsonl 16384 4

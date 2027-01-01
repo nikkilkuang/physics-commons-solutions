@@ -1,0 +1,9 @@
+python3 maskopt.py 3200 37.6 80 3 200000 4096 30 ../runs/rough/opt.jsonl
+python3 maskopt.py 3200 37.6 90 3 200000 4096 30 ../runs/rough/opt.jsonl
+python3 maskopt.py 3200 37.6 100 3 200000 4096 30 ../runs/rough/opt.jsonl
+python3 maskopt.py 3200 37.6 120 3 200000 4096 30 ../runs/rough/opt.jsonl
+python3 maskopt.py 1600 37.6 34 3 200000 4096 30 ../runs/rough/opt.jsonl
+python3 maskopt.py 1600 37.6 39 3 200000 4096 30 ../runs/rough/opt.jsonl
+python3 maskopt.py 1600 37.6 50 3 200000 4096 30 ../runs/rough/opt.jsonl
+python3 maskopt.py 800 37.6 12 3 200000 4096 30 ../runs/rough/opt.jsonl
+python3 maskopt.py 800 37.6 14 3 200000 4096 30 ../runs/rough/opt.jsonl

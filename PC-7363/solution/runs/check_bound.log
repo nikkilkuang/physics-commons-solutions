@@ -1,0 +1,19 @@
+second differences of L for 400 random pairs of degraded experiments: min 2.733e-07, negative: 0
+p=4 derivative of B along a degradation path: finite difference -0.00049994, formula -0.00049994
+p=5 derivative of B along a degradation path: finite difference -0.00014172, formula -0.00014172
+p=4 alpha=0.10: B0=0.03501750 (information form 0.03501750), atoms of P1 60, B1=0.00019234, B0>=B1: True
+p=3 alpha=0.15: B0=0.03551939 (information form 0.03551939), atoms of P1 136, B1=0.00008530, B0>=B1: True
+p=3 alpha=0.25: B0=0.09208688 (information form 0.09208687), atoms of P1 4, B1=0.00108464, B0>=B1: True
+p=3: B(P)=0.0027230, information form 0.0027230
+p=4: B(P)=0.0017038, information form 0.0017038
+p=5: B(P)=0.0004613, information form 0.0004613
+density dependence at fixed P:
+p=3: atoms 39, dB/da finite difference 0.00062, formula 0.00062 | L(F(P),P)=0.00003 <= L(P,P)=0.00068: True | B_a=0.000066 <= B_a'+(a'-a)L=0.000145: True
+p=3: atoms 4, dB/da finite difference 0.00260, formula 0.00260 | L(F(P),P)=0.00022 <= L(P,P)=0.00303: True | B_a=0.000289 <= B_a'+(a'-a)L=0.000853: True
+p=4: atoms 24, dB/da finite difference 0.00181, formula 0.00180 | L(F(P),P)=0.00016 <= L(P,P)=0.00213: True | B_a=0.000120 <= B_a'+(a'-a)L=0.000278: True
+density dependence of B_0:
+p=3: derivative of E log Z, finite difference [0.01365 0.02857 0.04437 0.0607  0.07732], formula [0.01365 0.02857 0.04437 0.0607  0.07732], increasing: True | B_0/a: [0.24033 0.23316 0.22565 0.21787 0.2099 ], decreasing: True
+p=3: derivative of E log Z, finite difference [0.02763 0.06161 0.0997  0.1402  0.18176], formula [0.02763 0.06161 0.0997  0.1402  0.18176], increasing: True | B_0/a: [0.39229 0.37678 0.35955 0.34107 0.32176], decreasing: True
+p=4: derivative of E log Z, finite difference [0.04761 0.09055 0.12969 0.16568 0.19902], formula [0.04761 0.09055 0.12969 0.16568 0.19903], increasing: True | B_0/a: [0.35018 0.32758 0.30639 0.28641 0.2675 ], decreasing: True
+p=5: derivative of E log Z, finite difference [0.02312 0.04521 0.06633 0.08654 0.10591], formula [0.02312 0.04521 0.06633 0.08654 0.10593], increasing: True | B_0/a: [0.30637 0.29507 0.28411 0.27346 0.26311], decreasing: True
+D(f) - 2 L(delta_0,P) + L(P,P) for 400 random laws P: min 3.189e-06 (>= 0 required)

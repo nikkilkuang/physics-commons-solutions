@@ -1,0 +1,4 @@
+file:../runs/g1_p800.npy 800 38.1 65536 60 60 1 ../runs/fixval.jsonl
+file:../runs/g1_p800.npy 800 38.1 65536 60 60 2 ../runs/fixval.jsonl
+file:../runs/g2_p800.npy 800 32.2 65536 60 60 1 ../runs/fixval.jsonl
+file:../runs/g2_p800.npy 800 32.2 65536 60 60 2 ../runs/fixval.jsonl

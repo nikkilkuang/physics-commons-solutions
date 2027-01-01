@@ -1,0 +1,16 @@
+800 37.7 2 spike:80:20 16384 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2
+800 37.7 2 spike:200:20 16384 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2
+800 37.7 2 spike:60,140,300:12 16384 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2
+800 37.7 2 spike:41,44,48:8 16384 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2
+800 37.7 2 wild:1 16384 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2
+800 37.7 2 wild:2 16384 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2
+800 37.7 2 holes:1 16384 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2
+800 37.7 2 1 16384 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2
+1600 37.7 2 spike:160:40 8192 60 0.4 3 ../runs/ubstart_c.jsonl 32768 2
+1600 37.7 2 spike:400:40 8192 60 0.4 3 ../runs/ubstart_c.jsonl 32768 2
+1600 37.7 2 wild:3 8192 60 0.4 3 ../runs/ubstart_c.jsonl 32768 2
+1600 37.7 2 1 8192 60 0.4 3 ../runs/ubstart_c.jsonl 32768 2
+400 37.7 2 spike:40:12 32768 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2
+400 37.7 2 spike:100:12 32768 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2
+400 37.7 2 wild:4 32768 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2
+400 37.7 2 holes:2 32768 60 0.4 3 ../runs/ubstart_c.jsonl 65536 2

@@ -1,0 +1,4 @@
+sh run_to.sh ../runs/rough/bcheck_400.log python3 bcheck_fine.py 400 6 ../runs/rough/ub3.jsonl 37.6
+sh run_to.sh ../runs/rough/bcheck_800.log python3 bcheck_fine.py 800 8 ../runs/rough/ub3.jsonl 37.6
+sh run_to.sh ../runs/rough/bcheck_1600.log python3 bcheck_fine.py 1600 12 ../runs/rough/ub3.jsonl 37.6
+sh run_to.sh ../runs/rough/bcheck_3200.log python3 bcheck_fine.py 3200 16 ../runs/rough/ub3.jsonl 37.6

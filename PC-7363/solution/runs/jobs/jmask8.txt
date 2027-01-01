@@ -1,0 +1,10 @@
+38 random 19 401 1 ../runs/rough/mask1600.jsonl 1600 4096 30
+38 random 19 400 1 ../runs/rough/mask1600.jsonl 1600 4096 30
+38.5 random 1 400 1 ../runs/rough/mask400.jsonl 400 4096 30
+40 random 1 400 1 ../runs/rough/mask400.jsonl 400 4096 30
+38.5 random 1 401 1 ../runs/rough/mask400.jsonl 400 4096 30
+40 random 1 401 1 ../runs/rough/mask400.jsonl 400 4096 30
+38.5 random 1 402 1 ../runs/rough/mask400.jsonl 400 4096 30
+40 random 1 402 1 ../runs/rough/mask400.jsonl 400 4096 30
+38.5 random 1 403 1 ../runs/rough/mask400.jsonl 400 4096 30
+40 random 1 403 1 ../runs/rough/mask400.jsonl 400 4096 30

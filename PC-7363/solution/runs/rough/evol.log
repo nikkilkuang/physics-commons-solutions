@@ -1,0 +1,55 @@
+p=400 a=37.6 start 5 trial 20: B0=0.6837 accepted 2 empty 3 t 92
+p=400 a=37.6 start 1 trial 20: B0=0.6848 accepted 0 empty 3 t 94
+p=400 a=37.6 start 2 trial 20: B0=0.6860 accepted 1 empty 3 t 95
+p=400 a=37.6 start 3 trial 20: B0=0.6858 accepted 1 empty 3 t 98
+p=400 a=37.6 start 0 trial 20: B0=0.6831 accepted 3 empty 2 t 99
+p=400 a=37.6 start 4 trial 20: B0=0.6843 accepted 0 empty 3 t 102
+p=400 a=37.6 start 2 trial 40: B0=0.6860 accepted 1 empty 3 t 163
+p=400 a=37.6 start 5 trial 40: B0=0.6837 accepted 2 empty 3 t 164
+p=400 a=37.6 start 1 trial 40: B0=0.6848 accepted 0 empty 3 t 166
+p=400 a=37.6 start 3 trial 40: B0=0.6858 accepted 1 empty 3 t 171
+p=400 a=37.6 start 0 trial 40: B0=0.6835 accepted 5 empty 3 t 172
+p=400 a=37.6 start 4 trial 40: B0=0.6843 accepted 0 empty 3 t 178
+p=800 a=37.6 start 2 trial 20: B0=0.9257 accepted 2 empty 9 t 187
+p=800 a=37.6 start 3 trial 20: B0=0.9264 accepted 3 empty 9 t 195
+p=800 a=37.6 start 1 trial 20: B0=0.9269 accepted 5 empty 9 t 196
+p=400 a=37.6 start 2 trial 60: B0=0.6860 accepted 1 empty 3 t 237
+p=400 a=37.6 start 5 trial 60: B0=0.6837 accepted 2 empty 3 t 238
+p=400 a=37.6 start 0 trial 60: B0=0.6835 accepted 5 empty 3 t 239
+p=400 a=37.6 start 1 trial 60: B0=0.6848 accepted 0 empty 3 t 240
+p=400 a=37.6 start 3 trial 60: B0=0.6858 accepted 1 empty 3 t 240
+p=400 a=37.6 start 4 trial 60: B0=0.6843 accepted 0 empty 3 t 247
+FINAL p=400 a=37.6 start 2: B0 0.6815(0.0012) k=3 -> 0.6798(0.0012) k=3, 1 of 60 trials accepted, t 248
+p=800 a=37.6 start 4 trial 20: B0=0.9317 accepted 3 empty 10 t 249
+FINAL p=400 a=37.6 start 5: B0 0.6808(0.0012) k=3 -> 0.6813(0.0012) k=3, 2 of 60 trials accepted, t 250
+FINAL p=400 a=37.6 start 0: B0 0.6789(0.0013) k=2 -> 0.6815(0.0012) k=3, 5 of 60 trials accepted, t 252
+FINAL p=400 a=37.6 start 1: B0 0.6804(0.0012) k=3 -> 0.6821(0.0012) k=3, 0 of 60 trials accepted, t 253
+FINAL p=400 a=37.6 start 3: B0 0.6810(0.0012) k=3 -> 0.6817(0.0012) k=3, 1 of 60 trials accepted, t 253
+p=800 a=37.6 start 0 trial 20: B0=0.9268 accepted 1 empty 9 t 255
+FINAL p=400 a=37.6 start 4: B0 0.6807(0.0012) k=3 -> 0.6800(0.0012) k=3, 0 of 60 trials accepted, t 258
+p=800 a=37.6 start 2 trial 40: B0=0.9257 accepted 2 empty 9 t 331
+p=400 a=37.6 start 6 trial 20: B0=0.6818 accepted 2 empty 2 t 83
+p=400 a=37.6 start 7 trial 20: B0=0.6826 accepted 1 empty 2 t 89
+FINAL p=800 a=37.6 start 2: B0 0.9231(0.0013) k=9 -> 0.9251(0.0013) k=9, 2 of 40 trials accepted, t 359
+p=800 a=37.6 start 3 trial 40: B0=0.9264 accepted 3 empty 9 t 361
+p=800 a=37.6 start 1 trial 40: B0=0.9308 accepted 6 empty 9 t 373
+FINAL p=800 a=37.6 start 3: B0 0.9232(0.0013) k=8 -> 0.9252(0.0013) k=9, 3 of 40 trials accepted, t 385
+p=1600 a=37.6 start 3 trial 20: B0=1.2053 accepted 2 empty 24 t 396
+FINAL p=800 a=37.6 start 1: B0 0.9182(0.0013) k=9 -> 0.9263(0.0013) k=9, 6 of 40 trials accepted, t 398
+p=400 a=37.6 start 6 trial 40: B0=0.6818 accepted 2 empty 2 t 158
+p=1600 a=37.6 start 1 trial 20: B0=1.2064 accepted 4 empty 26 t 409
+p=400 a=37.6 start 7 trial 40: B0=0.6826 accepted 1 empty 2 t 160
+p=1600 a=37.6 start 0 trial 20: B0=1.2127 accepted 3 empty 24 t 415
+p=1600 a=37.6 start 2 trial 20: B0=1.2046 accepted 6 empty 26 t 425
+p=800 a=37.6 start 4 trial 40: B0=0.9317 accepted 3 empty 10 t 432
+p=800 a=37.6 start 0 trial 40: B0=0.9281 accepted 2 empty 9 t 437
+FINAL p=800 a=37.6 start 4: B0 0.9247(0.0013) k=9 -> 0.9285(0.0012) k=10, 3 of 40 trials accepted, t 461
+FINAL p=800 a=37.6 start 0: B0 0.9206(0.0013) k=9 -> 0.9272(0.0013) k=9, 2 of 40 trials accepted, t 467
+p=400 a=37.6 start 6 trial 60: B0=0.6844 accepted 5 empty 3 t 227
+p=400 a=37.6 start 7 trial 60: B0=0.6826 accepted 1 empty 2 t 227
+FINAL p=400 a=37.6 start 6: B0 0.6768(0.0013) k=2 -> 0.6815(0.0012) k=3, 5 of 60 trials accepted, t 237
+FINAL p=400 a=37.6 start 7: B0 0.6793(0.0012) k=3 -> 0.6785(0.0013) k=2, 1 of 60 trials accepted, t 237
+FINAL p=1600 a=37.6 start 3: B0 1.1987(0.0013) k=24 -> 1.2067(0.0013) k=24, 3 of 30 trials accepted, t 598
+FINAL p=1600 a=37.6 start 0: B0 1.2079(0.0013) k=24 -> 1.2075(0.0013) k=24, 3 of 30 trials accepted, t 601
+FINAL p=1600 a=37.6 start 1: B0 1.2020(0.0013) k=26 -> 1.2080(0.0013) k=26, 4 of 30 trials accepted, t 615
+FINAL p=1600 a=37.6 start 2: B0 1.2026(0.0013) k=26 -> 1.2024(0.0014) k=23, 9 of 30 trials accepted, t 636

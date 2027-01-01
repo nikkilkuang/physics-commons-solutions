@@ -1,0 +1,15 @@
+../runs/fixa_wild2.jsonl wild:20 15 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl wild:21 15 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl wild:19 20 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl wild:19 30 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl wild:19 35 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl wild:19 15 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl ../runs/cont_wild8.npy 20 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl wild:19 25 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl ../runs/cont_wild11.npy 10 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl ../runs/cont_wild5.npy 10 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl wild:19 40 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl wild:18 45 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl wild:18 40 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl ../runs/cont_wild14.npy 25 38.6 32768 40 30 5 ../runs/evalfix.jsonl
+../runs/fixa_wild2.jsonl wild:22 20 38.6 32768 40 30 5 ../runs/evalfix.jsonl

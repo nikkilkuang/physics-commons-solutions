@@ -1,0 +1,16 @@
+60 random 0 300 1 ../runs/rough/mask3200.jsonl 3200 1024 40
+60 random 10 300 1 ../runs/rough/mask3200.jsonl 3200 1024 40
+60 random 20 300 1 ../runs/rough/mask3200.jsonl 3200 1024 40
+56 random 0 300 1 ../runs/rough/mask1600.jsonl 1600 2048 40
+56 random 4 300 1 ../runs/rough/mask1600.jsonl 1600 2048 40
+56 random 8 300 1 ../runs/rough/mask1600.jsonl 1600 2048 40
+48 random 0 300 1 ../runs/rough/mask400.jsonl 400 4096 30
+52 random 0 300 1 ../runs/rough/mask800.jsonl 800 2048 35
+60 random 0 301 1 ../runs/rough/mask3200.jsonl 3200 1024 40
+60 random 10 301 1 ../runs/rough/mask3200.jsonl 3200 1024 40
+60 random 20 301 1 ../runs/rough/mask3200.jsonl 3200 1024 40
+56 random 0 301 1 ../runs/rough/mask1600.jsonl 1600 2048 40
+56 random 4 301 1 ../runs/rough/mask1600.jsonl 1600 2048 40
+56 random 8 301 1 ../runs/rough/mask1600.jsonl 1600 2048 40
+48 random 0 301 1 ../runs/rough/mask400.jsonl 400 4096 30
+52 random 0 301 1 ../runs/rough/mask800.jsonl 800 2048 35

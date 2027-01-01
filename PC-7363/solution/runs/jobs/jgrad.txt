@@ -1,0 +1,5 @@
+sh run_to.sh ../runs/gradcheck_fopt.log python3 gradcheck.py fopt opt 38.2 0.915 65536
+sh run_to.sh ../runs/gradcheck_f1.log python3 gradcheck.py f1 c=2.5 39.0 0.891 65536
+sh run_to.sh ../runs/gradcheck_f2.log python3 gradcheck.py f2 c=4.6 33.2 0.889 65536
+sh run_to.sh ../runs/gradcheck_fS.log python3 gradcheck.py fS file:../runs/fS_full.npy 31.8 0.89 65536
+sh run_to.sh ../runs/gradcheck_fa4.log python3 gradcheck.py fa4 file:../runs/fa4.npy 39.5 0.90 65536

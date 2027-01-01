@@ -1,0 +1,14 @@
+38.9 .425 white 1 10 8192 ../runs/segball.jsonl
+38.9 .425 white 11 20 8192 ../runs/segball.jsonl
+38.9 .425 smooth3 1 10 8192 ../runs/segball.jsonl
+38.9 .425 smooth3 11 20 8192 ../runs/segball.jsonl
+38.9 .425 smooth10 1 10 8192 ../runs/segball.jsonl
+38.9 .425 smooth10 11 20 8192 ../runs/segball.jsonl
+38.9 .425 smooth30 1 10 8192 ../runs/segball.jsonl
+38.9 .425 smooth30 11 20 8192 ../runs/segball.jsonl
+38.9 .425 spikes 1 10 8192 ../runs/segball.jsonl
+38.9 .425 spikes 11 20 8192 ../runs/segball.jsonl
+38.9 .425 contact 1 10 8192 ../runs/segball.jsonl
+38.9 .425 contact 11 20 8192 ../runs/segball.jsonl
+38.9 .425 holes 1 10 8192 ../runs/segball.jsonl
+38.9 .425 holes 11 20 8192 ../runs/segball.jsonl

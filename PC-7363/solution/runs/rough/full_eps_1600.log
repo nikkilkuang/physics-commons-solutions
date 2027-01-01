@@ -1,0 +1,10 @@
+p=1600 alpha=40 l=3 localmax t=best step 0, U=16384 x 60: responses at eps (im1 of fullgrad), projected on the normalized parts of the derivative
+  along part 0, k = 1: eps 0.7: -0.681(0.005)  eps 0.5: -0.656(0.005)  eps 0.35: -0.635(0.005)  eps 0.25: -0.617(0.005)   exponential fit: -0.586 exp(0.22 eps)
+  along part 0, k = 2: eps 0.7: -0.879(0.008)  eps 0.5: -0.761(0.007)  eps 0.35: -0.677(0.009)  eps 0.25: -0.616(0.010)   exponential fit: -0.511 exp(0.78 eps)
+  along part 0, k = 3: eps 0.7: -1.098(0.012)  eps 0.5: -0.759(0.011)  eps 0.35: -0.539(0.013)  eps 0.25: -0.447(0.019)   exponential fit: -0.270 exp(2.02 eps)
+  along part 1, k = 1: eps 0.7: 0.766(0.005)  eps 0.5: 0.733(0.005)  eps 0.35: 0.706(0.005)  eps 0.25: 0.684(0.005)   exponential fit: 0.646 exp(0.25 eps)
+  along part 1, k = 2: eps 0.7: 0.995(0.008)  eps 0.5: 0.851(0.007)  eps 0.35: 0.751(0.009)  eps 0.25: 0.680(0.011)   exponential fit: 0.556 exp(0.84 eps)
+  along part 1, k = 3: eps 0.7: 1.247(0.013)  eps 0.5: 0.846(0.012)  eps 0.35: 0.595(0.013)  eps 0.25: 0.493(0.020)   exponential fit: 0.291 exp(2.09 eps)
+  along part 2, k = 1: eps 0.7: 0.754(0.005)  eps 0.5: 0.723(0.005)  eps 0.35: 0.697(0.005)  eps 0.25: 0.675(0.005)   exponential fit: 0.638 exp(0.24 eps)
+  along part 2, k = 2: eps 0.7: 0.979(0.008)  eps 0.5: 0.840(0.007)  eps 0.35: 0.742(0.009)  eps 0.25: 0.674(0.011)   exponential fit: 0.552 exp(0.83 eps)
+  along part 2, k = 3: eps 0.7: 1.228(0.013)  eps 0.5: 0.837(0.012)  eps 0.35: 0.589(0.013)  eps 0.25: 0.488(0.020)   exponential fit: 0.289 exp(2.08 eps)

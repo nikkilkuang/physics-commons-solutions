@@ -1,0 +1,47 @@
+designs: 360 new, 90 + 90 old; largest |q - Q| 0.0026, designs with more than .01: 0
+1. raw folds: minimum inside the window 527 of 540; alpha_KS > alpha_d for 517 of them; rms residual of alpha: median 0.073; Q_d 0.800 to 0.921
+   largest alpha_d among the admissible designs:
+     new psi [ 5.68 -0.3  -0.39 -0.01] alpha_d 37.71 Sigma_d 0.107 Q_d 0.90 KS 39.4
+     a   psi [ 4.98  0.06 -0.57  0.02] alpha_d 37.68 Sigma_d 0.084 Q_d 0.89 KS 43.3
+     new psi [ 5.23 -0.07 -0.53  0.03] alpha_d 37.64 Sigma_d 0.107 Q_d 0.89 KS 45.9
+     new psi [ 5.34 -0.28 -0.43  0.05] alpha_d 37.63 Sigma_d 0.121 Q_d 0.88 KS 44.7
+     new psi [ 6.13 -0.24 -0.57  0.01] alpha_d 37.63 Sigma_d 0.106 Q_d 0.91 KS 42.0
+     a   psi [ 5.46 -0.29 -0.5   0.05] alpha_d 37.60 Sigma_d 0.111 Q_d 0.88 KS 42.5
+   largest Sigma_d among the admissible designs:
+     new psi [ 9.73  0.29 -0.45  0.03] alpha_d 31.91 Sigma_d 0.435 Q_d 0.88 KS 96.9
+     new psi [ 9.9  -0.07 -0.35  0.02] alpha_d 32.33 Sigma_d 0.430 Q_d 0.88 KS 94.5
+     new psi [ 8.71  0.39 -0.37  0.04] alpha_d 32.56 Sigma_d 0.428 Q_d 0.88 KS 92.8
+     new psi [ 9.56  0.15 -0.38  0.01] alpha_d 32.29 Sigma_d 0.427 Q_d 0.89 KS 100.0
+     new psi [ 9.22  0.35 -0.22  0.  ] alpha_d 31.98 Sigma_d 0.427 Q_d 0.88 KS 103.0
+     new psi [ 1.062e+01  1.200e-01 -4.700e-01 -1.000e-02] alpha_d 31.34 Sigma_d 0.426 Q_d 0.88 KS 83.5
+   admissible designs with raw alpha_d >= 36.0: 131, largest Sigma_d 0.296
+   admissible designs with raw alpha_d >= 36.5: 107, largest Sigma_d 0.276
+   admissible designs with raw alpha_d >= 37.0: 63, largest Sigma_d 0.220
+   admissible designs with raw alpha_d >= 37.3: 28, largest Sigma_d 0.187
+   admissible designs with raw alpha_d >= 37.5: 9, largest Sigma_d 0.130
+   admissible designs with raw Sigma_d >= 0.36: 206, largest alpha_d 34.78
+   admissible designs with raw Sigma_d >= 0.38: 152, largest alpha_d 34.38
+   admissible designs with raw Sigma_d >= 0.40: 97, largest alpha_d 33.66
+   admissible designs with raw Sigma_d >= 0.42: 27, largest alpha_d 32.58
+2. older surfaces on new designs inside their regions
+   region of the alpha_d fit: 85 designs; rms of measured - predicted: alpha at fixed overlap 0.171 (leave-one-out 0.130), Sigma 0.0096 (0.0096); alpha_d 0.137 (mean -0.027), Sigma_d 0.0079 (mean +0.0005)
+   region of the Sigma_d fit: 162 designs; rms of measured - predicted: alpha at fixed overlap 0.072 (leave-one-out 0.089), Sigma 0.0101 (0.0103); alpha_d 0.040 (mean -0.014), Sigma_d 0.0063 (mean +0.0023)
+   new designs in neither region: 115 of 360; there the largest raw alpha_d is 37.71, the largest Sigma_d 0.430 (admissible ones)
+3. one surface over the whole box
+   degree 3, 35 terms, 540 designs: leave-one-out rms alpha 0.302, Sigma 0.0118; median absolute value 0.154, 0.0072
+   max of alpha, alpha_KS >= 1.05 alpha_d: psi [ 4.638e+00 -3.000e-01 -3.890e-01  2.000e-03] alpha_d 37.554 Sigma_d 0.0430 Q_d 0.879 KS 39.4 edges ['B1-']; bootstrap sd psi [0.176 0.092 0.093 0.012] alpha_d 0.141 Sigma_d 0.0273
+   max of alpha, alpha_KS >= 1.00 alpha_d: psi [ 4.625e+00 -3.000e-01 -3.880e-01 -4.000e-03] alpha_d 37.565 Sigma_d 0.0336 Q_d 0.880 KS 37.6 edges ['B1-']
+   max of sigma, alpha_KS >= 1.05 alpha_d: psi [11.049 -0.3   -0.269  0.013] alpha_d 31.441 Sigma_d 0.4232 Q_d 0.885 KS 110.3 edges ['B1-']; bootstrap sd psi [0.141 0.152 0.089 0.008] alpha_d 0.133 Sigma_d 0.0016
+   max of sigma, alpha_KS >= 1.00 alpha_d: psi [11.055 -0.3   -0.27   0.013] alpha_d 31.436 Sigma_d 0.4232 Q_d 0.885 KS 110.4 edges ['B1-']
+   degree 4, 70 terms, 540 designs: leave-one-out rms alpha 0.151, Sigma 0.0097; median absolute value 0.070, 0.0062
+   max of alpha, alpha_KS >= 1.05 alpha_d: psi [ 5.217e+00 -3.000e-01 -3.740e-01 -5.000e-03] alpha_d 37.522 Sigma_d 0.0932 Q_d 0.893 KS 40.2 edges ['B1-']; bootstrap sd psi [0.149 0.094 0.098 0.026] alpha_d 0.059 Sigma_d 0.0189
+   max of alpha, alpha_KS >= 1.00 alpha_d: psi [ 5.22e+00 -3.00e-01 -3.74e-01 -5.00e-03] alpha_d 37.522 Sigma_d 0.0934 Q_d 0.894 KS 40.3 edges ['B1-']
+   max of sigma, alpha_KS >= 1.05 alpha_d: psi [10.119  0.216 -0.422  0.022] alpha_d 31.564 Sigma_d 0.4240 Q_d 0.885 KS 103.1 edges []; bootstrap sd psi [0.41  0.256 0.2   0.021] alpha_d 0.115 Sigma_d 0.0013
+   max of sigma, alpha_KS >= 1.00 alpha_d: psi [10.119  0.216 -0.422  0.022] alpha_d 31.564 Sigma_d 0.4240 Q_d 0.885 KS 103.1 edges []
+4. local surfaces, fitted only to the designs for which the surface of degree 4 predicts a large value; the maximum is searched inside the same set; degree 2 or 3, the one with the smaller leave-one-out error of the objective is kept
+   max of alpha, degree 2: 116 designs with predicted value >= 36.5 (share of the box 0.0764); leave-one-out rms alpha 0.096 Sigma 0.0070; raw - fit: alpha_d rms 0.053, Sigma_d rms 0.0046; psi [ 5.8   -0.278 -0.534  0.028] alpha_d 37.669 Sigma_d 0.0972 Q_d 0.897 KS 45.4; bootstrap sd psi [0.061 0.004 0.032 0.011] alpha_d 0.034 Sigma_d 0.0133
+   max of alpha, degree 3: 116 designs with predicted value >= 36.5 (share of the box 0.0764); leave-one-out rms alpha 0.103 Sigma 0.0092; raw - fit: alpha_d rms 0.045, Sigma_d rms 0.0044; psi [ 5.835e+00 -2.860e-01 -4.900e-01  5.000e-03] alpha_d 37.711 Sigma_d 0.0965 Q_d 0.902 KS 41.0; bootstrap sd psi [0.124 0.008 0.048 0.011] alpha_d 0.023 Sigma_d 0.0151
+   kept: degree 2
+   max of sigma, degree 2: 123 designs with predicted value >= 0.39 (share of the box 0.1697); leave-one-out rms alpha 0.066 Sigma 0.0085; raw - fit: alpha_d rms 0.030, Sigma_d rms 0.0046; psi [ 1.0577e+01 -2.5500e-01 -2.6500e-01  9.0000e-03] alpha_d 31.866 Sigma_d 0.4231 Q_d 0.888 KS 107.4; bootstrap sd psi [0.222 0.144 0.071 0.009] alpha_d 0.185 Sigma_d 0.0015
+   max of sigma, degree 3: 123 designs with predicted value >= 0.39 (share of the box 0.1697); leave-one-out rms alpha 0.082 Sigma 0.0099; raw - fit: alpha_d rms 0.028, Sigma_d rms 0.0041; psi [10.148  0.023 -0.389  0.019] alpha_d 31.915 Sigma_d 0.4259 Q_d 0.889 KS 98.7; bootstrap sd psi [1.562 0.771 0.291 0.046] alpha_d 1.274 Sigma_d 0.0177
+   kept: degree 2

@@ -1,0 +1,6 @@
+p=1600 alpha=40 l=3 localmax t=best step 0, U=16384 x 30 (directions) and x 30 (predictions), eps=0.5; rms of the parts of p dB/df/alpha: 0.0312 0.0160 0.0138 0.0064   t 70
+  along part 0 (0: explicit, k: implicit, l+1: sum): predicted with k <= 0,1,..: 1.229(0.009) 0.664(0.014) 0.161(0.035) -0.074(0.079) ; measured s=.02 -0.056(0.023), s=.04 0.059(0.011), s->0 -0.094(0.030)
+  along part 1 (0: explicit, k: implicit, l+1: sum): predicted with k <= 0,1,..: -1.111(0.009) -0.484(0.014) 0.066(0.037) 0.321(0.082) ; measured s=.02 0.285(0.017), s=.04 0.149(0.011), s->0 0.330(0.023)
+  along part 2 (0: explicit, k: implicit, l+1: sum): predicted with k <= 0,1,..: -1.119(0.009) -0.499(0.014) 0.049(0.037) 0.303(0.082) ; measured s=.02 0.283(0.017), s=.04 0.139(0.011), s->0 0.331(0.024)
+  along part 3 (0: explicit, k: implicit, l+1: sum): predicted with k <= 0,1,..: -1.048(0.008) -0.485(0.014) 0.011(0.034) 0.238(0.080) ; measured s=.02 0.222(0.021), s=.04 0.089(0.010), s->0 0.266(0.026)
+  along part 4 (0: explicit, k: implicit, l+1: sum): predicted with k <= 0,1,..: -0.111(0.004) 0.207(0.008) 0.475(0.020) 0.593(0.039) ; measured s=.02 0.525(0.019), s=.04 0.357(0.008), s->0 0.581(0.026)
