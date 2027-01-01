@@ -1,0 +1,6 @@
+number of reference orbits 1392  largest residual 9.769962616701378e-15
+points outside the enclosures: 0 of 1740
+smallest relative distance to the end points of the enclosures: alpha 0.1790, alpha' 0.4702
+max |tau-taubar|/(E/16) = 0.2592,  max |tau'-slope|/(rho/16) = 0.1499
+alpha strictly decreasing in omega on the 1392 points: True  alpha' range [-3.70625, -1.73190]
+reference alpha'(1.2): linearised -1.765257950, central difference -1.765257968

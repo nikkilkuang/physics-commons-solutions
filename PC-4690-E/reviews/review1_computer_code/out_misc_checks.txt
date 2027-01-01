@@ -1,0 +1,17 @@
+partial run 5..9: (0, "only the cells 5 to 8 of the mesh (4) verified: max Z = 0.3383, max E = 8.97e-05, max |A| = 86.1, max rho = 1.179, alpha'(omega) in [-2.602, -1.100]", '')
+last node removed: (1, '', 'ArithmeticError: NOT VERIFIED: mesh from the double 0.885 to pi/2')
+first node removed: (1, '', 'ArithmeticError: NOT VERIFIED: mesh from the double 0.885 to pi/2')
+last omega = double(pi/2): (1, '', 'ArithmeticError: NOT VERIFIED: mesh from the double 0.885 to pi/2')
+tau = nan at node 100: (1, "{'cell': 100, 'failed': 'NOT VERIFIED: DH against the derivative of H'}", '')
+node 0: s + 1e-3 (junction): (1, '', 'ArithmeticError: NOT VERIFIED: criterion (4.7)')
+omega 1.5707 alpha 1.571153872347: zeros in (0, L): 1, t_+ = 1.98850, t_- = 2.01175 (both > 1), x > 0 first: True, omega tau'-tau = 3.70906
+omega 1.5700 alpha 1.573748710990: zeros in (0, L): 1, t_+ = 1.96850, t_- = 2.03353 (both > 1), x > 0 first: True, omega tau'-tau = 3.68500
+omega 1.5500 alpha 1.645414870276: zeros in (0, L): 1, t_+ = 1.85950, t_- = 2.19417 (both > 1), x > 0 first: True, omega tau'-tau = 3.07667
+omega 1.5000 alpha 1.805592532685: zeros in (0, L): 1, t_+ = 1.77250, t_- = 2.41629 (both > 1), x > 0 first: True, omega tau'-tau = 2.04205
+omega 1.3000 alpha 2.269412826553: zeros in (0, L): 1, t_+ = 1.64900, t_- = 3.18422 (both > 1), x > 0 first: True, omega tau'-tau = 0.62598
+omega 1.1000 alpha 2.626029862695: zeros in (0, L): 1, t_+ = 1.58800, t_- = 4.12399 (both > 1), x > 0 first: True, omega tau'-tau = 0.30389
+omega 1.0000 alpha 2.800269888375: zeros in (0, L): 1, t_+ = 1.56350, t_- = 4.71969 (both > 1), x > 0 first: True, omega tau'-tau = 0.22464
+omega 0.9500 alpha 2.889126391529: zeros in (0, L): 1, t_+ = 1.55250, t_- = 5.06138 (both > 1), x > 0 first: True, omega tau'-tau = 0.19404
+omega 0.9000 alpha 2.979926349594: zeros in (0, L): 1, t_+ = 1.54150, t_- = 5.43982 (both > 1), x > 0 first: True, omega tau'-tau = 0.16777
+omega 0.8850 alpha 3.007631340421: zeros in (0, L): 1, t_+ = 1.53800, t_- = 5.56164 (both > 1), x > 0 first: True, omega tau'-tau = 0.16061
+a_* from time integration minus 3.007631340421102865: -4.440892098500626e-16  x(-1)+a_* minus 0.049406492409124: 8.673617379884035e-16

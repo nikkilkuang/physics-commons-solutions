@@ -1,0 +1,18 @@
+N_2 without the term 4                        found      recompute_slope.py: 1 lines, e.g. 270 numbers on the unsafe side [('bound', 0.36, 4.7, np.float64(4.227130571346583), 4.5288 | compare_slope.py: nothing
+b without phi                                 found      recompute_slope.py: 1 lines, e.g. 460 numbers on the unsafe side [('bound', 0.0, 3.6, np.float64(4.741896961407393), 5.68797 | compare_slope.py: nothing
+n_b without 1/Phi(y_0)                        found      recompute_slope.py: 1 lines, e.g. 417 numbers on the unsafe side [('bound', 0.0, 3.6, np.float64(4.741896961407393), 4.75693 | compare_slope.py: nothing
+e_Q: first term without 1 + 1/m               found      recompute_slope.py: 1 lines, e.g. 178 numbers on the unsafe side [('bound', 0.0, 3.6, np.float64(4.741896961407393), 4.81450 | compare_slope.py: nothing
+e_Q: omega_j too small                        found      recompute_slope.py: 1 lines, e.g. 173 numbers on the unsafe side [('bound', 0.0, 3.6, np.float64(4.741896961407393), 5.05594 | compare_slope.py: nothing
+e_Q: steps one further                        found      recompute_slope.py: 1 lines, e.g. 95 numbers on the unsafe side [('bound', 0.0, 3.6, np.float64(4.741896961407393), 4.914861 | compare_slope.py: nothing
+e_M, type B: y_0 forgotten                    found      recompute_slope.py: 1 lines, e.g. 69 numbers on the unsafe side [('eM', 0.36, 4.7, np.float64(0.0002873842861438455), 0.0001 | compare_slope.py: nothing
+e_M, type A: factor mu_+ forgotten            found      recompute_slope.py: 1 lines, e.g. 45 numbers on the unsafe side [('eM', 0.0, 3.6, np.float64(9.924707841340139e-07), 3.73219 | compare_slope.py: nothing
+(S12): beta only once                         found      recompute_slope.py: 1 lines, e.g. 90 numbers on the unsafe side [('bound', 0.0, 3.6, np.float64(4.741896961407393), 5.763408 | compare_slope.py: nothing
+(S12): b/Phi(y_0) forgotten                   found      recompute_slope.py: 1 lines, e.g. 90 numbers on the unsafe side [('bound', 0.0, 3.6, np.float64(4.741896961407393), 4.769993 | compare_slope.py: nothing
+(S12): 1 + beta forgotten                     found      recompute_slope.py: 1 lines, e.g. 45 numbers on the unsafe side [('bound', 0.0, 3.6, np.float64(4.741896961407393), 4.996444 | compare_slope.py: nothing
+(S12): n_b Phi(rho - a_1) forgotten           found      recompute_slope.py: 1 lines, e.g. 90 numbers on the unsafe side [('bound', 0.0, 3.6, np.float64(4.741896961407393), 7.169569 | compare_slope.py: nothing
+(S12): divided by F(a) at its largest value   found      recompute_slope.py: 1 lines, e.g. 42 numbers on the unsafe side [('bound', 0.0, 3.6, np.float64(4.741896961407393), 4.996763 | compare_slope.py: nothing
+(S2): derivative of T^3                       found      sample_slope.py: 23 lines, e.g. (3) difference of the two lower bounds 1.5e-05  VIOLATED
+(S2): tau instead of tau^2                    found      sample_slope.py: 37 lines, e.g. (3) difference of the two lower bounds -4.3e+00  VIOLATED
+(S2): factor 2 pi                             found      sample_slope.py: 37 lines, e.g. (3) difference of the two lower bounds -1.5e-02  VIOLATED
+(S2): P' > 4 + the true excess                found      the program stops: no success at 1.5707963267948966 after 0 cells: NOT VERIFIED: (S2) P' 
+17 planted errors, 17 found

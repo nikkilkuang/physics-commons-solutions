@@ -1,0 +1,44 @@
+ok   S f_c = -p^2/2
+ok   Lemma 1.1: f' = e^{bx}/(c1 e^{bx} + c2)^2
+ok   Lemma 1.1: S f = -b^2/2
+ok   (1.2)
+ok   (1.2) f_c'(0) = 1
+ok   food-limited, kappa <= 1
+ok   food-limited, kappa >= 1
+ok   Nazarenko: first form
+ok   Nazarenko: second form
+ok   Nazarenko: mu
+ok   logistic form of f_c
+ok   f_1 = tanh
+ok   max f_c' = (1+c)^2/(4c)
+ok   2 pi c/(1+c)^2 > 37/24 for c >= 0.7603, c <= 1
+ok   Section 8: f_c = x + (1-c)x^2/2 + ...
+ok   (3.7)
+ok   (3.14): sum |l_a| <= 1.6312
+ok   (3.14): 1.6312^2 <= 2.69, 1/(24*81) <= .000515
+ok   (3.14): max |(T^2-1/4)(T^2-1/36)| = 1/81
+ok   (3.18): sum |l_a'| <= 20
+ok   (3.18): constants
+ok   (3.18): |prod (T - xi_i)| <= 2/9 (found 0.2222)
+ok   (4.2) Phi' = Phi (p - c Phi)
+ok   (4.2) (log Phi')' = p - 2 c Phi
+ok   (4.3)
+ok   (4.4) F
+ok   (4.4) F'
+ok   (4.4) Lambda'
+ok   4.1: d f_c / d c
+ok   (4.15)
+ok   (4.16)
+ok   c f_c(y) = 1 - p s/(c+s)
+ok   (4.17) second condition
+ok   p/c - p(1-s)/(c+s)
+ok   4.2: f_c(y) - F(y)/y
+ok   4.2: t - c F(t) = Lambda(t)
+ok   4.5(b)
+ok   (4.23) primitive
+ok   (5.6) derivative
+ok   (5.6) value
+ok   (5.5) G(a-t)/F(a)
+ok   (5.9) p - c Phi(u)
+ok   sup G = p^2/(4c)
+43 identities and constants, 0 wrong

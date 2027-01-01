@@ -1,0 +1,42 @@
+Part 1: constants, table in Section 5.1
+e^{-3}                                                                0.049787068 < 0.049800000 ok
+c = e^{0.06}                                                            1.0618365 < 1.0619000  ok
+c_1 = e^{0.07}                                                          1.0725082 < 1.0726000  ok
+1: (1-e^{-c})/c                                                        0.61608342 > 0.61600000 ok
+2: 2a-lambda(e^a-e^{-a}) at a = 3                                      -6.3420219 < 0          ok
+   its derivative 2-lambda(e^a+e^{-a}) <= 2-lambda e^3                 -10.372691 < 0          ok
+3: a e^{2a-lambda(e^a-e^{-a})} at a = 3                              0.0052822157 < 0.0054000000 ok
+   derivative of the logarithm <= 1/3+2-lambda e^3                     -10.039357 < 0          ok
+4: a e^{-3.3a} at a = 3 (decreases for a > 1/3.3)                   0.00015052405 < 0.0054000000 ok
+5: (1-e^{-c(e^a-e^{-a})})/c at a = 3 (increases)                       0.94176453 > 0.94100000 ok
+6: 0.941 e^a/a at a = 3 (increases for a > 1)                           6.3001634 > 6.3000000  ok
+7: delta_1-eta_1-c_1 eps at a = 3 (increases)                         0.011202962 > 0          ok
+8: eta_1+c_1 eps^2 at a = 3 (decreases)                              0.0080584820 < 0.0081000000 ok
+(5.3): c_1 eps                                                        0.053415480 < 0.054000000 ok
+0.054                                                                 0.054000000 < 0.060000000 ok
+Part 2: the chain (5.15) with the rounded constants of the text
+J_0 = 1/lambda                                                          1.6233766 < 1.6234000  ok
+J_1                                                                     2.7161958 < 2.7164000  ok
+J_2                                                                     8.8228436 < 8.8231000  ok
+eps sup F <= e^{-1+eps}                                                0.38666368 < 0.38680000 ok
+eps B: coefficient of theta                                             3.3283795 < 3.3400000  ok
+eps B: coefficient of N_1                                               2.1418205 < 2.1500000  ok
+1+1/(1-c eps)                                                           2.0558353 < 2.0559000  ok
+eps N_3: coefficient of theta                                           6.9165060 < 6.9200000  ok
+eps N_3: coefficient of N_1                                             4.4201850 < 4.4300000  ok
+N_2: coefficient of theta                                              0.44636029 < 0.45000000 ok
+N_2: coefficient of N_1                                                0.24998357 < 0.25010000 ok
+N_1 for theta = 1                                                     0.077961085 < 0.079000000 ok
+N_2 for theta = 1                                                      0.46975790 < 0.48000000 ok
+gamma                                                                   1.1147826 < 1.1148000  ok
+1/gamma^2+eps/gamma                                                    0.84934574 > 0.84930000 ok
+gamma V >= c(e^3-e^{-3})                                                21.274691 > 21.000000  ok
+e^{-w}(w+2) at w = 21                                                1.7439889e-8 < 0.00010000000 ok
+first integral: 0.8493-0.0001                                          0.84920000 > 0.84900000 ok
+the bracket                                                            0.47376141 < 0.47600000 ok
+the other terms of (5.16)                                             0.037017436 < 0.038000000 ok
+0.849-0.476-0.038                                                      0.33500000 > 0.33000000 ok
+0.33 e^3                                                                6.6282272 > 6.6000000  ok
+Part 3: the unrounded chain for all eps in [0, e^{-3}]
+largest values: {'b0': 3.3278, 'b1': 2.1415, 'n30': 6.8911, 'n31': 4.4026, 'n20': 0.4446, 'n21': 0.2483, 'N1': 0.0776, 'N2': 0.4638} ; smallest lower bound for eps Pi_1: 0.3416 > 0.33
+ALL INEQUALITIES OF SECTION 5 VERIFIED

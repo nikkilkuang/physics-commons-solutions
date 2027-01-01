@@ -1,0 +1,14 @@
+lambda too large             found    the program stops: (4.19), first part | the program stops: (4.19), first part
+t_0 too large                found    recompute_tail.py: 730 numbers on the unsafe side | compare_tail.py: 4.3b t_0; 4.3d A; 4.3f g_1; (4.20); 4.5a H
+X_2 without the term 2a      found    recompute_tail.py: 730 numbers on the unsafe side | compare_tail.py: 4.3c 2a; 4.3c; 4.3d A; 4.3f g_1; (4.20)
+g_1 without -2a              found    the program stops: (4.19), first part | the program stops: (4.19), first part
+m too large                  found    recompute_tail.py: 472 numbers on the unsafe side | compare_tail.py: 4.3e right; 4.3f int F; 4.3f x; (5.17) first
+H without the tail           found    recompute_tail.py: 734 numbers on the unsafe side | compare_tail.py: 4.5a H; 4.5a phi; (5.21)
+excess too small             found    recompute_tail.py: 567 numbers on the unsafe side | compare_tail.py: 4.5b; 4.5c
+q_a without the factor R     found    recompute_tail.py: 343 numbers on the unsafe side | compare_tail.py: 5.2b q_a; 5.2b q_z; (5.26)
+q_z too small                found    recompute_tail.py: 54 numbers on the unsafe side | compare_tail.py: 5.2b q_z
+mu_- too large               found    recompute_tail.py: 124 numbers on the unsafe side | compare_tail.py: 5.2c lower
+mu_+ too small               found    recompute_tail.py: 329 numbers on the unsafe side | compare_tail.py: 5.2c upper; (5.12)
+k_1 too small                found    recompute_tail.py: 420 numbers on the unsafe side | compare_tail.py: nothing
+n_a without the max          found    recompute_tail.py: 370 numbers on the unsafe side | compare_tail.py: nothing
+rho too small                found    the program stops: (4.12) | the program stops: (4.12)

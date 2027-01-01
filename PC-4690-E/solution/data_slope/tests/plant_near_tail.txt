@@ -1,0 +1,48 @@
+(S27): eps_1, factor 2                 found      recompute_near_tail.py: 12 lines, e.g. e1 0.6527 0.6663 WRONG | compare_near_tail.py: nothing
+(S27): eps_2, second term              found      recompute_near_tail.py: 10 lines, e.g. e2 0.8552 1.0000 WRONG | compare_near_tail.py: 1 lines, e.g. (b) -6.865e-05 at T = 0.1111, a = 7.000, true frak_e = 2.86e
+(S27): eps_3, last term                found      recompute_near_tail.py: 8 lines, e.g. e3 0.8788 0.9997 WRONG | compare_near_tail.py: nothing
+(S27): eps_4, last term                found      recompute_near_tail.py: 3 lines, e.g. e4 0.9948 1.0000 WRONG | compare_near_tail.py: nothing
+(S27): eps_j / 2                       found      recompute_near_tail.py: 4 lines, e.g. ej 0.5000 0.5000 WRONG | compare_near_tail.py: nothing
+(S27): eps_m without 4 eps_j           found      recompute_near_tail.py: 5 lines, e.g. em 0.4087 0.4233 WRONG | compare_near_tail.py: nothing
+(S29): l on the right                  found      recompute_near_tail.py: 11 lines, e.g. tau 0.9752 1.8604 WRONG | compare_near_tail.py: 5 lines, e.g. m, side 0 -7.056e-01 at T = 0.1111, a = 13.000, true frak_e 
+(S29): slope on the right              found      recompute_near_tail.py: 26 lines, e.g. tau 0.1662 1.1009 WRONG | compare_near_tail.py: 8 lines, e.g. m, side 0 -2.857e+00 at T = 0.1111, a = 13.000, true frak_e 
+(S29): j_+ on the left                 found      recompute_near_tail.py: 28 lines, e.g. tau 0.9635 3.0647 WRONG | compare_near_tail.py: 7 lines, e.g. m, side 0 -1.607e+00 at T = 0.1111, a = 13.000, true frak_e 
+(S29): l on the left                   found      recompute_near_tail.py: 7 lines, e.g. tau 0.9748 4.9974 WRONG | compare_near_tail.py: 5 lines, e.g. m, side 0 -6.938e-01 at T = 0.1111, a = 13.000, true frak_e 
+(S29): positions modulo h              found      the program stops: NOT VERIFIED: position
+eps_kappa                              found      recompute_near_tail.py: 2 lines, e.g. tiny 0.9619 1.2575 WRONG | compare_near_tail.py: nothing
+K_-                                    found      recompute_near_tail.py: 4 lines, e.g. d0 0.8949 0.9765 WRONG | compare_near_tail.py: nothing
+K(s), factor                           found      recompute_near_tail.py: 2 lines, e.g. Dmax 0.9344 0.9793 WRONG | compare_near_tail.py: nothing
+tau_*: start of the inner integral     found      recompute_near_tail.py: nothing | compare_near_tail.py: nothing | recompute_near_tail.py: 1 lines, e.g. tau 0.9658 1.0242 WRONG
+(S35): d_0 without K_-                 found      recompute_near_tail.py: 8 lines, e.g. d0 0.7824 0.9510 WRONG | compare_near_tail.py: 4 lines, e.g. D, side 0 -4.306e-02 at T = 0.1111, a = 13.000, true frak_e 
+(S35): 4 K for s > 0                   found      recompute_near_tail.py: 2 lines, e.g. Dmax 0.8426 1.0438 WRONG | compare_near_tail.py: nothing
+(S35): 2 s for s > 0                   found      recompute_near_tail.py: 12 lines, e.g. Dmax 0.5935 1.0438 WRONG | compare_near_tail.py: 5 lines, e.g. D, side 0 -5.527e-01 at T = 0.0001, a = 7.000, true frak_e =
+(S35): G for s < 0                     found      recompute_near_tail.py: nothing | compare_near_tail.py: 3 lines, e.g. D(.-b), side 0 -3.439e-02 at T = 0.0001, a = 7.000, true fra
+(S35): f                               found      recompute_near_tail.py: nothing | compare_near_tail.py: nothing | recompute_near_tail.py: 1 lines, e.g. Dmax 0.9967 1.0097 WRONG
+(S37): first bound                     found      recompute_near_tail.py: 11 lines, e.g. e 0.2711 1.0453 WRONG | compare_near_tail.py: 3 lines, e.g. N_e, side 0 -8.992e-01 at T = 0.0001, a = 7.000, true frak_e
+(S37): second bound                    found      recompute_near_tail.py: 8 lines, e.g. e 0.0002 0.8660 WRONG | compare_near_tail.py: 3 lines, e.g. N_e, side 0 -4.536e+04 at T = 0.1111, a = 13.000, true frak_
+(S39): R_0 without the tails           found      recompute_near_tail.py: nothing | compare_near_tail.py: nothing | recompute_near_tail.py: 1 lines, e.g. sy0 0.9993 1.1754 WRONG
+(S39): R_0, factor 2.24                found      recompute_near_tail.py: 2 lines, e.g. sy0 0.9962 1.1691 WRONG | compare_near_tail.py: nothing
+(S39): z_0, tau_* b                    found      recompute_near_tail.py: 2 lines, e.g. sy0 0.9406 0.9999 WRONG | compare_near_tail.py: nothing
+(S39): z_1, 3.12 b                     found      recompute_near_tail.py: 6 lines, e.g. sy1 0.4047 0.6159 WRONG | compare_near_tail.py: nothing
+(S39): z_1, K_*                        found      recompute_near_tail.py: 4 lines, e.g. sy1 0.6254 0.9449 WRONG | compare_near_tail.py: nothing
+(S39): 2 + Gamma_*                     found      recompute_near_tail.py: 5 lines, e.g. sy1 0.7629 0.8687 WRONG | compare_near_tail.py: nothing
+(S42): phi_1                           found      recompute_near_tail.py: 4 lines, e.g. A0 0.5296 1.1529 WRONG | compare_near_tail.py: 4 lines, e.g. F, side 0 -1.117e+00 at T = 0.0001, a = 7.000, true frak_e =
+(S42): phi_0                           found      recompute_near_tail.py: 1 lines, e.g. A0 0.6655 1.0866 WRONG | compare_near_tail.py: nothing
+(S42): g_1                             found      recompute_near_tail.py: 1 lines, e.g. A1 0.8159 1.1949 WRONG | compare_near_tail.py: nothing
+(S42): the part with z_0               found      recompute_near_tail.py: 2 lines, e.g. A0 0.8405 0.9014 WRONG | compare_near_tail.py: nothing
+(S44): Q                               NOT FOUND  recompute_near_tail.py: nothing | compare_near_tail.py: nothing | recompute_near_tail.py: nothing
+(S44): J                               found      recompute_near_tail.py: 2 lines, e.g. A1 0.6084 0.8354 WRONG | compare_near_tail.py: nothing
+(S44): factor 2 of the denominator     found      recompute_near_tail.py: 3 lines, e.g. A0 0.9205 0.9848 WRONG | compare_near_tail.py: nothing
+(S44): 1 + G                           found      recompute_near_tail.py: 1 lines, e.g. A1 0.9962 1.0616 WRONG | compare_near_tail.py: nothing
+(S44): F_*                             found      recompute_near_tail.py: nothing | compare_near_tail.py: nothing | recompute_near_tail.py: 3 lines, e.g. A0 0.9824 1.1053 WRONG
+(S45): only one of the two lags        found      recompute_near_tail.py: 6 lines, e.g. A0 0.5434 0.6573 WRONG | compare_near_tail.py: nothing
+(S45): M_i / 2                         found      recompute_near_tail.py: 6 lines, e.g. A0 0.5433 0.6383 WRONG | compare_near_tail.py: 2 lines, e.g. dN_e, side 0 -2.683e-01 at T = 0.0001, a = 7.000, true frak_
+(S45): hat e without T_+               found      recompute_near_tail.py: 1 lines, e.g. hat_e 0.9722 1.0750 WRONG | compare_near_tail.py: nothing
+(S46): theta without the tails         found      recompute_near_tail.py: 4 lines, e.g. tiny 0.6728 0.9941 WRONG | compare_near_tail.py: nothing
+(S46): theta, factor 2 T_+             found      recompute_near_tail.py: 4 lines, e.g. tiny 0.5824 0.6312 WRONG | compare_near_tail.py: 2 lines, e.g. Gamma -1.687e-05 at T = 0.0001, a = 7.000, true frak_e = 2.4
+(S47)                                  found      recompute_near_tail.py: 3 lines, e.g. left 0.8322 1.0864 WRONG | compare_near_tail.py: nothing
+(S48): without z_0                     found      recompute_near_tail.py: 1 lines, e.g. B0 0.9005 1.2684 WRONG | compare_near_tail.py: nothing
+(S48): one lag only                    found      recompute_near_tail.py: nothing | compare_near_tail.py: nothing | recompute_near_tail.py: 2 lines, e.g. tiny 0.9863 1.0211 WRONG
+(S49): without delta (...)             found      recompute_near_tail.py: 1 lines, e.g. left 0.4624 1.0864 WRONG | compare_near_tail.py: nothing
+(S49): right-hand side                 found      recompute_near_tail.py: 1 lines, e.g. right 1.0000 1.0002 WRONG | compare_near_tail.py: nothing
+47 planted errors, 46 found

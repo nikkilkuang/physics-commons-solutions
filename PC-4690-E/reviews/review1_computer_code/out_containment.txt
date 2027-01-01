@@ -1,0 +1,10 @@
+(c) cell 0 entries tested 4880 not contained 0  orders kept in the series: {3}
+(c) cell 86 entries tested 4340 not contained 0  orders kept in the series: {3}
+(c) cell 200 entries tested 3260 not contained 0  orders kept in the series: {3}
+(c) cell 346 entries tested 920 not contained 0  orders kept in the series: {3}
+(c) cell 347 entries tested 920 not contained 0  orders kept in the series: {3}
+(e) arb(1/2,1/2) contains 0 and 1: True True | arb(0,r) contains +-r: True True
+    comparisons are certain ones: [7/8,9/8] < 1: False  > 1: False  <= 9/8: False ; 1 < 1: False ; nan < 1: False ; x == x (inexact): False ; exact ==: True
+    max/union/upper: True True True ; type of a comparison: bool
+    series: exp(-3it), t in [0,1]: 2*coefficient[2] contains -9 e^{-3it} at t = 0, .3, 1: [True, True, True]  prec 3
+(f) junction ball: E = 2.160415188277185e-10 < 2.3e-10; result {'n': 54, 'N': 114, 'E': 2.160415188277185e-10, 'Y0': 1.1543615477875513e-10, 'Z0': 0.3320950794253971, 'Z': 0.332095097641188, 'M': 86.95418121480878}

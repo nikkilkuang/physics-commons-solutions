@@ -1,0 +1,7 @@
+cell 1: 1.57080 -> 1.60580 alpha 1.6058 n 14 N 15 Y 1.8e-06 E 3.1e-06 Z0 0.159 Z 0.159 M 13.5 rho/d 0.001  1 s
+   failed: contraction Y 3.9e-04 Z0 0.764 Z 0.843
+cell 11: 2.75012 -> 2.90266 alpha 2.9027 n 33 N 36 Y 3.5e-05 E 2.0e-04 Z0 0.757 Z 0.802 M 43.6 rho/d 1.999  55 s
+   failed: tau' < 0
+   failed: contraction Y 5.4e-06 Z0 0.849 Z 0.896
+cell 19: 3.68287 -> 3.70000 alpha 3.7000 n 46 N 50 Y 4.5e-08 E 9.8e-08 Z0 0.354 Z 0.354 M 123.1 rho/d 0.001  161 s
+OWN CERTIFICATE alpha [0.694901, 0.7]: VERIFIED, 19 cells, 3 failed tries, max Z 0.886, max E 8.3e-04, margin of (3.12) >= 0.0228, 161 s

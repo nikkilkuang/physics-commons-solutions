@@ -1,0 +1,39 @@
+(S14): sign of the cubic term              found      the program stops: NOT VERIFIED: test of D_x H
+(S14): eta = 1/4 in the quadratic term     found      the program stops: NOT VERIFIED: test of D_x H
+(S14): 16 rho s^2                          found      the program stops: no success at 1.9 after 0 cells: NOT VERIFIED: contraction
+D_x H, column tau: alpha missing           found      the program stops: NOT VERIFIED: test of D_x H
+D_x H, column s: factor 2                  found      the program stops: NOT VERIFIED: test of D_x H
+D_x H, odd columns: 2 o v                  found      the program stops: NOT VERIFIED: test of D_x H
+D_x H, even columns: factor 2              found      the program stops: NOT VERIFIED: test of D_x H
+Lambda_0 too small                         found      recompute_near.py: 2 lines, e.g. L0 0.484 0.484 WRONG | sample_near.py: nothing
+Lambda_1 too small                         found      recompute_near.py: 1 lines, e.g. L1 1.000 1.000 WRONG | sample_near.py: nothing
+e_0 too small                              found      recompute_near.py: 2 lines, e.g. e0 0.158 0.158 WRONG | sample_near.py: nothing
+(S18): Lambda_0 only once                  found      recompute_near.py: 2 lines, e.g. Y0 0.374 22.179 WRONG | sample_near.py: nothing
+(S18): T_6 missing                         found      recompute_near.py: 2 lines, e.g. Y0 1.113 0.001 WRONG | sample_near.py: nothing
+(S18): factor 720                          found      recompute_near.py: 4 lines, e.g. T6 0.007 0.028 WRONG | sample_near.py: nothing
+|A(T,R)u|: A_pq forgotten                  found      recompute_near.py: 1 lines, e.g. nodes 0.983 0.991 WRONG | sample_near.py: nothing
+M: only A_00                               found      recompute_near.py: 2 lines, e.g. M 0.970 0.961 WRONG | sample_near.py: nothing
+(ii): mixed coefficient of D               found      recompute_near.py: 2 lines, e.g. C11 0.193 0.159 WRONG | sample_near.py: nothing
+(ii): weights 2^-(p+q)                     found      recompute_near.py: 13 lines, e.g. C01 0.653 0.764 WRONG | sample_near.py: nothing
+(ii): orders 3 and 4 missing               found      recompute_near.py: 9 lines, e.g. C03 0.000 0.000 WRONG | sample_near.py: nothing
+(ii): Taylor remainder missing             found      recompute_near.py: 1 lines, e.g. rest 0.000 0.000 WRONG | sample_near.py: nothing
+(ii): remainder, one direction             found      recompute_near.py: 1 lines, e.g. rest 0.448 0.516 WRONG | sample_near.py: nothing
+(ii): rows |k| > N                         found      recompute_near.py: 6 lines, e.g. C00 0.020 0.511 WRONG | sample_near.py: nothing
+(iii): 1/(J+1) too small                   found      recompute_near.py: 3 lines, e.g. far 0.515 0.660 WRONG | sample_near.py: nothing
+(iii): tau - tau_m                         found      recompute_near.py: 3 lines, e.g. far 0.620 0.891 WRONG | sample_near.py: nothing
+(iii): |A| |B| forgotten                   NOT FOUND  recompute_near.py: nothing | sample_near.py: nothing
+(iv): q without the odd-odd term           found      recompute_near.py: 2 lines, e.g. K_T E 0.919 0.935 WRONG | sample_near.py: nothing
+(iv): q, derivative                        found      recompute_near.py: 4 lines, e.g. K E 0.978 0.978 WRONG | sample_near.py: nothing
+(iv): t, one even index                    found      recompute_near.py: 4 lines, e.g. K E 0.529 0.642 WRONG | sample_near.py: nothing
+(iv): 16 rho s^2                           found      recompute_near.py: 2 lines, e.g. K_T E 1.001 0.986 WRONG | sample_near.py: nothing
+(S19): T_6 missing                         found      recompute_near.py: 2 lines, e.g. rho 0.559 0.826 WRONG | sample_near.py: nothing
+(S19): h_* missing                         found      recompute_near.py: 1 lines, e.g. (S19) 1.000 1.000 WRONG | sample_near.py: nothing
+(S19): K_T missing                         found      recompute_near.py: 1 lines, e.g. (S19) 0.899 0.810 WRONG | sample_near.py: nothing
+(S16): sign of the even terms              found      the program stops: no success at 1.5707963267948966 after 0 cells: NOT VERIFI
+(S16): sign of the odd terms               found      recompute_near.py: 2 lines, e.g. (S17), extreme 1.813 13.781 WRONG | sample_near.py: 6 lines, e.g. alpha 1.93128 rho 0.048019 (P'-4)/rho 1.138454 in [1.101614, 1.101631]
+(S16): factor 16                           found      recompute_near.py: 2 lines, e.g. (S17), extreme 3198.215 215.982 WRONG | sample_near.py: 6 lines, e.g. alpha 1.93128 rho 0.048019 (P'-4)/rho 1.138454 in [0.595165, 0.595180]
+(S17): 2 omega gamma                       found      recompute_near.py: 2 lines, e.g. (S17), extreme 14.133 25.038 WRONG | sample_near.py: 6 lines, e.g. alpha 1.93128 rho 0.048019 (P'-4)/rho 1.138454 in [1.214626, 1.214643]
+(S17): derivative of sin(k w)/w            found      recompute_near.py: nothing | sample_near.py: 4 lines, e.g. alpha 4.20247 rho 0.047326 (P'-4)/rho 1.299054 in [1.299071, 1.299076]
+(viii): |u_k| <= E/(2k) too small          found      recompute_near.py: 2 lines, e.g. (S17), extreme 2.663 4.381 WRONG | sample_near.py: nothing
+(viii): radius of tau' missing             found      recompute_near.py: 2 lines, e.g. (S17), extreme 1.044 2.018 WRONG | sample_near.py: nothing
+38 planted errors, 37 found

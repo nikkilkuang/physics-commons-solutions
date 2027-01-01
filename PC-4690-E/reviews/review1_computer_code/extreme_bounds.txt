@@ -1,0 +1,6 @@
+cell 347 extreme points {'(i)': 0.9795, '(ii)+(iii) Z0': 0.8468, '(iii) tail columns': 0.4606, '(iv)': 0.4662, '(4.7) Z': 0.7966, '(vi) R': 0.4758, '(4.8)': 0.5161, '(vii) Q': 0.1218}
+cell 346 extreme points {'(i)': 0.9667, '(ii)+(iii) Z0': 0.9937, '(iii) tail columns': 0.4808, '(iv)': 0.4675, '(4.7) Z': 0.8766, '(vi) R': 0.472, '(4.8)': 0.3978, '(vii) Q': 0.1209}
+cell 300 extreme points {'(i)': 0.8713, '(ii)+(iii) Z0': 0.8594, '(iii) tail columns': 0.6037, '(iv)': 0.5366, '(4.7) Z': 0.823, '(vi) R': 0.3358, '(4.8)': 0.4784, '(vii) Q': 0.0844}
+cell 232 extreme points {'(i)': 0.6154, '(ii)+(iii) Z0': 0.8888, '(iii) tail columns': 0.6292, '(iv)': 0.5738, '(4.7) Z': 0.8271, '(vi) R': 0.3835, '(4.8)': 0.2872, '(vii) Q': 0.0554}
+cell 86 extreme points {'(i)': 0.589, '(ii)+(iii) Z0': 0.9633, '(iii) tail columns': 0.6137, '(iv)': 0.6014, '(4.7) Z': 0.9269, '(vi) R': 0.3092, '(4.8)': 0.2763, '(vii) Q': 0.047}
+cell 0 extreme points {'(i)': 0.7621, '(ii)+(iii) Z0': 0.9695, '(iii) tail columns': 0.623, '(iv)': 0.6158, '(4.7) Z': 0.9635, '(vi) R': 0.2723, '(4.8)': 0.4499, '(vii) Q': 0.0421}

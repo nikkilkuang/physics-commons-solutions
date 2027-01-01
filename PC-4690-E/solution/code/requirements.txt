@@ -1,0 +1,5 @@
+# Python 3.12. The versions of the run's container (python-flint installed by the run with pip; numpy present).
+# certify_curve.py needs python-flint and numpy; check_tail.py needs python-flint only.
+# Not part of the proof: make_figure.py (Figure 1) also needs matplotlib (the run used matplotlib 3.11.2).
+python-flint==0.9.0
+numpy==2.2.6

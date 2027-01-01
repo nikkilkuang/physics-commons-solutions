@@ -1,0 +1,6 @@
+node   0 omega=0.885000 alpha=3.00763134  upward zeros per period: 1  L(Fourier)=7.099644415 L(time)=7.099644415  max profile difference 8.9e-07  min(1+y)=1.51e-06  s=0.8661
+node  40 omega=0.908576 alpha=2.96418967  upward zeros per period: 1  L(Fourier)=6.915421850 L(time)=6.915421850  max profile difference 2.9e-07  min(1+y)=3.25e-06  s=0.8555
+node 120 omega=0.979878 alpha=2.83583256  upward zeros per period: 1  L(Fourier)=6.412212557 L(time)=6.412212557  max profile difference 8.7e-08  min(1+y)=2.54e-05  s=0.8202
+node 200 omega=1.112961 alpha=2.60358149  upward zeros per period: 1  L(Fourier)=5.645466505 L(time)=5.645466505  max profile difference 7.7e-10  min(1+y)=5.28e-04  s=0.7384
+node 260 omega=1.290396 alpha=2.28763197  upward zeros per period: 1  L(Fourier)=4.869190323 L(time)=4.869190323  max profile difference 3.3e-11  min(1+y)=1.04e-02  s=0.5872
+node 300 omega=1.418396 alpha=2.02078230  upward zeros per period: 1  L(Fourier)=4.429781147 L(time)=4.429781147  max profile difference 4.1e-12  min(1+y)=6.09e-02  s=0.4235

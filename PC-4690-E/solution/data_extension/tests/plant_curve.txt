@@ -1,0 +1,21 @@
+(3.3): sign of the cubic term  found      the program stops: NOT VERIFIED: test of D_x H | the program stops: NOT VERIFIED: test of D_x H | the program stops: NOT VERIFIED: test of D_x H
+(3.3): factor 2 of d_jlm       found      the program stops: NOT VERIFIED: test of D_x H | the program stops: NOT VERIFIED: test of D_x H | the program stops: NOT VERIFIED: test of D_x H
+(3.5): kappa missing           found      the program stops: NOT VERIFIED: test of D_x H | the program stops: NOT VERIFIED: test of D_x H | the program stops: NOT VERIFIED: test of D_x H
+(3.6): 2 o v in A, j odd       found      the program stops: NOT VERIFIED: test of D_x H | the program stops: NOT VERIFIED: test of D_x H | the program stops: NOT VERIFIED: test of D_x H
+(3.6): 2 in B, j even          found      the program stops: NOT VERIFIED: test of D_x H | the program stops: NOT VERIFIED: test of D_x H | the program stops: NOT VERIFIED: test of D_x H
+(3.7): factor 1 - c            found      the program stops: NOT VERIFIED: Hopf point | sample_increments.py: nothing | the program stops: NOT VERIFIED: Hopf point
+(3.14): factor 24              found      sample_cells.py: largest quotients [10.456 0.934 3.353 3.587 2.087] | sample_increments.py: nothing | recompute_curve.py: T4; R4; Y0; rho
+(3.14): nodes only             found      sample_cells.py: largest quotients [2.86840652e+05 9.34000000e-01 1.68000000e-01 1.20661451e+05 1.05000000e-01] | sample_increments.py: nothing | recompute_curve.py: Y0
+(ii): derivatives / 8          found      sample_cells.py: largest quotients [0.453 2.84 0.141 0.204 0.102] | sample_increments.py: nothing | recompute_curve.py: (3.9) does not follow
+(ii): no radii                 found      sample_cells.py: nothing | sample_increments.py: (ii), d/dT; (ii), d/dR | recompute_curve.py: (3.20)
+(ii): rows |k| > N missing     found      sample_cells.py: nothing | sample_increments.py: (ii), d/dT; (ii), d/dR | recompute_curve.py: mid
+(3.15): tau - tau_m only       found      sample_cells.py: nothing | sample_increments.py: (3.15) | recompute_curve.py: far
+(3.16): without delta          found      sample_cells.py: nothing | sample_increments.py: nothing | recompute_curve.py: K, E of the program; K, E = 0.02; K_T, E of the program; K_T, E = 0.02; rho
+(3.16): K / 10                 found      sample_cells.py: nothing | sample_increments.py: (3.16), E = .02; (3.16), E = .3 | recompute_curve.py: K, E of the program; K, E = 0.02
+(3.17): K_T / 20               found      sample_cells.py: nothing | sample_increments.py: nothing | recompute_curve.py: K_T, E of the program; K_T, E = 0.02; rho
+(3.18): without h_T            found      sample_cells.py: nothing | sample_increments.py: nothing | recompute_curve.py: rho
+(3.13): E / 3 -> E / 4         found      sample_cells.py: nothing | sample_increments.py: nothing | recompute_curve.py: K, E of the program; K, E = 0.02; K_T, E of the program; K_T, E = 0.02; rho
+(3.17): without Delta W        found      sample_cells.py: nothing | sample_increments.py: nothing | recompute_curve.py: K_T, E of the program; K_T, E = 0.02; rho
+(3.19): without Delta_y        found      sample_cells.py: nothing | sample_increments.py: nothing | recompute_curve.py: margin (3.19)
+(3.19): l(1) missing           found      sample_cells.py: nothing | sample_increments.py: nothing | recompute_curve.py: margin (3.19)
+(3.20): error / 1000           found      sample_cells.py: nothing | sample_increments.py: nothing | recompute_curve.py: (3.20)

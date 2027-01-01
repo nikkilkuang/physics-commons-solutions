@@ -1,0 +1,11 @@
+c in [0.0, 0.06], a >= 3.6, type A: 61 boxes; P' >= 4.0630, beta <= 0.0827, growth <= 0.0023
+c in [0.06, 0.2], a >= 3.75, type A: 140 boxes; P' >= 4.1123, beta <= 0.0594, growth <= 0.0006
+c in [0.2, 0.28], a >= 3.85, type A: 80 boxes; P' >= 4.0658, beta <= 0.0373, growth <= 0.0020
+c in [0.28, 0.32], a >= 4.0, type A: 39 boxes; P' >= 4.1065, beta <= 0.0358, growth <= 0.0089
+c in [0.32, 0.36], a >= 4.3, type A: 40 boxes; P' >= 4.2923, beta <= 0.0309, growth <= 0.0118
+c in [0.36, 0.5], a >= 4.7, type B: 140 boxes; P' >= 4.0449, beta <= 0.0636, growth <= 0.0409
+c in [0.5, 0.6], a >= 4.85, type B: 99 boxes; P' >= 4.0295, beta <= 0.0278, growth <= 0.0191
+c in [0.6, 0.7], a >= 5.1, type B: 99 boxes; P' >= 4.0086, beta <= 0.0130, growth <= 0.0091
+c in [0.7, 0.75], a >= 5.35, type B: 50 boxes; P' >= 4.0071, beta <= 0.0072, growth <= 0.0054
+c in [0.75, 0.8], a >= 5.7, type B: 50 boxes; P' >= 4.0044, beta <= 0.0045, growth <= 0.0035
+VERIFIED: 798 boxes, 40 s

@@ -1,0 +1,8 @@
+Lemma S.12(i): frak_e <= 0.00013784 for c in [4/5, 1], a >= 7 (50 intervals of c)
+boxes with a from 7 to 7.5: 48, left-hand side of (S49) <= 0.473, right-hand side >= 0.9831
+boxes with a from 7.5 to 8.5: 64, left-hand side of (S49) <= 0.163, right-hand side >= 0.9858
+boxes with a from 8.5 to 10: 96, left-hand side of (S49) <= 0.0411, right-hand side >= 0.9871
+boxes with a from 10 to 15: 224, left-hand side of (S49) <= 0.0045, right-hand side >= 0.9875
+boxes with a from 15 to 40: 528, left-hand side of (S49) <= 6.02e-06, right-hand side >= 0.9876
+a >= 40: 52 inequalities verified
+VERIFIED: 960 boxes, 36 s

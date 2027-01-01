@@ -1,0 +1,52 @@
+omega  c 0.0000  path parameter 1.5688  M 1.000  nodes 1.001  T4 1.440  R4 8.555  Y0 1.440  mid 1.000  far 1.000  K, E of the program 1.000  K, E = 0.02 1.000  K_T, E of the program 1.001  K_T, E = 0.02 1.001  rho 1.340
+omega  c 0.0000  path parameter 1.5576  M 1.000  nodes 1.000  T4 1.712  R4 5.660  Y0 1.707  mid 1.000  far 1.000  K, E of the program 1.000  K, E = 0.02 1.000  K_T, E of the program 1.002  K_T, E = 0.02 1.002  rho 1.429
+omega  c 0.0000  path parameter 1.5510  M 1.000  nodes 1.000  T4 1.813  R4 5.621  Y0 1.808  mid 1.000  far 1.000  K, E of the program 1.000  K, E = 0.02 1.000  K_T, E of the program 1.002  K_T, E = 0.02 1.002  rho 1.470
+omega  c 0.1000  path parameter 1.0980  M 1.000  nodes 1.000  T4 13.056  R4 4.972  Y0 2.279  mid 1.080  far 1.002  K, E of the program 1.002  K, E = 0.02 1.002  K_T, E of the program 1.005  K_T, E = 0.02 1.005  rho 1.391
+omega  c 0.1000  path parameter 1.0928  M 1.000  nodes 1.000  T4 18.891  R4 6.787  Y0 12.981  mid 1.077  far 1.002  K, E of the program 1.002  K, E = 0.02 1.002  K_T, E of the program 1.006  K_T, E = 0.02 1.006  rho 1.366
+omega  c 0.1000  path parameter 1.0859  M 1.000  nodes 1.000  T4 21.697  R4 7.579  Y0 17.079  mid 1.074  far 1.003  K, E of the program 1.002  K, E = 0.02 1.002  K_T, E of the program 1.007  K_T, E = 0.02 1.007  rho 1.212
+omega  c 0.2760  path parameter 1.3455  M 1.000  nodes 1.000  T4 7.318  R4 3.342  Y0 1.563  mid 1.166  far 1.002  K, E of the program 1.001  K, E = 0.02 1.001  K_T, E of the program 1.005  K_T, E = 0.02 1.005  rho 1.346
+omega  c 0.2760  path parameter 1.2518  M 1.000  nodes 1.000  T4 14.468  R4 5.628  Y0 9.889  mid 1.179  far 1.002  K, E of the program 1.002  K, E = 0.02 1.002  K_T, E of the program 1.006  K_T, E = 0.02 1.006  rho 1.075
+omega  c 0.2760  path parameter 1.2031  M 1.000  nodes 1.000  T4 14.477  R4 5.217  Y0 4.653  mid 1.177  far 1.002  K, E of the program 1.002  K, E = 0.02 1.002  K_T, E of the program 1.005  K_T, E = 0.02 1.005  rho 1.022
+   margin (3.19): here 0.024251413, program 0.023785844
+omega  c 0.3380  path parameter 1.3830  M 1.000  nodes 1.000  T4 7.183  R4 3.490  Y0 1.848  mid 1.193  far 1.001  K, E of the program 1.001  K, E = 0.02 1.001  K_T, E of the program 1.004  K_T, E = 0.02 1.004  rho 1.358
+omega  c 0.3380  path parameter 1.3043  M 1.000  nodes 1.000  T4 10.229  R4 4.968  Y0 5.611  mid 1.198  far 1.001  K, E of the program 1.001  K, E = 0.02 1.001  K_T, E of the program 1.004  K_T, E = 0.02 1.004  rho 1.132
+omega  c 0.3380  path parameter 1.2667  M 1.000  nodes 1.000  T4 11.544  R4 5.255  Y0 2.611  mid 1.205  far 1.001  K, E of the program 1.001  K, E = 0.02 1.001  K_T, E of the program 1.003  K_T, E = 0.02 1.003  rho 1.019
+   margin (3.19): here 0.026202828, program 0.025958908
+alpha  c 0.3500  path parameter 3.7272  M 1.000  nodes 1.000  T4 29.183  R4 33.094  Y0 1.246  mid 1.208  far 1.001  K, E of the program 1.004  K, E = 0.02 1.004  K_T, E of the program 1.004  K_T, E = 0.02 1.004  rho 1.008
+alpha  c 0.3500  path parameter 3.7703  M 1.000  nodes 1.000  T4 31.100  R4 34.005  Y0 2.296  mid 1.210  far 1.001  K, E of the program 1.004  K, E = 0.02 1.004  K_T, E of the program 1.005  K_T, E = 0.02 1.005  rho 1.008
+alpha  c 0.3500  path parameter 3.7952  M 1.000  nodes 1.000  T4 22.590  R4 25.508  Y0 1.597  mid 1.212  far 1.001  K, E of the program 1.004  K, E = 0.02 1.004  K_T, E of the program 1.004  K_T, E = 0.02 1.004  rho 1.017
+   margin (3.19): here 0.026334925, program 0.026290138
+alpha  c 0.5000  path parameter 1.5908  M 1.000  nodes 1.000  T4 5.601  R4 7.647  Y0 5.587  mid 1.020  far 1.001  K, E of the program 1.000  K, E = 0.02 1.000  K_T, E of the program 1.002  K_T, E = 0.02 1.002  rho 2.471
+alpha  c 0.5000  path parameter 1.8113  M 1.000  nodes 1.000  T4 12.846  R4 24.487  Y0 12.845  mid 1.146  far 1.002  K, E of the program 1.002  K, E = 0.02 1.002  K_T, E of the program 1.005  K_T, E = 0.02 1.005  rho 1.474
+alpha  c 0.5000  path parameter 1.9814  M 1.000  nodes 1.000  T4 15.853  R4 42.838  Y0 15.816  mid 1.193  far 1.002  K, E of the program 1.002  K, E = 0.02 1.002  K_T, E of the program 1.006  K_T, E = 0.02 1.006  rho 1.340
+alpha  c 0.7500  path parameter 3.9120  M 1.000  nodes 1.000  T4 32.295  R4 36.328  Y0 1.303  mid 1.321  far 1.001  K, E of the program 1.003  K, E = 0.02 1.003  K_T, E of the program 1.003  K_T, E = 0.02 1.003  rho 1.012
+alpha  c 0.7500  path parameter 3.9581  M 1.000  nodes 1.000  T4 33.922  R4 35.980  Y0 2.438  mid 1.321  far 1.001  K, E of the program 1.003  K, E = 0.02 1.003  K_T, E of the program 1.004  K_T, E = 0.02 1.004  rho 1.022
+alpha  c 0.7500  path parameter 3.9846  M 1.000  nodes 1.000  T4 46.832  R4 46.894  Y0 3.554  mid 1.322  far 1.001  K, E of the program 1.003  K, E = 0.02 1.003  K_T, E of the program 1.004  K_T, E = 0.02 1.004  rho 1.013
+   margin (3.19): here 0.028215036, program 0.028041208
+alpha  c 0.9992  path parameter 4.6072  M 1.000  nodes 1.000  T4 33.201  R4 29.076  Y0 1.012  mid 1.528  far 1.000  K, E of the program 1.000  K, E = 0.02 1.000  K_T, E of the program 1.000  K_T, E = 0.02 1.000  rho 1.001
+alpha  c 0.9992  path parameter 4.7166  M 1.000  nodes 1.000  T4 44.985  R4 30.672  Y0 1.031  mid 1.525  far 1.000  K, E of the program 1.000  K, E = 0.02 1.000  K_T, E of the program 1.000  K_T, E = 0.02 1.000  rho 1.002
+alpha  c 0.9992  path parameter 4.7976  M 1.000  nodes 1.000  T4 20.829  R4 17.545  Y0 1.005  mid 1.523  far 1.000  K, E of the program 1.000  K, E = 0.02 1.000  K_T, E of the program 1.000  K_T, E = 0.02 1.000  rho 1.000
+   margin (3.19): here 0.027818335, program 0.027706635
+omega  c 0.2500  path parameter 1.2980  M 1.000  nodes 1.000  T4 6.109  R4 426.143  Y0 1.427  mid 1.151  far 1.001  K, E of the program 1.000  K, E = 0.02 1.000  K_T, E of the program 1.003  K_T, E = 0.02 1.003  rho 1.280
+omega  c 0.2500  path parameter 1.2200  M 1.000  nodes 1.000  T4 11.910  R4 183.064  Y0 10.001  mid 1.166  far 1.001  K, E of the program 1.001  K, E = 0.02 1.001  K_T, E of the program 1.004  K_T, E = 0.02 1.004  rho 1.275
+omega  c 0.2500  path parameter 1.1664  M 1.000  nodes 1.000  T4 11.096  R4 112.038  Y0 6.510  mid 1.167  far 1.001  K, E of the program 1.001  K, E = 0.02 1.001  K_T, E of the program 1.004  K_T, E = 0.02 1.004  rho 1.201
+   margin (3.19): here 0.023843133, program 0.023841846
+alpha  c 0.7500  path parameter 3.9200  M 1.000  nodes 1.000  T4 47.585  R4 461.820  Y0 1.986  mid 1.320  far 1.001  K, E of the program 1.000  K, E = 0.02 1.000  K_T, E of the program 1.001  K_T, E = 0.02 1.001  rho 1.022
+alpha  c 0.7500  path parameter 3.9578  M 1.000  nodes 1.000  T4 45.205  R4 501.811  Y0 3.640  mid 1.320  far 1.001  K, E of the program 1.000  K, E = 0.02 1.000  K_T, E of the program 1.001  K_T, E = 0.02 1.001  rho 1.041
+alpha  c 0.7500  path parameter 3.9878  M 1.000  nodes 1.000  T4 32.316  R4 762.216  Y0 1.405  mid 1.318  far 1.000  K, E of the program 1.000  K, E = 0.02 1.000  K_T, E of the program 1.000  K_T, E = 0.02 1.000  rho 1.024
+   margin (3.19): here 0.028256455, program 0.028256411
+(number of the program) / (number computed here), smallest and largest:
+  M                        1.00000  1.00000
+  nodes                    1.00000  1.00057
+  T4                       1.44032  47.58461
+  R4                       3.34191  762.21612
+  Y0                       1.00477  17.07872
+  mid                      1.00001  1.52755
+  far                      1.00008  1.00251
+  K, E of the program      1.00000  1.00385
+  K, E = 0.02              1.00000  1.00385
+  K_T, E of the program    1.00005  1.00669
+  K_T, E = 0.02            1.00005  1.00669
+  rho                      1.00024  2.47052
+  (3.20)                   1.00000
+numbers on the wrong side: 0

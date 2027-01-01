@@ -1,0 +1,7 @@
+convergence near Hopf: [(1.7, '1.9e-13'), (2.0, '6.1e-14'), (2.5, '1.8e-15')]
+a1=2.000 (m=3)  a2=2.46400142 (n=2)  mu=28.41646191/28.41646191  min dist 0.2380  wind(G2,pts of G1)={1} wind(G1,pts of G2)={0}  1/T1=3.2271 1/T2=2.1899  residuals 9.9e-07 1.3e-06  zeros of w in (t-1,t): {4}
+a1=1.800 (m=5)  a2=2.07458959 (n=4)  mu=39.45180471/39.45180471  min dist 0.2020  wind(G2,pts of G1)={1} wind(G1,pts of G2)={0}  1/T1=5.2390 1/T2=4.2220  residuals 1.8e-06 1.9e-06  zeros of w in (t-1,t): {8}
+a1=2.500 (m=4)  a2=2.81027659 (n=3)  mu=56.08510963/56.08510963  min dist 0.1259  wind(G2,pts of G1)={1} wind(G1,pts of G2)={0}  1/T1=4.1866 1/T2=3.1583  residuals 8.1e-06 1.1e-05  zeros of w in (t-1,t): {6}
+a1=3.000 (m=7)  a2=3.35106286 (n=5)  mu=151.40183060/151.40183060  min dist 0.1093  wind(G2,pts of G1)={1} wind(G1,pts of G2)={0}  1/T1=7.1415 1/T2=5.1132  residuals 1.7e-04 6.7e-05  zeros of w in (t-1,t): {10}
+a1=2.200 (m=9)  a2=2.33785288 (n=8)  mu=95.35038853/95.35038853  min dist 0.0677  wind(G2,pts of G1)={1} wind(G1,pts of G2)={0}  1/T1=9.2126 1/T2=8.2011  residuals 9.0e-06 3.5e-05  zeros of w in (t-1,t): {16}
+a1=1.750 (m=2)  a2=2.52589151 (n=1)  mu=16.23440758/16.23440758  min dist 0.4817  wind(G2,pts of G1)={1} wind(G1,pts of G2)={0}  1/T1=2.2416 1/T2=1.1843  residuals 1.1e-07 2.0e-07  zeros of w in (t-1,t): {2}

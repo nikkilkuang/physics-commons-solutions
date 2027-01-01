@@ -1,0 +1,1 @@
+479 strips; (margin of the orbits) - (bound of the program): min 2.51e-05, max 4.93e-04; smallest margin of an orbit 0.0168

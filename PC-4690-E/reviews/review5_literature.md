@@ -1,0 +1,85 @@
+**Overall answer: no changed sentence misreports its source (theorem statements, ranges, end points, translation of the notation, class, dates, titles, DOIs and journal data are right), but four places are misleading and should be changed: what is said to remain new at μ = π/2 (No. 1), the missing refereed results (No. 2), "The new part of Theorem E is the range μ > π/2" (No. 3), and "AIM" (No. 4). Nos. 5 to 13 are wording. Theorem E and its proof are not concerned.**
+
+Line numbers ("l.") refer to the files in `ext_material5/`; "Ji l. n" is line n of `sources/jin_manuscript.tex`. My programs and outputs: `reviews/ext_H/literature/`.
+
+## 1. Findings
+
+**1. End point μ = π/2: misleading.**
+*Place:* extension.md l.980: "Compared with the manuscripts of 2026 this is a claim of its own only at the end point $\mu=\frac\pi2$ for $0.1<c<1$, where we found no other." Same content: l.19 ("For $0.1<c<1$ we found no earlier claim for the end point"), README l.40, novelty_extension.md l.92–93.
+*Problem:* This is true for the theorem of [Ji] (Theorem 1 and #570 exclude the end point), but not for its proof. For f''(0) ≠ 0 the estimates are made with a comparison slope a_* ≥ a (Ji l.216): a_* = 1.57079633 > π/2 in Section 4 (l.381), a_* = b = π/2 in Section 5 (l.484), with strict results (Table 2; l.851). The condition a < π/2 is used only in Section 2.1 (l.149, 155), that is, for f''(0) = 0. For f = −μf_c we have f''(0) = −μ(1−c) ≠ 0 for every c < 1. So this proof, if it is right, also gives the end point for all c < 1; c = 1 is [DHKT, Corollary 1.7]. I evaluated the comparison with own programs at slope exactly π/2: the leading coefficients are Q₊ = Q₋ = −0.3498 (Ji: ≤ −0.34), and the final inequalities are strict at all 13 depths tried between 0.01 and 0.69 (floating point, not a proof). A specialist who opens [Ji] will object to "a claim of its own".
+*Correction,* extension.md l.980, from "Compared with" to the end of the paragraph (this also settles No. 5):
+> We do not count the range $\mu\le\frac\pi2$ as new. For $\mu<\frac\pi2$ the conclusion was claimed in [Ji] and [Wu], and Theorem E is another way to it, by a different method. For the end point $\mu=\frac\pi2$ we found no claim if $0.1<c<1$. But this case seems to be contained in the argument of [Ji], although the end point is excluded from [Ji, Theorem 1] and from #570: for $f''(0)\ne0$, that is, for $c<1$, the estimates in [Ji, Sections 4 and 5] are made with comparison slopes that are at least $\frac\pi2$, and $-f'(0)<\frac\pi2$ is used only in Section 2.1 there, for $f''(0)=0$. We have not checked this proof. Conversely, if [Ji] and [Wu] are correct, they contain independent proofs that there is no periodic orbit for $\mu<\frac\pi2$. Their theorems say nothing about $\mu>\frac\pi2$.
+
+novelty l.93, after "earlier claim": ", but the estimates in Jin's manuscript for $f''(0)\ne0$ are made with slopes $\ge\frac\pi2$ and seem to cover this case". For l.19 and the README see No. 2. Read Sections 2 to 5 of [Ji] before writing this, and then adapt "read: introduction and Theorem 1" in l.1046 and "introduction and main theorem read" in README l.114.
+
+**2. Refereed results are missing, and c = 0 is credited to the anonymous preprint: misleading.**
+*Place:* extension.md l.19: "Most of this was claimed before, in manuscripts from 2026 that are not refereed: …"; README l.39–40: "was claimed before, … in two manuscripts from 2026 that are not refereed …, and for μ = π/2 and c ≤ 0.1 in a third one (anonymous)".
+*Problem:* The sentence on μ ≤ 37/24 and μ < 2πc/(1+c)² was deleted from Section 0, and the README gives the result of Díaz et al. nowhere (they appear only in the source list). The reader must think that for μ ≤ π/2 only unrefereed claims exist. For c = 0 the whole range with the end point is the theorem of van den Berg and Jaquette (2018); the abstract of [EP] itself says "who have priority". For c = 1 it is [DHKT, Corollary 1.7].
+*Correction,* l.19, from "Most of this" to "See Section 8.":
+> We do not count this part as new. In refereed papers it is proved for $c=0$ [BJ], for $c=1$ [DHKT, Corollary 1.7], and for $0<c<1$ if $\mu\le\frac{37}{24}$ or $\mu<\frac{2\pi c}{(1+c)^2}$ [DHKT]. In manuscripts from 2026 that are not refereed it was claimed for $\mu<\frac\pi2$ and a much larger class of feedback functions by Jin [Ji] (corroborated in Physics Commons #570) and by Wu [Wu], and for $\mu\le\frac\pi2$ and the food-limited equation with $\kappa\le0.1$, which covers $c\le0.1$, in the anonymous preprint [EP] (of [Wu] and [EP] we know only the abstracts). For $\mu=\frac\pi2$ and $0.1<c<1$ we found no earlier claim, but the estimates in [Ji] seem to cover this case. See Section 8.
+
+README l.39–40:
+> * *The range μ ≤ π/2.* We do not count this part of Theorem E as new. That there is no periodic orbit is proved in refereed papers for c = 0 (van den Berg and Jaquette), for c = 1, and for 0 < c < 1 if μ ≤ 37/24 or μ < 2πc/(1+c)² (both: Díaz, Hasík, Kopfová, Trofimchuk, arXiv:2502.15965). For all μ < π/2 and a much larger class of f it was claimed in two manuscripts from 2026 that are not refereed (K. Jin, corroborated in Physics Commons #570; H.-Y. Wu), and for μ = π/2 and 0 < c ≤ 0.1 in a third one (anonymous). For μ = π/2 and 0.1 < c < 1 we found no earlier claim, but the estimates in Jin's manuscript seem to cover this case. What is new in Theorem E concerns μ > π/2, with the exceptions named in the items above.
+
+**3. README l.40: "The new part of Theorem E is the range μ > π/2.": misleading.**
+It contradicts the sentence before it and extension.md l.980, which keep the end point as an own claim. It is also too strong for μ > π/2: by README l.25 and l.35–38 the content is known for c = 0 (with Jaquette's theorem) and for c = 1, and for 0 < c < 1 uniqueness of the slow orbit for large μ and the lower bound for the number of orbits are known. *Correction:* last sentence of the README text in No. 2.
+
+**4. "AIM problem collection": misleading.**
+*Place:* extension.md l.977: "Jin's manuscript was merged into the AIM problem collection on 2026-12-24 (problem 322, pull request #218), with an audit by an AI system."; novelty l.77.
+*Problem:* A specialist reads "AIM" as the American Institute of Mathematics, which publishes problem lists. The source is the GitHub repository MColbrook/AIM, "AI for Mathematical Problems: An Invitation for Mathematicians". Two facts that matter for fair credit are missing: the submission date 2026-12-03 (it matters for priority, and it explains why #570 is older than the merge), and that the collection now lists the problem as "SOLVED".
+*Correction,* l.977 (shortened also in novelty l.77):
+> Jin's manuscript was submitted on 2026-12-03 to the collection MColbrook/AIM on GitHub ("AI for Mathematical Problems"; not the American Institute of Mathematics) and merged there on 2026-12-24 (problem 322, pull request #218). The collection now lists the problem as solved and refers to an audit by an AI system.
+
+**5. extension.md l.980: wording.** "it is a second way": there are already two manuscripts, so "another way". "[Ji] and [Wu] give … independent proofs": too strong for proofs that were not checked (l.975). "They say nothing about μ > π/2": of [Wu] only the abstract is known. *Correction:* text in No. 1.
+
+**6. extension.md l.975: "all of them are computer-assisted. We have read only the statements."; novelty l.75: "We have read the statements, not the proofs.": wording.** Of [Wu] and [EP] only the abstracts were read (l.1047, 1048; novelty l.80, 83). The abstract of [EP] describes the "band" only in words (an enclosure of the cubic remainder, and domination by one comparison feedback), so the exact statement of its Theorem 1.3 is not known. The abstract of [Wu] does not say "computer-assisted"; it has "an integer recurrence" and "Interval estimates". *Correction* (l.975):
+> In 2026 further results were claimed in manuscripts that are not refereed. [Ji] and [EP] are computer-assisted, and the abstract of [Wu] mentions interval estimates. We have read the theorem of [Ji], and of [Wu] and [EP] only the abstracts.
+
+novelty l.75: "We have read Theorem 1 of Jin and the abstracts of the two others, not the proofs."
+
+**7. extension.md l.977, last sentence, on #570: wording.** It is not said that #570 calls itself a "partial result" ("because the whole theorem has no Lean acceptance, and the argument depends on an unrefereed external manuscript"); novelty l.16 says it. *Correction:* "… and was accepted on 2026-12-12 with the status "AI-checked"; its author classifies it as a partial result."
+
+**8. Statements on the reviews are out of date: wording.** novelty l.4–5 ("The statements about other papers … were compared with the papers by referees … `reviews/review4_changes.md`") and README l.6 ("`reviews/review4_changes.md` (everything that was changed after that)") are not true for the new passages. *Correction:* novelty: "…, `reviews/review4_changes.md`, and for the passages on $\mu\le\frac\pi2$ (Section 3a) `reviews/review5_literature.md`"; README: "`reviews/review4_changes.md` (what was changed after that) and `reviews/review5_literature.md` (the passages on μ ≤ π/2, changed last)".
+
+**9. README l.13–17, "New relative to the accepted Commons results #148 + #11278", item 2: wording.** #570 is also an accepted Commons result, and it concerns these nonlinearities. *Correction:* "…, which #148 and #11278 do not treat (the accepted result #570 concerns a class that contains them, but only μ < π/2; see below)."
+
+**10. Sentences that are too absolute beside the new passages: wording.** extension.md l.17: "We found nothing that excludes folds away from the Hopf points or components that start at no Hopf point."; novelty l.91–92: "nothing that excludes components that start at no Hopf point". Below π/2 the cited results exclude every periodic orbit, hence also such components (refereed up to 37/24, claimed up to π/2). *Correction:* insert "For $\mu>\frac\pi2$" (l.17) and "for $\mu>\frac\pi2$" (novelty). extension.md l.985, last sentence: ", and no periodic orbit for $\mu\le\frac\pi2$" reads like a further advance over [BV]; delete it or add "(see above)".
+
+**11. Credit: wording.**
+(a) novelty l.74: "for $c=1$ it is [DHKT, Corollary 1.7]"; extension.md l.971. For −p tanh x, [LPRTT, p. 3] already deduces the conjecture (μ < π/2) from [Kr], and [DHKT, p. 3] also refers to [Kr]. Add: "(for $\mu<\frac\pi2$ already from Krisztin's results, see [LPRTT, p. 3])".
+(b) extension.md l.972: [DHKT, Proposition 1.6] is there called "Theorem 4.1 in [3]", a theorem of Bánhelyi et al. (2014). Add: "(Proposition 1.6 is a theorem of Bánhelyi et al. (2014), quoted there)".
+(c) novelty l.74–75 goes from c = 0 and c = 1 directly to the unrefereed claims. Insert: "For $0<c<1$ it is proved for $\mu\le\frac{37}{24}$ and for $\mu<\frac{2\pi c}{(1+c)^2}$ (Díaz et al., see the table in Section 2). Beyond this the following was claimed in 2026 in manuscripts that are not refereed."
+(d) extension.md l.969: "proved in refereed papers", but [BJ] is cited only as arXiv version (l.1057), and the theorem numbers of [DHKT] are those of arXiv v1. Add "(numbers of the arXiv versions)" and, in l.1057, "published in J. Differential Equations 264 (2018), 7412–7462, doi:10.1016/j.jde.2018.02.018 (the published version was not opened)" (volume, pages and DOI: bibliography of [Ji] and AIM problem 322; `solution.md` l.627 already gives volume and pages).
+
+**12. novelty l.81–83: wording.** The abstract of [EP] has its own family "f_c, −0.3 <= c <= 0.15". It is not the f_c of this text with the same c: for c < 0 our f_c has a pole, but Corollary 1.4 there applies the conjecture, which needs f ∈ C³(ℝ), to −0.3 ≤ c < 0. A reader who mixes them up finds "c ≤ 0.15" in place of "c ≤ 0.1". *Add:* "(The letter $c$ in the family $f_c$, $-0.3\le c\le0.15$, of that abstract has another meaning. Whether the "band" contains our $f_c$ for some $c>0.1$ cannot be seen from the abstract.)"
+
+**13. novelty l.16, l.17 and l.70: wording.** l.16: "in all our searches since 2026-12-31 20:24": the saved result for "PC-706" is from 20:23:37, and "Schwarzian" was first searched at 23:52. l.17: "Until then `extension.md` said that nothing was known for …": in the earlier version this stood in the novelty note itself (Section 4: "no proof that there is no periodic solution for …"); `extension.md` only named the two refereed ranges. Write "Until then this note said that we had found no proof for …". l.70: "and nothing else on this class" was judged from titles. One title on the subject has no abstract in the saved data: A. Ivanov, H. Matsunaga, *Global attractivity and periodicity in a delay differential equation of population dynamics*, J. Math. Anal. Appl., doi:10.1016/j.jmaa.2026.131043. *Correction:* "… and, as far as titles show, nothing else on this class; not opened, no abstract available: [this paper]."
+
+**Consistency.** The three files agree on the ranges (Jin, Wu: μ < π/2; anonymous: μ ≤ π/2, c ≤ 0.1; no claim found for μ = π/2, 0.1 < c < 1), dates, titles and DOIs. Section 1.2 makes no statement on novelty and does not conflict. Contradictions or leftovers: Nos. 3, 6, 8, 9, 10.
+
+## 2. What I checked, and how
+
+The three diffs were reproduced from the earlier version (`final/v6`): complete. Every changed sentence:
+
+| Place | Compared with | Result |
+|---|---|---|
+| ext. l.19, 975–978; novelty l.72–85; README l.39–40: who claims what, range, end point, class | Ji Theorem 1 and abstract; PR text; #570; the two abstracts; AIM problem 322 | right; Nos. 1–7, 12 |
+| "much larger class" contains all −μf_c, μ < π/2 | by hand and with sympy: C^∞, f(0) = 0, uf(u) < 0, no critical point (f_c' = (1+f_c)(1−cf_c) > 0), Sf = −(1+c)²/2, −f'(0) = μ; bounded below by −μ/c for c > 0; for c = 0 only after x → −x | right, exactly as novelty l.78–79 says; [Wu] has the same hypotheses |
+| cα, αr ↔ κ, rh | [DHKT, p. 2]: x' = −α(1+x)x(t−r)/(1+cα(1+x(t−r))), so α = our r, r = our h, cα = κ; sympy: identical equations. αr ≤ (π/2)(1+cα) ⇔ rh ≤ (π/2)(1+κ) ⇔ μ ≤ π/2; c = min(κ, 1/κ) = κ on [0, 0.1] | right, 0 ≤ c ≤ 0.1 including both ends; κ ≥ 10 follows by reflection (not stated in the abstract); the quotation in novelty l.82 is literal |
+| [DHKT] Conjecture 1, Theorem 1.4, Propositions 1.5, 1.6, Corollary 1.7 | pages 3 to 5 of the PDF, also as images | used correctly; Proposition 1.5 has no condition on f'(0), so "with the end point" in l.980 is right; for c = 0 the reflection is used, as it must be |
+| [LPRTT] Conjecture 1.2 (strict), Example 1.4; [BJ] with the end point | PDF pages 3, 4; abstract of arXiv:1704.00029 | right |
+| max f_c' = (1+c)²/(4c); 0.7603 | sympy, mpmath: the root is c = 0.760287 | right |
+| dates and status words: PR merged 2026-12-24; #570 created 2026-12-11, accepted 2026-12-12, "AI-checked"; "went through its argument, repeated the computations with independent programs" | JSON files | right |
+| References l.1045–1048, 1053, 1061; README l.114–116, 119, 126–128 | Semantic Scholar files, bibliography of [Ji], AIM references, by program | titles, DOIs, volumes, pages, file path right. (For [DHKT] Semantic Scholar gives 2025; [Ji] and AIM give 25(2), 2026.) |
+| novelty l.14–18 (Commons searches) | saved results `lit/gh4`, `gh5`, `gh6`, `jin`, `scratch/novelty` | #570 is in every saved result for "PC-706" and "Schwarzian", and not among the 48 saved hits for "Wright"; no other issue on this subject among the saved hits; No. 13 |
+| novelty l.33–35 (arXiv) | `lit/q5`, `q4` | all 13 queries and numbers of hits right; 2612.50133 unrelated |
+| novelty l.68–70 (citation lists) | `lit/cit`, `lit/s2b` | all named lists are there, 03:33 to 03:53; [Wu] and [EP] are in them; the third preprint in `sources/` (anonymous, discrete equations) says "Not claimed: Wright's conjecture", so leaving it out is right; No. 13 |
+| No. 1 | Ji Sections 2 to 6 read completely, every use of a < b searched; `jin_endpoint.py`, `jin_outer2.py` (own code from the formulas of Sections 3 and 5, slope exactly π/2; the second on four grids with 2001 to 16001 points, with the same results); Jin's `TARGET_COMPARISON.md` ("Section 2.1 treats the ordinary sector at the strict slope. Sections 4–5 use upper comparison rates") | as stated |
+
+## 3. What I could not check
+
+* The full texts of [Wu] and [EP]: whether they say more about the end point, or whether the band contains more of our f_c.
+* Whether the proofs of Jin, Wu and [EP] and the computations of #570 are correct. No. 1 rests on the text of [Ji] and on floating-point values.
+* The published versions of [DHKT], [LN1] and [BJ] (numbering; whether Propositions 1.5, 1.6 and Corollary 1.7 are in the SIAM version). The published abstract of [DHKT] confirms only the 37/24 result.
+* The AI audit of pull request #218 (only its link is in the sources), and the state of the web pages after the files were saved.
+* The Commons search of 2026-12-31 23:52 (hits not saved), and that Zenodo was not an allowed site.

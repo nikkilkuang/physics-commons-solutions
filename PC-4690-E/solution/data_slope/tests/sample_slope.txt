@@ -1,0 +1,40 @@
+(0) 2304 blocks, 2304 in the parts of (S1), pairs with common interior points: 0, smallest covered part of an area: 1.000000000000
+(1) 360 points in 120 blocks; mode alpha: P' - 4 exceeds the bound of the block by at least 0.0014 (median 0.0597); mode omega: smallest L' = 0.2734
+(2) alpha = 2.51104, c = 0.340808: |difference| = 1.9e-09, error bound 3.2e-05;  (3) difference of the two lower bounds 6.9e-07
+(2) alpha = 2.51830, c = 0.340286: |difference| = 9.1e-10, error bound 1.8e-04;  (3) difference of the two lower bounds 1.0e-06
+(2) alpha = 2.52466, c = 0.340383: |difference| = 3.6e-08, error bound 1.1e-03;  (3) difference of the two lower bounds 1.6e-06
+(2) alpha = 2.55096, c = 0.340045: |difference| = 4.9e-08, error bound 7.5e-03;  (3) difference of the two lower bounds 2.6e-06
+(2) alpha = 2.56779, c = 0.340999: |difference| = 3.6e-07, error bound 2.1e-01;  (3) difference of the two lower bounds 4.1e-06
+(2) alpha = 2.62447, c = 0.340235: |difference| = 1.2e-07, error bound 4.9e-02;  (3) difference of the two lower bounds 3.6e-06
+(2) alpha = 2.65055, c = 0.340974: |difference| = 8.2e-08, error bound 1.7e-01;  (3) difference of the two lower bounds 4.2e-06
+(2) alpha = 2.69678, c = 0.340844: |difference| = 4.7e-08, error bound 4.7e-02;  (3) difference of the two lower bounds 3.7e-06
+(2) alpha = 2.69989, c = 0.340493: |difference| = 7.9e-13, error bound 6.8e-06;  (3) difference of the two lower bounds 0.0e+00
+(2) alpha = 3.01104, c = 0.450808: |difference| = 3.8e-09, error bound 2.0e-05;  (3) difference of the two lower bounds 7.5e-07
+(2) alpha = 3.01830, c = 0.450286: |difference| = 1.9e-09, error bound 9.7e-05;  (3) difference of the two lower bounds 1.1e-06
+(2) alpha = 3.02466, c = 0.450383: |difference| = 8.3e-08, error bound 5.9e-04;  (3) difference of the two lower bounds 1.7e-06
+(2) alpha = 3.05096, c = 0.450045: |difference| = 1.3e-07, error bound 4.0e-03;  (3) difference of the two lower bounds 2.5e-06
+(2) alpha = 3.06779, c = 0.450999: |difference| = 1.0e-06, error bound 1.3e-01;  (3) difference of the two lower bounds 3.9e-06
+(2) alpha = 3.12406, c = 0.450235: |difference| = 3.5e-07, error bound 2.0e-02;  (3) difference of the two lower bounds 3.1e-06
+(2) alpha = 3.15032, c = 0.450974: |difference| = 2.7e-07, error bound 9.4e-02;  (3) difference of the two lower bounds 3.5e-06
+(2) alpha = 3.19698, c = 0.450844: |difference| = 1.3e-07, error bound 1.7e-02;  (3) difference of the two lower bounds 2.8e-06
+(2) alpha = 1.63702, c = 0.504040: |difference| = 4.9e-06, error bound 4.5e-03;  (3) difference of the two lower bounds -1.5e-08
+(2) alpha = 1.68058, c = 0.501429: |difference| = 2.2e-06, error bound 3.8e-02;  (3) difference of the two lower bounds -7.5e-09
+(2) alpha = 1.71738, c = 0.501917: |difference| = 3.5e-05, error bound 7.9e-02;  (3) difference of the two lower bounds -1.5e-08
+(2) alpha = 1.79353, c = 0.500226: |difference| = 4.4e-08, error bound 1.3e-05;  (3) difference of the two lower bounds -7.5e-09
+(2) alpha = 3.51104, c = 0.550808: |difference| = 3.1e-09, error bound 1.8e-05;  (3) difference of the two lower bounds 3.7e-07
+(2) alpha = 3.51830, c = 0.550286: |difference| = 1.6e-09, error bound 5.8e-05;  (3) difference of the two lower bounds 5.4e-07
+(2) alpha = 3.52466, c = 0.550383: |difference| = 6.7e-08, error bound 3.1e-04;  (3) difference of the two lower bounds 8.0e-07
+(2) alpha = 3.55096, c = 0.550045: |difference| = 1.0e-07, error bound 2.0e-03;  (3) difference of the two lower bounds 1.2e-06
+(2) alpha = 3.56760, c = 0.550999: |difference| = 5.9e-07, error bound 2.1e-02;  (3) difference of the two lower bounds 1.6e-06
+(2) alpha = 4.01104, c = 0.650404: |difference| = 1.9e-09, error bound 8.0e-06;  (3) difference of the two lower bounds 4.5e-08
+(2) alpha = 4.01830, c = 0.650143: |difference| = 9.5e-10, error bound 4.3e-05;  (3) difference of the two lower bounds 7.5e-08
+(2) alpha = 4.02466, c = 0.650192: |difference| = 4.1e-08, error bound 2.9e-04;  (3) difference of the two lower bounds 1.1e-07
+(2) alpha = 4.04445, c = 0.650023: |difference| = 3.1e-09, error bound 2.1e-05;  (3) difference of the two lower bounds 6.0e-08
+(2) alpha = 4.51104, c = 0.720162: |difference| = 1.2e-09, error bound 1.6e-05;  (3) difference of the two lower bounds 0.0e+00
+(2) alpha = 4.51830, c = 0.720057: |difference| = 6.1e-10, error bound 1.1e-04;  (3) difference of the two lower bounds -1.5e-08
+(2) alpha = 4.52409, c = 0.720077: |difference| = 1.3e-09, error bound 7.3e-06;  (3) difference of the two lower bounds -1.5e-08
+(2) alpha = 5.01104, c = 0.780162: |difference| = 8.4e-10, error bound 7.6e-05;  (3) difference of the two lower bounds -7.5e-09
+(2) alpha = 5.01636, c = 0.780057: |difference| = 1.5e-10, error bound 7.7e-05;  (3) difference of the two lower bounds -3.0e-08
+(2) alpha = 5.41007, c = 0.799962: |difference| = 3.4e-10, error bound 4.9e-04;  (3) difference of the two lower bounds -2.2e-08
+(2) alpha = 5.41321, c = 0.799857: |difference| = 5.8e-11, error bound 2.3e-05;  (3) difference of the two lower bounds -1.5e-08
+ALL TESTS PASSED

@@ -1,0 +1,39 @@
+frak_e <= 1.6e-4                      1.359e-04   at T = 0.0001, a = 7.000, frak_e of the proof   
+frak_e >= 0                           9.898e-12   at T = 0.1054, a = 13.733, frak_e of the proof   
+(a)                                   5.439e-11   at T = 0.1054, a = 13.733, true frak_e = 9.90e-12   
+(a) upper                            -2.146e-13   at T = 0.0504, a = 12.890, frak_e of the proof   
+(b)                                   3.257e-10   at T = 0.0346, a = 13.473, true frak_e = 2.08e-11   
+(b) z                                 5.619e-10   at T = 0.0346, a = 13.473, true frak_e = 2.08e-11   
+(c)                                   5.465e-10   at T = 0.0346, a = 13.473, true frak_e = 2.08e-11   
+(d)                                   1.708e-09   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+(e)                                   3.648e-09   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+(f) j                                 2.257e-09   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+(f) h                                 2.275e-09   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+|w| <= 1.12 b                         6.816e-01   at T = 0.1111, a = 7.000, frak_e of the proof   
+|w| <= (1+T)(|s|+j)                   2.070e-03   at T = 0.0001, a = 7.000, true frak_e = 2.41e-05   
+y                                     1.101e-07   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+m, side 0                             5.455e-04   at T = 0.1111, a = 7.000, frak_e of the proof   
+D, side 0                             1.331e-02   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+D(.-b), side 0                        1.332e-02   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+N_e, side 0                           2.086e-03   at T = 0.1111, a = 13.000, true frak_e = 4.18e-11   
+F, side 0                             2.460e-01   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+Y_e, side 0                           9.268e-01   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+dN_e, side 0                          2.971e-01   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+m, side 1                             7.742e-06   at T = 0.0337, a = 9.630, true frak_e = 5.29e-08   
+D, side 1                             2.394e-02   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+D(.-b), side 1                        1.331e-02   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+N_e, side 1                           2.122e-02   at T = 0.1054, a = 13.733, true frak_e = 9.90e-12   
+F, side 1                             2.222e-01   at T = 0.0001, a = 7.000, true frak_e = 2.41e-05   
+Y_e, side 1                           8.995e-01   at T = 0.0001, a = 7.000, true frak_e = 2.41e-05   
+dN_e, side 1                          4.493e-01   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+identity e + c_o = T^2                1.000e-10   at T = 0.0346, a = 13.473, frak_e of the proof   
+identity chi r Gamma = E1 + E2        1.000e-09   at T = 0.0160, a = 8.648, frak_e of the proof   
+e                                     2.593e-01   at T = 0.1054, a = 13.733, true frak_e = 9.90e-12   
+delta lower                           4.913e-10   at T = 0.0031, a = 13.585, frak_e of the proof   
+delta upper                           1.117e-08   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+Gamma                                 2.647e-10   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+E1                                    6.282e-01   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+E2                                    2.383e-01   at T = 0.0001, a = 7.000, true frak_e = 2.41e-05   
+chi < delta                           1.000e+00   at T = 0.0031, a = 13.585, frak_e of the proof   
+-dc_o >= 2 - tiny                     2.208e-10   at T = 0.0031, a = 13.585, true frak_e = 7.51e-11   
+23 orbits, all estimates are true

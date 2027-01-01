@@ -1,0 +1,84 @@
+c 0.000 a_1 3.60 a 3.60: P' = 36.534873, bound of the window 4.7184, with the true F(a) 4.9302; violated: none
+c 0.000 a_1 3.60 a 4.20: P' = 66.653902, bound of the window 4.7184, with the true F(a) 8.9266; violated: none
+c 0.030 a_1 3.60 a 3.60: P' = 25.366336, bound of the window 4.4648, with the true F(a) 4.6022; violated: none
+c 0.030 a_1 3.60 a 4.20: P' = 34.693962, bound of the window 4.4648, with the true F(a) 6.7276; violated: none
+c 0.060 a_1 3.60 a 3.60: P' = 19.165668, bound of the window 4.1830, with the true F(a) 4.2766; violated: none
+c 0.060 a_1 3.60 a 4.20: P' = 22.794015, bound of the window 4.1830, with the true F(a) 5.5947; violated: none
+c 0.060 a_1 3.75 a 3.75: P' = 20.238459, bound of the window 5.5518, with the true F(a) 5.6616; violated: none
+c 0.060 a_1 3.75 a 4.35: P' = 23.398104, bound of the window 5.5518, with the true F(a) 7.2348; violated: none
+c 0.130 a_1 3.75 a 3.75: P' = 12.238112, bound of the window 4.6235, with the true F(a) 4.6713; violated: none
+c 0.130 a_1 3.75 a 4.35: P' = 12.471618, bound of the window 4.6235, with the true F(a) 5.2997; violated: none
+c 0.200 a_1 3.75 a 3.75: P' = 8.833667, bound of the window 4.1522, with the true F(a) 4.1776; violated: none
+c 0.200 a_1 3.75 a 4.35: P' = 8.665135, bound of the window 4.1522, with the true F(a) 4.5037; violated: none
+c 0.200 a_1 3.85 a 3.85: P' = 8.825411, bound of the window 4.4738, with the true F(a) 4.4981; violated: none
+c 0.200 a_1 3.85 a 4.45: P' = 8.619215, bound of the window 4.4738, with the true F(a) 4.8124; violated: none
+c 0.240 a_1 3.85 a 3.85: P' = 7.663633, bound of the window 4.2630, with the true F(a) 4.2807; violated: none
+c 0.240 a_1 3.85 a 4.45: P' = 7.438609, bound of the window 4.2630, with the true F(a) 4.5077; violated: none
+c 0.280 a_1 3.85 a 3.85: P' = 6.826517, bound of the window 4.0979, with the true F(a) 4.1111; violated: none
+c 0.280 a_1 3.85 a 4.45: P' = 6.613578, bound of the window 4.0979, with the true F(a) 4.2799; violated: none
+c 0.280 a_1 4.00 a 4.00: P' = 6.777165, bound of the window 4.4047, with the true F(a) 4.4163; violated: none
+c 0.280 a_1 4.00 a 4.60: P' = 6.559727, bound of the window 4.4047, with the true F(a) 4.5671; violated: none
+c 0.300 a_1 4.00 a 4.00: P' = 6.444651, bound of the window 4.3107, with the true F(a) 4.3208; violated: none
+c 0.300 a_1 4.00 a 4.60: P' = 6.241877, bound of the window 4.3107, with the true F(a) 4.4509; violated: none
+c 0.320 a_1 4.00 a 4.00: P' = 6.156829, bound of the window 4.1559, with the true F(a) 4.1645; violated: none
+c 0.320 a_1 4.00 a 4.60: P' = 5.968952, bound of the window 4.1559, with the true F(a) 4.2755; violated: none
+c 0.320 a_1 4.30 a 4.30: P' = 6.060430, bound of the window 4.6261, with the true F(a) 4.6325; violated: none
+c 0.320 a_1 4.30 a 4.90: P' = 5.887286, bound of the window 4.6261, with the true F(a) 4.7163; violated: none
+c 0.340 a_1 4.30 a 4.30: P' = 5.816416, bound of the window 4.5136, with the true F(a) 4.5191; violated: none
+c 0.340 a_1 4.30 a 4.90: P' = 5.659653, bound of the window 4.5136, with the true F(a) 4.5912; violated: none
+c 0.360 a_1 4.30 a 4.30: P' = 5.603707, bound of the window 4.3245, with the true F(a) 4.3292; violated: none
+c 0.360 a_1 4.30 a 4.90: P' = 5.462016, bound of the window 4.3245, with the true F(a) 4.3902; violated: none
+c 0.360 a_1 4.70 a 4.70: P' = 5.504748, bound of the window 4.2130, with the true F(a) 4.2156; violated: none
+c 0.360 a_1 4.70 a 5.30: P' = 5.390091, bound of the window 4.2130, with the true F(a) 4.2503; violated: none
+c 0.430 a_1 4.70 a 4.70: P' = 4.973600, bound of the window 4.1401, with the true F(a) 4.1417; violated: none
+c 0.430 a_1 4.70 a 5.30: P' = 4.897634, bound of the window 4.1401, with the true F(a) 4.1636; violated: none
+c 0.500 a_1 4.70 a 4.70: P' = 4.628682, bound of the window 4.0645, with the true F(a) 4.0656; violated: none
+c 0.500 a_1 4.70 a 5.30: P' = 4.579169, bound of the window 4.0645, with the true F(a) 4.0797; violated: none
+c 0.500 a_1 4.85 a 4.85: P' = 4.614077, bound of the window 4.1549, with the true F(a) 4.1558; violated: none
+c 0.500 a_1 4.85 a 5.45: P' = 4.570057, bound of the window 4.1549, with the true F(a) 4.1673; violated: none
+c 0.550 a_1 4.85 a 4.85: P' = 4.444801, bound of the window 4.0928, with the true F(a) 4.0935; violated: none
+c 0.550 a_1 4.85 a 5.45: P' = 4.413223, bound of the window 4.0928, with the true F(a) 4.1019; violated: none
+c 0.600 a_1 4.85 a 4.85: P' = 4.317383, bound of the window 4.0405, with the true F(a) 4.0410; violated: none
+c 0.600 a_1 4.85 a 5.45: P' = 4.295169, bound of the window 4.0405, with the true F(a) 4.0472; violated: none
+c 0.600 a_1 5.10 a 5.10: P' = 4.306618, bound of the window 4.1182, with the true F(a) 4.1186; violated: none
+c 0.600 a_1 5.10 a 5.70: P' = 4.289026, bound of the window 4.1182, with the true F(a) 4.1228; violated: none
+c 0.650 a_1 5.10 a 5.10: P' = 4.213908, bound of the window 4.0640, with the true F(a) 4.0643; violated: none
+c 0.650 a_1 5.10 a 5.70: P' = 4.202045, bound of the window 4.0640, with the true F(a) 4.0674; violated: none
+c 0.700 a_1 5.10 a 5.10: P' = 4.144332, bound of the window 4.0160, with the true F(a) 4.0162; violated: none
+c 0.700 a_1 5.10 a 5.70: P' = 4.136602, bound of the window 4.0160, with the true F(a) 4.0185; violated: none
+c 0.700 a_1 5.35 a 5.35: P' = 4.140498, bound of the window 4.0583, with the true F(a) 4.0585; violated: none
+c 0.700 a_1 5.35 a 5.95: P' = 4.134609, bound of the window 4.0583, with the true F(a) 4.0600; violated: none
+c 0.725 a_1 5.35 a 5.35: P' = 4.113482, bound of the window 4.0357, with the true F(a) 4.0358; violated: none
+c 0.725 a_1 5.35 a 5.95: P' = 4.108845, bound of the window 4.0357, with the true F(a) 4.0371; violated: none
+c 0.750 a_1 5.35 a 5.35: P' = 4.090302, bound of the window 4.0134, with the true F(a) 4.0135; violated: none
+c 0.750 a_1 5.35 a 5.95: P' = 4.086701, bound of the window 4.0134, with the true F(a) 4.0146; violated: none
+c 0.750 a_1 5.70 a 5.70: P' = 4.087904, bound of the window 4.0486, with the true F(a) 4.0486; violated: none
+c 0.750 a_1 5.70 a 6.30: P' = 4.085520, bound of the window 4.0486, with the true F(a) 4.0492; violated: none
+c 0.775 a_1 5.70 a 5.70: P' = 4.068701, bound of the window 4.0291, with the true F(a) 4.0292; violated: none
+c 0.775 a_1 5.70 a 6.30: P' = 4.066902, bound of the window 4.0291, with the true F(a) 4.0297; violated: none
+c 0.800 a_1 5.70 a 5.70: P' = 4.052451, bound of the window 4.0097, with the true F(a) 4.0098; violated: none
+c 0.800 a_1 5.70 a 6.30: P' = 4.051121, bound of the window 4.0097, with the true F(a) 4.0102; violated: none
+smallest differences (large side minus small side) over 60 orbits:
+  (5.3) identity         7.346e-05  at c = 0.000, a = 4.20
+  z <= 2a                9.165e-01  at c = 0.800, a = 5.70
+  P - a >= z + a         1.200e+00  at c = 0.800, a = 5.70
+  A >= A_0               2.334e-01  at c = 0.800, a = 5.70
+  (S6)                   8.168e-01  at c = 0.240, a = 4.45
+  b                      3.095e-03  at c = 0.750, a = 5.70
+  beta                   3.100e-03  at c = 0.750, a = 5.70
+  n_a                    8.419e-03  at c = 0.750, a = 6.30
+  n_b                    1.445e+00  at c = 0.750, a = 6.30
+  xi on [0, a]           3.167e-03  at c = 0.750, a = 5.70
+  xi on [a, 2a]          3.235e-03  at c = 0.750, a = 5.70
+  (S9)                   8.087e-03  at c = 0.750, a = 5.70
+  main term              1.681e-03  at c = 0.800, a = 6.30
+  (S10)                  8.884e-04  at c = 0.800, a = 5.70
+  (S11)                  9.919e-07  at c = 0.000, a = 3.60
+  int G on [2a, z + a]   3.670e-07  at c = 0.000, a = 3.60
+  part [-a, 0]           3.095e-03  at c = 0.750, a = 5.70
+  part [0, a]            8.495e-03  at c = 0.750, a = 6.30
+  part [a, z + a]        2.318e-02  at c = 0.750, a = 6.30
+  part [z + a, P - a]    9.820e-04  at c = 0.800, a = 5.70
+  (S12)                  3.615e-02  at c = 0.750, a = 6.30
+  P' > 4                 5.112e-02  at c = 0.800, a = 6.30
+ALL INEQUALITIES TRUE

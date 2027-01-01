@@ -1,0 +1,17 @@
+c = 0.00: min (P' - 4) = 1.08e+00; min (P' - 4)/(1 - c)^2 = 1.0786 at alpha = 1.5712; at alpha = 12: 162750.9001 (1/c = inf); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0011
+c = 0.05: min (P' - 4) = 9.65e-01; min (P' - 4)/(1 - c)^2 = 1.0697 at alpha = 1.5712; at alpha = 12: 21.7229 (1/c = 20.0000); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0011
+c = 0.10: min (P' - 4) = 8.55e-01; min (P' - 4)/(1 - c)^2 = 1.0558 at alpha = 1.5712; at alpha = 12: 10.6282 (1/c = 10.0000); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0011
+c = 0.15: min (P' - 4) = 7.49e-01; min (P' - 4)/(1 - c)^2 = 1.0373 at alpha = 1.5712; at alpha = 12: 6.9640 (1/c = 6.6667); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0011
+c = 0.20: min (P' - 4) = 6.49e-01; min (P' - 4)/(1 - c)^2 = 1.0146 at alpha = 1.5712; at alpha = 12: 5.1504 (1/c = 5.0000); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0011
+c = 0.30: min (P' - 4) = 4.70e-01; min (P' - 4)/(1 - c)^2 = 0.9591 at alpha = 1.5712; at alpha = 12: 3.3717 (1/c = 3.3333); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0011
+c = 0.40: min (P' - 4) = 3.22e-01; min (P' - 4)/(1 - c)^2 = 0.8943 at alpha = 1.5712; at alpha = 12: 2.5088 (1/c = 2.5000); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0011
+c = 0.50: min (P' - 4) = 2.06e-01; min (P' - 4)/(1 - c)^2 = 0.8249 at alpha = 1.5712; at alpha = 12: 2.0018 (1/c = 2.0000); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0010
+c = 0.60: min (P' - 4) = 1.21e-01; min (P' - 4)/(1 - c)^2 = 0.7548 at alpha = 1.5712; at alpha = 12: 1.6670 (1/c = 1.6667); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0010
+c = 0.70: min (P' - 4) = 6.18e-02; min (P' - 4)/(1 - c)^2 = 0.6868 at alpha = 1.5712; at alpha = 12: 1.4286 (1/c = 1.4286); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0009
+c = 0.80: min (P' - 4) = 2.49e-02; min (P' - 4)/(1 - c)^2 = 0.6228 at alpha = 1.5712; at alpha = 12: 1.2500 (1/c = 1.2500); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0008
+c = 0.85: min (P' - 4) = 1.33e-02; min (P' - 4)/(1 - c)^2 = 0.5926 at alpha = 1.5712; at alpha = 12: 1.1765 (1/c = 1.1765); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0008
+c = 0.90: min (P' - 4) = 5.64e-03; min (P' - 4)/(1 - c)^2 = 0.5637 at alpha = 1.5712; at alpha = 12: 1.1111 (1/c = 1.1111); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0008
+c = 0.95: min (P' - 4) = 1.34e-03; min (P' - 4)/(1 - c)^2 = 0.5362 at alpha = 1.5712; at alpha = 12: 1.0526 (1/c = 1.0526); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0007
+c = 0.98: min (P' - 4) = 2.08e-04; min (P' - 4)/(1 - c)^2 = 0.5203 at alpha = 1.5712; at alpha = 12: 1.0204 (1/c = 1.0204); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0007
+c = 0.99: min (P' - 4) = 5.15e-05; min (P' - 4)/(1 - c)^2 = 0.5151 at alpha = 1.5712; at alpha = 12: 1.0101 (1/c = 1.0101); L increases for alpha <= 6: True; first value - limit at the Hopf point: 0.0007
+16 values of c; smallest (P' - 4)/(1 - c)^2: 0.5151; L increases in all cases: True
