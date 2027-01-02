@@ -1,0 +1,13 @@
+M=1 h=1/20  error=0.1303  error/(h log^2(1/h))=0.290  wrong sign: 0.491  no factor: 0.360  max|D|=0.506  |V*V-I|=1.4e-15
+M=1 h=1/40  error=0.1101  error/(h log^2(1/h))=0.324  wrong sign: 0.678  no factor: 0.506  max|D|=0.506  |V*V-I|=1.4e-15
+M=1 h=1/80  error=0.0841  error/(h log^2(1/h))=0.350  wrong sign: 0.822  no factor: 0.647  max|D|=0.506  |V*V-I|=1.4e-15
+M=1 h=1/160 error=0.0574  error/(h log^2(1/h))=0.356  wrong sign: 0.897  no factor: 0.746  max|D|=0.506  |V*V-I|=1.3e-15
+M=2 h=1/20  error=0.4375  error/(h log^2(1/h))=0.975  wrong sign: 0.846  no factor: 0.770  max|D|=0.506  |V*V-I|=1.4e-15
+M=2 h=1/40  error=0.3156  error/(h log^2(1/h))=0.928  wrong sign: 0.854  no factor: 0.795  max|D|=0.506  |V*V-I|=1.4e-15
+M=2 h=1/80  error=0.2061  error/(h log^2(1/h))=0.859  wrong sign: 0.866  no factor: 0.831  max|D|=0.506  |V*V-I|=1.4e-15
+M=2 h=1/160 error=0.1335  error/(h log^2(1/h))=0.829  wrong sign: 0.895  no factor: 0.877  max|D|=0.506  |V*V-I|=1.3e-15
+OK
+
+real	1m2.600s
+user	4m53.360s
+sys	0m5.267s

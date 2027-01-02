@@ -1,0 +1,9 @@
+# versions used for the stored outputs (Python 3.12.16, Linux x86_64)
+numpy==2.2.6
+scipy==1.15.3
+sympy==1.14.0
+mpmath==1.3.0
+# only for the reading copies (tools/finalize.sh)
+markdown-it-py==4.4.0
+PyMuPDF==2.3
+cmarkgfm==2025.10.22

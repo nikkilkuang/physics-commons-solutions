@@ -1,0 +1,198 @@
+# 2027-01-01 23:51:09 UTC, Python 3.12.16
+== check_antiwick.py
+resolution of identity, error: 3.132050174770029e-12
+min eigenvalue of T(1/w)-T(w)^{-1} (relative), should be >= -1e-10: 3.2228900254765897e-06
+max of ||S A S^-1||_HS^2 / bound, should be <= 1: 0.8962381799656933
+OK
+-- exit code 0, 12 s
+== check_squeezed.py
+max |overlap(0) - 2/(s+1/s)| = 2.4440449664098196e-12
+max of overlap(rho)-overlap(0), should be <= 0: -0.0005497561650503191
+OK
+-- exit code 0, 9 s
+== check_weyl_flux.py
+double integral of the kernel: (1.31873545262838-6.755173168964772e-17j)  int c(m,0)dm: 1.3187354526277335
+OK
+-- exit code 0, 5 s
+== check_weights.py
+M=1 h=1/20  error=0.1303  error/(h log^2(1/h))=0.290  wrong sign: 0.491  no factor: 0.360  max|D|=0.506  |V*V-I|=1.4e-15
+M=1 h=1/40  error=0.1101  error/(h log^2(1/h))=0.324  wrong sign: 0.678  no factor: 0.506  max|D|=0.506  |V*V-I|=1.4e-15
+M=1 h=1/80  error=0.0841  error/(h log^2(1/h))=0.350  wrong sign: 0.822  no factor: 0.647  max|D|=0.506  |V*V-I|=1.4e-15
+M=2 h=1/20  error=0.4375  error/(h log^2(1/h))=0.975  wrong sign: 0.846  no factor: 0.770  max|D|=0.506  |V*V-I|=1.4e-15
+M=2 h=1/40  error=0.3156  error/(h log^2(1/h))=0.928  wrong sign: 0.854  no factor: 0.795  max|D|=0.506  |V*V-I|=1.4e-15
+M=2 h=1/80  error=0.2061  error/(h log^2(1/h))=0.859  wrong sign: 0.866  no factor: 0.831  max|D|=0.506  |V*V-I|=1.4e-15
+OK
+-- exit code 0, 18 s
+== check_exponents.py
+main term, exponent of h      : P*vt + 4*e**2 + e*(4*s0 - vt - 9) - s0
+error term, exponent of h     : 8*e**2 + e*(8*s0 - 14) - 2*lC*vt - 6*lL*vt - 2*s0 + 1
+smallest margin over 20000 admissible parameter sets, main >= -s0 + gain              : 1.38e-12
+smallest margin over 20000 admissible parameter sets, main >= -s0-10e+vt P            : 8.36e-13
+smallest margin over 20000 admissible parameter sets, error >= -s0 + vt P             : 1.67e-05
+smallest margin over 20000 admissible parameter sets, Lambda^n r <= h^(5/16)          : 1.41e-01
+smallest margin over 20000 admissible parameter sets, distance to orbit <= h^(1/4)    : 1.09e-01
+smallest margin over 20000 admissible parameter sets, ||kappa|| <= h^(-1/8)           : 8.45e-02
+smallest margin over 20000 admissible parameter sets, case (B): h^1 <= h^(-s0+gain)   : 9.13e-01
+example: s0 = 0.6826, Pr_beta = -0.1108, vartheta = 0.00705, gain eps0 = 3.91e-04; gain |Pr_beta|/(6 log 5) as in (6.5) of arXiv:2301.11077 = 1.15e-02
+OK
+-- exit code 0, 10 s
+== check_weighted_norm.py
+resolution of identity: |T(1)-I| = 3.6e-05
+N =   500 (  1.6 s): Q/(N^s0 e^(n Pr)) =   4.445   3.818   3.800   3.808    unweighted:  17.209  17.207  17.207  17.204
+N =  1000 (  4.3 s): Q/(N^s0 e^(n Pr)) =   5.065   4.186   4.174   4.179    unweighted:  25.535  25.535  25.535  25.535
+N =  1500 ( 11.3 s): Q/(N^s0 e^(n Pr)) =   5.406   4.325   4.292   4.294    unweighted:  32.166  32.166  32.166  32.166
+s0 = 0.4307, exp(Pr_beta) = 0.6344
+n = 1: classical 3.853 4.382 4.695   observed/classical 1.154 1.156 1.152
+n = 2: classical 2.824 3.031 3.133   observed/classical 1.352 1.381 1.380
+n = 3: classical 2.658 2.823 2.900   observed/classical 1.430 1.479 1.480
+n = 4, N = 10^4, 10^5, 10^6: classical 3.051 3.122 3.139
+n = 2: fitted exponent of N over this range: weighted 0.546, unweighted 1.000
+n = 3: fitted exponent of N over this range: weighted 0.544, unweighted 1.000
+OK
+-- exit code 0, 13 s
+== check_gluing.py
+(I + A2 + A0) C - (I + S) = 0
+exponents (0, 1, 2), block size 2: rank of the residue 2 <= order of the zero 3
+exponents (0, 1, 2), block size 5: rank of the residue 3 <= order of the zero 3
+exponents (1, 1, 1), block size 2: rank of the residue 2 <= order of the zero 3
+exponents (1, 1, 1), block size 5: rank of the residue 3 <= order of the zero 3
+exponents (0, 0, 3), block size 2: rank of the residue 2 <= order of the zero 3
+exponents (0, 0, 3), block size 5: rank of the residue 3 <= order of the zero 3
+exponents (2, 2, 0), block size 2: rank of the residue 2 <= order of the zero 4
+exponents (2, 2, 0), block size 5: rank of the residue 4 <= order of the zero 4
+exponents (1, 3, 0), block size 2: rank of the residue 2 <= order of the zero 4
+exponents (1, 3, 0), block size 5: rank of the residue 4 <= order of the zero 4
+exponents (0, 0, 1), block size 2: rank of the residue 1 <= order of the zero 1
+exponents (0, 0, 1), block size 5: rank of the residue 1 <= order of the zero 1
+OK
+-- exit code 0, 1 s
+== check_cylinder.py
+(1) conjugated Laplacian, difference: 0
+(2) residual times cosh^2: (-2*lambda + 2*m - I)*(2*lambda + 2*m + I)/4
+    lambda = [-m - I/2, m - I/2]
+(3) z at h = 1/m: 1 - I/m ; Im z / h = -1
+OK
+-- exit code 0, 2 s
+== check_nontransitive.py
+rates 3.0, 7.0: s0 = 0.6309 (log2/log l1 = 0.6309); leaf in rectangle 3: 0.3562 (log2/log l2 = 0.3562); leaf in rectangle 1: 0.6309
+rates 2.5, 9.0: s0 = 0.7565 (log2/log l1 = 0.7565); leaf in rectangle 3: 0.3155 (log2/log l2 = 0.3155); leaf in rectangle 1: 0.7565
+rates 4.0, 5.0: s0 = 0.5000 (log2/log l1 = 0.5000); leaf in rectangle 3: 0.4307 (log2/log l2 = 0.4307); leaf in rectangle 1: 0.5000
+OK
+-- exit code 0, 1 s
+== check_toy_baker.py
+81 max|lambda| = 0.9508 {'0.300': 30, '0.500': 27, '0.700': 20, '0.816': 9, '0.850': 8, '0.900': 3, '0.950': 1}
+162 max|lambda| = 0.9434 {'0.300': 52, '0.500': 45, '0.700': 34, '0.816': 12, '0.850': 9, '0.900': 3, '0.950': 0}
+243 max|lambda| = 0.9332 {'0.300': 72, '0.500': 60, '0.700': 50, '0.816': 17, '0.850': 11, '0.900': 3, '0.950': 0}
+486 max|lambda| = 0.9270 {'0.300': 116, '0.500': 100, '0.700': 77, '0.816': 26, '0.850': 13, '0.900': 5, '0.950': 0}
+729 max|lambda| = 0.9229 {'0.300': 159, '0.500': 127, '0.700': 102, '0.816': 33, '0.850': 17, '0.900': 3, '0.950': 0}
+1458 max|lambda| = 0.9246 {'0.300': 246, '0.500': 215, '0.700': 160, '0.816': 43, '0.850': 25, '0.900': 4, '0.950': 0}
+2187 max|lambda| = 0.9388 {'0.300': 342, '0.500': 271, '0.700': 219, '0.816': 67, '0.850': 25, '0.900': 3, '0.950': 0}
+d = 0.6309, threshold exp(-g/2) = 0.8165
+r = 0.300: fitted exponent of the count 0.728   count/N^d: [1.875 2.099 2.25  2.341 2.484 2.482 2.672]
+r = 0.500: fitted exponent of the count 0.703   count/N^d: [1.688 1.816 1.875 2.018 1.984 2.169 2.117]
+r = 0.700: fitted exponent of the count 0.714   count/N^d: [1.25  1.372 1.563 1.554 1.594 1.614 1.711]
+r = 0.816: fitted exponent of the count 0.598   count/N^d: [0.563 0.484 0.531 0.525 0.516 0.434 0.523]
+r = 0.850: fitted exponent of the count 0.383   count/N^d: [0.5   0.363 0.344 0.262 0.266 0.252 0.195]
+r = 0.900: fitted exponent of the count 0.045   count/N^d: [0.188 0.121 0.094 0.101 0.047 0.04  0.023]
+r = 0.950: fitted exponent of the count nan   count/N^d: [0.063 0.    0.    0.    0.    0.    0.   ]
+Walsh D=3 keep=(0, 2): |det Omega|^(1/2) = 0.7598 <= exp(-g/2) = 0.8165
+Walsh D=8 keep=(0, 2): |det Omega|^(1/2) = 0.5000 <= exp(-g/2) = 0.5000
+Walsh D=4 keep=(0, 1): |det Omega|^(1/2) = 0.5946 <= exp(-g/2) = 0.7071
+Walsh D=5 keep=(1, 3): |det Omega|^(1/2) = 0.4849 <= exp(-g/2) = 0.6325
+OK
+-- exit code 0, 8 s
+== check_cone.py
+part 1: (8.6a) largest relative error 2.1e-31
+part 2: a = 1/2, constant 1: sup Im(1+i om G')^-2 = 0.0e+00, sup f^2 Im f(r+i om G)^-2 over G > 1e-9: -3.0e-11
+part 2: theta-dependent: sup Im(1+i om G')^-2 = 0.0e+00, sup f^2 Im f(r+i om G)^-2 over G > 1e-9: -3.2e-11
+part 3: number of eigenvalues of P_0^omega in |z| < C h, all m;   h*||(P_0^omega-z)^-1|| for z = 0, -ih, -2ih (maximum over 32 values of m)
+   a = 0.5, h = 0.100:  C=1:   0  C=2:   0  C=3:   0   norms     3.07    62.92  4289.26   (67 modes; contour integrals: distance from integers <= 2e-05)
+   a = 0.5, h = 0.050:  C=1:   0  C=2:   0  C=3:   0   norms     2.99    54.96  3090.14   (135 modes; contour integrals: distance from integers <= 4e-06)
+   a = 0.5, h = 0.025:  C=1:   0  C=2:   0  C=3:   0   norms     2.93    49.96  2531.12   (271 modes; contour integrals: distance from integers <= 2e-06)
+   a = 2.0, h = 0.100:  C=1:   0  C=2:   0  C=3:   0   norms     2.90    47.66  2243.58   (135 modes; contour integrals: distance from integers <= 1e-06)
+   a = 2.0, h = 0.050:  C=1:   0  C=2:   0  C=3:   0   norms     2.84    43.62  1914.59   (269 modes; contour integrals: distance from integers <= 8e-07)
+   a = 2.0, h = 0.025:  C=1:   0  C=2:   0  C=3:   0   norms     2.80    40.82  1679.18   (539 modes; contour integrals: distance from integers <= 4e-07)
+PASS
+-- exit code 0, 15 s
+== check_conic_form.py
+part 1: cone: K = 0 and Hess(r^2/2) = g
+part 1: perturbed cone: lim r^3 K = (-a(t)**3*p(t) - a(t)*Derivative(p(t), (t, 2)) + Derivative(a(t), t)*Derivative(p(t), t))/(2*a(t)**3)
+part 1: lim r (Hess_g(r^2/2) - g)_rr = -p(t)/2
+part 1: lim r (Hess_g(r^2/2) - g)_rt = -Derivative(p(t), t)/2
+part 1: lim r (Hess_g(r^2/2) - g)_tt = -a(t)**2*p(t) - s(t)/2 - Derivative(q(t), t) + q(t)*Derivative(a(t), t)/a(t)
+part 2: R1 = 40: R1 F' between 0.955 and 1.042; min of r - R1 - s/2: 0.0e+00
+PASS
+-- exit code 0, 16 s
+== check_neck.py
+    h    omega  points/wavelength  modes m   N_h(1.0)  N_h(1.5)  largest Im z/h   same, m != +-1/h     mode m = 1/h: z = 1 + h(x+iy), (x, y)
+ 0.1000  0.30           30            81         0         2        -1.2510            -2.61                 (-0.1133, -1.2510)
+ 0.1000  0.20           40            81         0         2        -1.2511            -2.08                 (-0.1132, -1.2511)
+ 0.0500  0.30           20           161         0         2        -1.2502            -2.79                 (-0.0559, -1.2502)
+ 0.0500  0.20           30           161         0         2        -1.2502            -3.15                 (-0.0558, -1.2502)
+ 0.0250  0.30           20           321         0         2        -1.2500            -3.31                 (-0.0278, -1.2500)
+ 0.0125  0.30           20           641         0         2        -1.2500            -3.92                 (-0.0139, -1.2500)
+PASS: no resonance with Im z >= -h although |P_1(1)|/2 = 1.25; the first ones lie near Im z = -1.25 h and come from m = +-1/h only
+-- exit code 0, 31 s
+== check_badend.py
+symbolic identities of the proof of Proposition 7: ok
+   h   points/wavelength  resonances  Dirichlet eigenvalues  max distance    min Im z    resonances*h^2
+ 0.200         30              18                18             8.42e-06     -1.48e-07        0.720
+ 0.100         30              58                58             1.21e-08     -1.13e-11        0.580
+ 0.050         30             238               238             4.93e-09     -1.95e-16        0.595
+ 0.030         30             630               630             6.00e-10     -6.91e-16        0.567
+ 0.200         45              18                18             8.32e-06     -1.48e-07        0.720
+ 0.100         45              58                58             4.74e-09     -1.13e-11        0.580
+ 0.050         45             238               238             5.06e-10     -6.96e-16        0.595
+ 0.030         45             630               630             2.84e-10     -2.11e-15        0.567
+Weyl's law predicts the limit 2 - sqrt2 = 0.586 for the last column
+PASS: the resonances with sqrt2 <= h|m| <= 2 follow the Dirichlet eigenvalues; their number grows like h^-2 although d = 0
+-- exit code 0, 15 s
+== check_reduction.py
+part 1: Im p_omega / (omega (phi'' (H_p|x|^2)^2 + phi' (1+|xi|^2))) over |x| > R, |xi|^2 >= 1/2
+  R =   30, omega = 0.10: adapted contour: largest value -0.200;  radial contour: positive at 0.544 % of the points;  max Re p_omega for |xi|^2 <= 1/2 (adapted): -0.382
+  R =   30, omega = 0.03: adapted contour: largest value -0.250;  radial contour: positive at 0.557 % of the points;  max Re p_omega for |xi|^2 <= 1/2 (adapted): -0.383
+  R =  100, omega = 0.10: adapted contour: largest value -0.200;  radial contour: positive at 0.057 % of the points;  max Re p_omega for |xi|^2 <= 1/2 (adapted): -0.467
+  R =  100, omega = 0.03: adapted contour: largest value -0.250;  radial contour: positive at 0.064 % of the points;  max Re p_omega for |xi|^2 <= 1/2 (adapted): -0.464
+  R =  300, omega = 0.10: adapted contour: largest value -0.200;  radial contour: positive at 0.000 % of the points;  max Re p_omega for |xi|^2 <= 1/2 (adapted): -0.489
+  R =  300, omega = 0.03: adapted contour: largest value -0.250;  radial contour: positive at 0.000 % of the points;  max Re p_omega for |xi|^2 <= 1/2 (adapted): -0.489
+PASS: adapted contour: Im p_omega <= -(omega/8)(...) at all points, and Re p_omega <= -1/4 for |xi|^2 <= 1/2
+  (the radial contour has the wrong sign at some points: yes)
+part 2: quantum Henon map; kappa = exp(-2 pi i zeta)
+  h = 0.20: eigenvalues with |kappa| > 0.3: 13 / 13, largest distance 5.2e-03;  > 0.1: 18 / 17, 1.0e-01;  norm of R_W 3.9;  norm of W R_W (1-Op(a)) F_h Op(at) 1.9e-02
+  h = 0.14: eigenvalues with |kappa| > 0.3: 17 / 17, largest distance 2.2e-03;  > 0.1: 22 / 21, 2.1e-02;  norm of R_W 4.3;  norm of W R_W (1-Op(a)) F_h Op(at) 6.8e-03
+  h = 0.10: eigenvalues with |kappa| > 0.3: 19 / 19, largest distance 2.3e-04;  > 0.1: 24 / 24, 5.7e-03;  norm of R_W 3.9;  norm of W R_W (1-Op(a)) F_h Op(at) 1.4e-03
+  h = 0.07: eigenvalues with |kappa| > 0.3: 21 / 21, largest distance 3.4e-05;  > 0.1: 30 / 30, 1.0e-03;  norm of R_W 4.0;  norm of W R_W (1-Op(a)) F_h Op(at) 1.7e-04
+  h = 0.05: eigenvalues with |kappa| > 0.3: 23 / 23, largest distance 2.0e-06;  > 0.1: 35 / 35, 1.1e-04;  norm of R_W 4.0;  norm of W R_W (1-Op(a)) F_h Op(at) 6.6e-05
+  exponents between h = 0.1 and h = 0.05: 6.8 (|kappa| > 0.3), 5.7 (> 0.1), 4.4 (last column)
+PASS: eigenvalues of P_omega and zeros of det(I-M) agree, distance <= 1e-5 (|kappa| > 0.3) at h = 0.05, decreasing faster than h^4
+PASS: resolvent with absorption near K bounded; the part removed by the cutoff does not return
+part 3: identities
+  (D.8), (D.9), random matrices: errors 2.3e-13 7.4e-14 5.6e-14
+  (hD-h zeta)u = g for the integral in D.5: 0 ;  (hD-h zeta)((1-psibar)u) = (1-psibar)g-(h/i)psi u: 0
+PASS: identities
+ALL PASSED
+-- exit code 0, 26 s
+== check_bragg.py
+part 1: neck with |P(1)|/2 = A = 1.25; gamma = 1, g0 = 0.75; h = 1/mu;  s = lam-mu: exact zeros, approximate equation, Im z/h
+   mu =   100, L =  15: 3 zeros, |F| <= 6e-13, largest difference 8.2e-05;  s = 0.07189-0.33079j / 0.07181-0.33079j;  Im z/h between -0.6638 and -0.6609;  distances 0.2178 .. 0.2178 (pi/L = 0.2094)
+   mu =   400, L =  25: 7 zeros, |F| <= 2e-10, largest difference 1.2e-05;  s = -0.05568-0.32053j / -0.05569-0.32053j;  Im z/h between -0.6424 and -0.6409;  distances 0.1286 .. 0.1286 (pi/L = 0.1257)
+   mu =  1600, L =  40: 11 zeros, |F| <= 9e-10, largest difference 1.8e-06;  s = -0.03844-0.32367j / -0.03845-0.32367j;  Im z/h between -0.6479 and -0.6473;  distances 0.0797 .. 0.0797 (pi/L = 0.0785)
+part 2: plane with one bump, kappa0 = 0.6, g0 = 0.75, mu = 20, L = 10: eigenvalues of the distorted operator / zeros of the exact condition
+   m = 0: 7 eigenvalues with |Re s| < 1.2, Im s > -0.53 (s = lam-mu); largest distance to a zero 3.8e-07; s = -0.9386-0.3751j -0.6255-0.3724j -0.3123-0.3704j 0.0010-0.3692j 0.3142-0.3689j ...
+      zeros found from 120 starting points: 7, each within 3.8e-07 of an eigenvalue
+   m = 7: 8 eigenvalues with |Re s| < 1.2, Im s > -0.53 (s = lam-mu); largest distance to a zero 2.9e-07; s = -1.1081-0.3773j -0.7947-0.3741j -0.4813-0.3716j -0.1679-0.3700j 0.1455-0.3691j ...
+      zeros found from 120 starting points: 8, each within 2.9e-07 of an eigenvalue
+part 3: blocks of beta on the distorted space (kappa0 = 0.6, g0 = 0.75, lam0 = 6 fixed, mu = L^2); low: |xi| < 18 (contains the distorted region), high: 2mu-45 < |xi| < 2mu+45
+   m = 0: low-low  : 7.46e-04 4.56e-05 1.94e-06 8.83e-08   growth rate -0.753   (expected small)
+   m = 0: low-high : 6.49e-02 3.54e-02 1.94e-02 1.06e-02   growth rate -0.151   (expected -0.15 = kappa0-g0)
+   m = 0: high-low : 6.52e-02 3.56e-02 1.95e-02 1.07e-02   growth rate -0.151   (expected -0.15 = kappa0-g0)
+   m = 0: high-high: 2.24e-06 3.21e-10 6.46e-12 1.40e-13   growth rate -1.382   (expected at most exp(-g0 L))
+   m = 0: low-low without oscillation: 1.31e+00 7.71e+00 4.59e+01 2.75e+02   growth rate +0.446   (expected +0.45 = 2kappa0-g0)
+   m = 7: low-low  : 6.99e-04 4.32e-05 1.86e-06 8.58e-08   growth rate -0.750   (expected small)
+   m = 7: low-high : 6.23e-02 3.44e-02 1.90e-02 1.04e-02   growth rate -0.149   (expected -0.15 = kappa0-g0)
+   m = 7: high-low : 6.26e-02 3.46e-02 1.91e-02 1.05e-02   growth rate -0.149   (expected -0.15 = kappa0-g0)
+   m = 7: high-high: 2.24e-06 3.21e-10 6.46e-12 1.40e-13   growth rate -1.383   (expected at most exp(-g0 L))
+   m = 7: low-low without oscillation: 1.12e+00 6.87e+00 4.19e+01 2.55e+02   growth rate +0.452   (expected +0.45 = 2kappa0-g0)
+PASS
+-- exit code 0, 50 s
+ALL CHECKS PASSED

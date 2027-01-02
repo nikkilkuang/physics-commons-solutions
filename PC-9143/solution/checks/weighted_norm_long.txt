@@ -1,0 +1,13 @@
+resolution of identity: |T(1)-I| = 3.6e-05
+N =   500 (  0.3 s): Q/(N^s0 e^(n Pr)) =   4.445   3.818   3.800   3.808    unweighted:  17.209  17.207  17.207  17.204
+N =  1000 (  1.5 s): Q/(N^s0 e^(n Pr)) =   5.065   4.186   4.174   4.179    unweighted:  25.535  25.535  25.535  25.535
+N =  2000 ( 14.8 s): Q/(N^s0 e^(n Pr)) =   5.616   4.386   4.347   4.353    unweighted:  37.890  37.890  37.890  37.890
+N =  4000 (125.9 s): Q/(N^s0 e^(n Pr)) =   6.256   4.610   4.539   4.544    unweighted:  56.222  56.222  56.222  56.222
+s0 = 0.4307, exp(Pr_beta) = 0.6344
+n = 1: classical 3.853 4.382 4.920 5.479   observed/classical 1.154 1.156 1.141 1.142
+n = 2: classical 2.824 3.031 3.197 3.330   observed/classical 1.352 1.381 1.372 1.385
+n = 3: classical 2.658 2.823 2.946 3.035   observed/classical 1.430 1.479 1.475 1.496
+n = 4, N = 10^4, 10^5, 10^6: classical 3.051 3.122 3.139
+n = 2: fitted exponent of N over this range: weighted 0.519, unweighted 1.000
+n = 3: fitted exponent of N over this range: weighted 0.513, unweighted 1.000
+OK

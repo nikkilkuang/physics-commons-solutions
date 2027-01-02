@@ -1,0 +1,37 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-9143",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2027-01-01T19:59:39Z",
+  "ended": "2027-01-01T20:34:22Z",
+  "events": 330,
+  "events_with_time": 330,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of one subagent of the run, the referee that wrote reviews/R35_appendixC_final.md of the run (agent id af882d8ac396bfd13), from its brief (written by the main agent) to its last event; the main session is ../../session.jsonl.gz. At its start Claude Code showed the subagent the two lines of the index of the main agent's memory notes; that record (an attachment) is dropped below, as in the main session.",
+    "The run's memory notes (written and printed by the main agent): lines that restate rules of the runner instructions, clauses that restate them, and the two lines of the index of the notes were replaced by markers (0 lines, 0 clauses, 18 index lines, counted in all records of the session file, including the internal records that are dropped below).",
+    "Clauses of the referee briefs (and of their copies) that state the rules on network use and publication were replaced by \"[rules of the run on publication and network use removed]\" (5 place(s)).",
+    "Other amounts of time left, and the end of a time box or of a time budget given as a clock time, were replaced by \"[time note withheld]\" (2 place(s)).",
+    "Quotations of the runner instructions, and runs of nine or more words that copy them, were replaced by \"[words of the runner instructions removed]\" (3 place(s): 0 quotation(s), 3 run(s) of words).",
+    "The addresses of the authors in the front matter of the LaTeX sources of papers that the agents read (postal addresses; the e-mail addresses were already `<email>`) are replaced by \"[author address removed]\" (7 places).",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (141 outputs, 1,239,166 characters), outputs that are mostly numbers (tables) to 400 characters (5 outputs, 9,973 characters), and string fields of tool inputs (commands, code) to 2000 characters (4 inputs, 28,947 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (883 replacements in 486 records of the session file), before the other steps.",
+    "Dropped before conversion: 274 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings, memory and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 0 status records of type system (stop-hook summaries and similar) are not converted by pc_trace.py.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 75 reasoning blocks of the session file, 75 are stored without text and do not appear; the other 0 are included."
+  ],
+  "removed": {
+    "home directory": 22
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "72292112f0f289537f5fc2b33fdb0e2b5ba8c32a760e4017bf40dc5fe89ac1ea",
+      "records": 405
+    }
+  ]
+}

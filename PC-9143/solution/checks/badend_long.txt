@@ -1,0 +1,14 @@
+symbolic identities of the proof of Proposition 7: ok
+   h   points/wavelength  resonances  Dirichlet eigenvalues  max distance    min Im z    resonances*h^2
+ 0.200         30              18                18             8.42e-06     -1.48e-07        0.720
+ 0.100         30              58                58             1.21e-08     -1.13e-11        0.580
+ 0.050         30             238               238             4.93e-09     -2.06e-16        0.595
+ 0.030         30             630               630             6.00e-10     -7.17e-16        0.567
+ 0.020         30            1494              1494             1.41e-09     -4.27e-16        0.598
+ 0.200         45              18                18             8.32e-06     -1.48e-07        0.720
+ 0.100         45              58                58             4.74e-09     -1.13e-11        0.580
+ 0.050         45             238               238             5.06e-10     -6.96e-16        0.595
+ 0.030         45             630               630             2.84e-10     -2.11e-15        0.567
+Weyl's law predicts the limit 2 - sqrt2 = 0.586 for the last column
+PASS: the resonances with sqrt2 <= h|m| <= 2 follow the Dirichlet eigenvalues; their number grows like h^-2 although d = 0
+exit 0

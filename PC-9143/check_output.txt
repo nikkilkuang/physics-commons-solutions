@@ -1,0 +1,36 @@
+Re-run of `sh solution/checks/run_all.sh` (the shipped script, unchanged) from an empty copy of the shipped solution/,
+2027-01-02T07:06:00Z to 2027-01-02T07:08:42Z. Python 3.12.16 in a new virtual environment built from solution/requirements.txt
+(numpy 2.2.6, scipy 1.15.3, sympy 1.14.0, mpmath 1.3.0); every script run as `python3 -I` (isolated mode);
+empty home directory; bound to 4 cores of one compute node (run_all.sh sets 2 threads per script itself).
+Before the run the sha256 of every file of the copy equalled SHA256SUMS.txt; after the run all of them are unchanged.
+Each block is compared line by line with the stored output solution/checks/all_checks.txt (run times excluded; the runs
+here were slower because all 16 scripts shared 4 cores). In lines that differ only in numbers, each number is compared
+by |new − stored|/max(1,|stored|) ("difference" below; for numbers below 1 it is the absolute difference).
+Exit code of run_all.sh: 0; its last line: "ALL CHECKS PASSED".
+Also: `python3 solution/tools/make_route.py solution/solution.md short_again.md` gives solution/short_proof.md byte for byte: yes.
+
+check_antiwick.py: exit 0, 48 s (stored run: 12 s); 4 lines, equal up to float noise (2 line(s) with differences ≤ 1e-9)
+    line 2 (noise, largest difference 2.1e-18):
+      new    min eigenvalue of T(1/w)-T(w)^{-1} (relative), should be >= -1e-10: 3.2228900254786585e-06
+      stored min eigenvalue of T(1/w)-T(w)^{-1} (relative), should be >= -1e-10: 3.2228900254765897e-06
+    line 3 (noise, largest difference 5.6e-16):
+      new    max of ||S A S^-1||_HS^2 / bound, should be <= 1: 0.8962381799656928
+      stored max of ||S A S^-1||_HS^2 / bound, should be <= 1: 0.8962381799656933
+check_squeezed.py: exit 0, 37 s (stored run: 9 s); 3 lines, identical
+check_weyl_flux.py: exit 0, 26 s (stored run: 5 s); 2 lines, equal up to float noise (1 line(s) with differences ≤ 1e-9)
+    line 1 (noise, largest difference 4.6e-19):
+      new    double integral of the kernel: (1.31873545262838-6.801499559668488e-17j)  int c(m,0)dm: 1.3187354526277335
+      stored double integral of the kernel: (1.31873545262838-6.755173168964772e-17j)  int c(m,0)dm: 1.3187354526277335
+check_weights.py: exit 0, 142 s (stored run: 18 s); 7 lines, identical
+check_exponents.py: exit 0, 39 s (stored run: 10 s); 11 lines, identical
+check_weighted_norm.py: exit 0, 68 s (stored run: 13 s); 12 lines, identical apart from printed run times (3 line(s))
+check_gluing.py: exit 0, 4 s (stored run: 1 s); 14 lines, identical
+check_cylinder.py: exit 0, 10 s (stored run: 2 s); 5 lines, identical
+check_nontransitive.py: exit 0, 3 s (stored run: 1 s); 4 lines, identical
+check_toy_baker.py: exit 0, 105 s (stored run: 8 s); 20 lines, identical
+check_cone.py: exit 0, 72 s (stored run: 15 s); 11 lines, identical
+check_conic_form.py: exit 0, 72 s (stored run: 16 s); 7 lines, identical
+check_neck.py: exit 0, 138 s (stored run: 31 s); 8 lines, identical
+check_badend.py: exit 0, 140 s (stored run: 15 s); 12 lines, identical
+check_reduction.py: exit 0, 147 s (stored run: 26 s); 23 lines, identical
+check_bragg.py: exit 0, 161 s (stored run: 50 s); 21 lines, identical
