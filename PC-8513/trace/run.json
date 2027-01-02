@@ -1,0 +1,52 @@
+{
+  "problem": "PC-8513",
+  "problem_title": "Complete bipartite extremizers for chromatic zeros at fixed maximum degree",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-8513",
+  "model": "GPT-6.2 Astra",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "effort": "max",
+  "mode": "autonomous, single agent, no subagents, no human input during the run; 48-hour run, exit code 0, no resumes",
+  "machine": "container with 16 CPU cores and 48 GB of memory; internet access (scholarly sources, GitHub, PyPI)",
+  "start_utc": "2026-12-31T01:23:20Z",
+  "end_utc": "2027-01-02T01:25:46Z",
+  "wall_clock_min": 2882,
+  "api_cost_usd_estimated": 1600,
+  "api_cost_note": "about 1,600 USD, estimated from the token counts at list prices (uncached input and cache writes 8, cached input 0.4, output 40 USD per million tokens); Codex reports no dollar total",
+  "tokens": {
+    "input": 1709218392,
+    "cached_input": 1642482981,
+    "cache_write_input": 66713463,
+    "output": 10509207,
+    "reasoning_output": 5585259
+  },
+  "steps_in_record": {
+    "completed_items": 33555,
+    "command_executions": 32731,
+    "file_changes": 428,
+    "agent_messages": 394,
+    "harness_warnings_dropped": 2
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "uncompressed_file": "session.jsonl",
+    "bytes": 33217186,
+    "sha256": "45f88a2e2e1cc3351a0ba32fbedce82add2b1292fd55d4dab16405c491e26ea1",
+    "gz_bytes": 9031770,
+    "gz_sha256": "25b9cef8f7897e228b8a5f31f0d186ba7c4e6ae418d579c901d6c77f35fb8c5a",
+    "manifest": "manifest.json",
+    "complete": "all completed items of the stream except the two harness warnings item_0 and item_1",
+    "thread": "main (the only thread)",
+    "events": 62356,
+    "prep_scripts": [
+      "trace_filter.py",
+      "codex_prep.py"
+    ],
+    "time_note": "the Codex stream has no timestamps; times are from date -u outputs inside the record",
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

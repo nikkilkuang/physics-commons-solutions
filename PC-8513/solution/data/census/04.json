@@ -1,0 +1,12 @@
+{
+  "count": 3,
+  "fallback_count": 0,
+  "by_edges": {
+    "4": 1,
+    "5": 1,
+    "6": 1
+  },
+  "exceptions": [],
+  "n": 4,
+  "selection": "d2D4"
+}

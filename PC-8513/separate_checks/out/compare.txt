@@ -1,0 +1,46 @@
+n10_r0_of_1 42317 42317 0 0 0 ok None
+n11_r0_of_1 357631 357630 1 0 1 ok None
+n12_r0_of_1 3371683 3371680 3 0 3 ok None
+n13_r0_of_8 4773180 4773180 0 0 0 ok None
+n13_r1_of_8 3137564 3137563 1 0 1 ok None
+n13_r2_of_8 3002116 3002116 0 0 0 ok None
+n13_r3_of_8 4664673 4664670 3 0 3 ok None
+n13_r4_of_8 3848904 3848904 0 0 0 ok None
+n13_r5_of_8 4699802 4699801 1 0 1 ok None
+n13_r6_of_8 4901716 4901712 4 0 4 ok None
+n13_r7_of_8 5781739 5781737 2 0 2 ok None
+n14_r105_of_128 5224266 5224265 1 0 1 ok None
+n14_r114_of_128 1058266 1058264 2 0 2 ok None
+n14_r117_of_128 1028973 1028973 0 0 0 ok None
+n14_r84_of_128 4812634 4812634 0 0 0 ok None
+n14_r94_of_128 4306858 4306857 1 0 1 ok None
+n15_r19_of_128 29292046 29292045 1 0 1 ok (True, True, True)
+n15_r92_of_128 54122700 54122699 1 0 1 ok (True, True, True)
+n16_r117_of_2048 19256149 19256149 0 0 0 ok (True, True, True)
+n16_r1481_of_2048 12298187 12298187 0 0 0 ok (True, True, True)
+n16_r1502_of_2048 5382659 5382657 2 0 2 ok (True, True, True)
+n16_r1944_of_2048 35862556 35862556 0 0 0 ok (True, True, True)
+n16_r1978_of_2048 14947158 14947158 0 0 0 ok (True, True, True)
+n16_r1997_of_2048 12656562 12656562 0 0 0 ok (True, True, True)
+n16_r22_of_2048 16298582 16298581 1 0 1 ok (True, True, True)
+n16_r320_of_2048 5406642 5406641 1 0 1 ok (True, True, True)
+n3_r0_of_1 1 1 0 0 0 ok None
+n4_r0_of_1 3 3 0 0 0 ok None
+n5_r0_of_1 11 11 0 0 0 ok None
+n6_r0_of_1 39 39 0 0 0 ok None
+n7_r0_of_1 166 166 0 0 0 ok None
+n8_r0_of_1 901 900 1 0 1 ok None
+n9_r0_of_1 5693 5693 0 0 0 ok None
+q19_r933_of_1024 11652232 11652232 0 0 0 ok (True, True, True)
+order 3 replayed 1 of 1 | full-order match (count, edges, exceptions): (True, True, True)
+order 4 replayed 3 of 3 | full-order match (count, edges, exceptions): (True, True, True)
+order 5 replayed 11 of 11 | full-order match (count, edges, exceptions): (True, True, True)
+order 6 replayed 39 of 39 | full-order match (count, edges, exceptions): (True, True, True)
+order 7 replayed 166 of 166 | full-order match (count, edges, exceptions): (True, True, True)
+order 8 replayed 901 of 901 | full-order match (count, edges, exceptions): (True, True, True)
+order 9 replayed 5693 of 5693 | full-order match (count, edges, exceptions): (True, True, True)
+order 10 replayed 42317 of 42317 | full-order match (count, edges, exceptions): (True, True, True)
+order 11 replayed 357631 of 357631 | full-order match (count, edges, exceptions): (True, True, True)
+order 12 replayed 3371683 of 3371683 | full-order match (count, edges, exceptions): (True, True, True)
+order 13 replayed 34809694 of 34809694 | full-order match (count, edges, exceptions): (True, True, True)
+order 14 replayed 16430997 of 388929807 | partial sample (4, 'exceptions in sample; all in archived list:', True)

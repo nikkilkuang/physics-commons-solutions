@@ -1,0 +1,1 @@
+{"n":16,"residue":211,"parts":256,"count":288304,"by_degree":{"6,4":65,"6,6":49,"7,3":1061,"7,5":2312,"7,7":399,"8,0":17,"8,2":1463,"8,4":15613,"8,6":16660,"8,8":2119,"9,1":2416,"9,3":14640,"9,5":96585,"9,7":120430,"9,9":14475},"flags":[],"ordinary_controls":3,"coefficient_replays":166,"kernel":"census-siblings.so","generator":"geng-branch-nine-extend"}

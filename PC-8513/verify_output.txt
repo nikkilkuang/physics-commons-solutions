@@ -1,0 +1,23 @@
+== 1. File hashes (MANIFEST.sha256)
+MANIFEST.sha256: every listed file matches
+== 2. nauty 2.8.8 source (pynauty-2.8.8.1.tar.gz from PyPI)
+downloading https://files.pythonhosted.org/packages/a3/23/0f7ac6e39e60c8a7ae385cc8da372d7d1608c087f8d5fa9d99e6bb130466/pynauty-2.8.8.1.tar.gz
+sources/pynauty-2.8.8.1.tar.gz sha256 454d3b0e605d649d13478afb090daef4a152f15c4a337a391fe69fded7e683f2 OK
+== 3. Receipt audit: Burnside inventories, residue archives and all exceptional polynomials, orders 3-16, quartic 16-19
+$ solution/finite_reference.py audit --quartic 19
+All graphs through 16 vertices 64641874673 cores and 1122 biclique-component cases.
+Quartic order 16 8037796 classes and 6 biclique-component cases.
+Quartic order 17 86223660 classes and 16 biclique-component cases.
+Quartic order 18 985883873 classes and 60 biclique-component cases.
+Quartic order 19 11946592242 classes and 266 biclique-component cases.
+== 4. Order-16 dispositions and the low-branch replay
+$ solution/finite_branch_reference.py
+Order-sixteen production dispositions, in proof order: 44305625213 14181346510 129354499 2764302 933806761
+Low-branch replay: 399666407 graphs, 30 degree pairs, 6 biclique cases, 768 ordinary controls, 122024 coefficient replays.
+== 5. Build geng, genbg, genquarticg (nauty 2.8.8) and the signed reference (chromatic.c, disks.c) from source
+$ solution/portable_census.py build --cc cc
+Built geng, genbg, genquarticg and signed.so in ./work/portable-reference
+== 6. Regenerate order-16 residue 1103/2048 from source (a polynomial for every graph) and compare with its receipt
+$ solution/portable_census.py residue all 16 1103 --out work/residue-16-1103
+all 16 1103/2048 14921760 graphs, 1 biclique-component cases.
+verify.sh: all checks passed

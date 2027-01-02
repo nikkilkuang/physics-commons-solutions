@@ -1,0 +1,12 @@
+{
+ "raw": "raw/n3_r0_of_1.txt",
+ "total": 1,
+ "by_edges": {
+  "3": 1
+ },
+ "graeffe_pass": 1,
+ "undecided_stage1": 0,
+ "flint_pass": 0,
+ "k44_exceptions": [],
+ "FAILS": []
+}

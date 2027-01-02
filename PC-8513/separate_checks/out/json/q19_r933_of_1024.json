@@ -1,0 +1,12 @@
+{
+ "raw": "raw/q19_r933_of_1024.txt",
+ "total": 11652232,
+ "by_edges": {
+  "38": 11652232
+ },
+ "graeffe_pass": 11652232,
+ "undecided_stage1": 0,
+ "flint_pass": 0,
+ "k44_exceptions": [],
+ "FAILS": []
+}

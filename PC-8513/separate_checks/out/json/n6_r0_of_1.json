@@ -1,0 +1,18 @@
+{
+ "raw": "raw/n6_r0_of_1.txt",
+ "total": 39,
+ "by_edges": {
+  "6": 2,
+  "7": 5,
+  "8": 10,
+  "9": 11,
+  "10": 7,
+  "11": 3,
+  "12": 1
+ },
+ "graeffe_pass": 39,
+ "undecided_stage1": 0,
+ "flint_pass": 0,
+ "k44_exceptions": [],
+ "FAILS": []
+}

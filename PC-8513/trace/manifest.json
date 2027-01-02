@@ -1,0 +1,33 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-8513",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 62356,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "the 2 harness warnings about --dangerously-bypass-hook-trust (stream items item_0, item_1)",
+    "the 33,159 item.started lines (duplicates of item.completed) and the stream-level lines: thread.started, turn.started, turn.completed (token totals are in run.json) and 13 reconnection notices of the harness",
+    "14,607 command outputs over 1000 characters cut to their first and last 500 (82,728,844 characters removed); 1,898 mostly numeric outputs over 400 characters cut to 400 (2,857,532 characters); 1,477 command strings over 2000 characters cut to 2000 (6,028,356 characters)",
+    "the container path prefix /workspace removed (7,392 occurrences)",
+    "runner instructions (trace_filter.py): the rest of the harness command line, which holds the runner prompt, in 6 process listings (29,320 characters); 2 runs of words of the runner instructions (146 characters) and 11 runs of words of its target section (310 characters) replaced by markers",
+    "milestone text (trace_filter.py): 160 milestones members of status.json (80,237 characters), 1,077 sentences that mention milestones (127,298 characters) and 22 leftover due, done and evidence lines of milestone entries (1,603 characters) replaced by markers; 131 sentences giving the final deadline with its clock time (11,270 characters) replaced by a time marker"
+  ],
+  "removed": {
+    "home directory": 85
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "bd355d2d2c427181f39a2dab3965efb3184173ea3b2da39e8ad70b2d72dc4dce",
+      "records": 33553
+    }
+  ]
+}

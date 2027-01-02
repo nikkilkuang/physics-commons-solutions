@@ -1,0 +1,14 @@
+{
+ "raw": "raw/n4_r0_of_1.txt",
+ "total": 3,
+ "by_edges": {
+  "4": 1,
+  "5": 1,
+  "6": 1
+ },
+ "graeffe_pass": 3,
+ "undecided_stage1": 0,
+ "flint_pass": 0,
+ "k44_exceptions": [],
+ "FAILS": []
+}

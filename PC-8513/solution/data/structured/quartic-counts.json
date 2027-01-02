@@ -1,0 +1,78 @@
+{
+  "1": {
+    "unlabeled": 0,
+    "labeled": 0
+  },
+  "2": {
+    "unlabeled": 0,
+    "labeled": 0
+  },
+  "3": {
+    "unlabeled": 0,
+    "labeled": 0
+  },
+  "4": {
+    "unlabeled": 0,
+    "labeled": 0
+  },
+  "5": {
+    "unlabeled": 1,
+    "labeled": 1
+  },
+  "6": {
+    "unlabeled": 1,
+    "labeled": 15
+  },
+  "7": {
+    "unlabeled": 2,
+    "labeled": 465
+  },
+  "8": {
+    "unlabeled": 6,
+    "labeled": 19355
+  },
+  "9": {
+    "unlabeled": 16,
+    "labeled": 1024380
+  },
+  "10": {
+    "unlabeled": 60,
+    "labeled": 66462606
+  },
+  "11": {
+    "unlabeled": 266,
+    "labeled": 5188453830
+  },
+  "12": {
+    "unlabeled": 1547,
+    "labeled": 480413921130
+  },
+  "13": {
+    "unlabeled": 10786,
+    "labeled": 52113376310985
+  },
+  "14": {
+    "unlabeled": 88193,
+    "labeled": 6551246596501035
+  },
+  "15": {
+    "unlabeled": 805579,
+    "labeled": 945313907253606891
+  },
+  "16": {
+    "unlabeled": 8037796,
+    "labeled": 155243722248524067795
+  },
+  "17": {
+    "unlabeled": 86223660,
+    "labeled": 28797220460586826422720
+  },
+  "18": {
+    "unlabeled": 985883873,
+    "labeled": 5993002310427150494060340
+  },
+  "19": {
+    "unlabeled": 11946592242,
+    "labeled": 1390759561507559001823665540
+  }
+}
