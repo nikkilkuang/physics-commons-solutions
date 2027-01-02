@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 111, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 108, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 200, in main
+    if I.run(As, Bs, sA, sB, log, out + '/STOP', tend) and stride:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/evo5.py", line 270, in run
+    else: P.load(free, [self.new_start() for _ in free])
+                        ^^^^^^^^^^^^^^^^
+  File "/workspace/code/evo7.py", line 99, in new_start
+    if self.queue or not (self.P or self.K) or c < self.h['ninit'] or not (c < self.h['njump'] or rng.random() < self.h['pj']): return super().new_start()
+                                                                                                                                       ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 112, in new_start
+    ci, cur = gen.mutate(rng, 'tiny' if op == 'relax' else op, A['x'], xd, p)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/gen.py", line 264, in mutate
+    return finish(rng, d, cur, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/gen.py", line 167, in finish
+    c = c[o]; cur = cur[o]; cur = np.clip(cur / cur[0], 0.505, 1.495); cur[0] = 1.0
+        ~^^^
+TypeError: 'NoneType' object is not subscriptable

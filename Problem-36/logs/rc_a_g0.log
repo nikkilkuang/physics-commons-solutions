@@ -1,0 +1,7 @@
+03:43:05 490 it/s start 128 gcut 0 gknown 29 gnew 24 ramp 53 rcut 0 rknown 0 rnew 0 queue 326  | ghost best [-23.8545 -23.852  -23.8515 -23.8512 -23.8488] (65) | true best [] (0)
+03:44:06 505 it/s start 186 gcut 11 gknown 59 gnew 52 ramp 144 rcut 92 rknown 0 rnew 0 queue 717  | ghost best [-23.8545 -23.852  -23.8515 -23.8512 -23.8488] (116) | true best [] (0)
+03:45:06 514 it/s start 226 gcut 72 gknown 78 gnew 60 ramp 343 rcut 231 rknown 0 rnew 0 queue 662  | ghost best [-23.8545 -23.852  -23.8515 -23.8512 -23.8488] (134) | true best [] (0)
+03:46:06 470 it/s start 226 gcut 72 gknown 87 gnew 62 ramp 520 rcut 396 rknown 0 rnew 1 queue 533  | ghost best [-23.8545 -23.852  -23.8515 -23.8512 -23.8488] (144) | true best [-22.8526 -22.8228 -22.8141] (3)
+03:47:07 481 it/s start 226 gcut 72 gknown 91 gnew 63 ramp 825 rcut 694 rknown 2 rnew 2 queue 244  | ghost best [-23.8545 -23.852  -23.8515 -23.8512 -23.8488] (145) | true best [-22.8526 -22.8396 -22.8228 -22.8141] (4)
+03:48:09 478 it/s start 226 gcut 72 gknown 91 gnew 63 ramp 1069 rcut 996 rknown 2 rnew 3 queue 0  | ghost best [-23.8545 -23.852  -23.8515 -23.8512 -23.8488] (145) | true best [-22.8526 -22.8482 -22.8396 -22.8228 -22.8141] (5)
+03:49:01 426 it/s start 226 gcut 72 gknown 91 gnew 63 ramp 1069 rcut 1058 rknown 2 rnew 3 queue 0  | ghost best [-23.8545 -23.852  -23.8515 -23.8512 -23.8488] (145) | true best [-22.8526 -22.8482 -22.8396 -22.8228 -22.8141 -22.8094] (7)

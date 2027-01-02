@@ -1,0 +1,7 @@
+submission lengths [8.349, 8.437, 3.892, 3.415] currents [1.0, 0.5000000000076151, 1.4999999999289189, 0.5820154412969375]
+bench_as1 lengths [5.992, 5.947, 6.059, 6.099] currents [1.0, 0.8069, 0.8846, 1.0037] | min Hausdorff per submitted coil (m): [0.9831, 0.9903, 1.5739, 1.4034]
+issue8944 lengths [5.947, 6.059, 6.098, 5.992] currents [1.0, 1.0963, 1.2435, 1.2394] | min Hausdorff per submitted coil (m): [0.9832, 0.9903, 1.5739, 1.4034]
+pcr101 lengths [6.053, 6.006, 5.959, 6.038] currents [1.0, 0.9927, 1.0087, 1.0211] | min Hausdorff per submitted coil (m): [0.7687, 0.9098, 1.6634, 1.459]
+pcr169 lengths [5.946, 6.059, 6.099, 5.992] currents [1.0, 1.0979, 1.2446, 1.24] | min Hausdorff per submitted coil (m): [0.9834, 0.9902, 1.5741, 1.4038]
+pcr4017 lengths [6.043, 6.063, 6.064, 5.924] currents [1.0, 1.0428, 1.1795, 1.1593] | min Hausdorff per submitted coil (m): [0.9808, 0.9848, 1.5738, 1.4022]
+pcr837 lengths [6.059, 6.099, 5.993, 5.947] currents [1.0, 1.1347, 1.1306, 0.9118] | min Hausdorff per submitted coil (m): [0.9832, 0.9903, 1.574, 1.4035]

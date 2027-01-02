@@ -1,0 +1,46 @@
+2211 designs below -21.0 -> 640 in the pool [-22.75 -22.74 -22.69 -22.46 -22.41]
+32 s: 128 of 640 started, 59 cut, 18 known, 0 above, 0 new, best new []
+67 s: 265 of 640 started, 100 cut, 37 known, 0 above, 0 new, best new []
+104 s: 315 of 640 started, 156 cut, 62 known, 0 above, 0 new, best new []
+139 s: 397 of 640 started, 199 cut, 70 known, 0 above, 0 new, best new []
+176 s: 442 of 640 started, 271 cut, 79 known, 3 above, 0 new, best new []
+211 s: 534 of 640 started, 317 cut, 83 known, 4 above, 2 new, best new [-23.017 -22.345]
+247 s: 586 of 640 started, 409 cut, 87 known, 7 above, 3 new, best new [-23.017 -22.39  -22.345]
+283 s: 640 of 640 started, 454 cut, 90 known, 8 above, 3 new, best new [-23.017 -22.39  -22.345]
+318 s: 640 of 640 started, 528 cut, 91 known, 9 above, 3 new, best new [-23.017 -22.39  -22.345]
+353 s: 640 of 640 started, 535 cut, 91 known, 9 above, 3 new, best new [-23.017 -22.39  -22.345]
+388 s: 640 of 640 started, 536 cut, 91 known, 9 above, 3 new, best new [-23.017 -22.39  -22.345]
+422 s: 640 of 640 started, 536 cut, 91 known, 9 above, 3 new, best new [-23.017 -22.39  -22.345]
+SEMI runs/sp_e0/semi.npz: 640 descents: 537 cut, 91 known, 9 converged above -22.300 (best -21.780), 3 new minima in 3 groups [-23.017, -22.39, -22.345]; 0.16 Mit, 434 s
+ROUND runs/sp_e0: 640 descents (537 cut, 91 known, 9 above the limit: best [-21.78, -21.581, -21.407, -21.382, -21.329], 3 new); new minima (value, number of starts) [(-23.017, 1), (-22.39, 1), (-22.345, 1)]; tabu list 5323; 353 of 3535 designs of the clans dropped
+family  0: 1 semi-ghost minima [-23.017], 16 closings
+family  1: 0 semi-ghost minima [], 0 closings
+family  2: 0 semi-ghost minima [], 0 closings
+16 closings
+16/16  61 s  best -22.8211
+8/8  487 s  best -22.8485
+family  0  semi-ghost -23.017  closed -22.8485 (minimum 4, crossings (0, 3)) | -22.8375 (minimum 4, crossings (0,)) | -22.8097 (minimum 4, crossings ())
+3674 designs below -21.0 -> 640 in the pool [-22.45 -22.31 -22.25 -22.19 -22.13]
+31 s: 128 of 640 started, 111 cut, 3 known, 0 above, 0 new, best new []
+66 s: 351 of 640 started, 215 cut, 8 known, 0 above, 0 new, best new []
+101 s: 442 of 640 started, 381 cut, 16 known, 1 above, 0 new, best new []
+136 s: 600 of 640 started, 452 cut, 16 known, 4 above, 0 new, best new []
+171 s: 640 of 640 started, 559 cut, 17 known, 4 above, 1 new, best new [-22.447]
+206 s: 640 of 640 started, 591 cut, 17 known, 4 above, 1 new, best new [-22.447]
+241 s: 640 of 640 started, 614 cut, 17 known, 4 above, 1 new, best new [-22.447]
+276 s: 640 of 640 started, 615 cut, 17 known, 5 above, 1 new, best new [-22.447]
+310 s: 640 of 640 started, 615 cut, 18 known, 6 above, 1 new, best new [-22.447]
+SEMI runs/sp_e1/semi.npz: 640 descents: 615 cut, 18 known, 6 converged above -22.300 (best -22.177), 1 new minima in 1 groups [-22.447]; 0.10 Mit, 310 s
+ROUND runs/sp_e1: 640 descents (615 cut, 18 known, 6 above the limit: best [-22.177, -21.882, -21.802, -21.653, -21.65], 1 new); new minima (value, number of starts) [(-22.447, 1)]; tabu list 11352; 18 of 3739 designs of the clans dropped
+2772 designs below -21.0 -> 640 in the pool [-22.36 -22.11 -22.04 -22.04 -22.03]
+61 s: 128 of 640 started, 0 cut, 0 known, 0 above, 0 new, best new []
+98 s: 231 of 640 started, 102 cut, 1 known, 0 above, 0 new, best new []
+134 s: 303 of 640 started, 215 cut, 7 known, 1 above, 0 new, best new []
+169 s: 420 of 640 started, 283 cut, 7 known, 2 above, 0 new, best new []
+205 s: 475 of 640 started, 379 cut, 11 known, 3 above, 0 new, best new []
+241 s: 579 of 640 started, 435 cut, 12 known, 4 above, 0 new, best new []
+276 s: 640 of 640 started, 551 cut, 15 known, 5 above, 0 new, best new []
+311 s: 640 of 640 started, 586 cut, 15 known, 6 above, 0 new, best new []
+346 s: 640 of 640 started, 618 cut, 15 known, 7 above, 0 new, best new []
+SEMI runs/sp_e2/semi.npz: 640 descents: 618 cut, 15 known, 7 converged above -22.300 (best -21.643), 0 new minima in 0 groups []; 0.13 Mit, 346 s
+ROUND runs/sp_e2: 640 descents (618 cut, 15 known, 7 above the limit: best [-21.643, -21.407, -21.249, -21.196, -21.193], 0 new); new minima (value, number of starts) []; tabu list 15064; 47 of 3721 designs of the clans dropped

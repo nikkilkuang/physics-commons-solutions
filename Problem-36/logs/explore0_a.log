@@ -1,0 +1,10 @@
+W1231 02:29:44.503868    3192 bfc_allocator.cc:637] Garbage collection: deallocate free memory regions (i.e., allocations) so that we can re-allocate a larger region to avoid OOM due to memory fragmentation. If you see this message frequently, you are running near the threshold of the available device memory and re-allocation may incur great performance overhead. You may try smaller batch sizes to observe the performance impact. Set TF_ENABLE_GPU_GARBAGE_COLLECTION=false if you'd like to disable this feature.
+W1231 02:29:50.943166    2112 bfc_allocator.cc:637] Garbage collection: deallocate free memory regions (i.e., allocations) so that we can re-allocate a larger region to avoid OOM due to memory fragmentation. If you see this message frequently, you are running near the threshold of the available device memory and re-allocation may incur great performance overhead. You may try smaller batch sizes to observe the performance impact. Set TF_ENABLE_GPU_GARBAGE_COLLECTION=false if you'd like to disable this feature.
+{'tilt': 0.4} 50s best F [-19.46  -19.343 -19.342 -19.284 -19.243 -19.24 ] expF 3.537e-09 quantiles [-19.4  -19.23 -18.83 -18.6  -17.93 -17.32]
+   best-over-iterations [-17.998 -18.584 -19.34  -19.402 -19.442 -19.454 -19.46 ] spearman [0.6, 0.76, 0.87, 0.94, 0.98]
+{'tilt': 0.2, 'noise': 0.02} 39s best F [-19.939 -19.937 -19.936 -19.936 -19.93  -19.924] expF 2.191e-09 quantiles [-19.94 -19.92 -19.54 -19.35 -19.01 -18.54]
+   best-over-iterations [-19.64  -19.845 -19.897 -19.926 -19.933 -19.937 -19.939] spearman [0.53, 0.73, 0.87, 0.95, 0.99]
+{'tilt': 0.8} 39s best F [-18.878 -18.57  -18.483 -18.392 -18.384 -18.339] expF 6.328e-09 quantiles [-18.72 -18.32 -17.54 -16.85 -14.47  -1.06]
+   best-over-iterations [-15.592 -17.924 -18.461 -18.477 -18.665 -18.86  -18.878] spearman [0.91, 0.95, 0.96, 0.98, 0.99]
+{'tilt': 0.4, 'noise': 0.15} 39s best F [-19.208 -18.821 -18.771 -18.764 -18.646 -18.566] expF 4.549e-09 quantiles [-19.01 -18.56 -17.97 -17.21 -15.34  -5.99]
+   best-over-iterations [-15.166 -17.274 -18.181 -18.461 -18.805 -19.091 -19.208] spearman [0.85, 0.93, 0.95, 0.97, 0.99]

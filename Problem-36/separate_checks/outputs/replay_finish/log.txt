@@ -1,0 +1,31 @@
+2027-01-02T02:31:13Z
+jax 0.12.2 [CpuDevice(id=0)]
+cfg {'NS': 1000, 'GAIN': 2e-08, 'TOL': 1e-10, 'NP': 200}
+smooth contacts: 642 iterations, J 1.1881807252858757e-10 -> 1.1854763404114475e-10, 3213 s
+polygons of check.py: J 1.1855595887631660e-10, strictly feasible True, 3855 s
+largest coefficient difference to the submission: 3.028e-03 m
+	Command being timed: "taskset -c 40-45 <eval>/venv/bin/python -I <eval>/tools/replay_finish.py <eval>/repro_sb <eval>/out/replay_finish"
+	User time (seconds): 10607.96
+	System time (seconds): 5614.48
+	Percent of CPU this job got: 419%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:04:23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3846584
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 11877
+	Minor (reclaiming a frame) page faults: 2339675355
+	Voluntary context switches: 2766757
+	Involuntary context switches: 240225
+	Swaps: 0
+	File system inputs: 479928
+	File system outputs: 29784
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+rc=0
+2027-01-02T03:35:37Z

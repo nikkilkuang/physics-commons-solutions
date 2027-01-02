@@ -1,0 +1,145 @@
+F1231 23:39:18.443272  309882 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_device_initialization creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7935a5966aa4  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7935a5966a52  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7935a560142b  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7935a56006ac  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7935a560ad92  tsl::Env::CreateThreadPoolInterface()
+    @     0x7935a5614257  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7935a56141ed  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7935a4f16be9  xla::PlatformUtil::GetStreamExecutors()
+    @     0x79359bd50c14  xla::Backend::CreateBackend()
+    @     0x79359bd1bb38  xla::LocalService::NewService()
+    @     0x79359bbfa6d9  xla::ClientLibrary::GetOrCreateLocalClient()
+    @     0x79359bbf5a00  xla::GetGpuXlaClient()
+    @     0x79359bbcd6f5  xla::GetStreamExecutorGpuClient()
+    @     0x79359bb0db1e  pjrt::gpu_plugin::PJRT_Client_Create()
+    @     0x7936386da147  xla::WrapClientAroundCApi()
+    @     0x7936386d9e29  xla::GetCApiClient()
+    @     0x79363b8bcfbb  jax::nanobind__jax_exec_impl()::$_16::operator()()
+    @     0x79363b8bc992  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7936385f2dec  nanobind::detail::nb_func_vectorcall_medium_pos()
+    @     0x793649b9084c  PyObject_Vectorcall
+    @     0x793649b7ac5d  _PyEval_EvalFrameDefault
+    @     0x793649ba13e5  (unknown)
+    @     0x793649c50727  (unknown)
+    @     0x793649b6eb86  _PyObject_MakeTpCall
+    @     0x793649b9084c  PyObject_Vectorcall
+    @     0x793649b7ac5d  _PyEval_EvalFrameDefault
+    @     0x793649b9084c  PyObject_Vectorcall
+    @     0x79364089a962  jax::StrongLRUCache::Call()
+    @     0x79364089caac  jax::StrongLRUCache::VectorCall()
+    @     0x793649c22911  (unknown)
+    @     0x793649b714d4  _PyObject_FastCallDictTstate
+    @     0x793649b9e3d0  _PyObject_Call_Prepend
+    @     0x793649c4bef5  (unknown)
+    @     0x793649b6eb86  _PyObject_MakeTpCall
+    @     0x793649b7ac5d  _PyEval_EvalFrameDefault
+    @     0x793649b9084c  PyObject_Vectorcall
+    @     0x79364089a962  jax::StrongLRUCache::Call()
+    @     0x79364089caac  jax::StrongLRUCache::VectorCall()
+    @     0x793649c22911  (unknown)
+    @     0x793649b714d4  _PyObject_FastCallDictTstate
+    @     0x793649b9e3d0  _PyObject_Call_Prepend
+    @     0x793649c4bef5  (unknown)
+    @     0x793649b6eb86  _PyObject_MakeTpCall
+    @     0x793649b7ac5d  _PyEval_EvalFrameDefault
+    @     0x793649b9084c  PyObject_Vectorcall
+    @     0x7936408ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7936408ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x793649c22911  (unknown)
+    @     0x793649b7149b  _PyObject_FastCallDictTstate
+    @     0x793649b9e452  _PyObject_Call_Prepend
+    @     0x793649c4bef5  (unknown)
+    @     0x793649b6ec2a  _PyObject_MakeTpCall
+    @     0x793649b7ac5d  _PyEval_EvalFrameDefault
+    @     0x793649b9084c  PyObject_Vectorcall
+    @     0x79363ba33fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x79363ba32591  PjitFunction_tp_vectorcall
+    @     0x793649b80456  _PyEval_EvalFrameDefault
+    @     0x793649baedf2  (unknown)
+    @     0x793649baecb9  (unknown)
+    @     0x793649b6cee6  PyIter_Next
+    @     0x793649c0af85  (unknown)
+    @     0x793649b8257c  _PyEval_EvalFrameDefault
+    @     0x793649c00474  PyEval_EvalCode
+    @     0x793649c206a7  (unknown)
+2026-12-31T23:39:19Z exit code 134, restart 1: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+start 23:39:33 360 designs
+23:40:11 design 1 rung 0 F -22.710 -> J 1.24764e-10 (exact 0.00000e+00) score -22.8264 gain -0.0218 moved 83 mm  120 its 38s  
+23:40:35 design 145 rung 0 F -22.399 -> J 4.80850e-10 (exact 0.00000e+00) score -21.8077 gain -0.3523 moved 462 mm  120 its 24s  
+23:41:09 design 358 rung 0 F -21.308 -> J 5.35373e-10 (exact 0.00000e+00) score -21.3591 gain -0.0112 moved 98 mm  120 its 34s  
+23:41:44 design 68 rung 0 F -22.177 -> J 2.39201e-10 (exact 0.00000e+00) score -22.2025 gain -0.0488 moved 523 mm  120 its 34s  
+23:42:16 design 359 rung 0 F -21.211 -> J 5.73000e-10 (exact 0.00000e+00) score -21.3047 gain -0.0246 moved 167 mm  120 its 32s  
+start 23:42:52 360 designs
+23:43:37 design 72 rung 0 F -22.064 -> J 2.67043e-10 (exact 0.00000e+00) score -22.0714 gain -0.0278 moved 530 mm  120 its 45s  
+23:44:17 design 7 rung 0 F -22.496 -> J 1.60140e-10 (exact 0.00000e+00) score -22.5661 gain -0.0111 moved 65 mm  120 its 40s  
+23:44:55 design 75 rung 0 F -22.051 -> J 2.42192e-10 (exact 0.00000e+00) score -22.1668 gain -0.0255 moved 87 mm  120 its 38s  
+23:45:58 design 345 rung 1 F -21.663 -> J 4.50794e-10 (exact 0.00000e+00) score -21.6934 gain -0.1734 moved 597 mm  360 its 64s  
+23:46:31 design 232 rung 0 F -22.262 -> J 2.02498e-10 (exact 0.00000e+00) score -22.3319 gain -0.0116 moved 64 mm  120 its 33s  
+23:47:03 design 347 rung 0 F -21.619 -> J 1.57599e-09 (exact 0.00000e+00) score -20.4891 gain -0.2324 moved 598 mm  120 its 32s  
+23:48:11 design 233 rung 1 F -22.254 -> J 2.03306e-10 (exact 0.00000e+00) score -22.3232 gain -0.0069 moved 320 mm  360 its 68s  
+23:48:39 design 298 rung 0 F -22.099 -> J 8.11338e-10 (exact 0.00000e+00) score -21.1171 gain -0.1858 moved 493 mm  120 its 28s  
+23:49:18 design 85 rung 0 F -21.929 -> J 2.66308e-10 (exact 0.00000e+00) score -22.0565 gain -0.0101 moved 73 mm  120 its 39s  
+23:49:53 design 88 rung 0 F -21.909 -> J 3.00714e-10 (exact 0.00000e+00) score -21.9291 gain -0.0043 moved 82 mm  120 its 35s  
+23:50:24 design 300 rung 0 F -22.094 -> J 8.60015e-10 (exact 0.00000e+00) score -21.1243 gain -0.2502 moved 522 mm  120 its 31s  
+23:51:00 design 90 rung 0 F -21.908 -> J 2.32732e-10 (exact 0.00000e+00) score -22.3220 gain -0.1409 moved 50 mm  120 its 36s  
+23:51:34 design 240 rung 0 F -22.210 -> J 2.22139e-10 (exact 0.00000e+00) score -22.3042 gain -0.0765 moved 471 mm  120 its 34s  
+23:52:06 design 243 rung 0 F -22.202 -> J 2.37763e-10 (exact 0.00000e+00) score -22.2464 gain -0.0867 moved 353 mm  120 its 32s  
+23:52:37 design 95 rung 0 F -21.883 -> J 3.01151e-10 (exact 0.00000e+00) score -21.9280 gain -0.0054 moved 83 mm  120 its 32s  
+23:53:08 design 247 rung 0 F -22.168 -> J 2.35324e-10 (exact 0.00000e+00) score -22.2589 gain -0.0888 moved 571 mm  120 its 31s  
+23:53:42 design 98 rung 0 F -21.854 -> J 3.04236e-10 (exact 0.00000e+00) score -21.9280 gain -0.0147 moved 70 mm  120 its 34s  
+23:54:13 design 307 rung 0 F -22.073 -> J 8.92824e-10 (exact 0.00000e+00) score -21.1140 gain -0.2774 moved 490 mm  120 its 30s  
+23:54:41 design 311 rung 0 F -22.067 -> J 8.54647e-10 (exact 0.00000e+00) score -21.0328 gain -0.1525 moved 647 mm  120 its 28s  
+23:55:13 design 248 rung 0 F -22.137 -> J 2.58393e-10 (exact 0.00000e+00) score -22.1142 gain -0.0377 moved 233 mm  120 its 32s  
+23:56:44 design 2 rung 1 F -22.697 -> J 1.30075e-10 (exact 0.00000e+00) score -22.7695 gain -0.0066 moved 510 mm  360 its 91s  
+23:57:09 design 181 rung 0 F -22.061 -> J 1.03097e-09 (exact 0.00000e+00) score -21.0519 gain -0.3596 moved 653 mm  120 its 25s  
+23:57:43 design 107 rung 0 F -21.794 -> J 1.39974e-10 (exact 0.00000e+00) score -22.7920 gain -0.1025 moved 86 mm  120 its 34s  
+23:59:03 design 107 rung 1 F -21.794 -> J 1.35104e-10 (exact 0.00000e+00) score -22.7323 gain -0.0073 moved 157 mm  360 its 80s  
+23:59:31 design 317 rung 0 F -22.060 -> J 8.78596e-10 (exact 0.00000e+00) score -20.9863 gain -0.1336 moved 546 mm  120 its 28s  
+00:00:00 design 260 rung 0 F -21.975 -> J 2.97931e-10 (exact 0.00000e+00) score -21.9630 gain -0.0288 moved 317 mm  120 its 29s  
+00:00:31 design 32 rung 0 F -22.216 -> J 2.42689e-10 (exact 0.00000e+00) score -22.1960 gain -0.0568 moved 195 mm  120 its 31s  
+00:01:06 design 116 rung 0 F -21.747 -> J 3.20723e-10 (exact 0.00000e+00) score -21.8765 gain -0.0161 moved 91 mm  120 its 35s  
+00:01:40 design 118 rung 0 F -21.742 -> J 3.63859e-10 (exact 0.00000e+00) score -21.7496 gain -0.0154 moved 517 mm  120 its 34s  
+00:02:09 design 266 rung 0 F -21.956 -> J 3.13921e-10 (exact 0.00000e+00) score -21.9245 gain -0.0426 moved 591 mm  120 its 30s  
+00:02:40 design 268 rung 0 F -21.941 -> J 6.35909e-10 (exact 0.00000e+00) score -21.3628 gain -0.1870 moved 389 mm  120 its 30s  
+00:05:25 design 221 rung 2 F -22.361 -> J 1.99398e-10 (exact 1.98328e-10) score -22.3468 gain -0.0111 moved 488 mm  840 its 165s  
+00:05:58 design 277 rung 0 F -21.898 -> J 3.22455e-10 (exact 0.00000e+00) score -21.8846 gain -0.0296 moved 208 mm  120 its 33s  
+00:06:33 design 132 rung 0 F -21.674 -> J 3.59592e-10 (exact 0.00000e+00) score -21.7697 gain -0.0236 moved 424 mm  120 its 34s  
+00:07:07 design 40 rung 0 F -22.156 -> J 2.45088e-10 (exact 0.00000e+00) score -22.1451 gain -0.0157 moved 285 mm  120 its 34s  
+00:07:36 design 335 rung 0 F -22.019 -> J 9.18581e-10 (exact 0.00000e+00) score -21.0485 gain -0.2404 moved 537 mm  120 its 29s  
+00:08:12 design 139 rung 0 F -21.657 -> J 3.76204e-10 (exact 0.00000e+00) score -21.7121 gain -0.0112 moved 104 mm  120 its 36s  
+00:08:24 design 163 rung 4 F -22.143 -> J 2.13264e-10 (exact 2.13265e-10) score -22.2685 gain 0.0000 moved 450 mm  1340 its 11s  
+00:08:55 design 339 rung 0 F -22.013 -> J 8.33113e-10 (exact 0.00000e+00) score -21.0364 gain -0.1306 moved 599 mm  120 its 31s  
+00:09:57 design 218 rung 1 F -21.985 -> J 3.72863e-10 (exact 0.00000e+00) score -21.8493 gain -0.1395 moved 482 mm  360 its 62s  
+00:10:08 design 294 rung 6 F -22.116 -> J 2.29910e-10 (exact 2.29952e-10) score -22.1933 gain 0.0000 moved 523 mm  1682 its 11s  
+00:15:33 design 66 rung 3 F -22.233 -> J 1.47708e-10 (exact 1.47723e-10) score -22.6369 gain -0.0011 moved 387 mm  1800 its 325s  
+00:15:41 design 61 rung 6 F -22.496 -> J 1.65738e-10 (exact 1.65751e-10) score -22.5206 gain -0.0000 moved 300 mm  1252 its 8s  
+00:15:54 design 144 rung 6 F -22.414 -> J 2.11898e-10 (exact 2.11899e-10) score -22.2749 gain 0.0000 moved 339 mm  1823 its 13s  
+00:16:43 design 1 rung 3 F -22.710 -> J 1.20801e-10 (exact 1.20813e-10) score -22.8370 gain -0.0001 moved 322 mm  962 its 49s  
+00:17:46 design 342 rung 1 F -21.779 -> J 7.34084e-10 (exact 0.00000e+00) score -21.2274 gain -0.1950 moved 684 mm  360 its 63s  
+00:20:17 design 342 rung 2 F -21.779 -> J 5.91384e-10 (exact 5.86915e-10) score -21.3473 gain -0.0988 moved 645 mm  840 its 152s  
+00:24:01 design 342 rung 3 F -21.779 -> J 5.59678e-10 (exact 5.59708e-10) score -21.3069 gain -0.0032 moved 606 mm  1665 its 224s  
+00:25:16 design 354 rung 1 F -21.392 -> J 4.94130e-10 (exact 0.00000e+00) score -21.4412 gain -0.0130 moved 180 mm  360 its 74s  
+00:25:30 design 149 rung 6 F -22.260 -> J 3.06541e-10 (exact 3.06537e-10) score -21.9056 gain 0.0000 moved 452 mm  521 its 15s  
+00:29:54 design 349 rung 3 F -21.527 -> J 4.41534e-10 (exact 4.41556e-10) score -21.5493 gain -0.0085 moved 471 mm  1800 its 263s  
+00:30:06 design 63 rung 5 F -22.286 -> J 1.99273e-10 (exact 1.99269e-10) score -22.3363 gain -0.0000 moved 180 mm  1508 its 13s  
+00:32:14 design 150 rung 2 F -22.252 -> J 2.56454e-10 (exact 2.48040e-10) score -22.2691 gain -0.1850 moved 390 mm  840 its 128s  
+00:34:37 design 90 rung 3 F -21.908 -> J 2.05008e-10 (exact 2.05056e-10) score -22.3087 gain -0.0008 moved 338 mm  1233 its 143s  
+00:37:14 design 50 rung 2 F -22.122 -> J 1.33353e-10 (exact 1.33118e-10) score -22.8012 gain -0.0632 moved 220 mm  840 its 157s  
+00:37:19 design 21 rung 4 F -22.285 -> J 1.24014e-10 (exact 1.24032e-10) score -22.8106 gain -0.0000 moved 268 mm  1451 its 6s  
+00:37:36 design 143 rung 6 F -22.484 -> J 1.90540e-10 (exact 1.90541e-10) score -22.3812 gain 0.0000 moved 280 mm  1685 its 16s  
+00:41:25 design 313 rung 3 F -22.065 -> J 2.64758e-10 (exact 2.64747e-10) score -22.0705 gain -0.0183 moved 500 mm  1524 its 209s  
+00:41:39 design 351 rung 4 F -21.499 -> J 4.40379e-10 (exact 4.40405e-10) score -21.5434 gain 0.0000 moved 431 mm  1676 its 14s  
+00:41:53 design 313 rung 4 F -22.065 -> J 2.64758e-10 (exact 2.64747e-10) score -22.0522 gain 0.0000 moved 500 mm  1524 its 14s  
+00:44:25 design 226 rung 2 F -22.301 -> J 2.02326e-10 (exact 2.01869e-10) score -22.3279 gain -0.0068 moved 607 mm  840 its 152s  
+00:46:59 design 72 rung 2 F -22.064 -> J 2.38376e-10 (exact 2.38123e-10) score -22.1666 gain -0.0096 moved 518 mm  840 its 154s  
+00:47:14 design 70 rung 6 F -22.099 -> J 2.22214e-10 (exact 2.22235e-10) score -22.2274 gain -0.0000 moved 533 mm  1312 its 15s  
+00:47:25 design 349 rung 5 F -21.527 -> J 4.41534e-10 (exact 4.41556e-10) score -21.5408 gain 0.0000 moved 471 mm  1801 its 10s  
+00:47:39 design 227 rung 5 F -22.301 -> J 1.92445e-10 (exact 1.92451e-10) score -22.3712 gain 0.0000 moved 306 mm  2429 its 14s  
+00:48:02 design 35 rung 6 F -22.203 -> J 1.25551e-10 (exact 1.25564e-10) score -22.7983 gain -0.0000 moved 380 mm  1458 its 24s  
+00:48:14 design 284 rung 2 F -22.169 -> J 4.38263e-10 (exact 4.38033e-10) score -21.5482 gain 0.0000 moved 514 mm  272 its 12s  
+00:48:26 design 284 rung 3 F -22.169 -> J 4.38263e-10 (exact 4.38033e-10) score -21.5482 gain 0.0000 moved 514 mm  272 its 12s  
+00:50:40 design 73 rung 3 F -22.060 -> J 2.28082e-10 (exact 2.28089e-10) score -22.2018 gain -0.0005 moved 223 mm  1355 its 134s  
+00:50:55 design 72 rung 5 F -22.064 -> J 2.37574e-10 (exact 2.37591e-10) score -22.1605 gain 0.0000 moved 536 mm  1100 its 15s  
+00:51:04 design 240 rung 5 F -22.210 -> J 1.92452e-10 (exact 1.92455e-10) score -22.3712 gain 0.0000 moved 571 mm  2582 its 9s  

@@ -1,0 +1,7 @@
+33 s: 128 of 382 started, 0 cut, 106 known, 0 above, 0 new, best new []
+69 s: 326 of 382 started, 0 cut, 195 known, 2 above, 1 new, best new [-22.489]
+100 s: 382 of 382 started, 5 cut, 319 known, 2 above, 1 new, best new [-22.489]
+135 s: 382 of 382 started, 8 cut, 341 known, 5 above, 6 new, best new [-22.521 -22.52  -22.489]
+170 s: 382 of 382 started, 9 cut, 350 known, 5 above, 12 new, best new [-22.598 -22.521 -22.52 ]
+204 s: 382 of 382 started, 9 cut, 352 known, 5 above, 15 new, best new [-23.037 -22.601 -22.598]
+SEMI runs/sm_c1/semi.npz: 382 descents: 9 cut, 352 known, 5 converged above -22.300 (best -22.237), 16 new minima in 7 groups [-23.037, -22.601, -22.521, -22.515, -22.489, -22.37, -22.348]; 0.06 Mit, 221 s

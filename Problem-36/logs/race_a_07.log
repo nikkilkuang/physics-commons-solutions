@@ -1,0 +1,6 @@
+start 23:32:00 708 designs
+23:33:20 design 134 rung 1 F -22.278 -> J 1.60534e-10 (exact 0.00000e+00) score -22.5670 gain -0.0145 moved 311 mm  360 its 80s  
+23:36:19 design 44 rung 2 F -22.477 -> J 1.23352e-10 (exact 1.23142e-10) score -22.8233 gain -0.0074 moved 205 mm  840 its 179s  
+23:36:56 design 186 rung 0 F -22.228 -> J 2.08295e-10 (exact 0.00000e+00) score -22.3097 gain -0.0176 moved 71 mm  120 its 37s  
+23:37:32 design 194 rung 0 F -22.223 -> J 2.25246e-10 (exact 0.00000e+00) score -22.2506 gain -0.0368 moved 244 mm  120 its 36s  
+23:38:55 design 72 rung 1 F -22.367 -> J 1.88687e-10 (exact 0.00000e+00) score -22.3921 gain -0.0011 moved 164 mm  360 its 84s  

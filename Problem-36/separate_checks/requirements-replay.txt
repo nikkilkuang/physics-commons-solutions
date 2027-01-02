@@ -1,0 +1,3 @@
+# in addition to requirements.txt, for "./run.sh full" (the CPU replays of the run's last stage with the run's own code)
+jax==0.12.2
+jaxlib==0.12.2

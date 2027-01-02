@@ -1,0 +1,51 @@
+Complete ancestry of candidates/20270101T102101Z_1.197420e-10/coils.json (Q = 1.197420e-10): 49 designs, 6 of them random start designs; * = main line (repro/lineage.txt)
+level, design, value (J at the full limits or without the coil-coil limit; F = log J + 2 x violation in the staged search), parent, donor of a coil or section, step
+ 1   stage_a:1132             F -22.860       parent -                      donor -                  random start design of the type MMWT, descent of the staged search
+ 1   stage_a:1664             F -22.670       parent -                      donor -                  random start design of the type GMST, descent of the staged search
+ 1   stage_a:18060            F -21.983       parent -                      donor -                  random start design of the type GMST, descent of the staged search
+ 1   stage_a:388              F -23.353       parent -                      donor -                  random start design of the type GGST, descent of the staged search
+ 1   stage_b:43644            F -22.331       parent -                      donor -                  random start design of the type GGST, descent of the staged search
+ 1 * stage_i:34240            F -22.254       parent -                      donor -                  random start design of the type @1,1 1,0 0,0 0,0, descent of the staged search
+ 2   stage_a:20352            F -23.138       parent stage_a:18060          donor -                  changed copy (blend), descent of the staged search
+ 2   stage_a:3778             F -23.382       parent stage_a:1664           donor -                  changed copy (relax), descent of the staged search
+ 2   stage_a:3790             F -23.153       parent stage_a:388            donor -                  changed copy (rigid), descent of the staged search
+ 2   stage_a:3834             F -22.938       parent stage_a:1132           donor -                  changed copy (relax), descent of the staged search
+ 2   stage_b:46132            F -22.651       parent stage_b:43644          donor -                  changed copy (relax), descent of the staged search
+ 2 * stage_i:36131            F -22.973       parent stage_i:34240          donor -                  changed copy (swap), descent of the staged search
+ 3   gr_a:g1:107              J 4.4851e-11    parent stage_b:46132          donor -                  descent without the coil-coil limit, 600 iterations
+ 3 * gr_a:g1:52               J 4.4394e-11    parent stage_i:36131          donor -                  descent without the coil-coil limit, 300 iterations
+ 3   stage_a:11808            F -23.508       parent stage_a:3834           donor -                  changed copy (blend), descent of the staged search
+ 3   stage_a:22792            F -23.312       parent stage_a:20352          donor -                  changed copy (reflect), descent of the staged search
+ 3   stage_a:5982             F -23.444       parent stage_a:3778           donor -                  changed copy (relax), descent of the staged search
+ 3   stage_a:7924             F -23.476       parent stage_a:3790           donor -                  changed copy (rigid), descent of the staged search
+ 4 * gr_a:1:3                 J 1.1878e-10    parent gr_a:g1:52             donor -                  slow closing of the coil-coil limit (flips [3], program version a5ca15c), 1400 iterations
+ 4   gr_a:1:9                 J 1.2072e-10    parent gr_a:g1:107            donor -                  slow closing of the coil-coil limit (flips [0], program version a5ca15c), 2000 iterations
+ 4   gr_a:g1:89               J 5.6157e-11    parent stage_a:22792          donor -                  descent without the coil-coil limit, 800 iterations
+ 4   stage_a:15214            F -23.555       parent stage_a:7924           donor -                  changed copy (relax), descent of the staged search
+ 4   stage_a:15218            F -23.547       parent stage_a:11808          donor -                  changed copy (flip), descent of the staged search
+ 4   stage_a:8334             F -23.504       parent stage_a:5982           donor -                  changed copy (relax), descent of the staged search
+ 5   gr_a:1:13                J 1.2259e-10    parent gr_a:g1:89             donor -                  slow closing of the coil-coil limit (flips [], program version a5ca15c), 2000 iterations
+ 5   gr_a:g1:74               J 5.5473e-11    parent stage_a:15214          donor -                  descent without the coil-coil limit, 600 iterations
+ 5   gr_a:g1:75               J 5.5623e-11    parent stage_a:15218          donor -                  descent without the coil-coil limit, 600 iterations
+ 5   hop_c:0:17               J 1.2072e-10    parent gr_a:1:9               donor -                  changed copy (warp c012 m3, rng [3, 0, 78]), descent of 1000 iterations
+ 5   stage_a:13076            F -23.547       parent stage_a:8334           donor -                  changed copy (flip), descent of the staged search
+ 6   gr_a:1:14                J 1.2047e-10    parent gr_a:g1:74             donor -                  slow closing of the coil-coil limit (flips [2], program version a5ca15c), 2000 iterations
+ 6   gr_a:1:20                J 1.1928e-10    parent gr_a:g1:75             donor -                  slow closing of the coil-coil limit (flips [1]), 1400 iterations
+ 6 * hop_c:0:2                J 1.1917e-10    parent gr_a:1:3               donor gr_a:1:13          changed copy (coil c02, rng [3, 0, 222]), descent of 200 iterations
+ 6   hop_c:0:23               J 1.1996e-10    parent gr_a:1:3               donor hop_c:0:17         changed copy (coil c03, rng [3, 0, 1186]), descent of 200 iterations
+ 6   stage_a:15808            F -23.203       parent stage_a:13076          donor -                  changed copy (flip), descent of the staged search
+ 7   hop_c:0:19               J 1.2067e-10    parent gr_a:1:14              donor -                  changed copy (warp c0 m4, rng [3, 0, 772]), descent of 460 iterations
+ 7 * hop_c:0:29               J 1.1935e-10    parent hop_c:0:2              donor -                  changed copy (warp c0123 m1, rng [3, 0, 730]), descent of 1000 iterations
+ 7   hop_c:0:54               J 1.2014e-10    parent hop_c:0:23             donor -                  changed copy (warp c13 m2, rng [3, 0, 2101]), descent of 1000 iterations
+ 7   hop_c:0:7                J 1.1911e-10    parent gr_a:1:20              donor -                  changed copy (warp c0123 m2, rng [3, 0, 345]), descent of 200 iterations
+ 7   stage_a:17074            F -23.270       parent stage_a:15808          donor -                  changed copy (blend), descent of the staged search
+ 8   gr_a:g1:10               J 7.6380e-11    parent stage_a:17074          donor -                  descent without the coil-coil limit, 200 iterations
+ 8   hop_c:0:37               J 1.1912e-10    parent hop_c:0:19             donor hop_c:0:7          changed copy (section c013 t4.86 l0.52 f1.5, rng [3, 0, 1866]), descent of 200 iterations
+ 8 * hop_c:0:59               J 1.1987e-10    parent hop_c:0:29             donor hop_c:0:54         changed copy (section c012 t2.82 l0.60 f1.0, rng [3, 0, 3279]), descent of 200 iterations
+ 9   gr_a:1:18                J 1.3323e-10    parent gr_a:g1:10             donor -                  slow closing of the coil-coil limit (flips [0, 3, 5, 7, 9], program version a5ca15c), 2000 iterations
+ 9 * hop_c:0:64               J 1.1997e-10    parent hop_c:0:59             donor hop_c:0:37         changed copy (section c13 t5.19 l1.30 f1.0, rng [3, 0, 3680]), descent of 200 iterations
+10 * hop_c:0:79               J 1.2057e-10    parent hop_c:0:64             donor -                  changed copy (warp c12 m1, rng [3, 0, 4185]), descent of 200 iterations
+11 * hop_c:0:97               J 1.2035e-10    parent hop_c:0:79             donor -                  changed copy (roll , rng [3, 0, 5095]), descent of 200 iterations
+12 * hop_c:0:103              J 1.2049e-10    parent hop_c:0:97             donor -                  changed copy (rigid c2, rng [3, 0, 5392]), descent of 200 iterations
+13 * hop_c:0:120              J 1.1884e-10    parent hop_c:0:103            donor gr_a:1:18          changed copy (section c0 t2.71 l0.96 f1.0, rng [3, 0, 5792]), descent of 460 iterations
+14 * finish:finish_t:0        J 1.1856e-10    parent hop_c:0:120            donor -                  exact finishing

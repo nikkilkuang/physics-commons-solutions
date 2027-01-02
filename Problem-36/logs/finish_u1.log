@@ -1,0 +1,3 @@
+14:13:22 runs/close_low:c:0 phi -22.85526 -> J 1.185589e-10 exact 1.185677e-10 ok True its 78 89s  
+14:15:17 runs/close_low:c:2 phi -22.85521 -> J 1.185635e-10 exact 1.185717e-10 ok True its 88 116s  
+14:17:36 runs/close_low:c:3 phi -22.85490 -> J 1.185582e-10 exact 1.185670e-10 ok True its 165 139s  

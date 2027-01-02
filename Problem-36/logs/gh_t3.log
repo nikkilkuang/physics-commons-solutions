@@ -1,0 +1,4 @@
+hop: 200 parents, 24 families, first child 0
+03:26:01 112 it/s start 128 gcut 1 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 512 high 355 known 26 passed 131 waiting 3 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (200) | true best [] (0)
+03:27:03 196 it/s start 211 gcut 27 gknown 84 gnew 9 ramp 0 rcut 0 rknown 0 rnew 0 queue 137 children made 1024 high 731 known 56 passed 237 waiting 26 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (209) | true best [] (0)
+03:27:24 212 it/s start 251 gcut 27 gknown 151 gnew 9 ramp 64 rcut 0 rknown 0 rnew 0 queue 73 children made 1280 high 917 known 66 passed 297 waiting 46 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (209) | true best [] (0)

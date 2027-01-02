@@ -1,0 +1,2 @@
+02:01:37 runs/deep_d:860 phi -22.85528 -> J 1.185590e-10 exact 1.185682e-10 ok True its 50 33s  {'valid': True, 'Q': 1.19754e-10, 'new_best': True, 'file': '/workspace/candidates/20270101T020137Z_1.197540e-10'}
+02:49:15 runs/gr_a:1:16 phi -22.93744 -> J 6.726927e-11 exact 6.726927e-11 ok False its 0 12s  

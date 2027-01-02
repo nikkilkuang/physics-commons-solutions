@@ -1,0 +1,22 @@
+family  0: 1 semi-ghost minima [-22.768], 64 closings
+family  1: 1 semi-ghost minima [-22.748], 64 closings
+family  2: 1 semi-ghost minima [-22.726], 64 closings
+family  3: 1 semi-ghost minima [-22.703], 64 closings
+family  4: 1 semi-ghost minima [-22.601], 64 closings
+family  5: 1 semi-ghost minima [-22.579], 64 closings
+family  6: 1 semi-ghost minima [-22.553], 32 closings
+family  7: 1 semi-ghost minima [-22.532], 64 closings
+480 closings
+128/480  145 s  best -20.5504
+256/480  281 s  best -20.5504
+384/480  419 s  best -20.6587
+480/480  558 s  best -22.3206
+42/42  645 s  best -22.3202
+family  0  semi-ghost -22.768  closed -20.5519 (minimum 0, crossings (0, 1)) | -20.2593 (minimum 0, crossings (0, 6)) | -20.1892 (minimum 0, crossings (0,))
+family  1  semi-ghost -22.748  closed -20.5506 (minimum 1, crossings (0, 1)) | -20.2563 (minimum 1, crossings (0, 5)) | -20.1895 (minimum 1, crossings (0,))
+family  2  semi-ghost -22.726  closed -20.5496 (minimum 2, crossings (0, 1)) | -20.3204 (minimum 2, crossings (5, 6)) | -20.2586 (minimum 2, crossings (0, 5))
+family  3  semi-ghost -22.703  closed none
+family  4  semi-ghost -22.601  closed -20.1455 (minimum 4, crossings (8,)) | -20.1008 (minimum 4, crossings ()) | -20.0877 (minimum 4, crossings (2, 8))
+family  5  semi-ghost -22.579  closed -20.6616 (minimum 5, crossings (0,)) | -20.6216 (minimum 5, crossings (0, 3)) | -20.5511 (minimum 5, crossings (0, 1))
+family  6  semi-ghost -22.553  closed -22.3202 (minimum 6, crossings (2,)) | -22.3201 (minimum 6, crossings ()) | -22.2760 (minimum 6, crossings (2, 3))
+family  7  semi-ghost -22.532  closed -20.4642 (minimum 7, crossings (0, 1)) | -20.3234 (minimum 7, crossings (5,)) | -20.2183 (minimum 7, crossings (1,))

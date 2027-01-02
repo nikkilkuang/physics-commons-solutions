@@ -1,0 +1,53 @@
+{
+  "problem": "Problem 36",
+  "problem_title": "Reconstruct a stellarator boundary with sixteen coils",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#task-stellarator-coil-reconstruction",
+  "task": "OpenPhysics-Bench stellarator-coil-reconstruction, task version 7b7553ac (task.md sha256 75584cdcf8fc2341cda8b2fd236bf07007436c5478a6a82c411b1837e5626a60, check.py sha256 60973c0fe42f78dde97e162e6d154a0f24b7f28ff7a6b39993b4097fcc4848f3, files/target.json sha256 9ba8eee32303143ae025115d801ac168de41978572b5010c62fa1f743fd1af71)",
+  "run": "autonomous offline run on the task; the runner prompt is not published (it is replaced by a marker in the trace, see README.md)",
+  "model": "Claude Opus 5.6",
+  "model_id": "claude-opus-5-6",
+  "harness": "Claude Code 2.1.358",
+  "effort": "max",
+  "mode": "autonomous, single agent with 2 background subagents of the same model (fresh-context reviews of its result and texts), no human input during the run, in a container without network access except the model API",
+  "container": {
+    "cpu_cores": 16,
+    "memory": "64g",
+    "gpu": "2 x NVIDIA A100-SXM4-40GB",
+    "data": "the task package read-only at /task (task.md, check.py, files/target.json, files/make_start.py, PROBLEM.md with the Q values of the earlier results, and a README), without earlier coil sets"
+  },
+  "budget_h": 48,
+  "start_utc": "2026-12-31T02:20:32Z",
+  "end_utc": "2027-01-02T02:17:22Z",
+  "end_note": "the agent ended the session by itself (exit status 0), within the 48 h budget",
+  "wall_clock_h": 47.95,
+  "resumes": 0,
+  "interruptions": [],
+  "api_cost_usd": 366.55,
+  "api_cost_note": "Claude Code's own cumulative total (total_cost_usd 366.5473 of the single result record of the session); its output token count (3.69 M in modelUsage) exceeds that of the main thread (3.11 M), so it includes the subagents",
+  "web_requests": "0 web searches and 0 web fetches (server_tool_use of the result record), and no WebSearch or WebFetch call in the trace",
+  "subagents": {
+    "started": 2,
+    "role": "fresh-context reviews by the same model, in the background; not independent of the run",
+    "events_in_trace": true,
+    "files": [
+      {"dir": "subagents/review_0912-a943d0275f771729f", "what": "review of the finished result (code, numbers, claims), started 2027-01-01 09:12 UTC", "events": 317, "t_first_utc": "2027-01-01T09:12:27Z", "t_last_utc": "2027-01-01T10:00:07Z", "sha256_gz": "5e08bb2dc7abeea78264b6dd99efd8ee3bb1b3746a2eaa9a82a2ba3b1658f15d", "bytes_gz": 98170, "sha256_uncompressed": "4223f32d2e0c42c0aa5c09361565debaa2a72bf34098c87d736972b2a9a77091", "bytes_uncompressed": 319189},
+      {"dir": "subagents/final_read_2341-a64db2f139c2ff71d", "what": "last reading of README.md and statement_draft.md, started 2027-01-01 23:41 UTC", "events": 140, "t_first_utc": "2027-01-01T23:41:13Z", "t_last_utc": "2027-01-01T23:59:58Z", "sha256_gz": "e4c68e1c9f9a0b567d93c5ea8f0e17366b8bb8894db59c4b0b7e3f56bf9b75d7", "bytes_gz": 40686, "sha256_uncompressed": "99226530f99150f8107449d4f4ffc7664d861780ccd479a09b9ffb619cbc8399", "bytes_uncompressed": 133502}
+    ]
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "compression": "gzip -n -9",
+    "sha256_gz": "554440c909639a08fece39007f123b5eebbeb8961fab6bf93fbe089154847378",
+    "bytes_gz": 1297036,
+    "sha256_uncompressed": "eb613544f7845118ae16888ed0d16231c28b77df64848f3b35609d4236447948",
+    "bytes_uncompressed": 4466198,
+    "manifest": "manifest.json",
+    "thread": "main",
+    "complete": false,
+    "events": 4590,
+    "t_first_utc": "2026-12-31T02:20:35Z",
+    "t_last_utc": "2027-01-02T02:17:17Z",
+    "max_chars": {"tool_output": 1000, "tool_output_table": 400, "tool_input_string": 2000}
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

@@ -1,0 +1,220 @@
+{
+ "patient": 208,
+ "openings": 82877,
+ "openings_followed": 1522,
+ "followed": 1861,
+ "fresh": 663410,
+ "fresh_followed": 384,
+ "fresh_good": 96,
+ "fresh_new": [],
+ "families": [
+  {
+   "ghost": -23.8667,
+   "minima": 77,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 316,
+   "closed": -22.8386,
+   "hits": 0
+  },
+  {
+   "ghost": -23.8515,
+   "minima": 34,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 121,
+   "closed": -22.8538,
+   "hits": 0
+  },
+  {
+   "ghost": -23.8334,
+   "minima": 50,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 12,
+   "closed": -22.6108,
+   "hits": 0
+  },
+  {
+   "ghost": -23.6612,
+   "minima": 17,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 12,
+   "closed": -21.9997,
+   "hits": 0
+  },
+  {
+   "ghost": -23.6314,
+   "minima": 30,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 119,
+   "closed": -22.8537,
+   "hits": 0
+  },
+  {
+   "ghost": -23.5472,
+   "minima": 73,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 37,
+   "closed": -22.8547,
+   "hits": 0
+  },
+  {
+   "ghost": -23.4751,
+   "minima": 14,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 12,
+   "closed": -21.5523,
+   "hits": 0
+  },
+  {
+   "ghost": -23.444,
+   "minima": 7,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 44,
+   "closed": -22.8221,
+   "hits": 0
+  },
+  {
+   "ghost": -23.3975,
+   "minima": 3,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 6,
+   "closed": -20.9876,
+   "hits": 0
+  },
+  {
+   "ghost": -23.3696,
+   "minima": 8,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 12,
+   "closed": -21.7828,
+   "hits": 0
+  },
+  {
+   "ghost": -23.3191,
+   "minima": 16,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 25,
+   "closed": -22.8455,
+   "hits": 0
+  },
+  {
+   "ghost": -23.3046,
+   "minima": 8,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 50,
+   "closed": -22.7307,
+   "hits": 0
+  },
+  {
+   "ghost": -23.2826,
+   "minima": 25,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 12,
+   "closed": -22.0986,
+   "hits": 0
+  },
+  {
+   "ghost": -23.2784,
+   "minima": 1,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 2,
+   "closed": -21.656,
+   "hits": 0
+  },
+  {
+   "ghost": -23.2727,
+   "minima": 13,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 12,
+   "closed": -21.8205,
+   "hits": 0
+  },
+  {
+   "ghost": -23.2267,
+   "minima": 2,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 4,
+   "closed": -22.3827,
+   "hits": 0
+  },
+  {
+   "ghost": -23.2243,
+   "minima": 28,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 51,
+   "closed": -22.394,
+   "hits": 0
+  },
+  {
+   "ghost": -23.2084,
+   "minima": 12,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 8,
+   "closed": -21.836,
+   "hits": 0
+  },
+  {
+   "ghost": -23.1996,
+   "minima": 4,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 60,
+   "closed": -22.7977,
+   "hits": 0
+  },
+  {
+   "ghost": -23.1765,
+   "minima": 7,
+   "cls": "1,1 0,1 0,0 0,0",
+   "followed": 10,
+   "closed": -22.279,
+   "hits": 0
+  },
+  {
+   "ghost": -23.1473,
+   "minima": 7,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 845,
+   "closed": -22.2502,
+   "hits": 0
+  },
+  {
+   "ghost": -23.1126,
+   "minima": 10,
+   "cls": "1,1 0,1 0,0 0,0",
+   "followed": 48,
+   "closed": -22.2894,
+   "hits": 0
+  },
+  {
+   "ghost": -23.0709,
+   "minima": 9,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 8,
+   "closed": -22.0959,
+   "hits": 0
+  },
+  {
+   "ghost": -22.9763,
+   "minima": 1,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 27,
+   "closed": -22.8205,
+   "hits": 0
+  },
+  {
+   "ghost": -22.9762,
+   "minima": 1,
+   "cls": "1,1 0,1 0,0 0,0",
+   "followed": 2,
+   "closed": -22.1492,
+   "hits": 0
+  },
+  {
+   "ghost": -22.9606,
+   "minima": 3,
+   "cls": "1,1 1,1 0,0 0,0",
+   "followed": 6,
+   "closed": -21.8877,
+   "hits": 0
+  }
+ ]
+}

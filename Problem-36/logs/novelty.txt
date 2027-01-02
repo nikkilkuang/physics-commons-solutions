@@ -1,0 +1,3 @@
+ROUND runs/gr_r0: 384 descents ({'known': 51, 'cut': 333}), new ghost minima: []; closings {}, best closed values []; tabu list 511; 284 of 3334 designs of the clans dropped
+ROUND runs/gr_s0: 384 descents ({'known': 234, 'cut': 149, 'new': 1}), new ghost minima: [-23.093]; closings {'cut': 8}, best closed values []; tabu list 696; 609 of 870 designs of the clans dropped
+ROUND runs/gr_r1: 384 descents ({'cut': 372, 'known': 12}), new ghost minima: []; closings {}, best closed values []; tabu list 523; 9 of 4687 designs of the clans dropped

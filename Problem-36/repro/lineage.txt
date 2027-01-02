@@ -1,0 +1,15 @@
+Lineage of candidates/20270101T102101Z_1.197420e-10/coils.json (Q = 1.197420e-10), newest step first.  F = log J + 2 x violation at exploration fidelity
+complete back to a random start design
+exact finishing (polish7.py): 561 smooth iterations to J 1.185485e-10, then the polygons of check.py: J 1.185562e-10
+basin hopping (deephop.py): child of 0:103 by section with runs/gr_a:1:18, amplitude 0.2343 m, c0 t2.71 l0.96 f1.0, rng [3, 0, 5792]; batched descent of 460 iterations: log J -22.85326
+basin hopping (deephop.py): child of 0:97 by rigid, amplitude 0.1006 m, c2, rng [3, 0, 5392]; batched descent of 200 iterations: log J -22.83949
+basin hopping (deephop.py): child of 0:79 by roll, amplitude 0.0 m, , rng [3, 0, 5095]; batched descent of 200 iterations: log J -22.84059
+basin hopping (deephop.py): child of 0:64 by warp, amplitude 0.3444 m, c12 m1, rng [3, 0, 4185]; batched descent of 200 iterations: log J -22.83876
+basin hopping (deephop.py): child of 0:59 by section with runs/hop_c:0:37, amplitude 0.1811 m, c13 t5.19 l1.30 f1.0, rng [3, 0, 3680]; batched descent of 200 iterations: log J -22.84378
+basin hopping (deephop.py): child of 0:29 by section with runs/hop_c:0:54, amplitude 0.3444 m, c012 t2.82 l0.60 f1.0, rng [3, 0, 3279]; batched descent of 200 iterations: log J -22.84464
+basin hopping (deephop.py): child of 0:2 by warp, amplitude 0.3334 m, c0123 m1, rng [3, 0, 730]; batched descent of 1000 iterations: log J -22.84893
+basin hopping (deephop.py): child of i:0 by coil with runs/gr_a:1:13, amplitude 0.0 m, c02, rng [3, 0, 222]; batched descent of 200 iterations: log J -22.85051
+slow closing of the coil-coil limit (ghostramp.py) from ghost minimum g1:52, crossings led past each other on the other side: [3] of [(0, 0, 2, 0.032, 55), (0, 1, 2, 0.034, 77), (0, 1, 0, 0.035, 47), (1, 1, 2, 0.046, 58)] (changed with gen.flip, program version a5ca15c); 1400 iterations: log J -22.85375
+descent without the coil-coil limit (ghostramp.py), 300 iterations: log J -23.83791, class 1,1 1,1 0,0 0,0
+runs/stage_i     #36131    swap      37600000     F -22.973
+runs/stage_i     #34240    random    @1,1 1,0 0,0 F -22.254

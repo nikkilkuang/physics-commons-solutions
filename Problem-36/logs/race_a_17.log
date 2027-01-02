@@ -1,0 +1,1296 @@
+start 23:24:33 708 designs
+23:25:17 design 95 rung 0 F -22.336 -> J 1.49981e-10 (exact 0.00000e+00) score -22.7603 gain -0.1398 moved 290 mm  120 its 44s  
+23:26:31 design 95 rung 1 F -22.336 -> J 1.43508e-10 (exact 0.00000e+00) score -22.6763 gain -0.0117 moved 292 mm  360 its 73s  
+23:27:04 design 112 rung 0 F -22.316 -> J 2.00958e-10 (exact 0.00000e+00) score -22.3325 gain -0.0045 moved 39 mm  120 its 34s  
+23:27:37 design 116 rung 0 F -22.301 -> J 2.14667e-10 (exact 0.00000e+00) score -22.2892 gain -0.0272 moved 260 mm  120 its 32s  
+23:28:53 design 27 rung 1 F -22.539 -> J 1.57990e-10 (exact 0.00000e+00) score -22.5713 gain -0.0028 moved 140 mm  360 its 76s  
+23:29:28 design 129 rung 0 F -22.286 -> J 1.90216e-10 (exact 0.00000e+00) score -22.3913 gain -0.0085 moved 69 mm  120 its 35s  
+23:30:02 design 132 rung 0 F -22.283 -> J 1.59443e-10 (exact 0.00000e+00) score -22.6201 gain -0.0608 moved 65 mm  120 its 34s  
+23:31:14 design 132 rung 1 F -22.283 -> J 1.44119e-10 (exact 0.00000e+00) score -22.6995 gain -0.0391 moved 126 mm  360 its 72s  
+F1231 23:32:03.204232  291203 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread SlowOperationAlarm creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7f5b8d966aa4  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7f5b8d966a52  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7f5b8d60142b  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7f5b8d6006ac  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7f5b86d1dbd9  absl::lts_20260526::base_internal::CallOnceImpl<>()
+    @     0x7f5b86d1d1a6  xla::SlowOperationAlarm::ScheduleAlarm()
+    @     0x7f5b86d1d3da  xla::SlowOperationAlarm::SlowOperationAlarm()
+    @     0x7f5b86d1d9fc  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7f5b86d1d800  xla::SlowCompilationAlarm()
+    @     0x7f5b83d842e1  xla::gpu::GpuCompiler::RunBackend()
+    @     0x7f5b83d43a0b  xla::Service::BuildExecutable()
+    @     0x7f5b83d1c07c  xla::LocalService::CompileExecutables()
+    @     0x7f5b83d189a7  xla::LocalClient::Compile()
+    @     0x7f5b83c2274a  xla::PjRtStreamExecutorRawClient::CompileInternal()
+    @     0x7f5b83c240ee  xla::PjRtStreamExecutorRawClient::CrossCompile()
+    @     0x7f5b83bbb6db  xla::CrossCompile()
+    @     0x7f5b83bba00e  xla::StreamExecutorGpuCompiler::Compile()
+    @     0x7f5b83d2bb13  xla::PjRtCompile()
+    @     0x7f5b83c5bbaf  xla::CommonPjRtClient::CompileAndLoad()
+    @     0x7f5b83babaad  std::__1::__variant_detail::__visitation::__base::__dispatcher<>::__dispatch[abi:nqe220108]<>()
+    @     0x7f5b83b8f267  pjrt::PJRT_Client_Compile()
+    @     0x7f5c1ecb3fe5  xla::InitializeArgsAndCompile()
+    @     0x7f5c1ecb52e7  xla::PjRtCApiClient::CompileAndLoad()
+    @     0x7f5c1ec8b04a  xla::ifrt::PjRtLoadedExecutable::Create()
+    @     0x7f5c1ec7a7a8  xla::ifrt::PjRtCompiler::CompileAndLoad()
+    @     0x7f5c1eb19b41  jax::PyClient::CompileAndLoadIfrtProgram()
+    @     0x7f5c1eb1d34c  jax::PyClient::CompileAndLoad()
+    @     0x7f5c1eb31a87  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7f5c1ebef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x7f5c1ebf03c2  nanobind::detail::nb_bound_method_vectorcall()
+    @     0x7f5c2d9ed84c  PyObject_Vectorcall
+    @     0x7f5c2d9d7c5d  _PyEval_EvalFrameDefault
+    @     0x7f5c2d9ed84c  PyObject_Vectorcall
+    @     0x7f5c26ead865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7f5c26eab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x7f5c2da7f911  (unknown)
+    @     0x7f5c2d9ce4d4  _PyObject_FastCallDictTstate
+    @     0x7f5c2d9fb452  _PyObject_Call_Prepend
+    @     0x7f5c2daa8ef5  (unknown)
+    @     0x7f5c2d9cbb86  _PyObject_MakeTpCall
+    @     0x7f5c2d9d7c5d  _PyEval_EvalFrameDefault
+    @     0x7f5c2d9ed84c  PyObject_Vectorcall
+    @     0x7f5c22033fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x7f5c22032591  PjitFunction_tp_vectorcall
+    @     0x7f5c2d9dd456  _PyEval_EvalFrameDefault
+    @     0x7f5c2da0bdf2  (unknown)
+    @     0x7f5c2da0bcb9  (unknown)
+    @     0x7f5c2d9c9ee6  PyIter_Next
+    @     0x7f5c2da67f85  (unknown)
+    @     0x7f5c2d9df57c  _PyEval_EvalFrameDefault
+    @     0x7f5c2da5d474  PyEval_EvalCode
+    @     0x7f5c2da7d6a7  (unknown)
+    @     0x7f5c2d9edbcc  (unknown)
+    @     0x7f5c2d9dd456  _PyEval_EvalFrameDefault
+    @     0x7f5c2d9f10cb  (unknown)
+    @     0x7f5c2da0fe9a  PyObject_CallMethodObjArgs
+    @     0x7f5c2da0fa6d  PyImport_ImportModuleLevelObject
+    @     0x7f5c2d9df905  _PyEval_EvalFrameDefault
+    @     0x7f5c2da5d474  PyEval_EvalCode
+    @     0x7f5c2da7d6a7  (unknown)
+    @     0x7f5c2d9edbcc  (unknown)
+    @     0x7f5c2d9dd456  _PyEval_EvalFrameDefault
+    @     0x7f5c2d9f10cb  (unknown)
+    @     0x7f5c2da0fe9a  PyObject_CallMethodObjArgs
+2026-12-31T23:32:04Z exit code 134, restart 1: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:32:13.126404  295614 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLAPjRtCpuClient creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7eddb7268294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7eddb7268242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7eddb70b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7eddb70b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7eddb70c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x7eddb70cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7eddb70cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7eddb75763b9  xla::ThreadPoolAsyncWorkRunner::ThreadPoolAsyncWorkRunner()
+    @     0x7eddb74bb767  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x7eddb74ba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7eddb74b9f90  xla::GetPjRtCpuClient()
+    @     0x7eddb72bad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x7eddb72ba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7eddb3fef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x7eddc2d5d84c  PyObject_Vectorcall
+    @     0x7eddc2d47c5d  _PyEval_EvalFrameDefault
+    @     0x7eddc2d5d84c  PyObject_Vectorcall
+    @     0x7eddbc29a962  jax::StrongLRUCache::Call()
+    @     0x7eddbc29caac  jax::StrongLRUCache::VectorCall()
+    @     0x7eddc2def911  (unknown)
+    @     0x7eddc2d3e4d4  _PyObject_FastCallDictTstate
+    @     0x7eddc2d6b3d0  _PyObject_Call_Prepend
+    @     0x7eddc2e18ef5  (unknown)
+    @     0x7eddc2d3bb86  _PyObject_MakeTpCall
+    @     0x7eddc2d47c5d  _PyEval_EvalFrameDefault
+    @     0x7eddc2d5d84c  PyObject_Vectorcall
+    @     0x7eddbc29a962  jax::StrongLRUCache::Call()
+    @     0x7eddbc29caac  jax::StrongLRUCache::VectorCall()
+    @     0x7eddc2def911  (unknown)
+    @     0x7eddc2d3e4d4  _PyObject_FastCallDictTstate
+    @     0x7eddc2d6b3d0  _PyObject_Call_Prepend
+    @     0x7eddc2e18ef5  (unknown)
+    @     0x7eddc2d3bb86  _PyObject_MakeTpCall
+    @     0x7eddc2d47c5d  _PyEval_EvalFrameDefault
+    @     0x7eddc2d5d84c  PyObject_Vectorcall
+    @     0x7eddbc2ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7eddbc2ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x7eddc2def911  (unknown)
+    @     0x7eddc2d3e49b  _PyObject_FastCallDictTstate
+    @     0x7eddc2d6b452  _PyObject_Call_Prepend
+    @     0x7eddc2e18ef5  (unknown)
+    @     0x7eddc2d3bc2a  _PyObject_MakeTpCall
+    @     0x7eddc2d47c5d  _PyEval_EvalFrameDefault
+    @     0x7eddc2d5d84c  PyObject_Vectorcall
+    @     0x7eddb7433fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x7eddb7432591  PjitFunction_tp_vectorcall
+    @     0x7eddc2d4d456  _PyEval_EvalFrameDefault
+    @     0x7eddc2d7bdf2  (unknown)
+    @     0x7eddc2d7bcb9  (unknown)
+    @     0x7eddc2d39ee6  PyIter_Next
+    @     0x7eddc2dd7f85  (unknown)
+    @     0x7eddc2d4f57c  _PyEval_EvalFrameDefault
+    @     0x7eddc2dcd474  PyEval_EvalCode
+    @     0x7eddc2ded6a7  (unknown)
+    @     0x7eddc2d5dbcc  (unknown)
+    @     0x7eddc2d4d456  _PyEval_EvalFrameDefault
+    @     0x7eddc2d610cb  (unknown)
+    @     0x7eddc2d7fe9a  PyObject_CallMethodObjArgs
+    @     0x7eddc2d7fa6d  PyImport_ImportModuleLevelObject
+    @     0x7eddc2d4f905  _PyEval_EvalFrameDefault
+    @     0x7eddc2dcd474  PyEval_EvalCode
+    @     0x7eddc2ded6a7  (unknown)
+    @     0x7eddc2d5dbcc  (unknown)
+    @     0x7eddc2d4d456  _PyEval_EvalFrameDefault
+2026-12-31T23:32:13Z exit code 134, restart 2: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:32:22.948909  297575 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_cuda_driver creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x71f281966aa4  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x71f281966a52  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x71f28160142b  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x71f2816006ac  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x71f28160ad92  tsl::Env::CreateThreadPoolInterface()
+    @     0x71f281614257  tsl::thread::ThreadPool::ThreadPool()
+    @     0x71f28161431b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x71f28086395c  stream_executor::gpu::(anonymous namespace)::GetDriverExecutor()
+    @     0x71f28085f79d  stream_executor::gpu::CudaExecutor::CreateDeviceDescription()
+    @     0x71f2810bed2f  absl::lts_20260526::base_internal::CallOnceImpl<>()
+    @     0x71f2810be6b2  stream_executor::StreamExecutorCommon::GetDeviceDescription()
+    @     0x71f280855c3c  stream_executor::gpu::CudaExecutor::Init()
+    @     0x71f280851d38  stream_executor::gpu::CudaPlatform::GetUncachedExecutor()
+    @     0x71f2810cab83  stream_executor::ExecutorCache::GetOrCreate()
+    @     0x71f280851b6b  stream_executor::gpu::CudaPlatform::ExecutorForDevice()
+    @     0x71f280f17a86  std::__1::__function::__func<>::operator()()
+    @     0x71f28160e5f9  std::__1::__function::__func<>::operator()()
+    @     0x71f28160dbd2  absl::lts_20260526::internal_any_invocable::RemoteInvoker<>()
+    @     0x71f2816015bd  tsl::(anonymous namespace)::PThread::ThreadFn()
+    @     0x71f32196e73b  (unknown)
+2026-12-31T23:32:23Z exit code 134, restart 3: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+E1231 23:32:32.766985  297931 platform_util.cc:281] Failed to create stream executor for device CUDA:0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 851, in backends
+    backend = _init_backend(platform)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 935, in _init_backend
+    backend = registration.factory()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 588, in make_pjrt_c_api_client
+    return xla_client.make_c_api_client(plugin_name, updated_options, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jaxlib/xla_client.py", line 160, in make_c_api_client
+    return _xla.get_c_api_client(
+           ^^^^^^^^^^^^^^^^^^^^^^
+jax.errors.JaxRuntimeError: INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/code/race7.py", line 90, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/race7.py", line 62, in main
+    import polish7 as p7, record, coilbase as cb, jax.numpy as jnp; P, Q = p7.Polisher(poly=False), p7.Polisher(poly=True); E0 = np.asarray(P.E.B0); tend = time.time() + 3600 * hours; print('start', time.strftime('%H:%M:%S', time.gmtime()), len(X), 'designs', flush=True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/polish7.py", line 13, in <module>
+    import coilbase as cb, lm_engine2 as le, geom_exact as ge, gen, polish2, polish6 as p6
+  File "/workspace/code/geom_exact.py", line 8, in <module>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+    ^^^^^^^^^^
+  File "/workspace/code/geom_exact.py", line 8, in <genexpr>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+                  ^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 449, in asarray
+    return array(a, dtype=dtype, copy=bool(copy), order=order, device=device,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 199, in array
+    return lax.stage(object)
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 1807, in stage
+    return stage_p.bind(x)
+           ^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 829, in bind
+    return self.bind_with_trace(prev_trace, args, avals, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7186, in _stage_bind_with_trace
+    return trace.stage_value(args[0])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1406, in stage_value
+    return self.process_primitive(stage_p, [val], {})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1417, in process_primitive
+    return primitive.impl(*args, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7176, in _stage_impl
+    return dispatch.apply_primitive(stage_p, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/dispatch.py", line 90, in apply_primitive
+    outs = fun(*args)
+           ^^^^^^^^^^
+RuntimeError: Unable to initialize backend 'cuda': INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS (you may need to uninstall the failing plugin package, or set JAX_PLATFORMS=cpu to skip this backend.)
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+2026-12-31T23:32:33Z exit code 1, restart 4: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:32:43.249447  299066 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread py_xla_callback creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7c7749966aa4  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7c7749966a52  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7c774960142b  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7c77496006ac  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7c773fc50d37  xla::WorkerThread::WorkerThread()
+    @     0x7c773fc4a44b  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7c773fc49c80  xla::LocalDeviceState::LocalDeviceState()
+    @     0x7c773fbcda92  xla::GetStreamExecutorGpuClient()
+    @     0x7c773fb0db1e  pjrt::gpu_plugin::PJRT_Client_Create()
+    @     0x7c77dc0da147  xla::WrapClientAroundCApi()
+    @     0x7c77dc0d9e29  xla::GetCApiClient()
+    @     0x7c77df2bcfbb  jax::nanobind__jax_exec_impl()::$_16::operator()()
+    @     0x7c77df2bc992  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7c77dbff2dec  nanobind::detail::nb_func_vectorcall_medium_pos()
+    @     0x7c77eac0884c  PyObject_Vectorcall
+    @     0x7c77eabf2c5d  _PyEval_EvalFrameDefault
+    @     0x7c77eac193e5  (unknown)
+    @     0x7c77eacc8727  (unknown)
+    @     0x7c77eabe6b86  _PyObject_MakeTpCall
+    @     0x7c77eac0884c  PyObject_Vectorcall
+    @     0x7c77eabf2c5d  _PyEval_EvalFrameDefault
+    @     0x7c77eac0884c  PyObject_Vectorcall
+    @     0x7c77e429a962  jax::StrongLRUCache::Call()
+    @     0x7c77e429caac  jax::StrongLRUCache::VectorCall()
+    @     0x7c77eac9a911  (unknown)
+    @     0x7c77eabe94d4  _PyObject_FastCallDictTstate
+    @     0x7c77eac163d0  _PyObject_Call_Prepend
+    @     0x7c77eacc3ef5  (unknown)
+    @     0x7c77eabe6b86  _PyObject_MakeTpCall
+    @     0x7c77eabf2c5d  _PyEval_EvalFrameDefault
+    @     0x7c77eac0884c  PyObject_Vectorcall
+    @     0x7c77e429a962  jax::StrongLRUCache::Call()
+    @     0x7c77e429caac  jax::StrongLRUCache::VectorCall()
+    @     0x7c77eac9a911  (unknown)
+    @     0x7c77eabe94d4  _PyObject_FastCallDictTstate
+    @     0x7c77eac163d0  _PyObject_Call_Prepend
+    @     0x7c77eacc3ef5  (unknown)
+    @     0x7c77eabe6b86  _PyObject_MakeTpCall
+    @     0x7c77eabf2c5d  _PyEval_EvalFrameDefault
+    @     0x7c77eac0884c  PyObject_Vectorcall
+    @     0x7c77e42ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7c77e42ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x7c77eac9a911  (unknown)
+    @     0x7c77eabe949b  _PyObject_FastCallDictTstate
+    @     0x7c77eac16452  _PyObject_Call_Prepend
+    @     0x7c77eacc3ef5  (unknown)
+    @     0x7c77eabe6c2a  _PyObject_MakeTpCall
+    @     0x7c77eabf2c5d  _PyEval_EvalFrameDefault
+    @     0x7c77eac0884c  PyObject_Vectorcall
+    @     0x7c77df433fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x7c77df432591  PjitFunction_tp_vectorcall
+    @     0x7c77eabf8456  _PyEval_EvalFrameDefault
+    @     0x7c77eac26df2  (unknown)
+    @     0x7c77eac26cb9  (unknown)
+    @     0x7c77eabe4ee6  PyIter_Next
+    @     0x7c77eac82f85  (unknown)
+    @     0x7c77eabfa57c  _PyEval_EvalFrameDefault
+    @     0x7c77eac78474  PyEval_EvalCode
+    @     0x7c77eac986a7  (unknown)
+    @     0x7c77eac08bcc  (unknown)
+    @     0x7c77eabf8456  _PyEval_EvalFrameDefault
+    @     0x7c77eac0c0cb  (unknown)
+    @     0x7c77eac2ae9a  PyObject_CallMethodObjArgs
+    @     0x7c77eac2aa6d  PyImport_ImportModuleLevelObject
+2026-12-31T23:32:43Z exit code 134, restart 5: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+E1231 23:32:53.481275  300262 platform_util.cc:281] Failed to create stream executor for device CUDA:0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 851, in backends
+    backend = _init_backend(platform)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 935, in _init_backend
+    backend = registration.factory()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 588, in make_pjrt_c_api_client
+    return xla_client.make_c_api_client(plugin_name, updated_options, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jaxlib/xla_client.py", line 160, in make_c_api_client
+    return _xla.get_c_api_client(
+           ^^^^^^^^^^^^^^^^^^^^^^
+jax.errors.JaxRuntimeError: INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/code/race7.py", line 90, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/race7.py", line 62, in main
+    import polish7 as p7, record, coilbase as cb, jax.numpy as jnp; P, Q = p7.Polisher(poly=False), p7.Polisher(poly=True); E0 = np.asarray(P.E.B0); tend = time.time() + 3600 * hours; print('start', time.strftime('%H:%M:%S', time.gmtime()), len(X), 'designs', flush=True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/polish7.py", line 13, in <module>
+    import coilbase as cb, lm_engine2 as le, geom_exact as ge, gen, polish2, polish6 as p6
+  File "/workspace/code/geom_exact.py", line 8, in <module>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+    ^^^^^^^^^^
+  File "/workspace/code/geom_exact.py", line 8, in <genexpr>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+                  ^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 449, in asarray
+    return array(a, dtype=dtype, copy=bool(copy), order=order, device=device,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 199, in array
+    return lax.stage(object)
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 1807, in stage
+    return stage_p.bind(x)
+           ^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 829, in bind
+    return self.bind_with_trace(prev_trace, args, avals, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7186, in _stage_bind_with_trace
+    return trace.stage_value(args[0])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1406, in stage_value
+    return self.process_primitive(stage_p, [val], {})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1417, in process_primitive
+    return primitive.impl(*args, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7176, in _stage_impl
+    return dispatch.apply_primitive(stage_p, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/dispatch.py", line 90, in apply_primitive
+    outs = fun(*args)
+           ^^^^^^^^^^
+RuntimeError: Unable to initialize backend 'cuda': INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS (you may need to uninstall the failing plugin package, or set JAX_PLATFORMS=cpu to skip this backend.)
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+2026-12-31T23:32:54Z exit code 1, restart 6: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:33:03.333451  301404 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLAEigen creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7a47c4668294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7a47c4668242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7a47c44b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7a47c44b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7a47c44c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x7a47c44cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7a47c44cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7a47c48bbf26  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7a47c48bb81c  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x7a47c48ba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7a47c48b9f90  xla::GetPjRtCpuClient()
+    @     0x7a47c46bad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x7a47c46ba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7a47c13ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x7a47d017e84c  PyObject_Vectorcall
+    @     0x7a47d0168c5d  _PyEval_EvalFrameDefault
+    @     0x7a47d017e84c  PyObject_Vectorcall
+    @     0x7a47c969a962  jax::StrongLRUCache::Call()
+    @     0x7a47c969caac  jax::StrongLRUCache::VectorCall()
+    @     0x7a47d0210911  (unknown)
+    @     0x7a47d015f4d4  _PyObject_FastCallDictTstate
+    @     0x7a47d018c3d0  _PyObject_Call_Prepend
+    @     0x7a47d0239ef5  (unknown)
+    @     0x7a47d015cb86  _PyObject_MakeTpCall
+    @     0x7a47d0168c5d  _PyEval_EvalFrameDefault
+    @     0x7a47d017e84c  PyObject_Vectorcall
+    @     0x7a47c969a962  jax::StrongLRUCache::Call()
+    @     0x7a47c969caac  jax::StrongLRUCache::VectorCall()
+    @     0x7a47d0210911  (unknown)
+    @     0x7a47d015f4d4  _PyObject_FastCallDictTstate
+    @     0x7a47d018c3d0  _PyObject_Call_Prepend
+    @     0x7a47d0239ef5  (unknown)
+    @     0x7a47d015cb86  _PyObject_MakeTpCall
+    @     0x7a47d0168c5d  _PyEval_EvalFrameDefault
+    @     0x7a47d017e84c  PyObject_Vectorcall
+    @     0x7a47c96ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7a47c96ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x7a47d0210911  (unknown)
+    @     0x7a47d015f49b  _PyObject_FastCallDictTstate
+    @     0x7a47d018c452  _PyObject_Call_Prepend
+    @     0x7a47d0239ef5  (unknown)
+    @     0x7a47d015cc2a  _PyObject_MakeTpCall
+    @     0x7a47d0168c5d  _PyEval_EvalFrameDefault
+    @     0x7a47d017e84c  PyObject_Vectorcall
+    @     0x7a47c4833fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x7a47c4832591  PjitFunction_tp_vectorcall
+    @     0x7a47d016e456  _PyEval_EvalFrameDefault
+    @     0x7a47d019cdf2  (unknown)
+    @     0x7a47d019ccb9  (unknown)
+    @     0x7a47d015aee6  PyIter_Next
+    @     0x7a47d01f8f85  (unknown)
+    @     0x7a47d017057c  _PyEval_EvalFrameDefault
+    @     0x7a47d01ee474  PyEval_EvalCode
+    @     0x7a47d020e6a7  (unknown)
+    @     0x7a47d017ebcc  (unknown)
+    @     0x7a47d016e456  _PyEval_EvalFrameDefault
+    @     0x7a47d01820cb  (unknown)
+    @     0x7a47d01a0e9a  PyObject_CallMethodObjArgs
+    @     0x7a47d01a0a6d  PyImport_ImportModuleLevelObject
+    @     0x7a47d0170905  _PyEval_EvalFrameDefault
+    @     0x7a47d01ee474  PyEval_EvalCode
+    @     0x7a47d020e6a7  (unknown)
+    @     0x7a47d017ebcc  (unknown)
+    @     0x7a47d016e456  _PyEval_EvalFrameDefault
+2026-12-31T23:33:03Z exit code 134, restart 7: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+E1231 23:33:13.324442  302526 platform_util.cc:281] Failed to create stream executor for device CUDA:0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 851, in backends
+    backend = _init_backend(platform)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 935, in _init_backend
+    backend = registration.factory()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 588, in make_pjrt_c_api_client
+    return xla_client.make_c_api_client(plugin_name, updated_options, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jaxlib/xla_client.py", line 160, in make_c_api_client
+    return _xla.get_c_api_client(
+           ^^^^^^^^^^^^^^^^^^^^^^
+jax.errors.JaxRuntimeError: INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/code/race7.py", line 90, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/race7.py", line 62, in main
+    import polish7 as p7, record, coilbase as cb, jax.numpy as jnp; P, Q = p7.Polisher(poly=False), p7.Polisher(poly=True); E0 = np.asarray(P.E.B0); tend = time.time() + 3600 * hours; print('start', time.strftime('%H:%M:%S', time.gmtime()), len(X), 'designs', flush=True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/polish7.py", line 13, in <module>
+    import coilbase as cb, lm_engine2 as le, geom_exact as ge, gen, polish2, polish6 as p6
+  File "/workspace/code/geom_exact.py", line 8, in <module>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+    ^^^^^^^^^^
+  File "/workspace/code/geom_exact.py", line 8, in <genexpr>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+                  ^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 449, in asarray
+    return array(a, dtype=dtype, copy=bool(copy), order=order, device=device,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 199, in array
+    return lax.stage(object)
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 1807, in stage
+    return stage_p.bind(x)
+           ^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 829, in bind
+    return self.bind_with_trace(prev_trace, args, avals, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7186, in _stage_bind_with_trace
+    return trace.stage_value(args[0])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1406, in stage_value
+    return self.process_primitive(stage_p, [val], {})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1417, in process_primitive
+    return primitive.impl(*args, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7176, in _stage_impl
+    return dispatch.apply_primitive(stage_p, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/dispatch.py", line 90, in apply_primitive
+    outs = fun(*args)
+           ^^^^^^^^^^
+RuntimeError: Unable to initialize backend 'cuda': INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS (you may need to uninstall the failing plugin package, or set JAX_PLATFORMS=cpu to skip this backend.)
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+2026-12-31T23:33:13Z exit code 1, restart 8: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:33:22.704649  303763 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLAExecute creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7b7db7c68294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7b7db7c68242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7b7db7ab92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7b7db7ab856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7b7db7ac2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x7b7db7acbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7b7db7acc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7b7db7f763b9  xla::ThreadPoolAsyncWorkRunner::ThreadPoolAsyncWorkRunner()
+    @     0x7b7db7ebb715  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x7b7db7eba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7b7db7eb9f90  xla::GetPjRtCpuClient()
+    @     0x7b7db7cbad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x7b7db7cba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7b7db49ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x7b7dc37e484c  PyObject_Vectorcall
+    @     0x7b7dc37cec5d  _PyEval_EvalFrameDefault
+    @     0x7b7dc37e484c  PyObject_Vectorcall
+    @     0x7b7dbcc9a962  jax::StrongLRUCache::Call()
+    @     0x7b7dbcc9caac  jax::StrongLRUCache::VectorCall()
+    @     0x7b7dc3876911  (unknown)
+    @     0x7b7dc37c54d4  _PyObject_FastCallDictTstate
+    @     0x7b7dc37f23d0  _PyObject_Call_Prepend
+    @     0x7b7dc389fef5  (unknown)
+    @     0x7b7dc37c2b86  _PyObject_MakeTpCall
+    @     0x7b7dc37cec5d  _PyEval_EvalFrameDefault
+    @     0x7b7dc37e484c  PyObject_Vectorcall
+    @     0x7b7dbcc9a962  jax::StrongLRUCache::Call()
+    @     0x7b7dbcc9caac  jax::StrongLRUCache::VectorCall()
+    @     0x7b7dc3876911  (unknown)
+    @     0x7b7dc37c54d4  _PyObject_FastCallDictTstate
+    @     0x7b7dc37f23d0  _PyObject_Call_Prepend
+    @     0x7b7dc389fef5  (unknown)
+    @     0x7b7dc37c2b86  _PyObject_MakeTpCall
+    @     0x7b7dc37cec5d  _PyEval_EvalFrameDefault
+    @     0x7b7dc37e484c  PyObject_Vectorcall
+    @     0x7b7dbccad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7b7dbccab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x7b7dc3876911  (unknown)
+    @     0x7b7dc37c549b  _PyObject_FastCallDictTstate
+    @     0x7b7dc37f2452  _PyObject_Call_Prepend
+    @     0x7b7dc389fef5  (unknown)
+    @     0x7b7dc37c2c2a  _PyObject_MakeTpCall
+    @     0x7b7dc37cec5d  _PyEval_EvalFrameDefault
+    @     0x7b7dc37e484c  PyObject_Vectorcall
+    @     0x7b7db7e33fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x7b7db7e32591  PjitFunction_tp_vectorcall
+    @     0x7b7dc37d4456  _PyEval_EvalFrameDefault
+    @     0x7b7dc3802df2  (unknown)
+    @     0x7b7dc3802cb9  (unknown)
+    @     0x7b7dc37c0ee6  PyIter_Next
+    @     0x7b7dc385ef85  (unknown)
+    @     0x7b7dc37d657c  _PyEval_EvalFrameDefault
+    @     0x7b7dc3854474  PyEval_EvalCode
+    @     0x7b7dc38746a7  (unknown)
+    @     0x7b7dc37e4bcc  (unknown)
+    @     0x7b7dc37d4456  _PyEval_EvalFrameDefault
+    @     0x7b7dc37e80cb  (unknown)
+    @     0x7b7dc3806e9a  PyObject_CallMethodObjArgs
+    @     0x7b7dc3806a6d  PyImport_ImportModuleLevelObject
+    @     0x7b7dc37d6905  _PyEval_EvalFrameDefault
+    @     0x7b7dc3854474  PyEval_EvalCode
+    @     0x7b7dc38746a7  (unknown)
+    @     0x7b7dc37e4bcc  (unknown)
+    @     0x7b7dc37d4456  _PyEval_EvalFrameDefault
+2026-12-31T23:33:23Z exit code 134, restart 9: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:33:31.822194  304390 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLACompile creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x700052668294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x700052668242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7000524b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7000524b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7000524c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x7000524cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7000524cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7000528bbdb6  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7000528bb6ca  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x7000528ba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7000528b9f90  xla::GetPjRtCpuClient()
+    @     0x7000526bad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x7000526ba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x70004f3ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x70005e1ab84c  PyObject_Vectorcall
+    @     0x70005e195c5d  _PyEval_EvalFrameDefault
+    @     0x70005e1ab84c  PyObject_Vectorcall
+    @     0x70005769a962  jax::StrongLRUCache::Call()
+    @     0x70005769caac  jax::StrongLRUCache::VectorCall()
+    @     0x70005e23d911  (unknown)
+    @     0x70005e18c4d4  _PyObject_FastCallDictTstate
+    @     0x70005e1b93d0  _PyObject_Call_Prepend
+    @     0x70005e266ef5  (unknown)
+    @     0x70005e189b86  _PyObject_MakeTpCall
+    @     0x70005e195c5d  _PyEval_EvalFrameDefault
+    @     0x70005e1ab84c  PyObject_Vectorcall
+    @     0x70005769a962  jax::StrongLRUCache::Call()
+    @     0x70005769caac  jax::StrongLRUCache::VectorCall()
+    @     0x70005e23d911  (unknown)
+    @     0x70005e18c4d4  _PyObject_FastCallDictTstate
+    @     0x70005e1b93d0  _PyObject_Call_Prepend
+    @     0x70005e266ef5  (unknown)
+    @     0x70005e189b86  _PyObject_MakeTpCall
+    @     0x70005e195c5d  _PyEval_EvalFrameDefault
+    @     0x70005e1ab84c  PyObject_Vectorcall
+    @     0x7000576ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7000576ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x70005e23d911  (unknown)
+    @     0x70005e18c49b  _PyObject_FastCallDictTstate
+    @     0x70005e1b9452  _PyObject_Call_Prepend
+    @     0x70005e266ef5  (unknown)
+    @     0x70005e189c2a  _PyObject_MakeTpCall
+    @     0x70005e195c5d  _PyEval_EvalFrameDefault
+    @     0x70005e1ab84c  PyObject_Vectorcall
+    @     0x700052833fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x700052832591  PjitFunction_tp_vectorcall
+    @     0x70005e19b456  _PyEval_EvalFrameDefault
+    @     0x70005e1c9df2  (unknown)
+    @     0x70005e1c9cb9  (unknown)
+    @     0x70005e187ee6  PyIter_Next
+    @     0x70005e225f85  (unknown)
+    @     0x70005e19d57c  _PyEval_EvalFrameDefault
+    @     0x70005e21b474  PyEval_EvalCode
+    @     0x70005e23b6a7  (unknown)
+    @     0x70005e1abbcc  (unknown)
+    @     0x70005e19b456  _PyEval_EvalFrameDefault
+    @     0x70005e1af0cb  (unknown)
+    @     0x70005e1cde9a  PyObject_CallMethodObjArgs
+    @     0x70005e1cda6d  PyImport_ImportModuleLevelObject
+    @     0x70005e19d905  _PyEval_EvalFrameDefault
+    @     0x70005e21b474  PyEval_EvalCode
+    @     0x70005e23b6a7  (unknown)
+    @     0x70005e1abbcc  (unknown)
+    @     0x70005e19b456  _PyEval_EvalFrameDefault
+2026-12-31T23:33:32Z exit code 134, restart 10: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:33:40.996218  304507 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLACompile creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7e3fbc868294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7e3fbc868242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7e3fbc6b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7e3fbc6b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7e3fbc6c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x7e3fbc6cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7e3fbc6cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7e3fbcabbdb6  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7e3fbcabb6ca  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x7e3fbcaba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7e3fbcab9f90  xla::GetPjRtCpuClient()
+    @     0x7e3fbc8bad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x7e3fbc8ba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7e3fb95ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x7e3fc82f484c  PyObject_Vectorcall
+    @     0x7e3fc82dec5d  _PyEval_EvalFrameDefault
+    @     0x7e3fc82f484c  PyObject_Vectorcall
+    @     0x7e3fc189a962  jax::StrongLRUCache::Call()
+    @     0x7e3fc189caac  jax::StrongLRUCache::VectorCall()
+    @     0x7e3fc8386911  (unknown)
+    @     0x7e3fc82d54d4  _PyObject_FastCallDictTstate
+    @     0x7e3fc83023d0  _PyObject_Call_Prepend
+    @     0x7e3fc83afef5  (unknown)
+    @     0x7e3fc82d2b86  _PyObject_MakeTpCall
+    @     0x7e3fc82dec5d  _PyEval_EvalFrameDefault
+    @     0x7e3fc82f484c  PyObject_Vectorcall
+    @     0x7e3fc189a962  jax::StrongLRUCache::Call()
+    @     0x7e3fc189caac  jax::StrongLRUCache::VectorCall()
+    @     0x7e3fc8386911  (unknown)
+    @     0x7e3fc82d54d4  _PyObject_FastCallDictTstate
+    @     0x7e3fc83023d0  _PyObject_Call_Prepend
+    @     0x7e3fc83afef5  (unknown)
+    @     0x7e3fc82d2b86  _PyObject_MakeTpCall
+    @     0x7e3fc82dec5d  _PyEval_EvalFrameDefault
+    @     0x7e3fc82f484c  PyObject_Vectorcall
+    @     0x7e3fc18ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7e3fc18ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x7e3fc8386911  (unknown)
+    @     0x7e3fc82d549b  _PyObject_FastCallDictTstate
+    @     0x7e3fc8302452  _PyObject_Call_Prepend
+    @     0x7e3fc83afef5  (unknown)
+    @     0x7e3fc82d2c2a  _PyObject_MakeTpCall
+    @     0x7e3fc82dec5d  _PyEval_EvalFrameDefault
+    @     0x7e3fc82f484c  PyObject_Vectorcall
+    @     0x7e3fbca33fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x7e3fbca32591  PjitFunction_tp_vectorcall
+    @     0x7e3fc82e4456  _PyEval_EvalFrameDefault
+    @     0x7e3fc8312df2  (unknown)
+    @     0x7e3fc8312cb9  (unknown)
+    @     0x7e3fc82d0ee6  PyIter_Next
+    @     0x7e3fc836ef85  (unknown)
+    @     0x7e3fc82e657c  _PyEval_EvalFrameDefault
+    @     0x7e3fc8364474  PyEval_EvalCode
+    @     0x7e3fc83846a7  (unknown)
+    @     0x7e3fc82f4bcc  (unknown)
+    @     0x7e3fc82e4456  _PyEval_EvalFrameDefault
+    @     0x7e3fc82f80cb  (unknown)
+    @     0x7e3fc8316e9a  PyObject_CallMethodObjArgs
+    @     0x7e3fc8316a6d  PyImport_ImportModuleLevelObject
+    @     0x7e3fc82e6905  _PyEval_EvalFrameDefault
+    @     0x7e3fc8364474  PyEval_EvalCode
+    @     0x7e3fc83846a7  (unknown)
+    @     0x7e3fc82f4bcc  (unknown)
+    @     0x7e3fc82e4456  _PyEval_EvalFrameDefault
+2026-12-31T23:33:41Z exit code 134, restart 11: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:33:49.951928  304598 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLACompile creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x77bcefa68294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x77bcefa68242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x77bcef8b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x77bcef8b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x77bcef8c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x77bcef8cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x77bcef8cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x77bcefcbbdb6  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x77bcefcbb6ca  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x77bcefcba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x77bcefcb9f90  xla::GetPjRtCpuClient()
+    @     0x77bcefabad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x77bcefaba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x77bcec7ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x77bcfb47184c  PyObject_Vectorcall
+    @     0x77bcfb45bc5d  _PyEval_EvalFrameDefault
+    @     0x77bcfb47184c  PyObject_Vectorcall
+    @     0x77bcf4a9a962  jax::StrongLRUCache::Call()
+    @     0x77bcf4a9caac  jax::StrongLRUCache::VectorCall()
+    @     0x77bcfb503911  (unknown)
+    @     0x77bcfb4524d4  _PyObject_FastCallDictTstate
+    @     0x77bcfb47f3d0  _PyObject_Call_Prepend
+    @     0x77bcfb52cef5  (unknown)
+    @     0x77bcfb44fb86  _PyObject_MakeTpCall
+    @     0x77bcfb45bc5d  _PyEval_EvalFrameDefault
+    @     0x77bcfb47184c  PyObject_Vectorcall
+    @     0x77bcf4a9a962  jax::StrongLRUCache::Call()
+    @     0x77bcf4a9caac  jax::StrongLRUCache::VectorCall()
+    @     0x77bcfb503911  (unknown)
+    @     0x77bcfb4524d4  _PyObject_FastCallDictTstate
+    @     0x77bcfb47f3d0  _PyObject_Call_Prepend
+    @     0x77bcfb52cef5  (unknown)
+    @     0x77bcfb44fb86  _PyObject_MakeTpCall
+    @     0x77bcfb45bc5d  _PyEval_EvalFrameDefault
+    @     0x77bcfb47184c  PyObject_Vectorcall
+    @     0x77bcf4aad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x77bcf4aab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x77bcfb503911  (unknown)
+    @     0x77bcfb45249b  _PyObject_FastCallDictTstate
+    @     0x77bcfb47f452  _PyObject_Call_Prepend
+    @     0x77bcfb52cef5  (unknown)
+    @     0x77bcfb44fc2a  _PyObject_MakeTpCall
+    @     0x77bcfb45bc5d  _PyEval_EvalFrameDefault
+    @     0x77bcfb47184c  PyObject_Vectorcall
+    @     0x77bcefc33fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x77bcefc32591  PjitFunction_tp_vectorcall
+    @     0x77bcfb461456  _PyEval_EvalFrameDefault
+    @     0x77bcfb48fdf2  (unknown)
+    @     0x77bcfb48fcb9  (unknown)
+    @     0x77bcfb44dee6  PyIter_Next
+    @     0x77bcfb4ebf85  (unknown)
+    @     0x77bcfb46357c  _PyEval_EvalFrameDefault
+    @     0x77bcfb4e1474  PyEval_EvalCode
+    @     0x77bcfb5016a7  (unknown)
+    @     0x77bcfb471bcc  (unknown)
+    @     0x77bcfb461456  _PyEval_EvalFrameDefault
+    @     0x77bcfb4750cb  (unknown)
+    @     0x77bcfb493e9a  PyObject_CallMethodObjArgs
+    @     0x77bcfb493a6d  PyImport_ImportModuleLevelObject
+    @     0x77bcfb463905  _PyEval_EvalFrameDefault
+    @     0x77bcfb4e1474  PyEval_EvalCode
+    @     0x77bcfb5016a7  (unknown)
+    @     0x77bcfb471bcc  (unknown)
+    @     0x77bcfb461456  _PyEval_EvalFrameDefault
+2026-12-31T23:33:50Z exit code 134, restart 12: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:33:58.789954  304694 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLACompile creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7389f5468294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7389f5468242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7389f52b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7389f52b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7389f52c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x7389f52cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7389f52cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7389f56bbdb6  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7389f56bb6ca  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x7389f56ba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7389f56b9f90  xla::GetPjRtCpuClient()
+    @     0x7389f54bad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x7389f54ba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7389f21ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x738a00e0b84c  PyObject_Vectorcall
+    @     0x738a00df5c5d  _PyEval_EvalFrameDefault
+    @     0x738a00e0b84c  PyObject_Vectorcall
+    @     0x7389fa49a962  jax::StrongLRUCache::Call()
+    @     0x7389fa49caac  jax::StrongLRUCache::VectorCall()
+    @     0x738a00e9d911  (unknown)
+    @     0x738a00dec4d4  _PyObject_FastCallDictTstate
+    @     0x738a00e193d0  _PyObject_Call_Prepend
+    @     0x738a00ec6ef5  (unknown)
+    @     0x738a00de9b86  _PyObject_MakeTpCall
+    @     0x738a00df5c5d  _PyEval_EvalFrameDefault
+    @     0x738a00e0b84c  PyObject_Vectorcall
+    @     0x7389fa49a962  jax::StrongLRUCache::Call()
+    @     0x7389fa49caac  jax::StrongLRUCache::VectorCall()
+    @     0x738a00e9d911  (unknown)
+    @     0x738a00dec4d4  _PyObject_FastCallDictTstate
+    @     0x738a00e193d0  _PyObject_Call_Prepend
+    @     0x738a00ec6ef5  (unknown)
+    @     0x738a00de9b86  _PyObject_MakeTpCall
+    @     0x738a00df5c5d  _PyEval_EvalFrameDefault
+    @     0x738a00e0b84c  PyObject_Vectorcall
+    @     0x7389fa4ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7389fa4ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x738a00e9d911  (unknown)
+    @     0x738a00dec49b  _PyObject_FastCallDictTstate
+    @     0x738a00e19452  _PyObject_Call_Prepend
+    @     0x738a00ec6ef5  (unknown)
+    @     0x738a00de9c2a  _PyObject_MakeTpCall
+    @     0x738a00df5c5d  _PyEval_EvalFrameDefault
+    @     0x738a00e0b84c  PyObject_Vectorcall
+    @     0x7389f5633fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x7389f5632591  PjitFunction_tp_vectorcall
+    @     0x738a00dfb456  _PyEval_EvalFrameDefault
+    @     0x738a00e29df2  (unknown)
+    @     0x738a00e29cb9  (unknown)
+    @     0x738a00de7ee6  PyIter_Next
+    @     0x738a00e85f85  (unknown)
+    @     0x738a00dfd57c  _PyEval_EvalFrameDefault
+    @     0x738a00e7b474  PyEval_EvalCode
+    @     0x738a00e9b6a7  (unknown)
+    @     0x738a00e0bbcc  (unknown)
+    @     0x738a00dfb456  _PyEval_EvalFrameDefault
+    @     0x738a00e0f0cb  (unknown)
+    @     0x738a00e2de9a  PyObject_CallMethodObjArgs
+    @     0x738a00e2da6d  PyImport_ImportModuleLevelObject
+    @     0x738a00dfd905  _PyEval_EvalFrameDefault
+    @     0x738a00e7b474  PyEval_EvalCode
+    @     0x738a00e9b6a7  (unknown)
+    @     0x738a00e0bbcc  (unknown)
+    @     0x738a00dfb456  _PyEval_EvalFrameDefault
+2026-12-31T23:33:59Z exit code 134, restart 13: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:34:07.846287  304793 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLACompile creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x75412f268294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x75412f268242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x75412f0b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x75412f0b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x75412f0c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x75412f0cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x75412f0cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x75412f4bbdb6  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x75412f4bb6ca  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x75412f4ba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x75412f4b9f90  xla::GetPjRtCpuClient()
+    @     0x75412f2bad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x75412f2ba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x75412bfef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x75413ac6f84c  PyObject_Vectorcall
+    @     0x75413ac59c5d  _PyEval_EvalFrameDefault
+    @     0x75413ac6f84c  PyObject_Vectorcall
+    @     0x75413429a962  jax::StrongLRUCache::Call()
+    @     0x75413429caac  jax::StrongLRUCache::VectorCall()
+    @     0x75413ad01911  (unknown)
+    @     0x75413ac504d4  _PyObject_FastCallDictTstate
+    @     0x75413ac7d3d0  _PyObject_Call_Prepend
+    @     0x75413ad2aef5  (unknown)
+    @     0x75413ac4db86  _PyObject_MakeTpCall
+    @     0x75413ac59c5d  _PyEval_EvalFrameDefault
+    @     0x75413ac6f84c  PyObject_Vectorcall
+    @     0x75413429a962  jax::StrongLRUCache::Call()
+    @     0x75413429caac  jax::StrongLRUCache::VectorCall()
+    @     0x75413ad01911  (unknown)
+    @     0x75413ac504d4  _PyObject_FastCallDictTstate
+    @     0x75413ac7d3d0  _PyObject_Call_Prepend
+    @     0x75413ad2aef5  (unknown)
+    @     0x75413ac4db86  _PyObject_MakeTpCall
+    @     0x75413ac59c5d  _PyEval_EvalFrameDefault
+    @     0x75413ac6f84c  PyObject_Vectorcall
+    @     0x7541342ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7541342ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x75413ad01911  (unknown)
+    @     0x75413ac5049b  _PyObject_FastCallDictTstate
+    @     0x75413ac7d452  _PyObject_Call_Prepend
+    @     0x75413ad2aef5  (unknown)
+    @     0x75413ac4dc2a  _PyObject_MakeTpCall
+    @     0x75413ac59c5d  _PyEval_EvalFrameDefault
+    @     0x75413ac6f84c  PyObject_Vectorcall
+    @     0x75412f433fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x75412f432591  PjitFunction_tp_vectorcall
+    @     0x75413ac5f456  _PyEval_EvalFrameDefault
+    @     0x75413ac8ddf2  (unknown)
+    @     0x75413ac8dcb9  (unknown)
+    @     0x75413ac4bee6  PyIter_Next
+    @     0x75413ace9f85  (unknown)
+    @     0x75413ac6157c  _PyEval_EvalFrameDefault
+    @     0x75413acdf474  PyEval_EvalCode
+    @     0x75413acff6a7  (unknown)
+    @     0x75413ac6fbcc  (unknown)
+    @     0x75413ac5f456  _PyEval_EvalFrameDefault
+    @     0x75413ac730cb  (unknown)
+    @     0x75413ac91e9a  PyObject_CallMethodObjArgs
+    @     0x75413ac91a6d  PyImport_ImportModuleLevelObject
+    @     0x75413ac61905  _PyEval_EvalFrameDefault
+    @     0x75413acdf474  PyEval_EvalCode
+    @     0x75413acff6a7  (unknown)
+    @     0x75413ac6fbcc  (unknown)
+    @     0x75413ac5f456  _PyEval_EvalFrameDefault
+2026-12-31T23:34:08Z exit code 134, restart 14: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:34:17.293668  304881 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLACompile creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x785fe4468294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x785fe4468242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x785fe42b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x785fe42b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x785fe42c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x785fe42cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x785fe42cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x785fe46bbdb6  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x785fe46bb6ca  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x785fe46ba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x785fe46b9f90  xla::GetPjRtCpuClient()
+    @     0x785fe44bad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x785fe44ba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x785fe11ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x785fefe9284c  PyObject_Vectorcall
+    @     0x785fefe7cc5d  _PyEval_EvalFrameDefault
+    @     0x785fefe9284c  PyObject_Vectorcall
+    @     0x785fe949a962  jax::StrongLRUCache::Call()
+    @     0x785fe949caac  jax::StrongLRUCache::VectorCall()
+    @     0x785feff24911  (unknown)
+    @     0x785fefe734d4  _PyObject_FastCallDictTstate
+    @     0x785fefea03d0  _PyObject_Call_Prepend
+    @     0x785feff4def5  (unknown)
+    @     0x785fefe70b86  _PyObject_MakeTpCall
+    @     0x785fefe7cc5d  _PyEval_EvalFrameDefault
+    @     0x785fefe9284c  PyObject_Vectorcall
+    @     0x785fe949a962  jax::StrongLRUCache::Call()
+    @     0x785fe949caac  jax::StrongLRUCache::VectorCall()
+    @     0x785feff24911  (unknown)
+    @     0x785fefe734d4  _PyObject_FastCallDictTstate
+    @     0x785fefea03d0  _PyObject_Call_Prepend
+    @     0x785feff4def5  (unknown)
+    @     0x785fefe70b86  _PyObject_MakeTpCall
+    @     0x785fefe7cc5d  _PyEval_EvalFrameDefault
+    @     0x785fefe9284c  PyObject_Vectorcall
+    @     0x785fe94ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x785fe94ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x785feff24911  (unknown)
+    @     0x785fefe7349b  _PyObject_FastCallDictTstate
+    @     0x785fefea0452  _PyObject_Call_Prepend
+    @     0x785feff4def5  (unknown)
+    @     0x785fefe70c2a  _PyObject_MakeTpCall
+    @     0x785fefe7cc5d  _PyEval_EvalFrameDefault
+    @     0x785fefe9284c  PyObject_Vectorcall
+    @     0x785fe4633fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x785fe4632591  PjitFunction_tp_vectorcall
+    @     0x785fefe82456  _PyEval_EvalFrameDefault
+    @     0x785fefeb0df2  (unknown)
+    @     0x785fefeb0cb9  (unknown)
+    @     0x785fefe6eee6  PyIter_Next
+    @     0x785feff0cf85  (unknown)
+    @     0x785fefe8457c  _PyEval_EvalFrameDefault
+    @     0x785feff02474  PyEval_EvalCode
+    @     0x785feff226a7  (unknown)
+    @     0x785fefe92bcc  (unknown)
+    @     0x785fefe82456  _PyEval_EvalFrameDefault
+    @     0x785fefe960cb  (unknown)
+    @     0x785fefeb4e9a  PyObject_CallMethodObjArgs
+    @     0x785fefeb4a6d  PyImport_ImportModuleLevelObject
+    @     0x785fefe84905  _PyEval_EvalFrameDefault
+    @     0x785feff02474  PyEval_EvalCode
+    @     0x785feff226a7  (unknown)
+    @     0x785fefe92bcc  (unknown)
+    @     0x785fefe82456  _PyEval_EvalFrameDefault
+2026-12-31T23:34:17Z exit code 134, restart 15: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:34:26.730545  304974 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLACompile creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7120efa68294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7120efa68242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7120ef8b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7120ef8b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7120ef8c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x7120ef8cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7120ef8cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7120efcbbdb6  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7120efcbb6ca  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x7120efcba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7120efcb9f90  xla::GetPjRtCpuClient()
+    @     0x7120efabad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x7120efaba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7120ec7ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x7120fb4d584c  PyObject_Vectorcall
+    @     0x7120fb4bfc5d  _PyEval_EvalFrameDefault
+    @     0x7120fb4d584c  PyObject_Vectorcall
+    @     0x7120f4a9a962  jax::StrongLRUCache::Call()
+    @     0x7120f4a9caac  jax::StrongLRUCache::VectorCall()
+    @     0x7120fb567911  (unknown)
+    @     0x7120fb4b64d4  _PyObject_FastCallDictTstate
+    @     0x7120fb4e33d0  _PyObject_Call_Prepend
+    @     0x7120fb590ef5  (unknown)
+    @     0x7120fb4b3b86  _PyObject_MakeTpCall
+    @     0x7120fb4bfc5d  _PyEval_EvalFrameDefault
+    @     0x7120fb4d584c  PyObject_Vectorcall
+    @     0x7120f4a9a962  jax::StrongLRUCache::Call()
+    @     0x7120f4a9caac  jax::StrongLRUCache::VectorCall()
+    @     0x7120fb567911  (unknown)
+    @     0x7120fb4b64d4  _PyObject_FastCallDictTstate
+    @     0x7120fb4e33d0  _PyObject_Call_Prepend
+    @     0x7120fb590ef5  (unknown)
+    @     0x7120fb4b3b86  _PyObject_MakeTpCall
+    @     0x7120fb4bfc5d  _PyEval_EvalFrameDefault
+    @     0x7120fb4d584c  PyObject_Vectorcall
+    @     0x7120f4aad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7120f4aab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x7120fb567911  (unknown)
+    @     0x7120fb4b649b  _PyObject_FastCallDictTstate
+    @     0x7120fb4e3452  _PyObject_Call_Prepend
+    @     0x7120fb590ef5  (unknown)
+    @     0x7120fb4b3c2a  _PyObject_MakeTpCall
+    @     0x7120fb4bfc5d  _PyEval_EvalFrameDefault
+    @     0x7120fb4d584c  PyObject_Vectorcall
+    @     0x7120efc33fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x7120efc32591  PjitFunction_tp_vectorcall
+    @     0x7120fb4c5456  _PyEval_EvalFrameDefault
+    @     0x7120fb4f3df2  (unknown)
+    @     0x7120fb4f3cb9  (unknown)
+    @     0x7120fb4b1ee6  PyIter_Next
+    @     0x7120fb54ff85  (unknown)
+    @     0x7120fb4c757c  _PyEval_EvalFrameDefault
+    @     0x7120fb545474  PyEval_EvalCode
+    @     0x7120fb5656a7  (unknown)
+    @     0x7120fb4d5bcc  (unknown)
+    @     0x7120fb4c5456  _PyEval_EvalFrameDefault
+    @     0x7120fb4d90cb  (unknown)
+    @     0x7120fb4f7e9a  PyObject_CallMethodObjArgs
+    @     0x7120fb4f7a6d  PyImport_ImportModuleLevelObject
+    @     0x7120fb4c7905  _PyEval_EvalFrameDefault
+    @     0x7120fb545474  PyEval_EvalCode
+    @     0x7120fb5656a7  (unknown)
+    @     0x7120fb4d5bcc  (unknown)
+    @     0x7120fb4c5456  _PyEval_EvalFrameDefault
+2026-12-31T23:34:27Z exit code 134, restart 16: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:34:35.920006  305063 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLACompile creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7d97c7268294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7d97c7268242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7d97c70b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7d97c70b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7d97c70c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x7d97c70cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7d97c70cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7d97c74bbdb6  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7d97c74bb6ca  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x7d97c74ba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7d97c74b9f90  xla::GetPjRtCpuClient()
+    @     0x7d97c72bad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x7d97c72ba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7d97c3fef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x7d97d2de684c  PyObject_Vectorcall
+    @     0x7d97d2dd0c5d  _PyEval_EvalFrameDefault
+    @     0x7d97d2de684c  PyObject_Vectorcall
+    @     0x7d97cc29a962  jax::StrongLRUCache::Call()
+    @     0x7d97cc29caac  jax::StrongLRUCache::VectorCall()
+    @     0x7d97d2e78911  (unknown)
+    @     0x7d97d2dc74d4  _PyObject_FastCallDictTstate
+    @     0x7d97d2df43d0  _PyObject_Call_Prepend
+    @     0x7d97d2ea1ef5  (unknown)
+    @     0x7d97d2dc4b86  _PyObject_MakeTpCall
+    @     0x7d97d2dd0c5d  _PyEval_EvalFrameDefault
+    @     0x7d97d2de684c  PyObject_Vectorcall
+    @     0x7d97cc29a962  jax::StrongLRUCache::Call()
+    @     0x7d97cc29caac  jax::StrongLRUCache::VectorCall()
+    @     0x7d97d2e78911  (unknown)
+    @     0x7d97d2dc74d4  _PyObject_FastCallDictTstate
+    @     0x7d97d2df43d0  _PyObject_Call_Prepend
+    @     0x7d97d2ea1ef5  (unknown)
+    @     0x7d97d2dc4b86  _PyObject_MakeTpCall
+    @     0x7d97d2dd0c5d  _PyEval_EvalFrameDefault
+    @     0x7d97d2de684c  PyObject_Vectorcall
+    @     0x7d97cc2ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7d97cc2ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x7d97d2e78911  (unknown)
+    @     0x7d97d2dc749b  _PyObject_FastCallDictTstate
+    @     0x7d97d2df4452  _PyObject_Call_Prepend
+    @     0x7d97d2ea1ef5  (unknown)
+    @     0x7d97d2dc4c2a  _PyObject_MakeTpCall
+    @     0x7d97d2dd0c5d  _PyEval_EvalFrameDefault
+    @     0x7d97d2de684c  PyObject_Vectorcall
+    @     0x7d97c7433fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x7d97c7432591  PjitFunction_tp_vectorcall
+    @     0x7d97d2dd6456  _PyEval_EvalFrameDefault
+    @     0x7d97d2e04df2  (unknown)
+    @     0x7d97d2e04cb9  (unknown)
+    @     0x7d97d2dc2ee6  PyIter_Next
+    @     0x7d97d2e60f85  (unknown)
+    @     0x7d97d2dd857c  _PyEval_EvalFrameDefault
+    @     0x7d97d2e56474  PyEval_EvalCode
+    @     0x7d97d2e766a7  (unknown)
+    @     0x7d97d2de6bcc  (unknown)
+    @     0x7d97d2dd6456  _PyEval_EvalFrameDefault
+    @     0x7d97d2dea0cb  (unknown)
+    @     0x7d97d2e08e9a  PyObject_CallMethodObjArgs
+    @     0x7d97d2e08a6d  PyImport_ImportModuleLevelObject
+    @     0x7d97d2dd8905  _PyEval_EvalFrameDefault
+    @     0x7d97d2e56474  PyEval_EvalCode
+    @     0x7d97d2e766a7  (unknown)
+    @     0x7d97d2de6bcc  (unknown)
+    @     0x7d97d2dd6456  _PyEval_EvalFrameDefault
+2026-12-31T23:34:36Z exit code 134, restart 17: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:34:45.634575  305146 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLACompile creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7210b6c68294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7210b6c68242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7210b6ab92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7210b6ab856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7210b6ac2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x7210b6acbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7210b6acc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7210b6ebbdb6  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7210b6ebb6ca  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x7210b6eba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7210b6eb9f90  xla::GetPjRtCpuClient()
+    @     0x7210b6cbad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x7210b6cba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7210b39ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x7210c277a84c  PyObject_Vectorcall
+    @     0x7210c2764c5d  _PyEval_EvalFrameDefault
+    @     0x7210c277a84c  PyObject_Vectorcall
+    @     0x7210bbc9a962  jax::StrongLRUCache::Call()
+    @     0x7210bbc9caac  jax::StrongLRUCache::VectorCall()
+    @     0x7210c280c911  (unknown)
+    @     0x7210c275b4d4  _PyObject_FastCallDictTstate
+    @     0x7210c27883d0  _PyObject_Call_Prepend
+    @     0x7210c2835ef5  (unknown)
+    @     0x7210c2758b86  _PyObject_MakeTpCall
+    @     0x7210c2764c5d  _PyEval_EvalFrameDefault
+    @     0x7210c277a84c  PyObject_Vectorcall
+    @     0x7210bbc9a962  jax::StrongLRUCache::Call()
+    @     0x7210bbc9caac  jax::StrongLRUCache::VectorCall()
+    @     0x7210c280c911  (unknown)
+    @     0x7210c275b4d4  _PyObject_FastCallDictTstate
+    @     0x7210c27883d0  _PyObject_Call_Prepend
+    @     0x7210c2835ef5  (unknown)
+    @     0x7210c2758b86  _PyObject_MakeTpCall
+    @     0x7210c2764c5d  _PyEval_EvalFrameDefault
+    @     0x7210c277a84c  PyObject_Vectorcall
+    @     0x7210bbcad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x7210bbcab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x7210c280c911  (unknown)
+    @     0x7210c275b49b  _PyObject_FastCallDictTstate
+    @     0x7210c2788452  _PyObject_Call_Prepend
+    @     0x7210c2835ef5  (unknown)
+    @     0x7210c2758c2a  _PyObject_MakeTpCall
+    @     0x7210c2764c5d  _PyEval_EvalFrameDefault
+    @     0x7210c277a84c  PyObject_Vectorcall
+    @     0x7210b6e33fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x7210b6e32591  PjitFunction_tp_vectorcall
+    @     0x7210c276a456  _PyEval_EvalFrameDefault
+    @     0x7210c2798df2  (unknown)
+    @     0x7210c2798cb9  (unknown)
+    @     0x7210c2756ee6  PyIter_Next
+    @     0x7210c27f4f85  (unknown)
+    @     0x7210c276c57c  _PyEval_EvalFrameDefault
+    @     0x7210c27ea474  PyEval_EvalCode
+    @     0x7210c280a6a7  (unknown)
+    @     0x7210c277abcc  (unknown)
+    @     0x7210c276a456  _PyEval_EvalFrameDefault
+    @     0x7210c277e0cb  (unknown)
+    @     0x7210c279ce9a  PyObject_CallMethodObjArgs
+    @     0x7210c279ca6d  PyImport_ImportModuleLevelObject
+    @     0x7210c276c905  _PyEval_EvalFrameDefault
+    @     0x7210c27ea474  PyEval_EvalCode
+    @     0x7210c280a6a7  (unknown)
+    @     0x7210c277abcc  (unknown)
+    @     0x7210c276a456  _PyEval_EvalFrameDefault
+2026-12-31T23:34:46Z exit code 134, restart 18: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:34:56.974445  305238 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLAPjRtCpuClient creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x79fa95668294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x79fa95668242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x79fa954b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x79fa954b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x79fa954c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x79fa954cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x79fa954cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x79fa959763b9  xla::ThreadPoolAsyncWorkRunner::ThreadPoolAsyncWorkRunner()
+    @     0x79fa958bb767  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x79fa958ba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x79fa958b9f90  xla::GetPjRtCpuClient()
+    @     0x79fa956bad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x79fa956ba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x79fa923ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x79faa10b884c  PyObject_Vectorcall
+    @     0x79faa10a2c5d  _PyEval_EvalFrameDefault
+    @     0x79faa10b884c  PyObject_Vectorcall
+    @     0x79fa9a69a962  jax::StrongLRUCache::Call()
+    @     0x79fa9a69caac  jax::StrongLRUCache::VectorCall()
+    @     0x79faa114a911  (unknown)
+    @     0x79faa10994d4  _PyObject_FastCallDictTstate
+    @     0x79faa10c63d0  _PyObject_Call_Prepend
+    @     0x79faa1173ef5  (unknown)
+    @     0x79faa1096b86  _PyObject_MakeTpCall
+    @     0x79faa10a2c5d  _PyEval_EvalFrameDefault
+    @     0x79faa10b884c  PyObject_Vectorcall
+    @     0x79fa9a69a962  jax::StrongLRUCache::Call()
+    @     0x79fa9a69caac  jax::StrongLRUCache::VectorCall()
+    @     0x79faa114a911  (unknown)
+    @     0x79faa10994d4  _PyObject_FastCallDictTstate
+    @     0x79faa10c63d0  _PyObject_Call_Prepend
+    @     0x79faa1173ef5  (unknown)
+    @     0x79faa1096b86  _PyObject_MakeTpCall
+    @     0x79faa10a2c5d  _PyEval_EvalFrameDefault
+    @     0x79faa10b884c  PyObject_Vectorcall
+    @     0x79fa9a6ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x79fa9a6ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x79faa114a911  (unknown)
+    @     0x79faa109949b  _PyObject_FastCallDictTstate
+    @     0x79faa10c6452  _PyObject_Call_Prepend
+    @     0x79faa1173ef5  (unknown)
+    @     0x79faa1096c2a  _PyObject_MakeTpCall
+    @     0x79faa10a2c5d  _PyEval_EvalFrameDefault
+    @     0x79faa10b884c  PyObject_Vectorcall
+    @     0x79fa95833fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x79fa95832591  PjitFunction_tp_vectorcall
+    @     0x79faa10a8456  _PyEval_EvalFrameDefault
+    @     0x79faa10d6df2  (unknown)
+    @     0x79faa10d6cb9  (unknown)
+    @     0x79faa1094ee6  PyIter_Next
+    @     0x79faa1132f85  (unknown)
+    @     0x79faa10aa57c  _PyEval_EvalFrameDefault
+    @     0x79faa1128474  PyEval_EvalCode
+    @     0x79faa11486a7  (unknown)
+    @     0x79faa10b8bcc  (unknown)
+    @     0x79faa10a8456  _PyEval_EvalFrameDefault
+    @     0x79faa10bc0cb  (unknown)
+    @     0x79faa10dae9a  PyObject_CallMethodObjArgs
+    @     0x79faa10daa6d  PyImport_ImportModuleLevelObject
+    @     0x79faa10aa905  _PyEval_EvalFrameDefault
+    @     0x79faa1128474  PyEval_EvalCode
+    @     0x79faa11486a7  (unknown)
+    @     0x79faa10b8bcc  (unknown)
+    @     0x79faa10a8456  _PyEval_EvalFrameDefault
+2026-12-31T23:34:57Z exit code 134, restart 19: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+F1231 23:35:07.251797  305835 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLACompile creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x741437668294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x741437668242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7414374b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7414374b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7414374c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x7414374cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7414374cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x7414378bbdb6  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7414378bb6ca  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x7414378ba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x7414378b9f90  xla::GetPjRtCpuClient()
+    @     0x7414376bad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x7414376ba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x7414343ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x74144301c84c  PyObject_Vectorcall
+    @     0x741443006c5d  _PyEval_EvalFrameDefault
+    @     0x74144301c84c  PyObject_Vectorcall
+    @     0x74143c69a962  jax::StrongLRUCache::Call()
+    @     0x74143c69caac  jax::StrongLRUCache::VectorCall()
+    @     0x7414430ae911  (unknown)
+    @     0x741442ffd4d4  _PyObject_FastCallDictTstate
+    @     0x74144302a3d0  _PyObject_Call_Prepend
+    @     0x7414430d7ef5  (unknown)
+    @     0x741442ffab86  _PyObject_MakeTpCall
+    @     0x741443006c5d  _PyEval_EvalFrameDefault
+    @     0x74144301c84c  PyObject_Vectorcall
+    @     0x74143c69a962  jax::StrongLRUCache::Call()
+    @     0x74143c69caac  jax::StrongLRUCache::VectorCall()
+    @     0x7414430ae911  (unknown)
+    @     0x741442ffd4d4  _PyObject_FastCallDictTstate
+    @     0x74144302a3d0  _PyObject_Call_Prepend
+    @     0x7414430d7ef5  (unknown)
+    @     0x741442ffab86  _PyObject_MakeTpCall
+    @     0x741443006c5d  _PyEval_EvalFrameDefault
+    @     0x74144301c84c  PyObject_Vectorcall
+    @     0x74143c6ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x74143c6ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x7414430ae911  (unknown)
+    @     0x741442ffd49b  _PyObject_FastCallDictTstate
+    @     0x74144302a452  _PyObject_Call_Prepend
+    @     0x7414430d7ef5  (unknown)
+    @     0x741442ffac2a  _PyObject_MakeTpCall
+    @     0x741443006c5d  _PyEval_EvalFrameDefault
+    @     0x74144301c84c  PyObject_Vectorcall
+    @     0x741437833fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x741437832591  PjitFunction_tp_vectorcall
+    @     0x74144300c456  _PyEval_EvalFrameDefault
+    @     0x74144303adf2  (unknown)
+    @     0x74144303acb9  (unknown)
+    @     0x741442ff8ee6  PyIter_Next
+    @     0x741443096f85  (unknown)
+    @     0x74144300e57c  _PyEval_EvalFrameDefault
+    @     0x74144308c474  PyEval_EvalCode
+    @     0x7414430ac6a7  (unknown)
+    @     0x74144301cbcc  (unknown)
+    @     0x74144300c456  _PyEval_EvalFrameDefault
+    @     0x7414430200cb  (unknown)
+    @     0x74144303ee9a  PyObject_CallMethodObjArgs
+    @     0x74144303ea6d  PyImport_ImportModuleLevelObject
+    @     0x74144300e905  _PyEval_EvalFrameDefault
+    @     0x74144308c474  PyEval_EvalCode
+    @     0x7414430ac6a7  (unknown)
+    @     0x74144301cbcc  (unknown)
+    @     0x74144300c456  _PyEval_EvalFrameDefault
+2026-12-31T23:35:07Z exit code 134, restart 20: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy

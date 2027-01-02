@@ -1,0 +1,5 @@
+5449 designs below -21.6 -> 384 in the pool [-23.65 -23.56 -23.56 -23.55 -23.46]
+known ghost minima 460
+09:18:50 429 it/s start 337 gcut 11 gknown 205 gnew 1 ramp 8 rcut 0 rknown 0 rnew 0 queue 0  | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (461) | true best [] (0)
+09:19:51 412 it/s start 384 gcut 120 gknown 234 gnew 1 ramp 8 rcut 8 rknown 0 rnew 0 queue 0  | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (461) | true best [] (0)
+ROUND runs/gr_s0: 384 descents ({'known': 234, 'cut': 149, 'new': 1}), new ghost minima: [-23.093]; closings {'cut': 8}, best closed values []; tabu list 696; 609 of 870 designs of the clans dropped

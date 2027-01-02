@@ -1,0 +1,459 @@
+{
+ "time": "2027-01-02T01:02:22Z",
+ "random": 24,
+ "registered": 25,
+ "engines": {
+  "exact polisher polish7.py": {
+   "J, coarse grid of check.py, relative": {
+    "random": {
+     "largest": 7.771561172376096e-16,
+     "median": 1.6653345369377348e-16,
+     "n": 24
+    },
+    "registered": {
+     "largest": 1.0417888773872619e-11,
+     "median": 2.232880547126115e-12,
+     "n": 25
+    }
+   },
+   "J, fine grid of check.py, relative": {
+    "random": {
+     "largest": 2.707906010535055e-09,
+     "median": 3.0124791550178998e-12,
+     "n": 24
+    },
+    "registered": {
+     "largest": 8.80838402217421e-09,
+     "median": 8.444016152964195e-09,
+     "n": 25
+    }
+   },
+   "total length (m)": {
+    "random": {
+     "largest": 3.552713678800501e-15,
+     "median": 0.0,
+     "n": 24
+    },
+    "registered": {
+     "largest": 3.552713678800501e-15,
+     "median": 3.552713678800501e-15,
+     "n": 25
+    }
+   },
+   "coil-coil separation (m)": {
+    "random": {
+     "largest": 7.077671781985373e-16,
+     "median": 1.1102230246251565e-16,
+     "n": 24
+    },
+    "registered": {
+     "largest": 6.800116025829084e-16,
+     "median": 1.249000902703301e-16,
+     "n": 25
+    }
+   },
+   "coil-plasma clearance (m)": {
+    "random": {
+     "largest": 0.0004662881867071311,
+     "median": 6.706097672370959e-05,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.0005360337376830171,
+     "median": 0.00020364203987305318,
+     "n": 25
+    }
+   },
+   "curvature (/m)": {
+    "random": {
+     "largest": 6.217248937900877e-15,
+     "median": 3.1086244689504383e-15,
+     "n": 24
+    },
+    "registered": {
+     "largest": 2.1316282072803006e-14,
+     "median": 2.6645352591003757e-15,
+     "n": 25
+    }
+   },
+   "mean-square curvature (/m2)": {
+    "random": {
+     "largest": 2.6645352591003757e-15,
+     "median": 8.881784197001252e-16,
+     "n": 24
+    },
+    "registered": {
+     "largest": 2.6645352591003757e-15,
+     "median": 8.881784197001252e-16,
+     "n": 25
+    }
+   },
+   "smallest speed (m/rad)": {
+    "random": {
+     "largest": 4.440892098500626e-16,
+     "median": 1.1102230246251565e-16,
+     "n": 24
+    },
+    "registered": {
+     "largest": 3.3306690738754696e-16,
+     "median": 1.6653345369377348e-16,
+     "n": 25
+    }
+   },
+   "fourth-derivative bound": {
+    "random": {
+     "largest": 9.094947017729282e-13,
+     "median": 5.684341886080802e-14,
+     "n": 24
+    },
+    "registered": {
+     "largest": 9.094947017729282e-13,
+     "median": 5.684341886080802e-14,
+     "n": 25
+    }
+   },
+   "gradient of J against differences of check.py, coarse grid, relative to |grad J|": {
+    "random": {
+     "largest": 1.1180924410720272e-09,
+     "median": 3.3213951396758085e-10,
+     "n": 24
+    },
+    "registered": {
+     "largest": 1.8054560294208972e-06,
+     "median": 4.3658653236373023e-07,
+     "n": 25
+    }
+   },
+   "gradient of J against differences of check.py, fine grid, relative to |grad J|": {
+    "random": {
+     "largest": 1.4897766228563594e-07,
+     "median": 3.898419226306993e-10,
+     "n": 24
+    },
+    "registered": {
+     "largest": 1.0066021930664023e-06,
+     "median": 1.4706301643074482e-07,
+     "n": 25
+    }
+   }
+  },
+  "batched engine deep.py": {
+   "J, coarse grid of check.py, relative": {
+    "random": {
+     "largest": 3.235609586926813e-06,
+     "median": 2.319253195048887e-08,
+     "n": 24
+    },
+    "registered": {
+     "largest": 6.637616130622526e-05,
+     "median": 4.126402521875683e-05,
+     "n": 25
+    }
+   },
+   "J, fine grid of check.py, relative": {
+    "random": {
+     "largest": 3.232901672145516e-06,
+     "median": 2.3193359122153367e-08,
+     "n": 24
+    },
+    "registered": {
+     "largest": 6.636738628884586e-05,
+     "median": 4.1255671143991535e-05,
+     "n": 25
+    }
+   },
+   "total length (m)": {
+    "random": {
+     "largest": 3.1882056106269374e-08,
+     "median": 4.050839663705119e-09,
+     "n": 24
+    },
+    "registered": {
+     "largest": 1.3998572114815033e-06,
+     "median": 1.497918944437515e-08,
+     "n": 25
+    }
+   },
+   "coil-coil separation (m)": {
+    "random": {
+     "largest": 5.823890533628029e-05,
+     "median": 4.440308922985803e-06,
+     "n": 24
+    },
+    "registered": {
+     "largest": 8.139205931068094e-06,
+     "median": 1.593747324696304e-06,
+     "n": 25
+    }
+   },
+   "curvature (/m)": {
+    "random": {
+     "largest": 6.66921861114389e-06,
+     "median": 7.936666719388086e-07,
+     "n": 24
+    },
+    "registered": {
+     "largest": 1.437426924599805e-05,
+     "median": 5.591398555715443e-06,
+     "n": 25
+    }
+   },
+   "mean-square curvature (/m2)": {
+    "random": {
+     "largest": 7.16905667275114e-07,
+     "median": 1.1366189767159085e-07,
+     "n": 24
+    },
+    "registered": {
+     "largest": 1.5477356870796655e-05,
+     "median": 1.0415082485337734e-06,
+     "n": 25
+    }
+   },
+   "fourth-derivative bound": {
+    "random": {
+     "largest": 9.094947017729282e-13,
+     "median": 1.1368683772161603e-13,
+     "n": 24
+    },
+    "registered": {
+     "largest": 9.094947017729282e-13,
+     "median": 2.2737367544323206e-13,
+     "n": 25
+    }
+   },
+   "smallest speed (m/rad)": {
+    "random": {
+     "largest": 0.00023175982082113133,
+     "median": 1.5648847801474908e-05,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.00020256740197527323,
+     "median": 8.06155402232056e-05,
+     "n": 25
+    }
+   },
+   "gradient of J against differences of check.py, coarse grid, relative to |grad J|": {
+    "random": {
+     "largest": 4.4945092580089846e-05,
+     "median": 4.315912007260294e-07,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.012836464171374667,
+     "median": 0.0024058561769212694,
+     "n": 25
+    }
+   },
+   "gradient of J against differences of check.py, fine grid, relative to |grad J|": {
+    "random": {
+     "largest": 4.509412658156404e-05,
+     "median": 4.3200593490277315e-07,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.01283601921034569,
+     "median": 0.002406324342029954,
+     "n": 25
+    }
+   }
+  },
+  "exploration engine lm_engine3.py, grid of the search (128 nodes, 20 x 48)": {
+   "J, coarse grid of check.py, relative": {
+    "random": {
+     "largest": 3.2221985255542762e-06,
+     "median": 4.234911088474291e-09,
+     "n": 24
+    },
+    "registered": {
+     "largest": 6.418978121991437e-05,
+     "median": 3.823057800178553e-05,
+     "n": 25
+    }
+   },
+   "J, fine grid of check.py, relative": {
+    "random": {
+     "largest": 3.219490610995024e-06,
+     "median": 4.2343465400662694e-09,
+     "n": 24
+    },
+    "registered": {
+     "largest": 6.418100622163081e-05,
+     "median": 3.822222395255537e-05,
+     "n": 25
+    }
+   },
+   "total length (m)": {
+    "random": {
+     "largest": 0.01233185671886261,
+     "median": 0.0034913563470873044,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.0125874331732021,
+     "median": 0.006281259350910062,
+     "n": 25
+    }
+   },
+   "mean-square curvature (/m2)": {
+    "random": {
+     "largest": 0.10811284403807608,
+     "median": 0.04142092986768642,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.13324715983987012,
+     "median": 0.08809406977275014,
+     "n": 25
+    }
+   },
+   "curvature (/m)": {
+    "random": {
+     "largest": 0.05302017352126054,
+     "median": 0.016286731618211814,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.05043661344360739,
+     "median": 0.027334635623540215,
+     "n": 25
+    }
+   },
+   "coil-coil separation (m)": {
+    "random": {
+     "largest": 0.0015012084841633383,
+     "median": 8.442137642843128e-05,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.0009575541087914058,
+     "median": 6.71715770721032e-05,
+     "n": 25
+    }
+   },
+   "gradient of J against differences of check.py, coarse grid, relative to |grad J|": {
+    "random": {
+     "largest": 4.4985618519682036e-05,
+     "median": 4.5131559723869607e-07,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.004979343926066478,
+     "median": 0.001193214342817268,
+     "n": 25
+    }
+   },
+   "gradient of J against differences of check.py, fine grid, relative to |grad J|": {
+    "random": {
+     "largest": 4.513465252930388e-05,
+     "median": 4.5131578070110234e-07,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.004978898750744549,
+     "median": 0.0011924408024425878,
+     "n": 25
+    }
+   }
+  },
+  "exploration engine lm_engine3.py, coarse grid of the search (96 nodes, 16 x 36)": {
+   "J, coarse grid of check.py, relative": {
+    "random": {
+     "largest": 1.0378004265509944e-05,
+     "median": 3.5566038580903125e-07,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.008086183195537,
+     "median": 0.006942183426858817,
+     "n": 25
+    }
+   },
+   "J, fine grid of check.py, relative": {
+    "random": {
+     "largest": 1.0380712143320814e-05,
+     "median": 3.556590395525916e-07,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.008086174319544392,
+     "median": 0.006942174782962551,
+     "n": 25
+    }
+   },
+   "total length (m)": {
+    "random": {
+     "largest": 0.012331856718709844,
+     "median": 0.0034913563470873044,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.01258743317318789,
+     "median": 0.006281259350910062,
+     "n": 25
+    }
+   },
+   "mean-square curvature (/m2)": {
+    "random": {
+     "largest": 0.10811284500336615,
+     "median": 0.041420929867687306,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.13324716170969797,
+     "median": 0.08809406458669589,
+     "n": 25
+    }
+   },
+   "curvature (/m)": {
+    "random": {
+     "largest": 0.12959797675816453,
+     "median": 0.025954127484165035,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.05082269032617148,
+     "median": 0.02940697724952379,
+     "n": 25
+    }
+   },
+   "coil-coil separation (m)": {
+    "random": {
+     "largest": 0.003310242335669372,
+     "median": 0.00012791158141221837,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.0019257354220705847,
+     "median": 0.00019358461936670734,
+     "n": 25
+    }
+   },
+   "gradient of J against differences of check.py, coarse grid, relative to |grad J|": {
+    "random": {
+     "largest": 0.0008222618282308431,
+     "median": 6.323031385396789e-06,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.42644797716901667,
+     "median": 0.10074636828843024,
+     "n": 25
+    }
+   },
+   "gradient of J against differences of check.py, fine grid, relative to |grad J|": {
+    "random": {
+     "largest": 0.0008221127968906895,
+     "median": 6.3237517000255135e-06,
+     "n": 24
+    },
+    "registered": {
+     "largest": 0.4264480000590345,
+     "median": 0.10074726090380955,
+     "n": 25
+    }
+   }
+  }
+ }
+}

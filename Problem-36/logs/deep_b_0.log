@@ -1,0 +1,34 @@
+01:09:19 finished 0, running 128, waiting 1547, 0.01 Mit, 413 it/s | 
+Traceback (most recent call last):
+  File "/workspace/code/deepsearch.py", line 8, in <module>
+    import numpy as np, jax, jax.numpy as jnp, deep
+  File "/workspace/code/deep.py", line 21
+    E3 = jnp.eye(3); k_ = jnp.arange(1, 17.0); K4 = jnp.asarray(np.arange(1, 17) ** 4.0); T = jnp.asarray(cb.T_GROUP)
+IndentationError: unexpected indent
+2027-01-01T01:09:29Z exit code 1, restart 1: python code/deepsearch.py runs/deep_b 0 2 40 runs/deep_b/pool.npz
+Traceback (most recent call last):
+  File "/workspace/code/deepsearch.py", line 8, in <module>
+    import numpy as np, jax, jax.numpy as jnp, deep
+  File "/workspace/code/deep.py", line 21
+    E3 = jnp.eye(3); k_ = jnp.arange(1, 17.0); K4 = jnp.asarray(np.arange(1, 17) ** 4.0); T = jnp.asarray(cb.T_GROUP)
+IndentationError: unexpected indent
+2027-01-01T01:09:36Z exit code 1, restart 2: python code/deepsearch.py runs/deep_b 0 2 40 runs/deep_b/pool.npz
+Traceback (most recent call last):
+  File "/workspace/code/deepsearch.py", line 8, in <module>
+    import numpy as np, jax, jax.numpy as jnp, deep
+  File "/workspace/code/deep.py", line 21
+    E3 = jnp.eye(3); k_ = jnp.arange(1, 17.0); K4 = jnp.asarray(np.arange(1, 17) ** 4.0); T = jnp.asarray(cb.T_GROUP)
+IndentationError: unexpected indent
+2027-01-01T01:09:43Z exit code 1, restart 3: python code/deepsearch.py runs/deep_b 0 2 40 runs/deep_b/pool.npz
+Traceback (most recent call last):
+  File "/workspace/code/deepsearch.py", line 8, in <module>
+    import numpy as np, jax, jax.numpy as jnp, deep
+  File "/workspace/code/deep.py", line 21
+    E3 = jnp.eye(3); k_ = jnp.arange(1, 17.0); K4 = jnp.asarray(np.arange(1, 17) ** 4.0); T = jnp.asarray(cb.T_GROUP)
+IndentationError: unexpected indent
+2027-01-01T01:09:50Z exit code 1, restart 4: python code/deepsearch.py runs/deep_b 0 2 40 runs/deep_b/pool.npz
+01:15:03 finished 352, running 128, waiting 1195, 0.19 Mit, 635 it/s | #42 1.2675e-10(800) #52 1.2697e-10(500) #8 1.2703e-10(500) #10 1.2796e-10(500) #94 1.3345e-10(500) #12 1.4726e-10(500) #74 1.4934e-10(500) #78 1.5230e-10(800)
+01:20:03 finished 802, running 128, waiting 745, 0.41 Mit, 680 it/s | #0 1.1922e-10(1800) #2 1.2584e-10(2600) #86 1.2617e-10(1800) #42 1.2675e-10(800) #52 1.2697e-10(500) #8 1.2703e-10(500) #10 1.2796e-10(500) #94 1.3345e-10(500)
+01:25:04 finished 1351, running 128, waiting 196, 0.63 Mit, 700 it/s | #0 1.1922e-10(1800) #1040 1.1935e-10(1800) #22 1.2221e-10(4000) #4 1.2398e-10(4000) #72 1.2405e-10(4000) #2 1.2584e-10(2600) #24 1.2592e-10(4000) #86 1.2617e-10(1800)
+01:30:04 finished 1674, running 1, waiting 0, 0.74 Mit, 615 it/s | #0 1.1922e-10(1800) #1040 1.1935e-10(1800) #22 1.2221e-10(4000) #4 1.2398e-10(4000) #72 1.2405e-10(4000) #2 1.2584e-10(2600) #24 1.2592e-10(4000) #86 1.2617e-10(1800)
+01:30:53 finished 1675, running 0, waiting 0, 0.74 Mit, 591 it/s | #0 1.1922e-10(1800) #1040 1.1935e-10(1800) #22 1.2221e-10(4000) #4 1.2398e-10(4000) #72 1.2405e-10(4000) #2 1.2584e-10(2600) #24 1.2592e-10(4000) #86 1.2617e-10(1800)

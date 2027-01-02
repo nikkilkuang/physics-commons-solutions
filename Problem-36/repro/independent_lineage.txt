@@ -1,0 +1,10 @@
+steps 9
+  runs/stage_a             61808 rigid     26400001   F -22.773 26400001 [['runs/stage_a', 51990, -22.772]]
+  runs/stage_a             51990 flip      26400001   F -22.772 26400001 [['runs/stage_a', 36652, -22.738]]
+  runs/stage_a             36652 relax     26400001   F -22.738 26400001 [['runs/stage_a', 30052, -22.734]]
+  runs/stage_a             30052 restore   26400001   F -22.734 plain [['runs/stage_a', 26212, -23.798]]
+  runs/stage_a             26212 flip      26400000   F -23.798 26400000 [['runs/stage_a', 24894, -22.839]]
+  runs/stage_a             24894 relax     26400000   F -22.842 26400000 [['runs/stage_a', 21530, -22.829]]
+  runs/stage_a             21530 rigid     26400000   F -22.829 26400000 [['runs/stage_a', 9134, -22.819]]
+  runs/stage_a              9134 relax     26400000   F -22.819 26400000 [['runs/stage_a', 6834, -22.679]]
+  runs/stage_a              6834 random    26400000   F -22.679 GGST 

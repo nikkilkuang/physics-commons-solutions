@@ -1,0 +1,84 @@
+family 0: 2 ghost minima (best -23.867), 30 closings
+family 1: 2 ghost minima (best -23.851), 165 closings
+family 2: 2 ghost minima (best -23.833), 118 closings
+family 3: 2 ghost minima (best -23.661), 132 closings
+family 4: 2 ghost minima (best -23.631), 137 closings
+family 5: 2 ghost minima (best -23.547), 143 closings
+family 6: 2 ghost minima (best -23.475), 111 closings
+family 7: 1 ghost minima (best -23.444), 112 closings
+family 8: 1 ghost minima (best -23.398), 124 closings
+family 9: 2 ghost minima (best -23.370), 184 closings
+family 10: 2 ghost minima (best -23.319), 289 closings
+family 11: 2 ghost minima (best -23.305), 176 closings
+family 12: 2 ghost minima (best -23.283), 150 closings
+family 13: 1 ghost minima (best -23.278), 83 closings
+family 14: 2 ghost minima (best -23.273), 29 closings
+family 15: 2 ghost minima (best -23.227), 155 closings
+family 16: 2 ghost minima (best -23.224), 111 closings
+family 17: 2 ghost minima (best -23.208), 92 closings
+family 18: 2 ghost minima (best -23.200), 226 closings
+family 19: 2 ghost minima (best -23.176), 115 closings
+family 20: 1 ghost minima (best -23.147), 19 closings
+family 21: 2 ghost minima (best -23.113), 133 closings
+family 22: 2 ghost minima (best -23.071), 96 closings
+family 23: 1 ghost minima (best -22.976), 149 closings
+family 24: 1 ghost minima (best -22.976), 62 closings
+family 25: 1 ghost minima (best -22.961), 38 closings
+family 26: 1 ghost minima (best -23.093), 60 closings
+3239 closings
+128/3239  63 s  best -22.8459
+256/3239  118 s  best -22.8459
+384/3239  171 s  best -22.8459
+512/3239  224 s  best -22.8487
+640/3239  281 s  best -22.8487
+768/3239  334 s  best -22.8487
+896/3239  389 s  best -22.8487
+1024/3239  444 s  best -22.8487
+1152/3239  497 s  best -22.8487
+1280/3239  550 s  best -22.8487
+1408/3239  604 s  best -22.8487
+1536/3239  657 s  best -22.8487
+1664/3239  710 s  best -22.8487
+1792/3239  764 s  best -22.8487
+1920/3239  816 s  best -22.8487
+2048/3239  870 s  best -22.8487
+2176/3239  924 s  best -22.8487
+2304/3239  978 s  best -22.8487
+2432/3239  1032 s  best -22.8487
+2560/3239  1083 s  best -22.8487
+2688/3239  1136 s  best -22.8487
+2816/3239  1190 s  best -22.8487
+2944/3239  1242 s  best -22.8487
+3072/3239  1294 s  best -22.8487
+3200/3239  1363 s  best -22.8487
+3239/3239  1412 s  best -22.8487
+128/324  1600 s  best -22.8548
+256/324  1793 s  best -22.8548
+324/324  2042 s  best -22.8548
+family  0  ghost -23.867  best closed -22.5698  (pair (1, 3, 0), side 2, crossings ())
+family  1  ghost -23.851  best closed -22.8537  (pair (1, 2, 0), side 6, crossings (0,))
+family  2  ghost -23.833  best closed -21.6924  (pair (0, 1, 0), side 2, crossings (0,))
+family  3  ghost -23.661  best closed -21.6127  (pair (0, 2, 0), side 2, crossings ())
+family  4  ghost -23.631  best closed -22.8548  (pair (0, 3, 0), side 6, crossings (0,))
+family  5  ghost -23.547  best closed -22.2293  (pair (0, 3, 3), side 5, crossings (2,))
+family  6  ghost -23.475  best closed -21.3570  (pair (0, 2, 0), side 0, crossings ())
+family  7  ghost -23.444  best closed -22.8525  (pair (0, 2, 0), side 2, crossings (4,))
+family  8  ghost -23.398  best closed -21.6923  (pair (0, 1, 0), side 6, crossings (4,))
+family  9  ghost -23.370  best closed -21.6518  (pair (2, 3, 3), side 2, crossings ())
+family 10  ghost -23.319  best closed -22.8473  (pair (0, 1, 0), side 4, crossings (6,))
+family 11  ghost -23.305  best closed -21.4067  (pair (1, 2, 0), side 2, crossings (2,))
+family 12  ghost -23.283  best closed -21.0078  (pair (0, 1, 0), side 5, crossings ())
+family 13  ghost -23.278  best closed -20.9949  (pair (0, 2, 0), side 3, crossings ())
+family 14  ghost -23.273  best closed -21.8181  (pair (0, 1, 0), side 1, crossings ())
+family 15  ghost -23.227  best closed -22.2854  (pair (1, 2, 0), side 4, crossings (0,))
+family 16  ghost -23.224  best closed -22.3925  (pair (1, 2, 0), side 6, crossings ())
+family 17  ghost -23.208  best closed -21.8782  (pair (0, 2, 3), side 4, crossings (1,))
+family 18  ghost -23.200  best closed -22.5705  (pair (0, 1, 0), side 4, crossings (7,))
+family 19  ghost -23.176  best closed -22.3204  (pair (0, 1, 0), side 6, crossings ())
+family 20  ghost -23.147  best closed -22.2471  (pair (1, 2, 0), side 1, crossings ())
+family 21  ghost -23.113  best closed -22.3212  (pair (0, 3, 2), side 2, crossings (4,))
+family 22  ghost -23.071  best closed -20.7460  (pair (0, 3, 0), side 0, crossings ())
+family 23  ghost -22.976  best closed -22.8546  (pair (1, 2, 0), side 6, crossings (0,))
+family 24  ghost -22.976  best closed none
+family 25  ghost -22.961  best closed -21.8878  (pair (1, 3, 0), side 6, crossings (3,))
+family 26  ghost -23.093  best closed -21.6024  (pair (1, 2, 0), side 3, crossings (1,))

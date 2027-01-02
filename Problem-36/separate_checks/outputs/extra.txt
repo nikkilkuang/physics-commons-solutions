@@ -1,0 +1,3 @@
+largest distance of an interior cross-section point to its boundary curve: 0.1243 m (clearance limit 0.2 m)
+closest approach coil3-coil4: 0.0950084 m; cos(angle between I*tangent) = -0.9990; currents 1.337 MA and 0.519 MA; straight-filament force per length at that distance 1.46 MN/m (repulsive)
+fraction of coil 4 within 0.12 m of coil 3: 0.37; within 0.2 m: 0.56

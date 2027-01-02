@@ -1,0 +1,112 @@
+2027-01-01T16:14:12Z round 21: stream runs/sq_hop21
+2027-01-01T16:39:14Z round 21: {"t": 1495, "top": 3 end {'made': 37546, 'done': 37196, 'passed': 921}
+0 designs with rings left out; 754 designs, 351 different ones, best [-22.91 -22.9  -22.8  -22.71 -22.68]
+32 s: 128 of 351 started, 3 cut, 66 known, 0 above, 0 new, best new []
+67 s: 255 of 351 started, 15 cut, 106 known, 1 above, 5 new, best new [-22.42  -22.401 -22.397]
+102 s: 309 of 351 started, 60 cut, 173 known, 1 above, 12 new, best new [-22.558 -22.42  -22.404]
+137 s: 351 of 351 started, 79 cut, 198 known, 2 above, 12 new, best new [-22.558 -22.42  -22.404]
+171 s: 351 of 351 started, 120 cut, 201 known, 2 above, 17 new, best new [-22.558 -22.426 -22.42 ]
+205 s: 351 of 351 started, 122 cut, 201 known, 4 above, 20 new, best new [-22.558 -22.428 -22.426]
+240 s: 351 of 351 started, 123 cut, 201 known, 4 above, 22 new, best new [-22.558 -22.428 -22.426]
+SEMI runs/sp_k21/semi.npz: 351 descents: 123 cut, 201 known, 4 converged above -22.300 (best -22.385), 23 new minima in 19 groups [-22.558, -22.428, -22.42, -22.415, -22.412, -22.408, -22.404, -22.401, -22.397, -22.383, -22.38, -22.376, -22.373, -22.371, -22.366, -22.364, -22.362, -22.336, -22.323]; 0.07 Mit, 263 s
+2027-01-01T16:43:47Z round 21: deep phase finished
+-22.5576 viol 1.8e-08 its 400 why 3 fam 0  d(sub) 0.729  nearest known -22.478 at 0.522  1,1 1,1 0,0 0,0 L [3.13 8.64 7.7  4.62] I [1.5 0.5 0.5] src runs/sq_hop21:1021:13534 F0 -22.37 crossings [(1, 2, 0, 0.024), (1, 1, 2, 0.032), (2, 2, 2, 0.039), (1, 2, 2, 0.051), (0, 1, 0, 0.095)]
+-22.4280 viol 1.6e-03 its 800 why 3 fam 1  d(sub) 5.537  nearest known -21.826 at 3.486  1,2 0,0 0,0 0,0 L [ 2.73 13.97  3.78  3.61] I [0.85 1.28 0.5 ] src runs/sq_hop21:1021:34687 F0 -22.22 crossings [(1, 1, 2, 0.107)]
+-22.4259 viol 1.1e-03 its 600 why 3 fam 1  d(sub) 5.559  nearest known -21.826 at 3.507  1,2 0,0 0,0 0,0 L [ 2.73 14.    3.76  3.61] I [0.85 1.28 0.5 ] src runs/sq_hop21:1021:22684 F0 -22.27 crossings [(1, 1, 2, 0.108)]
+-22.4201 viol 2.2e-03 its 200 why 3 fam 2  d(sub) 5.472  nearest known -21.826 at 3.420  1,2 0,0 0,0 0,0 L [ 2.73 13.91  3.81  3.64] I [0.84 1.25 0.5 ] src runs/sq_hop21:1021:30674 F0 -22.24 crossings [(1, 1, 2, 0.108)]
+-22.4146 viol 1.7e-03 its 800 why 3 fam 3  d(sub) 5.549  nearest known -21.826 at 3.497  1,2 0,0 0,0 0,0 L [ 2.73 13.99  3.77  3.6 ] I [0.86 1.29 0.5 ] src runs/sq_hop21:1021:2580 F0 -22.20 crossings [(1, 1, 2, 0.108)]
+-22.4122 viol 2.0e-03 its 800 why 3 fam 4  d(sub) 5.496  nearest known -21.826 at 3.445  1,2 0,0 0,0 0,0 L [ 2.74 13.93  3.79  3.63] I [0.85 1.27 0.5 ] src runs/sq_hop21:1021:19031 F0 -22.07 crossings [(1, 1, 2, 0.109)]
+1,1 1,1 0,0 0,0         201 minima, best -23.073, weight 0.45
+1,2 0,0 0,0 0,0          81 minima, best -22.442, weight 0.16
+1,1 0,1 0,0 0,0          68 minima, best -22.398, weight 0.14
+1,1 0,0 0,0 0,0          67 minima, best -22.204, weight 0.10
+1,1 1,0 0,0 0,0          18 minima, best -22.196, weight 0.10
+1,2 0,1 0,0 0,0           2 minima, best -21.687, weight 0.04
+437 parents [-23.073 -23.043 -22.797 -22.616 -22.605 -22.595 -22.585 -22.569 -22.559
+ -22.509 -22.507 -22.495]
+0.7 ms per design
+hop 1:0 m194(-21.91)_swap45 [2.7 8.7 4.  4.2] [1.5  0.5  1.22]
+hop 1:1 m168(-21.95)_move [3.7 3.  9.3 8.2] [1.5  1.39 0.5 ]
+hop 1:2 m36(-22.37)_wob0.09_turn-37 [3.6 8.6 4.8 7.6] [1.5 0.5 0.5]
+2027-01-01T16:43:56Z round 23: stream runs/sq_hop23
+2027-01-01T17:08:58Z round 23: {"t": 1496, "top": 3 end {'made': 37262, 'done': 36901, 'passed': 1086}
+0 designs with rings left out; 1383 designs, 559 different ones, best [-22.92 -22.9  -22.89 -22.86 -22.86]
+35 s: 128 of 559 started, 10 cut, 63 known, 0 above, 0 new, best new []
+71 s: 249 of 559 started, 17 cut, 98 known, 2 above, 4 new, best new [-22.413 -22.394 -22.386]
+107 s: 286 of 559 started, 43 cut, 141 known, 5 above, 24 new, best new [-22.417 -22.414 -22.413]
+142 s: 388 of 559 started, 58 cut, 163 known, 5 above, 34 new, best new [-22.418 -22.418 -22.417]
+177 s: 432 of 559 started, 108 cut, 206 known, 10 above, 39 new, best new [-22.418 -22.418 -22.417]
+212 s: 556 of 559 started, 130 cut, 238 known, 12 above, 48 new, best new [-22.418 -22.418 -22.418]
+248 s: 559 of 559 started, 183 cut, 267 known, 20 above, 56 new, best new [-22.428 -22.418 -22.418]
+282 s: 559 of 559 started, 205 cut, 267 known, 20 above, 57 new, best new [-22.428 -22.418 -22.418]
+317 s: 559 of 559 started, 209 cut, 268 known, 21 above, 59 new, best new [-22.428 -22.418 -22.418]
+351 s: 559 of 559 started, 209 cut, 268 known, 21 above, 60 new, best new [-22.428 -22.421 -22.418]
+385 s: 559 of 559 started, 209 cut, 268 known, 21 above, 60 new, best new [-22.428 -22.421 -22.418]
+SEMI runs/sp_k23/semi.npz: 559 descents: 210 cut, 268 known, 21 converged above -22.300 (best -22.385), 60 new minima in 40 groups [-22.428, -22.421, -22.418, -22.413, -22.413, -22.407, -22.405, -22.396, -22.394, -22.391, -22.387, -22.387, -22.386, -22.383, -22.383, -22.379, -22.378, -22.375, -22.374, -22.369, -22.368, -22.364, -22.361, -22.36, -22.358, -22.357, -22.351, -22.351, -22.349, -22.344, -22.343, -22.341, -22.341, -22.337, -22.329, -22.32, -22.319, -22.317, -22.309, -22.3]; 0.13 Mit, 408 s
+2027-01-01T17:16:01Z round 23: deep phase finished
+-22.4283 viol 1.7e-03 its 200 why 3 fam 0  d(sub) 5.421  nearest known -21.826 at 3.370  1,2 0,0 0,0 0,0 L [ 2.73 13.86  3.84  3.67] I [0.82 1.22 0.5 ] src runs/sq_hop23:1023:14097 F0 -21.86 crossings [(1, 1, 2, 0.109)]
+-22.4209 viol 1.6e-03 its 800 why 3 fam 1  d(sub) 5.494  nearest known -21.826 at 3.442  1,2 0,0 0,0 0,0 L [ 2.74 13.93  3.79  3.63] I [0.85 1.27 0.5 ] src runs/sq_hop23:1023:27572 F0 -21.93 crossings [(1, 1, 2, 0.108)]
+-22.4183 viol 1.2e-03 its 500 why 3 fam 1  d(sub) 5.517  nearest known -21.826 at 3.466  1,2 0,0 0,0 0,0 L [ 2.74 13.95  3.78  3.62] I [0.84 1.25 0.5 ] src runs/sq_hop22:1122:25645 F0 -22.26 crossings [(1, 1, 2, 0.108)]
+-22.4183 viol 1.5e-03 its 200 why 3 fam 2  d(sub) 5.583  nearest known -21.826 at 3.532  1,2 0,0 0,0 0,0 L [ 2.73 14.02  3.75  3.59] I [0.88 1.32 0.5 ] src runs/sq_hop22:1122:39553 F0 -21.93 crossings [(1, 1, 2, 0.108)]
+-22.4182 viol 1.5e-03 its 300 why 3 fam 0  d(sub) 5.448  nearest known -21.826 at 3.397  1,2 0,0 0,0 0,0 L [ 2.75 13.89  3.81  3.64] I [0.85 1.27 0.5 ] src runs/sq_hop23:1023:27071 F0 -22.08 crossings [(1, 1, 2, 0.109)]
+-22.4174 viol 1.9e-03 its 300 why 3 fam 2  d(sub) 5.555  nearest known -21.826 at 3.504  1,2 0,0 0,0 0,0 L [ 2.74 13.99  3.76  3.6 ] I [0.86 1.29 0.5 ] src runs/sq_hop23:1023:27711 F0 -21.96 crossings [(1, 1, 2, 0.108)]
+1,1 1,1 0,0 0,0         204 minima, best -23.073, weight 0.45
+1,2 0,0 0,0 0,0         124 minima, best -22.442, weight 0.16
+1,1 0,1 0,0 0,0          73 minima, best -22.398, weight 0.14
+1,1 0,0 0,0 0,0          70 minima, best -22.204, weight 0.10
+1,1 1,0 0,0 0,0          20 minima, best -22.196, weight 0.10
+1,2 0,1 0,0 0,0           2 minima, best -21.687, weight 0.04
+493 parents [-23.073 -23.043 -22.797 -22.616 -22.605 -22.595 -22.585 -22.569 -22.559
+ -22.523 -22.509 -22.507]
+0.6 ms per design
+hop 1:0 m227(-21.94)_swap66 [2.9 3.7 7.8 4.7] [0.5 0.5 0.5]
+hop 1:1 m203(-21.97)_move [ 4.   3.5 10.   6.6] [1.37 0.92 0.5 ]
+hop 1:2 m479(-21.63)_wob0.25_turn29 [ 2.7  8.9 12.4  2.8] [0.63 0.5  1.5 ]
+2027-01-01T17:16:11Z round 25: stream runs/sq_hop25
+2027-01-01T17:41:13Z round 25: {"t": 1497, "top": 3 end {'made': 37064, 'done': 36717, 'passed': 1131}
+0 designs with rings left out; 831 designs, 426 different ones, best [-22.94 -22.88 -22.84 -22.81 -22.79]
+31 s: 128 of 426 started, 6 cut, 75 known, 0 above, 0 new, best new []
+67 s: 255 of 426 started, 10 cut, 109 known, 0 above, 8 new, best new [-22.397 -22.393 -22.387]
+103 s: 293 of 426 started, 32 cut, 149 known, 10 above, 25 new, best new [-22.419 -22.405 -22.397]
+138 s: 392 of 426 started, 46 cut, 177 known, 13 above, 28 new, best new [-22.419 -22.413 -22.405]
+173 s: 426 of 426 started, 92 cut, 228 known, 17 above, 34 new, best new [-22.419 -22.413 -22.405]
+208 s: 426 of 426 started, 112 cut, 228 known, 19 above, 40 new, best new [-22.419 -22.413 -22.405]
+242 s: 426 of 426 started, 129 cut, 228 known, 20 above, 44 new, best new [-22.419 -22.413 -22.405]
+277 s: 426 of 426 started, 131 cut, 228 known, 20 above, 45 new, best new [-22.419 -22.413 -22.409]
+311 s: 426 of 426 started, 133 cut, 228 known, 20 above, 45 new, best new [-22.419 -22.413 -22.409]
+SEMI runs/sp_k25/semi.npz: 426 descents: 133 cut, 228 known, 20 converged above -22.300 (best -22.354), 45 new minima in 38 groups [-22.419, -22.413, -22.409, -22.405, -22.405, -22.397, -22.397, -22.393, -22.392, -22.387, -22.386, -22.383, -22.376, -22.375, -22.369, -22.369, -22.358, -22.358, -22.356, -22.355, -22.353, -22.352, -22.352, -22.35, -22.349, -22.341, -22.341, -22.335, -22.334, -22.332, -22.329, -22.322, -22.319, -22.315, -22.309, -22.305, -22.305, -22.302]; 0.10 Mit, 311 s
+2027-01-01T17:46:35Z round 25: deep phase finished
+-22.4190 viol 5.3e-09 its 300 why 3 fam 0  d(sub) 5.611  nearest known -21.826 at 3.560  1,2 0,0 0,0 0,0 L [ 2.73 14.05  3.73  3.58] I [0.85 1.28 0.5 ] src runs/sq_hop25:1025:31093 F0 -22.18 crossings [(1, 1, 2, 0.108)]
+-22.4135 viol 1.8e-03 its 400 why 3 fam 1  d(sub) 5.630  nearest known -21.826 at 3.579  1,2 0,0 0,0 0,0 L [ 2.73 14.07  3.73  3.57] I [0.85 1.27 0.5 ] src runs/sq_hop25:1025:29948 F0 -22.08 crossings [(1, 1, 2, 0.108)]
+-22.4087 viol 5.1e-04 its 700 why 3 fam 2  d(sub) 5.522  nearest known -21.826 at 3.471  1,2 0,0 0,0 0,0 L [ 2.73 13.96  3.78  3.62] I [0.97 1.45 0.5 ] src runs/sq_hop25:1025:17264 F0 -21.93 crossings [(1, 1, 2, 0.108)]
+-22.4055 viol 1.5e-03 its 700 why 3 fam 3  d(sub) 5.457  nearest known -21.826 at 3.406  1,2 0,0 0,0 0,0 L [ 2.73 13.89  3.82  3.65] I [1.   1.5  0.56] src runs/sq_hop25:1025:14485 F0 -22.13 crossings [(1, 1, 2, 0.109)]
+-22.4053 viol 1.3e-03 its 300 why 3 fam 4  d(sub) 5.547  nearest known -21.826 at 3.495  1,2 0,0 0,0 0,0 L [ 2.73 13.98  3.77  3.61] I [1.   1.5  0.51] src runs/sq_hop25:1025:25994 F0 -22.10 crossings [(1, 1, 2, 0.108)]
+-22.4042 viol 1.8e-03 its 800 why 3 fam 2  d(sub) 5.479  nearest known -21.826 at 3.428  1,2 0,0 0,0 0,0 L [ 2.74 13.92  3.81  3.63] I [0.98 1.46 0.51] src runs/sq_hop25:1025:23998 F0 -22.06 crossings [(1, 1, 2, 0.109)]
+1,1 1,1 0,0 0,0         204 minima, best -23.073, weight 0.45
+1,2 0,0 0,0 0,0         172 minima, best -22.442, weight 0.16
+1,1 0,1 0,0 0,0          74 minima, best -22.398, weight 0.14
+1,1 0,0 0,0 0,0          71 minima, best -22.204, weight 0.10
+1,1 1,0 0,0 0,0          20 minima, best -22.196, weight 0.10
+1,2 0,1 0,0 0,0           2 minima, best -21.687, weight 0.04
+543 parents [-23.073 -23.043 -22.797 -22.616 -22.605 -22.595 -22.585 -22.569 -22.559
+ -22.523 -22.509 -22.507]
+0.6 ms per design
+hop 1:0 m269(-21.95)_swap86 [ 4.4  3.6 12.3  3.9] [0.5  0.69 1.03]
+hop 1:1 m247(-21.98)_move [8.2 8.2 4.7 3. ] [0.5 0.5 1.5]
+hop 1:2 m65(-22.37)_wob0.09_turn-37 [ 2.8 14.   4.6  3.6] [0.9  1.35 0.5 ]
+2027-01-01T17:46:45Z round 27: stream runs/sq_hop27
+2027-01-01T17:51:17Z round 27: {"t": 267, "top": 74 end {'made': 6797, 'done': 6451, 'passed': 166}
+0 designs with rings left out; 138 designs, 118 different ones, best [-22.86 -22.82 -22.61 -22.53 -22.53]
+31 s: 118 of 118 started, 5 cut, 59 known, 0 above, 0 new, best new []
+66 s: 118 of 118 started, 11 cut, 63 known, 3 above, 3 new, best new [-22.367 -22.347 -22.336]
+100 s: 118 of 118 started, 33 cut, 63 known, 5 above, 9 new, best new [-22.382 -22.367 -22.36 ]
+134 s: 118 of 118 started, 33 cut, 63 known, 5 above, 9 new, best new [-22.382 -22.367 -22.36 ]
+169 s: 118 of 118 started, 34 cut, 63 known, 5 above, 10 new, best new [-22.382 -22.367 -22.36 ]
+SEMI runs/sp_k27/semi.npz: 118 descents: 39 cut, 63 known, 5 converged above -22.300 (best -22.233), 11 new minima in 11 groups [-22.392, -22.382, -22.367, -22.36, -22.356, -22.347, -22.336, -22.336, -22.333, -22.329, -22.327]; 0.03 Mit, 191 s
+2027-01-01T17:54:37Z round 27: deep phase finished
+-22.3919 viol 1.7e-03 its 800 why 3 fam 0  d(sub) 5.593  nearest known -21.826 at 3.542  1,2 0,0 0,0 0,0 L [ 2.74 14.03  3.74  3.59] I [0.95 1.42 0.5 ] src runs/sq_hop27:1027:3255 F0 -21.97 crossings [(1, 1, 2, 0.107)]
+-22.3819 viol 2.4e-03 its 400 why 3 fam 1  d(sub) 5.432  nearest known -21.826 at 3.381  1,2 0,0 0,0 0,0 L [ 2.76 13.87  3.81  3.65] I [0.94 1.41 0.52] src runs/sq_hop27:1027:585 F0 -22.06 crossings []
+-22.3665 viol 2.9e-03 its 200 why 3 fam 2  d(sub) 5.611  nearest known -21.826 at 3.560  1,2 0,0 0,0 0,0 L [ 2.73  3.73 14.05  3.58] I [1.4  0.94 0.56] src runs/sq_hop27:1027:5572 F0 -21.87 crossings [(2, 2, 2, 0.103)]
+-22.3604 viol 2.5e-03 its 300 why 3 fam 3  d(sub) 5.608  nearest known -21.826 at 3.557  1,2 0,0 0,0 0,0 L [ 2.74 14.05  3.75  3.56] I [1.   1.49 0.5 ] src runs/sq_hop27:1027:5106 F0 -21.96 crossings [(1, 1, 2, 0.105)]
+-22.3556 viol 1.9e-03 its 600 why 3 fam 4  d(sub) 5.326  nearest known -21.826 at 3.275  1,2 0,0 0,0 0,0 L [ 2.73  3.91 13.76  3.69] I [1.14 0.76 0.5 ] src runs/sq_hop27:1027:1716 F0 -22.05 crossings [(2, 2, 2, 0.105)]
+-22.3473 viol 2.2e-03 its 200 why 3 fam 5  d(sub) 5.612  nearest known -21.826 at 3.560  1,2 0,0 0,0 0,0 L [ 2.74  3.71 14.05  3.59] I [1.12 0.75 0.5 ] src runs/sq_hop27:1027:3791 F0 -22.14 crossings [(2, 2, 2, 0.103)]

@@ -1,0 +1,22 @@
+== 1. official checker on the submission
+valid True Q 1.19742e-10 L4
+== 2. start designs of the ancestry from seeds and parents (code/chain.py)
+every start design from its seed and its parents, compared with the record (largest difference of a coefficient)
+  founder runs/stage_i:34240           start design not recorded, parameters agree  {'fam': '@1,1 1,0 0,0 0,0', 'relax': {'L': 0.0, 'M': 0.0, 'K': 0.0, 'cc': 0.0, 'I': 0.0, 'w': 1.4, 'ws': [9992, 34240], 'n': 20}} 
+  evo     runs/stage_i:36131           start design not recorded, parameters agree  {'op': 'swap', 'copy': True, 'asked': True} 
+  ghost   runs/gr_a:g1:52              difference 0.0e+00  {} 
+  ramp    runs/gr_a:1:3                start design not recorded, parameters agree  {'info': 'flips [3]'} 
+  hop     runs/hop_c:0:2               difference 0.0e+00  {'info': 'c02', 'amp': 0.0} 
+  hop     runs/hop_c:0:29              difference 0.0e+00  {'info': 'c0123 m1', 'amp': 0.3334} 
+  hop     runs/hop_c:0:59              difference 0.0e+00  {'info': 'c012 t2.82 l0.60 f1.0', 'amp': 0.3444} 
+  hop     runs/hop_c:0:64              difference 0.0e+00  {'info': 'c13 t5.19 l1.30 f1.0', 'amp': 0.1811} 
+  hop     runs/hop_c:0:79              difference 0.0e+00  {'info': 'c12 m1', 'amp': 0.3444} 
+  hop     runs/hop_c:0:97              difference 0.0e+00  {'info': '', 'amp': 0.0} 
+  hop     runs/hop_c:0:103             difference 0.0e+00  {'info': 'c2', 'amp': 0.1006} 
+  hop     runs/hop_c:0:120             difference 0.0e+00  {'info': 'c0 t2.71 l0.96 f1.0', 'amp': 0.2343} 
+  finish  finish:runs/finish_t:0       difference 0.0e+00  {} 
+starts: PASS, 2 s
+== 3. exact finishing (code/finish.py, code/polish7.py) from the recorded start design
+smooth contacts: 561 iterations, J 1.188181e-10 -> 1.185485e-10, 68 s
+polygons of check.py: J 1.185562e-10, strictly feasible True, 80 s
+replayed: Q 1.19742e-10 valid True | submitted: Q 1.19742e-10 | largest coefficient difference 0.0e+00 m

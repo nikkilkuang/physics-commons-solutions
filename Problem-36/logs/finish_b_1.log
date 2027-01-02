@@ -1,0 +1,16 @@
+05:21:48 runs/deep_d:860 phi -22.85528 -> J 1.185590e-10 exact 1.185682e-10 ok True its 50 31s  
+05:23:43 runs/rc_d:52 phi -22.85426 -> J 1.185563e-10 exact 1.185649e-10 ok True its 333 57s  {'valid': True, 'Q': 1.19751e-10, 'new_best': True, 'file': '/workspace/candidates/20270101T052343Z_1.197510e-10'}
+05:23:50 runs/deep_d:875 phi -22.85331 -> J 1.187902e-10 exact 1.187902e-10 ok False its 36 7s  
+05:24:11 runs/rc_d:84 phi -22.85298 -> J 1.188069e-10 exact 1.188069e-10 ok False its 100 20s  
+05:24:31 runs/rc_b:0:1 phi -22.85275 -> J 1.187488e-10 exact 1.187488e-10 ok False its 100 20s  
+05:24:52 runs/rc_d:27 phi -22.85255 -> J 1.188269e-10 exact 1.188269e-10 ok False its 100 20s  
+05:25:13 runs/rc_d:26 phi -22.85230 -> J 1.188383e-10 exact 1.188383e-10 ok False its 100 20s  
+05:25:31 runs/hop_b:0:11 phi -22.85222 -> J 1.189245e-10 exact 1.189245e-10 ok False its 73 18s  
+05:25:52 runs/rc_d:2 phi -22.85202 -> J 1.188337e-10 exact 1.188337e-10 ok False its 100 20s  
+05:26:02 runs/hop_b:1:5 phi -22.85124 -> J 1.190347e-10 exact 1.190347e-10 ok False its 32 10s  
+05:26:23 runs/hop_t:0:17 phi -22.85124 -> J 1.189431e-10 exact 1.189431e-10 ok False its 100 21s  
+05:26:43 runs/rc_b:0:6 phi -22.85105 -> J 1.190155e-10 exact 1.190155e-10 ok False its 100 20s  
+05:27:06 runs/rc_d:1 phi -22.85068 -> J 1.190332e-10 exact 1.190332e-10 ok False its 100 22s  
+05:27:26 runs/hop_t:0:11 phi -22.85025 -> J 1.191232e-10 exact 1.191232e-10 ok False its 100 20s  
+05:27:58 runs/rc_b:0:7 phi -22.84997 -> J 1.191494e-10 exact 1.191494e-10 ok False its 134 32s  
+05:28:22 runs/hop_t:0:9 phi -22.84969 -> J 1.191203e-10 exact 1.191203e-10 ok False its 100 23s  

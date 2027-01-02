@@ -1,0 +1,12 @@
+6932 designs below -21.6 -> 384 in the pool [-23.44 -23.31 -23.29 -23.29 -23.14]
+known ghost minima 460
+09:05:57 469 it/s start 218 gcut 46 gknown 44 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0  | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+09:06:59 511 it/s start 367 gcut 217 gknown 49 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0  | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+09:08:01 420 it/s start 384 gcut 329 gknown 51 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0  | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+ROUND runs/gr_r0: 384 descents ({'known': 51, 'cut': 333}), new ghost minima: []; closings {}, best closed values []; tabu list 511; 284 of 3334 designs of the clans dropped
+15385 designs below -21.6 -> 384 in the pool [-22.89 -22.86 -22.83 -22.8  -22.77]
+known ghost minima 461
+09:52:00 457 it/s start 206 gcut 70 gknown 8 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0  | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (461) | true best [] (0)
+09:53:00 503 it/s start 358 gcut 223 gknown 12 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0  | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (461) | true best [] (0)
+09:54:01 429 it/s start 384 gcut 359 gknown 12 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0  | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (461) | true best [] (0)
+ROUND runs/gr_r1: 384 descents ({'cut': 372, 'known': 12}), new ghost minima: []; closings {}, best closed values []; tabu list 523; 9 of 4687 designs of the clans dropped

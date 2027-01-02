@@ -1,0 +1,46 @@
+33 classes, 23 with fewer than 64 descents; 1435 descents now
+128/1435  140 s
+256/1435  261 s
+384/1435  377 s
+512/1435  493 s
+640/1435  613 s
+768/1435  733 s
+896/1435  818 s
+1024/1435  935 s
+1152/1435  1056 s
+1280/1435  1185 s
+1408/1435  1300 s
+1435/1435  1837 s
+1,1 1,1 0,0 0,0              pool  1553  survey  1246 (best -23.863)  here   0  best None  median gain of the last 100 iterations None   coarse -23.84
+1,1 1,0 0,0 0,0              pool  4602  survey  2011 (best -23.838)  here   0  best None  median gain of the last 100 iterations None   coarse -23.30
+1,1 0,1 0,0 0,0              pool  4317  survey  2239 (best -23.177)  here   0  best None  median gain of the last 100 iterations None   coarse -23.14
+1,2 0,0 0,0 0,0              pool  3471  survey  2547 (best -22.766)  here   0  best None  median gain of the last 100 iterations None   coarse -22.89
+1,1 0,0 0,0 0,0              pool  4883  survey  1865 (best -22.557)  here   0  best None  median gain of the last 100 iterations None   coarse -22.55
+1,1 0,1 0,1 0,0              pool   506  survey    69 (best -22.507)  here   0  best None  median gain of the last 100 iterations None   coarse -22.50
+1,0 1,0 0,0 0,0              pool  2367  survey   487 (best -22.061)  here   0  best None  median gain of the last 100 iterations None   coarse -22.04
+1,0 0,1 0,0 0,0              pool  1270  survey   252 (best -22.212)  here   0  best None  median gain of the last 100 iterations None   coarse -22.02
+1,0 0,0 0,0 0,0              pool  1326  survey   214 (best -22.331)  here   0  best None  median gain of the last 100 iterations None   coarse -21.98
+2,1 0,0 0,0 0,0              pool   878  survey    98 (best -21.724)  here   0  best None  median gain of the last 100 iterations None   coarse -21.74
+1,2 0,1 0,0 0,0              pool   124  survey    24 (best -22.058)  here  96  best -21.428  median gain of the last 100 iterations -0.0   coarse -21.60
+1,1 1,0 1,0 0,0              pool   325  survey     7 (best -21.525)  here  96  best -21.53  median gain of the last 100 iterations 0.0006   coarse -21.48
+1,0 0,1 0,1 0,0              pool   107  survey     5 (best -21.473)  here  96  best -21.083  median gain of the last 100 iterations 0.0008   coarse -21.43
+1,1 1,1 0,1 0,0              pool   192  survey     7 (best -21.459)  here  96  best -21.15  median gain of the last 100 iterations 0.0008   coarse -21.39
+1,0 1,0 0,1 0,0              pool   361  survey     2 (best -21.253)  here  96  best -21.18  median gain of the last 100 iterations 0.0007   coarse -21.24
+1,1 1,0 0,1 0,0              pool   112  survey     6 (best -21.234)  here  96  best -21.26  median gain of the last 100 iterations 0.0008   coarse -21.21
+1,0 1,0 1,0 0,0              pool   707  survey     3 (best -21.170)  here  96  best -21.181  median gain of the last 100 iterations 0.0005   coarse -21.16
+2,2 0,0 0,0 0,0              pool    95  survey     1 (best -14.042)  here  94  best -21.264  median gain of the last 100 iterations 0.0   coarse -21.14
+1,1 1,1 0,1 0,1              pool   112  survey     0 (best   0.000)  here  96  best -20.963  median gain of the last 100 iterations 0.0006   coarse -20.93
+1,2 1,0 0,0 0,0              pool     5  survey     0 (best   0.000)  here   5  best -21.297  median gain of the last 100 iterations 0.0   coarse -20.87
+2,1 0,1 0,0 0,0              pool   233  survey     0 (best   0.000)  here  96  best -21.105  median gain of the last 100 iterations 0.0   coarse -20.83
+1,1 0,2 0,0 0,0              pool    77  survey     0 (best   0.000)  here  77  best -22.414  median gain of the last 100 iterations 0.001   coarse -20.68
+1,1 1,1 1,0 0,0              pool    87  survey     0 (best   0.000)  here  87  best -20.702  median gain of the last 100 iterations 0.0007   coarse -20.68
+1,1 0,1 0,1 0,1              pool    60  survey     0 (best   0.000)  here  60  best -20.788  median gain of the last 100 iterations 0.0004   coarse -20.56
+1,0 0,2 0,0 0,0              pool    64  survey     0 (best   0.000)  here  64  best -21.995  median gain of the last 100 iterations 0.0015   coarse -20.52
+2,1 1,0 0,0 0,0              pool    43  survey     0 (best   0.000)  here  43  best -20.662  median gain of the last 100 iterations 0.0002   coarse -20.33
+1,0 1,0 1,0 1,0              pool   284  survey     0 (best   0.000)  here  96  best -20.274  median gain of the last 100 iterations 0.0002   coarse -20.25
+1,1 1,0 0,1 0,1              pool     4  survey     0 (best   0.000)  here   4  best -20.6  median gain of the last 100 iterations 0.0013   coarse -20.00
+1,2 0,1 0,1 0,0              pool    12  survey     0 (best   0.000)  here  12  best None  median gain of the last 100 iterations None   coarse -19.79
+2,0 0,1 0,0 0,0              pool    16  survey     0 (best   0.000)  here  16  best -19.755  median gain of the last 100 iterations -0.0   coarse -19.78
+1,0 1,0 1,0 0,1              pool     8  survey     0 (best   0.000)  here   8  best -19.766  median gain of the last 100 iterations 0.0013   coarse -19.75
+2,0 0,0 0,0 0,0              pool     2  survey     0 (best   0.000)  here   2  best None  median gain of the last 100 iterations None   coarse -19.74
+1,1 1,1 1,0 0,1              pool     3  survey     0 (best   0.000)  here   3  best -19.634  median gain of the last 100 iterations 0.0007   coarse -19.61

@@ -1,0 +1,15 @@
+  founder runs/stage_i:34240           J 2.121378e-10, recorded 2.121378e-10 (ratio - 1 = +0.0e+00); values on the way differ by at most 0.0e+00; coils differ by 0.0e+00 m rms, 0.0e+00 m at most
+  2 different start designs possible for this copy, the one for 1 linking classes agrees best
+  evo     runs/stage_i:36131           J 1.033957e-10, recorded 1.033957e-10 (ratio - 1 = +0.0e+00); values on the way differ by at most 0.0e+00; coils differ by 0.0e+00 m rms, 0.0e+00 m at most
+  batch of 10 descents, 1400 iterations, 338 s
+  ghost   runs/gr_a:g1:52              J 4.439431e-11, recorded 4.439431e-11 (ratio - 1 = +0.0e+00); values on the way differ by at most 4.4e-05; coils differ by 0.0e+00 m rms, 0.0e+00 m at most
+  ramp    runs/gr_a:1:3                J 1.227152e-10, recorded 1.187797e-10 (ratio - 1 = +3.3e-02); values on the way differ by at most 3.3e-02; coils differ by 3.9e-02 m rms, 1.5e-01 m at most
+  hop     runs/hop_c:0:2               J 1.191652e-10, recorded 1.191652e-10 (ratio - 1 = +0.0e+00); values on the way differ by at most 4.1e-06; coils differ by 3.1e-04 m rms, 6.8e-04 m at most
+  hop     runs/hop_c:0:29              J 1.193539e-10, recorded 1.193539e-10 (ratio - 1 = +0.0e+00); values on the way differ by at most 4.5e-06; coils differ by 3.3e-04 m rms, 7.9e-04 m at most
+  hop     runs/hop_c:0:59              J 1.198662e-10, recorded 1.198662e-10 (ratio - 1 = +0.0e+00); values on the way differ by at most 4.1e-06; coils differ by 3.1e-04 m rms, 7.8e-04 m at most
+  hop     runs/hop_c:0:64              J 1.199698e-10, recorded 1.199698e-10 (ratio - 1 = +0.0e+00); values on the way differ by at most 4.3e-06; coils differ by 8.2e-05 m rms, 1.5e-04 m at most
+  hop     runs/hop_c:0:79              J 1.205738e-10, recorded 1.205738e-10 (ratio - 1 = +0.0e+00); values on the way differ by at most 4.9e-06; coils differ by 1.6e-04 m rms, 3.8e-04 m at most
+  hop     runs/hop_c:0:97              J 1.203533e-10, recorded 1.203533e-10 (ratio - 1 = +0.0e+00); values on the way differ by at most 2.8e-06; coils differ by 9.1e-05 m rms, 2.2e-04 m at most
+  hop     runs/hop_c:0:103             J 1.204851e-10, recorded 1.204851e-10 (ratio - 1 = +0.0e+00); values on the way differ by at most 4.7e-06; coils differ by 6.1e-05 m rms, 1.6e-04 m at most
+  hop     runs/hop_c:0:120             J 1.188376e-10, recorded 1.188376e-10 (ratio - 1 = +0.0e+00); values on the way differ by at most 5.0e-06; coils differ by 3.3e-04 m rms, 8.1e-04 m at most
+links: 391 s

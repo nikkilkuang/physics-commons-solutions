@@ -1,0 +1,38 @@
+{
+ "-22.5": {
+  "known": 19,
+  "A": 17,
+  "B": 10,
+  "both": 10,
+  "hops": 18,
+  "hops_and_A": 16,
+  "only_hops": 2,
+  "hits_B": 119,
+  "estimate_AB": 17.0,
+  "estimate_A_hops": 19.1
+ },
+ "-22.3": {
+  "known": 56,
+  "A": 53,
+  "B": 23,
+  "both": 23,
+  "hops": 52,
+  "hops_and_A": 49,
+  "only_hops": 3,
+  "hits_B": 173,
+  "estimate_AB": 53.0,
+  "estimate_A_hops": 56.2
+ },
+ "-22.1": {
+  "known": 116,
+  "A": 96,
+  "B": 35,
+  "both": 33,
+  "hops": 104,
+  "hops_and_A": 84,
+  "only_hops": 18,
+  "hits_B": 227,
+  "estimate_AB": 101.7,
+  "estimate_A_hops": 118.8
+ }
+}

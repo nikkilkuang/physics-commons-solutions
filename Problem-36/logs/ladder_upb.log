@@ -1,0 +1,14 @@
+09:37:38 level 22.6 runs/upb_L22600 hours 0.25
+/workspace/code/jump.py:129: RuntimeWarning: invalid value encountered in divide
+  else: cur[new] = np.clip(I[-len(new):] / I.max(), 0.34, 1.0) * cmax
+/workspace/code/jump.py:129: RuntimeWarning: invalid value encountered in divide
+  else: cur[new] = np.clip(I[-len(new):] / I.max(), 0.34, 1.0) * cmax
+09:52:47 level 22.6 best [(-21.163, '1,0,0,0|4'), (-21.161, '1,0,0,0|4'), (-21.128, '1,0,0,0|4'), (-21.112, '1,0,0,0|4'), (-21.089, '1,0,0,0|4'), (-21.063, '1,0,0,0|4')]
+09:52:47 level 23.0 runs/upb_L23000 hours 0.25
+/workspace/code/jump.py:129: RuntimeWarning: invalid value encountered in divide
+  else: cur[new] = np.clip(I[-len(new):] / I.max(), 0.34, 1.0) * cmax
+/workspace/code/jump.py:129: RuntimeWarning: invalid value encountered in divide
+  else: cur[new] = np.clip(I[-len(new):] / I.max(), 0.34, 1.0) * cmax
+/workspace/code/jump.py:129: RuntimeWarning: invalid value encountered in divide
+  else: cur[new] = np.clip(I[-len(new):] / I.max(), 0.34, 1.0) * cmax
+stopped 0

@@ -1,0 +1,35 @@
+{
+  "format": "pc-trace/1",
+  "problem": "Problem 36",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-31T02:20:35Z",
+  "ended": "2027-01-02T02:17:17Z",
+  "events": 4590,
+  "events_with_time": 4590,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The whole run is included: the session of the main agent from its first record (2026-12-31T02:20:35Z) to its last (2027-01-02T02:17:20Z); the run ended at 2027-01-02T02:17:22Z with exit status 0 and was never resumed. The runner prompt (the first user message, 11,374 characters) is replaced by a marker. The agent reads the public task.md in its first tool calls.",
+    "In the 20 compaction summaries of the main agent three sections were replaced by markers: the copy of the user messages (section 6, 178,072 characters), the restatement of the request (section 1, 32,654 characters) and the next step, which quotes the user messages (section 9, 12,740 characters). The rest of the summaries (the agent's notes on its work) is kept.",
+    "The text of the 4 messages of the runner's Stop hook after their first line was replaced by a marker (the time remaining is not kept), and 12 copies of its standing reminder in other records were replaced by a short marker. In 5 tool outputs (process listings) the command line of the runner process, which holds the runner prompt (10 lines, 93,610 characters), was replaced by a marker. Remaining word sequences of the runner instructions (any 9 consecutive words that are not also in the public task.md) were replaced by a marker in 239 places (11,870 characters), mostly quotations in the agent's reasoning and in the subagent briefs; the same was done for any 6 consecutive words of the target and milestone parts of the runner prompt that are not in task.md, in 28 places (880 characters). Notes of the time left (an amount of time followed by \"left\", \"remaining\" or \"before the deadline\", and the time of the deadline) were replaced by \"[time note withheld]\" in 46 places of the source session (before the cuts below), and the agent's paraphrase of the hook's request by the marker of the runner instructions in 12 places. Notes of the cadence of the status updates and of the remaining time were replaced by \"[time note withheld]\" in 74 places, and the agent's restatements of the runner's rule on the status file by the marker of the runner instructions in 14 places.",
+    "The 2 subagents that the main agent launched (fresh-context reviewers of the same model) are converted separately, in subagents/ of this folder; their prompts and final reports are also part of this session as tool calls and results.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (711 outputs, 3,892,695 characters), outputs that are mostly numbers (tables) to 400 characters (884 outputs, 1,952,731 characters), and string fields of tool inputs (commands, code) to 2000 characters (371 inputs, 846,737 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion: 8,007 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes.",
+    "Redacted by the coordinator before these steps: keys and tokens, private paths, user and host names, IP addresses and e-mail addresses were replaced by placeholders. Of the 2115 reasoning blocks of the session file, 1671 are stored without text and do not appear; the other 444 are included."
+  ],
+  "removed": {
+    "home directory": 56,
+    "email": 3
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "266b5fc1efea6afe3a17da89aa6aaf000b4cfcced5bb3025dc962eee13c12864",
+      "records": 6266
+    }
+  ]
+}

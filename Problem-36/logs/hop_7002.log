@@ -1,0 +1,17 @@
+start 2026-12-31T20:59:11Z ['code/hop.py', 'runs/hop_a', '7002', '40', '1.26e-10', 'runs/pol_d/results.jsonl', 'runs/pol_c/results.jsonl', 'runs/pol_arr/results.jsonl'] trial 0
+20:59:26 0 pool 32 best 1.21234e-10 last J 1.40135e-10 repar cut 16s {'repar': [1, 0, 0]} 
+21:05:30 10 pool 48 best 1.21207e-10 last J 1.21587e-10 noise full 36s {'repar': [1, 0, 0], 'rigid': [6, 5, 1], 'noise': [3, 2, 0], 'current': [1, 1, 1]} 
+21:13:58 19 pool 56 best 1.21198e-10 last J 1.21143e-10 rigid full 61s {'repar': [1, 0, 0], 'rigid': [8, 6, 2], 'noise': [6, 5, 3], 'current': [2, 1, 1], 'blend': [2, 0, 0], 'scale': [1, 1, 0]} {'valid': True, 'Q': 1.22355e-10, 'new_best': True, 'file': '/workspace/candidates/20261231T211357Z_1.223550e-10'}
+start 2026-12-31T21:14:03Z ['code/hop.py', 'runs/hop_a', '7002', '40', '1.26e-10', 'runs/pol_d/results.jsonl', 'runs/pol_c/results.jsonl', 'runs/pol_arr/results.jsonl'] trial 20
+21:14:19 20 pool 60 best 1.21143e-10 last J 1.33345e-10 current cut 15s {'current': [1, 0, 0]} 
+21:20:46 30 pool 60 best 1.21141e-10 last J 1.40621e-10 rigid cut 10s {'current': [2, 1, 1], 'noise': [2, 2, 1], 'rigid': [5, 3, 2], 'scale': [1, 1, 0], 'repar': [1, 1, 0]} 
+start 2026-12-31T21:23:30Z ['code/hop.py', 'runs/hop_a', '7002', '40', '1.26e-10', 'runs/pol_d/results.jsonl', 'runs/pol_c/results.jsonl', 'runs/pol_arr/results.jsonl'] trial 37
+21:26:00 40 pool 60 best 1.21141e-10 last J 1.39046e-10 repar cut 10s {'noise': [2, 2, 2], 'rigid': [1, 1, 0], 'repar': [1, 0, 0]} 
+21:30:53 50 pool 60 best 1.21141e-10 last J 1.21405e-10 scale full 46s {'noise': [5, 5, 5], 'rigid': [3, 1, 0], 'repar': [2, 0, 0], 'swap': [1, 1, 0], 'blend': [1, 1, 1], 'scale': [2, 1, 0]} 
+21:38:27 60 pool 60 best 1.21085e-10 last J 1.21333e-10 noise full 66s {'noise': [10, 10, 8], 'rigid': [6, 2, 1], 'repar': [2, 0, 0], 'swap': [1, 1, 0], 'blend': [2, 2, 1], 'scale': [2, 1, 0], 'current': [1, 1, 0]} 
+21:51:28 70 pool 60 best 1.21085e-10 last J 1.21355e-10 rigid full 50s {'noise': [12, 12, 8], 'rigid': [11, 6, 1], 'repar': [4, 2, 0], 'swap': [1, 1, 0], 'blend': [2, 2, 1], 'scale': [2, 1, 0], 'current': [2, 1, 0]} 
+21:59:22 80 pool 60 best 1.21080e-10 last J 1.21241e-10 rigid full 105s {'noise': [16, 14, 9], 'rigid': [15, 9, 3], 'repar': [5, 3, 0], 'swap': [1, 1, 0], 'blend': [2, 2, 1], 'scale': [3, 1, 0], 'current': [2, 1, 0]} 
+22:09:22 90 pool 60 best 1.21080e-10 last J 1.21232e-10 current full 43s {'noise': [21, 19, 11], 'rigid': [15, 9, 3], 'repar': [6, 4, 0], 'swap': [1, 1, 0], 'blend': [3, 3, 1], 'scale': [4, 1, 0], 'current': [4, 3, 0]} 
+22:15:30 100 pool 60 best 1.21044e-10 last J 1.21234e-10 rigid full 37s {'noise': [24, 21, 11], 'rigid': [18, 11, 4], 'repar': [8, 5, 0], 'swap': [1, 1, 0], 'blend': [3, 3, 1], 'scale': [4, 1, 0], 'current': [6, 4, 1]} 
+22:20:20 110 pool 60 best 1.21044e-10 last J 1.41031e-10 noise cut 13s {'noise': [29, 24, 11], 'rigid': [19, 12, 5], 'repar': [8, 5, 0], 'swap': [2, 2, 0], 'blend': [3, 3, 1], 'scale': [7, 2, 0], 'current': [6, 4, 1]} 
+22:24:52 120 pool 60 best 1.21044e-10 last J 1.21264e-10 noise full 42s {'noise': [32, 26, 13], 'rigid': [20, 12, 5], 'repar': [10, 5, 0], 'swap': [4, 4, 0], 'blend': [3, 3, 1], 'scale': [7, 2, 0], 'current': [8, 6, 2]} 

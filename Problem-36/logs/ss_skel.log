@@ -1,0 +1,19 @@
+W0101 11:46:04.710942  390704 bfc_allocator.cc:362] GPU_0_bfc: initial shared region is 23.99GiB instead of the configured 29.62GiB; collective (lower-end) capacity is limited to it.
+62 s  {'made': 2694, 'done': 2387, 'passed': 0}  38.4 designs/s  best []  below -22: 0
+123 s  {'made': 4936, 'done': 4642, 'passed': 11}  37.8 designs/s  best [-22.47 -22.39 -22.13 -21.4 ]  below -22: 3
+183 s  {'made': 7033, 'done': 6733, 'passed': 20}  36.8 designs/s  best [-22.47 -22.45 -22.39 -22.13]  below -22: 4
+243 s  {'made': 9208, 'done': 8910, 'passed': 28}  36.6 designs/s  best [-22.47 -22.45 -22.39 -22.13]  below -22: 4
+303 s  {'made': 11399, 'done': 11092, 'passed': 43}  36.6 designs/s  best [-22.47 -22.45 -22.39 -22.13]  below -22: 5
+365 s  {'made': 13647, 'done': 13342, 'passed': 54}  36.5 designs/s  best [-22.47 -22.45 -22.39 -22.13]  below -22: 5
+426 s  {'made': 16440, 'done': 16139, 'passed': 65}  37.9 designs/s  best [-22.47 -22.45 -22.39 -22.13]  below -22: 5
+486 s  {'made': 19918, 'done': 19621, 'passed': 84}  40.4 designs/s  best [-22.47 -22.45 -22.39 -22.13]  below -22: 5
+547 s  {'made': 23623, 'done': 23326, 'passed': 102}  42.7 designs/s  best [-22.47 -22.45 -22.39 -22.13]  below -22: 5
+607 s  {'made': 27180, 'done': 26888, 'passed': 126}  44.3 designs/s  best [-22.47 -22.45 -22.43 -22.39]  below -22: 9
+668 s  {'made': 30912, 'done': 30603, 'passed': 148}  45.8 designs/s  best [-22.47 -22.45 -22.43 -22.39]  below -22: 10
+728 s  {'made': 34454, 'done': 34151, 'passed': 170}  46.9 designs/s  best [-22.47 -22.45 -22.44 -22.43]  below -22: 15
+789 s  {'made': 38070, 'done': 37771, 'passed': 188}  47.9 designs/s  best [-22.47 -22.45 -22.44 -22.43]  below -22: 15
+850 s  {'made': 41567, 'done': 41263, 'passed': 201}  48.6 designs/s  best [-22.47 -22.45 -22.44 -22.43]  below -22: 17
+911 s  {'made': 45093, 'done': 44768, 'passed': 219}  49.2 designs/s  best [-22.47 -22.45 -22.44 -22.43]  below -22: 21
+972 s  {'made': 48655, 'done': 48358, 'passed': 252}  49.8 designs/s  best [-22.47 -22.45 -22.44 -22.43]  below -22: 23
+1033 s  {'made': 52324, 'done': 52024, 'passed': 275}  50.4 designs/s  best [-22.47 -22.46 -22.46 -22.45]  below -22: 26
+end {'made': 53211, 'done': 52921, 'passed': 279}

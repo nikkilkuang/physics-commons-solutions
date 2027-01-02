@@ -1,0 +1,132 @@
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 114, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 111, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 193, in main
+    EA = le.Engine(**dict(dict(ngk=256, nq=96, nphi=16, nth=36, ng=128), **lim, **cfg.get('engA', {}))); EB = le.Engine(**dict(dict(ngk=512, nq=128, nphi=20, nth=48, ng=192), **lim, **cfg.get('engB', {})))          # 'engA', 'engB': finer engines (search inside one funnel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'M0'
+2026-12-31T15:28:27Z exit code 1, restart 1: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 114, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 111, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 193, in main
+    EA = le.Engine(**dict(dict(ngk=256, nq=96, nphi=16, nth=36, ng=128), **lim, **cfg.get('engA', {}))); EB = le.Engine(**dict(dict(ngk=512, nq=128, nphi=20, nth=48, ng=192), **lim, **cfg.get('engB', {})))          # 'engA', 'engB': finer engines (search inside one funnel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'M0'
+2026-12-31T15:28:36Z exit code 1, restart 2: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 114, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 111, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 193, in main
+    EA = le.Engine(**dict(dict(ngk=256, nq=96, nphi=16, nth=36, ng=128), **lim, **cfg.get('engA', {}))); EB = le.Engine(**dict(dict(ngk=512, nq=128, nphi=20, nth=48, ng=192), **lim, **cfg.get('engB', {})))          # 'engA', 'engB': finer engines (search inside one funnel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'M0'
+2026-12-31T15:28:45Z exit code 1, restart 3: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 114, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 111, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 193, in main
+    EA = le.Engine(**dict(dict(ngk=256, nq=96, nphi=16, nth=36, ng=128), **lim, **cfg.get('engA', {}))); EB = le.Engine(**dict(dict(ngk=512, nq=128, nphi=20, nth=48, ng=192), **lim, **cfg.get('engB', {})))          # 'engA', 'engB': finer engines (search inside one funnel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'M0'
+2026-12-31T15:28:56Z exit code 1, restart 4: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 114, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 111, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 193, in main
+    EA = le.Engine(**dict(dict(ngk=256, nq=96, nphi=16, nth=36, ng=128), **lim, **cfg.get('engA', {}))); EB = le.Engine(**dict(dict(ngk=512, nq=128, nphi=20, nth=48, ng=192), **lim, **cfg.get('engB', {})))          # 'engA', 'engB': finer engines (search inside one funnel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'M0'
+2026-12-31T15:29:06Z exit code 1, restart 5: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 114, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 111, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 193, in main
+    EA = le.Engine(**dict(dict(ngk=256, nq=96, nphi=16, nth=36, ng=128), **lim, **cfg.get('engA', {}))); EB = le.Engine(**dict(dict(ngk=512, nq=128, nphi=20, nth=48, ng=192), **lim, **cfg.get('engB', {})))          # 'engA', 'engB': finer engines (search inside one funnel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'M0'
+2026-12-31T15:29:15Z exit code 1, restart 6: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 114, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 111, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 193, in main
+    EA = le.Engine(**dict(dict(ngk=256, nq=96, nphi=16, nth=36, ng=128), **lim, **cfg.get('engA', {}))); EB = le.Engine(**dict(dict(ngk=512, nq=128, nphi=20, nth=48, ng=192), **lim, **cfg.get('engB', {})))          # 'engA', 'engB': finer engines (search inside one funnel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'M0'
+2026-12-31T15:29:25Z exit code 1, restart 7: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 114, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 111, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 193, in main
+    EA = le.Engine(**dict(dict(ngk=256, nq=96, nphi=16, nth=36, ng=128), **lim, **cfg.get('engA', {}))); EB = le.Engine(**dict(dict(ngk=512, nq=128, nphi=20, nth=48, ng=192), **lim, **cfg.get('engB', {})))          # 'engA', 'engB': finer engines (search inside one funnel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'M0'
+2026-12-31T15:29:34Z exit code 1, restart 8: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 114, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 111, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 193, in main
+    EA = le.Engine(**dict(dict(ngk=256, nq=96, nphi=16, nth=36, ng=128), **lim, **cfg.get('engA', {}))); EB = le.Engine(**dict(dict(ngk=512, nq=128, nphi=20, nth=48, ng=192), **lim, **cfg.get('engB', {})))          # 'engA', 'engB': finer engines (search inside one funnel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'M0'
+2026-12-31T15:29:43Z exit code 1, restart 9: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 114, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 111, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 193, in main
+    EA = le.Engine(**dict(dict(ngk=256, nq=96, nphi=16, nth=36, ng=128), **lim, **cfg.get('engA', {}))); EB = le.Engine(**dict(dict(ngk=512, nq=128, nphi=20, nth=48, ng=192), **lim, **cfg.get('engB', {})))          # 'engA', 'engB': finer engines (search inside one funnel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'M0'
+2026-12-31T15:29:53Z exit code 1, restart 10: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+Traceback (most recent call last):
+  File "/workspace/code/evo7.py", line 114, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/evo7.py", line 111, in main
+    evo6.Bandit = Jumper; evo6.main()
+                          ^^^^^^^^^^^
+  File "/workspace/code/evo6.py", line 193, in main
+    EA = le.Engine(**dict(dict(ngk=256, nq=96, nphi=16, nth=36, ng=128), **lim, **cfg.get('engA', {}))); EB = le.Engine(**dict(dict(ngk=512, nq=128, nphi=20, nth=48, ng=192), **lim, **cfg.get('engB', {})))          # 'engA', 'engB': finer engines (search inside one funnel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'M0'
+2026-12-31T15:30:02Z exit code 1, restart 11: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json

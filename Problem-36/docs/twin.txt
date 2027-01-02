@@ -1,0 +1,5 @@
+- with closings from other relative positions of the two coils that run side by side (`code/twin_closings.py`, 3,239 closings of all 27 families): nothing better;
+   - in a landscape between the two (`code/semi.py`): the coil-coil limit acts only between coils that link neither the plasma nor the machine axis, all other pairs are free.
+     A closed design always lies above a minimum of this landscape, so its minima say which arrangements can compete at all. It was searched with random designs, changed copies of known minima and all archives
+     (numbers and results below, "How well the search is covered"). All minima found there below 1.186e-10, the value of the submitted design, lie in its basin; closed with all 16 combinations of the sides of their four crossings
+     (`code/semi_close.py`) they lead to the submitted design or to worse ones;

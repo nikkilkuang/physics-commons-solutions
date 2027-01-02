@@ -1,0 +1,12 @@
+W0101 11:35:09.895727  390423 bfc_allocator.cc:362] GPU_0_bfc: initial shared region is 23.99GiB instead of the configured 29.62GiB; collective (lower-end) capacity is limited to it.
+61 s  {'made': 384, 'done': 0, 'passed': 0}  0.0 designs/s  best []  below -22: 0
+122 s  {'made': 768, 'done': 384, 'passed': 384}  3.1 designs/s  best [-20.82 -20.68 -20.39 -20.26]  below -22: 0
+184 s  {'made': 1536, 'done': 1152, 'passed': 1152}  6.3 designs/s  best [-20.82 -20.68 -20.39 -20.33]  below -22: 0
+245 s  {'made': 1920, 'done': 1536, 'passed': 1536}  6.3 designs/s  best [-20.82 -20.68 -20.6  -20.41]  below -22: 0
+306 s  {'made': 2304, 'done': 1920, 'passed': 1920}  6.3 designs/s  best [-21.07 -20.91 -20.82 -20.68]  below -22: 0
+368 s  {'made': 2688, 'done': 2304, 'passed': 2304}  6.3 designs/s  best [-21.32 -21.07 -20.94 -20.91]  below -22: 0
+429 s  {'made': 3072, 'done': 2688, 'passed': 2688}  6.3 designs/s  best [-21.47 -21.32 -21.1  -21.07]  below -22: 0
+490 s  {'made': 3456, 'done': 3072, 'passed': 3072}  6.3 designs/s  best [-21.47 -21.32 -21.1  -21.07]  below -22: 0
+552 s  {'made': 3840, 'done': 3456, 'passed': 3456}  6.3 designs/s  best [-21.47 -21.32 -21.1  -21.07]  below -22: 0
+613 s  {'made': 4224, 'done': 3840, 'passed': 3840}  6.3 designs/s  best [-21.47 -21.32 -21.1  -21.07]  below -22: 0
+end {'made': 4224, 'done': 4224, 'passed': 4224}

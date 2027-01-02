@@ -1,0 +1,94 @@
+admissible by the JAX replica: 130 of 192
+admissible for check.py: 5 ( 2 random + 3 files ); rejected: ['field: surface nodal field below 0.2 T', 'field: surface nodal field below 0.2 T']
+design random 0 J 6.790e-02 |grad| 1.61e-01  coarse: deviation by step ['1.4e-11', '7.2e-11', '7.3e-11']
+design random 0 J 6.790e-02 |grad| 1.61e-01  fine: deviation by step ['1.2e-10', '7.2e-11', '7.2e-11']
+design random 1 J 1.104e-01 |grad| 5.31e-01  coarse: deviation by step ['1.1e-11', '5.0e-11', '5.0e-11']
+design random 1 J 1.104e-01 |grad| 5.31e-01  fine: deviation by step ['6.4e-12', '6.7e-12', '6.8e-12']
+design unlinked J 1.635e-09 |grad| 2.04e-07  coarse: deviation by step ['5.3e-05', '5.4e-07', '1.2e-08']
+design unlinked J 1.635e-09 |grad| 2.04e-07  fine: deviation by step ['5.3e-05', '5.0e-07', '2.8e-08']
+design independent J 1.220e-10 |grad| 6.88e-09  coarse: deviation by step ['5.6e-03', '5.6e-05', '9.6e-08']
+design independent J 1.220e-10 |grad| 6.88e-09  fine: deviation by step ['5.6e-03', '5.6e-05', '5.9e-08']
+design zero_link_number J 1.164e-09 |grad| 7.79e-06  coarse: deviation by step ['5.3e-07', '5.7e-09', '4.1e-10']
+design zero_link_number J 1.164e-09 |grad| 7.79e-06  fine: deviation by step ['5.3e-07', '6.1e-09', '8.0e-10']
+{
+ "time": "2027-01-02T01:42:52Z",
+ "n_random": 2,
+ "files": [
+  "side/unlinked/coils.json",
+  "side/independent/coils.json",
+  "side/zero_link_number/coils.json"
+ ],
+ "max_deviation": {
+  "reference replica J coarse rel": 2.369215934550084e-12,
+  "reference replica raw_flux coarse rel": 2.220446049250313e-16,
+  "reference replica min_field coarse rel": 1.5543122344752192e-15,
+  "reference replica max_field coarse rel": 3.4416913763379853e-15,
+  "v2.resid_jac J coarse rel": 3.041344953658154e-12,
+  "v2.resid_jac dJ coarse vs check.py differences (random), rel to |grad|, Richardson": 7.288122182350973e-11,
+  "v2.hess_J J coarse rel": 3.041344953658154e-12,
+  "v2.hess_J dJ coarse vs check.py differences (random), rel to |grad|, Richardson": 7.288122182350973e-11,
+  "v3.normal(fast) J coarse rel": 2.601474591301667e-12,
+  "v3.normal(fast) dJ coarse vs check.py differences (random), rel to |grad|, Richardson": 7.288139435406976e-11,
+  "reference replica J fine rel": 1.3534728893205283e-12,
+  "reference replica raw_flux fine rel": 2.220446049250313e-16,
+  "reference replica min_field fine rel": 4.107825191113079e-15,
+  "reference replica max_field fine rel": 4.218847493575595e-15,
+  "v2.resid_jac J fine rel": 1.3812284649361573e-12,
+  "v2.resid_jac dJ fine vs check.py differences (random), rel to |grad|, Richardson": 7.176719199735152e-11,
+  "v2.hess_J J fine rel": 1.3812284649361573e-12,
+  "v2.hess_J dJ fine vs check.py differences (random), rel to |grad|, Richardson": 7.176719199735152e-11,
+  "v3.normal(fast) J fine rel": 1.5720758028692217e-12,
+  "v3.normal(fast) dJ fine vs check.py differences (random), rel to |grad|, Richardson": 7.176650187511138e-11,
+  "v2.resid_jac dJ coarse vs check.py differences (files), rel to |grad|, Richardson": 2.788317836297611e-07,
+  "v2.hess_J dJ coarse vs check.py differences (files), rel to |grad|, Richardson": 2.788317836297611e-07,
+  "v3.normal(fast) dJ coarse vs check.py differences (files), rel to |grad|, Richardson": 2.782594207292886e-07,
+  "v2.resid_jac dJ fine vs check.py differences (files), rel to |grad|, Richardson": 1.0541990429147552e-07,
+  "v2.hess_J dJ fine vs check.py differences (files), rel to |grad|, Richardson": 1.0541990429147552e-07,
+  "v3.normal(fast) dJ fine vs check.py differences (files), rel to |grad|, Richardson": 1.0476542982442009e-07
+ },
+ "gradient_deviation_by_step": {
+  "v2.resid_jac coarse random h=1e-06": 1.425551005359369e-11,
+  "v2.resid_jac coarse random h=1e-07": 7.200976996476428e-11,
+  "v2.hess_J coarse random h=1e-06": 1.425551005359369e-11,
+  "v2.hess_J coarse random h=1e-07": 7.200976996476428e-11,
+  "v3.normal(fast) coarse random h=1e-06": 1.4255337523033653e-11,
+  "v3.normal(fast) coarse random h=1e-07": 7.20099424953243e-11,
+  "v2.resid_jac fine random h=1e-06": 1.1533547167062253e-10,
+  "v2.resid_jac fine random h=1e-07": 7.220283166144423e-11,
+  "v2.hess_J fine random h=1e-06": 1.1533547167062253e-10,
+  "v2.hess_J fine random h=1e-07": 7.220283166144423e-11,
+  "v3.normal(fast) fine random h=1e-06": 1.1533478154838238e-10,
+  "v3.normal(fast) fine random h=1e-07": 7.220214153920408e-11,
+  "v2.resid_jac coarse files h=1e-06": 0.0056215264345233955,
+  "v2.resid_jac coarse files h=1e-07": 5.630889596396485e-05,
+  "v2.hess_J coarse files h=1e-06": 0.0056215264345233955,
+  "v2.hess_J coarse files h=1e-07": 5.630889596396485e-05,
+  "v3.normal(fast) coarse files h=1e-06": 0.00562152757201644,
+  "v3.normal(fast) coarse files h=1e-07": 5.6310032205676e-05,
+  "v2.resid_jac fine files h=1e-06": 0.005621481500239352,
+  "v2.resid_jac fine files h=1e-07": 5.615676986622828e-05,
+  "v2.hess_J fine files h=1e-06": 0.005621481500239352,
+  "v2.hess_J fine files h=1e-07": 5.615676986622828e-05,
+  "v3.normal(fast) fine files h=1e-06": 0.005621480805805275,
+  "v3.normal(fast) fine files h=1e-07": 5.615607638122753e-05
+ },
+ "geometry": {
+  "geom_exact L rel": 2.220446049250313e-16,
+  "geom_exact kmax rel": 8.881784197001252e-16,
+  "geom_exact msc rel": 3.3306690738754696e-16,
+  "geom_exact vmin rel": 8.881784197001252e-16,
+  "geom_exact d4 rel": 3.3306690738754696e-16,
+  "geom_exact total length rel": 1.1102230246251565e-16,
+  "geom_exact intercoil rel": 1.5543122344752192e-15,
+  "geom_exact clearance rel": 8.881784197001252e-16
+ },
+ "exploration_engine_offsets": {
+  "length": 0.008902175056853423,
+  "msc": 0.10856315317337728,
+  "curvature": 0.03955935251769649,
+  "intercoil": 0.00313119703066983,
+  "clearance (engine value - 0.0393 - 0.00307 vmax)": 0.0056380360999739865
+ },
+ "fail": []
+}
+PASS

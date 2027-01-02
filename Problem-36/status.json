@@ -1,0 +1,54 @@
+{
+ "updated": "2027-01-02T02:17:10Z",
+ "claim": "Q = 1.197420e-10 by check.py, 4.05 times below the best value known to us (4.85282e-10, as of 31 Dec 2026)",
+ "best": {
+  "Q": 1.19742e-10,
+  "J_coarse": 1.1855618747112096e-10,
+  "J_fine": 1.1855618849777728e-10,
+  "diff_to_bar": -3.6554e-10,
+  "ratio_bar_over_Q": 4.052730036244593,
+  "milestone": "L4",
+  "file": "candidates/20270101T102101Z_1.197420e-10/coils.json"
+ },
+ "headline": "FINAL. Q = 1.19742e-10 (check.py valid, L4), 4.05 times below the best value known to us (4.85282e-10, 31 Dec 2026). In the final state on 2 Jan: all checks repeated by 01:32 UTC and passed, the side results validated in the same way by 01:43 UTC; reproduce.sh gives the submitted file again, also from the seed of the first random design; check.py run a last time at 02:03 UTC. Search for other coil arrangements in two relaxed landscapes, in which some coils may pass through each other (random searches, no proven bound): 1.27 million random designs, 468,000 changed copies of known minima, 169,000 systematic exchanges of coils between known minima, 1.73 million designs with two coils of a known minimum and two random ones, two evolution runs with the known minima excluded and all archives gave nothing outside the basin of the submitted design that could compete. The last search of this kind ended at 02:01 UTC; a last basin hopping at the true limits (02:09-02:17 UTC, 3,174 changed copies of own minima) gave nothing better. Nothing is running any more.",
+ "open_issues": [
+  "The result is the best of a heuristic search; no proof of optimality.",
+  "The large coils of the design are interlinked: allowed by the task and the checker, but very hard to build. The separable sets we found stay above the best known value (1.65158e-9).",
+  "The reviews of the report were made by the same model, not by an independent reviewer; the statement has to be checked and signed by a human."
+ ],
+ "milestones": [
+  {
+   "id": "M1",
+   "done": true,
+   "evidence": "engine v1 validated 03:07 UTC (analysis/validation.json), v2/v3 PASS 2027-01-02T01:26:50Z (analysis/validation_v2_v3.json); searches on both GPUs; first valid Q below 2.659043e-9: 1.458090e-10 at 2026-12-31T03:22:29Z"
+  },
+  {
+   "id": "M2",
+   "done": true,
+   "evidence": "check.py: Q = 1.458090e-10 at 2026-12-31T03:22:29Z, <= 4.85281e-10; best now 1.197420e-10"
+  }
+ ],
+ "throughput": {
+  "unit": "design-iterations per second per A100 (one Levenberg-Marquardt iteration of one 399-variable design, FP64)",
+  "engine_v3_free_gpu_B256": {
+   "full_exploration_fidelity": 4004,
+   "coarse_fidelity": 6548
+  },
+  "campaign_evo5_measured": {
+   "mixed_fidelity": "4,300-4,600",
+   "successful_children_per_s": "3.3-3.6"
+  },
+  "exact_polishing": "25-71 s per design (beside a running search)",
+  "batched_deep_polisher_code_deep.py": {
+   "unit": "SQP iterations of one design per second and A100",
+   "free_gpu": {
+    "batch_64": 509,
+    "batch_128": 729,
+    "batch_256": 765
+   },
+   "search_as_run_ghostramp": "see docs/compute.md (mean of every process, from the logs)",
+   "exact_polisher_polish7_8_processes": 26,
+   "measured": "2027-01-01 00:55-02:45 UTC"
+  }
+ }
+}

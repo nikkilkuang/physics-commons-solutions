@@ -1,0 +1,11 @@
+hop: 80 parents, 30 families, first child 0
+07:25:31 113 it/s start 71 gcut 5 gknown 23 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 256 done 132 known 0 passed 0 waiting 0 | ghost best [-22.6943 -22.6468 -22.6271 -22.6096 -22.5534] (80) | true best [] (0)
+07:26:33 157 it/s start 179 gcut 74 gknown 68 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 1239 done 1066 known 109 passed 143 waiting 0 | ghost best [-22.6943 -22.6468 -22.6271 -22.6096 -22.5534] (80) | true best [] (0)
+07:27:03 162 it/s start 233 gcut 111 gknown 68 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 1544 done 1352 known 151 passed 190 waiting 0 | ghost best [-22.6943 -22.6468 -22.6271 -22.6096 -22.5534] (80) | true best [] (0)
+hop: 80 parents, 30 families, first child 3757
+07:28:19 101 it/s start 71 gcut 3 gknown 34 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 256 done 81 known 0 passed 0 waiting 0 | ghost best [-22.6943 -22.6468 -22.6271 -22.6096 -22.5534] (80) | true best [] (0)
+07:29:19 135 it/s start 176 gcut 62 gknown 55 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 1139 done 926 known 149 passed 126 waiting 0 | ghost best [-22.6943 -22.6468 -22.6271 -22.6096 -22.5534] (80) | true best [] (0)
+07:30:20 159 it/s start 233 gcut 100 gknown 101 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 1396 done 1197 known 202 passed 191 waiting 0 | ghost best [-22.6943 -22.6468 -22.6271 -22.6096 -22.5534] (80) | true best [] (0)
+07:31:21 170 it/s start 335 gcut 171 gknown 143 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 1860 done 1658 known 284 passed 298 waiting 0 | ghost best [-22.6943 -22.6468 -22.6271 -22.6096 -22.5534] (80) | true best [] (0)
+07:32:25 167 it/s start 441 gcut 223 gknown 166 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 2325 done 2134 known 368 passed 403 waiting 0 | ghost best [-22.6943 -22.6468 -22.6271 -22.6096 -22.5534] (80) | true best [] (0)
+07:32:53 168 it/s start 441 gcut 228 gknown 196 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 2325 done 2134 known 368 passed 403 waiting 0 | ghost best [-22.6943 -22.6468 -22.6271 -22.6096 -22.5534] (80) | true best [] (0)

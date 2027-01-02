@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "Problem 36",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2027-01-01T23:41:13Z",
+  "ended": "2027-01-01T23:59:58Z",
+  "events": 140,
+  "events_with_time": 140,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of one subagent of the run, the fresh-context last reader of the report that the main agent started on 2027-01-01 at 23:41 UTC (read-only review of README.md and statement_draft.md) (agent id a64db2f139c2ff71d), from its prompt (written by the main agent) to its last event; the main session is ../../session.jsonl.gz.",
+    "Word sequences of the runner instructions (any 9 consecutive words not also in the public task.md) were replaced by a marker in 9 places (504 characters), and any 6 consecutive words of the target and milestone parts of the runner prompt that are not in task.md in 3 places (125 characters).",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (37 outputs, 255,236 characters), outputs that are mostly numbers (tables) to 400 characters (19 outputs, 50,771 characters), and string fields of tool inputs (commands, code) to 2000 characters (6 inputs, 8,801 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion: 69 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes.",
+    "Redacted by the coordinator before these steps: keys and tokens, private paths, user and host names, IP addresses and e-mail addresses were replaced by placeholders. Of the 35 reasoning blocks of the session file, 28 are stored without text and do not appear; the other 7 are included."
+  ],
+  "removed": {
+    "home directory": 1
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "0b873c8e7d8194b1d51e0344ade8e69b26a972408d79514f461ce5027babce44",
+      "records": 168
+    }
+  ]
+}

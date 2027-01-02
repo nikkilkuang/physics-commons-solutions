@@ -1,0 +1,123 @@
+ghost designs 107 crossings (near, far, jobs): [(1, 5, 22), (4, 6, 192), (4, 9, 240), (0, 5, 11), (2, 6, 48), (4, 3, 144), (6, 5, 400), (1, 5, 22), (4, 7, 208), (5, 5, 352), (4, 4, 160), (8, 6, 400), (4, 6, 192), (1, 8, 28), (4, 5, 176), (4, 6, 192), (7, 4, 400), (3, 7, 104), (1, 10, 32), (0, 6, 12), (4, 6, 192), (4, 5, 176), (4, 3, 144), (4, 5, 176), (4, 5, 176), (5, 7, 400), (3, 7, 104), (4, 4, 160), (5, 4, 320), (5, 4, 320), (1, 5, 22), (3, 3, 72), (3, 6, 96), (4, 6, 192), (8, 7, 400), (3, 5, 88), (5, 7, 400), (4, 6, 192), (2, 11, 68), (3, 9, 120), (3, 5, 88), (5, 4, 320), (1, 6, 24), (3, 6, 96), (3, 5, 88), (3, 6, 96), (3, 7, 104), (5, 6, 384), (3, 3, 72), (4, 9, 240), (1, 8, 28), (0, 7, 13), (3, 5, 88), (4, 5, 176), (4, 9, 240), (3, 3, 72), (5, 8, 288), (3, 6, 96), (6, 7, 400), (3, 8, 112), (1, 8, 28), (3, 3, 72), (4, 5, 176), (4, 4, 160), (1, 2, 16), (5, 3, 288), (4, 5, 176), (4, 3, 144), (6, 6, 400), (4, 3, 144), (6, 9, 400), (6, 7, 400), (2, 6, 48), (4, 7, 208), (5, 9, 320), (2, 8, 56), (8, 11, 400), (4, 6, 192), (5, 6, 384), (5, 2, 256), (3, 3, 72), (4, 5, 176), (4, 2, 128), (4, 1, 112), (8, 9, 400), (3, 1, 56), (2, 7, 52), (5, 3, 288), (4, 7, 208), (1, 4, 20), (3, 3, 72), (3, 4, 80), (4, 5, 176), (1, 5, 22), (3, 0, 48), (3, 0, 48), (7, 8, 400), (5, 8, 288), (8, 7, 400), (7, 5, 400), (5, 7, 256), (4, 7, 208), (6, 6, 400), (4, 2, 128), (4, 5, 176), (4, 5, 176), (7, 3, 400)] jobs 19636
+61 s started 1483 finished 13 best -21.380  0.10 Mit
+122 s started 2735 finished 114 best -22.606  0.20 Mit
+183 s started 3995 finished 215 best -22.606  0.31 Mit
+244 s started 5272 finished 313 best -22.760  0.41 Mit
+305 s started 6599 finished 414 best -22.760  0.52 Mit
+366 s started 7855 finished 507 best -22.760  0.62 Mit
+428 s started 9134 finished 602 best -22.760  0.73 Mit
+489 s started 10368 finished 696 best -22.760  0.83 Mit
+550 s started 11616 finished 801 best -22.760  0.93 Mit
+611 s started 12893 finished 896 best -22.760  1.04 Mit
+672 s started 14078 finished 1015 best -22.760  1.14 Mit
+733 s started 15264 finished 1125 best -22.760  1.25 Mit
+794 s started 16453 finished 1262 best -22.760  1.35 Mit
+854 s started 18526 finished 1423 best -22.760  1.52 Mit
+finished 1640 of 19636, 912 s, 1.65 Mit
+ghost  0 F_g -23.84 crossings 1/5 jobs 22 finished 5 arrangements 2: -22.54[10.682/-60] -21.38[9.121]
+ghost  1 F_g -23.81 crossings 4/6 jobs 192 finished 54 arrangements 27: -22.78[10.682] -22.76[9.121] -22.68[8.990] -22.67[8.340] -22.65[8.082] -22.60[7.025] -22.59[9.175]
+ghost  2 F_g -23.79 crossings 4/9 jobs 240 finished 23 arrangements 11: -21.60[9.767/-60] -21.60[10.682] -21.58[9.121/-60] -21.55[8.082/-60] -21.53[8.340/-60] -21.51[7.025/-60] -21.32[7.914]
+ghost  3 F_g -23.68 crossings 0/5 jobs 11 finished 3 arrangements 1: -21.60[10.682]
+ghost  4 F_g -23.59 crossings 2/6 jobs 48 finished 3 arrangements 1: -21.61[10.682/-60]
+ghost  5 F_g -23.53 crossings 4/3 jobs 144 finished 17 arrangements 5: -21.60[10.682/-60] -21.59[9.121/-60] -21.54[8.082/-60] -21.50[8.340] -21.50[7.025]
+ghost  6 F_g -23.40 crossings 6/5 jobs 400 finished 13 arrangements 7: -22.67[10.682/60] -22.63[9.121] -22.52[7.025/60] -22.36[8.082/60] -21.54[10.008] -21.41[8.326] -21.34[9.597]
+ghost  7 F_g -23.37 crossings 1/5 jobs 22 finished 4 arrangements 1: -22.48[10.682]
+ghost  8 F_g -23.33 crossings 4/7 jobs 208 finished 8 arrangements 3: -21.62[10.682/60] -21.29[13.107] -21.21[12.399]
+ghost  9 F_g -23.31 crossings 5/5 jobs 352 finished 68 arrangements 17: -22.49[10.136] -22.45[10.351/180] -22.42[11.821/180] -22.39[9.138/-60] -22.36[9.996/-60] -22.34[8.265/-60] -22.20[9.998]
+ghost 10 F_g -23.28 crossings 4/4 jobs 160 finished 13 arrangements 4: -22.51[10.682] -22.25[9.767] -21.92[10.263] -21.28[11.492]
+ghost 11 F_g -23.27 crossings 8/6 jobs 400 finished 22 arrangements 14: -22.60[8.340] -22.46[9.175] -22.16[8.990] -21.96[12.653] -21.93[10.591] -21.87[11.489] -21.80[9.121]
+ghost 12 F_g -23.26: nothing below the cuts
+ghost 13 F_g -23.24: nothing below the cuts
+ghost 14 F_g -23.21: nothing below the cuts
+ghost 15 F_g -23.19 crossings 4/6 jobs 192 finished 37 arrangements 19: -22.36[9.767] -22.32[10.682] -22.28[9.175] -22.25[8.082] -22.21[8.990] -22.21[8.340] -22.20[7.025]
+ghost 16 F_g -23.15 crossings 7/4 jobs 400 finished 6 arrangements 5: -21.27[8.082/-60] -21.26[9.767/-60] -21.25[11.821/-120] -21.24[10.682/-60] -21.23[10.263/-120]
+ghost 17 F_g -23.14 crossings 3/7 jobs 104 finished 10 arrangements 7: -22.20[4.913] -21.92[6.985] -21.86[5.783] -21.82[5.705] -21.78[6.107] -21.76[6.423] -21.46[5.097]
+ghost 18 F_g -23.11 crossings 1/10 jobs 32 finished 7 arrangements 3: -22.51[10.682] -21.82[10.263] -21.28[12.399]
+ghost 19 F_g -23.11: nothing below the cuts
+ghost 20 F_g -23.11: nothing below the cuts
+ghost 21 F_g -23.11: nothing below the cuts
+ghost 22 F_g -23.07 crossings 4/3 jobs 144 finished 9 arrangements 5: -22.34[5.097] -22.34[4.913] -21.90[6.474] -21.82[6.423] -21.38[5.705]
+ghost 23 F_g -23.04 crossings 4/5 jobs 176 finished 35 arrangements 6: -21.52[10.682/-60] -21.51[9.767] -21.51[9.175] -21.43[8.340] -21.41[7.025] -21.33[8.990]
+ghost 24 F_g -23.04 crossings 4/5 jobs 176 finished 12 arrangements 7: -22.26[4.913] -22.03[6.985] -21.93[6.107] -21.93[5.783] -21.91[5.705] -21.87[6.423] -21.78[5.097]
+ghost 25 F_g -23.03: nothing below the cuts
+ghost 26 F_g -23.03 crossings 3/7 jobs 104 finished 8 arrangements 7: -22.23[4.913] -21.95[6.985] -21.85[6.107] -21.80[5.783] -21.73[5.705] -21.65[6.423] -21.32[6.702]
+ghost 27 F_g -23.03 crossings 4/4 jobs 160 finished 27 arrangements 10: -22.27[9.767] -22.22[9.121] -22.22[10.682] -22.11[8.340] -22.05[8.082] -22.04[7.025] -21.94[9.175]
+ghost 28 F_g -23.01 crossings 5/4 jobs 320 finished 11 arrangements 4: -22.24[5.705] -22.24[4.913] -21.91[6.985] -21.79[5.097]
+ghost 29 F_g -22.99 crossings 5/4 jobs 320 finished 27 arrangements 6: -22.26[5.705] -22.24[4.913] -21.84[6.107] -21.76[5.097] -21.69[6.423] -21.30[6.702]
+ghost 30 F_g -22.98: nothing below the cuts
+ghost 31 F_g -22.98 crossings 3/3 jobs 72 finished 4 arrangements 3: -21.87[5.705] -21.76[5.097] -21.29[6.702]
+ghost 32 F_g -22.95 crossings 3/6 jobs 96 finished 5 arrangements 4: -22.20[10.682] -21.66[9.121] -21.65[10.263] -21.24[11.037]
+ghost 33 F_g -22.94 crossings 4/6 jobs 192 finished 40 arrangements 7: -21.61[9.767/-60] -21.58[9.121] -21.57[10.682/-120] -21.50[8.340] -21.49[8.990/-60] -21.49[7.025/-120] -21.33[7.914]
+ghost 34 F_g -22.91 crossings 8/7 jobs 400 finished 11 arrangements 8: -22.64[9.767] -22.63[9.121] -22.07[9.662] -21.77[7.025] -21.52[11.037] -21.49[10.286] -21.36[12.198]
+ghost 35 F_g -22.90 crossings 3/5 jobs 88 finished 11 arrangements 7: -22.28[4.913] -21.95[5.705] -21.91[5.783] -21.90[6.423] -21.85[5.097] -21.37[6.702] -21.22[6.287]
+ghost 36 F_g -22.90 crossings 5/7 jobs 400 finished 2 arrangements 1: -21.76[10.682/-120]
+ghost 37 F_g -22.89 crossings 4/6 jobs 192 finished 22 arrangements 12: -22.29[9.767] -22.24[10.682] -22.19[9.121] -22.09[8.340] -22.08[8.082] -22.06[7.025] -22.01[10.263]
+ghost 38 F_g -22.88 crossings 2/11 jobs 68 finished 7 arrangements 6: -21.80[8.990] -21.72[9.767] -21.66[7.025] -21.64[9.121] -21.57[8.082] -21.30[6.423]
+ghost 39 F_g -22.80: nothing below the cuts
+ghost 40 F_g -22.79 crossings 3/5 jobs 88 finished 3 arrangements 1: -21.60[10.682]
+ghost 41 F_g -22.79: nothing below the cuts
+ghost 42 F_g -22.79: nothing below the cuts
+ghost 43 F_g -22.78 crossings 3/6 jobs 96 finished 16 arrangements 7: -22.33[5.705] -22.27[4.913] -21.98[6.985] -21.91[6.107] -21.89[5.783] -21.80[6.423] -21.52[5.097]
+ghost 44 F_g -22.73 crossings 3/5 jobs 88 finished 1 arrangements 1: -22.20[4.913]
+ghost 45 F_g -22.72 crossings 3/6 jobs 96 finished 14 arrangements 7: -22.30[5.705] -22.25[4.913] -22.02[6.985] -21.92[6.107] -21.88[5.783] -21.85[6.423] -21.74[5.097]
+ghost 46 F_g -22.71: nothing below the cuts
+ghost 47 F_g -22.70 crossings 5/6 jobs 384 finished 15 arrangements 5: -21.42[10.351] -21.38[10.136] -21.36[9.996] -21.35[9.138] -21.34[8.265]
+ghost 48 F_g -22.68 crossings 3/3 jobs 72 finished 5 arrangements 4: -22.19[5.097] -22.18[4.913] -21.66[6.474] -21.53[5.705]
+ghost 49 F_g -22.68 crossings 4/9 jobs 240 finished 24 arrangements 13: -22.18[7.025] -22.08[9.996] -21.67[10.844] -21.63[9.767] -21.49[8.082] -21.49[10.542] -21.46[11.821]
+ghost 50 F_g -22.67 crossings 1/8 jobs 28 finished 8 arrangements 6: -21.91[9.767] -21.73[11.821] -21.55[8.990] -21.46[10.542] -21.45[10.377] -21.44[11.883]
+ghost 51 F_g -22.66 crossings 0/7 jobs 13 finished 5 arrangements 2: -21.79[10.682] -21.25[10.263]
+ghost 52 F_g -22.64 crossings 3/5 jobs 88 finished 8 arrangements 3: -22.20[4.913] -21.72[5.705] -21.67[5.097]
+ghost 53 F_g -22.64 crossings 4/5 jobs 176 finished 19 arrangements 7: -21.86[9.121] -21.76[10.682] -21.69[9.767] -21.57[8.340] -21.57[7.025] -21.42[9.126] -21.39[8.990]
+ghost 54 F_g -22.63 crossings 4/9 jobs 240 finished 35 arrangements 9: -22.68[9.767/-60] -22.66[10.682/-60] -22.65[9.121/-60] -22.56[8.652] -22.53[8.340] -22.45[7.025/-120] -22.06[9.126]
+ghost 55 F_g -22.63 crossings 3/3 jobs 72 finished 2 arrangements 1: -21.78[10.682]
+ghost 56 F_g -22.61 crossings 5/8 jobs 288 finished 101 arrangements 41: -22.35[10.569] -22.31[11.492] -22.31[10.591] -22.30[9.779] -22.27[9.040] -22.25[9.170] -22.24[9.767]
+ghost 57 F_g -22.57: nothing below the cuts
+ghost 58 F_g -22.57 crossings 6/7 jobs 400 finished 54 arrangements 22: -22.34[10.569] -22.30[11.492] -22.30[9.779] -22.30[10.591] -22.24[9.684] -22.23[9.170] -22.21[8.719]
+ghost 59 F_g -22.56: nothing below the cuts
+ghost 60 F_g -22.56 crossings 1/8 jobs 28 finished 4 arrangements 3: -21.78[10.682] -21.28[9.175] -21.24[10.263]
+ghost 61 F_g -22.54 crossings 3/3 jobs 72 finished 23 arrangements 4: -22.34[5.705] -22.30[4.913/60] -21.95[5.097/120] -21.93[6.423/60]
+ghost 62 F_g -22.53 crossings 4/5 jobs 176 finished 30 arrangements 11: -21.68[9.767] -21.65[10.682/60] -21.64[8.652] -21.60[9.121/60] -21.52[8.340] -21.51[8.082/60] -21.44[9.175]
+ghost 63 F_g -22.53 crossings 4/4 jobs 160 finished 12 arrangements 6: -22.34[5.097] -22.32[4.913] -21.92[6.474] -21.80[5.705] -21.80[6.423] -21.24[7.913]
+ghost 64 F_g -22.53 crossings 1/2 jobs 16 finished 3 arrangements 2: -22.43[6.641/-60] -21.66[4.811]
+ghost 65 F_g -22.53: nothing below the cuts
+ghost 66 F_g -22.51: nothing below the cuts
+ghost 67 F_g -22.51: nothing below the cuts
+ghost 68 F_g -22.51: nothing below the cuts
+ghost 69 F_g -22.50 crossings 4/3 jobs 144 finished 5 arrangements 4: -22.23[5.097] -22.15[4.913] -21.74[6.474] -21.62[5.705]
+ghost 70 F_g -22.47 crossings 6/9 jobs 400 finished 89 arrangements 24: -22.31[10.569] -22.28[10.591] -22.28[11.492] -22.22[9.684] -22.18[9.767] -22.17[8.719] -22.17[9.121]
+ghost 71 F_g -22.47: nothing below the cuts
+ghost 72 F_g -22.46 crossings 2/6 jobs 48 finished 2 arrangements 1: -21.45[9.767]
+ghost 73 F_g -22.46 crossings 4/7 jobs 208 finished 7 arrangements 4: -21.49[8.082/-60] -21.43[8.701] -21.38[9.767/-60] -21.31[7.928]
+ghost 74 F_g -22.46 crossings 5/9 jobs 320 finished 103 arrangements 33: -22.32[11.492] -22.32[10.569] -22.30[10.591] -22.26[9.040] -22.25[9.170] -22.24[9.767] -22.22[9.684]
+ghost 75 F_g -22.46: nothing below the cuts
+ghost 76 F_g -22.45 crossings 8/11 jobs 400 finished 14 arrangements 8: -22.29[9.996] -22.28[10.351] -21.84[8.082] -21.80[8.701] -21.78[10.377] -21.72[10.486] -21.48[10.948]
+ghost 77 F_g -22.45 crossings 4/6 jobs 192 finished 6 arrangements 3: -21.38[10.542] -21.36[9.778] -21.21[10.123]
+ghost 78 F_g -22.44 crossings 5/6 jobs 384 finished 38 arrangements 5: -21.62[8.082/60] -21.47[7.025] -21.45[9.684/60] -21.36[9.138] -21.34[8.719/60]
+ghost 79 F_g -22.44: nothing below the cuts
+ghost 80 F_g -22.43 crossings 3/3 jobs 72 finished 7 arrangements 3: -21.85[3.682/-60] -21.79[4.270] -21.32[4.756]
+ghost 81 F_g -22.43 crossings 4/5 jobs 176 finished 30 arrangements 4: -21.45[9.767] -21.38[11.821/60] -21.38[10.542] -21.32[8.990]
+ghost 82 F_g -22.43 crossings 4/2 jobs 128 finished 48 arrangements 3: -21.86[4.546/60] -21.74[5.038/-60] -21.53[5.900/-120]
+ghost 83 F_g -22.42 crossings 4/1 jobs 112 finished 12 arrangements 2: -21.84[4.546] -21.23[5.900/-60]
+ghost 84 F_g -22.40: nothing below the cuts
+ghost 85 F_g -22.40 crossings 3/1 jobs 56 finished 4 arrangements 2: -21.25[4.546] -21.24[5.038]
+ghost 86 F_g -22.39: nothing below the cuts
+ghost 87 F_g -22.39 crossings 5/3 jobs 288 finished 13 arrangements 4: -21.82[6.107/60] -21.58[7.053/60] -21.45[7.708/60] -21.34[7.332]
+ghost 88 F_g -22.39 crossings 4/7 jobs 208 finished 30 arrangements 12: -21.63[10.682] -21.63[9.767] -21.62[8.652] -21.59[9.121] -21.49[9.825] -21.48[8.340] -21.38[9.175]
+ghost 89 F_g -22.38 crossings 1/4 jobs 20 finished 4 arrangements 3: -22.42[6.641] -21.91[5.056] -21.68[4.811]
+ghost 90 F_g -22.38 crossings 3/3 jobs 72 finished 3 arrangements 2: -21.83[4.546] -21.72[5.038]
+ghost 91 F_g -22.37 crossings 3/4 jobs 80 finished 11 arrangements 4: -22.15[7.965] -22.12[6.641] -21.57[5.911] -21.46[4.811]
+ghost 92 F_g -22.37 crossings 4/5 jobs 176 finished 1 arrangements 1: -21.55[4.912]
+ghost 93 F_g -22.37 crossings 1/5 jobs 22 finished 3 arrangements 1: -21.30[10.682/60]
+ghost 94 F_g -22.36 crossings 3/0 jobs 48 finished 5 arrangements 2: -21.93[5.038] -21.87[4.546/-60]
+ghost 95 F_g -22.36 crossings 3/0 jobs 48 finished 3 arrangements 2: -21.24[5.038/-60] -21.23[4.546]
+ghost 96 F_g -22.36 crossings 7/8 jobs 400 finished 55 arrangements 23: -22.27[10.569] -22.26[10.591] -22.13[9.684] -22.13[9.767] -22.13[9.121] -22.11[9.170] -22.03[8.340]
+ghost 97 F_g -22.35 crossings 5/8 jobs 288 finished 70 arrangements 28: -22.01[9.767] -22.00[8.652] -21.96[10.682] -21.92[10.569] -21.92[9.779] -21.92[9.121] -21.91[7.307]
+ghost 98 F_g -22.35 crossings 8/7 jobs 400 finished 22 arrangements 10: -21.53[9.767/-60] -21.46[8.082/-60] -21.44[10.682] -21.38[7.914] -21.34[8.340/-120] -21.33[8.990] -21.32[10.569/60]
+ghost 99 F_g -22.33 crossings 7/5 jobs 400 finished 15 arrangements 7: -21.63[9.767] -21.61[8.082/60] -21.60[8.701] -21.45[7.025/-60] -21.38[9.579] -21.35[8.719] -21.23[9.597/60]
+ghost 100 F_g -22.33 crossings 5/7 jobs 256 finished 80 arrangements 20: -22.31[10.569] -22.29[10.591] -22.21[9.684] -22.20[9.170] -22.20[9.767] -22.17[9.121] -22.14[8.340]
+ghost 101 F_g -22.32 crossings 4/7 jobs 208 finished 20 arrangements 10: -21.56[10.682] -21.55[9.767] -21.51[9.121/-60] -21.47[8.990] -21.47[8.340] -21.46[7.025/60] -21.33[7.914]
+ghost 102 F_g -22.32: nothing below the cuts
+ghost 103 F_g -22.31: nothing below the cuts
+ghost 104 F_g -22.31: nothing below the cuts
+ghost 105 F_g -22.31 crossings 4/5 jobs 176 finished 31 arrangements 11: -21.96[8.990/-60] -21.94[9.767/-120] -21.87[7.025] -21.69[9.585/-60] -21.62[8.082/-60] -21.61[8.701] -21.61[9.090]
+ghost 106 F_g -22.31 crossings 7/3 jobs 400 finished 3 arrangements 1: -21.75[4.546]

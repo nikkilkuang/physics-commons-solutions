@@ -1,0 +1,5 @@
+basin hopping on the exact problem: chain of parents, newest first (all rows with coefficients in runs/hop_*/results_*.jsonl and runs/pol_*/results.jsonl)
+hop7002:19                   J 1.211433e-10   rigid 0.002/0.001, parent hop7002:9
+hop7002:9                    J 1.212075e-10   current , parent hop7001:5
+hop7001:5                    J 1.212340e-10   noise 0.0005/14, parent repar:20261231T142340Z_1.237880e-10:-,0.30,-,0.30:2
+repar:20261231T142340Z_1.237880e-10:-,0.30,-,0.30:2 J 1.212810e-10   polished in runs/pol_d/results.jsonl

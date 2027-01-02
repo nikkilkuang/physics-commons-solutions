@@ -1,0 +1,11 @@
+hop: 460 parents, 26 families, first child 0
+hop: 460 parents, 26 families, first child 9591
+06:04:37 0 it/s start 1 gcut 0 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 25081 done 24885 known 0 passed 0 waiting 0 | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+06:07:09 0 it/s start 1 gcut 0 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 36575 done 36383 known 0 passed 1 waiting 0 | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+06:13:28 0 it/s start 2 gcut 1 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 66004 done 65814 known 0 passed 1 waiting 0 | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+06:16:05 0 it/s start 2 gcut 1 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 77606 done 77414 known 0 passed 2 waiting 0 | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+06:18:41 0 it/s start 3 gcut 2 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 88453 done 88275 known 0 passed 3 waiting 0 | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+06:21:18 0 it/s start 3 gcut 2 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 99386 done 99194 known 0 passed 3 waiting 0 | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+06:31:08 0 it/s start 4 gcut 3 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 141883 done 141692 known 0 passed 3 waiting 0 | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+06:33:45 0 it/s start 4 gcut 3 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 152305 done 152105 known 0 passed 4 waiting 0 | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+06:36:22 0 it/s start 4 gcut 3 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 163291 done 163102 known 0 passed 4 waiting 0 | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)

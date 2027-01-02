@@ -1,0 +1,8 @@
+family  0: 1 semi-ghost minima [-22.813], 128 closings
+family  1: 1 semi-ghost minima [-22.676], 128 closings
+256 closings
+128/256  183 s  best -20.6542
+256/256  360 s  best -20.6542
+12/12  443 s  best -20.7523
+family  0  semi-ghost -22.813  closed -20.7523 (minimum 0, crossings (0, 2)) | -20.7521 (minimum 0, crossings (0, 2, 3)) | -20.5847 (minimum 0, crossings (0, 3))
+family  1  semi-ghost -22.676  closed -20.2550 (minimum 1, crossings (0, 1, 2, 3, 5)) | -20.1671 (minimum 1, crossings (0, 1, 2, 5)) | -20.1534 (minimum 1, crossings (0, 2, 5))

@@ -1,0 +1,4 @@
+ROUND runs/sm_b0: 640 descents (279 cut, 21 known, 319 above the limit: best [-22.576, -22.495, -22.486, -22.475, -22.396], 21 new); new minima (value, number of starts) [(-22.624, 21)]; tabu list 791; 802 of 3046 designs of the clans dropped
+ROUND runs/sp_e0: 640 descents (537 cut, 91 known, 9 above the limit: best [-21.78, -21.581, -21.407, -21.382, -21.329], 3 new); new minima (value, number of starts) [(-23.017, 1), (-22.39, 1), (-22.345, 1)]; tabu list 5323; 353 of 3535 designs of the clans dropped
+ROUND runs/sp_e1: 640 descents (615 cut, 18 known, 6 above the limit: best [-22.177, -21.882, -21.802, -21.653, -21.65], 1 new); new minima (value, number of starts) [(-22.447, 1)]; tabu list 11352; 18 of 3739 designs of the clans dropped
+ROUND runs/sp_e2: 640 descents (618 cut, 15 known, 7 above the limit: best [-21.643, -21.407, -21.249, -21.196, -21.193], 0 new); new minima (value, number of starts) []; tabu list 15064; 47 of 3721 designs of the clans dropped

@@ -1,0 +1,25 @@
+61 s  {'made': 1373, 'done': 1055, 'passed': 21}  known 332  17.2 designs/s  best [-22.57 -22.56 -22.49 -22.26]  below -22: 13
+122 s  {'made': 2482, 'done': 2142, 'passed': 55}  known 647  17.5 designs/s  best [-22.57 -22.56 -22.49 -22.39]  below -22: 34
+183 s  {'made': 3615, 'done': 3268, 'passed': 102}  known 978  17.9 designs/s  best [-22.79 -22.74 -22.72 -22.67]  below -22: 68
+243 s  {'made': 4760, 'done': 4401, 'passed': 150}  known 1289  18.1 designs/s  best [-22.9  -22.79 -22.74 -22.74]  below -22: 97
+304 s  {'made': 5853, 'done': 5496, 'passed': 195}  known 1612  18.1 designs/s  best [-22.9  -22.85 -22.79 -22.74]  below -22: 123
+365 s  {'made': 6983, 'done': 6629, 'passed': 235}  known 1962  18.2 designs/s  best [-22.9  -22.86 -22.85 -22.79]  below -22: 144
+426 s  {'made': 8102, 'done': 7743, 'passed': 283}  known 2272  18.2 designs/s  best [-22.9  -22.86 -22.85 -22.79]  below -22: 168
+487 s  {'made': 9237, 'done': 8873, 'passed': 328}  known 2585  18.2 designs/s  best [-22.9  -22.86 -22.85 -22.79]  below -22: 194
+548 s  {'made': 10363, 'done': 10005, 'passed': 376}  known 2883  18.2 designs/s  best [-22.9  -22.86 -22.85 -22.79]  below -22: 221
+609 s  {'made': 11521, 'done': 11160, 'passed': 410}  known 3233  18.3 designs/s  best [-22.9  -22.86 -22.85 -22.79]  below -22: 240
+670 s  {'made': 12638, 'done': 12283, 'passed': 450}  known 3540  18.3 designs/s  best [-22.9  -22.86 -22.85 -22.79]  below -22: 265
+730 s  {'made': 13739, 'done': 13385, 'passed': 488}  known 3859  18.3 designs/s  best [-22.9  -22.86 -22.85 -22.79]  below -22: 288
+791 s  {'made': 14838, 'done': 14482, 'passed': 529}  known 4161  18.3 designs/s  best [-22.9  -22.86 -22.85 -22.79]  below -22: 312
+853 s  {'made': 15959, 'done': 15605, 'passed': 569}  known 4505  18.3 designs/s  best [-22.9  -22.86 -22.85 -22.79]  below -22: 332
+913 s  {'made': 17063, 'done': 16705, 'passed': 612}  known 4802  18.3 designs/s  best [-22.9  -22.86 -22.85 -22.79]  below -22: 356
+975 s  {'made': 18198, 'done': 17846, 'passed': 653}  known 5111  18.3 designs/s  best [-22.9  -22.86 -22.86 -22.85]  below -22: 387
+1035 s  {'made': 19278, 'done': 18927, 'passed': 687}  known 5421  18.3 designs/s  best [-22.9  -22.86 -22.86 -22.85]  below -22: 403
+1096 s  {'made': 20409, 'done': 20060, 'passed': 731}  known 5727  18.3 designs/s  best [-22.9  -22.86 -22.86 -22.85]  below -22: 429
+1157 s  {'made': 21559, 'done': 21200, 'passed': 774}  known 6051  18.3 designs/s  best [-22.9  -22.86 -22.86 -22.85]  below -22: 453
+1218 s  {'made': 22642, 'done': 22287, 'passed': 812}  known 6368  18.3 designs/s  best [-22.9  -22.86 -22.86 -22.85]  below -22: 476
+1279 s  {'made': 23788, 'done': 23433, 'passed': 852}  known 6682  18.3 designs/s  best [-22.9  -22.87 -22.86 -22.86]  below -22: 498
+1340 s  {'made': 24901, 'done': 24540, 'passed': 886}  known 6987  18.3 designs/s  best [-22.9  -22.87 -22.86 -22.86]  below -22: 516
+1400 s  {'made': 25980, 'done': 25616, 'passed': 930}  known 7264  18.3 designs/s  best [-22.9  -22.87 -22.86 -22.86]  below -22: 540
+1460 s  {'made': 27018, 'done': 26672, 'passed': 973}  known 7534  18.3 designs/s  best [-22.9  -22.88 -22.87 -22.87]  below -22: 566
+end {'made': 27680, 'done': 27334, 'passed': 1003}

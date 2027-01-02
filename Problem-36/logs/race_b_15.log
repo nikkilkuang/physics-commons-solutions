@@ -1,0 +1,472 @@
+F1231 23:39:18.449435  314412 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread pjrt_async_work_runner creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x7449f9966aa4  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x7449f9966a52  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x7449f960142b  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x7449f96006ac  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x7449efcf6740  tsl::UnboundedWorkQueue::Schedule()
+    @     0x7449efcf5e99  xla::UnboundedAsyncWorkRunner::Execute()
+    @     0x7449efd0817b  xla::ScopedLauncher::~ScopedLauncher()
+    @     0x7449efc374ea  xla::PjRtStreamExecutorRawBuffer::CopyRawHostToDeviceAndReturnEvent()
+    @     0x7449efd03e42  xla::PjRtRawBuffer::$_9::__invoke()
+    @     0x7449efd0477b  xla::PjRtRawBufferInterface::CopyRawHostToDeviceAndReturnEvent()
+    @     0x7449efcac5bb  absl::lts_20260526::internal_any_invocable::RemoteInvoker<>()
+    @     0x7449efcf6220  std::__1::__function::__func<>::operator()()
+    @     0x7449efcf6afc  tsl::UnboundedWorkQueue::PooledThreadFunc()
+    @     0x7449f96015bd  tsl::(anonymous namespace)::PThread::ThreadFn()
+    @     0x744a9c3d973b  (unknown)
+2026-12-31T23:39:19Z exit code 134, restart 1: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+E1231 23:39:31.676577  314529 platform_util.cc:281] Failed to create stream executor for device CUDA:0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 851, in backends
+    backend = _init_backend(platform)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 935, in _init_backend
+    backend = registration.factory()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 588, in make_pjrt_c_api_client
+    return xla_client.make_c_api_client(plugin_name, updated_options, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jaxlib/xla_client.py", line 160, in make_c_api_client
+    return _xla.get_c_api_client(
+           ^^^^^^^^^^^^^^^^^^^^^^
+jax.errors.JaxRuntimeError: INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/code/race7.py", line 105, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/race7.py", line 77, in main
+    import polish7 as p7, record, coilbase as cb, jax.numpy as jnp; P, Q = p7.Polisher(poly=False), p7.Polisher(poly=True); E0 = np.asarray(P.E.B0); tend = time.time() + 3600 * hours; print('start', time.strftime('%H:%M:%S', time.gmtime()), len(X), 'designs', flush=True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/polish7.py", line 13, in <module>
+    import coilbase as cb, lm_engine2 as le, geom_exact as ge, gen, polish2, polish6 as p6
+  File "/workspace/code/geom_exact.py", line 8, in <module>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+    ^^^^^^^^^^
+  File "/workspace/code/geom_exact.py", line 8, in <genexpr>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+                  ^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 449, in asarray
+    return array(a, dtype=dtype, copy=bool(copy), order=order, device=device,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 199, in array
+    return lax.stage(object)
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 1807, in stage
+    return stage_p.bind(x)
+           ^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 829, in bind
+    return self.bind_with_trace(prev_trace, args, avals, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7186, in _stage_bind_with_trace
+    return trace.stage_value(args[0])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1406, in stage_value
+    return self.process_primitive(stage_p, [val], {})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1417, in process_primitive
+    return primitive.impl(*args, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7176, in _stage_impl
+    return dispatch.apply_primitive(stage_p, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/dispatch.py", line 90, in apply_primitive
+    outs = fun(*args)
+           ^^^^^^^^^^
+RuntimeError: Unable to initialize backend 'cuda': INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS (you may need to uninstall the failing plugin package, or set JAX_PLATFORMS=cpu to skip this backend.)
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+2026-12-31T23:39:32Z exit code 1, restart 2: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+F1231 23:39:43.567607  317233 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread SlowOperationAlarm creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x71e990766aa4  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x71e990766a52  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x71e99040142b  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x71e9904006ac  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x71e989b1dbd9  absl::lts_20260526::base_internal::CallOnceImpl<>()
+    @     0x71e989b1d1a6  xla::SlowOperationAlarm::ScheduleAlarm()
+    @     0x71e989b1d3da  xla::SlowOperationAlarm::SlowOperationAlarm()
+    @     0x71e989b1d9fc  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x71e989b1d800  xla::SlowCompilationAlarm()
+    @     0x71e986b842e1  xla::gpu::GpuCompiler::RunBackend()
+    @     0x71e986b43a0b  xla::Service::BuildExecutable()
+    @     0x71e986b1c07c  xla::LocalService::CompileExecutables()
+    @     0x71e986b189a7  xla::LocalClient::Compile()
+    @     0x71e986a2274a  xla::PjRtStreamExecutorRawClient::CompileInternal()
+    @     0x71e986a240ee  xla::PjRtStreamExecutorRawClient::CrossCompile()
+    @     0x71e9869bb6db  xla::CrossCompile()
+    @     0x71e9869ba00e  xla::StreamExecutorGpuCompiler::Compile()
+    @     0x71e986b2bb13  xla::PjRtCompile()
+    @     0x71e986a5bbaf  xla::CommonPjRtClient::CompileAndLoad()
+    @     0x71e9869abaad  std::__1::__variant_detail::__visitation::__base::__dispatcher<>::__dispatch[abi:nqe220108]<>()
+    @     0x71e98698f267  pjrt::PJRT_Client_Compile()
+    @     0x71ea21cb3fe5  xla::InitializeArgsAndCompile()
+    @     0x71ea21cb52e7  xla::PjRtCApiClient::CompileAndLoad()
+    @     0x71ea21c8b04a  xla::ifrt::PjRtLoadedExecutable::Create()
+    @     0x71ea21c7a7a8  xla::ifrt::PjRtCompiler::CompileAndLoad()
+    @     0x71ea21b19b41  jax::PyClient::CompileAndLoadIfrtProgram()
+    @     0x71ea21b1d34c  jax::PyClient::CompileAndLoad()
+    @     0x71ea21b31a87  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x71ea21bef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x71ea21bf03c2  nanobind::detail::nb_bound_method_vectorcall()
+    @     0x71ea331b884c  PyObject_Vectorcall
+    @     0x71ea331a2c5d  _PyEval_EvalFrameDefault
+    @     0x71ea331b884c  PyObject_Vectorcall
+    @     0x71ea29ead865  jax::WeakrefLRUCacheBase::Call()
+    @     0x71ea29eab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x71ea3324a911  (unknown)
+    @     0x71ea331994d4  _PyObject_FastCallDictTstate
+    @     0x71ea331c6452  _PyObject_Call_Prepend
+    @     0x71ea33273ef5  (unknown)
+    @     0x71ea33196b86  _PyObject_MakeTpCall
+    @     0x71ea331a2c5d  _PyEval_EvalFrameDefault
+    @     0x71ea331b884c  PyObject_Vectorcall
+    @     0x71ea25033fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x71ea25032591  PjitFunction_tp_vectorcall
+    @     0x71ea331a8456  _PyEval_EvalFrameDefault
+    @     0x71ea331d6df2  (unknown)
+    @     0x71ea331d6cb9  (unknown)
+    @     0x71ea33194ee6  PyIter_Next
+    @     0x71ea33232f85  (unknown)
+    @     0x71ea331aa57c  _PyEval_EvalFrameDefault
+    @     0x71ea33228474  PyEval_EvalCode
+    @     0x71ea332486a7  (unknown)
+    @     0x71ea331b8bcc  (unknown)
+    @     0x71ea331a8456  _PyEval_EvalFrameDefault
+    @     0x71ea331bc0cb  (unknown)
+    @     0x71ea331dae9a  PyObject_CallMethodObjArgs
+    @     0x71ea331daa6d  PyImport_ImportModuleLevelObject
+    @     0x71ea331aa905  _PyEval_EvalFrameDefault
+    @     0x71ea33228474  PyEval_EvalCode
+    @     0x71ea332486a7  (unknown)
+    @     0x71ea331b8bcc  (unknown)
+    @     0x71ea331a8456  _PyEval_EvalFrameDefault
+    @     0x71ea331bc0cb  (unknown)
+    @     0x71ea331dae9a  PyObject_CallMethodObjArgs
+2026-12-31T23:39:44Z exit code 134, restart 3: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+F1231 23:39:55.615973  319374 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_pjrt_compile_thread_pool creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x797eed966aa4  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x797eed966a52  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x797eed60142b  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x797eed6006ac  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x797eed60ad92  tsl::Env::CreateThreadPoolInterface()
+    @     0x797eed614257  tsl::thread::ThreadPool::ThreadPool()
+    @     0x797eed6141ed  tsl::thread::ThreadPool::ThreadPool()
+    @     0x797ee3c17b0c  xla::PjRtStreamExecutorRawClient::PjRtStreamExecutorRawClient()
+    @     0x797ee3bf3787  xla::StreamExecutorGpuRawClient::StreamExecutorGpuRawClient()
+    @     0x797ee3bd2767  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x797ee3bceeaa  xla::GetStreamExecutorGpuClient()
+    @     0x797ee3b0db1e  pjrt::gpu_plugin::PJRT_Client_Create()
+    @     0x797f7e4da147  xla::WrapClientAroundCApi()
+    @     0x797f7e4d9e29  xla::GetCApiClient()
+    @     0x797f816bcfbb  jax::nanobind__jax_exec_impl()::$_16::operator()()
+    @     0x797f816bc992  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x797f7e3f2dec  nanobind::detail::nb_func_vectorcall_medium_pos()
+    @     0x797f8f80484c  PyObject_Vectorcall
+    @     0x797f8f7eec5d  _PyEval_EvalFrameDefault
+    @     0x797f8f8153e5  (unknown)
+    @     0x797f8f8c4727  (unknown)
+    @     0x797f8f7e2b86  _PyObject_MakeTpCall
+    @     0x797f8f80484c  PyObject_Vectorcall
+    @     0x797f8f7eec5d  _PyEval_EvalFrameDefault
+    @     0x797f8f80484c  PyObject_Vectorcall
+    @     0x797f8669a962  jax::StrongLRUCache::Call()
+    @     0x797f8669caac  jax::StrongLRUCache::VectorCall()
+    @     0x797f8f896911  (unknown)
+    @     0x797f8f7e54d4  _PyObject_FastCallDictTstate
+    @     0x797f8f8123d0  _PyObject_Call_Prepend
+    @     0x797f8f8bfef5  (unknown)
+    @     0x797f8f7e2b86  _PyObject_MakeTpCall
+    @     0x797f8f7eec5d  _PyEval_EvalFrameDefault
+    @     0x797f8f80484c  PyObject_Vectorcall
+    @     0x797f8669a962  jax::StrongLRUCache::Call()
+    @     0x797f8669caac  jax::StrongLRUCache::VectorCall()
+    @     0x797f8f896911  (unknown)
+    @     0x797f8f7e54d4  _PyObject_FastCallDictTstate
+    @     0x797f8f8123d0  _PyObject_Call_Prepend
+    @     0x797f8f8bfef5  (unknown)
+    @     0x797f8f7e2b86  _PyObject_MakeTpCall
+    @     0x797f8f7eec5d  _PyEval_EvalFrameDefault
+    @     0x797f8f80484c  PyObject_Vectorcall
+    @     0x797f866ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x797f866ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x797f8f896911  (unknown)
+    @     0x797f8f7e549b  _PyObject_FastCallDictTstate
+    @     0x797f8f812452  _PyObject_Call_Prepend
+    @     0x797f8f8bfef5  (unknown)
+    @     0x797f8f7e2c2a  _PyObject_MakeTpCall
+    @     0x797f8f7eec5d  _PyEval_EvalFrameDefault
+    @     0x797f8f80484c  PyObject_Vectorcall
+    @     0x797f81833fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x797f81832591  PjitFunction_tp_vectorcall
+    @     0x797f8f7f4456  _PyEval_EvalFrameDefault
+    @     0x797f8f822df2  (unknown)
+    @     0x797f8f822cb9  (unknown)
+    @     0x797f8f7e0ee6  PyIter_Next
+    @     0x797f8f87ef85  (unknown)
+    @     0x797f8f7f657c  _PyEval_EvalFrameDefault
+    @     0x797f8f874474  PyEval_EvalCode
+    @     0x797f8f8946a7  (unknown)
+    @     0x797f8f804bcc  (unknown)
+    @     0x797f8f7f4456  _PyEval_EvalFrameDefault
+2026-12-31T23:39:56Z exit code 134, restart 4: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+E1231 23:40:06.748431  322020 platform_util.cc:281] Failed to create stream executor for device CUDA:0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 851, in backends
+    backend = _init_backend(platform)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 935, in _init_backend
+    backend = registration.factory()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 588, in make_pjrt_c_api_client
+    return xla_client.make_c_api_client(plugin_name, updated_options, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jaxlib/xla_client.py", line 160, in make_c_api_client
+    return _xla.get_c_api_client(
+           ^^^^^^^^^^^^^^^^^^^^^^
+jax.errors.JaxRuntimeError: INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/code/race7.py", line 105, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/race7.py", line 77, in main
+    import polish7 as p7, record, coilbase as cb, jax.numpy as jnp; P, Q = p7.Polisher(poly=False), p7.Polisher(poly=True); E0 = np.asarray(P.E.B0); tend = time.time() + 3600 * hours; print('start', time.strftime('%H:%M:%S', time.gmtime()), len(X), 'designs', flush=True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/polish7.py", line 13, in <module>
+    import coilbase as cb, lm_engine2 as le, geom_exact as ge, gen, polish2, polish6 as p6
+  File "/workspace/code/geom_exact.py", line 8, in <module>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+    ^^^^^^^^^^
+  File "/workspace/code/geom_exact.py", line 8, in <genexpr>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+                  ^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 449, in asarray
+    return array(a, dtype=dtype, copy=bool(copy), order=order, device=device,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 199, in array
+    return lax.stage(object)
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 1807, in stage
+    return stage_p.bind(x)
+           ^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 829, in bind
+    return self.bind_with_trace(prev_trace, args, avals, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7186, in _stage_bind_with_trace
+    return trace.stage_value(args[0])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1406, in stage_value
+    return self.process_primitive(stage_p, [val], {})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1417, in process_primitive
+    return primitive.impl(*args, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7176, in _stage_impl
+    return dispatch.apply_primitive(stage_p, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/dispatch.py", line 90, in apply_primitive
+    outs = fun(*args)
+           ^^^^^^^^^^
+RuntimeError: Unable to initialize backend 'cuda': INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS (you may need to uninstall the failing plugin package, or set JAX_PLATFORMS=cpu to skip this backend.)
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+2026-12-31T23:40:07Z exit code 1, restart 5: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+F1231 23:40:17.045034  323646 env.cc:93] Check failed: ret == 0 (11 vs. 0) Thread tf_XLAEigen creation via pthread_create() failed.
+*** Check failure stack trace: ***
+    @     0x74d9e5668294  absl::lts_20260526::log_internal::LogMessage::SendToLog()
+    @     0x74d9e5668242  absl::lts_20260526::log_internal::LogMessage::Flush()
+    @     0x74d9e54b92eb  tsl::(anonymous namespace)::PThread::PThread()
+    @     0x74d9e54b856c  tsl::(anonymous namespace)::PosixEnv::StartThread()
+    @     0x74d9e54c2cd2  tsl::Env::CreateThreadPoolInterface()
+    @     0x74d9e54cbf57  tsl::thread::ThreadPool::ThreadPool()
+    @     0x74d9e54cc01b  tsl::thread::ThreadPool::ThreadPool()
+    @     0x74d9e58bbf26  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x74d9e58bb81c  xla::PjRtCpuRawClient::PjRtCpuRawClient()
+    @     0x74d9e58ba42f  std::__1::make_unique[abi:nqe220108]<>()
+    @     0x74d9e58b9f90  xla::GetPjRtCpuClient()
+    @     0x74d9e56bad15  jax::nanobind__jax_exec_impl()::$_10::operator()()
+    @     0x74d9e56ba855  nanobind::detail::func_create<>()::{lambda()#1}::__invoke()
+    @     0x74d9e23ef7e6  nanobind::detail::nb_func_vectorcall_complex()
+    @     0x74d9f39c884c  PyObject_Vectorcall
+    @     0x74d9f39b2c5d  _PyEval_EvalFrameDefault
+    @     0x74d9f39c884c  PyObject_Vectorcall
+    @     0x74d9ea69a962  jax::StrongLRUCache::Call()
+    @     0x74d9ea69caac  jax::StrongLRUCache::VectorCall()
+    @     0x74d9f3a5a911  (unknown)
+    @     0x74d9f39a94d4  _PyObject_FastCallDictTstate
+    @     0x74d9f39d63d0  _PyObject_Call_Prepend
+    @     0x74d9f3a83ef5  (unknown)
+    @     0x74d9f39a6b86  _PyObject_MakeTpCall
+    @     0x74d9f39b2c5d  _PyEval_EvalFrameDefault
+    @     0x74d9f39c884c  PyObject_Vectorcall
+    @     0x74d9ea69a962  jax::StrongLRUCache::Call()
+    @     0x74d9ea69caac  jax::StrongLRUCache::VectorCall()
+    @     0x74d9f3a5a911  (unknown)
+    @     0x74d9f39a94d4  _PyObject_FastCallDictTstate
+    @     0x74d9f39d63d0  _PyObject_Call_Prepend
+    @     0x74d9f3a83ef5  (unknown)
+    @     0x74d9f39a6b86  _PyObject_MakeTpCall
+    @     0x74d9f39b2c5d  _PyEval_EvalFrameDefault
+    @     0x74d9f39c884c  PyObject_Vectorcall
+    @     0x74d9ea6ad865  jax::WeakrefLRUCacheBase::Call()
+    @     0x74d9ea6ab783  jax::WeakrefLRUCache::VectorCall()
+    @     0x74d9f3a5a911  (unknown)
+    @     0x74d9f39a949b  _PyObject_FastCallDictTstate
+    @     0x74d9f39d6452  _PyObject_Call_Prepend
+    @     0x74d9f3a83ef5  (unknown)
+    @     0x74d9f39a6c2a  _PyObject_MakeTpCall
+    @     0x74d9f39b2c5d  _PyEval_EvalFrameDefault
+    @     0x74d9f39c884c  PyObject_Vectorcall
+    @     0x74d9e5833fa0  jax::(anonymous namespace)::PjitFunction::Call()
+    @     0x74d9e5832591  PjitFunction_tp_vectorcall
+    @     0x74d9f39b8456  _PyEval_EvalFrameDefault
+    @     0x74d9f39e6df2  (unknown)
+    @     0x74d9f39e6cb9  (unknown)
+    @     0x74d9f39a4ee6  PyIter_Next
+    @     0x74d9f3a42f85  (unknown)
+    @     0x74d9f39ba57c  _PyEval_EvalFrameDefault
+    @     0x74d9f3a38474  PyEval_EvalCode
+    @     0x74d9f3a586a7  (unknown)
+    @     0x74d9f39c8bcc  (unknown)
+    @     0x74d9f39b8456  _PyEval_EvalFrameDefault
+    @     0x74d9f39cc0cb  (unknown)
+    @     0x74d9f39eae9a  PyObject_CallMethodObjArgs
+    @     0x74d9f39eaa6d  PyImport_ImportModuleLevelObject
+    @     0x74d9f39ba905  _PyEval_EvalFrameDefault
+    @     0x74d9f3a38474  PyEval_EvalCode
+    @     0x74d9f3a586a7  (unknown)
+    @     0x74d9f39c8bcc  (unknown)
+    @     0x74d9f39b8456  _PyEval_EvalFrameDefault
+2026-12-31T23:40:17Z exit code 134, restart 6: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+E1231 23:40:28.568596  324748 platform_util.cc:281] Failed to create stream executor for device CUDA:0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 851, in backends
+    backend = _init_backend(platform)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 935, in _init_backend
+    backend = registration.factory()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/xla_bridge.py", line 588, in make_pjrt_c_api_client
+    return xla_client.make_c_api_client(plugin_name, updated_options, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jaxlib/xla_client.py", line 160, in make_c_api_client
+    return _xla.get_c_api_client(
+           ^^^^^^^^^^^^^^^^^^^^^^
+jax.errors.JaxRuntimeError: INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/code/race7.py", line 105, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/race7.py", line 77, in main
+    import polish7 as p7, record, coilbase as cb, jax.numpy as jnp; P, Q = p7.Polisher(poly=False), p7.Polisher(poly=True); E0 = np.asarray(P.E.B0); tend = time.time() + 3600 * hours; print('start', time.strftime('%H:%M:%S', time.gmtime()), len(X), 'designs', flush=True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/polish7.py", line 13, in <module>
+    import coilbase as cb, lm_engine2 as le, geom_exact as ge, gen, polish2, polish6 as p6
+  File "/workspace/code/geom_exact.py", line 8, in <module>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+    ^^^^^^^^^^
+  File "/workspace/code/geom_exact.py", line 8, in <genexpr>
+    V1, V2, V3 = (jnp.asarray(_b[d]) for d in (1, 2, 3)); del _b
+                  ^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 449, in asarray
+    return array(a, dtype=dtype, copy=bool(copy), order=order, device=device,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/numpy/array_constructors.py", line 199, in array
+    return lax.stage(object)
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 1807, in stage
+    return stage_p.bind(x)
+           ^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 829, in bind
+    return self.bind_with_trace(prev_trace, args, avals, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7186, in _stage_bind_with_trace
+    return trace.stage_value(args[0])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1406, in stage_value
+    return self.process_primitive(stage_p, [val], {})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/core.py", line 1417, in process_primitive
+    return primitive.impl(*args, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/lax/lax.py", line 7176, in _stage_impl
+    return dispatch.apply_primitive(stage_p, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/jax/_src/dispatch.py", line 90, in apply_primitive
+    outs = fun(*args)
+           ^^^^^^^^^^
+RuntimeError: Unable to initialize backend 'cuda': INTERNAL: no supported devices found for platform CUDA: Device 0: CUDA error: : CUDA_ERROR_OPERATING_SYSTEM: OS call failed or operation not supported on this OS (you may need to uninstall the failing plugin package, or set JAX_PLATFORMS=cpu to skip this backend.)
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+2026-12-31T23:40:29Z exit code 1, restart 7: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+start 23:40:41 360 designs
+23:41:57 design 281 rung 1 F -22.214 -> J 2.72438e-10 (exact 0.00000e+00) score -22.1756 gain -0.1520 moved 600 mm  360 its 77s  
+23:42:24 design 150 rung 0 F -22.252 -> J 5.33851e-10 (exact 0.00000e+00) score -21.5840 gain -0.2332 moved 400 mm  120 its 27s  
+start 23:42:51 360 designs
+23:43:29 design 151 rung 0 F -22.210 -> J 5.37481e-10 (exact 0.00000e+00) score -21.6187 gain -0.2746 moved 462 mm  120 its 38s  
+23:44:31 design 140 rung 1 F -22.571 -> J 2.99931e-10 (exact 0.00000e+00) score -22.0518 gain -0.1243 moved 323 mm  360 its 62s  
+23:47:46 design 60 rung 2 F -22.685 -> J 1.34124e-10 (exact 1.34122e-10) score -22.7340 gain -0.0017 moved 293 mm  840 its 196s  
+23:48:14 design 236 rung 0 F -22.231 -> J 2.14240e-10 (exact 0.00000e+00) score -22.3282 gain -0.0643 moved 451 mm  120 its 28s  
+23:49:16 design 149 rung 1 F -22.260 -> J 3.26531e-10 (exact 0.00000e+00) score -21.9940 gain -0.1515 moved 461 mm  360 its 62s  
+23:50:18 design 143 rung 1 F -22.484 -> J 3.52730e-10 (exact 0.00000e+00) score -21.9011 gain -0.1358 moved 405 mm  360 its 62s  
+23:51:18 design 163 rung 1 F -22.143 -> J 3.11601e-10 (exact 0.00000e+00) score -22.0796 gain -0.1908 moved 336 mm  360 its 60s  
+23:51:45 design 306 rung 0 F -22.079 -> J 3.50121e-10 (exact 0.00000e+00) score -22.0055 gain -0.2328 moved 459 mm  120 its 27s  
+23:52:15 design 244 rung 0 F -22.199 -> J 2.28413e-10 (exact 0.00000e+00) score -22.2345 gain -0.0346 moved 490 mm  120 its 29s  
+23:52:44 design 246 rung 0 F -22.183 -> J 2.34200e-10 (exact 0.00000e+00) score -22.2883 gain -0.1136 moved 649 mm  120 its 30s  
+23:53:13 design 170 rung 0 F -22.101 -> J 8.12813e-10 (exact 0.00000e+00) score -21.1437 gain -0.2133 moved 678 mm  120 its 29s  
+23:53:46 design 99 rung 0 F -21.828 -> J 3.01672e-10 (exact 0.00000e+00) score -21.9290 gain -0.0074 moved 118 mm  120 its 32s  
+23:54:12 design 173 rung 0 F -22.096 -> J 9.64873e-10 (exact 0.00000e+00) score -21.0896 gain -0.3306 moved 652 mm  120 its 26s  
+23:54:49 design 22 rung 0 F -22.278 -> J 1.74381e-10 (exact 0.00000e+00) score -22.5830 gain -0.1132 moved 296 mm  120 its 37s  
+23:55:55 design 151 rung 1 F -22.210 -> J 3.49662e-10 (exact 0.00000e+00) score -21.9525 gain -0.1789 moved 434 mm  360 its 66s  
+23:56:31 design 103 rung 0 F -21.805 -> J 3.41802e-10 (exact 0.00000e+00) score -21.8201 gain -0.0233 moved 279 mm  120 its 36s  
+23:56:56 design 179 rung 0 F -22.069 -> J 9.06945e-10 (exact 0.00000e+00) score -21.0990 gain -0.2783 moved 560 mm  120 its 24s  
+23:57:23 design 182 rung 0 F -22.060 -> J 8.49367e-10 (exact 0.00000e+00) score -21.0958 gain -0.2094 moved 602 mm  120 its 27s  
+23:57:50 design 256 rung 0 F -22.013 -> J 2.14521e-10 (exact 0.00000e+00) score -22.3946 gain -0.1320 moved 364 mm  120 its 28s  
+23:58:17 design 184 rung 0 F -22.056 -> J 7.72299e-10 (exact 0.00000e+00) score -21.1407 gain -0.1591 moved 653 mm  120 its 26s  
+23:59:23 design 168 rung 1 F -22.115 -> J 3.79649e-10 (exact 0.00000e+00) score -21.8535 gain -0.1617 moved 349 mm  360 its 66s  
+23:59:51 design 318 rung 0 F -22.058 -> J 7.53052e-10 (exact 0.00000e+00) score -21.1054 gain -0.0985 moved 477 mm  120 its 28s  
+00:00:18 design 321 rung 0 F -22.048 -> J 8.53534e-10 (exact 0.00000e+00) score -21.0210 gain -0.1395 moved 628 mm  120 its 27s  
+00:01:22 design 320 rung 1 F -22.049 -> J 3.02706e-10 (exact 0.00000e+00) score -21.9850 gain -0.0667 moved 452 mm  360 its 64s  
+00:02:23 design 193 rung 1 F -22.028 -> J 3.70871e-10 (exact 0.00000e+00) score -21.8129 gain -0.0978 moved 315 mm  360 its 61s  
+00:04:51 design 177 rung 2 F -22.071 -> J 2.64684e-10 (exact 2.63637e-10) score -22.1137 gain -0.0615 moved 344 mm  840 its 148s  
+00:05:26 design 39 rung 0 F -22.164 -> J 1.97970e-10 (exact 0.00000e+00) score -22.4686 gain -0.1257 moved 118 mm  120 its 35s  
+00:06:27 design 292 rung 1 F -22.122 -> J 3.83867e-10 (exact 0.00000e+00) score -21.8052 gain -0.1249 moved 496 mm  360 its 60s  
+00:07:01 design 135 rung 0 F -21.668 -> J 3.85736e-10 (exact 0.00000e+00) score -21.6923 gain -0.0164 moved 341 mm  120 its 34s  
+00:08:16 design 93 rung 1 F -21.892 -> J 2.63967e-10 (exact 0.00000e+00) score -22.0607 gain -0.0055 moved 157 mm  360 its 75s  
+00:08:54 design 44 rung 0 F -22.138 -> J 2.25826e-10 (exact 0.00000e+00) score -22.2236 gain -0.0126 moved 74 mm  120 its 38s  
+00:10:10 design 38 rung 1 F -22.168 -> J 1.70928e-10 (exact 0.00000e+00) score -22.5169 gain -0.0272 moved 472 mm  360 its 76s  
+00:12:34 design 190 rung 3 F -22.032 -> J 2.48566e-10 (exact 2.48565e-10) score -22.1180 gain -0.0027 moved 262 mm  1305 its 144s  
+00:15:12 design 337 rung 3 F -22.016 -> J 2.28557e-10 (exact 2.28554e-10) score -22.2084 gain -0.0091 moved 331 mm  1377 its 159s  
+00:18:05 design 5 rung 2 F -22.602 -> J 1.24307e-10 (exact 1.24205e-10) score -22.8175 gain -0.0093 moved 216 mm  840 its 173s  
+00:18:18 design 190 rung 4 F -22.032 -> J 2.48566e-10 (exact 2.48565e-10) score -22.1153 gain 0.0000 moved 262 mm  1305 its 13s  
+00:18:30 design 65 rung 3 F -22.241 -> J 1.96274e-10 (exact 1.96283e-10) score -22.3515 gain 0.0000 moved 220 mm  754 its 12s  
+00:18:41 design 65 rung 4 F -22.241 -> J 1.96274e-10 (exact 1.96283e-10) score -22.3515 gain 0.0000 moved 220 mm  757 its 11s  
+00:18:55 design 66 rung 5 F -22.233 -> J 1.47705e-10 (exact 1.47720e-10) score -22.6358 gain -0.0000 moved 388 mm  1870 its 14s  
+00:21:30 design 341 rung 2 F -21.782 -> J 5.74629e-10 (exact 5.73485e-10) score -21.3299 gain -0.0526 moved 545 mm  840 its 155s  
+00:23:57 design 341 rung 3 F -21.782 -> J 5.61579e-10 (exact 5.62446e-10) score -21.3124 gain -0.0121 moved 535 mm  1439 its 147s  
+00:25:02 design 359 rung 1 F -21.211 -> J 5.64036e-10 (exact 0.00000e+00) score -21.2995 gain -0.0036 moved 225 mm  360 its 64s  
+00:27:22 design 358 rung 2 F -21.308 -> J 5.24552e-10 (exact 5.24550e-10) score -21.3695 gain -0.0010 moved 291 mm  840 its 141s  
+00:28:22 design 358 rung 3 F -21.308 -> J 5.24447e-10 (exact 5.24480e-10) score -21.3688 gain -0.0001 moved 296 mm  1035 its 59s  
+00:29:32 design 354 rung 3 F -21.392 -> J 4.78573e-10 (exact 4.78588e-10) score -21.4602 gain -0.0000 moved 354 mm  1005 its 71s  
+00:32:01 design 146 rung 2 F -22.348 -> J 2.97327e-10 (exact 2.92019e-10) score -21.9905 gain -0.0543 moved 521 mm  840 its 149s  
+00:35:12 design 146 rung 3 F -22.348 -> J 2.21715e-10 (exact 2.21718e-10) score -22.2503 gain -0.0207 moved 528 mm  1469 its 191s  
+00:41:25 design 4 rung 3 F -22.649 -> J 1.18790e-10 (exact 1.18801e-10) score -22.8579 gain -0.0042 moved 292 mm  1787 its 330s  {'valid': True, 'Q': 1.19989e-10, 'new_best': True, 'file': '/workspace/candidates/20270101T004125Z_1.199890e-10'}
+00:41:36 design 349 rung 4 F -21.527 -> J 4.41534e-10 (exact 4.41556e-10) score -21.5408 gain 0.0000 moved 471 mm  1801 its 11s  
+00:41:50 design 148 rung 6 F -22.269 -> J 2.20855e-10 (exact 2.20834e-10) score -22.2335 gain 0.0000 moved 441 mm  1472 its 14s  
+00:47:07 design 229 rung 3 F -22.280 -> J 1.90366e-10 (exact 1.89500e-10) score -22.4117 gain -0.0297 moved 272 mm  1800 its 317s  
+00:47:19 design 151 rung 6 F -22.210 -> J 2.34798e-10 (exact 2.34803e-10) score -22.1723 gain 0.0000 moved 312 mm  1873 its 12s  
+00:49:50 design 323 rung 2 F -22.035 -> J 2.79250e-10 (exact 2.78118e-10) score -22.0787 gain -0.0798 moved 500 mm  840 its 151s  
+00:50:02 design 359 rung 6 F -21.211 -> J 5.61022e-10 (exact 5.61053e-10) score -21.3013 gain -0.0000 moved 277 mm  2229 its 12s  
+00:52:24 design 81 rung 2 F -21.954 -> J 2.55785e-10 (exact 2.55799e-10) score -22.0870 gain -0.0003 moved 194 mm  840 its 142s  
+00:52:30 design 292 rung 4 F -22.122 -> J 3.54220e-10 (exact 3.54220e-10) score -21.7611 gain 0.0000 moved 492 mm  617 its 7s  
+00:52:44 design 115 rung 3 F -21.750 -> J 2.53775e-10 (exact 2.53785e-10) score -22.0946 gain -0.0000 moved 281 mm  671 its 14s  

@@ -1,0 +1,21 @@
+start 2026-12-31T20:59:11Z ['code/hop.py', 'runs/hop_a', '7003', '40', '1.26e-10', 'runs/pol_d/results.jsonl', 'runs/pol_c/results.jsonl', 'runs/pol_arr/results.jsonl'] trial 0
+20:59:59 0 pool 32 best 1.21234e-10 last J 1.21397e-10 noise full 48s {'noise': [1, 1, 0]} 
+21:01:28 1 pool 34 best 1.21234e-10 last J 1.21209e-10 noise full 37s {'noise': [2, 2, 1]} {'valid': True, 'Q': 1.22422e-10, 'new_best': True, 'file': '/workspace/candidates/20261231T210128Z_1.224220e-10'}
+21:05:38 10 pool 49 best 1.21207e-10 last J 1.21269e-10 noise full 26s {'noise': [5, 5, 2], 'scale': [1, 0, 0], 'repar': [1, 0, 0], 'current': [1, 1, 0], 'swap': [1, 1, 1], 'rigid': [2, 1, 0]} 
+21:08:16 11 pool 50 best 1.21207e-10 last J 1.21198e-10 rigid full 39s {'noise': [5, 5, 2], 'scale': [1, 0, 0], 'repar': [1, 0, 0], 'current': [1, 1, 0], 'swap': [1, 1, 1], 'rigid': [3, 2, 1]} {'valid': True, 'Q': 1.22411e-10, 'new_best': True, 'file': '/workspace/candidates/20261231T210815Z_1.224110e-10'}
+start 2026-12-31T21:14:03Z ['code/hop.py', 'runs/hop_a', '7003', '40', '1.26e-10', 'runs/pol_d/results.jsonl', 'runs/pol_c/results.jsonl', 'runs/pol_arr/results.jsonl'] trial 20
+21:14:40 20 pool 60 best 1.21143e-10 last J 1.21331e-10 repar full 37s {'repar': [1, 1, 0]} 
+21:19:23 30 pool 60 best 1.21141e-10 last J 1.36820e-10 repar cut 9s {'repar': [4, 3, 0], 'rigid': [1, 0, 0], 'noise': [4, 3, 0], 'current': [1, 0, 0], 'blend': [1, 1, 1]} 
+start 2026-12-31T21:23:30Z ['code/hop.py', 'runs/hop_a', '7003', '40', '1.26e-10', 'runs/pol_d/results.jsonl', 'runs/pol_c/results.jsonl', 'runs/pol_arr/results.jsonl'] trial 38
+21:24:59 40 pool 60 best 1.21141e-10 last J 1.31622e-10 noise cut 10s {'noise': [3, 2, 1]} 
+21:29:57 50 pool 60 best 1.21141e-10 last J 1.42054e-10 rigid cut 9s {'noise': [8, 7, 3], 'rigid': [3, 2, 1], 'repar': [1, 0, 0], 'current': [1, 0, 0]} 
+21:33:12 53 pool 60 best 1.21109e-10 last J 1.21109e-10 rigid full 73s {'noise': [8, 7, 3], 'rigid': [5, 4, 2], 'repar': [1, 0, 0], 'current': [2, 1, 1]} {'valid': True, 'Q': 1.2232e-10, 'new_best': True, 'file': '/workspace/candidates/20261231T213311Z_1.223200e-10'}
+21:39:37 60 pool 60 best 1.21085e-10 last J 1.21306e-10 noise full 42s {'noise': [14, 12, 5], 'rigid': [5, 4, 2], 'repar': [1, 0, 0], 'current': [3, 2, 2]} 
+21:49:52 70 pool 60 best 1.21085e-10 last J 1.21381e-10 blend full 32s {'noise': [19, 16, 8], 'rigid': [5, 4, 2], 'repar': [4, 1, 0], 'current': [3, 2, 2], 'scale': [1, 1, 1], 'blend': [1, 1, 1]} 
+21:54:33 80 pool 60 best 1.21085e-10 last J 1.34852e-10 rigid cut 12s {'noise': [20, 17, 8], 'rigid': [10, 6, 2], 'repar': [5, 1, 0], 'current': [3, 2, 2], 'scale': [3, 1, 1], 'blend': [1, 1, 1], 'swap': [1, 1, 0]} 
+22:01:07 90 pool 60 best 1.21080e-10 last J 1.21222e-10 blend full 68s {'noise': [24, 20, 9], 'rigid': [13, 6, 2], 'repar': [5, 1, 0], 'current': [4, 2, 2], 'scale': [4, 1, 1], 'blend': [2, 2, 2], 'swap': [1, 1, 0]} 
+22:09:16 100 pool 60 best 1.21080e-10 last J 1.21179e-10 noise full 37s {'noise': [30, 25, 11], 'rigid': [14, 7, 2], 'repar': [8, 1, 0], 'current': [4, 2, 2], 'scale': [4, 1, 1], 'blend': [2, 2, 2], 'swap': [1, 1, 0]} 
+22:14:01 110 pool 60 best 1.21080e-10 last J 1.21427e-10 noise full 46s {'noise': [32, 26, 11], 'rigid': [16, 8, 3], 'repar': [9, 1, 0], 'current': [6, 4, 4], 'scale': [5, 1, 1], 'blend': [2, 2, 2], 'swap': [3, 3, 1]} 
+22:15:30 111 pool 60 best 1.21044e-10 last J 1.21044e-10 noise full 39s {'noise': [33, 27, 12], 'rigid': [16, 8, 3], 'repar': [9, 1, 0], 'current': [6, 4, 4], 'scale': [5, 1, 1], 'blend': [2, 2, 2], 'swap': [3, 3, 1]} {'valid': True, 'Q': 1.22255e-10, 'new_best': True, 'file': '/workspace/candidates/20261231T221530Z_1.222550e-10'}
+22:20:01 120 pool 60 best 1.21044e-10 last J 1.21252e-10 noise full 49s {'noise': [38, 31, 13], 'rigid': [16, 8, 3], 'repar': [10, 1, 0], 'current': [7, 4, 4], 'scale': [6, 1, 1], 'blend': [2, 2, 2], 'swap': [4, 4, 1]} 
+22:25:20 130 pool 60 best 1.21044e-10 last J 1.14527e-09 scale cut 12s {'noise': [42, 35, 15], 'rigid': [18, 8, 3], 'repar': [10, 1, 0], 'current': [8, 4, 4], 'scale': [7, 1, 1], 'blend': [3, 3, 2], 'swap': [5, 5, 1]} 

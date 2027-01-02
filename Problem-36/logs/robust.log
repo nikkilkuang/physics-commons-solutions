@@ -1,0 +1,10 @@
+256 nodes per coil, 32 x 64 surface points: J = 1.212819650395e-10  max |B.n|/B = 5.7007e-05  (1 s)
+512 nodes per coil, 64 x 128 surface points: J = 1.212819660270e-10  max |B.n|/B = 5.6511e-05  (15 s)
+1024 nodes per coil, 128 x 256 surface points: J = 1.212819660274e-10  max |B.n|/B = 5.7233e-05  (113 s)
+2048 nodes per coil, 192 x 384 surface points: J = 1.212819660269e-10  max |B.n|/B = 5.7317e-05  (903 s)
+rms displacement 0.01 mm (rigid + 3 harmonics): J median 1.43e-10, range 1.35e-10 to 2.05e-10
+rms displacement 0.03 mm (rigid + 3 harmonics): J median 4.16e-10, range 1.94e-10 to 1.29e-09
+rms displacement 0.10 mm (rigid + 3 harmonics): J median 1.97e-09, range 9.39e-10 to 1.01e-08
+rms displacement 0.30 mm (rigid + 3 harmonics): J median 2.22e-08, range 5.33e-09 to 9.64e-08
+rms displacement 1.00 mm (rigid + 3 harmonics): J median 2.60e-07, range 7.06e-08 to 8.69e-07
+rms displacement 3.00 mm (rigid + 3 harmonics): J median 2.82e-06, range 6.50e-07 to 9.12e-06

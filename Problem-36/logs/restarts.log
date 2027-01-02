@@ -1,0 +1,129 @@
+2026-12-31T15:28:27Z exit code 1, restart 1: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+2026-12-31T15:28:36Z exit code 1, restart 2: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+2026-12-31T15:28:45Z exit code 1, restart 3: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+2026-12-31T15:28:56Z exit code 1, restart 4: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+2026-12-31T15:29:06Z exit code 1, restart 5: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+2026-12-31T15:29:15Z exit code 1, restart 6: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+2026-12-31T15:29:25Z exit code 1, restart 7: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+2026-12-31T15:29:34Z exit code 1, restart 8: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+2026-12-31T15:29:43Z exit code 1, restart 9: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+2026-12-31T15:29:53Z exit code 1, restart 10: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+2026-12-31T15:30:02Z exit code 1, restart 11: python code/evo7.py runs/hifi_a 9501 40 runs/hifi_a.json
+2026-12-31T23:32:03Z exit code 1, restart 1: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:03Z exit code 134, restart 1: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:04Z exit code 134, restart 1: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:13Z exit code 134, restart 2: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:13Z exit code 134, restart 2: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:14Z exit code 1, restart 2: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:23Z exit code 134, restart 3: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:23Z exit code 134, restart 3: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:23Z exit code 134, restart 3: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:33Z exit code 1, restart 4: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:33Z exit code 134, restart 4: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:33Z exit code 134, restart 4: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:43Z exit code 134, restart 5: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:43Z exit code 134, restart 5: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:43Z exit code 134, restart 5: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:53Z exit code 134, restart 6: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:53Z exit code 134, restart 6: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:32:54Z exit code 1, restart 6: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:33:03Z exit code 134, restart 7: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:33:04Z exit code 134, restart 7: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:33:04Z exit code 1, restart 7: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:33:13Z exit code 134, restart 8: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:33:13Z exit code 1, restart 8: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:33:23Z exit code 134, restart 9: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:33:32Z exit code 134, restart 10: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:33:41Z exit code 134, restart 11: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:33:50Z exit code 134, restart 12: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:33:59Z exit code 134, restart 13: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:34:08Z exit code 134, restart 14: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:34:17Z exit code 134, restart 15: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:34:27Z exit code 134, restart 16: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:34:36Z exit code 134, restart 17: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:34:46Z exit code 134, restart 18: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:34:46Z exit code 134, restart 1: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:34:57Z exit code 134, restart 2: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:34:57Z exit code 134, restart 19: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:35:07Z exit code 134, restart 20: python code/race7.py runs/race_a 40 runs/desc_b/x7e.npy
+2026-12-31T23:39:18Z exit code 134, restart 1: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:19Z exit code 134, restart 1: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:19Z exit code 134, restart 1: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:19Z exit code 134, restart 1: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:19Z exit code 134, restart 1: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:19Z exit code 134, restart 1: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:32Z exit code 134, restart 2: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:32Z exit code 1, restart 2: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:32Z exit code 134, restart 1: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:32Z exit code 134, restart 2: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:32Z exit code 1, restart 2: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:44Z exit code 134, restart 2: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:44Z exit code 1, restart 3: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:44Z exit code 134, restart 3: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:44Z exit code 1, restart 3: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:44Z exit code 134, restart 2: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:44Z exit code 1, restart 3: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:56Z exit code 134, restart 4: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:56Z exit code 134, restart 4: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:56Z exit code 134, restart 4: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:39:56Z exit code 1, restart 3: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:06Z exit code 134, restart 4: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:07Z exit code 1, restart 5: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:07Z exit code 1, restart 5: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:17Z exit code 134, restart 6: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:17Z exit code 134, restart 5: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:17Z exit code 1, restart 6: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:18Z exit code 134, restart 5: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:28Z exit code 134, restart 6: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:28Z exit code 134, restart 6: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:29Z exit code 1, restart 7: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:29Z exit code 1, restart 7: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:39Z exit code 134, restart 8: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:40Z exit code 134, restart 7: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:49Z exit code 134, restart 8: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:40:50Z exit code 1, restart 9: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:41:00Z exit code 134, restart 10: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:41:00Z exit code 1, restart 9: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:41:09Z exit code 134, restart 10: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:41:10Z exit code 134, restart 11: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:41:19Z exit code 134, restart 11: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:41:19Z exit code 1, restart 12: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:41:29Z exit code 134, restart 13: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:41:39Z exit code 134, restart 14: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:41:48Z exit code 134, restart 15: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:41:57Z exit code 134, restart 16: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:42:07Z exit code 134, restart 17: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:42:17Z exit code 134, restart 18: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:42:25Z exit code 134, restart 19: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2026-12-31T23:42:34Z exit code 134, restart 20: python code/race7.py runs/race_b 40 pool:runs/race_b/start_pool.npz
+2027-01-01T01:09:29Z exit code 1, restart 1: python code/deepsearch.py runs/deep_b 0 2 40 runs/deep_b/pool.npz
+2027-01-01T01:09:29Z exit code 1, restart 1: python code/deepsearch.py runs/deep_b 1 2 40 runs/deep_b/pool.npz
+2027-01-01T01:09:36Z exit code 1, restart 2: python code/deepsearch.py runs/deep_b 0 2 40 runs/deep_b/pool.npz
+2027-01-01T01:09:36Z exit code 1, restart 2: python code/deepsearch.py runs/deep_b 1 2 40 runs/deep_b/pool.npz
+2027-01-01T01:09:43Z exit code 1, restart 3: python code/deepsearch.py runs/deep_b 0 2 40 runs/deep_b/pool.npz
+2027-01-01T01:09:43Z exit code 1, restart 3: python code/deepsearch.py runs/deep_b 1 2 40 runs/deep_b/pool.npz
+2027-01-01T01:09:50Z exit code 1, restart 4: python code/deepsearch.py runs/deep_b 0 2 40 runs/deep_b/pool.npz
+2027-01-01T01:09:50Z exit code 1, restart 4: python code/deepsearch.py runs/deep_b 1 2 40 runs/deep_b/pool.npz
+2027-01-01T02:03:13Z exit code 1, restart 1: python code/deephop.py runs/hop_b 1 2 40 20270101
+2027-01-01T02:57:24Z exit code 1, restart 1: python code/ghostramp.py runs/gr_a 1 2 48 runs/gr_a/pool.npz
+2027-01-01T02:58:44Z exit code 1, restart 1: python code/ghostramp.py runs/gr_a 0 2 48 runs/gr_a/pool.npz
+2027-01-01T02:59:46Z exit code 1, restart 2: python code/ghostramp.py runs/gr_a 1 2 48 runs/gr_a/pool.npz
+2027-01-01T04:53:06Z exit code 1, restart 1: python code/ghostramp.py runs/fo_a 0 2 48 hop:70:runs/gr_a,runs/gh_test2,runs/gh_t3,runs/gh_a,runs/rc_a,runs/rc_b
+2027-01-01T05:30:42Z exit code 1, restart 1: python code/ghostramp.py runs/th_d 1 2 48 hop:63:runs/gr_a,runs/gh_a,runs/rc_a,runs/rc_b,runs/gh_test2,runs/gh_t3
+2027-01-01T05:31:05Z exit code 1, restart 2: python code/ghostramp.py runs/th_d 1 2 48 hop:63:runs/gr_a,runs/gh_a,runs/rc_a,runs/rc_b,runs/gh_test2,runs/gh_t3
+2027-01-01T05:31:28Z exit code 1, restart 3: python code/ghostramp.py runs/th_d 1 2 48 hop:63:runs/gr_a,runs/gh_a,runs/rc_a,runs/rc_b,runs/gh_test2,runs/gh_t3
+2027-01-01T05:31:51Z exit code 1, restart 4: python code/ghostramp.py runs/th_d 1 2 48 hop:63:runs/gr_a,runs/gh_a,runs/rc_a,runs/rc_b,runs/gh_test2,runs/gh_t3
+2027-01-02T02:08:14Z exit code 1, restart 1: python code/deephop.py runs/hop_d 0 2 48 20270102
+2027-01-02T02:08:14Z exit code 1, restart 1: python code/deephop.py runs/hop_d 1 2 48 20270102
+2027-01-02T02:08:22Z exit code 1, restart 2: python code/deephop.py runs/hop_d 0 2 48 20270102
+2027-01-02T02:08:22Z exit code 1, restart 2: python code/deephop.py runs/hop_d 1 2 48 20270102
+2027-01-02T02:08:30Z exit code 1, restart 3: python code/deephop.py runs/hop_d 0 2 48 20270102
+2027-01-02T02:08:30Z exit code 1, restart 3: python code/deephop.py runs/hop_d 1 2 48 20270102
+2027-01-02T02:08:38Z exit code 1, restart 4: python code/deephop.py runs/hop_d 0 2 48 20270102
+2027-01-02T02:08:38Z exit code 1, restart 4: python code/deephop.py runs/hop_d 1 2 48 20270102
+2027-01-02T02:08:47Z exit code 1, restart 5: python code/deephop.py runs/hop_d 1 2 48 20270102
+2027-01-02T02:08:47Z exit code 1, restart 5: python code/deephop.py runs/hop_d 0 2 48 20270102
+2027-01-02T02:08:57Z exit code 1, restart 6: python code/deephop.py runs/hop_d 1 2 48 20270102
+2027-01-02T02:08:57Z exit code 1, restart 6: python code/deephop.py runs/hop_d 0 2 48 20270102
+2027-01-02T02:09:07Z exit code 1, restart 7: python code/deephop.py runs/hop_d 1 2 48 20270102
+2027-01-02T02:09:07Z exit code 1, restart 7: python code/deephop.py runs/hop_d 0 2 48 20270102

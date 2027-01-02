@@ -1,0 +1,40 @@
+analysis/known_true.npz below FMAX 14020 even windings 2336
+analysis/elite_true.npz below FMAX 2403 even windings 201
+distinct designs 1463 in 48 arrangements; T = (array([2, 3, 4, 5, 6, 7, 8, 9]), array([  1,  58,  23, 360, 642, 320,  56,   3])) 99 s
+single flips 21781 108 s
+starts 15458 from 1355 designs, 119 s
+181 s started 3129 finished 11 linked again 74 best -20.390  0.22 Mit
+242 s started 6516 finished 17 linked again 175 best -20.473  0.45 Mit
+302 s started 10031 finished 44 linked again 263 best -20.568  0.68 Mit
+363 s started 13404 finished 128 linked again 327 best -20.568  0.91 Mit
+423 s started 15458 finished 310 linked again 380 best -20.726  1.09 Mit
+finished 325, unlinked 325, 432 s, 1.09 Mit
+F -20.726 1,2 0,0 0,0 0,0 lengths [13.05  4.23  4.02  2.77] cur [1.   1.4  1.5  0.54]  from F -21.27 T 3 (analysis/known_true.npz flips (0.522, 2))
+F -20.602 1,2 0,0 0,0 0,0 lengths [15.01  3.62  2.74  2.72] cur [1.   1.5  1.19 1.5 ]  from F -21.33 T 6 (analysis/known_true.npz flips (1.761, 5))
+F -20.568 1,2 0,0 0,0 0,0 lengths [12.98  4.21  3.86  3.04] cur [1.   1.5  1.5  0.56]  from F -21.54 T 5 (analysis/known_true.npz flips (1.492, 4))
+F -20.443 1,2 0,0 0,0 0,0 lengths [14.53  4.08  2.75  2.72] cur [1.   1.11 0.75 1.11]  from F -21.31 T 6 (analysis/known_true.npz flips (1.276, 4))
+F -20.380 1,2 0,0 0,0 0,0 lengths [12.9   4.23  4.03  2.93] cur [1.   1.13 0.5  0.75]  from F -21.35 T 3 (analysis/known_true.npz flips (0.597, 2))
+F -20.368 1,2 0,0 0,0 0,0 lengths [12.88  3.98  3.67  3.56] cur [1.   1.37 0.51 0.92]  from F -21.41 T 5 (analysis/known_true.npz flips (1.513, 4))
+F -20.353 1,2 0,0 0,0 0,0 lengths [13.67  3.96  3.66  2.79] cur [1.   1.41 0.5  1.5 ]  from F -22.06 T 5 (analysis/known_true.npz flips (1.021, 2))
+F -20.338 1,2 0,0 0,0 0,0 lengths [13.32  4.    3.69  3.08] cur [1.   1.5  0.54 1.5 ]  from F -21.37 T 3 (analysis/known_true.npz flips (0.677, 2))
+F -20.273 1,2 0,0 0,0 0,0 lengths [13.26  4.24  3.86  2.72] cur [1.   0.79 1.18 0.5 ]  from F -21.58 T 5 (analysis/known_true.npz flips (0.971, 2))
+F -20.262 1,2 0,0 0,0 0,0 lengths [12.02  5.61  3.71  2.74] cur [1.   0.5  0.83 1.23]  from F -21.68 T 5 (analysis/known_true.npz flips (1.109, 3))
+F -20.200 1,2 0,0 0,0 0,0 lengths [14.46  3.55  3.31  2.76] cur [1.   0.5  1.5  1.45]  from F -22.01 T 6 (analysis/known_true.npz flips (1.454, 4))
+F -20.184 1,2 0,0 0,0 0,0 lengths [13.21  3.8   3.6   3.48] cur [1.   1.5  0.53 1.5 ]  from F -21.35 T 5 (analysis/known_true.npz flips (1.301, 2))
+F -20.101 1,2 0,0 0,0 0,0 lengths [12.15  5.28  3.66  2.99] cur [1.   1.31 0.88 0.5 ]  from F -21.44 T 5 (analysis/elite_true.npz flips (1.131, 3))
+F -20.089 1,2 0,0 0,0 0,0 lengths [13.74  3.95  3.65  2.75] cur [1.   0.55 1.5  1.5 ]  from F -21.35 T 5 (analysis/known_true.npz flips (1.031, 2))
+F -19.990 1,2 0,0 0,0 0,0 lengths [12.48  4.6   4.12  2.89] cur [1.   0.51 1.5  1.46]  from F -21.87 T 7 (analysis/known_true.npz flips (1.561, 5))
+F -19.917 1,2 0,0 0,0 0,0 lengths [13.63  4.    3.72  2.74] cur [1.   0.59 1.36 1.5 ]  from F -21.54 T 3 (analysis/known_true.npz flips (1.019, 2))
+F -19.910 1,2 0,0 0,0 0,0 lengths [15.7   2.92  2.74  2.72] cur [1.   0.67 0.98 1.  ]  from F -21.40 T 6 (analysis/known_true.npz flips (0.581, 3))
+F -19.873 1,2 0,0 0,0 0,0 lengths [12.39  5.47  3.26  2.96] cur [1.   0.5  0.92 1.38]  from F -21.49 T 5 (analysis/known_true.npz flips (0.906, 3))
+F -19.843 1,2 0,0 0,0 0,0 lengths [15.54  3.04  2.78  2.72] cur [1.   1.   0.67 1.  ]  from F -21.31 T 6 (analysis/known_true.npz flips (1.83, 4))
+F -19.791 1,2 0,0 0,0 0,0 lengths [13.7   3.64  3.59  3.15] cur [1.   1.46 0.5  1.5 ]  from F -21.35 T 5 (analysis/known_true.npz flips (1.301, 2))
+F -19.670 1,2 0,0 0,0 0,0 lengths [13.89  3.77  3.46  2.96] cur [1.   1.39 0.55 1.5 ]  from F -21.27 T 3 (analysis/known_true.npz flips (0.493, 2))
+F -19.591 1,2 0,0 0,0 0,0 lengths [14.47  3.87  3.03  2.72] cur [1.   1.49 1.04 1.5 ]  from F -21.48 T 6 (analysis/known_true.npz flips (1.149, 4))
+F -19.584 1,2 0,0 0,0 0,0 lengths [12.73  3.9   3.87  3.59] cur [1.   0.67 1.   0.5 ]  from F -21.58 T 6 (analysis/known_true.npz flips (1.395, 3))
+F -19.397 1,2 0,0 0,0 0,0 lengths [15.83  2.8   2.73  2.72] cur [1.   1.   1.   0.67]  from F -21.53 T 6 (analysis/known_true.npz flips (1.269, 2))
+F -19.394 1,2 0,0 0,0 0,0 lengths [13.87  3.92  3.58  2.72] cur [1.   0.83 1.24 0.5 ]  from F -21.57 T 5 (analysis/known_true.npz flips (1.22, 3))
+F -19.351 1,2 0,0 0,0 0,0 lengths [13.68  3.92  3.74  2.74] cur [1.   0.89 1.33 0.51]  from F -21.53 T 5 (analysis/known_true.npz flips (1.191, 3))
+F -19.324 1,2 0,0 0,0 0,0 lengths [14.23  3.64  3.41  2.81] cur [1.  1.5 0.6 1.5]  from F -21.98 T 7 (analysis/known_true.npz flips (1.338, 4))
+F -19.299 1,2 0,0 0,0 0,0 lengths [14.92  3.33  3.11  2.72] cur [1.   1.5  1.49 0.88]  from F -21.39 T 6 (analysis/known_true.npz flips (1.619, 4))
+F -19.298 1,2 0,0 0,0 0,0 lengths [15.86  2.77  2.73  2.73] cur [1.   1.   0.67 1.  ]  from F -22.00 T 6 (analysis/known_true.npz flips (1.672, 3))

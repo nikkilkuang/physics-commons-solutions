@@ -1,0 +1,52 @@
+ghost designs 4632
+17 s: 200 ghost designs, 5 with unlinked versions, 23 starts
+30 s: 400 ghost designs, 32 with unlinked versions, 154 starts
+42 s: 600 ghost designs, 68 with unlinked versions, 319 starts
+53 s: 800 ghost designs, 97 with unlinked versions, 461 starts
+66 s: 1000 ghost designs, 128 with unlinked versions, 612 starts
+78 s: 1200 ghost designs, 161 with unlinked versions, 760 starts
+90 s: 1400 ghost designs, 188 with unlinked versions, 893 starts
+103 s: 1600 ghost designs, 216 with unlinked versions, 1028 starts
+115 s: 1800 ghost designs, 256 with unlinked versions, 1219 starts
+127 s: 2000 ghost designs, 290 with unlinked versions, 1373 starts
+139 s: 2200 ghost designs, 322 with unlinked versions, 1565 starts
+152 s: 2400 ghost designs, 361 with unlinked versions, 1734 starts
+162 s: 2600 ghost designs, 415 with unlinked versions, 2009 starts
+174 s: 2800 ghost designs, 459 with unlinked versions, 2237 starts
+186 s: 3000 ghost designs, 508 with unlinked versions, 2431 starts
+197 s: 3200 ghost designs, 546 with unlinked versions, 2609 starts
+209 s: 3400 ghost designs, 593 with unlinked versions, 2795 starts
+221 s: 3600 ghost designs, 643 with unlinked versions, 3036 starts
+233 s: 3800 ghost designs, 698 with unlinked versions, 3296 starts
+244 s: 4000 ghost designs, 756 with unlinked versions, 3594 starts
+256 s: 4200 ghost designs, 807 with unlinked versions, 3881 starts
+267 s: 4400 ghost designs, 866 with unlinked versions, 4091 starts
+279 s: 4600 ghost designs, 923 with unlinked versions, 4358 starts
+starts 4385 from 932 ghost designs, 281 s
+344 s started 3336 finished 64 best -20.519  0.23 Mit
+finished 143, unlinked 94, 391 s, 0.33 Mit
+F -20.194 1,1,1,0 lengths [7.12 6.43 5.94 4.6 ] cur [1.   1.5  0.5  0.52]  ghost F_g -20.61
+F -20.163 1,0,0,0 lengths [11.47  7.14  2.75  2.72] cur [1.   1.02 0.5  0.68]  ghost F_g -20.50
+F -20.014 1,1,1,0 lengths [7.45 7.22 6.28 3.14] cur [1.  0.5 0.6 1.5]  ghost F_g -20.44
+F -19.881 1,1,1,0 lengths [7.58 7.2  6.1  3.21] cur [1.   0.5  0.56 1.48]  ghost F_g -20.45
+F -19.856 1,1,1,0 lengths [7.51 7.11 6.7  2.77] cur [1.   0.5  1.5  0.84]  ghost F_g -20.56
+F -19.851 1,1,1,0 lengths [7.43 6.84 6.65 3.17] cur [1.   1.5  0.73 0.5 ]  ghost F_g -20.52
+F -19.804 1,1,1,0 lengths [7.28 7.2  6.62 3.  ] cur [1.   0.65 1.5  0.5 ]  ghost F_g -20.39
+F -19.771 1,0,0,0 lengths [12.21  6.39  2.77  2.72] cur [1.   1.5  1.43 0.71]  ghost F_g -20.42
+F -19.744 1,0,0,0 lengths [13.75  3.87  3.63  2.83] cur [1.   0.67 0.99 0.5 ]  ghost F_g -21.22
+F -19.712 1,1,1,0 lengths [7.15 6.77 5.78 4.39] cur [1.   0.5  1.5  0.56]  ghost F_g -20.24
+F -19.712 1,1,1,0 lengths [7.36 7.07 6.61 3.04] cur [1.   1.5  1.47 0.53]  ghost F_g -20.57
+F -19.665 1,0,0,0 lengths [15.    3.34  3.01  2.73] cur [1.  1.5 0.5 1.5]  ghost F_g -20.82
+F -19.633 1,0,0,0 lengths [10.18  5.98  4.17  3.75] cur [1.   0.57 1.5  0.54]  ghost F_g -21.35
+F -19.613 1,0,0,0 lengths [14.45  3.55  3.36  2.73] cur [1.   0.5  0.67 1.  ]  ghost F_g -20.94
+F -19.503 1,1,1,0 lengths [7.33 7.05 6.69 3.02] cur [1.  0.5 1.  1.5]  ghost F_g -20.45
+F -19.501 1,1,1,0 lengths [7.58 7.1  6.44 2.97] cur [1.   1.29 0.5  0.58]  ghost F_g -20.59
+F -19.472 1,0,0,0 lengths [13.54  4.21  3.61  2.72] cur [1.   0.87 1.31 0.5 ]  ghost F_g -20.56
+F -19.470 1,0,0,0 lengths [9.95 5.6  4.58 3.95] cur [1.   0.54 1.39 0.54]  ghost F_g -21.35
+F -19.423 1,0,0,0 lengths [10.84  5.83  3.92  3.49] cur [1.   0.93 0.5  1.39]  ghost F_g -20.31
+F -19.422 1,0,0,0 lengths [11.15  7.47  2.74  2.73] cur [1.   1.   0.58 0.67]  ghost F_g -20.50
+F -19.385 1,0,0,0 lengths [12.45  4.96  3.47  3.21] cur [1.   1.5  0.55 0.6 ]  ghost F_g -20.43
+F -19.367 1,1,1,0 lengths [7.35 6.62 6.4  3.71] cur [1.   0.52 0.5  0.52]  ghost F_g -20.49
+F -19.333 1,0,0,0 lengths [13.07  4.47  3.82  2.72] cur [1.   0.83 1.24 0.5 ]  ghost F_g -21.26
+F -19.302 1,0,0,0 lengths [12.05  4.92  3.66  3.45] cur [1.  1.5 0.5 0.6]  ghost F_g -20.16
+F -19.243 1,1,0,0 lengths [9.21 8.65 3.35 2.88] cur [1.  0.7 1.5 0.5]  ghost F_g -20.91

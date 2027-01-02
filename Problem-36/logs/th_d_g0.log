@@ -1,0 +1,4 @@
+hop: 460 parents, 26 families, first child 0
+04:54:37 0 it/s start 1 gcut 0 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 1325 done 1218 known 39 passed 0 waiting 0 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (551) | true best [] (0)
+/usr/local/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 7 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

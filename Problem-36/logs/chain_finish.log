@@ -1,0 +1,10 @@
+  start of the exact finishing, difference to the record 0.0e+00
+  finish: smooth contacts, 300 iterations, J 1.185533e-10
+Traceback (most recent call last):
+  File "/workspace/code/chain.py", line 133, in <module>
+    q = json.loads(subprocess.run([sys.executable, '-I', '/task/check.py', out], capture_output=True, text=True).stdout); json.dump(q, open(out + '/check_replay.json', 'w')); u, v = (np.array(json.load(open(f + '/coils.json'))['coils']) for f in (out, W + A['candidate'])); print('  end: Q', q.get('objective'), 'valid', q['valid'], '| registered: Q', A['Q'], '| largest coefficient difference %.1e m' % np.abs(u - v).max()); sys.exit()
+                                                                                                                                                                               ^^^^
+  File "/workspace/code/chain.py", line 133, in <genexpr>
+    q = json.loads(subprocess.run([sys.executable, '-I', '/task/check.py', out], capture_output=True, text=True).stdout); json.dump(q, open(out + '/check_replay.json', 'w')); u, v = (np.array(json.load(open(f + '/coils.json'))['coils']) for f in (out, W + A['candidate'])); print('  end: Q', q.get('objective'), 'valid', q['valid'], '| registered: Q', A['Q'], '| largest coefficient difference %.1e m' % np.abs(u - v).max()); sys.exit()
+                                                                                                                                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^
+NotADirectoryError: [Errno 20] Not a directory: '/workspace/candidates/20270101T072136Z_1.197470e-10/coils.json/coils.json'

@@ -1,0 +1,4 @@
+hop: 189 parents, 23 families
+03:16:49 226 it/s start 268 gcut 112 gknown 28 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (189) | true best [] (0)
+03:17:52 280 it/s start 356 gcut 217 gknown 81 gnew 5 ramp 42 rcut 6 rknown 0 rnew 0 queue 40 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (194) | true best [] (0)
+03:18:04 283 it/s start 395 gcut 230 gknown 82 gnew 5 ramp 82 rcut 32 rknown 0 rnew 0 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (194) | true best [] (0)

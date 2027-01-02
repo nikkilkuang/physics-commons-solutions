@@ -1,0 +1,5 @@
+61 s  {'made': 2954, 'done': 2631, 'passed': 21}  known 129  43.2 designs/s  best [-22.59 -22.42 -22.39 -22.28]  below -22: 10
+122 s  {'made': 5545, 'done': 5207, 'passed': 49}  known 249  42.6 designs/s  best [-22.59 -22.45 -22.42 -22.39]  below -22: 24
+183 s  {'made': 7994, 'done': 7672, 'passed': 70}  known 396  42.0 designs/s  best [-22.78 -22.59 -22.45 -22.42]  below -22: 37
+244 s  {'made': 10445, 'done': 10114, 'passed': 113}  known 530  41.4 designs/s  best [-22.84 -22.78 -22.59 -22.57]  below -22: 58
+end {'made': 10498, 'done': 10160, 'passed': 115}

@@ -1,0 +1,28 @@
+W0101 03:19:07.988760  347900 bfc_allocator.cc:362] GPU_0_bfc: initial shared region is 23.99GiB instead of the configured 29.62GiB; collective (lower-end) capacity is limited to it.
+coarse descent 87 s
+256 designs, 100 iterations: 4.3 s
+cross    51  F quartiles [-21.4 -19.4 -17.7] best -23.85
+rec1    130  F quartiles [-22.3 -20.5 -18.9] best -23.85
+rec1r    55  F quartiles [-19.4 -18.4 -15.1] best -23.18
+rec2b    45  F quartiles [-21.1 -19.4 -18.6] best -23.71
+rec2     64  F quartiles [-19.8 -19.  -17. ] best -23.38
+graft    12  F quartiles [-22.8 -22.  -19.9] best -23.77
+split    32  F quartiles [-17.6 -15.2 -13.4] best -19.69
+ref      29  F quartiles [-23.4 -22.8 -21.6] best -23.83
+rigid    50  F quartiles [-23.  -21.7 -20. ] best -23.85
+blend    20  F quartiles [-22.8 -20.5 -13.7] best -23.58
+noise    13  F quartiles [-22.4 -17.6 -12.1] best -23.06
+swap      8  F quartiles [-23.3 -22.8 -21.8] best -23.85
+merge     3  F quartiles [-7.8 -1.   0.4] best -14.56
+50 [-23.86 -23.59 -22.82 -20.8  -19.27] 53 s
+100 [-23.86 -23.6  -22.93 -21.08 -19.79] 85 s
+150 [-23.86 -23.6  -22.93 -21.27 -19.93] 112 s
+200 [-23.86 -23.6  -22.94 -21.31 -19.97] 137 s
+250 [-23.86 -23.6  -22.94 -21.31 -19.97] 165 s
+300 [-23.86 -23.6  -22.94 -21.33 -20.04] 194 s
+350 [-23.86 -23.6  -22.94 -21.34 -20.04] 222 s
+400 [-23.86 -23.6  -22.94 -21.35 -20.05] 250 s
+450 [-23.86 -23.6  -22.95 -21.35 -20.07] 279 s
+500 [-23.86 -23.6  -22.95 -21.35 -20.07] 302 s
+550 [-23.86 -23.6  -22.95 -21.36 -20.07] 321 s
+600 [-23.86 -23.6  -22.95 -21.36 -20.07] 351 s

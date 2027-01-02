@@ -1,0 +1,42 @@
+skipped /workspace/runs/th_calib/early.npz KeyError('x is not a file in the archive')
+36499 designs
+128/36499  35 s
+2688/36499  40 s
+5248/36499  44 s
+7808/36499  49 s
+10368/36499  54 s
+12928/36499  59 s
+15488/36499  64 s
+18048/36499  69 s
+20608/36499  74 s
+23168/36499  78 s
+25728/36499  82 s
+28288/36499  85 s
+30848/36499  89 s
+33408/36499  94 s
+35968/36499  98 s
+10321 admissible below -21.6 best [-22.8553 -22.8553 -22.8553]
+983 different designs -> runs/sm_c0/pool.npz quantiles [-22.86 -22.13 -21.78 -21.63 -21.6 ]
+33 s: 128 of 983 started, 0 cut, 53 known, 0 above, 0 new, best new []
+69 s: 236 of 983 started, 0 cut, 74 known, 25 above, 9 new, best new [-22.497 -22.481 -22.442]
+105 s: 264 of 983 started, 0 cut, 100 known, 42 above, 29 new, best new [-22.619 -22.619 -22.61 ]
+140 s: 333 of 983 started, 0 cut, 111 known, 50 above, 44 new, best new [-22.619 -22.619 -22.61 ]
+176 s: 355 of 983 started, 0 cut, 121 known, 72 above, 66 new, best new [-22.625 -22.625 -22.624]
+212 s: 424 of 983 started, 2 cut, 126 known, 85 above, 83 new, best new [-22.625 -22.625 -22.625]
+248 s: 453 of 983 started, 7 cut, 142 known, 106 above, 101 new, best new [-22.625 -22.625 -22.625]
+280 s: 505 of 983 started, 10 cut, 149 known, 111 above, 107 new, best new [-22.625 -22.625 -22.625]
+313 s: 543 of 983 started, 25 cut, 162 known, 137 above, 121 new, best new [-22.625 -22.625 -22.625]
+348 s: 602 of 983 started, 28 cut, 163 known, 157 above, 126 new, best new [-22.625 -22.625 -22.625]
+378 s: 629 of 983 started, 34 cut, 172 known, 192 above, 133 new, best new [-22.625 -22.625 -22.625]
+419 s: 691 of 983 started, 42 cut, 185 known, 227 above, 142 new, best new [-22.625 -22.625 -22.625]
+455 s: 751 of 983 started, 53 cut, 185 known, 239 above, 146 new, best new [-22.625 -22.625 -22.625]
+485 s: 781 of 983 started, 68 cut, 190 known, 284 above, 152 new, best new [-22.625 -22.625 -22.625]
+526 s: 857 of 983 started, 88 cut, 202 known, 314 above, 153 new, best new [-22.625 -22.625 -22.625]
+561 s: 917 of 983 started, 100 cut, 204 known, 327 above, 158 new, best new [-22.625 -22.625 -22.625]
+597 s: 954 of 983 started, 132 cut, 217 known, 357 above, 161 new, best new [-22.625 -22.625 -22.625]
+632 s: 983 of 983 started, 142 cut, 222 known, 368 above, 164 new, best new [-22.625 -22.625 -22.625]
+667 s: 983 of 983 started, 161 cut, 222 known, 388 above, 169 new, best new [-22.625 -22.625 -22.625]
+702 s: 983 of 983 started, 166 cut, 222 known, 397 above, 172 new, best new [-22.625 -22.625 -22.625]
+737 s: 983 of 983 started, 169 cut, 222 known, 412 above, 173 new, best new [-22.625 -22.625 -22.625]
+771 s: 983 of 983 started, 169 cut, 222 known, 414 above, 174 new, best new [-22.625 -22.625 -22.625]
+SEMI runs/sm_c0/semi.npz: 983 descents: 169 cut, 222 known, 417 converged above -22.300 (best -22.289), 175 new minima in 10 groups [-22.625, -22.585, -22.497, -22.442, -22.44, -22.421, -22.398, -22.371, -22.368, -22.339]; 0.37 Mit, 783 s

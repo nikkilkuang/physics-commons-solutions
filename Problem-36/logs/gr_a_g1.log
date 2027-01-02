@@ -1,0 +1,120 @@
+02:35:06 292 it/s start 128 gcut 0 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 | ghost best [] (0) | true best [] (0)
+02:36:07 436 it/s start 172 gcut 1 gknown 36 gnew 71 ramp 106 rcut 50 rknown 0 rnew 0 queue 803 | ghost best [-23.8623 -23.8464 -23.8442 -23.8379 -23.8332] (71) | true best [] (0)
+02:37:09 470 it/s start 206 gcut 9 gknown 49 gnew 84 ramp 230 rcut 169 rknown 1 rnew 8 queue 836 | ghost best [-23.8623 -23.8516 -23.8464 -23.8442 -23.8379] (84) | true best [-22.837  -22.8283 -22.8248 -22.8121 -22.8023 -22.7966] (8)
+02:38:10 488 it/s start 251 gcut 20 gknown 73 gnew 94 ramp 336 rcut 277 rknown 1 rnew 12 queue 872 | ghost best [-23.8623 -23.8516 -23.8464 -23.8442 -23.8379] (94) | true best [-22.837  -22.8283 -22.8283 -22.8248 -22.8121 -22.8084] (12)
+02:39:10 500 it/s start 287 gcut 62 gknown 86 gnew 105 ramp 491 rcut 418 rknown 2 rnew 18 queue 895 | ghost best [-23.8623 -23.8516 -23.8464 -23.8442 -23.8379] (113) | true best [-22.837  -22.8283 -22.8283 -22.8248 -22.8149 -22.8141] (18)
+02:40:11 507 it/s start 359 gcut 100 gknown 93 gnew 108 ramp 635 rcut 568 rknown 2 rnew 19 queue 807 | ghost best [-23.8623 -23.8569 -23.8516 -23.8464 -23.8442] (135) | true best [-22.837  -22.8313 -22.8283 -22.8283 -22.8248 -22.8149] (19)
+02:40:55 511 it/s start 413 gcut 142 gknown 97 gnew 110 ramp 738 rcut 654 rknown 2 rnew 19 queue 714 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (146) | true best [-22.837  -22.8313 -22.8289 -22.8283 -22.8283 -22.8248] (26)
+02:42:03 459 it/s start 91 gcut 26 gknown 0 gnew 1 ramp 110 rcut 46 rknown 0 rnew 0 queue 712 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (147) | true best [] (0)
+02:43:04 501 it/s start 145 gcut 77 gknown 2 gnew 5 ramp 193 rcut 145 rknown 0 rnew 0 queue 697 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (158) | true best [] (0)
+02:44:05 516 it/s start 222 gcut 145 gknown 8 gnew 6 ramp 290 rcut 226 rknown 0 rnew 0 queue 608 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (159) | true best [] (0)
+02:45:06 523 it/s start 283 gcut 220 gknown 14 gnew 7 ramp 370 rcut 325 rknown 2 rnew 2 queue 544 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (163) | true best [-22.8375 -22.821 ] (2)
+02:46:07 526 it/s start 380 gcut 303 gknown 17 gnew 7 ramp 486 rcut 418 rknown 2 rnew 2 queue 428 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (170) | true best [-22.8375 -22.821 ] (2)
+02:47:07 529 it/s start 472 gcut 384 gknown 19 gnew 8 ramp 595 rcut 533 rknown 4 rnew 8 queue 323 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (172) | true best [-22.8538 -22.8375 -22.8232 -22.821  -22.8101 -22.8093] (8)
+02:48:08 531 it/s start 549 gcut 457 gknown 20 gnew 8 ramp 728 rcut 652 rknown 4 rnew 8 queue 190 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (175) | true best [-22.8538 -22.8485 -22.8434 -22.8375 -22.8232 -22.821 ] (11)
+02:49:08 532 it/s start 622 gcut 540 gknown 21 gnew 9 ramp 868 rcut 799 rknown 9 rnew 17 queue 66 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (177) | true best [-22.9374 -22.8538 -22.8521 -22.8485 -22.8453 -22.8434] (20)
+02:50:09 534 it/s start 797 gcut 658 gknown 23 gnew 9 ramp 934 rcut 903 rknown 11 rnew 17 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (178) | true best [-22.9374 -22.8538 -22.8521 -22.8485 -22.8453 -22.8434] (20)
+02:51:10 535 it/s start 976 gcut 829 gknown 24 gnew 9 ramp 934 rcut 903 rknown 12 rnew 18 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (178) | true best [-22.9374 -22.8538 -22.8529 -22.8521 -22.8485 -22.8484] (27)
+02:52:10 536 it/s start 1163 gcut 1014 gknown 24 gnew 9 ramp 934 rcut 903 rknown 12 rnew 18 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (179) | true best [-22.9374 -22.8538 -22.8529 -22.8521 -22.8485 -22.8484] (27)
+02:53:11 537 it/s start 1369 gcut 1227 gknown 24 gnew 9 ramp 934 rcut 903 rknown 12 rnew 19 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (180) | true best [-22.9374 -22.8538 -22.8529 -22.8521 -22.8485 -22.8484] (28)
+02:54:11 538 it/s start 1563 gcut 1413 gknown 25 gnew 9 ramp 934 rcut 903 rknown 12 rnew 19 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (181) | true best [-22.9374 -22.8538 -22.8529 -22.8521 -22.8485 -22.8484] (28)
+02:54:56 539 it/s start 1717 gcut 1555 gknown 25 gnew 9 ramp 934 rcut 903 rknown 12 rnew 19 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (181) | true best [-22.9374 -22.8538 -22.8529 -22.8521 -22.8485 -22.8484] (28)
+ghost 49 queue 563
+ghost 99 queue 1264
+02:56:44 323 it/s start 113 gcut 49 gknown 0 gnew 0 ramp 125 rcut 61 rknown 0 rnew 0 queue 1371 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (181) | true best [-22.8538 -22.8529 -22.8521 -22.8485 -22.8484 -22.8453] (28)
+Traceback (most recent call last):
+  File "/workspace/code/ghostramp.py", line 162, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/ghostramp.py", line 144, in main
+    if p < GCUT[-1]: why = 'new'; st['gnew'] += 1; q = G.add(x[k].copy(), p, dict(id='%d:%d' % (rank, len(G.x)), phi=round(p, 6), J=float(J[k]), viol=float(vi[k]), its=n, src=I['src'], job=I['job'], cls=label(x[k]), time=stamp())); ks = push(q); row.update(g=q, crossings=ks)
+                                                                                                                                                                                                           ^^^^^^^^^^^
+  File "/workspace/code/ghostramp.py", line 19, in label
+    import gather; return str(gather.label(np.asarray(x)[None])[0])
+    ^^^^^^^^^^^^^
+  File "/workspace/code/gather.py", line 8, in <module>
+    import numba as nb
+  File "/opt/venv/lib/python3.12/site-packages/numba/__init__.py", line 92, in <module>
+    from numba.core.decorators import (cfunc, jit, njit, stencil,
+  File "/opt/venv/lib/python3.12/site-packages/numba/core/decorators.py", line 13, in <module>
+    from numba.stencils.stencil import stencil
+  File "/opt/venv/lib/python3.12/site-packages/numba/stencils/stencil.py", line 11, in <module>
+    from numba.core import types, typing, utils, ir, config, ir_utils, registry
+  File "/opt/venv/lib/python3.12/site-packages/numba/core/ir_utils.py", line 14, in <module>
+    from numba.core.extending import _Intrinsic
+  File "/opt/venv/lib/python3.12/site-packages/numba/core/extending.py", line 20, in <module>
+    from numba.core.pythonapi import box, unbox, reflect, NativeValue  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numba/core/pythonapi.py", line 12, in <module>
+    from numba.core import (
+  File "/opt/venv/lib/python3.12/site-packages/numba/core/lowering.py", line 19, in <module>
+    from numba.misc.coverage_support import get_registered_loc_notify
+  File "/opt/venv/lib/python3.12/site-packages/numba/misc/coverage_support.py", line 114, in <module>
+    class NumbaTracer(coverage.types.Tracer):
+                      ^^^^^^^^^^^^^^
+AttributeError: module 'coverage' has no attribute 'types'
+2027-01-01T02:57:24Z exit code 1, restart 1: python code/ghostramp.py runs/gr_a 1 2 48 runs/gr_a/pool.npz
+ghost 49 queue 524
+ghost 99 queue 1207
+02:59:04 324 it/s start 109 gcut 45 gknown 0 gnew 0 ramp 127 rcut 63 rknown 0 rnew 0 queue 1308 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (181) | true best [-22.8538 -22.8529 -22.8521 -22.8485 -22.8484 -22.8453] (29)
+Traceback (most recent call last):
+  File "/workspace/code/ghostramp.py", line 162, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/ghostramp.py", line 144, in main
+    if p < GCUT[-1]: why = 'new'; st['gnew'] += 1; q = G.add(x[k].copy(), p, dict(id='%d:%d' % (rank, len(G.x)), phi=round(p, 6), J=float(J[k]), viol=float(vi[k]), its=n, src=I['src'], job=I['job'], cls=label(x[k]), time=stamp())); ks = push(q); row.update(g=q, crossings=ks)
+                                                                                                                                                                                                           ^^^^^^^^^^^
+  File "/workspace/code/ghostramp.py", line 19, in label
+    import gather; return str(gather.label(np.asarray(x)[None])[0])
+    ^^^^^^^^^^^^^
+  File "/workspace/code/gather.py", line 8, in <module>
+    import numba as nb
+  File "/opt/venv/lib/python3.12/site-packages/numba/__init__.py", line 92, in <module>
+    from numba.core.decorators import (cfunc, jit, njit, stencil,
+  File "/opt/venv/lib/python3.12/site-packages/numba/core/decorators.py", line 13, in <module>
+    from numba.stencils.stencil import stencil
+  File "/opt/venv/lib/python3.12/site-packages/numba/stencils/stencil.py", line 11, in <module>
+    from numba.core import types, typing, utils, ir, config, ir_utils, registry
+  File "/opt/venv/lib/python3.12/site-packages/numba/core/ir_utils.py", line 14, in <module>
+    from numba.core.extending import _Intrinsic
+  File "/opt/venv/lib/python3.12/site-packages/numba/core/extending.py", line 20, in <module>
+    from numba.core.pythonapi import box, unbox, reflect, NativeValue  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numba/core/pythonapi.py", line 12, in <module>
+    from numba.core import (
+  File "/opt/venv/lib/python3.12/site-packages/numba/core/lowering.py", line 19, in <module>
+    from numba.misc.coverage_support import get_registered_loc_notify
+  File "/opt/venv/lib/python3.12/site-packages/numba/misc/coverage_support.py", line 114, in <module>
+    class NumbaTracer(coverage.types.Tracer):
+                      ^^^^^^^^^^^^^^
+AttributeError: module 'coverage' has no attribute 'types'
+2027-01-01T02:59:46Z exit code 1, restart 2: python code/ghostramp.py runs/gr_a 1 2 48 runs/gr_a/pool.npz
+ghost 49 queue 479
+ghost 99 queue 1148
+03:01:32 275 it/s start 103 gcut 39 gknown 0 gnew 0 ramp 105 rcut 41 rknown 0 rnew 0 queue 1267 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (181) | true best [-22.8538 -22.8529 -22.8521 -22.8485 -22.8484 -22.8453] (29)
+03:02:33 371 it/s start 173 gcut 121 gknown 1 gnew 1 ramp 173 rcut 116 rknown 0 rnew 0 queue 1203 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (182) | true best [-22.8538 -22.8529 -22.8521 -22.8485 -22.8484 -22.8453] (29)
+03:03:35 416 it/s start 276 gcut 220 gknown 2 gnew 1 ramp 257 rcut 196 rknown 1 rnew 0 queue 1119 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (183) | true best [-22.8538 -22.8529 -22.8521 -22.8485 -22.8484 -22.8453] (29)
+03:04:35 431 it/s start 373 gcut 304 gknown 3 gnew 2 ramp 356 rcut 287 rknown 5 rnew 0 queue 1044 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (184) | true best [-22.8538 -22.8529 -22.8521 -22.8485 -22.8484 -22.8453] (29)
+03:05:36 448 it/s start 463 gcut 401 gknown 3 gnew 2 ramp 469 rcut 400 rknown 7 rnew 1 queue 931 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (184) | true best [-22.8538 -22.8529 -22.8521 -22.8485 -22.8484 -22.8453] (30)
+03:06:37 460 it/s start 559 gcut 489 gknown 4 gnew 2 ramp 576 rcut 497 rknown 14 rnew 1 queue 824 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (184) | true best [-22.8538 -22.8529 -22.8521 -22.8485 -22.8484 -22.8453] (30)
+03:07:37 469 it/s start 646 gcut 580 gknown 4 gnew 2 ramp 707 rcut 635 rknown 16 rnew 2 queue 693 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (184) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (34)
+03:08:37 476 it/s start 732 gcut 662 gknown 4 gnew 2 ramp 854 rcut 772 rknown 16 rnew 2 queue 546 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (184) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (34)
+03:09:39 483 it/s start 829 gcut 758 gknown 4 gnew 3 ramp 1021 rcut 934 rknown 19 rnew 4 queue 395 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (185) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:10:41 488 it/s start 926 gcut 855 gknown 4 gnew 3 ramp 1200 rcut 1112 rknown 20 rnew 4 queue 216 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (187) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:11:44 492 it/s start 1029 gcut 958 gknown 4 gnew 3 ramp 1391 rcut 1303 rknown 20 rnew 4 queue 25 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (187) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:12:46 495 it/s start 1220 gcut 1085 gknown 4 gnew 3 ramp 1416 rcut 1392 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (187) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:13:48 498 it/s start 1400 gcut 1269 gknown 4 gnew 3 ramp 1416 rcut 1392 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (188) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:14:48 500 it/s start 1571 gcut 1439 gknown 4 gnew 3 ramp 1416 rcut 1392 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (189) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:15:50 501 it/s start 1748 gcut 1612 gknown 5 gnew 3 ramp 1416 rcut 1392 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (189) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:16:51 503 it/s start 1935 gcut 1799 gknown 5 gnew 3 ramp 1416 rcut 1392 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (189) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:17:53 505 it/s start 2123 gcut 1994 gknown 5 gnew 4 ramp 1432 rcut 1400 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (191) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:18:55 507 it/s start 2312 gcut 2175 gknown 5 gnew 4 ramp 1432 rcut 1408 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (191) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:19:56 505 it/s start 2476 gcut 2346 gknown 5 gnew 4 ramp 1432 rcut 1408 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (191) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:20:59 506 it/s start 2679 gcut 2554 gknown 5 gnew 4 ramp 1432 rcut 1408 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (191) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:22:00 506 it/s start 2852 gcut 2733 gknown 6 gnew 5 ramp 1440 rcut 1414 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (192) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:23:01 503 it/s start 3016 gcut 2876 gknown 7 gnew 5 ramp 1440 rcut 1416 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (192) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:24:03 500 it/s start 3160 gcut 3038 gknown 7 gnew 5 ramp 1440 rcut 1416 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (192) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:25:03 497 it/s start 3315 gcut 3197 gknown 8 gnew 5 ramp 1440 rcut 1416 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (192) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:26:04 494 it/s start 3492 gcut 3351 gknown 8 gnew 5 ramp 1440 rcut 1416 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (193) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:27:06 492 it/s start 3645 gcut 3520 gknown 8 gnew 5 ramp 1440 rcut 1416 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (193) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)
+03:27:17 492 it/s start 3661 gcut 3547 gknown 8 gnew 5 ramp 1440 rcut 1416 rknown 20 rnew 4 queue 0 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (193) | true best [-22.8538 -22.8529 -22.8521 -22.8495 -22.8485 -22.8484] (36)

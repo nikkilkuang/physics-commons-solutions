@@ -1,0 +1,32 @@
+hop: 210 parents, 24 families, first child 0
+03:28:43 108 it/s start 128 gcut 0 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 768 high 563 known 30 passed 175 waiting 47 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (210) | true best [] (0)
+03:29:30 239 it/s start 214 gcut 25 gknown 84 gnew 7 ramp 30 rcut 0 rknown 0 rnew 0 queue 77 children made 1024 high 758 known 40 passed 226 waiting 12 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (221) | true best [] (0)
+hop: 210 parents, 24 families, first child 2108
+03:30:52 159 it/s start 85 gcut 21 gknown 0 gnew 0 ramp 98 rcut 34 rknown 0 rnew 0 queue 9 children made 512 high 312 known 29 passed 171 waiting 86 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (221) | true best [] (0)
+03:31:58 285 it/s start 367 gcut 135 gknown 107 gnew 2 ramp 117 rcut 112 rknown 0 rnew 0 queue 0 children made 1280 high 774 known 58 passed 448 waiting 81 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (226) | true best [] (0)
+03:32:41 331 it/s start 463 gcut 184 gknown 183 gnew 5 ramp 189 rcut 152 rknown 0 rnew 0 queue 0 children made 1536 high 928 known 64 passed 544 waiting 81 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (230) | true best [] (0)
+hop: 210 parents, 24 families, first child 5658
+03:34:11 20 it/s start 91 gcut 0 gknown 0 gnew 0 ramp 37 rcut 0 rknown 0 rnew 0 queue 0 children made 2560 high 1554 known 129 passed 877 waiting 512 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (230) | true best [] (0)
+03:34:37 51 it/s start 91 gcut 0 gknown 0 gnew 0 ramp 37 rcut 0 rknown 0 rnew 0 queue 0 children made 3840 high 2309 known 181 passed 1350 waiting 512 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (230) | true best [] (0)
+hop: 210 parents, 24 families, first child 14136
+03:36:15 184 it/s start 138 gcut 23 gknown 0 gnew 0 ramp 37 rcut 24 rknown 0 rnew 0 queue 0 children made 1280 high 804 known 58 passed 418 waiting 280 | ghost best [-23.8623 -23.8569 -23.8543 -23.8516 -23.8502] (230) | true best [] (0)
+03:37:17 265 it/s start 268 gcut 29 gknown 161 gnew 6 ramp 87 rcut 36 rknown 0 rnew 0 queue 56 children made 2816 high 1751 known 127 passed 938 waiting 512 | ghost best [-23.8667 -23.8623 -23.8569 -23.8543 -23.8516] (239) | true best [] (0)
+03:38:18 299 it/s start 379 gcut 29 gknown 274 gnew 12 ramp 185 rcut 124 rknown 0 rnew 0 queue 86 children made 4352 high 2652 known 203 passed 1497 waiting 512 | ghost best [-23.8667 -23.8623 -23.8569 -23.8543 -23.8516] (248) | true best [] (0)
+03:38:39 311 it/s start 396 gcut 29 gknown 308 gnew 12 ramp 233 rcut 174 rknown 0 rnew 0 queue 38 children made 4864 high 2972 known 226 passed 1666 waiting 512 | ghost best [-23.8667 -23.8623 -23.8569 -23.8543 -23.8516] (249) | true best [] (0)
+hop: 210 parents, 24 families, first child 24370
+03:40:13 205 it/s start 158 gcut 8 gknown 92 gnew 0 ramp 97 rcut 69 rknown 0 rnew 0 queue 0 children made 1536 high 914 known 169 passed 453 waiting 295 | ghost best [-23.8667 -23.8623 -23.8569 -23.8543 -23.8516] (249) | true best [] (0)
+03:41:14 251 it/s start 406 gcut 72 gknown 219 gnew 0 ramp 97 rcut 84 rknown 0 rnew 0 queue 0 children made 3072 high 1841 known 350 passed 881 waiting 475 | ghost best [-23.8667 -23.8623 -23.8569 -23.8543 -23.8516] (249) | true best [] (0)
+03:41:56 270 it/s start 582 gcut 144 gknown 352 gnew 1 ramp 121 rcut 89 rknown 0 rnew 0 queue 0 children made 4096 high 2457 known 459 passed 1180 waiting 512 | ghost best [-23.8667 -23.8623 -23.8569 -23.8543 -23.8516] (253) | true best [] (0)
+hop: 355 parents, 24 families, first child 33008
+03:50:35 91 it/s start 96 gcut 20 gknown 58 gnew 0 ramp 32 rcut 0 rknown 0 rnew 0 queue 0 children made 1536 high 819 known 230 passed 487 waiting 391 | ghost best [-23.8667 -23.8623 -23.8569 -23.8545 -23.8543] (398) | true best [] (0)
+/workspace/code/jump.py:129: RuntimeWarning: invalid value encountered in divide
+  else: cur[new] = np.clip(I[-len(new):] / I.max(), 0.34, 1.0) * cmax
+03:51:37 147 it/s start 308 gcut 33 gknown 155 gnew 0 ramp 32 rcut 24 rknown 0 rnew 0 queue 0 children made 2842 high 1548 known 426 passed 868 waiting 525 | ghost best [-23.8667 -23.8623 -23.8569 -23.8545 -23.8543] (398) | true best [] (0)
+03:52:44 172 it/s start 512 gcut 60 gknown 332 gnew 1 ramp 32 rcut 24 rknown 0 rnew 0 queue 24 children made 4608 high 2557 known 673 passed 1378 waiting 512 | ghost best [-23.8667 -23.8623 -23.8569 -23.8545 -23.8543] (400) | true best [] (0)
+03:53:48 183 it/s start 658 gcut 96 gknown 487 gnew 3 ramp 104 rcut 48 rknown 0 rnew 0 queue 0 children made 6144 high 3378 known 905 passed 1861 waiting 512 | ghost best [-23.8667 -23.8623 -23.8569 -23.8545 -23.8543] (402) | true best [] (0)
+03:54:52 197 it/s start 882 gcut 104 gknown 655 gnew 3 ramp 104 rcut 96 rknown 0 rnew 0 queue 0 children made 7680 high 4228 known 1142 passed 2310 waiting 512 | ghost best [-23.8667 -23.8623 -23.8569 -23.8545 -23.8543] (402) | true best [] (0)
+/workspace/code/jump.py:129: RuntimeWarning: invalid value encountered in divide
+  else: cur[new] = np.clip(I[-len(new):] / I.max(), 0.34, 1.0) * cmax
+03:55:56 204 it/s start 1094 gcut 138 gknown 829 gnew 3 ramp 104 rcut 98 rknown 0 rnew 2 queue 0 children made 9216 high 5104 known 1371 passed 2741 waiting 512 | ghost best [-23.8667 -23.8623 -23.8569 -23.8545 -23.8543] (402) | true best [-22.8534 -22.8151] (2)
+03:57:00 209 it/s start 1316 gcut 163 gknown 1025 gnew 3 ramp 104 rcut 98 rknown 0 rnew 3 queue 0 children made 10752 high 5948 known 1592 passed 3212 waiting 512 | ghost best [-23.8667 -23.8623 -23.8569 -23.8545 -23.8543] (402) | true best [-22.8534 -22.8355 -22.8151] (3)
+03:57:20 213 it/s start 1399 gcut 187 gknown 1104 gnew 3 ramp 104 rcut 98 rknown 0 rnew 3 queue 0 children made 11264 high 6237 known 1673 passed 3354 waiting 512 | ghost best [-23.8667 -23.8623 -23.8569 -23.8545 -23.8543] (403) | true best [-22.8534 -22.8355 -22.8151] (3)

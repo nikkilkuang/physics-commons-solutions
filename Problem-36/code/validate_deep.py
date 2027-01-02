@@ -1,0 +1,18 @@
+"""validation of the batched polisher (deep.py) against check.py's own functions and geom_exact on random admissible or nearly admissible designs: validate_deep.py N OUT.json POOL.npz...
+J against check.py at both resolutions; the bounds of length, mean-square curvature, curvature, |x''|, |x'''|, speed, coil-coil distance against geom_exact (replica of check.py, validated separately);
+gradient of J and Jacobian of the constraints against central differences"""
+import os, sys, json, time, importlib.util
+for _k in ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS'): os.environ.setdefault(_k, '2')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import numpy as np, jax, jax.numpy as jnp, deep, geom_exact as ge, coilbase as cb, polish7 as p7
+spec = importlib.util.spec_from_file_location('check', '/task/check.py'); ck = importlib.util.module_from_spec(spec); spec.loader.exec_module(ck)
+n, out = int(sys.argv[1]), sys.argv[2]; rng = np.random.default_rng(3); X = np.concatenate([np.load(f)['x'] for f in sys.argv[3:]]); X = X[rng.choice(len(X), n, replace=False)]; D = deep.Deep(); rc, rf = cb.Resolution(False), cb.Resolution(True); geo = jax.jit(ge.geometry); ev = jax.jit(lambda c, s: p7.evaluate(jnp.concatenate([c.reshape(-1), s]), False)[0]); N = np.asarray; rows = []
+nod = jax.jit(lambda c: D.nodes(c)); con = jax.jit(lambda c, n: D.contacts(c, n)); rw = jax.jit(lambda x, n, s, lk: D.rows(x, n, s, lk)[:2]); mv = jax.jit(lambda x, s, n: D.moved(x, s, n, jnp.asarray(9.0))); sel = jax.jit(lambda n: D.select(n)); fld = jax.jit(D.field); rj = jax.jit(D.F.resid_jac_fast)
+for q in X:
+    x = jnp.asarray(q); c = x[:396].reshape(4, 3, 33); cur = np.r_[1.0, q[396:]]; g = geo(c); k = nod(c); cm, sc = con(c, k); ex = ev(c, x[396:]); R, lk = fld(x); J = float(jnp.sum(R * R)); Jc = float(rc.J(c, jnp.asarray(cur))); Jf = float(rf.J(c, jnp.asarray(cur))); s = dict(sel(k), **sc); cv, C = rw(x, k, s, lk)
+    R2, A, AI, _ = rj(x); gJ = N(2 * (R2 @ jnp.concatenate([A.reshape(len(R2), 396), AI], 1))); w = rng.normal(size=399) / np.r_[np.tile(1 + np.repeat(np.arange(17), np.r_[1, np.full(16, 2)]) ** 2, 12), np.ones(3)]; w /= np.linalg.norm(w); h = 1e-6; f = lambda y: float(jnp.sum(fld(jnp.asarray(y))[0] ** 2)); fd = (f(q + h * w) - f(q - h * w)) / 2 / h
+    def m(y): y = jnp.asarray(y); k2 = nod(y[:396].reshape(4, 3, 33)); a, Ia = mv(y, s, k2); return np.r_[N(a), N(Ia - deep.KAPPA * jnp.abs(lk @ Ia))]
+    fdc = (m(q + h * w) - m(q - h * w)) / 2 / h; an = N(C @ w); near = (N(cv) > -np.array([1e-2, 1e-2, 1e-2, 1e-3, 1e-2, 1e-2, 1e-2])[D.gid]); e = np.abs(fdc - an); gd = [float(np.median(e[(D.gid == t) & near])) if ((D.gid == t) & near).any() else 0.0 for t in range(7)]
+    rows.append(dict(J=J, relJc=J / Jc - 1, relJf=J / Jf - 1, L=float(jnp.sum(k['L'] + k['err']) - g['Ltot']), M=float(jnp.max(jnp.abs(k['M'] / g['msc'] - 1))), K=float(jnp.max(jnp.abs(k['kmax'] / g['kmax'] - 1))), W=float(jnp.max(jnp.abs(k['W'] / g['jerk'] - 1))), A=float(jnp.max(jnp.abs(k['A'] / g['acc'] - 1))), v=float(max(jnp.max(jnp.abs(k['vup'] - g['vmax'])), jnp.max(jnp.abs(k['vlo'] - g['vmin'])))), cc=float(cm - jnp.min(g['cc'])), cc_smooth=float(cm - jnp.min(ex['cc'])), gradJ=abs(fd / float(gJ @ w) - 1), jac=gd))
+ab = lambda k: float(max(abs(r[k]) for r in rows)); S = {k: ab(k) for k in rows[0] if k not in ('J', 'jac')}; S['median'] = {k: float(np.median([abs(r[k]) for r in rows])) for k in rows[0] if k not in ('J', 'jac')}; S['jac_median_error_per_group'] = dict(zip(deep.GROUPS, np.median([r['jac'] for r in rows], 0).tolist())); S['n'] = n; S['time'] = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
+json.dump(dict(summary=S, rows=rows), open(out, 'w'), indent=1); print(json.dumps(S, indent=1))

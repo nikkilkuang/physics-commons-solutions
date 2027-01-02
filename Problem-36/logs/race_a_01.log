@@ -1,0 +1,24 @@
+start 22:55:12 708 designs
+22:56:43 design 0 rung 0 F -99.000 -> J 1.19217e-10 (exact 0.00000e+00) score -22.8505 gain -0.0004 moved 12 mm  120 its 91s  
+22:58:12 design 8 rung 0 F -22.810 -> J 1.22411e-10 (exact 0.00000e+00) score -22.8374 gain -0.0137 moved 58 mm  120 its 89s  
+start 22:59:39 708 designs
+23:01:45 design 0 rung 1 F -99.000 -> J 1.19072e-10 (exact 0.00000e+00) score -22.8517 gain -0.0004 moved 31 mm  360 its 126s  
+23:02:10 design 22 rung 0 F -22.571 -> J 1.80535e-10 (exact 0.00000e+00) score -21.9170 gain -0.0492 moved 13 mm  35 its 25s  
+23:04:00 design 11 rung 1 F -22.710 -> J 1.23563e-10 (exact 0.00000e+00) score -22.8211 gain -0.0068 moved 118 mm  360 its 110s  
+23:04:14 design 33 rung 0 F -22.506 -> J 2.91685e-10 (exact 0.00000e+00) score -21.5800 gain -0.1676 moved 15 mm  13 its 14s  
+23:05:16 design 34 rung 0 F -22.496 -> J 1.69398e-10 (exact 0.00000e+00) score -22.5022 gain -0.0035 moved 46 mm  120 its 62s  
+23:07:32 design 12 rung 1 F -22.697 -> J 1.25375e-10 (exact 0.00000e+00) score -22.8038 gain -0.0041 moved 110 mm  360 its 136s  
+23:12:19 design 10 rung 2 F -22.762 -> J 1.21572e-10 (exact 1.21540e-10) score -22.8320 gain -0.0015 moved 127 mm  840 its 287s  
+start 23:13:13 708 designs
+start 23:18:37 708 designs
+23:23:55 design 62 rung 2 F -22.409 -> J 1.19068e-10 (exact 1.19074e-10) score -22.8548 gain -0.0034 moved 240 mm  840 its 318s  
+start 23:24:29 708 designs
+23:27:35 design 62 rung 3 F -22.409 -> J 1.19009e-10 (exact 1.19065e-10) score -22.8519 gain -0.0001 moved 260 mm  1074 its 186s  
+23:28:35 design 120 rung 0 F -22.296 -> J 2.11973e-10 (exact 0.00000e+00) score -22.3064 gain -0.0318 moved 173 mm  120 its 60s  
+23:29:33 design 126 rung 0 F -22.286 -> J 2.20237e-10 (exact 0.00000e+00) score -22.2831 gain -0.0468 moved 213 mm  120 its 58s  
+start 23:31:57 708 designs
+23:35:16 design 8 rung 3 F -22.810 -> J 1.19011e-10 (exact 1.19020e-10) score -22.8523 gain -0.0005 moved 283 mm  1172 its 144s  {'valid': True, 'Q': 1.20211e-10, 'new_best': True, 'file': '/workspace/candidates/20261231T233516Z_1.202110e-10'}
+23:35:47 design 174 rung 0 F -22.235 -> J 2.12846e-10 (exact 0.00000e+00) score -22.3265 gain -0.0560 moved 272 mm  120 its 30s  
+23:37:05 design 57 rung 1 F -22.424 -> J 1.75394e-10 (exact 0.00000e+00) score -22.4716 gain -0.0076 moved 135 mm  360 its 79s  
+23:37:36 design 196 rung 0 F -22.219 -> J 2.21699e-10 (exact 0.00000e+00) score -22.2723 gain -0.0427 moved 285 mm  120 its 31s  
+23:38:43 design 124 rung 1 F -22.287 -> J 1.89415e-10 (exact 0.00000e+00) score -22.3884 gain -0.0013 moved 150 mm  360 its 67s  

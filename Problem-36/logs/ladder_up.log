@@ -1,0 +1,4 @@
+09:33:28 level 23.0 runs/up_L23000 hours 0.25
+/workspace/code/jump.py:129: RuntimeWarning: invalid value encountered in divide
+  else: cur[new] = np.clip(I[-len(new):] / I.max(), 0.34, 1.0) * cmax
+stopped 0

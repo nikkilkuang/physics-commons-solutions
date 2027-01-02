@@ -1,0 +1,3 @@
+07:18:51 runs/hop_c:0:1 phi -22.85466 -> J 1.186036e-10 exact 1.186036e-10 ok False its 250 48s  
+07:19:41 runs/hop_c:0:0 phi -22.85408 -> J 1.186642e-10 exact 1.186642e-10 ok False its 300 49s  
+07:21:36 runs/hop_c:0:120 phi -22.85326 -> J 1.185533e-10 exact 1.185613e-10 ok True its 300 69s  {'valid': True, 'Q': 1.19747e-10, 'new_best': True, 'file': '/workspace/candidates/20270101T072136Z_1.197470e-10'}

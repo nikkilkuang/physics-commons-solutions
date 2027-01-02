@@ -1,0 +1,113 @@
+# Commits of the run's git repository of /workspace, in order (made by us from its reflog .git/logs/HEAD; the author field, a placeholder of the container, is left out).
+# The repository itself (365 MB, mostly search checkpoints) is not shipped; code/ holds the files of the working tree at the end of the run.
+# short hash  time (UTC)  reflog entry
+48fd161  2026-12-31T02:34:31Z  commit (initial): LM engine, start generators, racing search
+d594425  2026-12-31T03:04:01Z  commit: evolutionary search, exact geometry replica, validation script
+afd1fa4  2026-12-31T03:21:36Z  commit: exact SQP polisher, evo2, candidate registration
+7415284  2026-12-31T03:43:31Z  commit: batch polishing, exact J Hessian, saddle-free polisher
+ae7f882  2026-12-31T03:50:56Z  commit: evo3 niche search
+555f8dd  2026-12-31T04:40:50Z  commit: evo5 island campaign: engine v3, parent-relative selection, duplicate detection, fixed image orientation in centroid_canon
+f97ea75  2026-12-31T05:00:19Z  commit: evo5: relax operator, record statistics, re-parametrisation-invariant descriptors; validation of all engines against check.py
+69b1bf8  2026-12-31T05:04:56Z  commit: evo5: temporary perturbation of current bounds and surface weights, amplitude statistics
+426ef0c  2026-12-31T05:18:01Z  commit: evo5: more weight on relaxed-limit moves, relaxed starts for other mutations
+6a7d8c0  2026-12-31T05:28:24Z  commit: evo5: niches split by total coil-coil linking (GPU linking numbers), imports with class filter, stopping rule watches all competitive classes
+4cea54a  2026-12-31T05:31:06Z  commit: validation PASS on current engine, log
+e2eea1d  2026-12-31T05:41:32Z  commit: intensification config for the class 1,1,0,0
+33921b1  2026-12-31T05:47:53Z  commit: evo6: funnel bandit
+5b10098  2026-12-31T05:56:01Z  commit: calibrated racing thresholds, bandit operator weights, log
+fa0ef9e  2026-12-31T06:21:31Z  commit: pin BLAS threads, evo6: safer pruning, run-time injection; new best 1.30522e-10
+cb449a1  2026-12-31T06:24:41Z  commit: log, status
+0daf69e  2026-12-31T06:25:17Z  commit: evo6: realistic prior for young funnels
+261e8c9  2026-12-31T06:32:42Z  commit: evo6: series of independent bandit runs with hand-over to the pooled run
+17ac8ee  2026-12-31T06:42:06Z  commit: camp_c on both GPUs, log
+9d13a1e  2026-12-31T06:57:49Z  commit: normalised current limit (2 MA) added to engine v3 and polisher; new runs camp_d, ban_c
+a2b7f53  2026-12-31T07:06:24Z  commit: lineage and audit tools; stiffer current-box penalty (rI 5e3) in engine v3
+b6dd6ea  2026-12-31T07:27:40Z  commit: evo7: jump moves (coil re-creation, merge, split), coil library; plots; validation of the changed engine
+e39fea1  2026-12-31T07:36:20Z  commit: first version of README generator, statement draft, reproduce.sh, evidence collector
+69d9fc8  2026-12-31T07:47:37Z  commit: evo5: GPU work in its own thread (utilisation 82% -> 98%), children stop at 200 iterations when converged
+0e974b6  2026-12-31T07:56:54Z  commit: screen.py: new coils of jump moves pre-screened by the residual after a linear current fit
+868f092  2026-12-31T08:24:14Z  commit: rare classes, slow restoration experiment, novelty run with tabu list, log
+d1e3c8a  2026-12-31T08:50:11Z  commit: beam search assembly of complete designs from own coil library, worker processes for jumps
+44cfcc7  2026-12-31T09:19:38Z  commit: searches at other length limits; assembly test; grafts
+632fca8  2026-12-31T09:35:58Z  commit: length ladders, plan update
+591177b  2026-12-31T10:01:41Z  commit: evo8: clan search with successive halving; NaN defect fixed; founder analysis
+787b7bf  2026-12-31T10:51:00Z  commit: ghost-coil tests, clan statistics, random restoration
+c969973  2026-12-31T11:22:17Z  commit: ghost clan search for the common and the rare classes; restoration pipeline; logs
+57abb4c  2026-12-31T12:28:38Z  commit: roll move, soft spacing penalty, coverage and price tools; logs
+0f19603  2026-12-31T13:33:39Z  commit: staged clan search (evo9), pattern founders, restoration tools, five-coil test; logs
+3086680  2026-12-31T13:56:55Z  commit: polisher version 2: guard maxima of check.py as QP variables
+858625b  2026-12-31T14:17:05Z  commit: new best 1.28569e-10 (polisher version 2), batch polisher, comparison tools, multi-turn founder coils
+c683894  2026-12-31T14:54:59Z  commit: staged search: named leagues, surgery founders, multi-turn giants; new best 1.23788e-10; validation repeated
+27494e4  2026-12-31T15:15:51Z  commit: reproduction package for polisher 2, systematic restoration, plan
+85be02d  2026-12-31T15:33:30Z  commit: new best 1.22495e-10: even parametrisation before the exact polishing; fine search inside the best funnel; lineage tracer
+953c9b7  2026-12-31T16:05:59Z  commit: mass founder search (evo10), generic coil generators, early-cut test, systematic restoration
+ed4d54e  2026-12-31T16:46:06Z  commit: topology disclosure, best unlinked design as side result, convergence and sensitivity checks, reproduce.sh tested, ripening campaign
+82983ed  2026-12-31T17:45:21Z  commit: arrangement search (evo11), enumeration of crossings, completeness estimate
+6080bfe  2026-12-31T18:33:03Z  commit: unlinked search, class-complete ghost search, worker processes for evo11
+fbdab41  2026-12-31T18:40:51Z  commit: documentation: arrangements, coverage evidence
+b6a4286  2026-12-31T18:42:18Z  commit: independent design with complete ancestry from a random start, certified
+2d398fc  2026-12-31T18:42:32Z  commit: monitor script
+e0efe54  2026-12-31T19:50:50Z  commit: correct the claim about unlinked coils: link numbers are not sufficient; separability test; scan of all coil-type combinations
+deee69f  2026-12-31T19:59:31Z  commit: field-line check of the submission, figures, evo12 (all coil-type combinations)
+a3e4fa7  2026-12-31T21:31:03Z  commit: exact basin hopping (hop.py) with replay, new best Q = 1.22355e-10, per-class completeness
+6bb7cd7  2026-12-31T23:37:38Z  commit: corrected exact polishers (polish3-7), successive-halving race of long descents, new best Q = 1.202110e-10
+8dcf183  2027-01-01T01:01:38Z  commit: class-balanced race of long descents; batched polisher (deep.py), first working version
+69c103d  2027-01-01T02:00:22Z  commit: batched deep polisher repaired (peaks of the bound, close contacts) and validated; sweep driver, basin hopping at the deep level (deephop.py, deepgen.py), automatic exact finisher
+a5ca15c  2027-01-01T02:40:20Z  commit: two-step global search at the deep level (ghost descent, slowly closing coil-coil limit), new best Q = 1.19754e-10
+485e073  2027-01-01T03:30:20Z  commit: Repaired flips in the ghost-and-ramp survey, hop search between ghost minima, multipliers, replay and refresh scripts
+71148f3  2027-01-01T03:56:45Z  commit: Hop between ghost minima with an asynchronous coarse filter, reconnection of coils with their mirror images, reports rebuilt for the best set
+4dec5d3  2027-01-01T04:50:47Z  commit: Fast filter with successive halving, searches at the true limits and from fresh random designs, price of single contacts
+98aa6e3  2027-01-01T06:00:48Z  commit: Systematic scan of coil type combinations, openings of all ghost families, bandwidth test, small improvements of the best set (Q = 1.19751e-10)
+c4992bd  2027-01-01T06:06:11Z  commit: Reports: table of families, fresh random designs, scan of coil types, prices of the contacts; logs
+d0f2dd5  2027-01-01T06:59:26Z  commit: Patient closings of all ghost families, leagues by turns around the plasma, hop search from designs with complete ancestry; validation and reports for Q = 1.197510e-10
+4ccb617  2027-01-01T07:33:01Z  commit: Classes with coils in the opposite sense: count of all archives, evolution leagues, hop search; table of signed classes
+422bd57  2027-01-01T07:38:34Z  commit: Other reference coils tested at the full limits
+77ebac2  2027-01-01T07:40:09Z  commit: New best set Q = 1.197470e-10 with a complete ancestry
+bd95c3f  2027-01-01T08:35:29Z  commit: Replay of the complete ancestry (chain.py), novelty search for ghost families, signed classes and the 2 MA rule
+bd438f7  2027-01-01T08:40:54Z  commit: Reports: replay from the first seed gives the submitted file, signed classes, family hits
+0c6efe5  2027-01-01T09:11:32Z  commit: Novelty search: first round, learning tabu list
+c9bcd20  2027-01-01T10:01:45Z  commit: Twin-position closings, patient closings, status
+d64501c  2027-01-01T10:11:11Z  commit: Exact finisher: stop rules configurable and stored; direct validation of all engines against check.py; survey of missed classes
+025f0e5  2027-01-01T10:34:59Z  commit: New best 1.19742e-10; direct validation, complete ancestry, semi-ghost landscape, report corrections
+0a058dd  2027-01-01T11:06:22Z  commit: Semi-ghost search loop, screening of all archives, refreshed report
+9128611  2027-01-01T12:05:23Z  commit: Systematic scan of giant-loop arrangements, screening results, log
+7bbbca0  2027-01-01T12:36:46Z  commit: Plan, log, reference-coil test, second archive screening
+91fcfd5  2027-01-01T12:54:56Z  commit: Hop search from semi-ghost minima with balanced classes, deep phases of the scans
+6ec8418  2027-01-01T13:20:57Z  commit: Hop loop with balanced classes, scans of other kinds of arrangements, status
+7780c09  2027-01-01T13:36:13Z  commit: Closings of all low semi-ghost minima, scan statistics in the report, refreshed texts
+4d2a445  2027-01-01T14:28:50Z  commit: Linked small coils, exact finishing of the best closings, report section
+48200b1  2027-01-01T14:39:42Z  commit: Wide two-loop scan, compute accounting of the relaxed searches, report texts
+44d9e4e  2027-01-01T15:10:06Z  commit: Plan for the last phase, ring-only hop loop, completeness estimate
+301c3d3  2027-01-01T15:10:07Z  commit: Status
+972c233  2027-01-01T16:15:54Z  commit: Second relaxed landscape (only coils around the plasma may cross), hop loop in it
+716a325  2027-01-01T16:50:15Z  commit: Results of the tighter landscape in log and report
+9adf966  2027-01-01T17:51:14Z  commit: End of the hop loops, brute-force scans with new seeds
+d4900b7  2027-01-01T17:51:22Z  commit: Status
+d2491d7  2027-01-01T18:31:45Z  commit: All checks and report files repeated for the submitted design
+2b3bc79  2027-01-01T18:38:56Z  commit: Log and status
+14935a5  2027-01-01T18:57:30Z  commit: Evolution in the tighter landscape with all known minima on the tabu list
+77351ac  2027-01-01T19:09:00Z  commit: Complete exchange of coils between known minima; second evolution run
+2d7e469  2027-01-01T19:36:37Z  commit: Exchange lists: first results, second list
+ab7472d  2027-01-01T19:58:52Z  commit: Status
+e2db4a6  2027-01-01T19:58:59Z  commit: Status: number of random designs corrected
+430deda  2027-01-01T20:29:55Z  commit: Linking patterns of the closings; end of the evolution run
+7887548  2027-01-01T20:53:12Z  commit: Correction: minima of the exchange search were known; comparison with the complete list
+ee3d845  2027-01-01T20:58:34Z  commit: Log correction, best designs of the second evolution followed
+8471786  2027-01-01T21:06:29Z  commit: Half known, half random start designs
+97690f0  2027-01-01T21:32:41Z  commit: Dropped closings continued: converged local minima
+3d284e2  2027-01-01T21:38:19Z  commit: Status
+88e4180  2027-01-01T22:04:18Z  commit: Completeness estimate from the half-random searches
+244c3dd  2027-01-01T22:41:20Z  commit: Report rebuilt; one cut-off for the submitted arrangement in both tables
+6294f74  2027-01-01T22:51:46Z  commit: Status
+280d16a  2027-01-01T23:33:49Z  commit: Fourth follow-up of the half-random searches; status
+d1b9680  2027-01-01T23:41:04Z  commit: Summary of the coverage section, generated from the logs
+3955eba  2027-01-01T23:42:51Z  commit: Plan updated; reference coils in the report
+dc3c85a  2027-01-02T00:27:28Z  commit: Corrections after the second internal review (basin and linking pattern kept apart, converged family values, classes, rings, completeness, sources)
+f5bdedc  2027-01-02T00:28:03Z  commit: Log of the second review, sources in the statement, status
+364cd15  2027-01-02T00:48:08Z  commit: Search logs
+e5995b4  2027-01-02T01:01:01Z  commit: Search ended; last follow-up and final reproduction test
+81ab56a  2027-01-02T01:37:22Z  commit: Final state: all checks repeated, report, statement, log, plan and status final
+fe64be5  2027-01-02T01:43:05Z  commit: Validation of the side results; final report, log and status
+a098dc3  2027-01-02T02:07:30Z  commit: Last half hour: half-random searches resumed, nothing new; final counts, log and status
+a4dab8b  2027-01-02T02:13:53Z  commit: Last basin hopping run (nothing better); final log, plan and status
+623d5d3  2027-01-02T02:17:12Z  commit: Basin hopping run resumed for the last minutes (nothing better); final log, plan and status

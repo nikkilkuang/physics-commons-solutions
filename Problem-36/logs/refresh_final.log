@@ -1,0 +1,131 @@
+2027-01-01T17:58:48Z submission 73880467
+2027-01-01T17:58:48Z field lines
+256 nodes per coil, 32 x 64 surface points: J = 1.185561874711e-10  max |B.n|/B = 5.6924e-05  (1 s)
+512 nodes per coil, 64 x 128 surface points: J = 1.185561884978e-10  max |B.n|/B = 5.6241e-05  (11 s)
+start 0.95 of the way to the boundary: rotational transform 0.41597
+start 1.00 of the way to the boundary: rotational transform 0.41572
+line started on the boundary: largest distance to the target boundary in 300 turns 4.740e-05 m (rms 1.09e-05); difference to half the step size 6.3e-08 m; 48 s
+submission/coils.json L [8.35 8.44 3.89 3.41] I [1.    0.5   1.5   0.582]
+2027-01-01T17:59:44Z validate_direct (all engines against check.py)
+20270101T020137Z_1.197540e-10        done, 7 s
+20270101T052258Z_1.197520e-10        done, 7 s
+20270101T052343Z_1.197510e-10        done, 7 s
+20270101T072136Z_1.197470e-10        done, 7 s
+20270101T102101Z_1.197420e-10        done, 7 s
+exact polisher polish7.py
+   J, coarse grid of check.py, relative                                                            random: 7.8e-16 (median 1.7e-16)   registered: 1.0e-11 (median 2.2e-12)
+   J, fine grid of check.py, relative                                                              random: 2.7e-09 (median 3.0e-12)   registered: 8.8e-09 (median 8.4e-09)
+   total length (m)                                                                                random: 3.6e-15 (median 0.0e+00)   registered: 3.6e-15 (median 3.6e-15)
+   coil-coil separation (m)                                                                        random: 7.1e-16 (median 1.1e-16)   registered: 6.8e-16 (median 1.2e-16)
+   coil-plasma clearance (m)                                                                       random: 4.7e-04 (median 6.7e-05)   registered: 5.4e-04 (median 2.0e-04)
+   curvature (/m)                                                                                  random: 6.2e-15 (median 3.1e-15)   registered: 2.1e-14 (median 2.7e-15)
+   mean-square curvature (/m2)                                                                     random: 2.7e-15 (median 8.9e-16)   registered: 2.7e-15 (median 8.9e-16)
+   smallest speed (m/rad)                                                                          random: 4.4e-16 (median 1.1e-16)   registered: 3.3e-16 (median 1.7e-16)
+   fourth-derivative bound                                                                         random: 9.1e-13 (median 5.7e-14)   registered: 9.1e-13 (median 5.7e-14)
+   gradient of J against differences of check.py, coarse grid, relative to |grad J|                random: 1.1e-09 (median 3.3e-10)   registered: 1.8e-06 (median 4.4e-07)
+   gradient of J against differences of check.py, fine grid, relative to |grad J|                  random: 1.5e-07 (median 3.9e-10)   registered: 1.0e-06 (median 1.5e-07)
+batched engine deep.py
+   J, coarse grid of check.py, relative                                                            random: 3.2e-06 (median 2.3e-08)   registered: 6.6e-05 (median 4.1e-05)
+   J, fine grid of check.py, relative                                                              random: 3.2e-06 (median 2.3e-08)   registered: 6.6e-05 (median 4.1e-05)
+   total length (m)                                                                                random: 3.2e-08 (median 4.1e-09)   registered: 1.4e-06 (median 1.5e-08)
+   coil-coil separation (m)                                                                        random: 5.8e-05 (median 4.4e-06)   registered: 8.1e-06 (median 1.6e-06)
+   curvature (/m)                                                                                  random: 6.7e-06 (median 7.9e-07)   registered: 1.4e-05 (median 5.6e-06)
+   mean-square curvature (/m2)                                                                     random: 7.2e-07 (median 1.1e-07)   registered: 1.5e-05 (median 1.0e-06)
+   fourth-derivative bound                                                                         random: 9.1e-13 (median 1.1e-13)   registered: 9.1e-13 (median 2.3e-13)
+   smallest speed (m/rad)                                                                          random: 2.3e-04 (median 1.6e-05)   registered: 2.0e-04 (median 8.1e-05)
+   gradient of J against differences of check.py, coarse grid, relative to |grad J|                random: 4.5e-05 (median 4.3e-07)   registered: 1.3e-02 (median 2.4e-03)
+   gradient of J against differences of check.py, fine grid, relative to |grad J|                  random: 4.5e-05 (median 4.3e-07)   registered: 1.3e-02 (median 2.4e-03)
+exploration engine lm_engine3.py, grid of the search (128 nodes, 20 x 48)
+   J, coarse grid of check.py, relative                                                            random: 3.2e-06 (median 4.2e-09)   registered: 6.4e-05 (median 3.8e-05)
+   J, fine grid of check.py, relative                                                              random: 3.2e-06 (median 4.2e-09)   registered: 6.4e-05 (median 3.8e-05)
+   total length (m)                                                                                random: 1.2e-02 (median 3.5e-03)   registered: 1.3e-02 (median 6.3e-03)
+   mean-square curvature (/m2)                                                                     random: 1.1e-01 (median 4.1e-02)   registered: 1.3e-01 (median 8.8e-02)
+   curvature (/m)                                                                                  random: 5.3e-02 (median 1.6e-02)   registered: 5.0e-02 (median 2.7e-02)
+   coil-coil separation (m)                                                                        random: 1.5e-03 (median 8.4e-05)   registered: 9.6e-04 (median 6.7e-05)
+   gradient of J against differences of check.py, coarse grid, relative to |grad J|                random: 4.5e-05 (median 4.5e-07)   registered: 5.0e-03 (median 1.2e-03)
+   gradient of J against differences of check.py, fine grid, relative to |grad J|                  random: 4.5e-05 (median 4.5e-07)   registered: 5.0e-03 (median 1.2e-03)
+exploration engine lm_engine3.py, coarse grid of the search (96 nodes, 16 x 36)
+   J, coarse grid of check.py, relative                                                            random: 1.0e-05 (median 3.6e-07)   registered: 8.1e-03 (median 6.9e-03)
+   J, fine grid of check.py, relative                                                              random: 1.0e-05 (median 3.6e-07)   registered: 8.1e-03 (median 6.9e-03)
+   total length (m)                                                                                random: 1.2e-02 (median 3.5e-03)   registered: 1.3e-02 (median 6.3e-03)
+   mean-square curvature (/m2)                                                                     random: 1.1e-01 (median 4.1e-02)   registered: 1.3e-01 (median 8.8e-02)
+   curvature (/m)                                                                                  random: 1.3e-01 (median 2.6e-02)   registered: 5.1e-02 (median 2.9e-02)
+   coil-coil separation (m)                                                                        random: 3.3e-03 (median 1.3e-04)   registered: 1.9e-03 (median 1.9e-04)
+   gradient of J against differences of check.py, coarse grid, relative to |grad J|                random: 8.2e-04 (median 6.3e-06)   registered: 4.3e-01 (median 1.0e-01)
+   gradient of J against differences of check.py, fine grid, relative to |grad J|                  random: 8.2e-04 (median 6.3e-06)   registered: 4.3e-01 (median 1.0e-01)
+2027-01-01T18:00:05Z validate_all
+1024 nodes per coil, 128 x 256 surface points: J = 1.185561884979e-10  max |B.n|/B = 5.7047e-05  (85 s)
+2048 nodes per coil, 192 x 384 surface points: J = 1.185561884977e-10  max |B.n|/B = 5.7159e-05  (387 s)
+rms displacement 0.01 mm (rigid + 3 harmonics): J median 1.40e-10, range 1.32e-10 to 1.98e-10
+rms displacement 0.03 mm (rigid + 3 harmonics): J median 3.92e-10, range 1.56e-10 to 7.85e-10
+rms displacement 0.10 mm (rigid + 3 harmonics): J median 2.51e-09, range 7.76e-10 to 1.61e-08
+rms displacement 0.30 mm (rigid + 3 harmonics): J median 1.97e-08, range 6.62e-09 to 7.18e-08
+rms displacement 1.00 mm (rigid + 3 harmonics): J median 4.73e-07, range 1.40e-07 to 1.32e-06
+rms displacement 3.00 mm (rigid + 3 harmonics): J median 2.58e-06, range 7.57e-07 to 7.03e-06
+ },
+ "fail": []
+}
+PASS
+2027-01-01T18:27:17Z validate_polish3 (polish7)
+exact() - geom_exact d4                       0.00e+00
+exact() - geom_exact vmin                     0.00e+00
+exact() - geom_exact vmax                     0.00e+00
+exact() - geom_exact selfm                    0.00e+00
+exact() - geom_exact acc                      0.00e+00
+exact() - geom_exact jerk                     0.00e+00
+largest selected - exact bound L              0.00e+00
+largest selected - exact bound M              0.00e+00
+largest selected - exact bound K              0.00e+00
+largest selected - exact bound cc             5.41e-16
+largest selected - exact bound cs             3.33e-16
+largest selected - exact bound W              2.02e-16
+largest selected - exact bound A              1.40e-16
+check.py length                               3.55e-15
+check.py cc                                   3.05e-16
+check.py cs                                   2.81e-04
+check.py curvature                            4.44e-15
+check.py msc                                  2.66e-15
+check.py J coarse (relative)                  4.44e-12
+Jacobian (relative) L                         3.63e-10
+Jacobian (relative) M                         6.39e-10
+Jacobian (relative) K                         3.72e-09
+Jacobian (relative) cc                        2.98e-06
+Jacobian (relative) cs                        3.80e-10
+Jacobian (relative) v                         3.98e-10
+Jacobian (relative) d4                        4.38e-07
+Jacobian (relative) cur                       1.74e-10
+Jacobian (relative) W                         4.38e-08
+Jacobian (relative) A                         2.44e-09
+gradient of J (relative)                      3.19e-08
+2027-01-01T18:29:02Z validate_deep
+E0101 18:29:14.025654  406336 cuda_executor.cc:1633] [0] Failed to allocate device memory of 4.00GiB (4294967296 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:366
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:686
+
+ "jac_median_error_per_group": {
+  "L": 1.6598926624963872e-05,
+  "M": 0.0023655511539400764,
+  "K": 0.00030180662868278807,
+  "cc": 6.964770638828721e-07,
+  "v": 0.0,
+  "d4": 0.0,
+  "cur": 3.59462572555036e-11
+ },
+ "n": 24,
+ "time": "2027-01-01T18:29:19Z"
+}
+2027-01-01T18:29:20Z robust done
+2027-01-01T18:29:20Z tables
+| batched descents of the survivors, of the archives and of the closed designs (`runs/sm_*`, `runs/sp_*`) | 16,469 | 4.3 |
+
+2027-01-01T18:30:31Z ancestry
+steps ['finish', 'deephop', 'deephop', 'deephop', 'deephop', 'deephop', 'deephop', 'deephop']
+13 steps ['finish', 'hop', 'hop', 'hop', 'hop', 'hop', 'hop', 'hop', 'hop', 'ramp', 'ghost', 'evo', 'founder']
+starts: PASS, 4 s
+Complete ancestry of candidates/20270101T102101Z_1.197420e-10/coils.json (Q = 1.197420e-10): 49 designs, 6 of them random start designs; * = main line (repro/lineage.txt)
+starts of the whole tree: PASS, 26 descents, 1 s
+2027-01-01T18:30:55Z reports
+README.md, statement_draft.md written for Q = 1.197420e-10
+2027-01-01T18:30:56Z end

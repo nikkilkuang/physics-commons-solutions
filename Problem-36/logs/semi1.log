@@ -1,0 +1,40 @@
+805 descents
+128/805  103 s
+256/805  155 s
+384/805  207 s
+512/805  260 s
+640/805  312 s
+768/805  365 s
+805/805  438 s
+128/284  528 s
+256/284  616 s
+284/284  734 s
+family  0  ghost -23.867  small coils apart -23.067 (J 9.60e-11; minimum 1, side 6)  next [-23.067 -23.066 -23.066 -23.066]
+family  1  ghost -23.851  small coils apart -23.073 (J 9.54e-11; minimum 413, side 6)  next [-23.073 -23.073 -23.073 -23.073]
+family  2  ghost -23.833  small coils apart -22.796 (J 1.26e-10; minimum 213, side 6)  next [-22.796 -22.796 -22.796 -22.796]
+family  3  ghost -23.661  small coils apart -22.218 (J 2.24e-10; minimum 196, side 6)  next [-22.217 -22.217 -22.217 -22.217]
+family  4  ghost -23.631  small coils apart -23.073 (J 9.54e-11; minimum 262, side 6)  next [-23.073 -23.073 -23.073 -23.073]
+family  5  ghost -23.547  small coils apart -23.071 (J 9.56e-11; minimum 249, side 6)  next [-23.071 -23.071 -23.071 -23.071]
+family  6  ghost -23.475  small coils apart -21.615 (J 4.10e-10; minimum 54, side 6)  next [-21.615 -21.615 -21.615 -21.615]
+family  7  ghost -23.444  small coils apart -22.629 (J 1.49e-10; minimum 200, side 4)  next [-22.629 -22.431 -22.431 -22.431]
+family  8  ghost -23.398  small coils apart -21.743 (J 3.61e-10; minimum 126, side 5)  next [-21.743 -21.743 -21.655 -21.655]
+family  9  ghost -23.370  small coils apart -22.009 (J 2.76e-10; minimum 209, side 2)  next [-22.009 -22.009 -21.672 -21.672]
+family 10  ghost -23.319  small coils apart -23.073 (J 9.54e-11; minimum 253, side 3)  next [-23.054 -22.621 -22.562 -22.478]
+family 11  ghost -23.305  small coils apart -22.263 (J 2.14e-10; minimum 205, side 2)  next [-22.263 -22.263 -22.26  -22.26 ]
+family 12  ghost -23.283  small coils apart -22.242 (J 2.19e-10; minimum 233, side 6)  next [-22.242 -22.242 -22.242 -22.242]
+family 13  ghost -23.278  small coils apart -21.660 (J 3.92e-10; minimum 218, side 3)  next [-21.628 -20.892 -20.68  -20.679]
+family 14  ghost -23.273  small coils apart -21.818 (J 3.34e-10; minimum 238, side 4)  next [-21.818 -21.818 -21.818 -21.818]
+family 15  ghost -23.227  small coils apart -23.068 (J 9.59e-11; minimum 445, side 4)  next [-23.068 -23.068 -23.068 -23.068]
+family 16  ghost -23.224  small coils apart -22.509 (J 1.68e-10; minimum 203, side 6)  next [-22.509 -22.509 -22.509 -22.509]
+family 17  ghost -23.208  small coils apart -21.982 (J 2.84e-10; minimum 229, side 6)  next [-21.982 -21.982 -21.982 -21.982]
+family 18  ghost -23.200  small coils apart -22.615 (J 1.51e-10; minimum 207, side 3)  next [-22.52  -22.261 -22.252 -22.135]
+family 19  ghost -23.176  small coils apart -22.552 (J 1.61e-10; minimum 108, side 3)  next [-22.552 -22.552 -22.551 -22.55 ]
+family 20  ghost -23.147  small coils apart -22.249 (J 2.17e-10; minimum 232, side 1)  next [-22.249 -22.249 -22.249 -22.249]
+family 21  ghost -23.113  small coils apart -21.383 (J 5.17e-10; minimum 168, side 2)  next [-21.382 -21.382 -21.382 -21.382]
+family 22  ghost -23.071  small coils apart -22.234 (J 2.21e-10; minimum 66, side 5)  next [-22.234 -22.234 -22.234 -22.234]
+family 23  ghost -22.976  small coils apart -22.627 (J 1.49e-10; minimum 226, side 4)  next [-22.627 -22.432 -22.432 -22.432]
+Traceback (most recent call last):
+  File "/workspace/code/semi_minima.py", line 39, in <module>
+    m = [i for i in range(n) if fam[i] == k and vio[i] < 3e-3]; i = min(m, key=lambda i: phi[i]); print('family %2d  ghost %.3f  small coils apart %.3f (J %.2e; minimum %d, side %d)  next %s' % (k, P[F == k].min(), phi[i], np.exp(phi[i]), J[i][1], J[i][2], np.round(np.sort(phi[m])[1:5], 3)))
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: min() iterable argument is empty

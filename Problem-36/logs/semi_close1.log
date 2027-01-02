@@ -1,0 +1,36 @@
+family  0: 1 semi-ghost minima [-23.067], 16 closings
+family  1: 1 semi-ghost minima [-23.073], 16 closings
+family  2: 0 semi-ghost minima [], 0 closings
+family  3: 0 semi-ghost minima [], 0 closings
+family  4: 1 semi-ghost minima [-23.073], 16 closings
+family  5: 1 semi-ghost minima [-23.071], 16 closings
+family  6: 0 semi-ghost minima [], 0 closings
+family  7: 0 semi-ghost minima [], 0 closings
+family  8: 0 semi-ghost minima [], 0 closings
+family  9: 0 semi-ghost minima [], 0 closings
+family 10: 1 semi-ghost minima [-23.073], 16 closings
+family 11: 0 semi-ghost minima [], 0 closings
+family 12: 0 semi-ghost minima [], 0 closings
+family 13: 0 semi-ghost minima [], 0 closings
+family 14: 0 semi-ghost minima [], 0 closings
+family 15: 1 semi-ghost minima [-23.068], 16 closings
+family 16: 0 semi-ghost minima [], 0 closings
+family 17: 0 semi-ghost minima [], 0 closings
+family 18: 0 semi-ghost minima [], 0 closings
+family 19: 0 semi-ghost minima [], 0 closings
+family 20: 0 semi-ghost minima [], 0 closings
+family 21: 0 semi-ghost minima [], 0 closings
+family 22: 0 semi-ghost minima [], 0 closings
+family 23: 0 semi-ghost minima [], 0 closings
+family 24: 0 semi-ghost minima [], 0 closings
+family 25: 0 semi-ghost minima [], 0 closings
+family 26: 0 semi-ghost minima [], 0 closings
+96 closings
+96/96  110 s  best -22.8489
+48/48  296 s  best -22.8501
+family  0  semi-ghost -23.067  closed -22.8496 (minimum 34, crossings (0,)) | -22.8392 (minimum 34, crossings ()) | -22.8232 (minimum 34, crossings (3,))
+family  1  semi-ghost -23.073  closed -22.8501 (minimum 139, crossings (0,)) | -22.8403 (minimum 139, crossings ()) | -22.8243 (minimum 139, crossings (3,))
+family  4  semi-ghost -23.073  closed -22.8501 (minimum 237, crossings (0,)) | -22.8403 (minimum 237, crossings ()) | -22.8244 (minimum 237, crossings (3,))
+family  5  semi-ghost -23.071  closed -22.8497 (minimum 356, crossings (0,)) | -22.8457 (minimum 356, crossings ()) | -22.8239 (minimum 356, crossings (2,))
+family 10  semi-ghost -23.073  closed -22.8496 (minimum 521, crossings (0,)) | -22.8460 (minimum 521, crossings ()) | -22.8244 (minimum 521, crossings (3,))
+family 15  semi-ghost -23.068  closed -22.8495 (minimum 648, crossings (0,)) | -22.8461 (minimum 648, crossings ()) | -22.8234 (minimum 648, crossings (1,))

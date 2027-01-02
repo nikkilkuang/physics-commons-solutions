@@ -1,0 +1,3 @@
+hop: 460 parents, 26 families, first child 0
+05:47:04 0 it/s start 7 gcut 0 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 19102 done 18994 known 0 passed 6 waiting 0 | ghost best [-23.8667 -23.8623 -23.8569 -23.8559 -23.8545] (460) | true best [] (0)
+hop: 460 parents, 26 families, first child 50815

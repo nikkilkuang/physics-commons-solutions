@@ -1,0 +1,14 @@
+05:22:58 runs/deep_d:2 phi -22.85481 -> J 1.185570e-10 exact 1.185655e-10 ok True its 240 60s  
+05:24:00 runs/gr_a:1:3 phi -22.85375 -> J 1.186075e-10 exact 1.186075e-10 ok False its 400 62s  
+05:24:19 runs/gr_a:0:8 phi -22.85295 -> J 1.188073e-10 exact 1.188073e-10 ok False its 100 18s  
+05:25:24 runs/hop_b:0:46 phi -22.85267 -> J 1.186539e-10 exact 1.186539e-10 ok False its 400 65s  
+05:25:43 runs/hop_b:0:102 phi -22.85209 -> J 1.187998e-10 exact 1.187998e-10 ok False its 100 19s  
+05:25:49 runs/deep_d:8 phi -22.85147 -> J 1.190109e-10 exact 1.190109e-10 ok False its 37 6s  
+05:26:05 runs/hop_b:0:61 phi -22.85141 -> J 1.189785e-10 exact 1.189785e-10 ok False its 100 15s  
+05:26:24 runs/rc_d:58 phi -22.85121 -> J 1.190144e-10 exact 1.190144e-10 ok False its 100 18s  
+05:26:42 runs/hop_t:0:14 phi -22.85101 -> J 1.190513e-10 exact 1.190513e-10 ok False its 84 18s  
+05:27:05 runs/deep_d:14 phi -22.85099 -> J 1.190332e-10 exact 1.190332e-10 ok False its 100 23s  
+05:27:22 runs/rc_b:0:11 phi -22.85039 -> J 1.191117e-10 exact 1.191117e-10 ok False its 100 17s  
+05:27:44 runs/hop_b:0:112 phi -22.85017 -> J 1.189966e-10 exact 1.189966e-10 ok False its 100 22s  
+05:28:00 runs/hop_b:0:6 phi -22.84983 -> J 1.191974e-10 exact 1.191974e-10 ok False its 83 15s  
+05:28:34 runs/hop_b:0:50 phi -22.84962 -> J 1.191623e-10 exact 1.191623e-10 ok False its 126 34s  

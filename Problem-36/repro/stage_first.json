@@ -1,0 +1,51 @@
+{
+ "ops": {
+  "noise": 0.02,
+  "rigid": 0.18,
+  "cross": 0.05,
+  "flip": 0.12,
+  "swap": 0.02,
+  "reflect": 0.05,
+  "blend": 0.1,
+  "current": 0.02,
+  "tiny": 0.01,
+  "relax": 0.41,
+  "roll": 0.08
+ },
+ "pmin": 1000000000000.0,
+ "nmax": 1000000000000.0,
+ "prior": 0.6,
+ "tau": 0.4,
+ "gain": 2.0,
+ "pjump": 0.3,
+ "share": {
+  "A": 0.5,
+  "B": 0.5
+ },
+ "rtabu": 0.3,
+ "goals": [
+  12,
+  36,
+  108,
+  324,
+  972
+ ],
+ "cap": [
+  2,
+  3,
+  5,
+  8,
+  16
+ ],
+ "export": 4,
+ "fams": {
+  "MMSS": 1
+ },
+ "strict": true,
+ "kr": 2,
+ "nf": 8,
+ "nv": 10,
+ "tabu_ghost": [],
+ "tabu_true": [],
+ "ntry": 3
+}

@@ -1,0 +1,37 @@
+start 22:55:17 708 designs
+22:56:52 design 5 rung 0 F -99.000 -> J 1.35572e-10 (exact 0.00000e+00) score -22.7222 gain -0.0007 moved 25 mm  120 its 94s  
+22:58:11 design 10 rung 0 F -22.762 -> J 1.24848e-10 (exact 0.00000e+00) score -22.8210 gain -0.0170 moved 51 mm  120 its 80s  
+start 22:59:43 708 designs
+23:00:46 design 16 rung 0 F -22.663 -> J 1.33438e-10 (exact 0.00000e+00) score -22.7570 gain -0.0196 moved 56 mm  120 its 63s  
+23:01:31 design 17 rung 0 F -22.649 -> J 1.26248e-10 (exact 0.00000e+00) score -22.8589 gain -0.0661 moved 50 mm  120 its 45s  
+23:03:23 design 17 rung 1 F -22.649 -> J 1.21758e-10 (exact 0.00000e+00) score -22.8359 gain -0.0069 moved 113 mm  360 its 112s  
+23:07:56 design 17 rung 2 F -22.649 -> J 1.20755e-10 (exact 1.20645e-10) score -22.8412 gain -0.0040 moved 153 mm  840 its 273s  
+23:08:41 design 46 rung 0 F -22.462 -> J 1.30508e-10 (exact 0.00000e+00) score -22.8110 gain -0.0515 moved 73 mm  120 its 45s  
+23:10:28 design 46 rung 1 F -22.462 -> J 1.23452e-10 (exact 0.00000e+00) score -22.8323 gain -0.0171 moved 113 mm  360 its 107s  
+start 23:13:15 708 designs
+23:14:27 design 74 rung 0 F -22.363 -> J 1.89961e-10 (exact 0.00000e+00) score -22.3896 gain -0.0055 moved 97 mm  120 its 72s  
+23:15:29 design 80 rung 0 F -22.359 -> J 1.89872e-10 (exact 0.00000e+00) score -22.3878 gain -0.0032 moved 74 mm  120 its 61s  
+23:17:41 design 19 rung 1 F -22.602 -> J 1.28230e-10 (exact 0.00000e+00) score -22.8046 gain -0.0274 moved 90 mm  360 its 133s  
+start 23:18:40 708 designs
+23:19:30 design 29 rung 0 F -22.527 -> J 5.60192e-10 (exact 0.00000e+00) score -21.5581 gain -0.2553 moved 374 mm  120 its 50s  
+23:20:17 design 36 rung 0 F -22.495 -> J 4.84512e-10 (exact 0.00000e+00) score -21.6917 gain -0.2442 moved 435 mm  120 its 46s  
+23:21:02 design 48 rung 0 F -22.453 -> J 5.93368e-10 (exact 0.00000e+00) score -21.5683 gain -0.3232 moved 486 mm  120 its 45s  
+23:21:47 design 60 rung 0 F -22.414 -> J 4.84425e-10 (exact 0.00000e+00) score -21.8013 gain -0.3532 moved 469 mm  120 its 45s  
+23:22:37 design 75 rung 0 F -22.363 -> J 4.82880e-10 (exact 0.00000e+00) score -21.8128 gain -0.3622 moved 516 mm  120 its 50s  
+23:23:36 design 91 rung 0 F -22.346 -> J 2.07991e-10 (exact 0.00000e+00) score -22.3337 gain -0.0402 moved 285 mm  120 its 59s  
+start 23:24:33 708 designs
+23:25:16 design 97 rung 0 F -22.334 -> J 1.89711e-10 (exact 0.00000e+00) score -22.3885 gain -0.0030 moved 64 mm  120 its 43s  
+23:26:39 design 6 rung 1 F -99.000 -> J 1.51671e-10 (exact 0.00000e+00) score -22.6106 gain -0.0013 moved 132 mm  360 its 83s  
+23:29:35 design 40 rung 2 F -22.482 -> J 1.19397e-10 (exact 1.19334e-10) score -22.8546 gain -0.0060 moved 271 mm  840 its 176s  
+start 23:32:01 708 designs
+23:32:44 design 141 rung 0 F -22.273 -> J 2.03944e-10 (exact 0.00000e+00) score -22.3209 gain -0.0078 moved 84 mm  120 its 43s  
+23:33:13 design 149 rung 0 F -22.267 -> J 2.17529e-10 (exact 0.00000e+00) score -22.2773 gain -0.0286 moved 468 mm  120 its 28s  
+23:33:44 design 153 rung 0 F -22.261 -> J 1.57560e-10 (exact 0.00000e+00) score -22.6674 gain -0.0962 moved 71 mm  120 its 31s  
+23:34:53 design 153 rung 1 F -22.261 -> J 1.34857e-10 (exact 0.00000e+00) score -22.7672 gain -0.0404 moved 117 mm  360 its 69s  
+23:35:29 design 171 rung 0 F -22.238 -> J 2.14284e-10 (exact 0.00000e+00) score -22.2678 gain -0.0041 moved 50 mm  120 its 36s  
+23:35:59 design 178 rung 0 F -22.233 -> J 2.09635e-10 (exact 0.00000e+00) score -22.3155 gain -0.0298 moved 563 mm  120 its 31s  
+23:36:29 design 183 rung 0 F -22.230 -> J 2.20064e-10 (exact 0.00000e+00) score -22.2709 gain -0.0338 moved 437 mm  120 its 30s  
+23:37:05 design 190 rung 0 F -22.225 -> J 2.02121e-10 (exact 0.00000e+00) score -22.3308 gain -0.0087 moved 76 mm  120 its 35s  
+23:37:33 design 195 rung 0 F -22.220 -> J 6.50375e-10 (exact 0.00000e+00) score -21.5247 gain -0.3712 moved 728 mm  120 its 28s  
+23:38:00 design 202 rung 0 F -22.214 -> J 3.60946e-10 (exact 0.00000e+00) score -22.0423 gain -0.3002 moved 623 mm  120 its 28s  
+23:38:30 design 208 rung 0 F -22.210 -> J 5.37481e-10 (exact 0.00000e+00) score -21.6187 gain -0.2746 moved 462 mm  120 its 29s  

@@ -1,0 +1,34 @@
+{
+  "format": "pc-trace/1",
+  "problem": "Problem 36",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2027-01-01T09:12:27Z",
+  "ended": "2027-01-01T10:00:07Z",
+  "events": 317,
+  "events_with_time": 317,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of one subagent of the run, the fresh-context reviewer of the finished result that the main agent started on 2027-01-01 at 09:12 UTC (read-only review of the code, the numbers and the claims) (agent id a943d0275f771729f), from its prompt (written by the main agent) to its last event; the main session is ../../session.jsonl.gz.",
+    "In its compaction summary three sections were replaced by markers: the copy of the user messages (section 6, 3,662 characters), the restatement of the request (section 1, 1,654 characters) and the next step (section 9, 582 characters).",
+    "Word sequences of the runner instructions (any 9 consecutive words not also in the public task.md) were replaced by a marker in 19 places (1,013 characters), and any 6 consecutive words of the target and milestone parts of the runner prompt that are not in task.md in 5 places (173 characters).",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (102 outputs, 724,291 characters), outputs that are mostly numbers (tables) to 400 characters (32 outputs, 110,125 characters), and string fields of tool inputs (commands, code) to 2000 characters (9 inputs, 5,603 characters). Messages and reasoning are not cut.",
+    "Dropped before conversion: 205 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes.",
+    "Redacted by the coordinator before these steps: keys and tokens, private paths, user and host names, IP addresses and e-mail addresses were replaced by placeholders. Of the 89 reasoning blocks of the session file, 74 are stored without text and do not appear; the other 15 are included."
+  ],
+  "removed": {
+    "home directory": 4,
+    "email": 1
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "25e225e2288738278c0057e62643c18bc3168931c39a40b06c394ac3c34e6ffe",
+      "records": 391
+    }
+  ]
+}

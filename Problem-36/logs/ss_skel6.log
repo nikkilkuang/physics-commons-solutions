@@ -1,0 +1,5 @@
+60 s  {'made': 9068, 'done': 8883, 'passed': 0}  known 0  147.0 designs/s  best []  below -22: 0
+812 s  {'made': 9267, 'done': 9090, 'passed': 0}  known 0  11.2 designs/s  best []  below -22: 0
+873 s  {'made': 17696, 'done': 17520, 'passed': 0}  known 0  20.1 designs/s  best []  below -22: 0
+934 s  {'made': 26324, 'done': 26164, 'passed': 0}  known 0  28.0 designs/s  best []  below -22: 0
+end {'made': 30346, 'done': 30166, 'passed': 1}

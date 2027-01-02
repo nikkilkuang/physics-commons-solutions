@@ -1,0 +1,14 @@
+hop: 550 parents, 222 families, first child 0
+04:18:24 2 it/s start 32 gcut 0 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 11295 done 11039 known 1161 passed 217 waiting 185 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (550) | true best [] (0)
+04:19:35 20 it/s start 127 gcut 16 gknown 47 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 17363 done 17225 known 1770 passed 359 waiting 232 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (550) | true best [] (0)
+04:20:38 29 it/s start 180 gcut 16 gknown 100 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 22866 done 22713 known 2327 passed 455 waiting 275 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (550) | true best [] (0)
+04:21:48 37 it/s start 228 gcut 16 gknown 148 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 28342 done 28195 known 2895 passed 568 waiting 340 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (550) | true best [] (0)
+04:21:59 38 it/s start 228 gcut 16 gknown 148 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 29286 done 29142 known 2997 passed 587 waiting 359 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (550) | true best [] (0)
+hop: 550 parents, 222 families, first child 59677
+04:23:46 4 it/s start 33 gcut 0 gknown 0 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 5078 done 4931 known 578 passed 78 waiting 45 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (550) | true best [] (0)
+04:24:51 23 it/s start 123 gcut 22 gknown 68 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 11008 done 10872 known 1263 passed 173 waiting 50 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (550) | true best [] (0)
+04:26:08 32 it/s start 238 gcut 52 gknown 151 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 17630 done 17481 known 2027 passed 273 waiting 35 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (550) | true best [] (0)
+04:27:26 28 it/s start 293 gcut 69 gknown 160 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 22856 done 22694 known 2640 passed 345 waiting 52 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (550) | true best [] (0)
+04:28:29 27 it/s start 322 gcut 76 gknown 205 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 24685 done 24539 known 2866 passed 389 waiting 67 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (551) | true best [] (0)
+04:29:31 29 it/s start 399 gcut 82 gknown 254 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 29447 done 29298 known 3460 passed 447 waiting 47 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (551) | true best [] (0)
+04:29:36 30 it/s start 399 gcut 100 gknown 266 gnew 0 ramp 0 rcut 0 rknown 0 rnew 0 queue 0 children made 29656 done 29505 known 3486 passed 450 waiting 50 | ghost best [-22.8553 -22.6921 -22.61   -22.5705 -22.5202] (551) | true best [] (0)

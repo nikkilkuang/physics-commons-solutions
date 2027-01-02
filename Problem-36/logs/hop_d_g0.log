@@ -1,0 +1,110 @@
+Traceback (most recent call last):
+  File "/workspace/code/deephop.py", line 106, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/deephop.py", line 56, in main
+    out, rank, nrank, hours, seed = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), int(sys.argv[5]); M = Minima(out, rank, nrank); D = deep.Deep(); S = Slots(D, B); t0 = time.time(); tend = t0 + 3600 * hours; lg = '%s/log_%d.jsonl' % (out, rank); cnt = 0; X0 = np.zeros((B, 399)); val = [None] * B; stat = {}; W = dict(dg.KINDS); nch = nnew = 0; tot = 0.0; best0 = min(M.phi); saved = time.time(); buf = []
+                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/deephop.py", line 20, in __init__
+    z = np.load(out + '/ref.npz', allow_pickle=True); self.out, self.rank, self.nrank = out, rank, nrank; self.ref = z['x'][0]; self.ids = ['i:%d' % k for k in range(len(z['x']))]; self.x = list(z['x']); self.phi = list(z['phi']); self.src = list(z['src']); self.don = z['dx']; self.nread = {r: 0 for r in range(nrank)}; self.own = []; self.cnt = {}; self.hits = {}; self.read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 451, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/hop_d/ref.npz'
+2027-01-02T02:08:14Z exit code 1, restart 1: python code/deephop.py runs/hop_d 0 2 48 20270102
+Traceback (most recent call last):
+  File "/workspace/code/deephop.py", line 106, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/deephop.py", line 56, in main
+    out, rank, nrank, hours, seed = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), int(sys.argv[5]); M = Minima(out, rank, nrank); D = deep.Deep(); S = Slots(D, B); t0 = time.time(); tend = t0 + 3600 * hours; lg = '%s/log_%d.jsonl' % (out, rank); cnt = 0; X0 = np.zeros((B, 399)); val = [None] * B; stat = {}; W = dict(dg.KINDS); nch = nnew = 0; tot = 0.0; best0 = min(M.phi); saved = time.time(); buf = []
+                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/deephop.py", line 20, in __init__
+    z = np.load(out + '/ref.npz', allow_pickle=True); self.out, self.rank, self.nrank = out, rank, nrank; self.ref = z['x'][0]; self.ids = ['i:%d' % k for k in range(len(z['x']))]; self.x = list(z['x']); self.phi = list(z['phi']); self.src = list(z['src']); self.don = z['dx']; self.nread = {r: 0 for r in range(nrank)}; self.own = []; self.cnt = {}; self.hits = {}; self.read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 451, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/hop_d/ref.npz'
+2027-01-02T02:08:22Z exit code 1, restart 2: python code/deephop.py runs/hop_d 0 2 48 20270102
+Traceback (most recent call last):
+  File "/workspace/code/deephop.py", line 106, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/deephop.py", line 56, in main
+    out, rank, nrank, hours, seed = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), int(sys.argv[5]); M = Minima(out, rank, nrank); D = deep.Deep(); S = Slots(D, B); t0 = time.time(); tend = t0 + 3600 * hours; lg = '%s/log_%d.jsonl' % (out, rank); cnt = 0; X0 = np.zeros((B, 399)); val = [None] * B; stat = {}; W = dict(dg.KINDS); nch = nnew = 0; tot = 0.0; best0 = min(M.phi); saved = time.time(); buf = []
+                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/deephop.py", line 20, in __init__
+    z = np.load(out + '/ref.npz', allow_pickle=True); self.out, self.rank, self.nrank = out, rank, nrank; self.ref = z['x'][0]; self.ids = ['i:%d' % k for k in range(len(z['x']))]; self.x = list(z['x']); self.phi = list(z['phi']); self.src = list(z['src']); self.don = z['dx']; self.nread = {r: 0 for r in range(nrank)}; self.own = []; self.cnt = {}; self.hits = {}; self.read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 451, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/hop_d/ref.npz'
+2027-01-02T02:08:30Z exit code 1, restart 3: python code/deephop.py runs/hop_d 0 2 48 20270102
+Traceback (most recent call last):
+  File "/workspace/code/deephop.py", line 106, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/deephop.py", line 56, in main
+    out, rank, nrank, hours, seed = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), int(sys.argv[5]); M = Minima(out, rank, nrank); D = deep.Deep(); S = Slots(D, B); t0 = time.time(); tend = t0 + 3600 * hours; lg = '%s/log_%d.jsonl' % (out, rank); cnt = 0; X0 = np.zeros((B, 399)); val = [None] * B; stat = {}; W = dict(dg.KINDS); nch = nnew = 0; tot = 0.0; best0 = min(M.phi); saved = time.time(); buf = []
+                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/deephop.py", line 20, in __init__
+    z = np.load(out + '/ref.npz', allow_pickle=True); self.out, self.rank, self.nrank = out, rank, nrank; self.ref = z['x'][0]; self.ids = ['i:%d' % k for k in range(len(z['x']))]; self.x = list(z['x']); self.phi = list(z['phi']); self.src = list(z['src']); self.don = z['dx']; self.nread = {r: 0 for r in range(nrank)}; self.own = []; self.cnt = {}; self.hits = {}; self.read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 451, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/hop_d/ref.npz'
+2027-01-02T02:08:38Z exit code 1, restart 4: python code/deephop.py runs/hop_d 0 2 48 20270102
+Traceback (most recent call last):
+  File "/workspace/code/deephop.py", line 106, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/deephop.py", line 56, in main
+    out, rank, nrank, hours, seed = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), int(sys.argv[5]); M = Minima(out, rank, nrank); D = deep.Deep(); S = Slots(D, B); t0 = time.time(); tend = t0 + 3600 * hours; lg = '%s/log_%d.jsonl' % (out, rank); cnt = 0; X0 = np.zeros((B, 399)); val = [None] * B; stat = {}; W = dict(dg.KINDS); nch = nnew = 0; tot = 0.0; best0 = min(M.phi); saved = time.time(); buf = []
+                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/deephop.py", line 20, in __init__
+    z = np.load(out + '/ref.npz', allow_pickle=True); self.out, self.rank, self.nrank = out, rank, nrank; self.ref = z['x'][0]; self.ids = ['i:%d' % k for k in range(len(z['x']))]; self.x = list(z['x']); self.phi = list(z['phi']); self.src = list(z['src']); self.don = z['dx']; self.nread = {r: 0 for r in range(nrank)}; self.own = []; self.cnt = {}; self.hits = {}; self.read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 451, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/hop_d/ref.npz'
+2027-01-02T02:08:47Z exit code 1, restart 5: python code/deephop.py runs/hop_d 0 2 48 20270102
+Traceback (most recent call last):
+  File "/workspace/code/deephop.py", line 106, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/deephop.py", line 56, in main
+    out, rank, nrank, hours, seed = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), int(sys.argv[5]); M = Minima(out, rank, nrank); D = deep.Deep(); S = Slots(D, B); t0 = time.time(); tend = t0 + 3600 * hours; lg = '%s/log_%d.jsonl' % (out, rank); cnt = 0; X0 = np.zeros((B, 399)); val = [None] * B; stat = {}; W = dict(dg.KINDS); nch = nnew = 0; tot = 0.0; best0 = min(M.phi); saved = time.time(); buf = []
+                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/deephop.py", line 20, in __init__
+    z = np.load(out + '/ref.npz', allow_pickle=True); self.out, self.rank, self.nrank = out, rank, nrank; self.ref = z['x'][0]; self.ids = ['i:%d' % k for k in range(len(z['x']))]; self.x = list(z['x']); self.phi = list(z['phi']); self.src = list(z['src']); self.don = z['dx']; self.nread = {r: 0 for r in range(nrank)}; self.own = []; self.cnt = {}; self.hits = {}; self.read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 451, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/hop_d/ref.npz'
+2027-01-02T02:08:57Z exit code 1, restart 6: python code/deephop.py runs/hop_d 0 2 48 20270102
+Traceback (most recent call last):
+  File "/workspace/code/deephop.py", line 106, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/code/deephop.py", line 56, in main
+    out, rank, nrank, hours, seed = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), int(sys.argv[5]); M = Minima(out, rank, nrank); D = deep.Deep(); S = Slots(D, B); t0 = time.time(); tend = t0 + 3600 * hours; lg = '%s/log_%d.jsonl' % (out, rank); cnt = 0; X0 = np.zeros((B, 399)); val = [None] * B; stat = {}; W = dict(dg.KINDS); nch = nnew = 0; tot = 0.0; best0 = min(M.phi); saved = time.time(); buf = []
+                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/code/deephop.py", line 20, in __init__
+    z = np.load(out + '/ref.npz', allow_pickle=True); self.out, self.rank, self.nrank = out, rank, nrank; self.ref = z['x'][0]; self.ids = ['i:%d' % k for k in range(len(z['x']))]; self.x = list(z['x']); self.phi = list(z['phi']); self.src = list(z['src']); self.don = z['dx']; self.nread = {r: 0 for r in range(nrank)}; self.own = []; self.cnt = {}; self.hits = {}; self.read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 451, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/hop_d/ref.npz'
+2027-01-02T02:09:07Z exit code 1, restart 7: python code/deephop.py runs/hop_d 0 2 48 20270102
+02:11:21 436 children, 134 minima (9 new here), 457 it/s | best i:0 -22.85466 i:1 -22.85408 i:2 -22.85375 i:3 -22.85326 i:4 -22.85295 i:5 -22.85284 | kinds (children, its, other known, new): soft 54/4760/20/0 blend 56/4760/29/1 section 103/10260/45/2 roll 51/4820/11/1 rigid 10/760/1/0 flip 33/3120/5/1 slide 18/1480/2/0 swap 2/120/0/0 bump 9/680/2/0 bumps 9/720/1/0 coil 36/3940/24/3 warp 50/5320/26/1 noise 3/240/1/0 cur 2/380/2/0
+02:13:25 963 children, 163 minima (26 new here), 507 it/s | best i:0 -22.85466 i:1 -22.85408 i:2 -22.85375 i:3 -22.85326 i:4 -22.85295 i:5 -22.85284 | kinds (children, its, other known, new): soft 93/9180/35/1 blend 129/13780/73/1 section 242/26360/109/7 roll 97/9540/20/1 rigid 22/2060/4/1 flip 77/11000/11/4 slide 35/3060/4/0 swap 5/400/0/0 bump 18/1980/3/0 bumps 14/1120/3/0 coil 88/10940/61/8 warp 124/16200/66/3 noise 12/1000/5/0 cur 7/780/3/0
+02:13:34 1006 children, 168 minima (28 new here), 509 it/s | best i:0 -22.85466 i:1 -22.85408 i:2 -22.85375 i:3 -22.85326 i:4 -22.85295 i:5 -22.85284 | kinds (children, its, other known, new): soft 101/10160/38/1 blend 131/14020/75/1 section 250/27000/114/7 roll 103/10440/22/1 rigid 23/2140/5/1 flip 81/11400/11/4 slide 35/3060/4/0 swap 5/400/0/0 bump 20/2140/3/0 bumps 14/1120/3/0 coil 92/11260/65/8 warp 132/17720/70/5 noise 12/1000/5/0 cur 7/780/3/0
+02:16:17 425 children, 185 minima (8 new here), 499 it/s | best i:0 -22.85466 i:1 -22.85408 i:2 -22.85375 i:3 -22.85326 i:4 -22.85295 i:5 -22.85284 | kinds (children, its, other known, new): blend 36/3540/21/0 section 111/11520/52/4 flip 38/6100/4/0 warp 71/11120/37/1 bump 14/1120/4/0 roll 50/6800/18/1 coil 35/5560/28/1 cur 3/280/2/0 rigid 10/1300/2/1 slide 17/1540/3/0 soft 32/3460/13/0 bumps 2/160/2/0 noise 5/700/2/0 swap 1/200/0/0
+02:16:58 567 children, 190 minima (10 new here), 499 it/s | best i:0 -22.85466 i:1 -22.85408 i:2 -22.85375 i:3 -22.85326 i:4 -22.85295 i:5 -22.85284 | kinds (children, its, other known, new): blend 52/5700/31/0 section 148/16180/72/5 flip 47/7540/5/0 warp 93/14420/50/1 bump 16/1280/4/0 roll 66/8300/20/2 coil 49/7940/41/1 cur 3/280/2/0 rigid 12/1680/3/1 slide 22/1940/4/0 soft 43/4560/17/0 bumps 7/560/3/0 noise 7/860/4/0 swap 2/320/0/0
