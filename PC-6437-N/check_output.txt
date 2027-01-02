@@ -1,0 +1,586 @@
+# Re-run of the scripts in solution/code/ (added for the submission)
+
+From an empty copy of this folder (without this file and without `solution/code/expected_last_lines.txt`), in a new
+venv with the pinned versions of `solution/code/requirements.txt`; each script run from the top folder as
+`python3 solution/code/<script>.py`, four at a time, one thread each.
+Start 2027-01-02T06:36:08Z, end 2027-01-02T06:38:16Z. Environment: Python 3.12.16 mpmath==1.3.0 numpy==2.5.5 scipy==1.18.1 sympy==1.14.0.
+
+For each script: exit status, time, and the comparison of the output with the re-run in our review of the run's
+final files ("review") and with the run's own output ("run"): identical, or equal after rounding every number to
+6 significant digits and dropping run times, or equal after that and after setting numbers below 1e-10 in absolute
+value (round-off residuals of quantities that vanish) to 0. The scripts test identities, formulas and examples;
+none of them replaces a step of a proof.
+
+## python3 solution/code/check_nt_exponents.py
+
+Exit status 0, 0.1 s, no output on stderr. Review: identical. Run: identical. Output (43 lines):
+
+```text
+ok    order rho<<rb<<r1<<R
+ok    Md exponent = -1/2+6a
+ok    d/rho exponent = -1/2+5a
+ok    (Md)^(-1/3) <= mu
+ok    kappa^(1/2) = mu
+ok    sigma exponent 1/2-6a
+ok    sigma*N <= rho^(1/4-4a)
+ok    sigma^2/dj^2 = rho^(3/10-12a)
+ok    1/(M^2 dj^2 d^2) = rho^(3/10-12a)
+ok    1/(Md) small
+ok    K Lg^-2 = rho^(39a)
+ok    all removed sets <= rho^(39a)
+ok    other exponents >= 1/200
+ok    Lg*rho^(39a) = rho^(19a)
+ok    N*dj <= rho^(19a)
+ok    rho^(1/100) <= rho^(39a)
+ok    number of squares (R/rb)^2 = rho^(-12a)
+ok    number of squares * rho^(38a) small
+ok    bad angles K rb/r1 = rho^(4a)
+ok    (rb/r0)^2 = rho^(10a) (times L^6)
+ok    s=mu^(3/5): s^(-1/2)mu^(1/2)=mu^(1/5)=s^(1/3)
+ok    (1-2^-1/2)^2>=1/16
+ok    4pi+3/4<14
+ok    2/(1-rho)<=3 for rho<=1/16
+ok    tangential wedge 1/4-(2/5)^2=9/100
+ok    f_i window lower
+ok    f_i window upper
+ok    q3 lower bound
+ok    inner product 41/400
+ok    w3: 17/20-1/5>3/5
+ok    q3(y)>3/5>1/2
+ok    normal part 1/40+1/50<1/20
+ok    half diagonal 11/20*sqrt2<4/5<171/200
+ok    21/40<11/20
+ok    op norm sqrt2/40<1/20
+ok    (6.4): (6/5)*2=12/5<4
+ok    square area .9/64>1/128
+ok    3/2*sqrt2/8<3/10
+ok    class distance 4*sqrt(.9)>3
+ok    dipole balls: sqrt2-1/2>9/10
+ok    w3 barrier
+ok    v0 bound 1/(1-rho)<2
+ALL OK 42
+```
+
+## python3 solution/code/check_theoremQ.py
+
+Exit status 0, 9.1 s, no output on stderr. Review: identical. Run: identical. Output (7 lines):
+
+```text
+(1) ok
+(2) ok
+(3) ok
+(4) ok
+(5) ok
+(6) ok
+ALL OK 6
+```
+
+## python3 solution/code/check_static_identities.py
+
+Exit status 0, 30.7 s, no output on stderr. Review: identical. Run: identical. Output (3 lines):
+
+```text
+static vacuum: True True
+max errors Gauss,(1.2),(1.3),Codazzi: ['1.11e-31', '2.16e-32', '6.16e-33', '5.67e-31']
+(1.5) chi=1: lhs 0.835034836262  rhs 0.835034836262
+```
+
+## python3 solution/code/check_theoremN_identities.py
+
+Exit status 0, 2.9 s, no output on stderr. Review: identical. Run: equal up to 6 significant digits and run times. Output (4 lines):
+
+```text
+Z: div, Lap = 0 [0, 0, 0]
+(d):  -int{h(dv,n)+p h(n,n)+<T,h>} = 5.396932588902216   2<divT-dp+A dv,Z>+2 int Z^n(Lap v+Hp-<T,A>) = 5.39693258890307
+(b):  0.6457143475818943 0.6457143475818747
+4.1: -6.116204817382638 -6.116204817382489
+```
+
+## python3 solution/code/check_theoremN_example_caps.py
+
+Exit status 0, 1.7 s, no output on stderr. Review: identical. Run: identical. Output (8 lines):
+
+```text
+radius of the round part Rc = 0.9855 < a = 1
+cap: radius at junction 1.000000 (=a), polar angle at junction 90.0000 deg, height 1.5006, profile curvature >= 0: True, min H on cap = 1.0000
+kappa_2/kappa_1 < 3 exactly for polar angles < 88.01 deg; round part: <= 60 deg
+contact with Pi: circular arc ends at 42.59 deg before Pi, angle between end tangent and n_Pi = polar angle of the contact point = 39.15 deg < 60 deg
+tube: min H >= 1/a - 1/(rho-a) = 0.33333333333333337 > 0.  So with this choice kappa_1 = kappa_2 = 1/Rc near the contact: (H1)-(H3) hold.
+  ellipsoidal cap e/a=0.5: max ratio 4.00 ; ratio >= 3 for normals with polar angle >= 54.7 deg
+  ellipsoidal cap e/a=1.0: max ratio 1.00 
+  ellipsoidal cap e/a=2.0: max ratio 4.00 ; ratio >= 3 for normals with polar angle >= 70.5 deg
+```
+
+## python3 solution/code/check_slab.py
+
+Exit status 0, 6.6 s, no output on stderr. Review: identical. Run: identical. Output (3 lines):
+
+```text
+(3.3) div_*(W^-1 grad_* a) - [H^- + W H_a - A_a(da,da)/W] = 0
+(3.2) max |W sigma^*A^- - (...)| = 0
+trace of A^- minus H^- = -4.7954e-32
+```
+
+## python3 solution/code/check_liouville.py
+
+Exit status 0, 2.3 s, no output on stderr. Review: identical. Run: identical. Output (12 lines):
+
+```text
+xi.(d_1 Pi) xi = 0: OK  
+xi.(d_1^2 Pi) xi + 4(1-e_1^2) = 0: OK  
+xi.(d_2 Pi) xi = 0: OK  
+xi.(d_2^2 Pi) xi + 4(1-e_2^2) = 0: OK  
+(5.11): OK  
+(5.12) coefficient: OK  
+|xi|^2 = |eta|^2 D: OK  
+P'' = (g1 g2/D^2 - 1) P: OK  
+L(|eta|^s P) = (s^2 - 1 - 3 g1 g2/D^2)|eta|^-2 U: OK  
+div T = dp (1): OK  
+div T = dp (2): OK  
+ALL OK
+```
+
+## python3 solution/code/review_slab_formulas.py
+
+Exit status 0, 0.3 s, no output on stderr. Review: identical. Run: identical. Output (6 lines):
+
+```text
+(3.1a) max|d_s A_s-(A_s^2-R_s)| = 5.8267e-32
+(3.1b) |d_s H_s+|A_s|^2+Ric(ds,ds)| = 2.1751e-47
+(3.3)  max|W sigma^*A_M - RHS| = 3.3592e-30   size of W sigma^*A_M: 0.014327
+(3.2)  lhs-rhs = -3.6826e-31   lhs = 0.048305334
+(3.4)  d_s u(top)-[-W^-1 om∘sig + W^-2<grad_*a,grad(u∘sig)>_*] = -2.1398e-43
+       area element W dmu_*:  2.6728e-51
+```
+
+## python3 solution/code/review_kasner_slab.py
+
+Exit status 0, 5.7 s, no output on stderr. Review: identical. Run: equal up to 6 significant digits, run times and round-off residuals below 1e-10. Output (19 lines):
+
+```text
+generic slab: gap in [0.169,0.603], max slope 0.278
+  (3.2) integrated: T1=-0.4010258676  T1+T2=-4.49e-13
+  H_a = H - int|A|^2 - int Ric : max err 1.42e-11 ; (3.4): max err 6.99e-13 ; (3.12): err -7.95e-12
+  N.(1.5) on the slab, chi=a eta^2: defect -1.08e-13  (terms 0.470727 0.377279 0.848678 0.000672)
+
+families for (3.9)-(3.11): gap tau(1.5+cos(Nx)), slope s=tau*N, phi=sin(Nx)cos(x+..)
+   N    tau       slope     R(phi)       lin=int phi<da,dlog u>   R/slope    R/B(3.10)  R/B(3.11)
+    8  0.02500  0.2120   +3.2540e-03   -1.6658e-01            +0.0163     0.0002     0.0009
+   16  0.01250  0.2115   +2.3092e-03   -1.6661e-01            +0.0115     0.0001     0.0007
+   32  0.00625  0.2112   +1.8160e-03   -1.6662e-01            +0.0091     0.0001     0.0004
+    8  0.01250  0.1053   +6.5909e-04   -8.3339e-02            +0.0066     0.0001     0.0006
+   16  0.00625  0.1052   +4.1289e-04   -8.3346e-02            +0.0041     0.0001     0.0006
+   32  0.00313  0.1051   +2.8741e-04   -8.3349e-02            +0.0029     0.0000     0.0004
+    8  0.00625  0.0525   +1.4603e-04   -4.1677e-02            +0.0029     0.0000     0.0004
+   16  0.00313  0.0525   +8.3410e-05   -4.1679e-02            +0.0017     0.0000     0.0004
+   32  0.00156  0.0525   +5.1803e-05   -4.1680e-02            +0.0010     0.0000     0.0003
+    8  0.00313  0.0262   +3.4192e-05   -2.0840e-02            +0.0014     0.0000     0.0002
+   16  0.00156  0.0262   +1.8395e-05   -2.0840e-02            +0.0007     0.0000     0.0002
+   32  0.00078  0.0262   +1.0459e-05   -2.0841e-02            +0.0004     0.0000     0.0002
+```
+
+## python3 solution/code/review_liouville_exponents.py
+
+Exit status 0, 37.1 s, no output on stderr. Review: identical. Run: identical. Output (7 lines):
+
+```text
+g1/g2   s1=sqrt(1+3g1/g2)   s0 (sharp)   s0-2     |  physical-space homogeneous degrees k in (-1,1.2)
+ 1.00    2.00000         2.00000    0.00000 |  [np.float64(0.23607), np.float64(0.82843), np.float64(1.0)]   Fourier s-2: [0.      0.23607 0.23607 0.82843]
+ 0.90    1.92354         1.99587   -0.00413 |  [np.float64(-0.00413), np.float64(0.18855), np.float64(0.28259), np.float64(0.82728), np.float64(0.83411), np.float64(1.0)]   Fourier s-2: [-0.00413  0.18855  0.28259  0.82728]
+ 0.50    1.58114         1.86117   -0.13883 |  [np.float64(-0.13883), np.float64(-0.07378), np.float64(0.49272), np.float64(0.7819), np.float64(1.0), np.float64(1.02583)]   Fourier s-2: [-0.13883 -0.07378  0.49272  0.7819 ]
+ 0.25    1.32288         1.63741   -0.36259 |  [np.float64(-0.36259), np.float64(-0.33717), np.float64(0.55954), np.float64(0.66982), np.float64(1.0)]   Fourier s-2: [-0.36259 -0.33717  0.55954  0.66982]
+ 0.10    1.14018         1.40189   -0.59811 |  [np.float64(-0.59811), np.float64(-0.5874), np.float64(0.46246), np.float64(0.49773), np.float64(1.0)]   Fourier s-2: [-0.59811 -0.5874   0.46246  0.49773]
+ 0.02    1.02956         1.17118   -0.82882 |  [np.float64(1.0)]   Fourier s-2: [-0.82882 -0.82531  0.25249  0.2609 ]
+```
+
+## python3 solution/code/review_gap_remainder.py
+
+Exit status 0, 15.5 s, no output on stderr. Review: identical. Run: identical. Output (26 lines):
+
+```text
+   h      t      e    | LHS/(t1+t2+t3+t4)  |  shares t1 (Ba-S), t2 (Christoffel), t3, t4 relative to LHS
+  1e-01   1e-01   1e-01 |    0.6232          | 0.873 4.93e-02 1.63e-02 6.66e-01
+  1e-01   1e-01   1e-03 |    0.5226          | 0.861 2.24e-01 1.63e-02 8.13e-01
+  1e-01   1e-01   1e-06 |    0.5211          | 0.861 2.27e-01 1.63e-02 8.15e-01
+  1e-01   1e-03   1e-01 |    0.5797          | 1.030 2.74e-01 1.63e-04 4.21e-01
+  1e-01   1e-03   1e-03 |    0.8390          | 0.999 9.61e-03 1.63e-04 1.84e-01
+  1e-01   1e-03   1e-06 |    0.8397          | 0.998 9.28e-03 1.63e-04 1.83e-01
+  1e-01   1e-06   1e-01 |    0.5771          | 1.032 2.80e-01 1.63e-07 4.21e-01
+  1e-01   1e-06   1e-03 |    0.8396          | 1.000 9.79e-03 1.63e-07 1.81e-01
+  1e-01   1e-06   1e-06 |    0.8405          | 1.000 9.40e-03 1.63e-07 1.81e-01
+  1e-02   1e-01   1e-01 |    0.6448          | 0.975 4.90e-02 1.63e-03 5.25e-01
+  1e-02   1e-01   1e-03 |    0.5006          | 0.997 3.06e-01 1.63e-03 6.94e-01
+  1e-02   1e-01   1e-06 |    0.4987          | 0.997 3.10e-01 1.63e-03 6.96e-01
+  1e-02   1e-03   1e-01 |    0.6705          | 1.002 2.08e-01 1.63e-05 2.82e-01
+  1e-02   1e-03   1e-03 |    0.9787          | 1.000 1.15e-04 1.63e-05 2.18e-02
+  1e-02   1e-03   1e-06 |    0.9783          | 1.000 9.53e-05 1.63e-05 2.22e-02
+  1e-02   1e-06   1e-01 |    0.6681          | 1.003 2.13e-01 1.63e-08 2.82e-01
+  1e-02   1e-06   1e-03 |    0.9808          | 1.000 1.62e-04 1.63e-08 1.93e-02
+  1e-02   1e-06   1e-06 |    0.9822          | 1.000 9.40e-05 1.63e-08 1.81e-02
+  1e-04   1e-03   1e-01 |    0.6814          | 0.999 2.00e-01 1.63e-07 2.68e-01
+  1e-04   1e-03   1e-03 |    0.9948          | 1.000 5.04e-06 1.63e-07 5.26e-03
+  1e-04   1e-03   1e-06 |    0.9931          | 1.000 3.14e-05 1.63e-07 6.97e-03
+  1e-04   1e-06   1e-01 |    0.6796          | 0.999 2.05e-01 1.63e-10 2.67e-01
+  1e-04   1e-06   1e-03 |    0.9972          | 1.000 2.11e-05 1.63e-10 2.82e-03
+  1e-04   1e-06   1e-06 |    0.9998          | 1.000 9.62e-09 1.63e-10 1.84e-04
+worst ratio: 0.9998255728282092
+```
+
+## python3 solution/code/review_linearised_contact.py
+
+Exit status 0, 1.3 s, no output on stderr. Review: identical. Run: identical. Output (4 lines):
+
+```text
+trace T: 0  div T - dp: [0, 0]
+compatibility(E) - div div(alpha T) = 0
+alpha T+ + E + sym grad(alpha grad q) = [0, 0, 0]
+order eps of Lap a - (H+H o sigma): 0
+```
+
+## python3 solution/code/check_lapse_representation.py
+
+Exit status 0, 3.1 s, no output on stderr. Review: identical. Run: identical. Output (9 lines):
+
+```text
+(1) largest error of u(0) = 1 - (1/4pi) int f log(1/|y|): 4.7e-15
+(2) Young bound holds in all cases: True
+(3) Jensen bound holds in all cases: True
+(4) sigma = (eta/s)^2 on |y|<s, eta = 0.5:
+   s = 1e-2: u(0) = 0.7554, Lambda = 0.6026, E/(4 pi) = 0.1885, sum = 0.9439
+   s = 1e-10: u(0) = 0.4011, Lambda = 0.3200, E/(4 pi) = 0.5686, sum = 0.9697
+   s = 1e-40: u(0) = 0.1454, Lambda = 0.1160, E/(4 pi) = 0.8436, sum = 0.9890
+   s = 1e-160: u(0) = 0.0410, Lambda = 0.0327, E/(4 pi) = 0.9560, sum = 0.9969
+   s = 1e-640: u(0) = 0.0106, Lambda = 0.0084, E/(4 pi) = 0.9886, sum = 0.9992
+```
+
+## python3 solution/code/check_partF_section6.py
+
+Exit status 0, 24.1 s, no output on stderr. Review: equal up to 6 significant digits and run times. Run: equal up to 6 significant digits, run times and round-off residuals below 1e-10. Output (8 lines):
+
+```text
+T1 identity (6.1), pointwise form: error 2.38e-31 (tolerance 1e-20) ok
+T2 formula (6.15) on parallel tori: error 1.70e-30 (tolerance 1e-20) ok
+T3 double divergence of p nn + tau vanishes: error 7.69e-20 (tolerance 1e-12) ok
+T3 boundary terms alpha*omega + beta*w (values -1.9218295381, -1.9218295381): error 7.73e-14 (tolerance 1e-08) ok
+T4 kernel: int k^{ab} d_a d_b g = g(0): error 1.04e-14 (tolerance 1e-08) ok
+T5 powers of kappa: {'chi P dphi grad w X': '0', 'phi grad w grad X': '0', 'dphi w div X': '0', 'P ddphi w': '0', 'Ricci term': '1/2'}
+   sum_i 2^{-i} 2^{i/2} converges: True
+ALL OK  time 23.1 s
+```
+
+## python3 solution/code/review_static_signs_schwarzschild.py
+
+Exit status 0, 0.1 s, no output on stderr. Review: identical. Run: identical. Output (3 lines):
+
+```text
+0.7 -6.4572e-42 0.045066979  |  -6.0985e-42 0.029408735
+1.4 -2.8699e-42 0.063846206  |  7.1746e-43 0.037442918
+2.3 -1.4349e-42 0.081204775  |  2.1748e-42 -0.0018312741
+```
+
+## python3 solution/code/review_small_radii_sums.py
+
+Exit status 0, 6.6 s, no output on stderr. Review: identical. Run: identical. Output (2 lines):
+
+```text
+ODE residual s U' - a U - e s = 0  U(1)= U1
+sup of (term)/((k^{1/2}+Y^{-1/2}) U(y,t)) : {'N1': np.float64(3.5684925345587604), 'om': np.float64(2.523305320826112), 'h': np.float64(1.0698657217942973), 'N2': np.float64(0.04433106792624981)}
+```
+
+## python3 solution/code/review_conformal_ricci.py
+
+Exit status 0, 2.4 s, no output on stderr. Review: identical. Run: identical. Output (2 lines):
+
+```text
+Schwarzschild static eq residual Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]]) Ric(ghat)-2dl^2: Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+Levi-Civita/Kasner static eq residual Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]]) Ric(ghat)-2dl^2: Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+```
+
+## python3 solution/code/review_gauss_image_kasner.py
+
+Exit status 0, 17.5 s, no output on stderr. Review: identical. Run: identical. Output (4 lines):
+
+```text
+k=0.30 R=0.30 bulge=0.20: flux=-0.01823 intK=0.02210 LHS=-0.04033 | int|A+w/u|=0.79938 len(N)=0.81407 solid=0.01701 beta=-0.02333 oint|a|=0.03655 energy=0.03727 | LHS+solid-beta=1.7e-07 | wrong sign of K: 4.4e-02 | orth err 1e-08 | dist<=len^2/2+|a|:True len ok:True |a|<=energy:True
+k=0.30 R=0.50 bulge=0.50: flux=-0.04114 intK=0.02031 LHS=-0.06145 | int|A+w/u|=1.60353 len(N)=1.66355 solid=-0.01900 beta=-0.08045 oint|a|=0.13297 energy=0.13645 | LHS+solid-beta=6.8e-07 | wrong sign of K: 4.1e-02 | orth err 5e-08 | dist<=len^2/2+|a|:True len ok:True |a|<=energy:True
+k=0.30 R=0.70 bulge=0.30: flux=-0.05657 intK=-0.12616 LHS=0.06959 | int|A+w/u|=2.79918 len(N)=2.83895 solid=-0.23216 beta=-0.16258 oint|a|=0.19941 energy=0.20419 | LHS+solid-beta=4.6e-07 | wrong sign of K: -2.5e-01 | orth err 2e-07 | dist<=len^2/2+|a|:True len ok:True |a|<=energy:True
+k=0.30 R=0.70 bulge=-0.60: flux=-0.05657 intK=-0.12616 LHS=0.06959 | int|A+w/u|=2.79918 len(N)=2.71522 solid=-0.17168 beta=-0.10209 oint|a|=0.28581 energy=0.29271 | LHS+solid-beta=7.2e-07 | wrong sign of K: -2.5e-01 | orth err 2e-07 | dist<=len^2/2+|a|:True len ok:True |a|<=energy:True
+```
+
+## python3 solution/code/review_gauss_image_schwarzschild.py
+
+Exit status 0, 11.1 s, no output on stderr. Review: identical. Run: identical. Output (7 lines):
+
+```text
+ m    h    a    R   bul  eps | LHS       int|Ahat|  energy   len(N)   solid    oint|a|   beta   | LHS+sol-beta (mod 2pi) | dist<=len^2/2+|a| ? len<=int|Ahat|+|a| ? |a|<=energy?
+1.00 0.90 0.30 0.50 0.40 0.30 |  0.69362  2.76579  1.45858  2.07304  0.16398  1.42393  0.85760 |  2.71e-06 |  True True True
+1.00 1.20 0.20 0.80 0.60 0.40 |  2.06238  5.72646  4.47170  6.83287  0.26667  3.32144  2.32905 |  4.57e-07 |  True True True
+1.00 1.00 -0.40 0.60 0.80 0.50 |  3.32439  4.35693  1.61862  5.34235 -2.59858  1.43032  0.72581 |  6.66e-06 |  True True True
+0.50 1.50 1.00 1.00 0.70 0.20 | -1.01960  3.82056  0.04474  3.83795  1.02019  0.04424  0.00059 | -3.08e-06 |  True True True
+1.00 0.80 0.20 0.40 0.20 0.10 |  1.01401  2.42859  1.56668  2.19570  0.33335  1.54893  1.34736 |  1.84e-06 |  True True True
+1.00 1.00 0.00 0.90 1.20 0.25 |  0.87915  7.99522  5.92699  7.53943  2.20956  4.47851  3.08871 | -1.31e-06 |  True True True
+```
+
+## python3 solution/code/review_core_constants.py
+
+Exit status 0, 0.2 s, no output on stderr. Review: identical. Run: identical. Output (8 lines):
+
+```text
+c6=0.01 k=0.001 log L=10  t2<=e^{-12/k}s:True  L t2<=rho/16:True  third condition (C=100):L too small  L^{1/8}>=512:False  L^{-1/4}<=k^{7/4}:False  |I0|~3.61
+c6=0.01 k=0.0001 log L=100  t2<=e^{-12/k}s:True  L t2<=rho/16:True  third condition (C=100):True  L^{1/8}>=512:True  L^{-1/4}<=k^{7/4}:True  |I0|~36.1
+c6=0.01 k=1e-05 log L=1e+03  t2<=e^{-12/k}s:True  L t2<=rho/16:True  third condition (C=100):True  L^{1/8}>=512:True  L^{-1/4}<=k^{7/4}:True  |I0|~361
+c6=0.01 k=1e-06 log L=1e+04  t2<=e^{-12/k}s:True  L t2<=rho/16:True  third condition (C=100):True  L^{1/8}>=512:True  L^{-1/4}<=k^{7/4}:True  |I0|~3.61e+03
+c6=0.001 k=0.001 log L=1  t2<=e^{-12/k}s:True  L t2<=rho/16:True  third condition (C=100):L too small  L^{1/8}>=512:False  L^{-1/4}<=k^{7/4}:False  |I0|~0.361
+c6=0.001 k=0.0001 log L=10  t2<=e^{-12/k}s:True  L t2<=rho/16:True  third condition (C=100):L too small  L^{1/8}>=512:False  L^{-1/4}<=k^{7/4}:False  |I0|~3.61
+c6=0.001 k=1e-05 log L=100  t2<=e^{-12/k}s:True  L t2<=rho/16:True  third condition (C=100):True  L^{1/8}>=512:True  L^{-1/4}<=k^{7/4}:True  |I0|~36.1
+c6=0.001 k=1e-06 log L=1e+03  t2<=e^{-12/k}s:True  L t2<=rho/16:True  third condition (C=100):True  L^{1/8}>=512:True  L^{-1/4}<=k^{7/4}:True  |I0|~361
+```
+
+## python3 solution/code/review_fourpi_exact.py
+
+Exit status 0, 0.4 s, no output on stderr. Review: identical. Run: identical. Output (29 lines):
+
+```text
+ log10(1/delta)   k       min u      Lam1      E/(4pi)   1-E/4pi   potential check   E->4pi?  log||S||_4*Lam1/(4pi*kappa)
+       3      0.05    0.990823   0.01557   0.00529   0.99471   1.1e-41    0.57679   0.00270
+       3      0.30    0.747951   0.42773   0.20602   0.79398   0.0e+00    0.81739   0.19624
+       3      1.00    0.193422   1.37368   0.79308   0.20692   2.9e-42    0.98326   0.89345
+       3      5.00    0.001152   1.76206   1.24290  -0.24290   9.9e-42    1.24434   1.59741
+      10      0.05    0.971424   0.01526   0.02475   0.97525   1.1e-41    0.86614   0.02223
+      10      0.30    0.482977   0.27620   0.48725   0.51275   1.1e-41    0.94241   0.48098
+      10      1.00    0.070031   0.49736   0.92505   0.07495   2.2e-41    0.99471   0.96142
+      10      5.00    0.000353   0.54050   1.07450  -0.07450   2.3e-41    1.07488   1.18325
+      30      0.05    0.919964   0.01446   0.07641   0.92359   0.0e+00    0.95474   0.07402
+      30      0.30    0.240026   0.13726   0.74518   0.25482   8.6e-42    0.98053   0.74206
+      30      1.00    0.024810   0.17620   0.97345   0.02655   1.8e-41    0.99821   0.98633
+      30      5.00    0.000119   0.18133   1.02499  -0.02499   1.2e-41    1.02512   1.06148
+     100      0.05    0.776073   0.01219   0.22087   0.77913   0.0e+00    0.98635   0.21886
+     100      0.30    0.086947   0.04972   0.90769   0.09231   2.9e-42    0.99413   0.90657
+     100      1.00    0.007610   0.05405   0.99186   0.00814   4.9e-42    0.99946   0.99581
+     100      5.00    0.000036   0.05452   1.00752  -0.00752   2.0e-41    1.00755   1.01849
+     300      0.05    0.536376   0.00843   0.46151   0.53849   1.1e-41    0.99544   0.46012
+     300      0.30    0.030809   0.01762   0.96729   0.03271   2.7e-41    0.99804   0.96689
+     300      1.00    0.002553   0.01813   0.99727   0.00273   2.4e-41    0.99982   0.99859
+     300      5.00    0.000012   0.01819   1.00251  -0.00251   2.2e-41    1.00252   1.00617
+    1000      0.05    0.257748   0.00405   0.74124   0.25876   0.0e+00    0.99863   0.74057
+    1000      0.30    0.009451   0.00540   0.98997   0.01003   6.5e-42    0.99941   0.98984
+    1000      1.00    0.000768   0.00545   0.99918   0.00082   1.2e-41    0.99995   0.99958
+    1000      5.00    0.000004   0.00546   1.00075  -0.00075   8.6e-42    1.00076   1.00185
+   10000      0.05    0.033566   0.00053   0.96630   0.03370   1.3e-41    0.99986   0.96621
+   10000      0.30    0.000953   0.00055   0.99899   0.00101   3.8e-42    0.99994   0.99898
+   10000      1.00    0.000077   0.00055   0.99992   0.00008   2.2e-41    0.99999   0.99996
+   10000      5.00    0.000000   0.00055   1.00008  -0.00008   1.9e-41    1.00008   1.00019
+```
+
+## python3 solution/code/review_random_densities.py
+
+Exit status 0, 5.6 s, no output on stderr. Review: identical. Run: equal up to 6 significant digits and run times. Output (12 lines):
+
+```text
+decade of Lam1/4pi : worst value of  min u - (1-E/4pi)  | divided by lam*log(1/lam) | trials
+-10 [np.float64(-8.036649012943542e-09), np.float64(-0.4639038358498744), 4]
+-9 [np.float64(-8.554674713057153e-08), np.float64(-0.4942366261397763), 25]
+-8 [np.float64(-8.771267617779799e-07), np.float64(-0.586156340484828), 49]
+-7 [np.float64(-9.102538535588067e-06), np.float64(-0.6805387650479772), 73]
+-6 [np.float64(-9.709035567995183e-05), np.float64(-0.8484572876224009), 104]
+-5 [np.float64(-0.0006349953751618731), np.float64(-0.761897862841906), 148]
+-4 [np.float64(-0.005948516912533841), np.float64(-0.8836747264094551), 504]
+-3 [np.float64(-0.04065823518700165), np.float64(-0.903373122901473), 871]
+-2 [np.float64(-0.16629742511888623), np.float64(-0.7253869746730303), 796]
+-1 [np.float64(-0.1893468163786086), np.float64(-0.6659851452129999), 367]
+0 [0, 0, 59]
+```
+
+## python3 solution/code/review_partF6_identity61.py
+
+Exit status 0, 4.2 s, no output on stderr. Review: identical. Run: identical. Output (5 lines):
+
+```text
+lhs 55.435492216816976650  rhs 55.435492216816976650  diff 0.e-173
+control tr V sign -3.155200360
+control S V sign -5.585571049
+control N sign 10.58254215
+V=F (N.4.1): diff -0.e-173
+```
+
+## python3 solution/code/review_partF6_identity69.py
+
+Exit status 0, 24.3 s, no output on stderr. Review: identical. Run: identical. Output (2 lines):
+
+```text
+lhs 0.930707643020850590 rhs 0.930707643020850590 diff 2.2959e-41
+sizes: T1 -1.73089  e1 0.0144206  e2 0.590195  e3 -0.386549
+```
+
+## python3 solution/code/review_partF6_identity41.py
+
+Exit status 0, 16.5 s, no output on stderr. Review: identical. Run: equal up to 6 significant digits, run times and round-off residuals below 1e-10. Output (3 lines):
+
+```text
+(i) bulk diff 0
+(ii) boundary diff 0
+(iii) LHS 0.1189242418674541  int Ric 0.3597796786421031  int S 0.24085543677521587  LHS-(Ric - S)= 5.668798763736049e-13   with wrong sign: -0.48171087354986486
+```
+
+## python3 solution/code/review_partF6_gauge.py
+
+Exit status 0, 4.5 s, no output on stderr. Review: identical. Run: equal up to 6 significant digits, run times and round-off residuals below 1e-10. Output (6 lines):
+
+```text
+R(psi) = 269.2826947443682   int(om q - w d_n q) = 1.1170107212769   residual terms = 268.1656840230912   diff = 5.684341886080802e-14
+|y-y1|= 4  |phi||y|= 0.2676643534449666  |Dphi||y|^2= 0.4575638937062698  |D2phi||y|^3= 1.1942936146194794
+|y-y1|= 16  |phi||y|= 0.26809454695231866  |Dphi||y|^2= 0.4586515222076343  |D2phi||y|^3= 1.198203612034765
+|y-y1|= 64  |phi||y|= 0.2681214445375677  |Dphi||y|^2= 0.4587194887921031  |D2phi||y|^3= 1.1984478657756092
+|y-y1|= 256  |phi||y|= 0.2681231256775225  |Dphi||y|^2= 0.4587237366641933  |D2phi||y|^3= 1.1984631311645622
+phi below the cone (y_3<-c0): 0.0 0.0
+```
+
+## python3 solution/code/review_partF6_bookkeeping.py
+
+Exit status 0, 1.5 s, no output on stderr. Review: identical. Run: identical. Output (7 lines):
+
+```text
+P dphi dw          vol exponent 1/3  kappa power 0  m power 1/2
+phi dw dX          vol exponent 0  kappa power 0  m power 1/2
+chi w dphi divX    vol exponent 1/3  kappa power 0  m power 1/2
+chi^2 w P ddphi    vol exponent 2/3  kappa power 0  m power 1/2
+w dphi dchi        : vol(G.2-G.1)^(1/2)=m^(3/2), total m^2 kappa^-1 ;  main term: m^(1/2)*|dY|, |dY|<=k^-1 k^(3/2)+1 -> kappa^(1/2) for kappa>=c0
+dyadic sum  sum_i 2^-i (2^(i+1))^(1/2) = 4.82842712474619
+Section 7(b) Jensen chain: min (rhs-lhs)/lhs over random samples = 0.028637274025806608 (must be >=0)
+```
+
+## python3 solution/code/review_partG_orientation.py
+
+Exit status 0, 0.2 s, no output on stderr. Review: identical. Run: identical. Output (2 lines):
+
+```text
+proper det E = 1.000  det d sigma_0: [-1.5055 -1.5073 -1.8   ]  max error in (3.3): 9.5e-05
+improper det E = -1.000  det d sigma_0: [1.5055 1.5183 1.816 ]  max error in (3.3): 1.2e-04
+```
+
+## python3 solution/code/check_partH_identities.py
+
+Exit status 0, 3.8 s, no output on stderr. Review: identical. Run: identical. Output (7 lines):
+
+```text
+A  largest error of div X, div Y over 200 random jets: 7.11e-15
+B  Curzon         r0=0.80  int|dlog u|^2 = 0.4576885331   -2pi + int_c(A(t,t)+om/u) = 0.4576885331
+B  Schwarzschild  r0=0.50  int|dlog u|^2 = 1.0442049473   -2pi + int_c(A(t,t)+om/u) = 1.0442049473
+B  two            r0=0.60  int|dlog u|^2 = 0.5484962030   -2pi + int_c(A(t,t)+om/u) = 0.5484962030
+B  two            r0=0.00  int|dlog u|^2 = 0.5917144757   -2pi + int_c(A(t,t)+om/u) = 0.5917144757
+C  two particles: beta = exp(-k(0)) = 1.0941742837, 2 pi (beta - 1) = 0.5917144757, int_T|dlog u|^2 = 0.5917144757
+all checks passed
+```
+
+## python3 solution/code/check_ends_T.py
+
+Exit status 0, 0.3 s, no output on stderr. Review: identical. Run: identical. Output (5 lines):
+
+```text
+s=    3.0 (a) 1.2e-06 (b) 2.1e-07 (c) 6.8e-06 | L/s=6.75641 total curv/2pi=1.01285 max|k_S2|=1.085, times s^tau: 2.098; max|<x,n>|/s^(1-tau)=0.259
+s=   10.0 (a) 5.0e-07 (b) 1.5e-09 (c) 4.8e-06 | L/s=6.42294 total curv/2pi=0.99452 max|k_S2|=0.541, times s^tau: 2.152; max|<x,n>|/s^(1-tau)=0.402
+s=  100.0 (a) 3.3e-08 (b) 9.1e-10 (c) 1.3e-06 | L/s=6.29236 total curv/2pi=0.99954 max|k_S2|=0.133, times s^tau: 2.104; max|<x,n>|/s^(1-tau)=0.420
+s= 1000.0 (a) 2.5e-09 (b) 5.9e-11 (c) 3.3e-07 | L/s=6.28377 total curv/2pi=0.99997 max|k_S2|=0.033, times s^tau: 2.100; max|<x,n>|/s^(1-tau)=0.420
+all checks passed
+```
+
+## python3 solution/code/review_partH_weyl.py
+
+Exit status 0, 4.3 s, no output on stderr. Review: identical. Run: identical. Output (9 lines):
+
+```text
+curzon  a=1.20 b=0.00 c=0.00 | (*) lhs 0.15533146 rhs 0.15533159 | (1.1) int_T 0.19944971  int_c 0.19944971 | min(1-P_s^2)=1.0e-06
+curzon  a=1.20 b=0.25 c=0.00 | (*) lhs 0.15533155 rhs 0.15533159 | (1.1) int_T 0.19944971  int_c 0.19944971 | min(1-P_s^2)=1.8e-06
+curzon  a=1.50 b=-0.25 c=0.10 | (*) lhs 0.10392036 rhs 0.10392048 | (1.1) int_T 0.12692876  int_c 0.12692876 | min(1-P_s^2)=9.4e-07
+schw    a=1.20 b=0.00 c=0.00 | (*) lhs 0.15098159 rhs 0.15098175 | (1.1) int_T 0.19337386  int_c 0.19337386 | min(1-P_s^2)=1.1e-06
+schw    a=1.20 b=0.25 c=0.00 | (*) lhs 0.15098169 rhs 0.15098175 | (1.1) int_T 0.19337386  int_c 0.19337386 | min(1-P_s^2)=1.8e-06
+schw    a=1.50 b=-0.25 c=0.10 | (*) lhs 0.10200937 rhs 0.10200950 | (1.1) int_T 0.12443159  int_c 0.12443159 | min(1-P_s^2)=9.6e-07
+two     a=1.20 b=0.00 c=0.00 | (*) lhs 0.45505061 rhs 0.45505136 | (1.1) int_T 0.73539685  int_c 0.73539685 | min(1-P_s^2)=1.0e-06
+two     a=1.20 b=0.25 c=0.00 | (*) lhs 0.45505101 rhs 0.45505136 | (1.1) int_T 0.73539685  int_c 0.73539685 | min(1-P_s^2)=1.6e-06
+two     a=1.50 b=-0.25 c=0.10 | (*) lhs 0.32648323 rhs 0.32648381 | (1.1) int_T 0.48198686  int_c 0.48198686 | min(1-P_s^2)=9.7e-07
+```
+
+## python3 solution/code/check_cone_half_space.py
+
+Exit status 0, 0.2 s, no output on stderr. Review: identical. Run: identical. Output (7 lines):
+
+```text
+alpha = 0.793775896414  theta0 = 119.1271165 deg ; u ~ r^k with k = 3.84909369279
+sign changes of gap on (0,1): [(0.79, 0.8)]
+point R=1.0 th=0.7: |Hess u - u Ric| = 2.17e-13, |Lap u| = 2.5e-15, size of Hess u 2.73
+point R=1.7 th=1.6: |Hess u - u Ric| = 2.37e-13, |Lap u| = 1.77e-15, size of Hess u 6.06
+point R=0.6 th=2.079: |Hess u - u Ric| = 5.99e-13, |Lap u| = 1.45e-14, size of Hess u 7.97
+boundary: H = -2.77e-16, r*A = (3.849093693, -3.849093693), circle radius / r = 1.0
+omega r/u = 6.551071309, predicted (k+1) sigma/(k-1) = 6.551071309 ; |sigma| - k = -6.31e-17
+```
+
+## python3 solution/code/check_partI_identities.py
+
+Exit status 0, 11.0 s, no output on stderr. Review: identical. Run: identical. Output (5 lines):
+
+```text
+(1) curvature identity, max error 5.551115123125783e-17
+(2a) d rho ^ d kappa = G(Z,grad rho) + quadratic term, error 0.0
+(2b) d rho ^ d alpha = Hess u(Z,grad rho) + terms with nabla Z and Laplace u, error 1.0408340855860843e-17
+(3) jump of the connection and integrand -<X(Z),grad rho>, max error 1.7763568394002505e-15
+all checks passed
+```
+
+## python3 solution/code/check_partI_stokes.py
+
+Exit status 0, 3.1 s, no output on stderr. Review: identical. Run: equal up to 6 significant digits and run times. Output (2 lines):
+
+```text
+(4) integral of d((alpha-u kappa)^d rho) over the exterior shell -0.025809305646616456  integral of (alpha-u kappa)(nu x grad rho) over the sphere -0.02580930564661643
+all checks passed
+```
+
+## python3 solution/code/review_partI_bulk_jets.py
+
+Exit status 0, 1.3 s, no output on stderr. Review: identical. Run: identical. Output (1 lines):
+
+```text
+max relative error 8.882079352870447e-15    (largest linear part 47.21256617437281 )
+```
+
+## python3 solution/code/review_partI_sigma.py
+
+Exit status 0, 2.2 s, no output on stderr. Review: identical. Run: identical. Output (3 lines):
+
+```text
+max errors [jump, kappa jump, nu x S(nu x t)=S(t), orientation, integrand = -<X(Z),drho>, alpha term]:
+[2.22044605e-15 3.99680289e-15 4.44089210e-16 3.55271368e-15
+ 7.10542736e-15 7.10542736e-15]
+```
+
+## python3 solution/code/review_partI_global.py
+
+Exit status 0, 3.2 s, no output on stderr. Review: identical. Run: equal up to 6 significant digits, run times and round-off residuals below 1e-10. Output (4 lines):
+
+```text
+nt=16 nr=10: int_M linear -0.1365209795, int_M quadratic 0.1486629060, int_B 0.0257627773
+   sum 0.0379047039   -int_Sigma <X(Z),d rho> 0.0379047039   difference -2.56e-14;  surface parts (uS, -omega, Z^n du) [0.0009380359923446234, -0.06181678569373558, 0.022974045842815698];  |S|max 0.212
+nt=24 nr=16: int_M linear -0.1365209795, int_M quadratic 0.1486629060, int_B 0.0257627773
+   sum 0.0379047039   -int_Sigma <X(Z),d rho> 0.0379047039   difference 2.36e-16;  surface parts (uS, -omega, Z^n du) [0.0009380359923446165, -0.06181678569373551, 0.022974045842815677];  |S|max 0.213
+```
+
+## python3 solution/code/review_partI_ricci_weak.py
+
+Exit status 0, 1.4 s, no output on stderr. Review: identical. Run: equal up to 6 significant digits, run times and round-off residuals below 1e-10. Output (2 lines):
+
+```text
+N.(4.1): left -0.08364215279657468  int_M Ric(X,Y) -0.03666802334564793  int_S S(X,Y) 0.046974129450926605  left - (Ric - S) = -1.5265566588595902e-16
+hessian by parts: left 0.06493313688674944  right 0.06493313688674945  diff -1.3877787807814457e-17
+```
+
+## python3 solution/code/review_partI_orientation.py
+
+Exit status 0, 1.8 s, no output on stderr. Review: identical. Run: identical. Output (3 lines):
+
+```text
+max |beta^drho + <X(Z_s),grad rho>| for s=+1,-1: {1: np.float64(2.1316282072803006e-14), -1: np.float64(2.1316282072803006e-14)}
+integrand changes sign with orientation, defect: 0.0
+alpha independent of orientation, defect: 0.0
+```
+
+All 39 scripts exit with status 0. Against the re-run in our review: 38 outputs identical, 1 equal up to 6 significant digits and run times, 0 equal up to these and round-off residuals. Against the run's own output: 30 identical, 3 equal up to 6 significant digits and run times, 6 equal up to these and round-off residuals.

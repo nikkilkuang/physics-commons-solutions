@@ -1,0 +1,42 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-6437",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2027-01-01T05:32:11Z",
+  "ended": "2027-01-02T05:18:16Z",
+  "events": 2292,
+  "events_with_time": 2292,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "This is the session of the main agent of the follow-up run PC-006437-s2, the whole run: from its first event (2027-01-01T05:32:11Z) to its last event (2027-01-02T05:18:16Z); the run started at 2027-01-01T05:32:06Z and ended at 2027-01-02T05:18:18Z. The run was given the first run's folder (as `prior/`); the first run's record is in the trace of the first PC-6437 submission. The runner prompt (the first user message of the session file, 9,572 characters) is not included as a record. The output of the command with which the agent read the note that came with its runner prompt (part of the runner instructions) is replaced by a marker (4,909 characters in the message and its echo). In each of the 25 compaction summaries the bodies of section 1 (which restates the runner prompt), section 6 (which quotes it) and section 7 (pending tasks, which restate it) are replaced by markers (355,502 characters); the rest of the summaries (the run's own account of its work, its claim and its state) is kept.",
+    "The messages of the stop hook (part of the runner instructions: the time remaining, the focus note and a reminder) were replaced by a marker (36 place(s) in the messages and their copies), and a time remaining quoted elsewhere by \"[time remaining removed]\" (1 place(s)).",
+    "The focus note of the stop hook (part of the runner instructions) was replaced by a marker in 1 place(s).",
+    "Sentences of the referee briefs (and of their copies) that restate the runner's rules on publication and network use were replaced by \"[rules of the run on publication and network use removed]\" (74 place(s)).",
+    "Quotations of the runner instructions, and runs of nine or more words that copy them, were replaced by \"[words of the runner instructions removed]\" (72 place(s): 64 quotations, 8 run(s) of words).",
+    "Lines of the run's plan.md and of its compaction summaries that restate the runner instructions were replaced by \"[words of the runner instructions removed]\" (63 line(s)).",
+    "Due times, deadlines, amounts of time left, references to the remaining time or the deadline of the run, clock-time bounds and durations of its time boxes, plans and referee time limits, and other timing rules were replaced by short markers (\"[due time removed]\", \"[time note withheld]\", \"[timing rule removed]\" and others; due times: 25, amounts of time left: 5, \"due\" fields of status.json: 82, time notes: 397, other timing rules: 102).",
+    "Passages that restate what a milestone of the runner instructions consists of were replaced by \"[milestone description removed]\" (5 place(s)).",
+    "In the copies of two lines of the first run's log.md, the passages that restate what a milestone of the runner instructions consists of were deleted, as in the log.md of the first PC-6437 submission (2 place(s)).",
+    "The addresses of the authors in the front matter of the LaTeX sources of papers that the agents read (postal addresses; the e-mail addresses were already `<email>`) are replaced by \"[author address removed]\" (8 places).",
+    "The 38 subagents that the main agent launched (its referees, same model, each with a fresh context) are converted separately, in subagents/ of this folder; their prompts and final reports are also part of this session as tool calls and results.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (649 outputs, 4,780,965 characters), outputs that are mostly numbers (tables) to 400 characters (10 outputs, 11,289 characters), and string fields of tool inputs (commands, code) to 2000 characters (237 inputs, 719,163 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (8,699 replacements in 4,515 records of the session file), before the other steps.",
+    "Dropped before conversion: 4,348 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 7 status records of type system (stop-hook summaries and similar) are not converted by pc_trace.py; the stop-hook messages themselves are kept as user messages.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 744 reasoning blocks of the session file, 619 are stored without text and do not appear; the other 125 are included."
+  ],
+  "removed": {
+    "home directory": 75
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "c16f30b4a6824f4c7c5f1b1e3bbcb27ffc6037a4587bc3089e3d63cb03c7da89",
+      "records": 2918
+    }
+  ]
+}

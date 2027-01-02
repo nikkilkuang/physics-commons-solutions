@@ -1,0 +1,44 @@
+# Last lines of the output of each script (added for the submission)
+
+From our re-run (`check_output.txt`, which has the full outputs), in the order of `run_all.sh`. Every script exits
+with status 0. Lines with floating-point numbers may differ in the last digits, and run times differ.
+
+check_nt_exponents.py: ALL OK 42
+check_theoremQ.py: ALL OK 6
+check_static_identities.py: (1.5) chi=1: lhs 0.835034836262  rhs 0.835034836262
+check_theoremN_identities.py: 4.1: -6.116204817382638 -6.116204817382489
+check_theoremN_example_caps.py:   ellipsoidal cap e/a=2.0: max ratio 4.00 ; ratio >= 3 for normals with polar angle >= 70.5 deg
+check_slab.py: trace of A^- minus H^- = -4.7954e-32
+check_liouville.py: ALL OK
+review_slab_formulas.py:        area element W dmu_*:  2.6728e-51
+review_kasner_slab.py:    32  0.00078  0.0262   +1.0459e-05   -2.0841e-02            +0.0004     0.0000     0.0002
+review_liouville_exponents.py:  0.02    1.02956         1.17118   -0.82882 |  [np.float64(1.0)]   Fourier s-2: [-0.82882 -0.82531  0.25249  0.2609 ]
+review_gap_remainder.py: worst ratio: 0.9998255728282092
+review_linearised_contact.py: order eps of Lap a - (H+H o sigma): 0
+check_lapse_representation.py:    s = 1e-640: u(0) = 0.0106, Lambda = 0.0084, E/(4 pi) = 0.9886, sum = 0.9992
+check_partF_section6.py: ALL OK  time 23.1 s
+review_static_signs_schwarzschild.py: 2.3 -1.4349e-42 0.081204775  |  2.1748e-42 -0.0018312741
+review_small_radii_sums.py: sup of (term)/((k^{1/2}+Y^{-1/2}) U(y,t)) : {'N1': np.float64(3.5684925345587604), 'om': np.float64(2.523305320826112), 'h': np.float64(1.0698657217942973), 'N2': np.float64(0.04433106792624981)}
+review_conformal_ricci.py: Levi-Civita/Kasner static eq residual Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]]) Ric(ghat)-2dl^2: Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+review_gauss_image_kasner.py: k=0.30 R=0.70 bulge=-0.60: flux=-0.05657 intK=-0.12616 LHS=0.06959 | int|A+w/u|=2.79918 len(N)=2.71522 solid=-0.17168 beta=-0.10209 oint|a|=0.28581 energy=0.29271 | LHS+solid-beta=7.2e-07 | wrong sign of K: -2.5e-01 | orth err 2e-07 | dist<=len^2/2+|a|:True len ok:True |a|<=energy:True
+review_gauss_image_schwarzschild.py: 1.00 1.00 0.00 0.90 1.20 0.25 |  0.87915  7.99522  5.92699  7.53943  2.20956  4.47851  3.08871 | -1.31e-06 |  True True True
+review_core_constants.py: c6=0.001 k=1e-06 log L=1e+03  t2<=e^{-12/k}s:True  L t2<=rho/16:True  third condition (C=100):True  L^{1/8}>=512:True  L^{-1/4}<=k^{7/4}:True  |I0|~361
+review_fourpi_exact.py:    10000      5.00    0.000000   0.00055   1.00008  -0.00008   1.9e-41    1.00008   1.00019
+review_random_densities.py: 0 [0, 0, 59]
+review_partF6_identity61.py: V=F (N.4.1): diff -0.e-173
+review_partF6_identity69.py: sizes: T1 -1.73089  e1 0.0144206  e2 0.590195  e3 -0.386549
+review_partF6_identity41.py: (iii) LHS 0.1189242418674541  int Ric 0.3597796786421031  int S 0.24085543677521587  LHS-(Ric - S)= 5.668798763736049e-13   with wrong sign: -0.48171087354986486
+review_partF6_gauge.py: phi below the cone (y_3<-c0): 0.0 0.0
+review_partF6_bookkeeping.py: Section 7(b) Jensen chain: min (rhs-lhs)/lhs over random samples = 0.028637274025806608 (must be >=0)
+review_partG_orientation.py: improper det E = -1.000  det d sigma_0: [1.5055 1.5183 1.816 ]  max error in (3.3): 1.2e-04
+check_partH_identities.py: all checks passed
+check_ends_T.py: all checks passed
+review_partH_weyl.py: two     a=1.50 b=-0.25 c=0.10 | (*) lhs 0.32648323 rhs 0.32648381 | (1.1) int_T 0.48198686  int_c 0.48198686 | min(1-P_s^2)=9.7e-07
+check_cone_half_space.py: omega r/u = 6.551071309, predicted (k+1) sigma/(k-1) = 6.551071309 ; |sigma| - k = -6.31e-17
+check_partI_identities.py: all checks passed
+check_partI_stokes.py: all checks passed
+review_partI_bulk_jets.py: max relative error 8.882079352870447e-15    (largest linear part 47.21256617437281 )
+review_partI_sigma.py:  7.10542736e-15 7.10542736e-15]
+review_partI_global.py:    sum 0.0379047039   -int_Sigma <X(Z),d rho> 0.0379047039   difference 2.36e-16;  surface parts (uS, -omega, Z^n du) [0.0009380359923446165, -0.06181678569373551, 0.022974045842815677];  |S|max 0.213
+review_partI_ricci_weak.py: hessian by parts: left 0.06493313688674944  right 0.06493313688674945  diff -1.3877787807814457e-17
+review_partI_orientation.py: alpha independent of orientation, defect: 0.0

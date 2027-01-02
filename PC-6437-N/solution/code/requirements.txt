@@ -1,0 +1,6 @@
+# Added for the submission: the packages that the scripts of this folder import, pinned to the versions of our re-run
+# (Python 3.12.16). No script needs numba (the run's scripts that did are not included).
+numpy==2.5.5
+scipy==1.18.1
+sympy==1.14.0
+mpmath==1.3.0
