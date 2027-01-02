@@ -1,0 +1,137 @@
+{
+  "nodes": [
+    {
+      "m": 1,
+      "low_degree": 0,
+      "evaluation_rank_each_color": 1,
+      "target_rows_checked": 2,
+      "maximum_character_bias": "1"
+    },
+    {
+      "m": 3,
+      "low_degree": 1,
+      "evaluation_rank_each_color": 4,
+      "target_rows_checked": 8,
+      "maximum_character_bias": "1/2"
+    },
+    {
+      "m": 5,
+      "low_degree": 2,
+      "evaluation_rank_each_color": 16,
+      "target_rows_checked": 32,
+      "maximum_character_bias": "3/8"
+    },
+    {
+      "m": 7,
+      "low_degree": 3,
+      "evaluation_rank_each_color": 64,
+      "target_rows_checked": 128,
+      "maximum_character_bias": "5/16"
+    },
+    {
+      "m": 9,
+      "low_degree": 4,
+      "evaluation_rank_each_color": 256,
+      "target_rows_checked": 512,
+      "maximum_character_bias": "35/128"
+    }
+  ],
+  "height_two": [
+    {
+      "root_secret": 3,
+      "root_color": 1,
+      "opposite_tables": 243,
+      "leaf_monomials_checked": 43745,
+      "one_query_patterns": 15,
+      "two_query_patterns": 3,
+      "extension_checks": [
+        {
+          "q": 1,
+          "dimension": 4,
+          "smaller_fingerprint_maps": 4096
+        },
+        {
+          "q": 2,
+          "dimension": 2,
+          "smaller_fingerprint_maps": 4
+        },
+        {
+          "q": 3,
+          "dimension": 2,
+          "smaller_fingerprint_maps": 4
+        },
+        {
+          "q": 4,
+          "dimension": 1,
+          "smaller_fingerprint_maps": 1
+        }
+      ],
+      "minimal_witness": {
+        "size": 76,
+        "rank": 75,
+        "attainable_single_error_patterns": 76,
+        "optimal_worst_input_error": "1/76"
+      }
+    },
+    {
+      "root_secret": 4,
+      "root_color": 0,
+      "opposite_tables": 243,
+      "leaf_monomials_checked": 43745,
+      "one_query_patterns": 15,
+      "two_query_patterns": 3,
+      "extension_checks": [
+        {
+          "q": 1,
+          "dimension": 4,
+          "smaller_fingerprint_maps": 4096
+        },
+        {
+          "q": 2,
+          "dimension": 2,
+          "smaller_fingerprint_maps": 4
+        },
+        {
+          "q": 3,
+          "dimension": 2,
+          "smaller_fingerprint_maps": 4
+        },
+        {
+          "q": 4,
+          "dimension": 1,
+          "smaller_fingerprint_maps": 1
+        }
+      ]
+    }
+  ],
+  "interpolation": {
+    "response_families": 128,
+    "equality_cases": 109
+  },
+  "few_paths": {
+    "bounded_counts_checked": 152
+  },
+  "adaptive_parity": {
+    "assignments": 32,
+    "possible_paths": 64,
+    "distinct_counts": [
+      22,
+      25,
+      26,
+      28,
+      29,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      42,
+      43
+    ],
+    "polynomial_degree": 2,
+    "parity_one": 12
+  }
+}

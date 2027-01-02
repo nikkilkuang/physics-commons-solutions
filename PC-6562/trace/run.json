@@ -1,0 +1,52 @@
+{
+  "problem": "PC-6562",
+  "problem_title": "Is fixed-predicate recursive Fourier sampling outside the polynomial hierarchy relative to an oracle?",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-6562",
+  "model": "GPT-6.2 Astra",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "effort": "max",
+  "mode": "autonomous, single agent, no subagents, no human input during the run; 24-hour budget, exit code 0, no resumes",
+  "start_utc": "2027-01-01T04:55:42Z",
+  "end_utc": "2027-01-02T04:50:58Z",
+  "wall_clock_min": 1435,
+  "api_cost_usd_estimated": 570,
+  "api_cost_note": "about 570 USD, estimated from the token counts at list prices (uncached input 8, cached input 0.4, output 40 USD per million tokens); Codex reports no dollar total",
+  "tokens": {
+    "input": 404711110,
+    "cached_input": 378661359,
+    "cache_write_input": 26044227,
+    "output": 5264729,
+    "reasoning_output": 3942490
+  },
+  "steps_in_record": {
+    "completed_items": 5537,
+    "command_executions": 5079,
+    "file_changes": 218,
+    "agent_messages": 238,
+    "harness_warnings_dropped": 2
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "uncompressed_file": "session.jsonl",
+    "bytes": 6069112,
+    "sha256": "0e0347452bad9c7286ab1b39db9eb324d06221da31cdce1df0dd61c285cbd5e7",
+    "gz_bytes": 1691646,
+    "gz_sha256": "0abd51b6155290b4c719a26ad9e9918f20b78eac09d7effeb84a471bce2997f8",
+    "manifest": "manifest.json",
+    "complete": "all completed items of the stream except the two harness warnings item_0 and item_1",
+    "thread": "main (the only thread)",
+    "events": 10176,
+    "prep_scripts": [
+      "codex_pre_prep.py",
+      "target_pass.py",
+      "codex_prep.py"
+    ],
+    "time_note": "the Codex stream has no timestamps; times are from date -u outputs inside the record",
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

@@ -1,0 +1,137 @@
+{
+  "nonempty_cube_subsets": 65809,
+  "internal_edge_equalities": 121,
+  "maximum_boundary_equalities": 121,
+  "row_bijection_cases": 5456,
+  "independent_seed_fiber_cases": 16384,
+  "outgoing_good_witness_edge_tests": 405464,
+  "native_MA_density_tests": 44,
+  "negative_replies_forced_by_previous_answers": 372,
+  "feasible_adaptive_runs": 180,
+  "first_feasible_fiber_masses_each_kind": [
+    [
+      "majority",
+      0,
+      "33/2048",
+      "15/2048"
+    ],
+    [
+      "masked",
+      0,
+      "3/256",
+      "3/256"
+    ]
+  ],
+  "exact_amplification_tails": 60,
+  "majority_integer_clock_checks": [
+    [
+      48,
+      1,
+      2,
+      156
+    ],
+    [
+      48,
+      3,
+      2,
+      348
+    ],
+    [
+      48,
+      4,
+      7,
+      533
+    ],
+    [
+      48,
+      7,
+      4,
+      732
+    ],
+    [
+      80,
+      1,
+      2,
+      253
+    ],
+    [
+      80,
+      3,
+      2,
+      573
+    ],
+    [
+      80,
+      4,
+      7,
+      885
+    ],
+    [
+      80,
+      7,
+      4,
+      1213
+    ],
+    [
+      128,
+      1,
+      2,
+      397
+    ],
+    [
+      128,
+      3,
+      2,
+      909
+    ],
+    [
+      128,
+      4,
+      7,
+      1413
+    ],
+    [
+      128,
+      7,
+      4,
+      1933
+    ],
+    [
+      192,
+      1,
+      2,
+      590
+    ],
+    [
+      192,
+      3,
+      2,
+      1358
+    ],
+    [
+      192,
+      4,
+      7,
+      2117
+    ],
+    [
+      192,
+      7,
+      4,
+      2894
+    ]
+  ],
+  "cover_shift_words": 4096,
+  "passing_words_per_shift": [
+    2401,
+    2401,
+    2401,
+    2401,
+    2401,
+    2401,
+    2401,
+    2401
+  ],
+  "disjoint_group_changes": 76832,
+  "sign_preserving_row_changes": 64
+}

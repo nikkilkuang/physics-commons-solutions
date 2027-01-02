@@ -1,0 +1,212 @@
+{
+  "affine_flats": [
+    {
+      "m": 1,
+      "flat_count": 3,
+      "pointwise_codim": 1,
+      "maximum_normalized_Walsh": "1"
+    },
+    {
+      "m": 2,
+      "flat_count": 11,
+      "pointwise_codim": 1,
+      "maximum_normalized_Walsh": "1"
+    },
+    {
+      "m": 3,
+      "flat_count": 51,
+      "pointwise_codim": 2,
+      "maximum_normalized_Walsh": "1/2"
+    },
+    {
+      "m": 4,
+      "flat_count": 307,
+      "pointwise_codim": 2,
+      "maximum_normalized_Walsh": "1/2"
+    },
+    {
+      "m": 5,
+      "flat_count": 2451,
+      "pointwise_codim": 3,
+      "maximum_normalized_Walsh": "1/4"
+    },
+    {
+      "m": 6,
+      "flat_count": 26387,
+      "pointwise_codim": 3,
+      "maximum_normalized_Walsh": "1/4"
+    }
+  ],
+  "optimum_by_dynamic_program": [
+    {
+      "m": 1,
+      "height": 1,
+      "minimum_width": 1,
+      "maximum_monochromatic_term_mass": "1"
+    },
+    {
+      "m": 1,
+      "height": 2,
+      "minimum_width": 1,
+      "maximum_monochromatic_term_mass": "1"
+    },
+    {
+      "m": 1,
+      "height": 3,
+      "minimum_width": 1,
+      "maximum_monochromatic_term_mass": "1"
+    },
+    {
+      "m": 2,
+      "height": 1,
+      "minimum_width": 1,
+      "maximum_monochromatic_term_mass": "1"
+    },
+    {
+      "m": 2,
+      "height": 2,
+      "minimum_width": 1,
+      "maximum_monochromatic_term_mass": "1"
+    },
+    {
+      "m": 2,
+      "height": 3,
+      "minimum_width": 1,
+      "maximum_monochromatic_term_mass": "1"
+    },
+    {
+      "m": 3,
+      "height": 1,
+      "minimum_width": 2,
+      "maximum_monochromatic_term_mass": "1/2"
+    },
+    {
+      "m": 3,
+      "height": 2,
+      "minimum_width": 4,
+      "maximum_monochromatic_term_mass": "1/8"
+    },
+    {
+      "m": 3,
+      "height": 3,
+      "minimum_width": 8,
+      "maximum_monochromatic_term_mass": "1/128"
+    }
+  ],
+  "exhaustive_tree": {
+    "m": 3,
+    "height": 2,
+    "valid_tables": 524288,
+    "terms_per_color": [
+      8,
+      8
+    ],
+    "counts_by_term": [
+      [
+        32768,
+        32768,
+        32768,
+        32768,
+        32768,
+        32768,
+        32768,
+        32768
+      ],
+      [
+        32768,
+        32768,
+        32768,
+        32768,
+        32768,
+        32768,
+        32768,
+        32768
+      ]
+    ],
+    "quantified_verifier": {
+      "existential_bits": 3,
+      "universal_bits": 2,
+      "queries": 1
+    }
+  },
+  "local_probabilities": {
+    "m": 9,
+    "width": 2,
+    "minimum_one_literal": "15/32",
+    "minimum_two_same_block": "7/32",
+    "minimum_two_separate_blocks": "225/1024",
+    "uniform_lower_bound": "1/8"
+  },
+  "cnf_conditioning": {
+    "m": 9,
+    "width": 2,
+    "initial_density": "9/32",
+    "rounds": [
+      {
+        "disjoint_clauses": 2,
+        "density_before": "9/32",
+        "density_after": "1"
+      }
+    ]
+  },
+  "couplings": {
+    "m": 2,
+    "height": 2,
+    "zero_one_pairs": 1024,
+    "minimum_changed": 4,
+    "leaves": 16,
+    "parity_disagreement": "175/512",
+    "marginal_examples": [
+      {
+        "m": 3,
+        "height": 2,
+        "distinguished_path_gap": "1/4"
+      },
+      {
+        "m": 4,
+        "height": 2,
+        "distinguished_path_gap": "1/4"
+      },
+      {
+        "m": 5,
+        "height": 2,
+        "distinguished_path_gap": "1/16"
+      }
+    ],
+    "miniature_switch_survival": "27/64"
+  },
+  "legal_upper_cube": {
+    "m": 8,
+    "target_height": 3,
+    "batch_height": 1,
+    "cut_coordinates": 65536,
+    "varied_parents": 6,
+    "realized_assignments": 64
+  },
+  "transcript_likelihoods": [
+    {
+      "m": 9,
+      "height": 1,
+      "queries": 2,
+      "answer_vectors": 4,
+      "exact_maximum_ratio": "9/7",
+      "total_variation": "1/16"
+    },
+    {
+      "m": 9,
+      "height": 2,
+      "queries": 4,
+      "answer_vectors": 16,
+      "exact_maximum_ratio": "1383/1349",
+      "total_variation": "3/512"
+    },
+    {
+      "m": 9,
+      "height": 3,
+      "queries": 8,
+      "answer_vectors": 256,
+      "exact_maximum_ratio": "5874385521953/5859467498207",
+      "total_variation": "983037/2147483648"
+    }
+  ]
+}

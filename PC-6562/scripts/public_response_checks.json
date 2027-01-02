@@ -1,0 +1,106 @@
+{
+  "four_tape_three_reply_matrices": 4096,
+  "list_strategy_comparisons": 32768,
+  "complete_matrices_by_minimum_list": {
+    "1": 3749,
+    "2": 24
+  },
+  "table_question_cases": 6144,
+  "positive_needing_two_replies": 1536,
+  "decoded_index_list_cases": 98304,
+  "no_replies_forced_by_prior_assertions": 216,
+  "adaptive_paths": 64,
+  "native_seed_settings": 16384,
+  "first_path_fiber_masses": [
+    [
+      "majority",
+      "11/512",
+      "5/512"
+    ],
+    [
+      "masked",
+      "1/64",
+      "1/64"
+    ]
+  ],
+  "exact_binomial_tail_comparisons": 384,
+  "integer_clock_checks": [
+    [
+      "majority",
+      159,
+      3160,
+      11060,
+      7774
+    ],
+    [
+      "masked",
+      159,
+      9480,
+      23700,
+      20414
+    ],
+    [
+      "majority",
+      191,
+      4560,
+      15960,
+      10862
+    ],
+    [
+      "masked",
+      191,
+      13680,
+      34200,
+      29102
+    ],
+    [
+      "majority",
+      223,
+      6216,
+      21756,
+      14462
+    ],
+    [
+      "masked",
+      223,
+      18648,
+      46620,
+      39326
+    ],
+    [
+      "majority",
+      255,
+      8128,
+      28448,
+      18574
+    ],
+    [
+      "masked",
+      255,
+      24384,
+      60960,
+      51086
+    ]
+  ],
+  "single_fault_grid_arrays": 144,
+  "grid_posterior_cells": 9881,
+  "optimal_three_by_three_success": [
+    "1/9",
+    "1/9",
+    "2/9",
+    "2/9"
+  ],
+  "fresh_board_conditionals": 16,
+  "two_challenge_lists": 61440,
+  "grid_storage_leaf_checks": 640,
+  "grid_integer_scales": [
+    1025,
+    2049,
+    4097,
+    8193
+  ],
+  "tape_fixing_comparisons": 109417,
+  "tape_thresholds": 12,
+  "short_reply_tail_checks": 192,
+  "message_length_clock_checks": 8
+}
