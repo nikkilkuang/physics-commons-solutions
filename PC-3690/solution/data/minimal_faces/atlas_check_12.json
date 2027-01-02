@@ -1,0 +1,82 @@
+{
+  "minimum": 12,
+  "vertices": {
+    "perfect_bases": {
+      "D5": 7552,
+      "A5": 1296,
+      "A5plus2": 1512
+    },
+    "vertices": 15040,
+    "facet_patterns": [
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ]
+  },
+  "faces": {
+    "D5": {
+      "representatives": {
+        "index": 32,
+        "section": 18
+      },
+      "labelled": 27846
+    },
+    "A5": {
+      "representatives": {
+        "section": 9
+      },
+      "labelled": 576
+    },
+    "A5plus2": {
+      "representatives": {
+        "index": 8,
+        "section": 1
+      },
+      "labelled": 576
+    }
+  },
+  "counts": {
+    "index": 40,
+    "section": 28
+  },
+  "sections": [
+    4,
+    6,
+    7,
+    8,
+    10
+  ],
+  "deficient": []
+}

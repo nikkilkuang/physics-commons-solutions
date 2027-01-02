@@ -1,0 +1,25 @@
+unpack exit=0 seconds=133
+join_Wilson exit=0 seconds=15
+join_E3 exit=0 seconds=13
+hypotheses exit=0 seconds=2
+hypotheses: hypotheses_Wilson.json same as shipped
+hypotheses: hypotheses_E3.json same as shipped
+parities exit=0 seconds=1
+parities: parities.json same as shipped
+anchors exit=0 seconds=17
+anchors: comparison_anchors.json same as shipped
+shells exit=0 seconds=12
+shells: comparison_anchor_shells.json same as shipped
+centers exit=0 seconds=4
+centers: auxiliary_audit.json same as shipped
+certify exit=0 seconds=5
+certify: certificates.json same as shipped
+value exit=0 seconds=5
+value: validated_generic_high.json same as shipped
+haar exit=0 seconds=139
+haar: end_check.json same as shipped
+cusps exit=0 seconds=8
+bounds exit=0 seconds=2
+cusps: cusps.txt same as shipped
+bounds: bounds.txt same as shipped
+verify.sh: all checks passed

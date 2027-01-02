@@ -1,0 +1,71 @@
+{
+ "split": 21,
+ "nonsplit_flats": [
+  {
+   "id": "1;1;1;1;1/1/5",
+   "signed_permutations": 120,
+   "mirrors": 10,
+   "sections": 60,
+   "centers": 1
+  },
+  {
+   "id": "1;1;1;1;1/1/8",
+   "signed_permutations": 12,
+   "mirrors": 4,
+   "sections": 60,
+   "centers": 1
+  },
+  {
+   "id": "1;1;1;1;1/1/11",
+   "signed_permutations": 8,
+   "mirrors": 2,
+   "sections": 60,
+   "centers": 1
+  },
+  {
+   "id": "1;1;1;1;1/1/13",
+   "signed_permutations": 12,
+   "mirrors": 4,
+   "sections": 60,
+   "centers": 1
+  },
+  {
+   "id": "1;1;1;1;1/1/15",
+   "signed_permutations": 8,
+   "mirrors": 2,
+   "sections": 60,
+   "centers": 1
+  },
+  {
+   "id": "1;1;1;1;1/1/16",
+   "signed_permutations": 120,
+   "mirrors": 10,
+   "sections": 60,
+   "centers": 1
+  },
+  {
+   "id": "1;1;1;1;1/1/18",
+   "signed_permutations": 24,
+   "mirrors": 6,
+   "sections": 60,
+   "centers": 1
+  },
+  {
+   "id": "1;1;1;1;1/1/19",
+   "signed_permutations": 24,
+   "mirrors": 6,
+   "sections": 60,
+   "centers": 1
+  }
+ ],
+ "other": [
+  "2-1',2-1';1/1/2",
+  "2-1;1,1;1/1/4",
+  "2-1;1,1;1/1/6",
+  "2-1;1,1;1/1/7",
+  "2-1;1,1;1/1/8",
+  "2-2',2-2';1/1/2",
+  "2-2;1,1;1/1/4",
+  "2-2;1,1;1/1/6"
+ ]
+}

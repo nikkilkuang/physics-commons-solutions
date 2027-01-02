@@ -1,0 +1,168 @@
+{
+  "geometry": {
+    "vertices": 56,
+    "trace_lower": {
+      "17/25": [
+        1.3931052767670207,
+        1.404754206566087,
+        1.4137146908448146,
+        1.425363620643881
+      ],
+      "181/200": [
+        1.414357706633812,
+        1.4320559258757357,
+        1.4457908275199463,
+        1.46348904676187
+      ]
+    }
+  },
+  "records": [
+    {
+      "objective": "Wilson",
+      "orientation": 0,
+      "band": [
+        ".68",
+        ".72"
+      ],
+      "record": "Wilson_0_0.68_0.72_1.393_1.41413_129_7_1.21875_dual.json",
+      "nodes": 658051,
+      "shift": 0,
+      "lower": 26.231550068897715
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 0,
+      "band": [
+        ".72",
+        ".76"
+      ],
+      "record": "Wilson_0_0.72_0.76_1.393_1.41413_129_7_1.21875_dual.json",
+      "nodes": 514939,
+      "shift": 0,
+      "lower": 26.23155001050208
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 0,
+      "band": [
+        ".76",
+        ".905"
+      ],
+      "record": "Wilson_0_0.76_0.905_1.393_1.41413_63_7_1.21875_dual.json",
+      "nodes": 5271,
+      "shift": 4,
+      "lower": 26.23154950990543
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 1,
+      "band": [
+        ".68",
+        ".72"
+      ],
+      "record": "Wilson_1_0.68_0.72_1.393_1.41413_129_7_1.21875_dual.json",
+      "nodes": 1113055,
+      "shift": 0,
+      "lower": 26.23155000681853
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 1,
+      "band": [
+        ".72",
+        ".76"
+      ],
+      "record": "Wilson_1_0.72_0.76_1.393_1.41413_129_7_1.21875_dual.json",
+      "nodes": 557771,
+      "shift": 0,
+      "lower": 26.231549961050412
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 1,
+      "band": [
+        ".76",
+        ".905"
+      ],
+      "record": "Wilson_1_0.76_0.905_1.393_1.41413_63_7_1.21875_dual.json",
+      "nodes": 5315,
+      "shift": 4,
+      "lower": 26.231549755050214
+    },
+    {
+      "objective": "E3",
+      "orientation": 0,
+      "band": [
+        ".68",
+        ".72"
+      ],
+      "record": "E3_0_0.68_0.72_1.393_1.41413_129_7_1.21875_dual.json",
+      "nodes": 641601,
+      "shift": 0,
+      "lower": 68.83109110697416
+    },
+    {
+      "objective": "E3",
+      "orientation": 0,
+      "band": [
+        ".72",
+        ".76"
+      ],
+      "record": "E3_0_0.72_0.76_1.393_1.41413_129_7_1.21875_dual.json",
+      "nodes": 463449,
+      "shift": 0,
+      "lower": 68.83109092842898
+    },
+    {
+      "objective": "E3",
+      "orientation": 0,
+      "band": [
+        ".76",
+        ".905"
+      ],
+      "record": "E3_0_0.76_0.905_1.393_1.41413_63_7_1.21875_dual.json",
+      "nodes": 5299,
+      "shift": 4,
+      "lower": 68.83109109552136
+    },
+    {
+      "objective": "E3",
+      "orientation": 1,
+      "band": [
+        ".68",
+        ".72"
+      ],
+      "record": "E3_1_0.68_0.72_1.393_1.41413_129_7_1.21875_dual.json",
+      "nodes": 717451,
+      "shift": 0,
+      "lower": 68.83109038480124
+    },
+    {
+      "objective": "E3",
+      "orientation": 1,
+      "band": [
+        ".72",
+        ".76"
+      ],
+      "record": "E3_1_0.72_0.76_1.393_1.41413_129_7_1.21875_dual.json",
+      "nodes": 464167,
+      "shift": 0,
+      "lower": 68.83109014740148
+    },
+    {
+      "objective": "E3",
+      "orientation": 1,
+      "band": [
+        ".76",
+        ".905"
+      ],
+      "record": "E3_1_0.76_0.905_1.393_1.41413_63_7_1.21875_dual.json",
+      "nodes": 5311,
+      "shift": 4,
+      "lower": 68.83109108549844
+    }
+  ],
+  "nodes": 5151680,
+  "spectral_terms": 456,
+  "direct_gamma": 192
+}

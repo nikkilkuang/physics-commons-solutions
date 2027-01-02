@@ -1,0 +1,31 @@
+# Recognizing the high-systole part of the local-minimum domain
+
+Write \(q=\lambda_1(M)^2\) for either the primal or reciprocal metric. Let \(q_*\) be one of the thresholds in the certificate table, and suppose \(q\ge q_*\). In a perfect chart for \(M^{-1}\), the minimum-one reference \(P\) satisfies \(\operatorname{tr}(P M^{-1})\le 5/q\) in its integral coordinates. Thus \(q\le (\det P)^{-1/5}\). All thresholds below exceed 1.45, which excludes the two non-D chart types by their exact determinants. Write \(X\) for the physical deformation of the normalized D lattice into \(M\) in that chart, and \(\gamma=8^{1/5}\) for its central squared systole. Then \(\det X=1\), \(\operatorname{tr}(X^{-1})\le5/a\) with \(a=q_*/\gamma\). For the twenty unit root directions \(u=(e_i\pm e_j)/\sqrt2\), \(X[u]\ge a\). [Perfect charts](perfect_comparison.md) · [Physical normalization](radial_tensor.md)
+
+## Convex hull of the root inequalities
+
+Write \(X=aI+tY\) with \(\operatorname{tr}Y=5\), \(t=\operatorname{tr}(X)/5-a\ge0\). A positive threshold here has \(a<1\), so the determinant and trace inequality actually give \(t>0\). The root inequalities are precisely \(d_i+d_j\ge2|Y_{ij}|\) for \(d_i=Y_{ii}\). Every feasible diagonal vector with sum five lies in the convex hull of the permutations of
+\[
+ (5,0,0,0,0),\qquad (-5/3,5/3,5/3,5/3,5/3).
+\]
+Indeed a nonnegative diagonal is in the first simplex. If \(d_i<0\), the remaining entries are at least \(-d_i\). Subtract \(-3d_i/5\) times the second vector with its negative entry at \(i\). The remainder is nonnegative and has the required sum. For fixed diagonal write \(Y_{ij}=s_{ij}(d_i+d_j)/2\), \(|s_{ij}|\le1\), choosing zero when the pair sum vanishes. The same \(s_{ij}\) can be used in every summand of the diagonal decomposition. For each summand the whole resulting off-diagonal box is the convex hull of its signed corners. Thus the 16 and 64 matrices obtained by the independent signs, and their permutations, suffice. The code enumerates all eighty matrices in the two assigned orderings and computes their rational characteristic polynomials. There are four spectra. The second check identifies them by the first five exact traces of integer-scaled matrices. [Primary computation](local_density.py) · [Independent computation](check_local_density.py)
+
+## Excluding the part beyond the first determinant crossing
+
+Let \(x_i\) be the log eigenvalues of \(X\). If some \(x_i\ge u=4/5\), then \(\operatorname{tr}X^{-1}\ge e^{-u}+4e^{u/4}\) by AM–GM and strict increase on the positive axis. This exceeds \(5/a\) for the thresholds used. On \(x\le u\) the ratio
+\[
+ \frac{e^x-1-x}{e^{-x}-1+x}\le R_u:=\frac{e^u-1-u}{e^{-u}-1+u}
+\]
+extends continuously at zero. It is increasing, since after cancellation of \(x^2\) it is the ratio of \(\int_0^1(1-s)e^{sx}ds\) to the corresponding integral with the opposite sign. Summation and \(\sum x_i=0\) now give \(t\le U=1-a+R_u(1/a-1)\).
+
+For each threshold the table supplies a rational \(0<T<U\). For every vertex matrix \(V\) above, \(aI+sV\) is positive definite up through \(U\), and has determinant strictly larger than one at both \(T\) and \(U\). On positive matrices \(\log\det\) is concave by its second derivative \(-\operatorname{tr}((M^{-1/2}DM^{-1/2})^2)\). Applied along each vertex segment, and then in their convex hull at fixed \(s\), this excludes all \(t\in[T,U]\). The second checker uses \(u=3/4\), verifies the corresponding stricter eigenvalue bound and bounds its ratio by \(5/3\). It checks the degree-five determinant by separate Bernstein products on twelve subintervals.
+
+Finally \((\log x)^2\) is convex on \((0,e)\), which contains all vertex eigenvalues through \(T\). Its trace as a spectral matrix function is convex there. To verify this directly, diagonalize the mixed matrix, use scalar convexity separately on each tested unit vector's eigenvalue distribution in the summand matrices, and sum over that eigenbasis. Thus \(\|\log X\|_F^2\) is at most the largest trace of the squared logarithm at a signed vertex and \(s=0,T\). Both calculations give a strict bound below the specified radius. At a high reciprocal systole, inversion gives the same distance to the dual D center for the physical metric. Local-minimum exclusion uses only the radii whose radial certificates have separately passed review. [Vertex enclosures](data/local_d_annuli/density_vertices.json) · [Determinant recheck](data/local_d_annuli/density_replay.json)
+
+## Consequence for the third-weight critical set
+
+If the primal squared systole is at least **1.4628**, the log Frobenius distance in a suitable basis to D₅ is strictly below 25/64. If the reciprocal squared systole is at least **1.4615**, the distance to D₅* is strictly below 13/32. The two independent determinant-and-log bounds on the distances are below 0.390265 and 0.405752, respectively. Positive outward derivatives throughout these punctured balls imply that each third-weight critical point other than the two D orbits satisfies both strict opposite inequalities. [Radial proof](local_radial_annuli.md) · [Checked radii](data/local_d_annuli/joined_independent_contour_8_30.json)
+
+For **ambient local minima**, the radius 17/32 gives the stronger upper bound **1.4534 on each squared systole**, apart from the D orbits. In the determinant test at \(q_*=14534/10000\) the least Bernstein ordinate exceeds 1.00011197 and the maximum distance is below 0.530993, strictly less than 17/32. This applies to the reciprocal side by inversion. Together with the lower bound 73/64, any third-weight local minimum outside the D orbits must have both its squared systoles in the open interval \((73/64,1.4534)\). [Local-minimum annuli](local_radial_annuli.md) · [Determinant replay](data/local_d_annuli/density_replay.json) · [Lower bound](local_height_section.md)
+
+The larger exclusion balls sharpen the common squared-systole ceiling at any additional ambient third-weight minimum to **1.4523**. At this threshold the two independent calculations place the log distance to the appropriate D orbit below 0.555660, less than 19/32 and 5/8. The determinant replay has every Bernstein ordinate above 1.0000271. [Closed-ball proof](local_radial_annuli.md) · [Threshold and radius join](data/local_d_annuli/eighth_real_modulus_join.json)

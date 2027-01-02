@@ -1,0 +1,16 @@
+{
+  "atlas_sha256": "2e4a6cb78415630f179170982f2ae03ab95cc226c78690fe438e40ff1b9af82c",
+  "edge_sha256": "ea8b488175ac307496807541e7cf76fcaf2578687294eb3b71a4fdf52e303066",
+  "labelled": {
+    "D5": 681,
+    "A5": 16,
+    "A5plus2": 16
+  },
+  "tally": {
+    "D": 4,
+    "sign": 23
+  },
+  "center_corners": 8,
+  "positive_margin": 0.04021858784835785,
+  "polynomial_derivative_tests": 48
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "objective": "E3",
+    "target": "69/64",
+    "rectangles": 2115,
+    "requiring_longer_mark": 92
+  },
+  {
+    "objective": "Wilson",
+    "target": "71/64",
+    "rectangles": 1443,
+    "requiring_longer_mark": 0
+  }
+]

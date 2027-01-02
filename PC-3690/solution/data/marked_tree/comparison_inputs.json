@@ -1,0 +1,38 @@
+{
+  "inputs": {
+    "pivot_charts/14_0_0_least/input.txt": "5304dc20d4114f4fd3ba73759558a772f38d7dc1571e35ddc37c2ce8723228f6",
+    "pivot_charts/14_0_0_least/packets.txt": "7d530dd9395206e83882c8ef6ff5f815b64844072d6eadfd7c5a680ab69ad4b9",
+    "pivot_charts/14_0_0_least/physical_charges.txt": "a2bdac2a117b08b26d2007c9709c2862639eead70b9e34448c0f18364bc8e29c",
+    "pivot_charts/tangent_table.txt": "64432805643302ee73d1b12f9d496b5655b02a0078d54cf8150a1d013efa672f",
+    "pivot_charts/aux_centers.bin": "36d793304c1cd5bbbabada0a131cb3fd332a6a64100d10d29fad746ceb6cc431",
+    "marked_tree/convex_heat/table7/base.txt": "6491fbb642392cb9311b1e6829a52e9aa37df400dd530bb28cc9dc7a617e0597",
+    "marked_tree/convex_heat/table7/table.txt": "407f0ee1d2d06e61808ae639fb7a67da5318058d82d526f1c02312e0cce9cf84",
+    "marked_tree/convex_heat/table7/sources.json": "537f81cbebcbcb1a4f040e2c7ca8d487e1842c896ecba2cfde2b603df31dd805",
+    "pivot_charts/14_0_0_least/charges.npz": "949ac948420076fdc4f99916b328a2665dcef45acf547e9eb5038d916018a78a",
+    "pivot_charts/14_0_0_least/centers.json": "223cca7389c06041211804490359aae43b4da1631e6f264dea437f09e288bd71",
+    "marked_tree/convex_heat/E3_7_m1.000_p1.060_c2.70_certified.json": "582067c8e430d4be77ef0c25fe806934f29d4b6e4cc9e56afac3715634ee6c15",
+    "marked_tree/convex_heat/Wilson_7_m1.000_p1.060_c2.70_certified.json": "aa3c85427a7185deb548c72793a998973bb843753d2f8ca7537951d4b5479ea7"
+  },
+  "root": {
+    "axes": 10,
+    "length_probes": 322,
+    "projected_probes": 18,
+    "centers": 123
+  },
+  "templates": 18,
+  "physical_rows": 66142,
+  "auxiliary_centers": 59690,
+  "ordinary_tangents": 72200,
+  "convex_tangents": 72200,
+  "heat_header": "08c238a28073bfb88b654bc06cdf2cb10bb2f9e477f4668cae2c7882910bebdf",
+  "reflections": {
+    "probes": [
+      161,
+      161
+    ],
+    "pairing_two": 5940,
+    "max_coefficient": 2,
+    "input_sha256": "5304dc20d4114f4fd3ba73759558a772f38d7dc1571e35ddc37c2ce8723228f6"
+  },
+  "anchors": "1a70b02d076daa6b51243096699e9a301021f1d877b022256a20612e923ef1c2"
+}

@@ -1,0 +1,25 @@
+{
+ "forest": "E3",
+ "compiler": "zig",
+ "records": 41,
+ "matched": 41,
+ "nodes": 314831,
+ "seconds": 383.5,
+ "stored_elapsed": 823.9,
+ "wall_seconds": 62.0,
+ "mismatches": [],
+ "builds": {
+  "convex7": {
+   "tag": "convex7",
+   "executable_sha256": "1be1af99dd18cf3e85176761d0f5b66ffd83fd686bb321475a6ebfebe84dbf5a",
+   "original_executable": "e8c9ffae66f09ef6dff68c1feaedd615524f67c301d9a14e414bb0dd250ab225",
+   "compile_seconds": 11.6
+  },
+  "vertices": {
+   "tag": "vertices",
+   "executable_sha256": "1dfc54571fb4cff9964b6445c16464e08529671a21fbed8279a5ef608853d35d",
+   "original_executable": "8c6e4883fd7aebea7de6cd0ffaa90e6285daffe87cc0c32b8a812b81b76cb702",
+   "compile_seconds": 10.1
+  }
+ }
+}

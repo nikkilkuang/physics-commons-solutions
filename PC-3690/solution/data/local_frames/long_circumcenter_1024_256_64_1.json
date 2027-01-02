@@ -1,0 +1,17 @@
+{
+  "options": {
+    "mode": "circumcenter",
+    "grid": 1024,
+    "arc_grid": 256,
+    "long_grid": 64,
+    "inverse": true
+  },
+  "domain": [
+    -339,
+    295
+  ],
+  "cells": 11055902964,
+  "units": 46048993009811,
+  "scale": 16777216,
+  "upper": 0.0005767921972874114
+}

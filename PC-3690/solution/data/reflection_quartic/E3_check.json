@@ -1,0 +1,52 @@
+{
+  "objective": "E3",
+  "upper": 530.2144192403767,
+  "rows": [
+    {
+      "slot": 0,
+      "controls": 37,
+      "radial": 2479,
+      "least_positive": 0.023440761113669082,
+      "adverse_bins": [],
+      "finite_loss": 5e-324,
+      "absolute_tail": 2.8083213726369513e-14
+    },
+    {
+      "slot": 1,
+      "controls": 37,
+      "radial": 2458,
+      "least_positive": 0.05134791970591119,
+      "adverse_bins": [],
+      "finite_loss": 5e-324,
+      "absolute_tail": 6.123351740505992e-14
+    },
+    {
+      "slot": 2,
+      "controls": 37,
+      "radial": 2324,
+      "least_positive": 0.0030986404723944865,
+      "adverse_bins": [
+        [
+          15,
+          -0.40351697095443795
+        ]
+      ],
+      "finite_loss": 0.07252472936404071,
+      "absolute_tail": 8.959621500134705e-05
+    },
+    {
+      "slot": 3,
+      "controls": 37,
+      "radial": 2323,
+      "least_positive": 0.0962272595307747,
+      "adverse_bins": [
+        [
+          14,
+          -0.40741295952170925
+        ]
+      ],
+      "finite_loss": 0.14180423753172264,
+      "absolute_tail": 6.772657317644097e-07
+    }
+  ]
+}

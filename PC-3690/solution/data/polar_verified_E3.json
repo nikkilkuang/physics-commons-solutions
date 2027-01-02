@@ -1,0 +1,1418 @@
+{
+  "census": {
+    "rectangles": 289,
+    "marked_longer": 0,
+    "files": 33,
+    "used": [
+      "E3_0_74_64.json",
+      "E3_0_75_64.json",
+      "E3_0_76_64.json",
+      "E3_0_77_64.json",
+      "E3_0_78_64.json",
+      "E3_0_79_64.json",
+      "E3_0_80_64.json",
+      "E3_0_81_64.json",
+      "E3_0_82_64.json",
+      "E3_0_83_64.json",
+      "E3_0_84_64.json",
+      "E3_0_85_64.json",
+      "E3_0_86_64.json",
+      "E3_0_87_64.json",
+      "E3_0_88_64.json",
+      "E3_0_89_64.json",
+      "E3_1_74_64.json",
+      "E3_1_75_64.json",
+      "E3_1_76_64.json",
+      "E3_1_77_64.json",
+      "E3_1_78_64.json",
+      "E3_1_79_64.json",
+      "E3_1_80_64.json",
+      "E3_1_81_64.json",
+      "E3_1_82_64.json",
+      "E3_1_83_64.json",
+      "E3_1_84_64.json",
+      "E3_1_85_64.json",
+      "E3_1_86_64.json",
+      "E3_1_87_64.json",
+      "E3_1_88_64.json",
+      "E3_1_89_64.json",
+      "E3_1_90_64.json"
+    ],
+    "least": 68.28506227433472,
+    "edges": [
+      "37/32",
+      "75/64",
+      "19/16",
+      "77/64",
+      "39/32",
+      "79/64",
+      "5/4",
+      "81/64",
+      "41/32",
+      "83/64",
+      "21/16",
+      "85/64",
+      "43/32",
+      "87/64",
+      "11/8",
+      "89/64",
+      "45/32",
+      "11313/8000"
+    ]
+  },
+  "witnesses": [
+    {
+      "file": "E3_0_74_64.json",
+      "source_sha256": "040a598225335d9be4458bc565cffb530c72562e489ba7a3c6d1a88e733092e3",
+      "goal": "13657/200",
+      "lo": "37/32",
+      "hi": "75/64",
+      "other": "37/32",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28718668052643,
+      "parts": 2,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 113,
+          "angular": 132,
+          "min_sign": 0.0047802820661166515
+        },
+        {
+          "T": 71,
+          "radial": 104,
+          "angular": 412,
+          "min_sign": 0.02684921453022877
+        },
+        {
+          "T": 71,
+          "radial": 100,
+          "angular": 226,
+          "min_sign": 0.0004299697385023295
+        },
+        {
+          "T": 71,
+          "radial": 101,
+          "angular": 229,
+          "min_sign": 0.01053498141923363
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_0_75_64.json",
+      "source_sha256": "ebb6c4aa09c56f7fa3b09b5ca63024222c9428e6b6dd603118a1cb785e007e6d",
+      "goal": "13657/200",
+      "lo": "75/64",
+      "hi": "19/16",
+      "other": "75/64",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28529172127872,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 108,
+          "angular": 126,
+          "min_sign": 0.019253988262871936
+        },
+        {
+          "T": 71,
+          "radial": 107,
+          "angular": 423,
+          "min_sign": 0.010510951105398408
+        },
+        {
+          "T": 71,
+          "radial": 98,
+          "angular": 209,
+          "min_sign": 0.0012041228224814514
+        },
+        {
+          "T": 71,
+          "radial": 101,
+          "angular": 226,
+          "min_sign": 0.005296848542725661
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_0_76_64.json",
+      "source_sha256": "ebfef74ad7853547cbd5703d6032576b7473772aabe08a9db14df7c265f0ae45",
+      "goal": "13657/200",
+      "lo": "19/16",
+      "hi": "77/64",
+      "other": "19/16",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28556654323098,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 112,
+          "angular": 149,
+          "min_sign": 0.007641737269274492
+        },
+        {
+          "T": 71,
+          "radial": 105,
+          "angular": 421,
+          "min_sign": 0.04512908677822092
+        },
+        {
+          "T": 71,
+          "radial": 101,
+          "angular": 219,
+          "min_sign": 0.0023812878731057563
+        },
+        {
+          "T": 71,
+          "radial": 98,
+          "angular": 211,
+          "min_sign": 0.010571764637657318
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_0_77_64.json",
+      "source_sha256": "ade0b82e2872328cd1d66530c46349d2a1833dfac50ed2b7afd57b85af57d0f8",
+      "goal": "13657/200",
+      "lo": "77/64",
+      "hi": "39/32",
+      "other": "77/64",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28578130818879,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 112,
+          "angular": 149,
+          "min_sign": 0.003679381764000166
+        },
+        {
+          "T": 71,
+          "radial": 105,
+          "angular": 424,
+          "min_sign": 0.003671797690652079
+        },
+        {
+          "T": 71,
+          "radial": 98,
+          "angular": 212,
+          "min_sign": 0.0028680624017260944
+        },
+        {
+          "T": 71,
+          "radial": 99,
+          "angular": 216,
+          "min_sign": 0.009950589810055145
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_0_78_64.json",
+      "source_sha256": "ee5029ddeaf899f49c96c47ea654d3c897018826297d6988f91f1343f6bf4dd4",
+      "goal": "13657/200",
+      "lo": "39/32",
+      "hi": "79/64",
+      "other": "39/32",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28595826127695,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 111,
+          "angular": 141,
+          "min_sign": 0.0025913512185521356
+        },
+        {
+          "T": 71,
+          "radial": 110,
+          "angular": 440,
+          "min_sign": 0.0009925828818425797
+        },
+        {
+          "T": 71,
+          "radial": 99,
+          "angular": 212,
+          "min_sign": 0.0019179592434034822
+        },
+        {
+          "T": 71,
+          "radial": 99,
+          "angular": 214,
+          "min_sign": 0.0020566145932066045
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_0_79_64.json",
+      "source_sha256": "d9695ac5c8a486fc234f582dd99d5162a05999942d02df4518c4a71ade7b794c",
+      "goal": "13657/200",
+      "lo": "79/64",
+      "hi": "5/4",
+      "other": "79/64",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28615116473037,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 107,
+          "angular": 141,
+          "min_sign": 0.006956878695482282
+        },
+        {
+          "T": 71,
+          "radial": 107,
+          "angular": 433,
+          "min_sign": 0.057247981880551704
+        },
+        {
+          "T": 71,
+          "radial": 100,
+          "angular": 217,
+          "min_sign": 0.006779811111526298
+        },
+        {
+          "T": 71,
+          "radial": 98,
+          "angular": 211,
+          "min_sign": 0.00991017918264922
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_0_80_64.json",
+      "source_sha256": "7ad6d9f0c3f76e39190a0b6c19b1ac4adb8d1f4ed12ad0819e8850ca8b6ca21b",
+      "goal": "13657/200",
+      "lo": "5/4",
+      "hi": "81/64",
+      "other": "5/4",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28625463630854,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 114,
+          "angular": 152,
+          "min_sign": 0.003900401584247237
+        },
+        {
+          "T": 71,
+          "radial": 107,
+          "angular": 435,
+          "min_sign": 0.01776029489048538
+        },
+        {
+          "T": 71,
+          "radial": 100,
+          "angular": 223,
+          "min_sign": 8.711067721761628e-05
+        },
+        {
+          "T": 71,
+          "radial": 95,
+          "angular": 211,
+          "min_sign": 0.002583150670988293
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_0_81_64.json",
+      "source_sha256": "c5659da52f8d61bbea193756ac4985d9fd64c6c03b6e22640389f92aeb567bc8",
+      "goal": "13657/200",
+      "lo": "81/64",
+      "hi": "41/32",
+      "other": "81/64",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28639111704582,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 114,
+          "angular": 147,
+          "min_sign": 0.0006718522714800478
+        },
+        {
+          "T": 103,
+          "radial": 157,
+          "angular": 743,
+          "min_sign": 0.0012513638361085111
+        },
+        {
+          "T": 71,
+          "radial": 104,
+          "angular": 272,
+          "min_sign": 0.0009626935769327785
+        },
+        {
+          "T": 71,
+          "radial": 108,
+          "angular": 236,
+          "min_sign": 0.00011965913178666253
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "E3_0_82_64.json",
+      "source_sha256": "471c056fbd8b9150afb1580e97431348cbbfd1aacb198c8fcbb2c39902e96ffa",
+      "goal": "13657/200",
+      "lo": "41/32",
+      "hi": "83/64",
+      "other": "41/32",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28646279518259,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 117,
+          "angular": 153,
+          "min_sign": 0.0008584993558308435
+        },
+        {
+          "T": 71,
+          "radial": 113,
+          "angular": 456,
+          "min_sign": 0.032717219131951025
+        },
+        {
+          "T": 71,
+          "radial": 107,
+          "angular": 270,
+          "min_sign": 0.00044203102459319343
+        },
+        {
+          "T": 71,
+          "radial": 114,
+          "angular": 244,
+          "min_sign": 0.00014402131772516035
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "E3_0_83_64.json",
+      "source_sha256": "f235633cf4484f4729ea73f00bf78e4f47729f1b0f11602205a9da6ae226e31b",
+      "goal": "13657/200",
+      "lo": "83/64",
+      "hi": "21/16",
+      "other": "83/64",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28656155369954,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 103,
+          "radial": 159,
+          "angular": 260,
+          "min_sign": 0.01455988756471474
+        },
+        {
+          "T": 71,
+          "radial": 116,
+          "angular": 466,
+          "min_sign": 0.02414768345523434
+        },
+        {
+          "T": 71,
+          "radial": 105,
+          "angular": 279,
+          "min_sign": 0.0005874736781549492
+        },
+        {
+          "T": 71,
+          "radial": 113,
+          "angular": 261,
+          "min_sign": 0.0033943524941122917
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "E3_0_84_64.json",
+      "source_sha256": "27df5f2a3819e31e76cada5ca31c266c9890e27f8be9d36a7ae67e5513ed4be7",
+      "goal": "13657/200",
+      "lo": "21/16",
+      "hi": "85/64",
+      "other": "21/16",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28640250143724,
+      "parts": 3,
+      "signs": [
+        {
+          "T": 89,
+          "radial": 142,
+          "angular": 228,
+          "min_sign": 0.004744633272115986
+        },
+        {
+          "T": 71,
+          "radial": 123,
+          "angular": 490,
+          "min_sign": 0.0027487007081228383
+        },
+        {
+          "T": 71,
+          "radial": 105,
+          "angular": 278,
+          "min_sign": 3.933315030153422e-05
+        },
+        {
+          "T": 71,
+          "radial": 105,
+          "angular": 258,
+          "min_sign": 0.0002492341203833944
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "E3_0_85_64.json",
+      "source_sha256": "e598df3cf649e7d416c1a608113696a9f6d53bb8569540fc9126e483c25280fb",
+      "goal": "13657/200",
+      "lo": "85/64",
+      "hi": "43/32",
+      "other": "85/64",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28700360113658,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 133,
+          "angular": 216,
+          "min_sign": 0.001587531279316833
+        },
+        {
+          "T": 71,
+          "radial": 132,
+          "angular": 521,
+          "min_sign": 0.004898675181982597
+        },
+        {
+          "T": 71,
+          "radial": 117,
+          "angular": 319,
+          "min_sign": 7.068780443472524e-05
+        },
+        {
+          "T": 71,
+          "radial": 120,
+          "angular": 310,
+          "min_sign": 0.0001490365391218316
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "E3_0_86_64.json",
+      "source_sha256": "c7f9ec4939aeb04b1623604ea963bac6c15011a6d2bee78ee43054faa7e6d93d",
+      "goal": "13657/200",
+      "lo": "43/32",
+      "hi": "87/64",
+      "other": "43/32",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.2851416020911,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 131,
+          "angular": 196,
+          "min_sign": 0.0003284413339429794
+        },
+        {
+          "T": 71,
+          "radial": 130,
+          "angular": 516,
+          "min_sign": 0.012966467802911863
+        },
+        {
+          "T": 71,
+          "radial": 115,
+          "angular": 331,
+          "min_sign": 9.09465339249645e-05
+        },
+        {
+          "T": 71,
+          "radial": 119,
+          "angular": 308,
+          "min_sign": 2.068182799690552e-05
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "E3_0_87_64.json",
+      "source_sha256": "f72ed3ad97c5592627b75b09610e21d67a2de1d1fbc80edec0b82770e8e6b420",
+      "goal": "13657/200",
+      "lo": "87/64",
+      "hi": "11/8",
+      "other": "87/64",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.2852070893467,
+      "parts": 3,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 126,
+          "angular": 211,
+          "min_sign": 6.476501717053587e-05
+        },
+        {
+          "T": 71,
+          "radial": 141,
+          "angular": 552,
+          "min_sign": 0.00176911248868053
+        },
+        {
+          "T": 71,
+          "radial": 121,
+          "angular": 319,
+          "min_sign": 0.00027104028170681717
+        },
+        {
+          "T": 71,
+          "radial": 121,
+          "angular": 314,
+          "min_sign": 0.00039525294554215533
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "E3_0_88_64.json",
+      "source_sha256": "080b564dc61f5d1852f0f30fceef4426da786371628b785c37a7fbc12d3fe2e2",
+      "goal": "13657/200",
+      "lo": "11/8",
+      "hi": "89/64",
+      "other": "11/8",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28559635091233,
+      "parts": 4,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 129,
+          "angular": 231,
+          "min_sign": 0.00021584285966942115
+        },
+        {
+          "T": 71,
+          "radial": 145,
+          "angular": 572,
+          "min_sign": 0.0021008458355371573
+        },
+        {
+          "T": 71,
+          "radial": 126,
+          "angular": 343,
+          "min_sign": 0.0011282311863675969
+        },
+        {
+          "T": 71,
+          "radial": 119,
+          "angular": 307,
+          "min_sign": 0.0013065355015198532
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "E3_0_89_64.json",
+      "source_sha256": "1fa39f3544cfdbc92bb7d44949499c1ca935e807901e58905b170a43dc47978c",
+      "goal": "13657/200",
+      "lo": "89/64",
+      "hi": "45/32",
+      "other": "89/64",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.28545801839265,
+      "parts": 4,
+      "signs": [
+        {
+          "T": 103,
+          "radial": 183,
+          "angular": 371,
+          "min_sign": 0.00251416053207279
+        },
+        {
+          "T": 71,
+          "radial": 178,
+          "angular": 665,
+          "min_sign": 0.0002852521296171016
+        },
+        {
+          "T": 71,
+          "radial": 122,
+          "angular": 347,
+          "min_sign": 3.971971326845555e-06
+        },
+        {
+          "T": 71,
+          "radial": 127,
+          "angular": 351,
+          "min_sign": 0.00013708621947861263
+        }
+      ],
+      "heat": 13,
+      "order": 7,
+      "mixed": 8
+    },
+    {
+      "file": "E3_1_74_64.json",
+      "source_sha256": "0d23fc8f1115f72e6bc81504a2ab3e3aea8acde004b84b337504d4965d740267",
+      "goal": "13657/200",
+      "lo": "37/32",
+      "hi": "75/64",
+      "other": "37/32",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28541706621881,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 109,
+          "angular": 425,
+          "min_sign": 0.05931971186092573
+        },
+        {
+          "T": 71,
+          "radial": 109,
+          "angular": 128,
+          "min_sign": 0.033893940835637834
+        },
+        {
+          "T": 89,
+          "radial": 125,
+          "angular": 312,
+          "min_sign": 0.004057760660713376
+        },
+        {
+          "T": 71,
+          "radial": 100,
+          "angular": 202,
+          "min_sign": 0.003084500200868461
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_1_75_64.json",
+      "source_sha256": "a846acec249ef6cb85a879b2ca79a53450a04819e26bfbd3f6effa2e0dd4ed60",
+      "goal": "13657/200",
+      "lo": "75/64",
+      "hi": "19/16",
+      "other": "75/64",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28583380635398,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 108,
+          "angular": 425,
+          "min_sign": 0.011178493563130517
+        },
+        {
+          "T": 71,
+          "radial": 110,
+          "angular": 128,
+          "min_sign": 0.01397955965147192
+        },
+        {
+          "T": 71,
+          "radial": 98,
+          "angular": 237,
+          "min_sign": 0.002690581947596312
+        },
+        {
+          "T": 71,
+          "radial": 100,
+          "angular": 252,
+          "min_sign": 0.006610764838923457
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_1_76_64.json",
+      "source_sha256": "769decb80d5053ac61883edada66d004640314d2c718fc6ee9d66c967662c59d",
+      "goal": "13657/200",
+      "lo": "19/16",
+      "hi": "77/64",
+      "other": "19/16",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28603396235424,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 110,
+          "angular": 434,
+          "min_sign": 0.013019194605262392
+        },
+        {
+          "T": 71,
+          "radial": 112,
+          "angular": 128,
+          "min_sign": 0.0019477270445844377
+        },
+        {
+          "T": 71,
+          "radial": 99,
+          "angular": 215,
+          "min_sign": 0.010338865799144408
+        },
+        {
+          "T": 71,
+          "radial": 98,
+          "angular": 223,
+          "min_sign": 0.0012131485790239074
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_1_77_64.json",
+      "source_sha256": "40bdd5da92d7a16e518ea555de9326a0cfaf4f3ec55c91e5e63e46db6b7f3194",
+      "goal": "13657/200",
+      "lo": "77/64",
+      "hi": "39/32",
+      "other": "77/64",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28624976684564,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 109,
+          "angular": 433,
+          "min_sign": 0.016571918791045526
+        },
+        {
+          "T": 71,
+          "radial": 112,
+          "angular": 142,
+          "min_sign": 0.0019181722097737603
+        },
+        {
+          "T": 71,
+          "radial": 98,
+          "angular": 210,
+          "min_sign": 0.0032857804468882194
+        },
+        {
+          "T": 71,
+          "radial": 100,
+          "angular": 217,
+          "min_sign": 0.010643047086266452
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_1_78_64.json",
+      "source_sha256": "7ae32e35de32b51305a7634a9092bec965863174e4329100b74b47c90e56fe9b",
+      "goal": "13657/200",
+      "lo": "39/32",
+      "hi": "79/64",
+      "other": "39/32",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28644902184602,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 107,
+          "angular": 431,
+          "min_sign": 0.004309102845093636
+        },
+        {
+          "T": 71,
+          "radial": 112,
+          "angular": 141,
+          "min_sign": 0.0013526115621867079
+        },
+        {
+          "T": 71,
+          "radial": 100,
+          "angular": 215,
+          "min_sign": 0.003765743285787047
+        },
+        {
+          "T": 71,
+          "radial": 101,
+          "angular": 238,
+          "min_sign": 0.0009428921761376311
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_1_79_64.json",
+      "source_sha256": "ed6ba66ed404387245a14940e7a0fd895c26c837c461ca468127acf95dfd65f6",
+      "goal": "13657/200",
+      "lo": "79/64",
+      "hi": "5/4",
+      "other": "79/64",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28660147277908,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 107,
+          "angular": 433,
+          "min_sign": 0.0027112416027569738
+        },
+        {
+          "T": 71,
+          "radial": 111,
+          "angular": 144,
+          "min_sign": 0.005566164326767907
+        },
+        {
+          "T": 71,
+          "radial": 99,
+          "angular": 219,
+          "min_sign": 0.0023137779379858187
+        },
+        {
+          "T": 71,
+          "radial": 103,
+          "angular": 207,
+          "min_sign": 0.020333570444926816
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_1_80_64.json",
+      "source_sha256": "09f772e83b269d6fc225da86de121609e820ed235f46a4ec6cbe43cf1a111712",
+      "goal": "13657/200",
+      "lo": "5/4",
+      "hi": "81/64",
+      "other": "5/4",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28674235798411,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 109,
+          "angular": 441,
+          "min_sign": 0.02779318018754951
+        },
+        {
+          "T": 71,
+          "radial": 106,
+          "angular": 145,
+          "min_sign": 0.011546686755198488
+        },
+        {
+          "T": 71,
+          "radial": 104,
+          "angular": 232,
+          "min_sign": 0.0011974008887829033
+        },
+        {
+          "T": 71,
+          "radial": 104,
+          "angular": 210,
+          "min_sign": 0.01052064670988308
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_1_81_64.json",
+      "source_sha256": "ca1a1f156da36f1193b4ec0d3de5f09e9b3b728ca9cb4de4380d08ecfad711c1",
+      "goal": "13657/200",
+      "lo": "81/64",
+      "hi": "41/32",
+      "other": "81/64",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28680933412267,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 109,
+          "angular": 444,
+          "min_sign": 0.006817466167537224
+        },
+        {
+          "T": 71,
+          "radial": 110,
+          "angular": 146,
+          "min_sign": 0.003039793834740899
+        },
+        {
+          "T": 71,
+          "radial": 99,
+          "angular": 208,
+          "min_sign": 0.003414240437802352
+        },
+        {
+          "T": 71,
+          "radial": 102,
+          "angular": 212,
+          "min_sign": 0.005402107529208367
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_1_82_64.json",
+      "source_sha256": "e64aaa29ba4adf2d0c9714bd4db536a53c410ce5680c5628c7c15f567ca0f75b",
+      "goal": "13657/200",
+      "lo": "41/32",
+      "hi": "83/64",
+      "other": "41/32",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28695200276806,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 116,
+          "angular": 465,
+          "min_sign": 0.005048182262930363
+        },
+        {
+          "T": 71,
+          "radial": 114,
+          "angular": 147,
+          "min_sign": 0.006011890033523149
+        },
+        {
+          "T": 71,
+          "radial": 120,
+          "angular": 267,
+          "min_sign": 0.00032146537717017904
+        },
+        {
+          "T": 71,
+          "radial": 113,
+          "angular": 242,
+          "min_sign": 6.253175621044432e-05
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "E3_1_83_64.json",
+      "source_sha256": "7de6e7f94ed3b40ea18b894b46872ab6dde44aceecb905fff927af4f903e8dbd",
+      "goal": "13657/200",
+      "lo": "83/64",
+      "hi": "21/16",
+      "other": "83/64",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.2870208467616,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 118,
+          "angular": 473,
+          "min_sign": 0.013314967456004407
+        },
+        {
+          "T": 103,
+          "radial": 160,
+          "angular": 240,
+          "min_sign": 0.0021711252600895253
+        },
+        {
+          "T": 71,
+          "radial": 115,
+          "angular": 253,
+          "min_sign": 0.0006078758561716673
+        },
+        {
+          "T": 71,
+          "radial": 110,
+          "angular": 250,
+          "min_sign": 3.402083479972585e-05
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "E3_1_84_64.json",
+      "source_sha256": "43c336e356cdb170cb07aedce7127b72350ced76b6654ef8f5f382fcec68ee1d",
+      "goal": "13657/200",
+      "lo": "21/16",
+      "hi": "85/64",
+      "other": "21/16",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28711597098001,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 123,
+          "angular": 489,
+          "min_sign": 0.0027571344587084645
+        },
+        {
+          "T": 103,
+          "radial": 160,
+          "angular": 268,
+          "min_sign": 0.002999126129662235
+        },
+        {
+          "T": 103,
+          "radial": 154,
+          "angular": 335,
+          "min_sign": 0.0018846090862531552
+        },
+        {
+          "T": 71,
+          "radial": 111,
+          "angular": 284,
+          "min_sign": 0.005440628202244806
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "E3_1_85_64.json",
+      "source_sha256": "266ce587b1b791ecc50ade94303f7f4587812d9978527ced62f897f15ff42a77",
+      "goal": "13657/200",
+      "lo": "85/64",
+      "hi": "43/32",
+      "other": "85/64",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28530336354387,
+      "parts": 3,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 118,
+          "angular": 478,
+          "min_sign": 0.027555103127787788
+        },
+        {
+          "T": 71,
+          "radial": 115,
+          "angular": 177,
+          "min_sign": 0.017978059717819583
+        },
+        {
+          "T": 103,
+          "radial": 154,
+          "angular": 356,
+          "min_sign": 0.00023316006998064367
+        },
+        {
+          "T": 71,
+          "radial": 105,
+          "angular": 263,
+          "min_sign": 0.003930010154717215
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "E3_1_86_64.json",
+      "source_sha256": "ff6c8831566205f33c139a939e7b25d940145b9827e182309168dd1ff157a439",
+      "goal": "13657/200",
+      "lo": "43/32",
+      "hi": "87/64",
+      "other": "43/32",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28755149477419,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 134,
+          "angular": 528,
+          "min_sign": 0.0025025482757814782
+        },
+        {
+          "T": 71,
+          "radial": 132,
+          "angular": 211,
+          "min_sign": 0.0002634882052814534
+        },
+        {
+          "T": 71,
+          "radial": 112,
+          "angular": 257,
+          "min_sign": 0.0006918645144747172
+        },
+        {
+          "T": 71,
+          "radial": 127,
+          "angular": 342,
+          "min_sign": 0.0008198156409361828
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "E3_1_87_64.json",
+      "source_sha256": "4768514559bdbd5aaddeb8b5cf3a4245c7bad2fc31e8b5d589738df9c049315e",
+      "goal": "13657/200",
+      "lo": "87/64",
+      "hi": "11/8",
+      "other": "87/64",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28506227433472,
+      "parts": 2,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 144,
+          "angular": 561,
+          "min_sign": 0.001274859736797846
+        },
+        {
+          "T": 71,
+          "radial": 129,
+          "angular": 190,
+          "min_sign": 0.0027332275759662807
+        },
+        {
+          "T": 71,
+          "radial": 117,
+          "angular": 281,
+          "min_sign": 0.0007283117498945847
+        },
+        {
+          "T": 71,
+          "radial": 121,
+          "angular": 315,
+          "min_sign": 5.4366971241198585e-05
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "E3_1_88_64.json",
+      "source_sha256": "35dbaaf0c369889281377b0993ffcff0617816c0e7c2679dfde656e180606c8b",
+      "goal": "13657/200",
+      "lo": "11/8",
+      "hi": "89/64",
+      "other": "11/8",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28652989562694,
+      "parts": 4,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 142,
+          "angular": 560,
+          "min_sign": 0.008895439021429571
+        },
+        {
+          "T": 71,
+          "radial": 126,
+          "angular": 216,
+          "min_sign": 0.00020839182302272833
+        },
+        {
+          "T": 71,
+          "radial": 121,
+          "angular": 312,
+          "min_sign": 0.000431494462960405
+        },
+        {
+          "T": 71,
+          "radial": 125,
+          "angular": 335,
+          "min_sign": 0.0007608100323236571
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "E3_1_89_64.json",
+      "source_sha256": "586ea9c24d1539dca3b53063ecb772eecf9fa4cd78ea297d296ef852e5aa4c38",
+      "goal": "13657/200",
+      "lo": "89/64",
+      "hi": "45/32",
+      "other": "89/64",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28649033407812,
+      "parts": 6,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 167,
+          "angular": 638,
+          "min_sign": 0.002894181909203353
+        },
+        {
+          "T": 71,
+          "radial": 126,
+          "angular": 223,
+          "min_sign": 0.0003049186519627669
+        },
+        {
+          "T": 71,
+          "radial": 126,
+          "angular": 350,
+          "min_sign": 0.000273388131083754
+        },
+        {
+          "T": 71,
+          "radial": 125,
+          "angular": 350,
+          "min_sign": 6.679104561179812e-05
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "E3_1_90_64.json",
+      "source_sha256": "8bfe63b8a48ed701d4777292f22779ca9b9d639c76577ef8cb41fc0c50f1c63e",
+      "goal": "13657/200",
+      "lo": "45/32",
+      "hi": "91/64",
+      "other": "45/32",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.28548079654755,
+      "parts": 15,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 179,
+          "angular": 677,
+          "min_sign": 0.0006345667976074848
+        },
+        {
+          "T": 71,
+          "radial": 137,
+          "angular": 315,
+          "min_sign": 8.006755388338009e-06
+        },
+        {
+          "T": 71,
+          "radial": 133,
+          "angular": 381,
+          "min_sign": 0.0004535004693601353
+        },
+        {
+          "T": 71,
+          "radial": 135,
+          "angular": 396,
+          "min_sign": 0.000823907847405962
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    }
+  ]
+}

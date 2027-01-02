@@ -1,0 +1,1 @@
+{"source":"models/chart_04_02/101100111110.json.gz","sha256":"7cd43801ac169f98cfb94abfa948dd9f18f5716c7969261f3a952ea84186d724","checks":[{"key":"e10100001r11d","kind":"saddle","mirror":null,"direction":[17,10,125,-18],"cells":[["",-240173.36852645877,-124619.2911338806]],"lower":-240173.36852645877,"upper":-124619.2911338806}]}

@@ -1,0 +1,1 @@
+{"group":"critical","arguments":["E3_1_0.78125_0.8125_0.78125.json",0.78125,0.8125,"E3",1],"overlaps":0,"widest":0.0,"result":{"file":"E3_1_0.78125_0.8125_0.78125.json","lo":0.78125,"hi":0.8125,"objective":"E3","orientation":1,"radial":865,"margin":3.1751884202779755e-08,"marked":0.12400691320946029},"seconds":0.21918487641960382}

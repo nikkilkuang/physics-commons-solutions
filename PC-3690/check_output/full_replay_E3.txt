@@ -1,0 +1,7 @@
+replay.sh marked-E3 (from a new empty copy of the materials; Python 3.12.16 with requirements.txt, compiler zig (Zig 0.14.1 from PyPI); 16 single-threaded jobs, run at the same time as the 16 of the other marked forest, on 32 cores of one shared node; OMP/BLAS threads 1)
+exit code: 0
+records matched: 4133 of 4133 (mismatches: 0)
+visits (tree nodes) replayed: 29,952,399
+core time of the replayed records: 38,455.2 s = 10.68 core-hours (the run's recorded time of the same records: 21.88 core-hours)
+wall time of replay.sh (unpacking, builds and replays): 2,613 s = 0.73 h
+per-record results: full_replay/E3/records.jsonl (4133 lines); summary: full_replay/E3/summary.json; output of replay.sh: full_replay/E3/replay.log

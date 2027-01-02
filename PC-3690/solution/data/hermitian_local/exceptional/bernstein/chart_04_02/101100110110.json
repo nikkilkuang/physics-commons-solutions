@@ -1,0 +1,1 @@
+{"source":"bernstein/chart_04_02/101100110110.json.gz","sha256":"24f62af3a32bb5aec30023ef985abb26b7525c627a7b1ab4996abb8e1373fb2c","checks":[{"key":"e10101001r001d","kind":"saddle","mirror":null,"direction":[-57,-2,-9,114],"cells":[["",-45823.59666252137,-12611.64793205261]],"lower":-45823.59666252137,"upper":-12611.64793205261}]}

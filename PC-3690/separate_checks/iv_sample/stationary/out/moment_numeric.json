@@ -1,0 +1,46 @@
+{
+ ".039-.14": {
+  "max_ratio_moment_over_bound": 0.8497900003781118,
+  "linear_in_0_s1_over_5": true
+ },
+ ".14-.28": {
+  "max_ratio_moment_over_bound": 0.7973877010151265,
+  "linear_in_0_s1_over_5": true
+ },
+ ".28-.44": {
+  "max_ratio_moment_over_bound": 0.829526720204077,
+  "linear_in_0_s1_over_5": true
+ },
+ ".44-.56": {
+  "max_ratio_moment_over_bound": 0.82473126869224,
+  "linear_in_0_s1_over_5": true
+ },
+ ".56-.65": {
+  "max_ratio_moment_over_bound": 0.7905236544191959,
+  "linear_in_0_s1_over_5": true
+ },
+ ".65-.70": {
+  "max_ratio_moment_over_bound": 0.7963715294937739,
+  "linear_in_0_s1_over_5": true
+ },
+ ".70-.74": {
+  "max_ratio_moment_over_bound": 0.8038348352128343,
+  "linear_in_0_s1_over_5": true
+ },
+ ".74-.76": {
+  "max_ratio_moment_over_bound": 0.795046380925641,
+  "linear_in_0_s1_over_5": true
+ },
+ "inner_ball": {
+  "sqrt_039": "[0.19748417658131499017438461043723099066085261868082008098813 +/- 4.19e-60]",
+  "r51": "0.19921875000000000000000000000000000000000000000000000000000",
+  "ok": true,
+  "exact": "True"
+ },
+ "distance": {
+  "r": "[0.85108136771538490923952680817578961243215514616905189639282 +/- 5.58e-60]",
+  "claim_gt_0_8510813677153": true,
+  "one_plus_2s_over_5": "[1.3040000000000000000000000000000000000000000000000000000000 +/- 4.40e-61]"
+ },
+ "shape_vs_distance_max_ratio_sampled": 1.000000008425441
+}

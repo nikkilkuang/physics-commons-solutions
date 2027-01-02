@@ -1,0 +1,11 @@
+{
+  "objective": "E3",
+  "reference": "D5dual",
+  "nodes": 29952399,
+  "terminal": 14963727,
+  "root_inputs": 24947,
+  "physical_orientations": 2,
+  "comparison_sha256": "3aba1a393e759bd73410f99740468da33b6f9e72da46774e23c2cf561e4bc35e",
+  "hypotheses_sha256": "a24a7802b6647d78d51e6bd804e4596cfa1832383f2d5af76b13d28fc5907c52",
+  "reflection_sha256": "44394342b199b56ee75e7670f0f62c0906eee2b224608a74dee00724bc8c9970"
+}

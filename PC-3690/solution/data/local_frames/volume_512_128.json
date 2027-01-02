@@ -1,0 +1,30 @@
+[
+  {
+    "shorter_side": false,
+    "grid": 512,
+    "arc_grid": 128,
+    "domain": [
+      -170,
+      148
+    ],
+    "mass_units": 912349624895764,
+    "power": -60,
+    "interval_cells": 753008797,
+    "last_gap_ranges": 6976771,
+    "probability_upper": 0.000791337156302658
+  },
+  {
+    "shorter_side": true,
+    "grid": 512,
+    "arc_grid": 128,
+    "domain": [
+      -170,
+      148
+    ],
+    "mass_units": 535212848203701,
+    "power": -60,
+    "interval_cells": 383549894,
+    "last_gap_ranges": 5856002,
+    "probability_upper": 0.0009284462924233715
+  }
+]

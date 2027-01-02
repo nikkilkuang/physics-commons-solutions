@@ -1,0 +1,584 @@
+{
+  "queries": 72,
+  "exported": 72,
+  "distinct_corner_checks": 20480,
+  "least_pivot": 2.73408996275925e-10,
+  "records": [
+    {
+      "box": 0,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.07322198061278999,
+      "min_pivot": 7.901554965883304e-10,
+      "threshold_slack": 6.563829466066373e-08
+    },
+    {
+      "box": 0,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.07605823351418332,
+      "min_pivot": 2.73408996275925e-10,
+      "threshold_slack": 2.3278635061241282e-08
+    },
+    {
+      "box": 0,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.07405330387156511,
+      "min_pivot": 7.852385408568125e-10,
+      "threshold_slack": 6.521399305292608e-08
+    },
+    {
+      "box": 0,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.07635163467137866,
+      "min_pivot": 2.7566165323249033e-10,
+      "threshold_slack": 2.3465633866570634e-08
+    },
+    {
+      "box": 1,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.08359798894794399,
+      "min_pivot": 8.97554919276894e-10,
+      "threshold_slack": 6.49088675586107e-08
+    },
+    {
+      "box": 1,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.08679211129554538,
+      "min_pivot": 3.223935178622861e-10,
+      "threshold_slack": 2.3318465047772463e-08
+    },
+    {
+      "box": 1,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.08320418557949948,
+      "min_pivot": 9.453753335719654e-10,
+      "threshold_slack": 6.534210822417563e-08
+    },
+    {
+      "box": 1,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.08609203901192111,
+      "min_pivot": 3.181677143970712e-10,
+      "threshold_slack": 2.302756547944984e-08
+    },
+    {
+      "box": 2,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.07389957737159582,
+      "min_pivot": 9.163465950851427e-10,
+      "threshold_slack": 6.180109712872195e-08
+    },
+    {
+      "box": 2,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.0766371775990904,
+      "min_pivot": 3.269427617877408e-10,
+      "threshold_slack": 2.216126741144686e-08
+    },
+    {
+      "box": 2,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.07279784053048956,
+      "min_pivot": 9.428315905778915e-10,
+      "threshold_slack": 6.14659180775412e-08
+    },
+    {
+      "box": 2,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.07707118086571553,
+      "min_pivot": 3.2489877455077264e-10,
+      "threshold_slack": 2.2182154807426357e-08
+    },
+    {
+      "box": 3,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.06686667796561448,
+      "min_pivot": 9.002598424532125e-10,
+      "threshold_slack": 5.759596098664499e-08
+    },
+    {
+      "box": 3,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.07339380161967092,
+      "min_pivot": 3.164308605421953e-10,
+      "threshold_slack": 2.0863360421230492e-08
+    },
+    {
+      "box": 3,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.07019109817550857,
+      "min_pivot": 8.988072196691023e-10,
+      "threshold_slack": 5.7752946966416197e-08
+    },
+    {
+      "box": 3,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.07128570335090467,
+      "min_pivot": 3.1618796469956475e-10,
+      "threshold_slack": 2.0837929590178383e-08
+    },
+    {
+      "box": 4,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.05547119390402727,
+      "min_pivot": 9.046363658171686e-10,
+      "threshold_slack": 5.593082099547564e-08
+    },
+    {
+      "box": 4,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.05750789321619287,
+      "min_pivot": 3.2180601540565705e-10,
+      "threshold_slack": 2.023833882425219e-08
+    },
+    {
+      "box": 4,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.054234612365828105,
+      "min_pivot": 9.148681812121098e-10,
+      "threshold_slack": 5.5915845544041165e-08
+    },
+    {
+      "box": 4,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.05827164782839872,
+      "min_pivot": 3.209969002991999e-10,
+      "threshold_slack": 2.0241007973875735e-08
+    },
+    {
+      "box": 5,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.08796063956834074,
+      "min_pivot": 8.997797250723535e-10,
+      "threshold_slack": 6.54906785746423e-08
+    },
+    {
+      "box": 5,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.08975719525202758,
+      "min_pivot": 3.0995880285828395e-10,
+      "threshold_slack": 2.3148245598125783e-08
+    },
+    {
+      "box": 5,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.08776102006698905,
+      "min_pivot": 8.906257953356088e-10,
+      "threshold_slack": 6.51531895101698e-08
+    },
+    {
+      "box": 5,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.09135410327004519,
+      "min_pivot": 3.1365878484230685e-10,
+      "threshold_slack": 2.338657044409498e-08
+    },
+    {
+      "box": 6,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.03722540813747989,
+      "min_pivot": 1.1972041766789122e-09,
+      "threshold_slack": 5.414433319056444e-08
+    },
+    {
+      "box": 6,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.03999365348028215,
+      "min_pivot": 4.373059657359868e-10,
+      "threshold_slack": 1.964058320147455e-08
+    },
+    {
+      "box": 6,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.037571440809649324,
+      "min_pivot": 1.2717233362602805e-09,
+      "threshold_slack": 5.417698383317071e-08
+    },
+    {
+      "box": 6,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.03979592290907103,
+      "min_pivot": 4.34608781507696e-10,
+      "threshold_slack": 1.963308297360522e-08
+    },
+    {
+      "box": 7,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.042009625958158915,
+      "min_pivot": 9.385179289171115e-10,
+      "threshold_slack": 5.365430970349916e-08
+    },
+    {
+      "box": 7,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.045211316129172445,
+      "min_pivot": 3.3399132728730107e-10,
+      "threshold_slack": 1.9444263458026634e-08
+    },
+    {
+      "box": 7,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.04277803666268635,
+      "min_pivot": 9.519135955766004e-10,
+      "threshold_slack": 5.3607671683664204e-08
+    },
+    {
+      "box": 7,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.04469904948789665,
+      "min_pivot": 3.336635174755976e-10,
+      "threshold_slack": 1.9451526948183195e-08
+    },
+    {
+      "box": 8,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.07102052648773688,
+      "min_pivot": 9.333481470661272e-10,
+      "threshold_slack": 6.125380756782928e-08
+    },
+    {
+      "box": 8,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.07230402908892193,
+      "min_pivot": 3.2842697091380185e-10,
+      "threshold_slack": 2.1978523577492748e-08
+    },
+    {
+      "box": 8,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.06785754749993562,
+      "min_pivot": 9.25395916837151e-10,
+      "threshold_slack": 6.081221383402724e-08
+    },
+    {
+      "box": 8,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.07427509329435207,
+      "min_pivot": 3.2554918930441006e-10,
+      "threshold_slack": 2.2053407877642428e-08
+    },
+    {
+      "box": 9,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.030965708485454414,
+      "min_pivot": 1.0609664258253412e-09,
+      "threshold_slack": 5.206641311844562e-08
+    },
+    {
+      "box": 9,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.03324684612664517,
+      "min_pivot": 3.809445652060602e-10,
+      "threshold_slack": 1.8899905082810087e-08
+    },
+    {
+      "box": 9,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.03134589953105475,
+      "min_pivot": 1.0836775001885196e-09,
+      "threshold_slack": 5.205035729163865e-08
+    },
+    {
+      "box": 9,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.03303563056411747,
+      "min_pivot": 3.784912383508754e-10,
+      "threshold_slack": 1.8902872197211484e-08
+    },
+    {
+      "box": 10,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.041323644105889644,
+      "min_pivot": 9.536679919824316e-10,
+      "threshold_slack": 5.335604618544876e-08
+    },
+    {
+      "box": 10,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.043242795111331334,
+      "min_pivot": 3.343941975676901e-10,
+      "threshold_slack": 1.934545621612438e-08
+    },
+    {
+      "box": 10,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.04069697839002597,
+      "min_pivot": 9.39173648891268e-10,
+      "threshold_slack": 5.33136271622936e-08
+    },
+    {
+      "box": 10,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.04359529009692257,
+      "min_pivot": 3.3468960936033464e-10,
+      "threshold_slack": 1.9352317361456817e-08
+    },
+    {
+      "box": 11,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.03893661996674475,
+      "min_pivot": 1.4137704340555303e-09,
+      "threshold_slack": 5.377336206868755e-08
+    },
+    {
+      "box": 11,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.04211106178093302,
+      "min_pivot": 5.281900501924115e-10,
+      "threshold_slack": 1.949261702917371e-08
+    },
+    {
+      "box": 11,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.03922555601955894,
+      "min_pivot": 1.5443301626372748e-09,
+      "threshold_slack": 5.374724660126007e-08
+    },
+    {
+      "box": 11,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.04132032997373694,
+      "min_pivot": 5.183080631354599e-10,
+      "threshold_slack": 1.9497839533894057e-08
+    },
+    {
+      "box": 12,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.02946145241923795,
+      "min_pivot": 1.038384658410091e-09,
+      "threshold_slack": 5.280183273427552e-08
+    },
+    {
+      "box": 12,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.03104875302927444,
+      "min_pivot": 3.7278313769206627e-10,
+      "threshold_slack": 1.9149921274587423e-08
+    },
+    {
+      "box": 12,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.029080498873376784,
+      "min_pivot": 1.0642295747637132e-09,
+      "threshold_slack": 5.2758544043934874e-08
+    },
+    {
+      "box": 12,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.03127097434582252,
+      "min_pivot": 3.71551491653123e-10,
+      "threshold_slack": 1.9156380832302533e-08
+    },
+    {
+      "box": 13,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.05256529830561614,
+      "min_pivot": 1.012182182629892e-09,
+      "threshold_slack": 5.339122909758798e-08
+    },
+    {
+      "box": 13,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.05397992979945815,
+      "min_pivot": 3.592326436319054e-10,
+      "threshold_slack": 1.9329979537158204e-08
+    },
+    {
+      "box": 13,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.050570282910398286,
+      "min_pivot": 1.0165183393972258e-09,
+      "threshold_slack": 5.32457042623502e-08
+    },
+    {
+      "box": 13,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.055285731510820835,
+      "min_pivot": 3.5760832712689007e-10,
+      "threshold_slack": 1.9357119421248292e-08
+    },
+    {
+      "box": 14,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.0359566402954667,
+      "min_pivot": 9.954103110556129e-10,
+      "threshold_slack": 5.097377378179835e-08
+    },
+    {
+      "box": 14,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.03791483019655047,
+      "min_pivot": 3.554320677989242e-10,
+      "threshold_slack": 1.852333392574068e-08
+    },
+    {
+      "box": 14,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.03563027361111626,
+      "min_pivot": 1.0088295703164924e-09,
+      "threshold_slack": 5.096397756587656e-08
+    },
+    {
+      "box": 14,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.038132405747665805,
+      "min_pivot": 3.5418106471861787e-10,
+      "threshold_slack": 1.8524356364818528e-08
+    },
+    {
+      "box": 15,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.020523438164468125,
+      "min_pivot": 1.1354612236203648e-09,
+      "threshold_slack": 5.121223169146649e-08
+    },
+    {
+      "box": 15,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.023502091142633658,
+      "min_pivot": 4.072187422968736e-10,
+      "threshold_slack": 1.862550738900709e-08
+    },
+    {
+      "box": 15,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.02241058055387143,
+      "min_pivot": 1.1565553581268654e-09,
+      "threshold_slack": 5.1274064218412296e-08
+    },
+    {
+      "box": 15,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.022175716270161308,
+      "min_pivot": 4.057111230346462e-10,
+      "threshold_slack": 1.8615526177837016e-08
+    },
+    {
+      "box": 16,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.03794859825421721,
+      "min_pivot": 1.2139524940834754e-09,
+      "threshold_slack": 5.287923450156273e-08
+    },
+    {
+      "box": 16,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.04123024376487783,
+      "min_pivot": 4.493463224079456e-10,
+      "threshold_slack": 1.9218360545331103e-08
+    },
+    {
+      "box": 16,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.039000005015944215,
+      "min_pivot": 1.3089636041740933e-09,
+      "threshold_slack": 5.2984703388658794e-08
+    },
+    {
+      "box": 16,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.04049745379282531,
+      "min_pivot": 4.4346241300443783e-10,
+      "threshold_slack": 1.9200464187324462e-08
+    },
+    {
+      "box": 17,
+      "orientation": 0,
+      "objective": 0,
+      "radius_upper": 0.04306698650658388,
+      "min_pivot": 1.148502626335807e-09,
+      "threshold_slack": 5.395267069913112e-08
+    },
+    {
+      "box": 17,
+      "orientation": 0,
+      "objective": 1,
+      "radius_upper": 0.04578473278682254,
+      "min_pivot": 4.2013119216081714e-10,
+      "threshold_slack": 1.956623776368238e-08
+    },
+    {
+      "box": 17,
+      "orientation": 1,
+      "objective": 0,
+      "radius_upper": 0.04322875825618399,
+      "min_pivot": 1.2201525632364734e-09,
+      "threshold_slack": 5.396857703093838e-08
+    },
+    {
+      "box": 17,
+      "orientation": 1,
+      "objective": 1,
+      "radius_upper": 0.045655317235874536,
+      "min_pivot": 4.171187066755392e-10,
+      "threshold_slack": 1.9563342775613668e-08
+    }
+  ]
+}

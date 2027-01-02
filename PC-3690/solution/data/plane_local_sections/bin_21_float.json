@@ -1,0 +1,1 @@
+{"lo": "71/50", "hi": "57/40", "area": 1201283, "r": 315000, "cover": {"amin": 1.201283, "amax": 1.224744872, "radius": 0.315, "nodes": 124579, "depth": 46, "counts": [0, 293, 0, 4932, 24920, 9053, 23092, 0, 0, 0], "closed": true, "largest_closed_radius": 0.3149999288229167, "open_box": null, "open_chord": 0.0, "seconds": 2.294901446439326}}

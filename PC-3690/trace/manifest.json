@@ -1,0 +1,33 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-3690",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 31828,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "the 2 harness warnings about --dangerously-bypass-hook-trust (stream items item_0, item_1)",
+    "the 16,888 item.started lines (duplicates of item.completed) and the 5 stream-level lines (thread.started, turn.started, turn.completed and 2 reconnect notices of the harness); the token totals are in run.json",
+    "7,705 command outputs over 1000 characters cut to their first and last 500 (47,850,118 characters removed); 1,727 mostly numeric outputs over 400 characters cut to 400 (1,915,054 characters); 852 command strings over 2000 characters cut to 2000 (3,247,967 characters)",
+    "the container path prefix /workspace removed (10,067 occurrences)",
+    "before the cuts: the runner's command line (Codex CLI options and the runner prompt) in 13 process-listing lines replaced by markers (114,057 characters); the due times of the two milestones of the runner prompt, where the run restated them (184 status.json fields, 38 copies of one plan.md sentence), replaced by markers; one plan.md sentence restating the runner's logging rules (37 copies) replaced by a marker",
+    "before the cuts: time notes replaced by [time note withheld]: one plan.md sentence giving the run's end time (37 copies), 3 other time notes (2 in agent messages, 1 in a search command) and 94 time-left amounts in progress prints of the run's monitor script"
+  ],
+  "removed": {
+    "home directory": 1
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "658c78c9dbc357adbeb1add05d39350d0c7fe71470c3a2bbfa9e0392579f9107",
+      "records": 17122
+    }
+  ]
+}

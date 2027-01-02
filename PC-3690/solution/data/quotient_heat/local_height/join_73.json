@@ -1,0 +1,51 @@
+{
+  "interval": [
+    "9/8",
+    "73/64"
+  ],
+  "whole": [
+    {
+      "side": 0,
+      "lo": "9/8",
+      "hi": "73/64",
+      "witness": "section_0_72_64/10_5_6_7_2_0.07_0.1_4.0_68.3_witness.json",
+      "first_file": "section_0_72_64/10_5_6_7_2_0.07_0.1_4.0_68.3_counts.json",
+      "second_file": "section_0_72_64/10_5_6_7_2_0.07_0.1_4.0_68.3_count_audit_13_1.2e-05.json",
+      "first_upper": 67.91968096881696,
+      "second_upper": 68.10272402382455
+    },
+    {
+      "side": 1,
+      "lo": "9/8",
+      "hi": "73/64",
+      "witness": "section_1_72_64/10_5_6_7_2_0.07_0.1_4.0_68.3_witness.json",
+      "first_file": "section_1_72_64/10_5_6_7_2_0.07_0.1_4.0_68.3_result.json",
+      "second_file": "section_1_72_64/10_5_6_7_2_0.07_0.1_4.0_68.3_result.json",
+      "first_upper": 67.93570326853846,
+      "second_upper": 66.49631614378974
+    }
+  ],
+  "primal_halves": [
+    {
+      "side": 0,
+      "lo": "9/8",
+      "hi": "145/128",
+      "witness": "section_0_144_128/10_5_6_7_2_0.07_0.1_4.0_68.3_witness.json",
+      "first_file": "section_0_144_128/10_5_6_7_2_0.07_0.1_4.0_68.3_result.json",
+      "second_file": "section_0_144_128/10_5_6_7_2_0.07_0.1_4.0_68.3_result.json",
+      "first_upper": 68.11570246564098,
+      "second_upper": 65.94026958265754
+    },
+    {
+      "side": 0,
+      "lo": "145/128",
+      "hi": "73/64",
+      "witness": "section_0_145_128/10_5_6_7_2_0.07_0.1_4.0_68.3_witness.json",
+      "first_file": "section_0_145_128/10_5_6_7_2_0.07_0.1_4.0_68.3_counts.json",
+      "second_file": "section_0_145_128/10_5_6_7_2_0.07_0.1_4.0_68.3_count_audit.json",
+      "first_upper": 67.94464284407873,
+      "second_upper": 68.0895285599346
+    }
+  ],
+  "triangular_examples": 208
+}

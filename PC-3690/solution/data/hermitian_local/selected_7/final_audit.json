@@ -1,0 +1,29 @@
+{
+  "roots": 2662,
+  "nodes": {
+    "models": 21608,
+    "bernstein": 15396
+  },
+  "selected_sources": {
+    "ordinary": 4785,
+    "fine_roots": 539
+  },
+  "third_interpolant": {
+    "models": 16,
+    "bernstein": 16
+  },
+  "cells": {
+    "saddle": 457,
+    "mirror": 2
+  },
+  "ambient_leaves": 29,
+  "physical_contractions": {
+    "contained": 26,
+    "empty": 3
+  },
+  "minimum_margins": {
+    "saddle": 7.366199731826781,
+    "mirror": 0.18909633625298736,
+    "ambient": 0.01706962786552974
+  }
+}

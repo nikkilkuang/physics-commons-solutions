@@ -1,0 +1,19 @@
+{
+ "forest": "Wilson",
+ "compiler": "zig",
+ "records": 1,
+ "matched": 1,
+ "nodes": 10044,
+ "seconds": 13.1,
+ "stored_elapsed": 20.6,
+ "wall_seconds": 13.1,
+ "mismatches": [],
+ "builds": {
+  "convex7": {
+   "tag": "convex7",
+   "executable_sha256": "3a6265dfbbd9b938a243f6bb4d66fa3f087328b9e08243aa5410d8fdeba80842",
+   "original_executable": "e8c9ffae66f09ef6dff68c1feaedd615524f67c301d9a14e414bb0dd250ab225",
+   "compile_seconds": 11.6
+  }
+ }
+}

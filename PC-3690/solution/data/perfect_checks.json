@@ -1,0 +1,26 @@
+{
+  "complete_shell_counts": 931,
+  "test_cone_forms": 24,
+  "alternative_LPs": 192,
+  "largest_LP_difference": 9.778721771786136e-11,
+  "results": {
+    "E3": {
+      "boxes": 750,
+      "bound": 68.12266894488937,
+      "arg": [
+        23,
+        23,
+        "D5/D5"
+      ]
+    },
+    "Wilson": {
+      "boxes": 638,
+      "bound": 25.973509335345522,
+      "arg": [
+        23,
+        23,
+        "D5/D5"
+      ]
+    }
+  }
+}

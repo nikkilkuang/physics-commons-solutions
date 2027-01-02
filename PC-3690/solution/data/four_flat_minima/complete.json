@@ -1,0 +1,143 @@
+{
+  "families": [
+    {
+      "family": "1;1;1;1;1/1/5",
+      "patches": 7,
+      "visits": 243,
+      "leaves": 125,
+      "directed_tests": 2,
+      "tally": {
+        "mirror": 81,
+        "gradient": 22,
+        "linear": 10,
+        "D": 12
+      }
+    },
+    {
+      "family": "1;1;1;1;1/1/8",
+      "patches": 247,
+      "visits": 2733,
+      "leaves": 1490,
+      "directed_tests": 3,
+      "tally": {
+        "mirror": 399,
+        "gradient": 995,
+        "short": 66,
+        "D": 20,
+        "linear": 9,
+        "shear_curvature": 1
+      }
+    },
+    {
+      "family": "1;1;1;1;1/1/11",
+      "patches": 530,
+      "visits": 22146,
+      "leaves": 11338,
+      "directed_tests": 4,
+      "tally": {
+        "gradient": 9301,
+        "shear_curvature": 538,
+        "short": 352,
+        "mirror": 451,
+        "mean": 273,
+        "D": 403,
+        "linear": 20
+      }
+    },
+    {
+      "family": "1;1;1;1;1/1/13",
+      "patches": 256,
+      "visits": 3178,
+      "leaves": 1717,
+      "directed_tests": 3,
+      "tally": {
+        "gradient": 1129,
+        "short": 87,
+        "mirror": 463,
+        "linear": 15,
+        "shear_curvature": 7,
+        "D": 16
+      }
+    },
+    {
+      "family": "1;1;1;1;1/1/15",
+      "patches": 626,
+      "visits": 24494,
+      "leaves": 12560,
+      "directed_tests": 4,
+      "tally": {
+        "short": 260,
+        "gradient": 10191,
+        "linear": 36,
+        "shear_curvature": 523,
+        "mean": 579,
+        "D": 374,
+        "mirror": 597
+      }
+    },
+    {
+      "family": "1;1;1;1;1/1/16",
+      "patches": 9,
+      "visits": 227,
+      "leaves": 118,
+      "directed_tests": 2,
+      "tally": {
+        "D": 11,
+        "gradient": 28,
+        "mirror": 68,
+        "linear": 10,
+        "short": 1
+      }
+    },
+    {
+      "family": "1;1;1;1;1/1/18",
+      "patches": 1510,
+      "visits": 101866,
+      "leaves": 51688,
+      "directed_tests": 5,
+      "tally": {
+        "gradient": 34064,
+        "mirror": 3967,
+        "shear_curvature": 3363,
+        "short": 928,
+        "mean": 965,
+        "linear": 123,
+        "scale_curvature": 8150,
+        "D": 128
+      }
+    },
+    {
+      "family": "1;1;1;1;1/1/19",
+      "patches": 1481,
+      "visits": 85039,
+      "leaves": 43260,
+      "directed_tests": 5,
+      "tally": {
+        "gradient": 29722,
+        "mirror": 3769,
+        "short": 721,
+        "linear": 87,
+        "D": 138,
+        "mean": 796,
+        "scale_curvature": 5436,
+        "shear_curvature": 2591
+      }
+    }
+  ],
+  "patches": 4666,
+  "visits": 239926,
+  "leaves": 122296,
+  "tests": 28,
+  "pieces": 237,
+  "weakest": 0.007177693896018549,
+  "tallies": {
+    "mirror": 9795,
+    "gradient": 85452,
+    "linear": 310,
+    "D": 1102,
+    "short": 2415,
+    "shear_curvature": 7023,
+    "mean": 2613,
+    "scale_curvature": 13586
+  }
+}

@@ -1,0 +1,1 @@
+{"source":"models/chart_04_08/0101110011.json.gz","sha256":"c5f97d4861aa4049f8b5a230ad0e9c9e5a9ab98ef6fd4e2d148536c61fda7cb8","checks":[{"key":"01010001rd","kind":"mirror","mirror":1,"direction":[2],"cells":[["",-10.218679766170682,-4.0314203603193155]],"lower":-10.218679766170682,"upper":-4.0314203603193155}]}

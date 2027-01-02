@@ -1,0 +1,37 @@
+{
+ "forest": "E3",
+ "compiler": "zig",
+ "records": 4133,
+ "matched": 4133,
+ "nodes": 29952399,
+ "seconds": 38455.2,
+ "stored_elapsed": 78782.6,
+ "wall_seconds": 2418.3,
+ "mismatches": [],
+ "builds": {
+  "convex7": {
+   "tag": "convex7",
+   "executable_sha256": "f9bdb3fe976d92c5f0b9554f353d95d2f775b937a8e1d923fbd7ac9975236dc3",
+   "original_executable": "e8c9ffae66f09ef6dff68c1feaedd615524f67c301d9a14e414bb0dd250ab225",
+   "compile_seconds": 12.8
+  },
+  "pooled": {
+   "tag": "pooled",
+   "executable_sha256": "afa57d63578d1ce8e393643d5cc6d403e5812c24edeef8d28487301205781498",
+   "original_executable": "bb37fa9bf3ad97f61d0268c999fb530f9c1516abcf61842f0aa4d9ced0315437",
+   "compile_seconds": 10.3
+  },
+  "shifted": {
+   "tag": "shifted",
+   "executable_sha256": "bf61529b56fd9c97a4f987fa4c5ab4b5d7d5a2d76f0cf64cb3d1be2966f1a175",
+   "original_executable": "8bae1a2140609de9ea79e5ff683ff6fb1bb8d679d1e698ac8d54d305de4f21de",
+   "compile_seconds": 12.0
+  },
+  "vertices": {
+   "tag": "vertices",
+   "executable_sha256": "a858b99ecfcbb555bc75780d2a48c95b542d9f629028cd650e429c16eeecb279",
+   "original_executable": "8c6e4883fd7aebea7de6cd0ffaa90e6285daffe87cc0c32b8a812b81b76cb702",
+   "compile_seconds": 10.7
+  }
+ }
+}

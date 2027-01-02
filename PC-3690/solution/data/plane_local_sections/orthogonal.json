@@ -1,0 +1,1 @@
+{"target": "1209/1000", "integer": {"target": "1209/1000", "closed": true, "counts": {"primal": 747, "dual": 532}, "nodes": 2557, "depth": 36, "seconds": 0.2073261709883809}, "arb": {"nodes": 3103, "leaves": {"length": 1115, "reduction": 437}}}

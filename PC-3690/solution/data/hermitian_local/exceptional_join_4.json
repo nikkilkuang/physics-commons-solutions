@@ -1,0 +1,17 @@
+{
+  "family": 4,
+  "leaves": {
+    "('models', 'saddle')": 136,
+    "('models', 'mirror')": 49,
+    "('bernstein', 'saddle')": 81,
+    "('bernstein', 'mirror')": 32
+  },
+  "cells": {
+    "saddle": 302,
+    "mirror": 166
+  },
+  "smallest_margin": {
+    "saddle": 203.80940246582028,
+    "mirror": 0.0004499326460063457
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "starts": 304,
+ "counts": {
+  "E3": {
+   "D5": 75,
+   "D5dual": 77
+  },
+  "Wilson": {
+   "D5": 83,
+   "D5dual": 69
+  }
+ },
+ "normalized_endpoint_distance_upper": 1.619450199688026e-07,
+ "reported_geodesic_error": 2.1984706198493026e-15,
+ "largest_final_gradient": 4.991212559738907e-07,
+ "largest_value_cutoff_change": 8.189147138182307e-10
+}

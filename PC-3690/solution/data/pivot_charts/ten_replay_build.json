@@ -1,0 +1,67 @@
+{
+  "compiler_version": "0.14.1",
+  "executables": {
+    "batch_v2": {
+      "flags": [
+        "-std=c++17",
+        "-O3",
+        "-UNDEBUG",
+        "-ffp-contract=off",
+        "-DPIVOT_CERTIFY",
+        "-DPIVOT_GEOM",
+        "-DPIVOT_MIX"
+      ],
+      "source": "solution/pivot_batch.cpp",
+      "preprocessed_sha256": "e21e63da3f5e014e664e846a08df012a32f40d03995cd2e7554d5eda8615fb32",
+      "executable_sha256": "a9e900a353b955c7135f5e4718069b38fef9017ed02c3a889f696028ec265268"
+    },
+    "batch_resume": {
+      "flags": [
+        "-std=c++17",
+        "-O3",
+        "-UNDEBUG",
+        "-ffp-contract=off",
+        "-DPIVOT_CERTIFY",
+        "-DPIVOT_GEOM",
+        "-DPIVOT_MIX",
+        "-DPIVOT_RESUME"
+      ],
+      "source": "solution/pivot_batch.cpp",
+      "preprocessed_sha256": "358d6b821611ce47cd7d468415ab114896f20ec38b1319fa3a635d30e66aaa53",
+      "executable_sha256": "c87446a7e54d7dfd0d3501f3b80a89462f7ee4d5f69fc5ab46a383b9ae538c53"
+    },
+    "batch_rational": {
+      "flags": [
+        "-std=c++17",
+        "-O3",
+        "-UNDEBUG",
+        "-ffp-contract=off",
+        "-DPIVOT_CERTIFY",
+        "-DPIVOT_GEOM",
+        "-DPIVOT_MIX",
+        "-DPIVOT_RESUME",
+        "-DPIVOT_RATIONAL"
+      ],
+      "source": "solution/pivot_batch.cpp",
+      "preprocessed_sha256": "bde6c94999ceba0135d916b32ffed1fac5226a5bca8191475b1d0d60b5435f5c",
+      "executable_sha256": "6a40907d2575d3979c6d2885a23eafd5f694f675b0924ec0899f07e4ce0ec160"
+    },
+    "batch_vertices": {
+      "flags": [
+        "-std=c++17",
+        "-O3",
+        "-UNDEBUG",
+        "-ffp-contract=off",
+        "-DPIVOT_CERTIFY",
+        "-DPIVOT_GEOM",
+        "-DPIVOT_MIX",
+        "-DPIVOT_RESUME",
+        "-DPIVOT_RATIONAL",
+        "-DPIVOT_ALL_VERTICES"
+      ],
+      "source": "solution/pivot_batch.cpp",
+      "preprocessed_sha256": "a1ef8bd6bdb8d954c9ea9629b2d0b4794dc3e862c86fdeed33e1e240c0124745",
+      "executable_sha256": "01bb5a874af01495bb738829050022864d0ed7a795da79f4f11fec9cc139b1c7"
+    }
+  }
+}

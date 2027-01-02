@@ -1,0 +1,743 @@
+{
+  "constants": {
+    "area_product_upper": 1.8305639335767707,
+    "basis_squared_length_upper": 1.6536073288252862,
+    "imaginary_height_upper": 1.0953254914046322
+  },
+  "counts": {
+    "survives": 28,
+    "trace": 9,
+    "determinant": 4
+  },
+  "records": [
+    {
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "trace": "0"
+      }
+    },
+    {
+      "B": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "35/32",
+          "0",
+          "35/32"
+        ],
+        "trace": "1024/1225"
+      }
+    },
+    {
+      "B": [
+        0,
+        0,
+        1,
+        -1
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "35/32",
+          "0",
+          "1"
+        ],
+        "trace": "64/35"
+      }
+    },
+    {
+      "B": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "35/32",
+          "0",
+          "1"
+        ],
+        "trace": "32/35"
+      }
+    },
+    {
+      "B": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "35/32",
+          "1/2",
+          "7/8"
+        ],
+        "trace": "52/49"
+      }
+    },
+    {
+      "B": [
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "det": 1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "35/32",
+          "1/2",
+          "35/32"
+        ],
+        "trace": "2706/1225"
+      }
+    },
+    {
+      "B": [
+        0,
+        1,
+        -1,
+        0
+      ],
+      "det": 1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "trace": "2"
+      }
+    },
+    {
+      "B": [
+        0,
+        1,
+        -1,
+        1
+      ],
+      "det": 1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "1/2",
+          "35/32",
+          "0",
+          "35/32"
+        ],
+        "trace": "2706/1225"
+      }
+    },
+    {
+      "B": [
+        0,
+        1,
+        0,
+        -1
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "0",
+          "35/32"
+        ],
+        "trace": "64/35"
+      }
+    },
+    {
+      "B": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "0",
+          "35/32"
+        ],
+        "trace": "32/35"
+      }
+    },
+    {
+      "B": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "1/2",
+          "7/8",
+          "0",
+          "35/32"
+        ],
+        "trace": "52/49"
+      }
+    },
+    {
+      "B": [
+        0,
+        1,
+        1,
+        -1
+      ],
+      "det": -1,
+      "kind": "trace",
+      "record": {
+        "nodes": 19,
+        "geometry": 3,
+        "trace": 7,
+        "depth": 6,
+        "margin": "5188846879/144577591000"
+      }
+    },
+    {
+      "B": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "det": -1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "trace": "2"
+      }
+    },
+    {
+      "B": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "det": -1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "1/2",
+          "7/8",
+          "1/2",
+          "7/8"
+        ],
+        "trace": "2"
+      }
+    },
+    {
+      "B": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "det": -2,
+      "kind": "determinant",
+      "record": null
+    },
+    {
+      "B": [
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "det": -1,
+      "kind": "trace",
+      "record": {
+        "nodes": 63,
+        "geometry": 8,
+        "trace": 24,
+        "depth": 9,
+        "margin": "158602402387/18505931648000"
+      }
+    },
+    {
+      "B": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "det": 0,
+      "kind": "trace",
+      "record": {
+        "nodes": 1,
+        "geometry": 0,
+        "trace": 1,
+        "depth": 0,
+        "margin": "1712097213/2526752000"
+      }
+    },
+    {
+      "B": [
+        1,
+        -1,
+        0,
+        -1
+      ],
+      "det": -1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "1/2",
+          "7/8",
+          "0",
+          "1"
+        ],
+        "trace": "65/28"
+      }
+    },
+    {
+      "B": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "det": 0,
+      "kind": "trace",
+      "record": {
+        "nodes": 585,
+        "geometry": 64,
+        "trace": 229,
+        "depth": 14,
+        "margin": "1330257/1052672000"
+      }
+    },
+    {
+      "B": [
+        1,
+        -1,
+        0,
+        1
+      ],
+      "det": 1,
+      "kind": "trace",
+      "record": {
+        "nodes": 43,
+        "geometry": 6,
+        "trace": 16,
+        "depth": 9,
+        "margin": "109421485003/4626482912000"
+      }
+    },
+    {
+      "B": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "det": 0,
+      "kind": "trace",
+      "record": {
+        "nodes": 29,
+        "geometry": 2,
+        "trace": 13,
+        "depth": 9,
+        "margin": "309537/17984000"
+      }
+    },
+    {
+      "B": [
+        1,
+        -1,
+        1,
+        0
+      ],
+      "det": 1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "1/2",
+          "7/8",
+          "0",
+          "1"
+        ],
+        "trace": "65/28"
+      }
+    },
+    {
+      "B": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "det": 2,
+      "kind": "determinant",
+      "record": null
+    },
+    {
+      "B": [
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "det": -1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "1/2",
+          "7/8"
+        ],
+        "trace": "65/28"
+      }
+    },
+    {
+      "B": [
+        1,
+        0,
+        -1,
+        0
+      ],
+      "det": 0,
+      "kind": "trace",
+      "record": {
+        "nodes": 565,
+        "geometry": 62,
+        "trace": 221,
+        "depth": 14,
+        "margin": "11430857/4472832000"
+      }
+    },
+    {
+      "B": [
+        1,
+        0,
+        -1,
+        1
+      ],
+      "det": 1,
+      "kind": "trace",
+      "record": {
+        "nodes": 33,
+        "geometry": 4,
+        "trace": 13,
+        "depth": 9,
+        "margin": "79696027/6585740800"
+      }
+    },
+    {
+      "B": [
+        1,
+        0,
+        0,
+        -1
+      ],
+      "det": -1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "trace": "2"
+      }
+    },
+    {
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "trace": "1"
+      }
+    },
+    {
+      "B": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "det": 1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "trace": "2"
+      }
+    },
+    {
+      "B": [
+        1,
+        0,
+        1,
+        -1
+      ],
+      "det": -1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "1/2",
+          "35/32",
+          "0",
+          "1"
+        ],
+        "trace": "501/224"
+      }
+    },
+    {
+      "B": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "1/2",
+          "7/8",
+          "0",
+          "1"
+        ],
+        "trace": "65/56"
+      }
+    },
+    {
+      "B": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "det": 1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "1/2",
+          "7/8",
+          "1/2",
+          "7/8"
+        ],
+        "trace": "6273/3136"
+      }
+    },
+    {
+      "B": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "det": 0,
+      "kind": "trace",
+      "record": {
+        "nodes": 27,
+        "geometry": 2,
+        "trace": 12,
+        "depth": 9,
+        "margin": "5921/17984000"
+      }
+    },
+    {
+      "B": [
+        1,
+        1,
+        -1,
+        0
+      ],
+      "det": 1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "1/2",
+          "7/8"
+        ],
+        "trace": "65/28"
+      }
+    },
+    {
+      "B": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "det": 2,
+      "kind": "determinant",
+      "record": null
+    },
+    {
+      "B": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "det": -1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "1/2",
+          "35/32"
+        ],
+        "trace": "501/224"
+      }
+    },
+    {
+      "B": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "0",
+          "1",
+          "1/2",
+          "7/8"
+        ],
+        "trace": "65/56"
+      }
+    },
+    {
+      "B": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "det": 1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "1/2",
+          "7/8",
+          "1/2",
+          "7/8"
+        ],
+        "trace": "6273/3136"
+      }
+    },
+    {
+      "B": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "det": -2,
+      "kind": "determinant",
+      "record": null
+    },
+    {
+      "B": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "det": -1,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "1/2",
+          "7/8",
+          "1/2",
+          "7/8"
+        ],
+        "trace": "6273/3136"
+      }
+    },
+    {
+      "B": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "det": 0,
+      "kind": "survives",
+      "record": {
+        "shapes": [
+          "1/2",
+          "7/8",
+          "1/2",
+          "7/8"
+        ],
+        "trace": "4225/3136"
+      }
+    }
+  ]
+}

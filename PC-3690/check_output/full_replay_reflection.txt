@@ -1,0 +1,7 @@
+replay.sh reflection-all (from a new empty copy of the materials; Python 3.12.16 with requirements.txt, compiler zig (Zig 0.14.1 from PyPI); 40 single-threaded jobs on 40 cores of one shared node (dependency order: a record starts when its parent has matched); OMP/BLAS threads 1)
+exit code: 0
+records matched: 2369 of 2369 (mismatches: 0)
+visits (tree nodes) replayed: 566,827,887
+core time of the replayed records: 82,964.1 s = 23.05 core-hours (the run's recorded time of the same records: 25.47 core-hours)
+wall time of replay.sh (unpacking, builds and replays): 3,103 s = 0.86 h
+per-record results: full_replay/reflection/records.jsonl (2369 lines); summary: full_replay/reflection/summary.json; output of replay.sh: full_replay/reflection/replay.log

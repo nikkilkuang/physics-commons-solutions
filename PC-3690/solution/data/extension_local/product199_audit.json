@@ -1,0 +1,137 @@
+[
+ {
+  "chart": "Aext",
+  "index": -1,
+  "floor": "199/100",
+  "radii": [
+   "17/32",
+   "1/8"
+  ],
+  "counts": {
+   "vector": 1,
+   "dual": 95,
+   "away": 9,
+   "tests": 2706,
+   "leaves": 41
+  },
+  "worst": -2.83988211548413e-05
+ },
+ {
+  "chart": "D",
+  "index": 0,
+  "floor": "199/100",
+  "radii": [
+   "17/32",
+   "1/8"
+  ],
+  "counts": {
+   "dual": 13,
+   "tests": 780,
+   "leaves": 8,
+   "volume": 1
+  },
+  "worst": -0.0010255026983779292
+ },
+ {
+  "chart": "D",
+  "index": 1,
+  "floor": "199/100",
+  "radii": [
+   "17/32",
+   "1/8"
+  ],
+  "counts": {
+   "dual": 38,
+   "tests": 3642,
+   "leaves": 14,
+   "volume": 1,
+   "away": 3
+  },
+  "worst": -0.0020763593142486144
+ },
+ {
+  "chart": "D",
+  "index": 2,
+  "floor": "199/100",
+  "radii": [
+   "17/32",
+   "1/8"
+  ],
+  "counts": {
+   "dual": 66,
+   "tests": 5412,
+   "leaves": 17,
+   "volume": 1,
+   "away": 4
+  },
+  "worst": -0.001112161412875187
+ },
+ {
+  "chart": "D",
+  "index": 3,
+  "floor": "199/100",
+  "radii": [
+   "17/32",
+   "1/8"
+  ],
+  "counts": {
+   "dual": 119,
+   "tests": 21774,
+   "leaves": 31,
+   "volume": 2,
+   "away": 7
+  },
+  "worst": -0.000797902470589875
+ },
+ {
+  "chart": "D",
+  "index": 4,
+  "floor": "199/100",
+  "radii": [
+   "17/32",
+   "1/8"
+  ],
+  "counts": {
+   "dual": 96,
+   "tests": 18486,
+   "leaves": 25,
+   "volume": 1,
+   "away": 6
+  },
+  "worst": -0.001765187146779064
+ },
+ {
+  "chart": "D",
+  "index": 5,
+  "floor": "199/100",
+  "radii": [
+   "17/32",
+   "1/8"
+  ],
+  "counts": {
+   "dual": 90,
+   "tests": 7788,
+   "leaves": 21,
+   "away": 5,
+   "volume": 1
+  },
+  "worst": -0.0007258653360943979
+ },
+ {
+  "chart": "D",
+  "index": 6,
+  "floor": "199/100",
+  "radii": [
+   "17/32",
+   "1/8"
+  ],
+  "counts": {
+   "dual": 1457,
+   "tests": 545814,
+   "leaves": 639,
+   "away": 81,
+   "volume": 1
+  },
+  "worst": -1.5901606700790846e-05
+ }
+]

@@ -1,0 +1,776 @@
+{
+ "objective": "E3",
+ "complete": true,
+ "orbits": 41,
+ "indices": {
+  "0": 2,
+  "1": 3,
+  "3": 1,
+  "4": 5,
+  "5": 7,
+  "6": 5,
+  "7": 6,
+  "8": 7,
+  "9": 4,
+  "10": 1
+ },
+ "explicit_matches": 160,
+ "ambient_recounts": 6,
+ "index_checks": 166,
+ "aliases": 3869,
+ "patch_root_incidences": 185,
+ "root_maps": 370,
+ "maximum_contraction": 0.9767117427522659,
+ "tests": {
+  "direct": 406,
+  "Newton_root": 426,
+  "model_sign": 13103,
+  "contract": 95,
+  "Newton_empty": 567,
+  "model_geometry": 2943,
+  "jet_sign": 16,
+  "fine_model": 634,
+  "model_root": 4,
+  "geometry": 45,
+  "root": 1
+ },
+ "charts": [
+  {
+   "ref": [
+    "flat",
+    0,
+    0
+   ],
+   "roots": 8,
+   "certified": 8,
+   "points": 1,
+   "patches": 8
+  },
+  {
+   "ref": [
+    "flat",
+    1,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 32
+  },
+  {
+   "ref": [
+    "flat",
+    2,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 70
+  },
+  {
+   "ref": [
+    "flat",
+    3,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 100
+  },
+  {
+   "ref": [
+    "flat",
+    4,
+    0
+   ],
+   "roots": 5,
+   "certified": 5,
+   "points": 5,
+   "patches": 212
+  },
+  {
+   "ref": [
+    "flat",
+    5,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 247
+  },
+  {
+   "ref": [
+    "flat",
+    6,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 98
+  },
+  {
+   "ref": [
+    "flat",
+    7,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 371
+  },
+  {
+   "ref": [
+    "flat",
+    8,
+    0
+   ],
+   "roots": 6,
+   "certified": 6,
+   "points": 6,
+   "patches": 286
+  },
+  {
+   "ref": [
+    "flat",
+    9,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 173
+  },
+  {
+   "ref": [
+    "flat",
+    10,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 357
+  },
+  {
+   "ref": [
+    "flat",
+    11,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 247
+  },
+  {
+   "ref": [
+    "flat",
+    12,
+    0
+   ],
+   "roots": 8,
+   "certified": 8,
+   "points": 8,
+   "patches": 434
+  },
+  {
+   "ref": [
+    "flat",
+    13,
+    0
+   ],
+   "roots": 7,
+   "certified": 7,
+   "points": 7,
+   "patches": 1307
+  },
+  {
+   "ref": [
+    "flat",
+    14,
+    0
+   ],
+   "roots": 7,
+   "certified": 7,
+   "points": 7,
+   "patches": 1371
+  },
+  {
+   "ref": [
+    "flat",
+    15,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 8
+  },
+  {
+   "ref": [
+    "flat",
+    16,
+    0
+   ],
+   "roots": 2,
+   "certified": 2,
+   "points": 2,
+   "patches": 76
+  },
+  {
+   "ref": [
+    "flat",
+    17,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 264
+  },
+  {
+   "ref": [
+    "flat",
+    18,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 64
+  },
+  {
+   "ref": [
+    "flat",
+    19,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 254
+  },
+  {
+   "ref": [
+    "flat",
+    20,
+    0
+   ],
+   "roots": 7,
+   "certified": 7,
+   "points": 7,
+   "patches": 208
+  },
+  {
+   "ref": [
+    "flat",
+    21,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 685
+  },
+  {
+   "ref": [
+    "flat",
+    22,
+    0
+   ],
+   "roots": 6,
+   "certified": 6,
+   "points": 6,
+   "patches": 576
+  },
+  {
+   "ref": [
+    "flat",
+    23,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 684
+  },
+  {
+   "ref": [
+    "binary",
+    0,
+    0
+   ],
+   "roots": 2,
+   "certified": 2,
+   "points": 2,
+   "patches": 10
+  },
+  {
+   "ref": [
+    "binary",
+    1,
+    0
+   ],
+   "roots": 5,
+   "certified": 5,
+   "points": 3,
+   "patches": 28
+  },
+  {
+   "ref": [
+    "binary",
+    1,
+    1
+   ],
+   "roots": 0,
+   "certified": 0,
+   "points": 0,
+   "patches": 1
+  },
+  {
+   "ref": [
+    "binary",
+    1,
+    2
+   ],
+   "roots": 2,
+   "certified": 2,
+   "points": 1,
+   "patches": 52
+  },
+  {
+   "ref": [
+    "binary",
+    2,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 17
+  },
+  {
+   "ref": [
+    "binary",
+    2,
+    1
+   ],
+   "roots": 0,
+   "certified": 0,
+   "points": 0,
+   "patches": 1
+  },
+  {
+   "ref": [
+    "binary",
+    2,
+    2
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 23
+  },
+  {
+   "ref": [
+    "binary",
+    3,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 36
+  },
+  {
+   "ref": [
+    "binary",
+    3,
+    1
+   ],
+   "roots": 0,
+   "certified": 0,
+   "points": 0,
+   "patches": 15
+  },
+  {
+   "ref": [
+    "binary",
+    3,
+    2
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 40
+  },
+  {
+   "ref": [
+    "binary",
+    4,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 52
+  },
+  {
+   "ref": [
+    "binary",
+    4,
+    1
+   ],
+   "roots": 0,
+   "certified": 0,
+   "points": 0,
+   "patches": 13
+  },
+  {
+   "ref": [
+    "binary",
+    4,
+    2
+   ],
+   "roots": 2,
+   "certified": 2,
+   "points": 2,
+   "patches": 55
+  },
+  {
+   "ref": [
+    "binary",
+    5,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 29
+  },
+  {
+   "ref": [
+    "binary",
+    5,
+    1
+   ],
+   "roots": 2,
+   "certified": 2,
+   "points": 2,
+   "patches": 29
+  },
+  {
+   "ref": [
+    "binary",
+    5,
+    2
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 10
+  },
+  {
+   "ref": [
+    "binary",
+    6,
+    0
+   ],
+   "roots": 2,
+   "certified": 2,
+   "points": 2,
+   "patches": 55
+  },
+  {
+   "ref": [
+    "binary",
+    6,
+    1
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 52
+  },
+  {
+   "ref": [
+    "binary",
+    6,
+    2
+   ],
+   "roots": 0,
+   "certified": 0,
+   "points": 0,
+   "patches": 13
+  },
+  {
+   "ref": [
+    "binary",
+    7,
+    0
+   ],
+   "roots": 2,
+   "certified": 2,
+   "points": 2,
+   "patches": 10
+  },
+  {
+   "ref": [
+    "binary",
+    8,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 66
+  },
+  {
+   "ref": [
+    "binary",
+    8,
+    1
+   ],
+   "roots": 0,
+   "certified": 0,
+   "points": 0,
+   "patches": 0
+  },
+  {
+   "ref": [
+    "binary",
+    8,
+    2
+   ],
+   "roots": 12,
+   "certified": 12,
+   "points": 12,
+   "patches": 214
+  },
+  {
+   "ref": [
+    "binary",
+    9,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 17
+  },
+  {
+   "ref": [
+    "binary",
+    9,
+    1
+   ],
+   "roots": 0,
+   "certified": 0,
+   "points": 0,
+   "patches": 0
+  },
+  {
+   "ref": [
+    "binary",
+    9,
+    2
+   ],
+   "roots": 6,
+   "certified": 6,
+   "points": 4,
+   "patches": 48
+  },
+  {
+   "ref": [
+    "binary",
+    10,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 39
+  },
+  {
+   "ref": [
+    "binary",
+    10,
+    1
+   ],
+   "roots": 0,
+   "certified": 0,
+   "points": 0,
+   "patches": 13
+  },
+  {
+   "ref": [
+    "binary",
+    10,
+    2
+   ],
+   "roots": 16,
+   "certified": 16,
+   "points": 12,
+   "patches": 88
+  },
+  {
+   "ref": [
+    "binary",
+    11,
+    0
+   ],
+   "roots": 2,
+   "certified": 2,
+   "points": 2,
+   "patches": 19
+  },
+  {
+   "ref": [
+    "binary",
+    12,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 34
+  },
+  {
+   "ref": [
+    "binary",
+    12,
+    1
+   ],
+   "roots": 0,
+   "certified": 0,
+   "points": 0,
+   "patches": 17
+  },
+  {
+   "ref": [
+    "binary",
+    12,
+    2
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 52
+  },
+  {
+   "ref": [
+    "binary",
+    13,
+    0
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 66
+  },
+  {
+   "ref": [
+    "binary",
+    13,
+    1
+   ],
+   "roots": 0,
+   "certified": 0,
+   "points": 0,
+   "patches": 17
+  },
+  {
+   "ref": [
+    "binary",
+    13,
+    2
+   ],
+   "roots": 2,
+   "certified": 2,
+   "points": 2,
+   "patches": 227
+  },
+  {
+   "ref": [
+    "binary",
+    13,
+    5
+   ],
+   "roots": 3,
+   "certified": 3,
+   "points": 3,
+   "patches": 173
+  },
+  {
+   "ref": [
+    "binary",
+    13,
+    8
+   ],
+   "roots": 7,
+   "certified": 7,
+   "points": 7,
+   "patches": 79
+  },
+  {
+   "ref": [
+    "binary",
+    14,
+    0
+   ],
+   "roots": 5,
+   "certified": 5,
+   "points": 2,
+   "patches": 19
+  },
+  {
+   "ref": [
+    "binary",
+    15,
+    0
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 34
+  },
+  {
+   "ref": [
+    "binary",
+    15,
+    1
+   ],
+   "roots": 0,
+   "certified": 0,
+   "points": 0,
+   "patches": 19
+  },
+  {
+   "ref": [
+    "binary",
+    15,
+    2
+   ],
+   "roots": 1,
+   "certified": 1,
+   "points": 1,
+   "patches": 52
+  },
+  {
+   "ref": [
+    "binary",
+    16,
+    0
+   ],
+   "roots": 2,
+   "certified": 2,
+   "points": 2,
+   "patches": 17
+  }
+ ]
+}

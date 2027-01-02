@@ -1,0 +1,18 @@
+{
+  "chart": "A5plus2",
+  "cap": "5120/1521",
+  "inside_by_type": {
+    "D5": 1446,
+    "A5": 940,
+    "A5plus2": 1896
+  },
+  "inner": 4282,
+  "inner_classes": 24,
+  "cross": 530250,
+  "cross_classes": 928,
+  "adjacency_types": [
+    400,
+    15,
+    15
+  ]
+}

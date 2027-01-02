@@ -1,0 +1,31 @@
+{
+  "objective": "Wilson",
+  "mask": 12,
+  "orientations": 2,
+  "root": "ROOT/0",
+  "records": 4980,
+  "nodes": 38496809,
+  "retained": 31052,
+  "effective_nodes": 38465757,
+  "terminal_boxes": 19232879,
+  "terminals": {
+    "0": 0,
+    "1": 2622,
+    "2": 600446,
+    "3": 21074,
+    "4": 4522224,
+    "5": 4620297,
+    "6": 9466216,
+    "7": 0
+  },
+  "depth": 102,
+  "builds": {
+    "convex7": 2895,
+    "vertices": 442,
+    "pooled": 418,
+    "shifted": 213,
+    "first": 1012
+  },
+  "reflection": null,
+  "replay_complete": false
+}

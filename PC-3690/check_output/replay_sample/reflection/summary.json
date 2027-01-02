@@ -1,0 +1,34 @@
+{
+ "compiler": "zig",
+ "records": 43,
+ "replayed": 43,
+ "matched": 43,
+ "skipped_after_mismatch": 0,
+ "nodes": 14377959,
+ "seconds": 1059.1,
+ "stored_seconds": 1230.3,
+ "wall_seconds": 271.2,
+ "mismatches": [],
+ "builds": {
+  "batch_v2": {
+   "executable_sha256": "eff3b1ee4c099be9a6c93ed78a0f966121436482276c7ce7ec821f7e6c1d49db",
+   "original_executable": "a9e900a353b955c7135f5e4718069b38fef9017ed02c3a889f696028ec265268",
+   "compile_seconds": 4.0
+  },
+  "batch_resume": {
+   "executable_sha256": "68cd962075161da22d1e634af6e9336ed58202b5210b54c95239b05e217e2602",
+   "original_executable": "c87446a7e54d7dfd0d3501f3b80a89462f7ee4d5f69fc5ab46a383b9ae538c53",
+   "compile_seconds": 3.6
+  },
+  "batch_rational": {
+   "executable_sha256": "a955f4967cabef3d34eb341bd1c74d87bf754a17852a70dad97bdd46cb98236f",
+   "original_executable": "6a40907d2575d3979c6d2885a23eafd5f694f675b0924ec0899f07e4ce0ec160",
+   "compile_seconds": 4.3
+  },
+  "batch_vertices": {
+   "executable_sha256": "69dc3978012634a0e83f3757bc2d040628d2f4f1f5b78ad67b2485f38bc7784a",
+   "original_executable": "01bb5a874af01495bb738829050022864d0ed7a795da79f4f11fec9cc139b1c7",
+   "compile_seconds": 4.1
+  }
+ }
+}

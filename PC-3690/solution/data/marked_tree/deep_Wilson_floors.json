@@ -1,0 +1,11 @@
+{
+  "objective": "Wilson",
+  "inputs": 5177,
+  "hulls": 14,
+  "source_sha256": "5f03b01fa1a1d6e22cb273ebab9e575c039ef66ce62a87ed6cc509700de5f526",
+  "squared_floor": 1,
+  "tested_coordinates": [
+    1270,
+    1054
+  ]
+}

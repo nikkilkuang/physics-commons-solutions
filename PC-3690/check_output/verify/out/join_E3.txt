@@ -1,0 +1,34 @@
+{
+ "forest": "E3",
+ "records": 4133,
+ "roots": 1,
+ "nodes": 29952399,
+ "resumed_boxes": 24946,
+ "distinct_nodes": 29927453,
+ "terminal": 14963727,
+ "retained": 24946,
+ "tallies": [
+  0,
+  2649,
+  509891,
+  14983,
+  2735540,
+  3798862,
+  7901802,
+  0,
+  24946
+ ],
+ "identity_2T_minus_1": true,
+ "max_depth_reached": 62,
+ "problems": [],
+ "n_problems": 0,
+ "agrees_with_run_join": {
+  "nodes": true,
+  "retained": true,
+  "terminal_boxes": true,
+  "terminals": true,
+  "depth": true,
+  "records": true
+ },
+ "ok": true
+}

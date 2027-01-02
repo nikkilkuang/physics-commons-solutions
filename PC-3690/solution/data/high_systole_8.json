@@ -1,0 +1,52 @@
+{
+  "degree": 8,
+  "root_polytope_squared_norms": [
+    "20",
+    "380/9",
+    "85/3",
+    "155/4",
+    "70"
+  ],
+  "thresholds": [
+    {
+      "radius": 0.19921875,
+      "numerator": 14884,
+      "denominator": 10000,
+      "log_norm_initial_upper": 0.45183773194176013,
+      "end_upper": [
+        1.4883477324884926,
+        1.4809421878322837
+      ]
+    },
+    {
+      "radius": 0.203125,
+      "numerator": 14880,
+      "denominator": 10000,
+      "log_norm_initial_upper": 0.4553966826885572,
+      "end_upper": [
+        1.487991870429815,
+        1.481076272878528
+      ]
+    },
+    {
+      "radius": 0.20703125,
+      "numerator": 14877,
+      "denominator": 10000,
+      "log_norm_initial_upper": 0.4580522477659948,
+      "end_upper": [
+        1.4876432287660175,
+        1.4811808756444491
+      ]
+    },
+    {
+      "radius": 0.19921875,
+      "numerator": 14884,
+      "denominator": 10000,
+      "log_norm_initial_upper": 0.45183773194176013,
+      "end_upper": [
+        1.4883477324884926,
+        1.4809421878322837
+      ]
+    }
+  ]
+}

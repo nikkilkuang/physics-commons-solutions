@@ -1,0 +1,18 @@
+{
+  "nodes": 38496809,
+  "records": 4980,
+  "inputs": {
+    "pivot_charts/14_0_0_least/input.txt": "5304dc20d4114f4fd3ba73759558a772f38d7dc1571e35ddc37c2ce8723228f6",
+    "pivot_charts/14_0_0_least/packets.txt": "7d530dd9395206e83882c8ef6ff5f815b64844072d6eadfd7c5a680ab69ad4b9",
+    "pivot_charts/14_0_0_least/physical_charges.txt": "a2bdac2a117b08b26d2007c9709c2862639eead70b9e34448c0f18364bc8e29c",
+    "pivot_charts/tangent_table.txt": "64432805643302ee73d1b12f9d496b5655b02a0078d54cf8150a1d013efa672f",
+    "pivot_charts/aux_centers.bin": "36d793304c1cd5bbbabada0a131cb3fd332a6a64100d10d29fad746ceb6cc431"
+  },
+  "builds": {
+    "convex7": "32d980d37789cae4d4798d34f0b860a9bc2ab5dd8aa7db6d39b1880784a4f3cf",
+    "first": "29b18b086e198880e9e3738f1cf03d68d5cd13ff064237339e15984b0a74f7f0",
+    "pooled": "2bc2133787fbab0862cbe51af8dd3d1e11c1eb76ea27006718f7787134801575",
+    "shifted": "560a629981a1b2a4a64a907b45d3e73e1c9b9df08b7f1c3d837ac9276de04a94",
+    "vertices": "8c1fc3d8dc85a8980b45974687426d6dcb7cb2dfeeb996d1e32c4d049eda55e6"
+  }
+}

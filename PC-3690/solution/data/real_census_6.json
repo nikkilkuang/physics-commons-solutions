@@ -1,0 +1,27 @@
+{
+  "dimension": 6,
+  "catalogue": 13,
+  "nonsplit": 7,
+  "original_charts": 105,
+  "representatives": 74,
+  "nodes": 4197493,
+  "leaves": {
+    "stable": 72569,
+    "value": 1835772,
+    "pivot": 158763,
+    "D": 31679
+  },
+  "empty_charts": 1,
+  "marks": 371,
+  "minimum_recorded": [
+    68.83107016244877,
+    26.231529138403985
+  ],
+  "maximum_D_squared": 0.03968800908712226,
+  "alternate_chosen": 219,
+  "alternate_pieces": 318,
+  "alternate_minimum": [
+    68.83107037960171,
+    26.231529161807913
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "area": "21/16",
+  "systole_cap": "7267/5000",
+  "product": "199/100",
+  "bins": 28,
+  "pairs": 334,
+  "same_margin": 0.021016808391130896,
+  "distinct_margin": 0.14701581855506615,
+  "integer_nodes": 1862790,
+  "alternate_nodes": 2277040
+}

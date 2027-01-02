@@ -1,0 +1,146 @@
+[
+  {
+    "objective": "E3",
+    "side": 0,
+    "index": 69,
+    "intervals": 2,
+    "minimum": 68.83146260924242,
+    "radial_leaves": 7117
+  },
+  {
+    "objective": "E3",
+    "side": 1,
+    "index": 69,
+    "intervals": 2,
+    "minimum": 68.8317940274179,
+    "radial_leaves": 3077
+  },
+  {
+    "objective": "E3",
+    "side": 0,
+    "index": 70,
+    "intervals": 2,
+    "minimum": 68.83160034951217,
+    "radial_leaves": 7462
+  },
+  {
+    "objective": "E3",
+    "side": 1,
+    "index": 70,
+    "intervals": 2,
+    "minimum": 68.83191281280489,
+    "radial_leaves": 3488
+  },
+  {
+    "objective": "E3",
+    "side": 0,
+    "index": 71,
+    "intervals": 2,
+    "minimum": 68.83143501702773,
+    "radial_leaves": 12961
+  },
+  {
+    "objective": "E3",
+    "side": 1,
+    "index": 71,
+    "intervals": 2,
+    "minimum": 68.83200528661699,
+    "radial_leaves": 5710
+  },
+  {
+    "objective": "E3",
+    "side": 0,
+    "index": 72,
+    "intervals": 2,
+    "minimum": 68.83178179157812,
+    "radial_leaves": 10897
+  },
+  {
+    "objective": "E3",
+    "side": 1,
+    "index": 72,
+    "intervals": 2,
+    "minimum": 68.83209059440888,
+    "radial_leaves": 8702
+  },
+  {
+    "objective": "E3",
+    "side": 0,
+    "index": 73,
+    "intervals": 2,
+    "minimum": 68.83185888097431,
+    "radial_leaves": 25813
+  },
+  {
+    "objective": "E3",
+    "side": 1,
+    "index": 73,
+    "intervals": 2,
+    "minimum": 68.8316368395445,
+    "radial_leaves": 16355
+  },
+  {
+    "objective": "Wilson",
+    "side": 0,
+    "index": 71,
+    "intervals": 2,
+    "minimum": 26.23252314440844,
+    "radial_leaves": 3951
+  },
+  {
+    "objective": "Wilson",
+    "side": 1,
+    "index": 71,
+    "intervals": 2,
+    "minimum": 26.233010468064087,
+    "radial_leaves": 4884
+  },
+  {
+    "objective": "Wilson",
+    "side": 0,
+    "index": 72,
+    "intervals": 2,
+    "minimum": 26.23283694961959,
+    "radial_leaves": 4174
+  },
+  {
+    "objective": "Wilson",
+    "side": 1,
+    "index": 72,
+    "intervals": 2,
+    "minimum": 26.233011265458835,
+    "radial_leaves": 8126
+  },
+  {
+    "objective": "Wilson",
+    "side": 0,
+    "index": 73,
+    "intervals": 2,
+    "minimum": 26.23282583630318,
+    "radial_leaves": 5986
+  },
+  {
+    "objective": "Wilson",
+    "side": 1,
+    "index": 73,
+    "intervals": 2,
+    "minimum": 26.23292718052778,
+    "radial_leaves": 7528
+  },
+  {
+    "objective": "Wilson",
+    "side": 0,
+    "index": 74,
+    "intervals": 2,
+    "minimum": 26.232912935825556,
+    "radial_leaves": 9021
+  },
+  {
+    "objective": "Wilson",
+    "side": 1,
+    "index": 74,
+    "intervals": 2,
+    "minimum": 26.232271988495988,
+    "radial_leaves": 29445
+  }
+]

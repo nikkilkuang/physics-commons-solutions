@@ -1,0 +1,1 @@
+{"source":"bernstein/chart_04_05/01101110001.json.gz","sha256":"f8fd946d2941928da4ec0ebef3e12a0329665a0aecf49e1bd629ef47f69a3bc6","checks":[{"key":"00100110rd","kind":"mirror","mirror":0,"direction":[2],"cells":[["",26.17279692366719,27.58354498818517]],"lower":26.17279692366719,"upper":27.58354498818517}]}

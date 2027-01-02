@@ -1,0 +1,41 @@
+{
+  "name": "thick_Wilson",
+  "method": "independent",
+  "result": {
+    "objective": "Wilson",
+    "upper": 148.00310776955226,
+    "slots": [
+      {
+        "controls": 37,
+        "radial": 5432,
+        "adverse": 8,
+        "finite": 6.680128153313766e-06,
+        "tail": 5.120786511999106e-14
+      },
+      {
+        "controls": 37,
+        "radial": 35423,
+        "adverse": 11,
+        "finite": 3.4750128274264568e-15,
+        "tail": 5.1142436204699996e-14
+      },
+      {
+        "controls": 37,
+        "radial": 6353,
+        "adverse": 10,
+        "finite": 5.0736410260984705e-11,
+        "tail": 1.4616780681938397e-06
+      },
+      {
+        "controls": 37,
+        "radial": 6205,
+        "adverse": 12,
+        "finite": 0.0030988090861924574,
+        "tail": 8.186089671722753e-07
+      }
+    ]
+  },
+  "overlapping_nonexact": {},
+  "max_absolute_upper": 0.0,
+  "seconds": 32.950941536575556
+}

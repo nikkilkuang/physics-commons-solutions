@@ -1,0 +1,30 @@
+{
+  "primary_cases": 80,
+  "primary_visits": 10775,
+  "primary_max_depth": 26,
+  "primary_counts": {
+    "vertical": 4,
+    "split": 4668,
+    "empty": 919,
+    "short_primal": 1712,
+    "negative_curvature_or_gradient": 403,
+    "equal_constraint": 1363,
+    "nonzero_gradient": 1201,
+    "four_equal": 327,
+    "short_dual": 182
+  },
+  "secondary_files": 30,
+  "secondary_cases": 960,
+  "secondary_visits": 25094,
+  "secondary_counts": {
+    "symmetry": 180,
+    "split": 12067,
+    "angular_gradient": 6613,
+    "negative_second": 231,
+    "short": 4907,
+    "sum_or_order": 1096
+  },
+  "frequency_classes": 155,
+  "frequencies": 6750,
+  "gradient_max_difference": 1.730372956032511e-09
+}

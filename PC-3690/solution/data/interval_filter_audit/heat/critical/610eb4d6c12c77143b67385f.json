@@ -1,0 +1,1 @@
+{"group":"critical","arguments":["Wilson_0_0.6875_0.71875_0.6875.json",0.6875,0.71875,"Wilson",0],"overlaps":0,"widest":0.0,"result":{"file":"Wilson_0_0.6875_0.71875_0.6875.json","lo":0.6875,"hi":0.71875,"objective":"Wilson","orientation":0,"radial":737,"margin":3.653511971614975e-06,"marked":0.12454763613087223},"seconds":0.13895950000733137}

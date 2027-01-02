@@ -1,0 +1,11 @@
+{
+  "objective": "Wilson",
+  "reference": "D5",
+  "nodes": 38496809,
+  "terminal": 19232879,
+  "root_inputs": 31053,
+  "physical_orientations": 2,
+  "comparison_sha256": "100dea9c9792fb72b14cb2089721c836ae156c161a84f758101f8e18879be38f",
+  "hypotheses_sha256": "2a9c33a2a6d104e10bc84de63f554bf9f66fd6f5a001b6f197c05081a8984eb3",
+  "reflection_sha256": "44394342b199b56ee75e7670f0f62c0906eee2b224608a74dee00724bc8c9970"
+}

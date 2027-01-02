@@ -1,0 +1,24 @@
+[
+  {
+    "rank": 2,
+    "angle_cells": 4200,
+    "scale_cells": 12,
+    "scale_lower": "1.46",
+    "scale_upper": "1.63",
+    "grid": 24,
+    "unit": 17592186044416,
+    "min_integer": 7127168676421,
+    "lower": 0.40513263436542957
+  },
+  {
+    "rank": 3,
+    "angle_cells": 4200,
+    "scale_cells": 12,
+    "scale_lower": "1.46",
+    "scale_upper": "1.63",
+    "grid": 24,
+    "unit": 17592186044416,
+    "min_integer": 12534610093524,
+    "lower": 0.7125100918030967
+  }
+]

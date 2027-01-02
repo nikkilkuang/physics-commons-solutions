@@ -1,0 +1,53 @@
+{
+  "map_checks": 80,
+  "binary": {
+    "representatives": 29,
+    "pre_nodes": 3071,
+    "pre_leaves": {
+      "short": 297,
+      "outside": 373,
+      "patch": 879
+    },
+    "patches": 879,
+    "pending": [],
+    "polynomial_models": 841,
+    "nodes": 23470,
+    "records": {
+      "geometry": 2238,
+      "polynomial_sign": 8311,
+      "polynomial_clipped": 374,
+      "use_direct": 108,
+      "restricted_negative": 159,
+      "direct_mean": 604,
+      "direct_clipped": 260,
+      "direct_geometry": 58,
+      "direct_contract": 49,
+      "transverse": 38,
+      "open": 54
+    },
+    "repaired_leaves": 54
+  },
+  "rational": {
+    "trees": 256,
+    "nodes": 171666,
+    "leaves": {
+      "systole": 1347,
+      "mean": 67412,
+      "gradient": 3518,
+      "Newton_empty": 5787,
+      "D": 487,
+      "Newton_D": 224,
+      "sublattice": 96,
+      "short": 2144,
+      "transverse_trace": 4914,
+      "restricted_negative": 32
+    },
+    "pending": []
+  },
+  "checks": {
+    "tensor": 320,
+    "gamma_points": 528,
+    "ambient_gamma_points": 66,
+    "ambient_flat_points": 24
+  }
+}

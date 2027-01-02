@@ -1,0 +1,14 @@
+{
+  "families": [
+    [
+      7,
+      2662,
+      21608,
+      15396
+    ]
+  ],
+  "patch_outputs": 5324,
+  "physical_gradient_points": 17,
+  "mirrors": 2,
+  "exact_basis_changes": 18
+}

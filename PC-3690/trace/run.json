@@ -1,0 +1,58 @@
+{
+  "problem": "PC-3690",
+  "problem_title": "Global minimum of the seven-dimensional ∇⁴R⁴ coefficient over the SL(5) moduli space",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-3690",
+  "model": "GPT-6.2 Astra",
+  "model_id": "us.openai.gpt-6.2-astra",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "effort": "max",
+  "mode": "autonomous, single agent, no subagents, no human input during the run; it ran for its full 24 h budget, exit code 0, no resumes",
+  "start_utc": "2026-12-31T19:37:06Z",
+  "end_utc": "2027-01-01T19:37:02Z",
+  "wall_clock_h": 24.0,
+  "api_cost_usd_estimated": 940,
+  "api_cost_note": "about 940 USD, estimated from the token counts at list prices (8 / 0.4 / 40 USD per million uncached input / cached input / output tokens); Codex reports no dollar total",
+  "tokens": {
+    "input": 984842035,
+    "cached_input": 943584054,
+    "cache_write_input": 41245473,
+    "output": 5759780,
+    "reasoning_output": 3046556
+  },
+  "steps_in_record": {
+    "completed_items": 17124,
+    "command_executions": 16608,
+    "file_changes": 279,
+    "agent_messages": 235,
+    "harness_warnings_dropped": 2
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "bytes_gz": 4756715,
+    "sha256_gz": "c5835ea082a1deea302483d65e55e00aad072a4060f503932370694c286b277d",
+    "bytes": 17262181,
+    "sha256": "4c48f75d03ca7771315ba98c2b18e0730d6a2fb45ba1881c6968e1e474a8b82d",
+    "manifest": "manifest.json",
+    "complete": "all completed items of the stream except the two harness warnings item_0 and item_1",
+    "thread": "main (the only thread)",
+    "events": 31828,
+    "event_types": {
+      "message": 235,
+      "tool_call": 16608,
+      "tool_result": 14706,
+      "note": 279
+    },
+    "prep_scripts": [
+      "pre_markers.py",
+      "codex_prep.py"
+    ],
+    "prep_note": "a time-note pass ran between pre_markers.py and codex_prep.py; it is not included because its patterns are the original wordings (see README.md)",
+    "time_note": "the Codex stream has no timestamps; times are from date -u outputs inside the record",
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

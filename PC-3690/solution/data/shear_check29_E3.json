@@ -1,0 +1,10 @@
+{
+  "source": "shear_final29_E3fine.json",
+  "mesh": 128,
+  "constant": 70.90445737294608,
+  "origin": 77.33956099175029,
+  "lower": 68.85055793715519,
+  "groups": 39,
+  "rank1": 126,
+  "rank2": 200
+}

@@ -1,0 +1,43 @@
+{
+  "files": {
+    "pivot_aux.hpp": "3108aa47e23a0b0c23dc6dea63e20f76660b88f1748268e216a068307f13666d",
+    "pivot_cover.cpp": "d84dbdedc8851bb7f46f1b05922e46ffaf3c1943dce8daa37d8683c1de3bd67f",
+    "pivot_frames.hpp": "e78390368529357800903caef373643dda8762f454f57dfd737a6cd2ccaddab0",
+    "pivot_heat_table7.hpp": "08c238a28073bfb88b654bc06cdf2cb10bb2f9e477f4668cae2c7882910bebdf",
+    "pivot_heatshift_tree.cpp": "0db2cb8288ef90656e503c8f15985dcbd5d959a16e74fe11f8fa97ae3199e2dd",
+    "pivot_least.hpp": "8898be05ce363fca500609eca96fdca974e59c72242d55a8e2d64432ad0f3f72",
+    "pivot_marked_affine.hpp": "7ec85ed2477e6723c539a17290b68836bf20575c0bd53090d6d19e513a0fe755",
+    "pivot_marked_energy.hpp": "2cc82dd682a140af3c0b0b42b49a97a6391dab47debc274a028e7964438b715f",
+    "pivot_marked_engine.hpp": "2a711d15f55d802bbc3fa5b6b272e007dddd2ea5bfbb8132db5ed8684c81fe66",
+    "pivot_marked_flag.hpp": "cee327bb56bb382b6158b572e0a8d15d8273d1c9d5be7ee5eae03a6a558e2cc6",
+    "pivot_marked_game.hpp": "cd62086b6acfc2fd999e5d6f36b533752065cc3956522f272ed45331f38e5f8a",
+    "pivot_marked_hull.hpp": "c53da33dadeb52e9d5ff971bc823f1b61ff260b757fdf540c0f0a20c8a01476b",
+    "pivot_marked_polytope.hpp": "38a7156234dad3fc4200998dcb2295c2ce298be30d17bd975b911cf10a7bb4f2",
+    "pivot_marked_pool.hpp": "3d38691f480134e96c06e30569ea23e6dffb874b39cbcfacd26d7788982d86ed",
+    "pivot_marked_rank_axes.hpp": "542c9306c0f1a0c04ef9722e28495c1a9ff081c3d2b73f51a9b4b27e6e95866c",
+    "pivot_marked_times.hpp": "bc466654022a224a2968aed6b978e7bfd5a57b480028d4b8e24d8bceaf8924da",
+    "pivot_marked_tools.hpp": "f3e9707263537529c21f3c77f3685cd606d14eab0bb26c36b85c32d51bdb4a77",
+    "pivot_marked_tree.cpp": "e4c8991971fa20efab9b3aad52cbfcaa381013cb21e692e1ab2b16f435214fc7",
+    "pivot_marked_vertices.hpp": "8e1bf0d4cf006ecd9898e85a4be18f01898748a95fd3b1d7e6dd8fa5a279ef09",
+    "pivot_mixed.hpp": "84674d56fefe36828b03beef85ffb0a37aba6c4d9a97d792a04b2b994c526c38",
+    "pivot_necessary.hpp": "a9fba5b0b9ba7a4b9b60d0c96bec5b29f6e8063c8bc3c9d8e7990a83ef6d544d",
+    "pivot_packet.hpp": "83ca9827097d0d46771f08ae17b2feb04a263c237a417110e3109623c8e223ef",
+    "pivot_rational.hpp": "7658623025dd44881158ba661722d7148997f318ec7723e57e12cf3d4775bae8",
+    "pivot_recenter.hpp": "6a766886a167413241d380ff5a420d88378428963f2907f0f4ee6bc256a42541",
+    "pivot_reflection_distance.hpp": "258e20f1cc78d41b57817ea549e792b1b370d163aff75d4ed81a9e802b154196",
+    "pivot_reflections.hpp": "ca0617344c5ff44a8c72e630e041e1c6f911d6061d1fe807b32da7b4d601a761",
+    "pivot_stationary_shift.hpp": "4e8b4530286e82c3be8103393b99acdfe4c902eabd19279cb7f9e037c8258ff6",
+    "pivot_wedge.hpp": "c2d24a30865b503fcc1c9f9c3c6739c63f19749d1f96c8392a53b84f62911fe8"
+  },
+  "archive_sha256": "fb38a796e27a3c2e0bc25aa06395fbee26004b7669e515c466fd59680d9978a2",
+  "flags": [
+    "-O3",
+    "-std=c++17",
+    "-UNDEBUG",
+    "-ffp-contract=off",
+    "-march=native"
+  ],
+  "entry": "pivot_heatshift_tree.cpp",
+  "compiler": "0.14.1",
+  "original_executable": "55b9cf8f87be138dce030d55baef32129199dbd26f59625be1cf9caea4904fc1"
+}

@@ -1,0 +1,10 @@
+{
+  "source": "shear_final54.json",
+  "mesh": 104,
+  "constant": 26.9521725010702,
+  "origin": 29.122315123392838,
+  "lower": 26.248144623371427,
+  "groups": 35,
+  "rank1": 135,
+  "rank2": 240
+}

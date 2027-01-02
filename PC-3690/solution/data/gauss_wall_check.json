@@ -1,0 +1,109 @@
+{
+  "cases": {
+    "generic": [
+      {
+        "labels": 57736,
+        "total": 61856,
+        "different": 0,
+        "maximum_old_error_in_sixths": 0
+      },
+      {
+        "labels": 57764,
+        "total": 61848,
+        "different": 0,
+        "maximum_old_error_in_sixths": 0
+      }
+    ],
+    "root": [
+      {
+        "labels": 55010,
+        "total": 58560,
+        "different": 0,
+        "maximum_old_error_in_sixths": 0
+      },
+      {
+        "labels": 55560,
+        "total": 59230,
+        "different": 0,
+        "maximum_old_error_in_sixths": 0
+      }
+    ],
+    "dual": [
+      {
+        "labels": 55560,
+        "total": 59230,
+        "different": 0,
+        "maximum_old_error_in_sixths": 0
+      },
+      {
+        "labels": 55010,
+        "total": 58560,
+        "different": 0,
+        "maximum_old_error_in_sixths": 0
+      }
+    ],
+    "minus": [
+      {
+        "labels": 54202,
+        "total": 57590,
+        "different": 9,
+        "maximum_old_error_in_sixths": 2
+      },
+      {
+        "labels": 54337,
+        "total": 57823,
+        "different": 3,
+        "maximum_old_error_in_sixths": 2
+      }
+    ],
+    "center": [
+      {
+        "labels": 54202,
+        "total": 57590,
+        "different": 0,
+        "maximum_old_error_in_sixths": 0
+      },
+      {
+        "labels": 54337,
+        "total": 57823,
+        "different": 0,
+        "maximum_old_error_in_sixths": 0
+      }
+    ],
+    "plus": [
+      {
+        "labels": 54202,
+        "total": 57590,
+        "different": 9,
+        "maximum_old_error_in_sixths": 2
+      },
+      {
+        "labels": 54337,
+        "total": 57823,
+        "different": 3,
+        "maximum_old_error_in_sixths": 2
+      }
+    ]
+  },
+  "area": 5.5,
+  "vector": 13,
+  "times": [
+    0.19676887709647417,
+    0.1976329805329442,
+    0.19589651748538017,
+    0.1970015913248062,
+    0.1870424970984459,
+    0.15424477215856314,
+    0.19415429141372442,
+    0.19627055618911982,
+    0.19801536947488785,
+    0.1985973697155714,
+    0.17429306916892529
+  ],
+  "median_seconds": 0.19627055618911982,
+  "values": [
+    15.366659174395634,
+    101.8199451687396,
+    38.046723639900534
+  ]
+}

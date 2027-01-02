@@ -1,0 +1,34 @@
+{
+ "forest": "Wilson",
+ "records": 4980,
+ "roots": 1,
+ "nodes": 38496809,
+ "resumed_boxes": 31052,
+ "distinct_nodes": 38465757,
+ "terminal": 19232879,
+ "retained": 31052,
+ "tallies": [
+  0,
+  2622,
+  600446,
+  21074,
+  4522224,
+  4620297,
+  9466216,
+  0,
+  31052
+ ],
+ "identity_2T_minus_1": true,
+ "max_depth_reached": 102,
+ "problems": [],
+ "n_problems": 0,
+ "agrees_with_run_join": {
+  "nodes": true,
+  "retained": true,
+  "terminal_boxes": true,
+  "terminals": true,
+  "depth": true,
+  "records": true
+ },
+ "ok": true
+}

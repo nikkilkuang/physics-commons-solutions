@@ -1,0 +1,108 @@
+{
+  "cutoff": 12,
+  "atlas": {
+    "D5": {
+      "representatives": {
+        "index": 32,
+        "section": 18
+      },
+      "labelled": 27846
+    },
+    "A5": {
+      "representatives": {
+        "section": 9
+      },
+      "labelled": 576
+    },
+    "A5plus2": {
+      "representatives": {
+        "index": 8,
+        "section": 1
+      },
+      "labelled": 576
+    }
+  },
+  "representatives": {
+    "index": 40,
+    "section": 28
+  },
+  "individual_sections": [
+    {
+      "section": 4,
+      "lines": 12,
+      "nodes": 186,
+      "leaves": {
+        "geometry": 42,
+        "value": 52
+      },
+      "vertices": 5,
+      "simplices": 2,
+      "vertex_cache": 137,
+      "least_normalized_margin": 0.00043193145360572707,
+      "seconds": 119.67117502167821
+    },
+    {
+      "section": 6,
+      "lines": 12,
+      "nodes": 210,
+      "leaves": {
+        "geometry": 108
+      },
+      "vertices": 8,
+      "simplices": 6,
+      "vertex_cache": 153,
+      "least_normalized_margin": 0.0022632105863901087,
+      "seconds": 0.31180777959525585
+    },
+    {
+      "section": 7,
+      "lines": 12,
+      "nodes": 287,
+      "leaves": {
+        "geometry": 108,
+        "value": 38
+      },
+      "vertices": 7,
+      "simplices": 5,
+      "vertex_cache": 206,
+      "least_normalized_margin": 4.48214164942519e-05,
+      "seconds": 149.4984541963786
+    },
+    {
+      "section": 8,
+      "lines": 12,
+      "nodes": 276,
+      "leaves": {
+        "geometry": 46,
+        "value": 90,
+        "scale": 3
+      },
+      "vertices": 5,
+      "simplices": 2,
+      "vertex_cache": 199,
+      "least_normalized_margin": 0.00035334174689901325,
+      "seconds": 197.1007648203522
+    },
+    {
+      "section": 10,
+      "lines": 12,
+      "nodes": 446,
+      "leaves": {
+        "geometry": 151,
+        "value": 74
+      },
+      "vertices": 6,
+      "simplices": 4,
+      "vertex_cache": 311,
+      "least_normalized_margin": 1.0783721723410566e-05,
+      "seconds": 210.37177432700992
+    }
+  ],
+  "totals": {
+    "geometry": 455,
+    "value": 254,
+    "nodes": 1405,
+    "simplices": 19,
+    "scale": 3
+  }
+}

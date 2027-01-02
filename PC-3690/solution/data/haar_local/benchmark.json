@@ -1,0 +1,12 @@
+{
+  "evaluation_median": 0.017869207076728344,
+  "sample_seconds": 0.7243181131780148,
+  "sample_accepted": 16,
+  "proposals": 522260,
+  "after_outer": {
+    "projected": 240,
+    "accepted": 16,
+    "systoles": 4,
+    "area": 1
+  }
+}

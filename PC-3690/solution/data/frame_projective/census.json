@@ -1,0 +1,12 @@
+{
+  "pieces": 612,
+  "nodes": 259523222,
+  "leaves": 129761917,
+  "primary_single": 40941752,
+  "primary_mixed": 88820165,
+  "replay_mixed": 88804838,
+  "replay_weights": 266593935,
+  "maximum_depth": 38,
+  "largest_vertex_denominator": 512,
+  "facet_vertices": 40
+}

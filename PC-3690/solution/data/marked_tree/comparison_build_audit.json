@@ -1,0 +1,59 @@
+{
+  "compiler_version": "0.14.1",
+  "compiler_sha256": "9df4f1d2eaa7c6ee7649d0e13853ad40deed5d94e643e9ff2a2bab52ffd9feee",
+  "executables": {
+    "batch_v2": {
+      "binary": "a9e900a353b955c7135f5e4718069b38fef9017ed02c3a889f696028ec265268",
+      "translation_unit": "e21e63da3f5e014e664e846a08df012a32f40d03995cd2e7554d5eda8615fb32"
+    },
+    "batch_resume": {
+      "binary": "c87446a7e54d7dfd0d3501f3b80a89462f7ee4d5f69fc5ab46a383b9ae538c53",
+      "translation_unit": "358d6b821611ce47cd7d468415ab114896f20ec38b1319fa3a635d30e66aaa53"
+    },
+    "batch_rational": {
+      "binary": "6a40907d2575d3979c6d2885a23eafd5f694f675b0924ec0899f07e4ce0ec160",
+      "translation_unit": "bde6c94999ceba0135d916b32ffed1fac5226a5bca8191475b1d0d60b5435f5c"
+    },
+    "batch_vertices": {
+      "binary": "01bb5a874af01495bb738829050022864d0ed7a795da79f4f11fec9cc139b1c7",
+      "translation_unit": "a1ef8bd6bdb8d954c9ea9629b2d0b4794dc3e862c86fdeed33e1e240c0124745"
+    },
+    "first": {
+      "binary": "29b18b086e198880e9e3738f1cf03d68d5cd13ff064237339e15984b0a74f7f0",
+      "archive": "2ba3a5d5d49fa79109b55afeaf4b5b3866d06a9eabef0191fa64e3e87bc69d01",
+      "files": 22,
+      "translation_unit": "edd7891f6f796261f935b5b4cd15e4ea08bbfe04aa691b87dcd13f674e43ea17"
+    },
+    "vertices": {
+      "binary": "8c1fc3d8dc85a8980b45974687426d6dcb7cb2dfeeb996d1e32c4d049eda55e6",
+      "archive": "f89bd520cc9987aa09dd3bf73939f0b33bc7b15c42ecf9be3a2f9c20007fd40a",
+      "files": 23,
+      "translation_unit": "8f9d18a95f4e8f420ce2ef866f80fa0831844409a73be65e13377220a2684a24"
+    },
+    "pooled": {
+      "binary": "2bc2133787fbab0862cbe51af8dd3d1e11c1eb76ea27006718f7787134801575",
+      "archive": "e88e6e8fb9d5451f66dcd260947a876302b74b49a8344bf2941437478e8876aa",
+      "files": 26,
+      "translation_unit": "6b003832038625f086c7dae26a89c62e54be9ccd164a16a37093bc87e26ef27f"
+    },
+    "shifted": {
+      "binary": "560a629981a1b2a4a64a907b45d3e73e1c9b9df08b7f1c3d837ac9276de04a94",
+      "archive": "95d10ca7d788821427f3ca48d180168936e3dae889c45c8168e42e8e4b89fca1",
+      "files": 27,
+      "translation_unit": "b744534b97489a4ea7417157869f583fb4af83fcb93779b86cc99243954337d3"
+    },
+    "convex7": {
+      "binary": "32d980d37789cae4d4798d34f0b860a9bc2ab5dd8aa7db6d39b1880784a4f3cf",
+      "archive": "806c16a9fa02253ae86feb337104d3bde2b38928d27b83d6c2b361893166573d",
+      "files": 28,
+      "translation_unit": "a741dabac7c266cec2a985fcda8426a04cb16e29d9a901b187b584dfda344527"
+    }
+  },
+  "platform": [
+    "binary64",
+    "round to nearest, ties to even",
+    "gradual underflow",
+    "FLT_EVAL_METHOD=0",
+    "little endian"
+  ]
+}

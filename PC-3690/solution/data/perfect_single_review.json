@@ -1,0 +1,74 @@
+[
+  {
+    "file": "E3_A5_A5_1.078125_1.3125_01_11.json",
+    "objective": "E3",
+    "chart_side": 0,
+    "lower": 69.07569889679316,
+    "signs": [
+      31,
+      368,
+      61,
+      1126
+    ],
+    "interval_cells": [
+      889,
+      118,
+      6275,
+      4914
+    ]
+  },
+  {
+    "file": "E3_A5_A5_1.3125_1.078125_10_11.json",
+    "objective": "E3",
+    "chart_side": 1,
+    "lower": 69.1537157531764,
+    "signs": [
+      330,
+      32,
+      472,
+      106
+    ],
+    "interval_cells": [
+      117,
+      879,
+      4917,
+      6590
+    ]
+  },
+  {
+    "file": "Wilson_A5_A5_1.109375_1.3125_01_11.json",
+    "objective": "Wilson",
+    "chart_side": 0,
+    "lower": 26.34259344061703,
+    "signs": [
+      31,
+      275,
+      62,
+      490
+    ],
+    "interval_cells": [
+      876,
+      118,
+      5942,
+      4503
+    ]
+  },
+  {
+    "file": "Wilson_A5_A5_1.3125_1.109375_10_11.json",
+    "objective": "Wilson",
+    "chart_side": 1,
+    "lower": 26.325830728757587,
+    "signs": [
+      296,
+      31,
+      227,
+      113
+    ],
+    "interval_cells": [
+      118,
+      874,
+      4437,
+      6231
+    ]
+  }
+]

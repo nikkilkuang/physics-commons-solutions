@@ -1,0 +1,1 @@
+{'count': 1024, 'orbits': {'D5': 486, 'D5dual': 538}, 'maximum_distance': np.float64(2.8987051112557784e-08), 'max_gradient': 1.9795880020861354e-07, 'max_finer_change': np.float64(1.0828671292983927e-10), 'stops': {'gradient': 1023, 'line search': 1}}

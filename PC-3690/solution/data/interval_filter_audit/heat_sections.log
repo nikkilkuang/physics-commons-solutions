@@ -1,0 +1,10 @@
+begin axial 154
+axial {'records': 50, 'overlap_cases': 0, 'overlaps': 0}
+axial {'records': 100, 'overlap_cases': 0, 'overlaps': 0}
+axial {'records': 150, 'overlap_cases': 0, 'overlaps': 0}
+finished axial {'records': 154, 'overlap_cases': 0, 'overlaps': 0}
+begin critical 72
+critical {'records': 50, 'overlap_cases': 0, 'overlaps': 0}
+finished critical {'records': 72, 'overlap_cases': 0, 'overlaps': 0}
+begin extremal 18
+finished extremal {'records': 18, 'overlap_cases': 0, 'overlaps': 0}

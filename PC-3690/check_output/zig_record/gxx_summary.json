@@ -1,0 +1,21 @@
+{
+ "forest": "Wilson",
+ "compiler": "g++",
+ "records": 1,
+ "matched": 0,
+ "nodes": 10044,
+ "seconds": 16.5,
+ "stored_elapsed": 20.6,
+ "wall_seconds": 16.5,
+ "mismatches": [
+  "continuation/parts/24/2487d637e91d6991f47b3b5f736c1fc214221e66c91fca0f523611cb05be5b3b/part_0000008.json"
+ ],
+ "builds": {
+  "convex7": {
+   "tag": "convex7",
+   "executable_sha256": "a72547d58fa46513a0feac58c7fd4be4a83078903ee0c0be1a96f82fb22be8f0",
+   "original_executable": "e8c9ffae66f09ef6dff68c1feaedd615524f67c301d9a14e414bb0dd250ab225",
+   "compile_seconds": 13.6
+  }
+ }
+}

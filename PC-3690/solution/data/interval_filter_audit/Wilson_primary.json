@@ -1,0 +1,64 @@
+{
+  "name": "Wilson",
+  "method": "primary",
+  "result": {
+    "objective": "Wilson",
+    "upper": 199.08133814489923,
+    "rows": [
+      {
+        "slot": 0,
+        "controls": 37,
+        "radial": 2456,
+        "least_positive": 0.005587975920981594,
+        "adverse_bins": [],
+        "finite_loss": 5e-324,
+        "absolute_tail": 9.56738142474205e-15
+      },
+      {
+        "slot": 1,
+        "controls": 37,
+        "radial": 2515,
+        "least_positive": 0.013590966610259927,
+        "adverse_bins": [
+          [
+            26,
+            -19.135300454695955
+          ]
+        ],
+        "finite_loss": 1.48874928980431e-06,
+        "absolute_tail": 1.2176994633086353e-14
+      },
+      {
+        "slot": 2,
+        "controls": 37,
+        "radial": 2328,
+        "least_positive": 0.014441086542579057,
+        "adverse_bins": [
+          [
+            14,
+            -0.048843992907173624
+          ]
+        ],
+        "finite_loss": 0.017000650102878115,
+        "absolute_tail": 5.389411029786515e-05
+      },
+      {
+        "slot": 3,
+        "controls": 37,
+        "radial": 2321,
+        "least_positive": 0.05957094425207706,
+        "adverse_bins": [
+          [
+            15,
+            -0.35765450537717824
+          ]
+        ],
+        "finite_loss": 0.06428179748414721,
+        "absolute_tail": 3.144525566744001e-07
+      }
+    ]
+  },
+  "overlapping_nonexact": {},
+  "max_absolute_upper": 0.0,
+  "seconds": 0.4032867690548301
+}

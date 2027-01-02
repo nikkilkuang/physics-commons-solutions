@@ -1,0 +1,26 @@
+[
+  {
+    "obj": "E3",
+    "side": 0,
+    "records": 6,
+    "lower": 68.83451656940541
+  },
+  {
+    "obj": "E3",
+    "side": 1,
+    "records": 6,
+    "lower": 68.84157076100941
+  },
+  {
+    "obj": "Wilson",
+    "side": 0,
+    "records": 6,
+    "lower": 26.232393682294667
+  },
+  {
+    "obj": "Wilson",
+    "side": 1,
+    "records": 6,
+    "lower": 26.232179550887583
+  }
+]

@@ -1,0 +1,356 @@
+{
+  "census": {
+    "rectangles": 24,
+    "marked_longer": 0,
+    "files": 8,
+    "used": [
+      "E3_0_74_64.json",
+      "E3_0_75_64.json",
+      "E3_0_76_64.json",
+      "E3_0_77_64.json",
+      "E3_1_74_64.json",
+      "E3_1_75_64.json",
+      "E3_1_76_64.json",
+      "E3_1_77_64.json"
+    ],
+    "least": 68.83118591233801,
+    "edges": [
+      "37/32",
+      "75/64",
+      "19/16",
+      "77/64",
+      "39/32",
+      "11313/8000"
+    ]
+  },
+  "witnesses": [
+    {
+      "file": "E3_0_74_64.json",
+      "source_sha256": "9f875a1ec10ce8b24c1bfb0d0e37a97aad324e1bc55322b99a2322fc81c0794e",
+      "goal": "68831071/1000000",
+      "lo": "37/32",
+      "hi": "75/64",
+      "other": "37/32",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.83299327574052,
+      "parts": 2,
+      "signs": [
+        {
+          "T": 103,
+          "radial": 164,
+          "angular": 262,
+          "min_sign": 6.205657350491244e-06
+        },
+        {
+          "T": 71,
+          "radial": 114,
+          "angular": 437,
+          "min_sign": 0.008229469887304256
+        },
+        {
+          "T": 71,
+          "radial": 106,
+          "angular": 260,
+          "min_sign": 0.0003585751243617468
+        },
+        {
+          "T": 71,
+          "radial": 113,
+          "angular": 254,
+          "min_sign": 0.005475361926461397
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "E3_0_75_64.json",
+      "source_sha256": "530ddcae6ba2d7e021737e00581cd037b939cd636510430b8b12d45589a78810",
+      "goal": "68831071/1000000",
+      "lo": "75/64",
+      "hi": "19/16",
+      "other": "75/64",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.83283427008762,
+      "parts": 2,
+      "signs": [
+        {
+          "T": 89,
+          "radial": 137,
+          "angular": 285,
+          "min_sign": 0.000156988647449621
+        },
+        {
+          "T": 71,
+          "radial": 123,
+          "angular": 463,
+          "min_sign": 0.002647542949852967
+        },
+        {
+          "T": 71,
+          "radial": 113,
+          "angular": 292,
+          "min_sign": 0.000337502964954212
+        },
+        {
+          "T": 71,
+          "radial": 113,
+          "angular": 272,
+          "min_sign": 0.0033976022771700157
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "E3_0_76_64.json",
+      "source_sha256": "756103ed7605523d2d53a07169b34322afd21c130b733654ead4cd298956121f",
+      "goal": "68831071/1000000",
+      "lo": "19/16",
+      "hi": "77/64",
+      "other": "19/16",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.83118591233801,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 135,
+          "angular": 200,
+          "min_sign": 0.0027192767798799164
+        },
+        {
+          "T": 71,
+          "radial": 133,
+          "angular": 495,
+          "min_sign": 0.0011478942718871532
+        },
+        {
+          "T": 71,
+          "radial": 113,
+          "angular": 277,
+          "min_sign": 0.00027140149236319557
+        },
+        {
+          "T": 71,
+          "radial": 126,
+          "angular": 300,
+          "min_sign": 0.0006025964311853812
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "E3_0_77_64.json",
+      "source_sha256": "4c7dc2fc5787c0708139b9cf1f24297bd23a26cda5e2bb269237a7fe9e9ec8e6",
+      "goal": "68831071/1000000",
+      "lo": "77/64",
+      "hi": "39/32",
+      "other": "77/64",
+      "obj": "E3",
+      "orientation": 0,
+      "value": 68.83140952530007,
+      "parts": 3,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 137,
+          "angular": 286,
+          "min_sign": 0.0018469639312343484
+        },
+        {
+          "T": 71,
+          "radial": 142,
+          "angular": 522,
+          "min_sign": 0.0051120508081295545
+        },
+        {
+          "T": 71,
+          "radial": 121,
+          "angular": 329,
+          "min_sign": 3.078378454236525e-05
+        },
+        {
+          "T": 71,
+          "radial": 114,
+          "angular": 307,
+          "min_sign": 0.0010511821597686325
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "E3_1_74_64.json",
+      "source_sha256": "f14cf354e50d1f54f824b09d4f7cd94bca80a16467539cd28ef99577b8b63867",
+      "goal": "68831071/1000000",
+      "lo": "37/32",
+      "hi": "75/64",
+      "other": "37/32",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.83155671902556,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 110,
+          "angular": 429,
+          "min_sign": 0.03342849969111305
+        },
+        {
+          "T": 71,
+          "radial": 112,
+          "angular": 159,
+          "min_sign": 0.002957819298444343
+        },
+        {
+          "T": 71,
+          "radial": 101,
+          "angular": 231,
+          "min_sign": 0.0001413365219105665
+        },
+        {
+          "T": 71,
+          "radial": 101,
+          "angular": 202,
+          "min_sign": 0.003513354562163882
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_1_75_64.json",
+      "source_sha256": "3a5f58bcb516262ac43b37d3f9a24349cbb85d9030d7c371222bd6e4ca3b9474",
+      "goal": "68831071/1000000",
+      "lo": "75/64",
+      "hi": "19/16",
+      "other": "75/64",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.83244968343898,
+      "parts": 2,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 111,
+          "angular": 432,
+          "min_sign": 0.03449311030695179
+        },
+        {
+          "T": 71,
+          "radial": 112,
+          "angular": 164,
+          "min_sign": 0.000493719955588651
+        },
+        {
+          "T": 71,
+          "radial": 106,
+          "angular": 247,
+          "min_sign": 0.0008151925128828027
+        },
+        {
+          "T": 71,
+          "radial": 103,
+          "angular": 224,
+          "min_sign": 0.00042390538867223093
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "E3_1_76_64.json",
+      "source_sha256": "5490e7ea556f825c5348ded71b74dbff2caa6fc13369b45720d44436c3c028b0",
+      "goal": "68831071/1000000",
+      "lo": "19/16",
+      "hi": "77/64",
+      "other": "19/16",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.83174156169237,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 118,
+          "angular": 453,
+          "min_sign": 0.02988227802272107
+        },
+        {
+          "T": 103,
+          "radial": 161,
+          "angular": 340,
+          "min_sign": 0.0018009348471028602
+        },
+        {
+          "T": 71,
+          "radial": 119,
+          "angular": 271,
+          "min_sign": 0.0036893802448263124
+        },
+        {
+          "T": 71,
+          "radial": 113,
+          "angular": 274,
+          "min_sign": 0.0005877624520465901
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "E3_1_77_64.json",
+      "source_sha256": "3628b31de0a5fc158345f1705e4f943530c870c88dbb162057b9271c1f7de6b5",
+      "goal": "68831071/1000000",
+      "lo": "77/64",
+      "hi": "39/32",
+      "other": "77/64",
+      "obj": "E3",
+      "orientation": 1,
+      "value": 68.83222381742253,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 140,
+          "angular": 518,
+          "min_sign": 0.005538633479026973
+        },
+        {
+          "T": 71,
+          "radial": 136,
+          "angular": 203,
+          "min_sign": 0.0020979721556550215
+        },
+        {
+          "T": 71,
+          "radial": 116,
+          "angular": 282,
+          "min_sign": 5.340315776328078e-05
+        },
+        {
+          "T": 71,
+          "radial": 130,
+          "angular": 331,
+          "min_sign": 0.0034850483506756735
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "tensor_identities": 320,
+  "binary": [
+    {
+      "family": 0,
+      "chart": 0,
+      "patches": 0
+    },
+    {
+      "family": 0,
+      "chart": 1,
+      "patches": 0
+    },
+    {
+      "family": 0,
+      "chart": 2,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.841755903342346e-08,
+      "largest_physical_difference": 1.3781740193508085e-09
+    },
+    {
+      "family": 1,
+      "chart": 0,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.5372769723853708e-08,
+      "largest_physical_difference": 8.78662831382826e-09
+    },
+    {
+      "family": 1,
+      "chart": 1,
+      "patches": 2,
+      "gamma_points": 16,
+      "largest_gamma_difference": 2.0324641525348852e-08,
+      "largest_physical_difference": 1.9714754273536528e-09
+    },
+    {
+      "family": 1,
+      "chart": 2,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.8850258243219287e-08,
+      "largest_physical_difference": 8.868560996688757e-09
+    },
+    {
+      "family": 2,
+      "chart": 0,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.1057950999315835e-08,
+      "largest_physical_difference": 5.182698714634171e-10
+    },
+    {
+      "family": 2,
+      "chart": 1,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 2.1071338451861266e-08,
+      "largest_physical_difference": 6.505602945239275e-09
+    },
+    {
+      "family": 2,
+      "chart": 2,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.9858418909279862e-08,
+      "largest_physical_difference": 2.7436080074494384e-09
+    },
+    {
+      "family": 3,
+      "chart": 0,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.1017487366871137e-08,
+      "largest_physical_difference": 4.4305359381269227e-10
+    },
+    {
+      "family": 3,
+      "chart": 1,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.5762903871063827e-08,
+      "largest_physical_difference": 5.721392248858592e-10
+    },
+    {
+      "family": 3,
+      "chart": 2,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.7641124117062645e-08,
+      "largest_physical_difference": 9.790519506225337e-10
+    },
+    {
+      "family": 4,
+      "chart": 0,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 2.9409488178089305e-08,
+      "largest_physical_difference": 3.877089760351282e-09
+    },
+    {
+      "family": 4,
+      "chart": 1,
+      "patches": 0
+    },
+    {
+      "family": 4,
+      "chart": 2,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.5383616158715085e-08,
+      "largest_physical_difference": 3.3411389210868947e-09
+    },
+    {
+      "family": 5,
+      "chart": 0,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 2.536808807462876e-08,
+      "largest_physical_difference": 7.59813367778861e-09
+    },
+    {
+      "family": 5,
+      "chart": 1,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.4779637069750606e-08,
+      "largest_physical_difference": 2.5579627305205577e-09
+    },
+    {
+      "family": 5,
+      "chart": 2,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.6667659252789235e-08,
+      "largest_physical_difference": 1.614014255579832e-09
+    },
+    {
+      "family": 6,
+      "chart": 0,
+      "patches": 2,
+      "gamma_points": 16,
+      "largest_gamma_difference": 7.765105447532505e-09,
+      "largest_physical_difference": 7.012115332827307e-10
+    },
+    {
+      "family": 6,
+      "chart": 1,
+      "patches": 1,
+      "gamma_points": 8,
+      "largest_gamma_difference": 6.228754401149672e-09,
+      "largest_physical_difference": 2.600327952961834e-09
+    },
+    {
+      "family": 6,
+      "chart": 2,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 1.1999464533118953e-08,
+      "largest_physical_difference": 1.5673435882490594e-09
+    },
+    {
+      "family": 7,
+      "chart": 0,
+      "patches": 2,
+      "gamma_points": 16,
+      "largest_gamma_difference": 5.562304394857165e-09,
+      "largest_physical_difference": 8.625953284990828e-10
+    },
+    {
+      "family": 7,
+      "chart": 1,
+      "patches": 1,
+      "gamma_points": 8,
+      "largest_gamma_difference": 4.827568567122853e-09,
+      "largest_physical_difference": 1.2773186952586002e-09
+    },
+    {
+      "family": 7,
+      "chart": 2,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 9.297183467538161e-09,
+      "largest_physical_difference": 3.07553627010293e-09
+    },
+    {
+      "family": 7,
+      "chart": 5,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 4.494593863757501e-09,
+      "largest_physical_difference": 1.22197019170045e-09
+    },
+    {
+      "family": 7,
+      "chart": 8,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 6.369204719192112e-09,
+      "largest_physical_difference": 2.200835513832544e-09
+    },
+    {
+      "family": 8,
+      "chart": 0,
+      "patches": 1,
+      "gamma_points": 8,
+      "largest_gamma_difference": 7.89905651998879e-09,
+      "largest_physical_difference": 1.276552197282399e-09
+    },
+    {
+      "family": 8,
+      "chart": 1,
+      "patches": 0
+    },
+    {
+      "family": 8,
+      "chart": 2,
+      "patches": 3,
+      "gamma_points": 24,
+      "largest_gamma_difference": 7.797472889592427e-09,
+      "largest_physical_difference": 2.0672823453082856e-09
+    }
+  ],
+  "flats": [
+    {
+      "family": 8,
+      "points": 3,
+      "worst_midpoint_difference": 7.015599123860738e-08,
+      "max_interval_width": 6.60472106517318e-06
+    },
+    {
+      "family": 9,
+      "points": 3,
+      "worst_midpoint_difference": 1.4492874456095706e-08,
+      "max_interval_width": 5.431466874150637e-06
+    },
+    {
+      "family": 10,
+      "points": 3,
+      "worst_midpoint_difference": 1.47633656411017e-08,
+      "max_interval_width": 5.406809618691e-06
+    },
+    {
+      "family": 11,
+      "points": 3,
+      "worst_midpoint_difference": 4.435412392922444e-08,
+      "max_interval_width": 6.488872216436903e-06
+    },
+    {
+      "family": 12,
+      "points": 3,
+      "worst_midpoint_difference": 1.543184680041776e-08,
+      "max_interval_width": 4.822014646466144e-06
+    },
+    {
+      "family": 13,
+      "points": 3,
+      "worst_midpoint_difference": 2.784088692919795e-08,
+      "max_interval_width": 4.82238745222463e-06
+    },
+    {
+      "family": 14,
+      "points": 3,
+      "worst_midpoint_difference": 3.575478402240151e-08,
+      "max_interval_width": 6.41866584771833e-06
+    },
+    {
+      "family": 15,
+      "points": 3,
+      "worst_midpoint_difference": 3.495213052318036e-08,
+      "max_interval_width": 6.3307319599914536e-06
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+== UNIFORM
+   ('E3', 'code2', 'INCONCLUSIVE') 4
+   ('E3', 'code2', 'PASS') 11
+   ('E3', 'code4', 'INCONCLUSIVE') 18
+   ('E3', 'code4', 'PASS') 63
+   ('E3', 'code5', 'INCONCLUSIVE') 31
+   ('E3', 'code5', 'PASS') 71
+   ('E3', 'code6', 'INCONCLUSIVE') 91
+   ('E3', 'code6', 'PASS') 111
+   ('E3', 'mine', 'INCONCLUSIVE') 144
+   ('E3', 'mine', 'PASS') 256
+   ('E3', 'recorded', 'NO_S_LINE') 15
+   ('E3', 'recorded', 'PASS') 385
+   ('Wilson', 'code2', 'INCONCLUSIVE') 3
+   ('Wilson', 'code2', 'PASS') 14
+   ('Wilson', 'code4', 'INCONCLUSIVE') 20
+   ('Wilson', 'code4', 'PASS') 83
+   ('Wilson', 'code5', 'INCONCLUSIVE') 22
+   ('Wilson', 'code5', 'PASS') 58
+   ('Wilson', 'code6', 'INCONCLUSIVE') 61
+   ('Wilson', 'code6', 'PASS') 138
+   ('Wilson', 'excluded_nonidentical') 1
+   ('Wilson', 'mine', 'INCONCLUSIVE') 106
+   ('Wilson', 'mine', 'PASS') 293
+   ('Wilson', 'recorded', 'NO_S_LINE') 17
+   ('Wilson', 'recorded', 'PASS') 382
+  S lines 1115 all PASS True min arb margin 3.544e-06 min their 3.543e-06 guard slack [2.22e-10, 1.93e-08] psd {('pd', 'pd'): 1111, ('psd_singular', 'psd_singular'): 4} has_aff 836
+  fails 0
+== TARGETED
+   ('E3', 'code4', 'INCONCLUSIVE') 1
+   ('E3', 'code4', 'PASS') 21
+   ('E3', 'code5', 'INCONCLUSIVE') 4
+   ('E3', 'code5', 'PASS') 9
+   ('E3', 'code6', 'INCONCLUSIVE') 12
+   ('E3', 'code6', 'PASS') 13
+   ('E3', 'mine', 'INCONCLUSIVE') 17
+   ('E3', 'mine', 'PASS') 43
+   ('E3', 'near_D_energy', 'PASS') 20
+   ('E3', 'recorded', 'PASS') 60
+   ('E3', 'small_margin', 'INCONCLUSIVE') 17
+   ('E3', 'small_margin', 'PASS') 23
+   ('Wilson', 'code4', 'INCONCLUSIVE') 3
+   ('Wilson', 'code4', 'PASS') 26
+   ('Wilson', 'code5', 'INCONCLUSIVE') 1
+   ('Wilson', 'code5', 'PASS') 8
+   ('Wilson', 'code6', 'INCONCLUSIVE') 4
+   ('Wilson', 'code6', 'PASS') 18
+   ('Wilson', 'mine', 'INCONCLUSIVE') 8
+   ('Wilson', 'mine', 'PASS') 52
+   ('Wilson', 'near_D_energy', 'PASS') 20
+   ('Wilson', 'recorded', 'PASS') 60
+   ('Wilson', 'small_margin', 'INCONCLUSIVE') 8
+   ('Wilson', 'small_margin', 'PASS') 32
+  S lines 174 all PASS True min arb margin 3.392e-09 min their 7.168e-11 guard slack [4.69e-10, 1.42e-08] psd {('pd', 'pd'): 174} has_aff 120
+  fails 0
+== CHARTS 210 Counter({'PASS': 210}) Counter({5: 152, 2: 23, 4: 17, 3: 16, 1: 2})
+== FALSIFY boxes 420 points 246181 accepted 0

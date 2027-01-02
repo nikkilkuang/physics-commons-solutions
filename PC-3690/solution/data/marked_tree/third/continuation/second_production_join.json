@@ -1,0 +1,30 @@
+{
+  "objective": "E3",
+  "mask": 3,
+  "orientations": 2,
+  "root": "ROOT/0",
+  "records": 4133,
+  "nodes": 29952399,
+  "retained": 24946,
+  "effective_nodes": 29927453,
+  "terminal_boxes": 14963727,
+  "terminals": {
+    "0": 0,
+    "1": 2649,
+    "2": 509891,
+    "3": 14983,
+    "4": 2735540,
+    "5": 3798862,
+    "6": 7901802,
+    "7": 0
+  },
+  "depth": 62,
+  "builds": {
+    "convex7": 3037,
+    "pooled": 45,
+    "shifted": 24,
+    "vertices": 1027
+  },
+  "reflection": null,
+  "replay_complete": false
+}

@@ -1,0 +1,493 @@
+{
+  "charts": [
+    {
+      "chart": "D5",
+      "primal_count": 521,
+      "dual_count": 65,
+      "dual_types": [
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "marks": 37,
+      "types": {
+        "dual": 16,
+        "pairing": 11,
+        "open": 10
+      },
+      "max_excluded": 1.4850515625000034,
+      "remaining": [
+        {
+          "chart": "D5",
+          "dual_index": 0,
+          "primal_index": 18,
+          "v_2": [
+            0,
+            0,
+            -2,
+            -2,
+            -2
+          ],
+          "w_scaled": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "chart": "D5",
+          "dual_index": 0,
+          "primal_index": 20,
+          "v_2": [
+            -2,
+            0,
+            0,
+            -2,
+            -2
+          ],
+          "w_scaled": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "chart": "D5",
+          "dual_index": 0,
+          "primal_index": 21,
+          "v_2": [
+            0,
+            0,
+            0,
+            -2,
+            -2
+          ],
+          "w_scaled": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "chart": "D5",
+          "dual_index": 0,
+          "primal_index": 23,
+          "v_2": [
+            0,
+            -2,
+            -2,
+            0,
+            -2
+          ],
+          "w_scaled": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "chart": "D5",
+          "dual_index": 0,
+          "primal_index": 24,
+          "v_2": [
+            0,
+            0,
+            -2,
+            0,
+            -2
+          ],
+          "w_scaled": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "chart": "D5",
+          "dual_index": 0,
+          "primal_index": 25,
+          "v_2": [
+            0,
+            0,
+            0,
+            0,
+            -2
+          ],
+          "w_scaled": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "chart": "D5",
+          "dual_index": 0,
+          "primal_index": 29,
+          "v_2": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "w_scaled": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "chart": "D5",
+          "dual_index": 0,
+          "primal_index": 30,
+          "v_2": [
+            -1,
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "w_scaled": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "chart": "D5",
+          "dual_index": 0,
+          "primal_index": 34,
+          "v_2": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "w_scaled": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "chart": "D5",
+          "dual_index": 0,
+          "primal_index": 35,
+          "v_2": [
+            2,
+            0,
+            0,
+            2,
+            0
+          ],
+          "w_scaled": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "chart": "A5plus2",
+      "primal_count": 316,
+      "dual_count": 96,
+      "dual_types": [
+        [
+          -5,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -4,
+          -1,
+          -1,
+          2,
+          2,
+          2
+        ],
+        [
+          -3,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          -2,
+          -2,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "marks": 60,
+      "types": {
+        "dual": 32,
+        "open": 10,
+        "pairing": 18
+      },
+      "max_excluded": 1.4850515625000251,
+      "remaining": [
+        {
+          "chart": "A5plus2",
+          "dual_index": 0,
+          "primal_index": 6,
+          "v_2": [
+            -1,
+            -1,
+            3,
+            -1,
+            1,
+            -1
+          ],
+          "w_scaled": [
+            -1,
+            -1,
+            -1,
+            -1,
+            2,
+            2
+          ]
+        },
+        {
+          "chart": "A5plus2",
+          "dual_index": 0,
+          "primal_index": 8,
+          "v_2": [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "w_scaled": [
+            -1,
+            -1,
+            -1,
+            -1,
+            2,
+            2
+          ]
+        },
+        {
+          "chart": "A5plus2",
+          "dual_index": 0,
+          "primal_index": 11,
+          "v_2": [
+            -1,
+            -1,
+            3,
+            1,
+            -1,
+            -1
+          ],
+          "w_scaled": [
+            -1,
+            -1,
+            -1,
+            -1,
+            2,
+            2
+          ]
+        },
+        {
+          "chart": "A5plus2",
+          "dual_index": 0,
+          "primal_index": 19,
+          "v_2": [
+            0,
+            0,
+            2,
+            -2,
+            0,
+            0
+          ],
+          "w_scaled": [
+            -1,
+            -1,
+            -1,
+            -1,
+            2,
+            2
+          ]
+        },
+        {
+          "chart": "A5plus2",
+          "dual_index": 0,
+          "primal_index": 20,
+          "v_2": [
+            0,
+            0,
+            2,
+            0,
+            -2,
+            0
+          ],
+          "w_scaled": [
+            -1,
+            -1,
+            -1,
+            -1,
+            2,
+            2
+          ]
+        },
+        {
+          "chart": "A5plus2",
+          "dual_index": 0,
+          "primal_index": 22,
+          "v_2": [
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "w_scaled": [
+            -1,
+            -1,
+            -1,
+            -1,
+            2,
+            2
+          ]
+        },
+        {
+          "chart": "A5plus2",
+          "dual_index": 0,
+          "primal_index": 23,
+          "v_2": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            -2
+          ],
+          "w_scaled": [
+            -1,
+            -1,
+            -1,
+            -1,
+            2,
+            2
+          ]
+        },
+        {
+          "chart": "A5plus2",
+          "dual_index": 1,
+          "primal_index": 11,
+          "v_2": [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "w_scaled": [
+            0,
+            0,
+            0,
+            -3,
+            3,
+            0
+          ]
+        },
+        {
+          "chart": "A5plus2",
+          "dual_index": 1,
+          "primal_index": 26,
+          "v_2": [
+            2,
+            -2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "w_scaled": [
+            0,
+            0,
+            0,
+            -3,
+            3,
+            0
+          ]
+        },
+        {
+          "chart": "A5plus2",
+          "dual_index": 1,
+          "primal_index": 27,
+          "v_2": [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "w_scaled": [
+            0,
+            0,
+            0,
+            -3,
+            3,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "exceptional": [
+    3.438097816859681,
+    2.824120034581853
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "derivatives": 1,
+  "squared_floor": "19/16",
+  "objectives": {
+    "E3": {
+      "files": 24,
+      "least": 68.83108290265132,
+      "radial": 13223,
+      "angular": 30442
+    },
+    "Wilson": {
+      "files": 24,
+      "least": 26.231645407591554,
+      "radial": 11820,
+      "angular": 27545
+    }
+  }
+}

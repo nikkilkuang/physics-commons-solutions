@@ -1,0 +1,29 @@
+{
+  "involutions": {
+    "probes": [
+      161,
+      161
+    ],
+    "pairing_two": 5940,
+    "max_coefficient": 2,
+    "input_sha256": "5304dc20d4114f4fd3ba73759558a772f38d7dc1571e35ddc37c2ce8723228f6"
+  },
+  "scalar": {
+    "table_directory": "table7",
+    "header_sha256": "08c238a28073bfb88b654bc06cdf2cb10bb2f9e477f4668cae2c7882910bebdf",
+    "correction": [
+      "10773/80000",
+      "4023/80000"
+    ],
+    "stored": [
+      "-7503067324828595/2251799813685248",
+      "-1358149564166489/1125899906842624"
+    ],
+    "surplus_downward": [
+      "807/1407374883553280000",
+      "739/2814749767106560000"
+    ],
+    "trace_threshold": "10.654872034783544",
+    "mirror_factor": "4605310610193633/1125899906842624"
+  }
+}

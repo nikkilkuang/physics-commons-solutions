@@ -1,0 +1,271 @@
+{
+  "census": {
+    "rectangles": 15,
+    "marked_longer": 0,
+    "files": 6,
+    "used": [
+      "Wilson_0_75_64.json",
+      "Wilson_0_76_64.json",
+      "Wilson_0_77_64.json",
+      "Wilson_1_75_64.json",
+      "Wilson_1_76_64.json",
+      "Wilson_1_77_64.json"
+    ],
+    "least": 26.23204424011764,
+    "edges": [
+      "75/64",
+      "19/16",
+      "77/64",
+      "39/32",
+      "11313/8000"
+    ]
+  },
+  "witnesses": [
+    {
+      "file": "Wilson_0_75_64.json",
+      "source_sha256": "fc9c5b25abcb27ecbca23773b7d1f99de56d76445d82d528cd4336df3ddb394b",
+      "goal": "2623153/100000",
+      "lo": "75/64",
+      "hi": "19/16",
+      "other": "75/64",
+      "obj": "Wilson",
+      "orientation": 0,
+      "value": 26.23204424011764,
+      "parts": 2,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 114,
+          "angular": 163,
+          "min_sign": 0.0034519614653963316
+        },
+        {
+          "T": 71,
+          "radial": 109,
+          "angular": 426,
+          "min_sign": 0.007773706036743525
+        },
+        {
+          "T": 71,
+          "radial": 101,
+          "angular": 256,
+          "min_sign": 5.9502150868976844e-05
+        },
+        {
+          "T": 71,
+          "radial": 99,
+          "angular": 238,
+          "min_sign": 0.004231496456754626
+        }
+      ],
+      "heat": 7,
+      "order": 3,
+      "mixed": 4
+    },
+    {
+      "file": "Wilson_0_76_64.json",
+      "source_sha256": "de18407e823a61af8012a2a649fc80536b38191c2d558b14dffa4de6c939c0d4",
+      "goal": "2623153/100000",
+      "lo": "19/16",
+      "hi": "77/64",
+      "other": "19/16",
+      "obj": "Wilson",
+      "orientation": 0,
+      "value": 26.23251860664727,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 103,
+          "radial": 160,
+          "angular": 327,
+          "min_sign": 0.0017664722350971397
+        },
+        {
+          "T": 71,
+          "radial": 117,
+          "angular": 450,
+          "min_sign": 0.01163131477327798
+        },
+        {
+          "T": 71,
+          "radial": 104,
+          "angular": 269,
+          "min_sign": 6.40164145778183e-05
+        },
+        {
+          "T": 71,
+          "radial": 109,
+          "angular": 249,
+          "min_sign": 0.0035931033044121047
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "Wilson_0_77_64.json",
+      "source_sha256": "38e9eb9e22134e30684b33e3ae5b255b92fa55f60cf238ac5f2959559b1ffb9d",
+      "goal": "2623153/100000",
+      "lo": "77/64",
+      "hi": "39/32",
+      "other": "77/64",
+      "obj": "Wilson",
+      "orientation": 0,
+      "value": 26.2326416827312,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 134,
+          "angular": 202,
+          "min_sign": 0.0006199412906041362
+        },
+        {
+          "T": 71,
+          "radial": 138,
+          "angular": 513,
+          "min_sign": 0.004245144493177214
+        },
+        {
+          "T": 71,
+          "radial": 114,
+          "angular": 279,
+          "min_sign": 0.0001705256431916126
+        },
+        {
+          "T": 71,
+          "radial": 123,
+          "angular": 291,
+          "min_sign": 0.0006370437208573858
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "Wilson_1_75_64.json",
+      "source_sha256": "42f53974e1cb8fadae86493517834b4e85feb2333960e4f64d4dd020f48cc0e1",
+      "goal": "2623153/100000",
+      "lo": "75/64",
+      "hi": "19/16",
+      "other": "75/64",
+      "obj": "Wilson",
+      "orientation": 1,
+      "value": 26.232780873041495,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 124,
+          "angular": 468,
+          "min_sign": 5.228587519344558e-05
+        },
+        {
+          "T": 103,
+          "radial": 163,
+          "angular": 264,
+          "min_sign": 1.1018040720281366e-05
+        },
+        {
+          "T": 71,
+          "radial": 106,
+          "angular": 229,
+          "min_sign": 0.00022486698082396949
+        },
+        {
+          "T": 71,
+          "radial": 109,
+          "angular": 250,
+          "min_sign": 0.00015332898878946347
+        }
+      ],
+      "heat": 9,
+      "order": 4,
+      "mixed": 5
+    },
+    {
+      "file": "Wilson_1_76_64.json",
+      "source_sha256": "49e772c349e799a3ce7a79689984f849efb260678fd3e51367d913c183ac6068",
+      "goal": "2623153/100000",
+      "lo": "19/16",
+      "hi": "77/64",
+      "other": "19/16",
+      "obj": "Wilson",
+      "orientation": 1,
+      "value": 26.23284085656562,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 132,
+          "angular": 493,
+          "min_sign": 0.0006188087012653956
+        },
+        {
+          "T": 71,
+          "radial": 137,
+          "angular": 211,
+          "min_sign": 0.001575207880691023
+        },
+        {
+          "T": 71,
+          "radial": 107,
+          "angular": 268,
+          "min_sign": 0.00012045624207815188
+        },
+        {
+          "T": 71,
+          "radial": 118,
+          "angular": 304,
+          "min_sign": 5.152525544022007e-05
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    },
+    {
+      "file": "Wilson_1_77_64.json",
+      "source_sha256": "df90617405fe9a475f32d5bae48e943c29d4e2596e8e63da13751642a1758d40",
+      "goal": "2623153/100000",
+      "lo": "77/64",
+      "hi": "39/32",
+      "other": "77/64",
+      "obj": "Wilson",
+      "orientation": 1,
+      "value": 26.232695860493827,
+      "parts": 1,
+      "signs": [
+        {
+          "T": 71,
+          "radial": 150,
+          "angular": 541,
+          "min_sign": 0.0029600961256037043
+        },
+        {
+          "T": 71,
+          "radial": 150,
+          "angular": 271,
+          "min_sign": 0.000497166107272911
+        },
+        {
+          "T": 71,
+          "radial": 115,
+          "angular": 303,
+          "min_sign": 3.191719585352288e-05
+        },
+        {
+          "T": 71,
+          "radial": 120,
+          "angular": 298,
+          "min_sign": 0.0010053220805809754
+        }
+      ],
+      "heat": 11,
+      "order": 6,
+      "mixed": 7
+    }
+  ]
+}

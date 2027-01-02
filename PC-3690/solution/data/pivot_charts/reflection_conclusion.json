@@ -1,0 +1,38 @@
+{
+  "charts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "records": 2369,
+  "nodes": 566827887,
+  "folders": 40,
+  "resumed": 2577476,
+  "terminal_boxes": 282125213,
+  "physical_inputs": {
+    "comparison_inputs.json": "14739c20197aafdbec57d08bbaf7fcdfc86be462dac79db70074d91369058e87",
+    "comparison_anchors.json": "1a70b02d076daa6b51243096699e9a301021f1d877b022256a20612e923ef1c2",
+    "comparison_anchor_shells.json": "b2bb78eb38e495fe81f05f508a72724937fbf95e25da7035af0a4f91f442117c",
+    "reflection_transfer.json": "9e52a3f2648c2685eb86704ddbfcad1d7f004b682bb34b30fe56cb1175122790",
+    "comparison_build_audit.json": "54e2174f9ac26cb5a73158941a649a68f3e96f1fa817a9877e975ab1c112d1d8"
+  },
+  "pins": {
+    "census_10_300.json": "5065e614192dfe389a29166bc641525b6b374384891a5ed6aea1e1b05a99cb3b",
+    "radius300_input_checks/complete.json": "51b66f4c9270697a6098c56993537639df9feb58b578b1b0a9d8e7d45ed15f27",
+    "full_replay_10_300.json": "62da8b612def661e973ff036ea78b432622c5fc3574158ddd4d55bde7ab7a0f8",
+    "reflection_graph.json": "23f3fd64df4289075873ba23f2e58393004c074cbd8525c4484efe6a1d7d3e95",
+    "ten_replay_build.json": "b6049f5d250262d6a75bd18286528da5bd9b0ee10d7b2a2be7677bed0d85eedc"
+  }
+}

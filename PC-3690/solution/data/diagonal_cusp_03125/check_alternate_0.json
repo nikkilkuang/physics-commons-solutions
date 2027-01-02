@@ -1,0 +1,40 @@
+{
+  "interior_parents": 510,
+  "records": 5611,
+  "counts": {
+    "diagonal_1": 917,
+    "diagonal_2": 1521,
+    "diagonal_4": 748,
+    "diagonal_5": 33,
+    "diagonal_6": 465,
+    "diagonal_7": 92,
+    "frequency_1": 520,
+    "frequency_2": 306,
+    "frequency_4": 128,
+    "frequency_5": 89,
+    "frequency_6": 242,
+    "frequency_7": 121,
+    "inside_1": 92,
+    "inside_2": 127,
+    "inside_4": 10,
+    "inside_5": 16,
+    "inside_6": 66,
+    "inside_7": 118
+  },
+  "minima": {
+    "frequency_7": 0.09377745767337262,
+    "frequency_1": 0.0017545793892030349,
+    "frequency_6": 0.25397604298862053,
+    "diagonal_6": 0.5510039210308936,
+    "frequency_4": 0.07328881352357203,
+    "diagonal_2": 0.9852902039188246,
+    "diagonal_1": 0.08339756447780229,
+    "diagonal_4": 0.47089427006286416,
+    "diagonal_7": 0.24014156156833183,
+    "frequency_2": 0.12653700820977867,
+    "frequency_5": 0.2168738372474095,
+    "diagonal_5": 0.32469207289305374
+  },
+  "alternate": true,
+  "sample": 0
+}

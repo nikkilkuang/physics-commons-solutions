@@ -1,0 +1,211 @@
+jobs 210
+0 2 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.9004957365163376, 'energy_rig_W': 0.33696884952450973, 'slack': 0.0041590896488377105} 622 0 None 1.81
+0 3 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.6685293344286449, 'energy_rig_W': 0.26308952035085864, 'slack': 0.0314498208762235} 622 0 None 1.82
+0 3 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.513855653718468, 'energy_rig_W': 0.1847568759731951, 'slack': 0.08632250598960689} 622 0 None 1.82
+0 3 PASS {'systole:side0': 1} {'kind': 'systole:side0', 'energy_rig_E3': 0.4196963499521195, 'energy_rig_W': 0.16249956121537212, 'slack': 0.003830524388937384} 622 0 None 1.82
+0 3 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.5736509521016626, 'energy_rig_W': 0.21626181198741268, 'slack': 0.0533397718506079} 622 0 None 1.84
+0 2 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 1.243562606256576, 'energy_rig_W': 0.4591129304475294, 'slack': 0.04011865511775037} 622 0 None 1.88
+0 3 PASS {'systole:side0': 1} {'kind': 'systole:side0', 'energy_rig_E3': 0.6053543862095213, 'energy_rig_W': 0.2257255875172198, 'slack': 0.008741495840846936} 622 0 None 1.95
+0 5 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 1.314628651798218, 'energy_rig_W': 0.4787383183315921, 'slack': 0.03830144693968762} 622 0 None 2.05
+0 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5195356294538995, 'energy_rig_W': 0.18986110667106665, 'energy_E3': 0.5195356294538995, 'energy_W': 0.18986110667106665} 622 0 None 2.07
+0 2 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5162059444949054, 'energy_rig_W': 0.19079292615973933, 'energy_E3': 0.5162059444949054, 'energy_W': 0.19079292615973933} 622 0 None 2.1
+0 3 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.631617004993657, 'energy_rig_W': 0.22920901302017244, 'slack': 0.03559907095762793} 622 0 None 0.31
+0 2 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 1.0925995236741952, 'energy_rig_W': 0.39431974956988247, 'slack': 0.0677515634276249} 622 0 None 0.32
+1 3 PASS {'systole:side0': 1} {'kind': 'systole:side0', 'energy_rig_E3': 0.1443836258496873, 'energy_rig_W': 0.06011184454546768, 'slack': 0.04028807308211868} 55 0 None 0.49
+1 5 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.47539730631788996, 'energy_rig_W': 0.16444396434596917, 'slack': 0.032382180086760054} 55 0 None 0.56
+1 5 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.45639173023749247, 'energy_rig_W': 0.157843445507785, 'slack': 0.005236452468031949} 55 0 None 0.5
+1 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.37080220117343243, 'energy_rig_W': 0.12956044297064334, 'energy_E3': 0.37080220117343243, 'energy_W': 0.12956044297064334} 55 0 None 0.79
+1 5 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.20264563645067138, 'energy_rig_W': 0.06675748173008507, 'slack': 0.031279158352030635} 55 0 None 0.51
+1 5 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.31746854441337513, 'energy_rig_W': 0.10972142046186147, 'slack': 0.010581233102136685} 55 0 None 0.61
+1 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.34176776077124227, 'energy_rig_W': 0.11602520976389086, 'energy_E3': 0.34176776077124227, 'energy_W': 0.11602520976389086} 55 0 None 0.79
+1 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.4329252878345861, 'energy_rig_W': 0.15284838282431007, 'energy_E3': 0.4329252878345861, 'energy_W': 0.15284838282431007} 55 0 None 0.74
+1 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': -0.26156419011059784, 'energy_rig_W': -0.09712580364548463, 'slack': 0.10609744588085145} 55 0 None 0.32
+1 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.3936383142568096, 'energy_rig_W': 0.1354436221255249, 'energy_E3': 0.3936383142568096, 'energy_W': 0.1354436221255249} 55 0 None 0.76
+1 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.1842377086740162, 'energy_rig_W': 0.06395856046511451, 'energy_E3': 0.1842377086740162, 'energy_W': 0.06395856046511451} 55 0 None 0.76
+1 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.24215873995931522, 'energy_rig_W': 0.08140174102677725, 'energy_E3': 0.24215873995931522, 'energy_W': 0.08140174102677725} 55 0 None 0.59
+1 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.09761208348609214, 'energy_rig_W': 0.02799547740773707, 'slack': 0.09499262507905203} 55 0 None 0.34
+0 3 PASS {'systole:side0': 1} {'kind': 'systole:side0', 'energy_rig_E3': -0.767609629137251, 'energy_rig_W': -0.2332047743233003, 'slack': 0.04244147984571356} 622 0 None 3.07
+1 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.21183102255096814, 'energy_rig_W': 0.07121391089140702, 'slack': 0.07043372884659947} 55 0 None 0.5
+0 3 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.5089106652793187, 'energy_rig_W': 0.19702880951610285, 'slack': 0.07767097092106834} 622 0 None 3.2
+2 2 PASS {'systole:side0': 1} {'kind': 'systole:side0', 'energy_rig_E3': 1.2144621919335223, 'energy_rig_W': 0.4338733315108498, 'slack': 0.025383582125632298} 579 0 None 1.96
+2 5 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.4375068224430227, 'energy_rig_W': 0.15514529149069628, 'slack': 0.007177663395698586} 579 0 None 2.02
+2 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.4093502878669097, 'energy_rig_W': 0.14321509316677958, 'energy_E3': 0.4093502878669097, 'energy_W': 0.14321509316677958} 579 0 None 2.11
+2 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.05744600014407784, 'energy_rig_W': 0.020298242958759396, 'slack': 0.13909523374971308} 579 0 None 2.19
+2 2 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.3894605660020037, 'energy_rig_W': 0.13147551696650417, 'slack': 0.034344950466807266} 579 0 None 2.04
+2 5 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.29159103914342194, 'energy_rig_W': 0.10122237868541037, 'slack': 0.017373642995790008} 579 0 None 2.0
+2 1 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.08143984846278493, 'energy_rig_W': 0.068904441526488, 'slack': 0.06692630719677388} 579 0 None 1.98
+2 3 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.9900551138877154, 'energy_rig_W': 0.3510442228773958, 'slack': 0.00947865752989574} 579 0 None 1.86
+2 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.40417193742968593, 'energy_rig_W': 0.14633815379056875, 'energy_E3': 0.40417193742968593, 'energy_W': 0.14633815379056875} 579 0 None 2.49
+3 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.20632343093428282, 'energy_rig_W': 0.0721674387709656, 'slack': 0.08751771759396919} 20 0 None 0.38
+2 2 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.27924892206306084, 'energy_rig_W': 0.09816939844367518, 'energy_E3': 0.27924892206306084, 'energy_W': 0.09816939844367518} 579 0 None 2.26
+3 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.3157763926481559, 'energy_rig_W': 0.11140525999151242, 'slack': 0.08140165990413005} 20 0 None 0.39
+2 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.2139900044731299, 'energy_rig_W': 0.07791151656945235, 'energy_E3': 0.2139900044731299, 'energy_W': 0.07791151656945235} 579 0 None 0.58
+3 5 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.2802142460172741, 'energy_rig_W': 0.09769173643870836, 'slack': 0.011135281946571297} 20 0 None 0.39
+2 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5980446562833882, 'energy_rig_W': 0.22111730936138482, 'energy_E3': 0.5980446562833882, 'energy_W': 0.22111730936138482} 579 0 None 0.58
+3 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.26201435619251906, 'energy_rig_W': 0.09185289894887201, 'slack': 0.158179929355696} 20 0 None 0.43
+3 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.27469688466560943, 'energy_rig_W': 0.0968928043943885, 'slack': 0.08186527397772901} 20 0 None 0.39
+3 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.33328649142161965, 'energy_rig_W': 0.12028852961105879, 'energy_E3': 0.33328649142161965, 'energy_W': 0.12028852961105879} 20 0 None 0.69
+3 5 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.2807490411251287, 'energy_rig_W': 0.09976382773916782, 'slack': 0.002126870338472899} 20 0 None 0.37
+2 2 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.05982562966873851, 'energy_rig_W': 0.03068378386926547, 'slack': 0.011560314242737166} 579 0 None 2.6
+3 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.2391035013176971, 'energy_rig_W': 0.08603765890099818, 'energy_E3': 0.2391035013176971, 'energy_W': 0.08603765890099818} 20 0 None 0.54
+3 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.25896773853371996, 'energy_rig_W': 0.09296292565582816, 'energy_E3': 0.25896773853371996, 'energy_W': 0.09296292565582816} 20 0 None 0.62
+3 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.316787119960136, 'energy_rig_W': 0.11310360297983543, 'energy_E3': 0.316787119960136, 'energy_W': 0.11310360297983543} 20 0 None 0.65
+3 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.29284865827203493, 'energy_rig_W': 0.1064783546250574, 'energy_E3': 0.29284865827203493, 'energy_W': 0.1064783546250574} 20 0 None 0.61
+3 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.27429467175171107, 'energy_rig_W': 0.09994517777517628, 'energy_E3': 0.27429467175171107, 'energy_W': 0.09994517777517628} 20 0 None 0.64
+3 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.25437683968592123, 'energy_rig_W': 0.0921787244516208, 'energy_E3': 0.25437683968592123, 'energy_W': 0.0921787244516208} 20 0 None 0.64
+3 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.2544799939440025, 'energy_rig_W': 0.09241850315047509, 'energy_E3': 0.2544799939440025, 'energy_W': 0.09241850315047509} 20 0 None 0.64
+2 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.29932035167767695, 'energy_rig_W': 0.10786987489067104, 'energy_E3': 0.29932035167767695, 'energy_W': 0.10786987489067104} 579 0 None 3.5
+4 3 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.6590937483166288, 'energy_rig_W': 0.23234674552135764, 'slack': 0.05566677518531704} 526 0 None 1.65
+4 5 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.8880181995591444, 'energy_rig_W': 0.3056589175859324, 'slack': 0.016743460149772016} 526 0 None 1.61
+4 2 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.7454049689745199, 'energy_rig_W': 0.27056752099987597, 'energy_E3': 0.7454049689745199, 'energy_W': 0.27056752099987597} 526 0 None 0.54
+4 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.43859138376458373, 'energy_rig_W': 0.16005614860978054, 'energy_E3': 0.43859138376458373, 'energy_W': 0.16005614860978054} 526 0 None 1.83
+4 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.4634267567064779, 'energy_rig_W': 0.16479981540707458, 'energy_E3': 0.4634267567064779, 'energy_W': 0.16479981540707458} 526 0 None 1.88
+4 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5066890772868387, 'energy_rig_W': 0.18496988123644859, 'energy_E3': 0.5066890772868387, 'energy_W': 0.18496988123644859} 526 0 None 1.94
+4 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.4671142497490589, 'energy_rig_W': 0.16937626040017495, 'energy_E3': 0.4671142497490589, 'energy_W': 0.16937626040017495} 526 0 None 1.92
+4 2 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6297533481352516, 'energy_rig_W': 0.22476233306814525, 'energy_E3': 0.6297533481352516, 'energy_W': 0.22476233306814525} 526 0 None 1.88
+4 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6570088483454734, 'energy_rig_W': 0.23477163155776412, 'energy_E3': 0.6570088483454734, 'energy_W': 0.23477163155776412} 526 0 None 1.98
+4 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6932356481501705, 'energy_rig_W': 0.24922459445503115, 'energy_E3': 0.6932356481501705, 'energy_W': 0.24922459445503115} 526 0 None 1.91
+4 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.597860666476627, 'energy_rig_W': 0.21562378748885927, 'energy_E3': 0.597860666476627, 'energy_W': 0.21562378748885927} 526 0 None 2.29
+4 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.7364601025210583, 'energy_rig_W': 0.2617594888162781, 'energy_E3': 0.7364601025210583, 'energy_W': 0.2617594888162781} 526 0 None 2.15
+5 5 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.14276834749531675, 'energy_rig_W': 0.046858142676588596, 'slack': 0.06275550377292838} 26 0 None 0.5
+5 5 PASS {'Dcentre:D5*': 1} {'kind': 'Dcentre:D5*', 'energy_rig_E3': 0.12248156280852059, 'energy_rig_W': 0.04067705730286261, 'slack': 0.02674460601676907} 26 0 None 0.43
+5 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.34089999549930144, 'energy_rig_W': 0.12539899851785247, 'energy_E3': 0.34089999549930144, 'energy_W': 0.12539899851785247} 26 0 None 0.66
+5 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.24594069608683394, 'energy_rig_W': 0.08319143086458172, 'energy_E3': 0.24594069608683394, 'energy_W': 0.08319143086458172} 26 0 None 0.62
+5 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.3735470574464927, 'energy_rig_W': 0.13540857967387387, 'energy_E3': 0.3735470574464927, 'energy_W': 0.13540857967387387} 26 0 None 0.65
+4 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 1.1106815693956598, 'energy_rig_W': 0.39492414759168437, 'energy_E3': 1.1106815693956598, 'energy_W': 0.39492414759168437} 526 0 None 0.87
+5 5 PASS {'Dcentre:D5*': 1} {'kind': 'Dcentre:D5*', 'energy_rig_E3': 0.1668700571317331, 'energy_rig_W': 0.06314760947599857, 'slack': 0.021276663583138046} 26 0 None 0.31
+5 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.24993072853938053, 'energy_rig_W': 0.08747139573269604, 'energy_E3': 0.24993072853938053, 'energy_W': 0.08747139573269604} 26 0 None 0.67
+5 5 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.20426581858187332, 'energy_rig_W': 0.078209245114005, 'slack': 0.01006980619177009} 26 0 None 0.49
+5 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.21532217065008047, 'energy_rig_W': 0.07987748257752544, 'energy_E3': 0.21532217065008047, 'energy_W': 0.07987748257752544} 26 0 None 0.66
+5 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.1921425508981144, 'energy_rig_W': 0.06962749936894488, 'energy_E3': 0.1921425508981144, 'energy_W': 0.06962749936894488} 26 0 None 0.63
+5 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.12394710079221634, 'energy_rig_W': 0.04124034605443513, 'energy_E3': 0.12394710079221634, 'energy_W': 0.04124034605443513} 26 0 None 0.53
+5 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.37593954611747865, 'energy_rig_W': 0.13682037044193107, 'energy_E3': 0.37593954611747865, 'energy_W': 0.13682037044193107} 26 0 None 0.54
+5 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.22119109101635484, 'energy_rig_W': 0.08209095241757641, 'energy_E3': 0.22119109101635484, 'energy_W': 0.08209095241757641} 26 0 None 0.59
+5 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.3029556904138137, 'energy_rig_W': 0.11416469963354611, 'energy_E3': 0.3029556904138137, 'energy_W': 0.11416469963354611} 26 0 None 1.0
+4 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.8084342587618151, 'energy_rig_W': 0.29186171536061933, 'energy_E3': 0.8084342587618151, 'energy_W': 0.29186171536061933} 526 0 None 2.12
+6 5 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.6256366437767198, 'energy_rig_W': 0.2254085098109093, 'slack': 0.0073660716715784336} 674 0 None 1.85
+6 2 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.2889840935505381, 'energy_rig_W': 0.0992326398930613, 'energy_E3': 0.2889840935505381, 'energy_W': 0.0992326398930613} 674 0 None 2.07
+6 2 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.9761375028925621, 'energy_rig_W': 0.3514827243140929, 'slack': 0.0073660716715784336} 674 0 None 1.91
+6 3 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.894068241309332, 'energy_rig_W': 0.33214045011928994, 'slack': 0.008145722965987368} 674 0 None 1.86
+6 2 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 1.0257802361428938, 'energy_rig_W': 0.3807358748326197, 'slack': 0.04935217900896305} 674 0 None 1.86
+6 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.4578937846779485, 'energy_rig_W': 0.16247998140181116, 'energy_E3': 0.4578937846779485, 'energy_W': 0.16247998140181116} 674 0 None 2.21
+6 3 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.554460124730642, 'energy_rig_W': 0.21038018475688477, 'slack': 0.00017284240891024538} 674 0 None 0.32
+6 2 PASS {'systole:side0': 1} {'kind': 'systole:side0', 'energy_rig_E3': 0.3616481634590681, 'energy_rig_W': 0.1557287727896307, 'slack': 0.04430963157582002} 674 0 None 1.91
+6 5 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.6208345873795719, 'energy_rig_W': 0.22263666133618326, 'slack': 0.0073660716715784336} 674 0 None 1.96
+6 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6484316794250782, 'energy_rig_W': 0.23020696572257304, 'energy_E3': 0.6484316794250782, 'energy_W': 0.23020696572257304} 674 0 None 2.15
+6 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5945519238560254, 'energy_rig_W': 0.21658429165401882, 'energy_E3': 0.5945519238560254, 'energy_W': 0.21658429165401882} 674 0 None 2.17
+6 2 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.28895333084318636, 'energy_rig_W': 0.10908847485514943, 'energy_E3': 0.28895333084318636, 'energy_W': 0.10908847485514943} 674 0 None 0.62
+6 3 PASS {'mixture:E3': 1, 'mixture:W': 1} {'kind': None, 'energy_rig_E3': -0.11577507018459034, 'energy_rig_W': -0.029727803132513043, 'mix_E3': 0.006896228290781852, 'mix_W': 0.010587668055320769} 674 0 None 2.29
+6 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.280863496095955, 'energy_rig_W': 0.10293908007350794, 'energy_E3': 0.280863496095955, 'energy_W': 0.10293908007350794} 674 0 None 2.21
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.05709083908437978, 'energy_rig_W': 0.01654860739914025, 'energy_E3': 0.05709083908437978, 'energy_W': 0.01654860739914025} 56 0 None 0.81
+7 5 PASS {'mixture:E3': 1, 'mixture:W': 1} {'kind': None, 'energy_rig_E3': -0.011425141055436662, 'energy_rig_W': -0.007169203178902327, 'mix_E3': 0.05852835356474011, 'mix_W': 0.037055383088058697} 56 0 None 0.78
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.14659036866649564, 'energy_rig_W': 0.05023265972071408, 'energy_E3': 0.14659036866649564, 'energy_W': 0.05023265972071408} 56 0 None 0.74
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.08157535224410332, 'energy_rig_W': 0.02472826253793649, 'energy_E3': 0.08157535224410332, 'energy_W': 0.02472826253793649} 56 0 None 0.86
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.011281537684548346, 'energy_rig_W': 0.0015540276825459997, 'energy_E3': 0.011281537684548346, 'energy_W': 0.0015540276825459997} 56 0 None 1.03
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.21392759315871884, 'energy_rig_W': 0.0746822435497588, 'energy_E3': 0.21392759315871884, 'energy_W': 0.0746822435497588} 56 0 None 0.89
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.14711684412890344, 'energy_rig_W': 0.051300699471587795, 'energy_E3': 0.14711684412890344, 'energy_W': 0.051300699471587795} 56 0 None 0.81
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.09631157275379881, 'energy_rig_W': 0.03129839627207733, 'energy_E3': 0.09631157275379881, 'energy_W': 0.03129839627207733} 56 0 None 0.84
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.1253846487884887, 'energy_rig_W': 0.04238302083617214, 'energy_E3': 0.1253846487884887, 'energy_W': 0.04238302083617214} 56 0 None 0.8
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.2472214460553868, 'energy_rig_W': 0.08966456324827721, 'energy_E3': 0.2472214460553868, 'energy_W': 0.08966456324827721} 56 0 None 0.63
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.02411317599807798, 'energy_rig_W': 0.005075631113426083, 'energy_E3': 0.02411317599807798, 'energy_W': 0.005075631113426083} 56 0 None 0.56
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.12914922122079509, 'energy_rig_W': 0.0456489161234432, 'energy_E3': 0.12914922122079509, 'energy_W': 0.0456489161234432} 56 0 None 0.78
+7 5 PASS {'mixture:E3': 2, 'mixture:W': 2} {'kind': None, 'energy_rig_E3': -0.05332570457773003, 'energy_rig_W': -0.020381804092288836} 56 0 None 1.26
+7 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.08398801685494987, 'energy_rig_W': 0.029877598560223546, 'energy_E3': 0.08398801685494987, 'energy_W': 0.029877598560223546} 56 0 None 1.25
+8 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.774151037498692, 'energy_rig_W': 0.27472922146714734, 'energy_E3': 0.774151037498692, 'energy_W': 0.27472922146714734} 623 0 None 2.15
+8 2 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.10973570701385293, 'energy_rig_W': 0.051195727517919315, 'slack': 0.07233295189652827} 623 0 None 1.94
+8 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5842997839543412, 'energy_rig_W': 0.20145598105568385, 'energy_E3': 0.5842997839543412, 'energy_W': 0.20145598105568385} 623 0 None 2.1
+8 5 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 1.08141809515735, 'energy_rig_W': 0.38055363648046553, 'slack': 0.003484374012299618} 623 0 None 1.91
+8 5 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.7325692372117584, 'energy_rig_W': 0.26327196984108187, 'slack': 0.008378738904172067} 623 0 None 1.87
+8 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6970243490471386, 'energy_rig_W': 0.2499989886849507, 'energy_E3': 0.6970243490471386, 'energy_W': 0.2499989886849507} 623 0 None 2.27
+8 5 PASS {'Dcentre:D5*': 1} {'kind': 'Dcentre:D5*', 'energy_rig_E3': 0.4434231239877403, 'energy_rig_W': 0.1702431321708015, 'slack': 0.03034932912751296} 623 0 None 0.33
+8 5 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.29518076294663703, 'energy_rig_W': 0.1051918725924562, 'slack': 0.03278506652658306} 623 0 None 2.01
+8 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.47158035937787507, 'energy_rig_W': 0.1672117472455719, 'energy_E3': 0.47158035937787507, 'energy_W': 0.1672117472455719} 623 0 None 2.14
+8 5 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.5262046190940247, 'energy_rig_W': 0.1943921410257285, 'slack': 0.0016305331746064857} 623 0 None 0.41
+8 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5806936493987204, 'energy_rig_W': 0.20696826635900983, 'energy_E3': 0.5806936493987204, 'energy_W': 0.20696826635900983} 623 0 None 2.38
+8 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': -0.0635946210545106, 'energy_rig_W': -0.027973917122850595, 'slack': 0.04584578932167369} 623 0 None 1.89
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.06545643624482911, 'energy_rig_W': 0.0263190495726221, 'energy_E3': 0.06545643624482911, 'energy_W': 0.0263190495726221} 15 0 None 0.59
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.09537519159368028, 'energy_rig_W': 0.03429710601997692, 'energy_E3': 0.09537519159368028, 'energy_W': 0.03429710601997692} 15 0 None 0.63
+9 2 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.07524088845965522, 'energy_rig_W': 0.027035218734169204, 'energy_E3': 0.07524088845965522, 'energy_W': 0.027035218734169204} 15 0 None 0.63
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.03439673197959363, 'energy_rig_W': 0.016669645053324, 'energy_E3': 0.03439673197959363, 'energy_W': 0.016669645053324} 15 0 None 0.67
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.06051177602472679, 'energy_rig_W': 0.025036492701185176, 'energy_E3': 0.06051177602472679, 'energy_W': 0.025036492701185176} 15 0 None 0.59
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.04722652622233191, 'energy_rig_W': 0.017400573790438315, 'energy_E3': 0.04722652622233191, 'energy_W': 0.017400573790438315} 15 0 None 0.61
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.07946944324600719, 'energy_rig_W': 0.026023521849787772, 'energy_E3': 0.07946944324600719, 'energy_W': 0.026023521849787772} 15 0 None 0.6
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.10060947973866953, 'energy_rig_W': 0.030677125379081092, 'energy_E3': 0.10060947973866953, 'energy_W': 0.030677125379081092} 15 0 None 0.58
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.01617526766103987, 'energy_rig_W': 0.0008964728846664561, 'energy_E3': 0.01617526766103987, 'energy_W': 0.0008964728846664561} 15 0 None 0.58
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.04036176137248568, 'energy_rig_W': 0.010089863251113742, 'energy_E3': 0.04036176137248568, 'energy_W': 0.010089863251113742} 15 0 None 0.8
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.03867519490716851, 'energy_rig_W': 0.011383931820415295, 'energy_E3': 0.03867519490716851, 'energy_W': 0.011383931820415295} 15 0 None 0.55
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.07895459290962832, 'energy_rig_W': 0.033564950829878266, 'energy_E3': 0.07895459290962832, 'energy_W': 0.033564950829878266} 15 0 None 0.54
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.16641259349658177, 'energy_rig_W': 0.06022283707793477, 'energy_E3': 0.16641259349658177, 'energy_W': 0.06022283707793477} 15 0 None 0.55
+9 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.13420358597963408, 'energy_rig_W': 0.0505661001050561, 'energy_E3': 0.13420358597963408, 'energy_W': 0.0505661001050561} 15 0 None 0.58
+8 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.8659776973461963, 'energy_rig_W': 0.3174669168134708, 'energy_E3': 0.8659776973461963, 'energy_W': 0.3174669168134708} 623 0 None 4.18
+8 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.45219288441347333, 'energy_rig_W': 0.15166143938378268, 'energy_E3': 0.45219288441347333, 'energy_W': 0.15166143938378268} 623 0 None 3.4
+10 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.23320354744827484, 'energy_rig_W': 0.07698463866967155, 'slack': 0.011457797571607899} 553 0 None 1.74
+10 5 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.34742719950342305, 'energy_rig_W': 0.13051736294865568, 'slack': 0.0772186728136032} 553 0 None 1.88
+10 2 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.42879017844626244, 'energy_rig_W': 0.1528887335408425, 'energy_E3': 0.42879017844626244, 'energy_W': 0.1528887335408425} 553 0 None 1.92
+10 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5316453857548339, 'energy_rig_W': 0.19378144818649148, 'energy_E3': 0.5316453857548339, 'energy_W': 0.19378144818649148} 553 0 None 1.88
+10 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.29488326949876625, 'energy_rig_W': 0.10305236595453413, 'energy_E3': 0.29488326949876625, 'energy_W': 0.10305236595453413} 553 0 None 1.99
+10 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.4036063160165375, 'energy_rig_W': 0.14212773105350368, 'energy_E3': 0.4036063160165375, 'energy_W': 0.14212773105350368} 553 0 None 0.55
+10 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.7752222618020611, 'energy_rig_W': 0.29045303679045165, 'energy_E3': 0.7752222618020611, 'energy_W': 0.29045303679045165} 553 0 None 1.9
+10 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.16448499723538318, 'energy_rig_W': 0.05411321291897954, 'energy_E3': 0.16448499723538318, 'energy_W': 0.05411321291897954} 553 0 None 1.94
+10 5 PASS {'energy:E3': 1, 'mixture:W': 1} {'kind': None, 'energy_rig_E3': 0.004384224883688943, 'energy_rig_W': -0.003345823656899319, 'energy_E3': 0.004384224883688943, 'mix_W': 0.21385511809494268} 553 0 None 1.98
+10 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.7172516430722582, 'energy_rig_W': 0.24786746682649252, 'energy_E3': 0.7172516430722582, 'energy_W': 0.24786746682649252} 553 0 None 2.04
+10 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.485621491667855, 'energy_rig_W': 0.17511788369579845, 'energy_E3': 0.485621491667855, 'energy_W': 0.17511788369579845} 553 0 None 1.92
+11 3 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.7374915687652545, 'energy_rig_W': 0.2506406135241531, 'slack': 0.029149311757894925} 14 0 None 0.36
+10 4 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.3479915016956199, 'energy_rig_W': 0.13492191907505288, 'energy_E3': 0.3479915016956199, 'energy_W': 0.13492191907505288} 553 0 None 0.55
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.747600621697812, 'energy_rig_W': 0.2515658577981432, 'energy_E3': 0.747600621697812, 'energy_W': 0.2515658577981432} 14 0 None 0.63
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5092837915533796, 'energy_rig_W': 0.18336968936732828, 'energy_E3': 0.5092837915533796, 'energy_W': 0.18336968936732828} 14 0 None 0.71
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.9395976598524851, 'energy_rig_W': 0.3250432952101327, 'energy_E3': 0.9395976598524851, 'energy_W': 0.3250432952101327} 14 0 None 0.66
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.7018090850421107, 'energy_rig_W': 0.2521320412675513, 'energy_E3': 0.7018090850421107, 'energy_W': 0.2521320412675513} 14 0 None 0.63
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6379513691720364, 'energy_rig_W': 0.21733507819562875, 'energy_E3': 0.6379513691720364, 'energy_W': 0.21733507819562875} 14 0 None 0.61
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5550519506634486, 'energy_rig_W': 0.19087908807572992, 'energy_E3': 0.5550519506634486, 'energy_W': 0.19087908807572992} 14 0 None 0.64
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.7022037894777168, 'energy_rig_W': 0.24647096459367213, 'energy_E3': 0.7022037894777168, 'energy_W': 0.24647096459367213} 14 0 None 0.6
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6417033265989562, 'energy_rig_W': 0.22366397820342712, 'energy_E3': 0.6417033265989562, 'energy_W': 0.22366397820342712} 14 0 None 0.7
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.8207354645427357, 'energy_rig_W': 0.2883225488006968, 'energy_E3': 0.8207354645427357, 'energy_W': 0.2883225488006968} 14 0 None 0.7
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.7629653612918298, 'energy_rig_W': 0.2673244612758959, 'energy_E3': 0.7629653612918298, 'energy_W': 0.2673244612758959} 14 0 None 0.61
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.48125734817760013, 'energy_rig_W': 0.18219028343185353, 'energy_E3': 0.48125734817760013, 'energy_W': 0.18219028343185353} 14 0 None 0.84
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6670493910019129, 'energy_rig_W': 0.23273816904284206, 'energy_E3': 0.6670493910019129, 'energy_W': 0.23273816904284206} 14 0 None 0.61
+11 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6377271497626883, 'energy_rig_W': 0.2206426868514979, 'energy_E3': 0.6377271497626883, 'energy_W': 0.2206426868514979} 14 0 None 0.72
+10 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.20533475403004992, 'energy_rig_W': 0.0720051348559338, 'energy_E3': 0.20533475403004992, 'energy_W': 0.0720051348559338} 553 0 None 3.05
+10 5 PASS {'Dcentre:D5*': 1} {'kind': 'Dcentre:D5*', 'energy_rig_E3': 0.29116463619379934, 'energy_rig_W': 0.10665097465581558, 'slack': 0.019249363253913444} 553 0 None 3.24
+12 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': 0.4109441363696214, 'energy_rig_W': 0.14510129509162667, 'slack': 0.0318592508227171} 559 0 None 1.69
+12 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6092711430497202, 'energy_rig_W': 0.2155062704302655, 'energy_E3': 0.6092711430497202, 'energy_W': 0.2155062704302655} 559 0 None 1.91
+12 5 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.7429947591917068, 'energy_rig_W': 0.26404795453063273, 'slack': 0.00018030824635495435} 559 0 None 0.34
+12 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5163293102542741, 'energy_rig_W': 0.1815840968554354, 'energy_E3': 0.5163293102542741, 'energy_W': 0.1815840968554354} 559 0 None 1.94
+12 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.441352360615718, 'energy_rig_W': 0.1612286747747533, 'energy_E3': 0.441352360615718, 'energy_W': 0.1612286747747533} 559 0 None 2.1
+12 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5573516636046894, 'energy_rig_W': 0.2062967762871498, 'energy_E3': 0.5573516636046894, 'energy_W': 0.2062967762871498} 559 0 None 1.96
+12 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.2406793835293991, 'energy_rig_W': 0.08525136511372142, 'energy_E3': 0.2406793835293991, 'energy_W': 0.08525136511372142} 559 0 None 2.03
+12 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.48226923528833043, 'energy_rig_W': 0.16942952963890057, 'energy_E3': 0.48226923528833043, 'energy_W': 0.16942952963890057} 559 0 None 2.09
+12 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.7072527786905277, 'energy_rig_W': 0.24126670547466272, 'energy_E3': 0.7072527786905277, 'energy_W': 0.24126670547466272} 559 0 None 0.57
+12 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.28027119223365526, 'energy_rig_W': 0.09145418009140992, 'energy_E3': 0.28027119223365526, 'energy_W': 0.09145418009140992} 559 0 None 1.92
+12 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6563700372077049, 'energy_rig_W': 0.23275135187364693, 'energy_E3': 0.6563700372077049, 'energy_W': 0.23275135187364693} 559 0 None 1.97
+12 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.44109241602185545, 'energy_rig_W': 0.15336252539576242, 'energy_E3': 0.44109241602185545, 'energy_W': 0.15336252539576242} 559 0 None 2.06
+13 4 PASS {'Dcentre:D5': 1} {'kind': 'Dcentre:D5', 'energy_rig_E3': -0.20115071520677116, 'energy_rig_W': -0.0715479491477507, 'slack': 0.03699591248338139} 127 0 None 0.66
+13 3 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.23507321888136182, 'energy_rig_W': 0.07907702050292241, 'slack': 0.01566549683860763} 127 0 None 0.83
+13 5 PASS {'mixture:E3': 1, 'mixture:W': 1} {'kind': None, 'energy_rig_E3': -0.06972347309039834, 'energy_rig_W': -0.021993160978279833, 'mix_E3': 0.0990324458313864, 'mix_W': 0.10054583829433182} 127 0 None 0.91
+13 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.11014866659693746, 'energy_rig_W': 0.04385180771380793, 'energy_E3': 0.11014866659693746, 'energy_W': 0.04385180771380793} 127 0 None 0.92
+13 5 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.017917045298791776, 'energy_rig_W': 0.0028108623504725346, 'slack': 0.024582616761705554} 127 0 None 1.03
+13 5 PASS {'systole:side1': 1} {'kind': 'systole:side1', 'energy_rig_E3': 0.32254937752578594, 'energy_rig_W': 0.1138502142645401, 'slack': 0.002675756494825654} 127 0 None 0.31
+13 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.5870194322829393, 'energy_rig_W': 0.2126170808358081, 'energy_E3': 0.5870194322829393, 'energy_W': 0.2126170808358081} 127 0 None 1.0
+13 4 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.22862420157690863, 'energy_rig_W': 0.08157078788373193, 'slack': 0.001985311140798388} 127 0 None 0.37
+13 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.3147919491750059, 'energy_rig_W': 0.11161544064393603, 'energy_E3': 0.3147919491750059, 'energy_W': 0.11161544064393603} 127 0 None 0.56
+13 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.23269021760867542, 'energy_rig_W': 0.08017702279745823, 'energy_E3': 0.23269021760867542, 'energy_W': 0.08017702279745823} 127 0 None 0.89
+13 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.17144351912042752, 'energy_rig_W': 0.057231518459916524, 'energy_E3': 0.17144351912042752, 'energy_W': 0.057231518459916524} 127 0 None 0.95
+13 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.17028521761472498, 'energy_rig_W': 0.055829289854007695, 'energy_E3': 0.17028521761472498, 'energy_W': 0.055829289854007695} 127 0 None 0.88
+13 5 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.23258482302397035, 'energy_rig_W': 0.07741970568595911, 'slack': 0.01154325067037317} 127 0 None 0.38
+13 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.06463362066846252, 'energy_rig_W': 0.01957469984398505, 'energy_E3': 0.06463362066846252, 'energy_W': 0.01957469984398505} 127 0 None 0.95
+12 2 PASS {'systole:side0': 1} {'kind': 'systole:side0', 'energy_rig_E3': 0.5307144647187914, 'energy_rig_W': 0.18670249723917692, 'slack': 0.021959515819121034} 559 0 None 2.29
+12 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.6733499156933629, 'energy_rig_W': 0.23164010927295786, 'energy_E3': 0.6733499156933629, 'energy_W': 0.23164010927295786} 559 0 None 3.29
+14 4 PASS {'Dcentre:D5*': 1} {'kind': 'Dcentre:D5*', 'energy_rig_E3': -0.5018893323008772, 'energy_rig_W': -0.16897723154067074, 'slack': 0.15081474117675328} 546 0 None 1.69
+14 4 PASS {'Dcentre:D5*': 1} {'kind': 'Dcentre:D5*', 'energy_rig_E3': -0.22932692961107232, 'energy_rig_W': -0.07610452128479764, 'slack': 0.10632055352879542} 546 0 None 1.62
+14 5 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.4245926329967386, 'energy_rig_W': 0.15363272239415343, 'slack': 0.019264433298847868} 546 0 None 1.68
+14 2 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.3137152328415881, 'energy_rig_W': 0.10984729611656073, 'slack': 0.011224230592368685} 546 0 None 1.71
+14 4 PASS {'Dcentre:D5*': 1} {'kind': 'Dcentre:D5*', 'energy_rig_E3': 0.12063319518414259, 'energy_rig_W': 0.041816077385268186, 'slack': 0.014770619781917717} 546 0 None 1.78
+14 5 PASS {'geo_mixture': 1} {'kind': 'geo_mixture', 'energy_rig_E3': 0.38959341453225355, 'energy_rig_W': 0.14053658317381504, 'slack': 0.024413651959122564} 546 0 None 1.7
+14 2 PASS {'mixture:E3': 1, 'mixture:W': 1} {'kind': None, 'energy_rig_E3': -0.12840547287778456, 'energy_rig_W': -0.04239242252820278, 'mix_E3': 0.07259275723452045, 'mix_W': 0.043340142716084516} 546 0 None 1.97
+14 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.4776205230030957, 'energy_rig_W': 0.17052456466439503, 'energy_E3': 0.4776205230030957, 'energy_W': 0.17052456466439503} 546 0 None 1.93
+14 2 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.2496354920646595, 'energy_rig_W': 0.0949646650471476, 'energy_E3': 0.2496354920646595, 'energy_W': 0.0949646650471476} 546 0 None 2.07
+14 2 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.10410518405948396, 'energy_rig_W': 0.027728988341276146, 'energy_E3': 0.10410518405948396, 'energy_W': 0.027728988341276146} 546 0 None 0.55
+14 5 PASS {'Dcentre:D5*': 1} {'kind': 'Dcentre:D5*', 'energy_rig_E3': 0.13047335109684596, 'energy_rig_W': 0.052904422684201355, 'slack': 0.040710286737097846} 546 0 None 1.65
+14 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.537858874465231, 'energy_rig_W': 0.18975022939303654, 'energy_E3': 0.537858874465231, 'energy_W': 0.18975022939303654} 546 0 None 0.58
+14 1 PASS {'mixture:E3': 1, 'mixture:W': 1} {'kind': None, 'energy_rig_E3': -0.2305938793530907, 'energy_rig_W': -0.07292948929444755, 'mix_E3': 0.017277825066385394, 'mix_W': 0.009666947179529178} 546 0 None 3.74
+14 5 PASS {'energy:E3': 1, 'energy:W': 1} {'kind': None, 'energy_rig_E3': 0.35337718036213994, 'energy_rig_W': 0.12397097999950349, 'energy_E3': 0.35337718036213994, 'energy_W': 0.12397097999950349} 546 0 None 3.3

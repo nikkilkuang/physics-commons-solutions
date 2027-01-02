@@ -1,0 +1,1 @@
+{"id": 29, "objective": "Wilson", "goal": "105/4", "N": 256, "lower_ct": 26.94240050767673, "origin_upper": 29.086323672823003, "nodes": 3673920, "leaves": 1839008, "open": 0, "vertices": 3928724, "grid_depth": 15, "slack": 8.784701321928878e-08, "build": 3.8028442161157727, "grid": 26.28727174922824}

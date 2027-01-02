@@ -1,0 +1,11 @@
+{
+  "objective": "E3",
+  "inputs": 197,
+  "hulls": 39,
+  "source_sha256": "5a7eae067c23bee730c2727d35cd3c43160da80e599c87c347d83394e829584f",
+  "squared_floor": 1,
+  "tested_coordinates": [
+    3237,
+    3237
+  ]
+}

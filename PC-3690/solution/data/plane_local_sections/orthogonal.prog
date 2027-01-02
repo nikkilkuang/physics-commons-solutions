@@ -1,0 +1,2 @@
+{'target': '1209/1000', 'closed': True, 'counts': Counter({'primal': 747, 'dual': 532}), 'nodes': 2557, 'depth': 36, 'seconds': 0.2073261709883809}
+{'nodes': 3103, 'leaves': Counter({'length': 1115, 'reduction': 437})}

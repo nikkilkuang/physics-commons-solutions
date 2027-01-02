@@ -1,0 +1,131 @@
+[
+  {
+    "chart": "Aext",
+    "index": -1,
+    "floor": "49/25",
+    "leaves": 14,
+    "multipliers": 67,
+    "vertex_inequalities": 924,
+    "rows": {
+      "dual": 56,
+      "away": 10,
+      "det_lower": 1
+    },
+    "largest_normalized_upper": -0.0004313448228279756,
+    "least_vertex_determinant": "129415792/282475249"
+  },
+  {
+    "chart": "D",
+    "index": 0,
+    "floor": "49/25",
+    "leaves": 6,
+    "multipliers": 12,
+    "vertex_inequalities": 606,
+    "rows": {
+      "dual": 10,
+      "volume": 1,
+      "shape": 1
+    },
+    "largest_normalized_upper": -0.0001426459078383897,
+    "least_vertex_determinant": "3/4"
+  },
+  {
+    "chart": "D",
+    "index": 1,
+    "floor": "49/25",
+    "leaves": 17,
+    "multipliers": 48,
+    "vertex_inequalities": 4086,
+    "rows": {
+      "dual": 43,
+      "volume": 1,
+      "shape": 1,
+      "away": 3
+    },
+    "largest_normalized_upper": -0.0029430624684121964,
+    "least_vertex_determinant": "2692008/5764801"
+  },
+  {
+    "chart": "D",
+    "index": 2,
+    "floor": "49/25",
+    "leaves": 22,
+    "multipliers": 101,
+    "vertex_inequalities": 11268,
+    "rows": {
+      "dual": 89,
+      "away": 4,
+      "det_lower": 4,
+      "volume": 2,
+      "shape": 2
+    },
+    "largest_normalized_upper": -0.0006058407832529917,
+    "least_vertex_determinant": "2692008/5764801"
+  },
+  {
+    "chart": "D",
+    "index": 3,
+    "floor": "49/25",
+    "leaves": 59,
+    "multipliers": 249,
+    "vertex_inequalities": 52782,
+    "rows": {
+      "dual": 218,
+      "shape": 6,
+      "volume": 5,
+      "away": 14,
+      "det_lower": 6
+    },
+    "largest_normalized_upper": -1.797536532500115e-06,
+    "least_vertex_determinant": "2692008/5764801"
+  },
+  {
+    "chart": "D",
+    "index": 4,
+    "floor": "49/25",
+    "leaves": 44,
+    "multipliers": 172,
+    "vertex_inequalities": 26892,
+    "rows": {
+      "dual": 155,
+      "volume": 2,
+      "shape": 1,
+      "away": 14
+    },
+    "largest_normalized_upper": -0.00019397989073107464,
+    "least_vertex_determinant": "2692008/5764801"
+  },
+  {
+    "chart": "D",
+    "index": 5,
+    "floor": "49/25",
+    "leaves": 26,
+    "multipliers": 122,
+    "vertex_inequalities": 16164,
+    "rows": {
+      "dual": 108,
+      "away": 5,
+      "det_lower": 5,
+      "volume": 2,
+      "shape": 2
+    },
+    "largest_normalized_upper": -0.0005179387804606993,
+    "least_vertex_determinant": "2692008/5764801"
+  },
+  {
+    "chart": "D",
+    "index": 6,
+    "floor": "49/25",
+    "leaves": 181,
+    "multipliers": 972,
+    "vertex_inequalities": 237954,
+    "rows": {
+      "dual": 799,
+      "away": 141,
+      "volume": 15,
+      "shape": 17
+    },
+    "largest_normalized_upper": -5.6997866114259024e-05,
+    "least_vertex_determinant": "2692008/5764801"
+  }
+]

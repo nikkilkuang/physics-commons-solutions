@@ -1,0 +1,463 @@
+{
+  "geometry": {
+    "halfspaces": 400,
+    "switched_matrices": 8,
+    "congruences": 2,
+    "linear_gates": 3
+  },
+  "records": [
+    {
+      "objective": "Wilson",
+      "orientation": 0,
+      "band": [
+        ".039",
+        ".14"
+      ],
+      "witness": "just_d_Wilson_0_0.039_0.14_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 37515,
+      "lower": 26.23154945881453,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 1,
+      "band": [
+        ".039",
+        ".14"
+      ],
+      "witness": "just_d_Wilson_1_0.039_0.14_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 45855,
+      "lower": 26.23154986908651,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 0,
+      "band": [
+        ".039",
+        ".14"
+      ],
+      "witness": "just_d_E3_0_0.039_0.14_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 82129,
+      "lower": 68.83109014299373,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 1,
+      "band": [
+        ".039",
+        ".14"
+      ],
+      "witness": "just_d_E3_1_0.039_0.14_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 55061,
+      "lower": 68.83109028447846,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 0,
+      "band": [
+        ".14",
+        ".28"
+      ],
+      "witness": "just_d_Wilson_0_0.14_0.28_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 415,
+      "lower": 26.231549326972175,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 1,
+      "band": [
+        ".14",
+        ".28"
+      ],
+      "witness": "just_d_Wilson_1_0.14_0.28_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 433,
+      "lower": 26.23154964318742,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 0,
+      "band": [
+        ".14",
+        ".28"
+      ],
+      "witness": "just_d_E3_0_0.14_0.28_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 397,
+      "lower": 68.83109071064395,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 1,
+      "band": [
+        ".14",
+        ".28"
+      ],
+      "witness": "just_d_E3_1_0.14_0.28_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 283,
+      "lower": 68.8310910837049,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 0,
+      "band": [
+        ".28",
+        ".44"
+      ],
+      "witness": "just_d_Wilson_0_0.28_0.44_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 847,
+      "lower": 26.23154966337429,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 1,
+      "band": [
+        ".28",
+        ".44"
+      ],
+      "witness": "just_d_Wilson_1_0.28_0.44_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 805,
+      "lower": 26.231549445351103,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 0,
+      "band": [
+        ".28",
+        ".44"
+      ],
+      "witness": "just_d_E3_0_0.28_0.44_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 1513,
+      "lower": 68.83109021256364,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 1,
+      "band": [
+        ".28",
+        ".44"
+      ],
+      "witness": "just_d_E3_1_0.28_0.44_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 349,
+      "lower": 68.83109021954759,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 0,
+      "band": [
+        ".44",
+        ".56"
+      ],
+      "witness": "just_d_Wilson_0_0.44_0.56_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 365,
+      "lower": 26.231549367790794,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 1,
+      "band": [
+        ".44",
+        ".56"
+      ],
+      "witness": "just_d_Wilson_1_0.44_0.56_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 341,
+      "lower": 26.231549109114177,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 0,
+      "band": [
+        ".44",
+        ".56"
+      ],
+      "witness": "just_d_E3_0_0.44_0.56_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 2309,
+      "lower": 68.83109063789615,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 1,
+      "band": [
+        ".44",
+        ".56"
+      ],
+      "witness": "just_d_E3_1_0.44_0.56_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 2843,
+      "lower": 68.83109072536479,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 0,
+      "band": [
+        ".56",
+        ".65"
+      ],
+      "witness": "just_d_Wilson_0_0.56_0.65_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 2953,
+      "lower": 26.231549449602102,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 1,
+      "band": [
+        ".56",
+        ".65"
+      ],
+      "witness": "just_d_Wilson_1_0.56_0.65_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 3539,
+      "lower": 26.23154945308616,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 0,
+      "band": [
+        ".56",
+        ".65"
+      ],
+      "witness": "just_d_E3_0_0.56_0.65_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 15443,
+      "lower": 68.83109019358596,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 1,
+      "band": [
+        ".56",
+        ".65"
+      ],
+      "witness": "just_d_E3_1_0.56_0.65_97_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 15279,
+      "lower": 68.83109094887931,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 0,
+      "band": [
+        ".65",
+        ".70"
+      ],
+      "witness": "just_d_Wilson_0_0.65_0.7_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 43749,
+      "lower": 26.23154961487572,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 1,
+      "band": [
+        ".65",
+        ".70"
+      ],
+      "witness": "just_d_Wilson_1_0.65_0.7_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 44595,
+      "lower": 26.231549139244045,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 0,
+      "band": [
+        ".65",
+        ".70"
+      ],
+      "witness": "just_d_E3_0_0.65_0.7_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 57955,
+      "lower": 68.83109056027347,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 1,
+      "band": [
+        ".65",
+        ".70"
+      ],
+      "witness": "just_d_E3_1_0.65_0.7_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 60597,
+      "lower": 68.83109097992325,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 0,
+      "band": [
+        ".70",
+        ".74"
+      ],
+      "witness": "just_d_Wilson_0_0.7_0.74_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 49347,
+      "lower": 26.23154999282558,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 1,
+      "band": [
+        ".70",
+        ".74"
+      ],
+      "witness": "just_d_Wilson_1_0.7_0.74_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 35671,
+      "lower": 26.231549958604074,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 0,
+      "band": [
+        ".70",
+        ".74"
+      ],
+      "witness": "just_d_E3_0_0.7_0.74_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 159085,
+      "lower": 68.83109038675501,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 1,
+      "band": [
+        ".70",
+        ".74"
+      ],
+      "witness": "just_d_E3_1_0.7_0.74_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 229341,
+      "lower": 68.83109055600283,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 0,
+      "band": [
+        ".74",
+        ".76"
+      ],
+      "witness": "just_d_Wilson_0_0.74_0.76_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 132613,
+      "lower": 26.231549659801896,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "Wilson",
+      "orientation": 1,
+      "band": [
+        ".74",
+        ".76"
+      ],
+      "witness": "just_d_Wilson_1_0.74_0.76_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 170933,
+      "lower": 26.2315500169195,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 0,
+      "band": [
+        ".74",
+        ".76"
+      ],
+      "witness": "just_d_E3_0_0.74_0.76_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 429047,
+      "lower": 68.83109087427589,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    },
+    {
+      "objective": "E3",
+      "orientation": 1,
+      "band": [
+        ".74",
+        ".76"
+      ],
+      "witness": "just_d_E3_1_0.74_0.76_145_7_1.0039_tight_conditioned_mesh_area1.00195_dual.json",
+      "nodes": 793731,
+      "lower": 68.83109081524498,
+      "gamma_tests": 16,
+      "spectral_terms": 38,
+      "moments": 166
+    }
+  ],
+  "lines_at_rectangle_corners": 6692720,
+  "two_value_spectral_tests": 26712,
+  "log_radius": "[0.85108136771538490923952680817578961243215514616905 +/- 5.22e-51]",
+  "spectral_nodes": 2475338,
+  "direct_gamma": 512
+}

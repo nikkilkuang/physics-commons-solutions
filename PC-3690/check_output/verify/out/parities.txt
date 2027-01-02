@@ -1,0 +1,1 @@
+{'total_vertices': 196, 'coordinate_intervals': 165, 'exact_product_tests': 120, 'log_grid': 281474976710656}

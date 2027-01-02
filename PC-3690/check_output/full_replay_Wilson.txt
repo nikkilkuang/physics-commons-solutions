@@ -1,0 +1,7 @@
+replay.sh marked-Wilson (from a new empty copy of the materials; Python 3.12.16 with requirements.txt, compiler zig (Zig 0.14.1 from PyPI); 16 single-threaded jobs, run at the same time as the 16 of the other marked forest, on 32 cores of one shared node; OMP/BLAS threads 1)
+exit code: 0
+records matched: 4980 of 4980 (mismatches: 0)
+visits (tree nodes) replayed: 38,496,809
+core time of the replayed records: 48,009.3 s = 13.34 core-hours (the run's recorded time of the same records: 16.13 core-hours)
+wall time of replay.sh (unpacking, builds and replays): 3,223 s = 0.90 h
+per-record results: full_replay/Wilson/records.jsonl (4980 lines); summary: full_replay/Wilson/summary.json; output of replay.sh: full_replay/Wilson/replay.log

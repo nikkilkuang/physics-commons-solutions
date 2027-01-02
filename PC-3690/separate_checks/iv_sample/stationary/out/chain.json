@@ -1,0 +1,898 @@
+[
+ {
+  "objective": "Wilson",
+  "orientation": 0,
+  "band": [
+   ".039",
+   ".14"
+  ],
+  "key": "just_d_Wilson_0_0.039_0.14_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   11136.823174927657,
+   11136.82317492766
+  ],
+  "base_width": 3.637978807091713e-12,
+  "scalar_e": 38.12538370766498,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": -11096.255488541758,
+  "loss_theirs": 0.8469186347486021,
+  "loss_mine_upper": 0.8469186347478647,
+  "loss_diff": -7.374016888079504e-13,
+  "spectral_d": "-25807301/500000",
+  "spectral_nodes": 37515,
+  "spectral_open": 0,
+  "L_record": 26.231549458814534,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231549458815273,
+  "margin_record": 2.0366814534788357e-05,
+  "margin_mine": 2.0366815272190047e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 1,
+  "band": [
+   ".039",
+   ".14"
+  ],
+  "key": "just_d_Wilson_1_0.039_0.14_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   9862.758742820944,
+   9862.758742820948
+  ],
+  "base_width": 3.637978807091713e-12,
+  "scalar_e": 25.031164555466603,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": -9821.725478103352,
+  "loss_theirs": 0.8345084039731382,
+  "loss_mine_upper": 0.8345084039724132,
+  "loss_diff": -7.24962729063949e-13,
+  "spectral_d": "-38998371/1000000",
+  "spectral_nodes": 45855,
+  "spectral_open": 0,
+  "L_record": 26.231549869086514,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231549869087242,
+  "margin_record": 2.0777086515842028e-05,
+  "margin_mine": 2.0777087240804758e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 0,
+  "band": [
+   ".039",
+   ".14"
+  ],
+  "key": "just_d_E3_0_0.039_0.14_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   -39191.513014048025,
+   -39191.51301404801
+  ],
+  "base_width": 1.4551915228366852e-11,
+  "scalar_e": 96.26349945642257,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 39293.14296070636,
+  "loss_theirs": 1.7644559717646218,
+  "loss_mine_upper": 1.764455971763229,
+  "loss_diff": -1.3926572889210257e-12,
+  "spectral_d": "-1272979/10000",
+  "spectral_nodes": 82129,
+  "spectral_open": 0,
+  "L_record": 68.83109014299374,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109014299514,
+  "margin_record": 2.0015993745575968e-05,
+  "margin_mine": 2.001599513823326e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 1,
+  "band": [
+   ".039",
+   ".14"
+  ],
+  "key": "just_d_E3_1_0.039_0.14_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   -72368.33382811742,
+   -72368.3338281174
+  ],
+  "base_width": 2.9103830456733704e-11,
+  "scalar_e": 185.06472611671052,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 72487.65481999003,
+  "loss_theirs": 2.695495704832207,
+  "loss_mine_upper": 2.6954957048300985,
+  "loss_diff": -2.1083518489332862e-12,
+  "spectral_d": "-58214783/250000",
+  "spectral_nodes": 55061,
+  "spectral_open": 0,
+  "L_record": 68.83109028447848,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109028448058,
+  "margin_record": 2.0157478479703087e-05,
+  "margin_mine": 2.0157480588054938e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 0,
+  "band": [
+   ".14",
+   ".28"
+  ],
+  "key": "just_d_Wilson_0_0.14_0.28_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.74767409693373,
+   25.747674096933736
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0007242351998537622,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.5383564502755157,
+  "loss_theirs": 4.498503721124503e-05,
+  "loss_mine_upper": 4.498503721115169e-05,
+  "loss_diff": -9.334095469802212e-17,
+  "spectral_d": "-3357/62500",
+  "spectral_nodes": 415,
+  "spectral_open": 0,
+  "L_record": 26.23154932697218,
+  "L_record_equals_sum": true,
+  "L_mine": 26.23154932697218,
+  "margin_record": 2.0234972179256368e-05,
+  "margin_mine": 2.0234972179349708e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 1,
+  "band": [
+   ".14",
+   ".28"
+  ],
+  "key": "just_d_Wilson_1_0.14_0.28_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.772458743286712,
+   25.77245874328672
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0007912679309158458,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.5133478976792104,
+  "loss_theirs": 5.772984758269134e-05,
+  "loss_mine_upper": 5.7729847582571554e-05,
+  "loss_diff": -1.1978488300065958e-16,
+  "spectral_d": "-1669/31250",
+  "spectral_nodes": 433,
+  "spectral_open": 0,
+  "L_record": 26.231549643187424,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231549643187424,
+  "margin_record": 2.0551187424325324e-05,
+  "margin_mine": 2.055118742444511e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 0,
+  "band": [
+   ".14",
+   ".28"
+  ],
+  "key": "just_d_E3_0_0.14_0.28_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.47297843638135,
+   67.47297843638138
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.0012380386458046037,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.5072500521160714,
+  "loss_theirs": 0.00011873920765926075,
+  "loss_mine_upper": 0.00011873920765901436,
+  "loss_diff": -2.4638658529090806e-16,
+  "spectral_d": "-147781/1000000",
+  "spectral_nodes": 397,
+  "spectral_open": 0,
+  "L_record": 68.83109071064396,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109071064396,
+  "margin_record": 2.058364396120467e-05,
+  "margin_mine": 2.0583643961451054e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 1,
+  "band": [
+   ".14",
+   ".28"
+  ],
+  "key": "just_d_E3_1_0.14_0.28_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.70753581094874,
+   67.70753581094877
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.0010432930266284822,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.2754362609441872,
+  "loss_theirs": 0.00012269516137467014,
+  "loss_mine_upper": 0.00012269516137441562,
+  "loss_diff": -2.5452687170390764e-16,
+  "spectral_d": "-30143/200000",
+  "spectral_nodes": 283,
+  "spectral_open": 0,
+  "L_record": 68.83109108370492,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109108370492,
+  "margin_record": 2.0956704925192275e-05,
+  "margin_mine": 2.0956704925446802e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 0,
+  "band": [
+   ".28",
+   ".44"
+  ],
+  "key": "just_d_Wilson_0_0.28_0.44_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.759779855142895,
+   25.759779855142902
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0006991694851047928,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.525026921749006,
+  "loss_theirs": 5.4944032499740334e-05,
+  "loss_mine_upper": 5.494403249967521e-05,
+  "loss_diff": -6.512088480967775e-17,
+  "spectral_d": "-52503/1000000",
+  "spectral_nodes": 847,
+  "spectral_open": 0,
+  "L_record": 26.231549663374295,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231549663374295,
+  "margin_record": 2.05713742966523e-05,
+  "margin_mine": 2.0571374296717423e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 1,
+  "band": [
+   ".28",
+   ".44"
+  ],
+  "key": "just_d_Wilson_1_0.28_0.44_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.709851641034568,
+   25.709851641034575
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0006961892614634986,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.5737612751264868,
+  "loss_theirs": 0.0001452815484839358,
+  "loss_mine_upper": 0.00014528154848376362,
+  "loss_diff": -1.7218644301902545e-16,
+  "spectral_d": "-25611/500000",
+  "spectral_nodes": 805,
+  "spectral_open": 0,
+  "L_record": 26.231549445351106,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231549445351106,
+  "margin_record": 2.0353351107462792e-05,
+  "margin_mine": 2.035335110763498e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 0,
+  "band": [
+   ".28",
+   ".44"
+  ],
+  "key": "just_d_E3_0_0.28_0.44_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.4544151235613,
+   67.45441512356133
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.0011007249716650472,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.5207198593920652,
+  "loss_theirs": 0.00013504541805428464,
+  "loss_mine_upper": 0.00013504541805412464,
+  "loss_diff": -1.5998451806989162e-16,
+  "spectral_d": "-142809/1000000",
+  "spectral_nodes": 1513,
+  "spectral_open": 0,
+  "L_record": 68.83109021256365,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109021256365,
+  "margin_record": 2.0085563650118477e-05,
+  "margin_mine": 2.008556365027846e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 1,
+  "band": [
+   ".28",
+   ".44"
+  ],
+  "key": "just_d_E3_1_0.28_0.44_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.74787226936046,
+   67.74787226936049
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.0011451492052368835,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.2297262441925907,
+  "loss_theirs": 0.00023714480020424754,
+  "loss_mine_upper": 0.00023714480020396657,
+  "loss_diff": -2.809761159413985e-16,
+  "spectral_d": "-72563/500000",
+  "spectral_nodes": 349,
+  "spectral_open": 0,
+  "L_record": 68.8310902195476,
+  "L_record_equals_sum": true,
+  "L_mine": 68.8310902195476,
+  "margin_record": 2.0092547606174968e-05,
+  "margin_mine": 2.0092547606455942e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 0,
+  "band": [
+   ".44",
+   ".56"
+  ],
+  "key": "just_d_Wilson_0_0.44_0.56_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.910051059827587,
+   25.910051059827595
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0008556477763678419,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.3644005687603433,
+  "loss_theirs": 0.00018061302076590838,
+  "loss_mine_upper": 0.00018061302076569647,
+  "loss_diff": -2.1190599179360448e-16,
+  "spectral_d": "-20933/500000",
+  "spectral_nodes": 365,
+  "spectral_open": 0,
+  "L_record": 26.231549367790798,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231549367790798,
+  "margin_record": 2.0275790797082465e-05,
+  "margin_mine": 2.027579079729437e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 1,
+  "band": [
+   ".44",
+   ".56"
+  ],
+  "key": "just_d_Wilson_1_0.44_0.56_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.847608080423022,
+   25.84760808042303
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0008618888953419489,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.4270021523632824,
+  "loss_theirs": 7.223477678142895e-05,
+  "loss_mine_upper": 7.223477678134416e-05,
+  "loss_diff": -8.478159286035101e-17,
+  "spectral_d": "-42127/1000000",
+  "spectral_nodes": 341,
+  "spectral_open": 0,
+  "L_record": 26.23154910911418,
+  "L_record_equals_sum": true,
+  "L_mine": 26.23154910911418,
+  "margin_record": 2.001711418112889e-05,
+  "margin_mine": 2.0017114181213673e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 0,
+  "band": [
+   ".44",
+   ".56"
+  ],
+  "key": "just_d_E3_0_0.44_0.56_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.5605084432551,
+   67.56050844325513
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.0016400462191139584,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.3849941410429474,
+  "loss_theirs": 0.00016790018276471283,
+  "loss_mine_upper": 0.00016790018276451575,
+  "loss_diff": -1.9706782379109175e-16,
+  "spectral_d": "-28151/250000",
+  "spectral_nodes": 2309,
+  "spectral_open": 0,
+  "L_record": 68.83109063789617,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109063789617,
+  "margin_record": 2.0510896171035352e-05,
+  "margin_mine": 2.051089617123242e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 1,
+  "band": [
+   ".44",
+   ".56"
+  ],
+  "key": "just_d_E3_1_0.44_0.56_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.71470691143631,
+   67.71470691143634
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.0016529188054792466,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.2273659212438375,
+  "loss_theirs": 0.00021018850986675238,
+  "loss_mine_upper": 0.00021018850986650577,
+  "loss_diff": -2.4662514744016363e-16,
+  "spectral_d": "-109119/1000000",
+  "spectral_nodes": 2843,
+  "spectral_open": 0,
+  "L_record": 68.8310907253648,
+  "L_record_equals_sum": true,
+  "L_mine": 68.8310907253648,
+  "margin_record": 2.059836480056969e-05,
+  "margin_mine": 2.0598364800816316e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 0,
+  "band": [
+   ".56",
+   ".65"
+  ],
+  "key": "just_d_Wilson_0_0.56_0.65_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.844087645925125,
+   25.844087645925132
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0009628993018982956,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.41765640778334157,
+  "loss_theirs": 0.00019670480446127826,
+  "loss_mine_upper": 0.00019670480446109026,
+  "loss_diff": -1.8800841738557135e-16,
+  "spectral_d": "-5807/200000",
+  "spectral_nodes": 2953,
+  "spectral_open": 0,
+  "L_record": 26.231549449602106,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231549449602106,
+  "margin_record": 2.0357602106958403e-05,
+  "margin_mine": 2.035760210714641e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 1,
+  "band": [
+   ".56",
+   ".65"
+  ],
+  "key": "just_d_Wilson_1_0.56_0.65_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.81702156875679,
+   25.817021568756797
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0009923036462473138,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.4453131610700544,
+  "loss_theirs": 0.00022697309443188527,
+  "loss_mine_upper": 0.00022697309443166832,
+  "loss_diff": -2.1696027790653538e-16,
+  "spectral_d": "-14783/500000",
+  "spectral_nodes": 3539,
+  "spectral_open": 0,
+  "L_record": 26.231549453086163,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231549453086163,
+  "margin_record": 2.036108616489789e-05,
+  "margin_mine": 2.036108616511485e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 0,
+  "band": [
+   ".56",
+   ".65"
+  ],
+  "key": "just_d_E3_0_0.56_0.65_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.51809213335588,
+   67.5180921333559
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.001971389910948623,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.3907715888318937,
+  "loss_theirs": 0.00025813869084659433,
+  "loss_mine_upper": 0.00025813869084634767,
+  "loss_diff": -2.466670001985096e-16,
+  "spectral_d": "-9443/125000",
+  "spectral_nodes": 15443,
+  "spectral_open": 0,
+  "L_record": 68.83109019358598,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109019358598,
+  "margin_record": 2.006658597705646e-05,
+  "margin_mine": 2.0066585977303126e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 1,
+  "band": [
+   ".56",
+   ".65"
+  ],
+  "key": "just_d_E3_1_0.56_0.65_97_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.6536354694599,
+   67.65363546945993
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.0019660676109696045,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.2499264814964228,
+  "loss_theirs": 0.00035293446602817504,
+  "loss_mine_upper": 0.00035293446602783775,
+  "loss_diff": -3.372751745987962e-16,
+  "spectral_d": "-8769/125000",
+  "spectral_nodes": 15279,
+  "spectral_open": 0,
+  "L_record": 68.83109094887932,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109094887932,
+  "margin_record": 2.08218793249035e-05,
+  "margin_mine": 2.0821879325240778e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 0,
+  "band": [
+   ".65",
+   ".70"
+  ],
+  "key": "just_d_Wilson_0_0.65_0.7_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.834338071496294,
+   25.8343380714963
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0007041414271664018,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.418890550081403,
+  "loss_theirs": 8.986527480509504e-05,
+  "loss_mine_upper": 8.986527480504517e-05,
+  "loss_diff": -4.986608523760124e-17,
+  "spectral_d": "-4177/200000",
+  "spectral_nodes": 43749,
+  "spectral_open": 0,
+  "L_record": 26.231549614875725,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231549614875725,
+  "margin_record": 2.0522875725553835e-05,
+  "margin_mine": 2.05228757256037e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 1,
+  "band": [
+   ".65",
+   ".70"
+  ],
+  "key": "just_d_Wilson_1_0.65_0.7_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.808848078157034,
+   25.80884807815704
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0007579980775859064,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.4452603274155555,
+  "loss_theirs": 8.826825095343028e-05,
+  "loss_mine_upper": 8.82682509533813e-05,
+  "loss_diff": -4.898264872487182e-17,
+  "spectral_d": "-21713/1000000",
+  "spectral_nodes": 44595,
+  "spectral_open": 0,
+  "L_record": 26.23154913924405,
+  "L_record_equals_sum": true,
+  "L_mine": 26.23154913924405,
+  "margin_record": 2.004724405010569e-05,
+  "margin_mine": 2.004724405015467e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 0,
+  "band": [
+   ".65",
+   ".70"
+  ],
+  "key": "just_d_E3_0_0.65_0.7_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.57181791690924,
+   67.57181791690927
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.0012776896514036884,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.3117316482626014,
+  "loss_theirs": 0.0003243152469609242,
+  "loss_mine_upper": 0.00032431524696074443,
+  "loss_diff": -1.7976255356235962e-16,
+  "spectral_d": "-50857/1000000",
+  "spectral_nodes": 57955,
+  "spectral_open": 0,
+  "L_record": 68.83109056027348,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109056027348,
+  "margin_record": 2.043327347609639e-05,
+  "margin_mine": 2.043327347627615e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 1,
+  "band": [
+   ".65",
+   ".70"
+  ],
+  "key": "just_d_E3_1_0.65_0.7_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.63456361720493,
+   67.63456361720496
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.0012521918947201028,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.2427917638068162,
+  "loss_theirs": 0.0005262091937679722,
+  "loss_mine_upper": 0.0005262091937676805,
+  "loss_diff": -2.9166029178315143e-16,
+  "spectral_d": "-22243/500000",
+  "spectral_nodes": 60597,
+  "spectral_open": 0,
+  "L_record": 68.83109097992326,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109097992326,
+  "margin_record": 2.0852923260632066e-05,
+  "margin_mine": 2.0852923260923727e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 0,
+  "band": [
+   ".70",
+   ".74"
+  ],
+  "key": "just_d_Wilson_0_0.7_0.74_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.868457424295332,
+   25.86845742429534
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0007584290963351483,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.3769701770444705,
+  "loss_theirs": 0.0004531794178828562,
+  "loss_mine_upper": 0.000453179417882521,
+  "loss_diff": -3.351493215217885e-16,
+  "spectral_d": "-6333/500000",
+  "spectral_nodes": 49347,
+  "spectral_open": 0,
+  "L_record": 26.231549992825585,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231549992825585,
+  "margin_record": 2.0900825584979205e-05,
+  "margin_mine": 2.0900825585314352e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 1,
+  "band": [
+   ".70",
+   ".74"
+  ],
+  "key": "just_d_Wilson_1_0.7_0.74_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.786114204567337,
+   25.786114204567344
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0007484635918407432,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.4604600815588936,
+  "loss_theirs": 0.0005438639303140273,
+  "loss_mine_upper": 0.0005438639303136251,
+  "loss_diff": -4.0224036027290593e-16,
+  "spectral_d": "-3433/250000",
+  "spectral_nodes": 35671,
+  "spectral_open": 0,
+  "L_record": 26.231549958604077,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231549958604077,
+  "margin_record": 2.0866604075693367e-05,
+  "margin_mine": 2.086660407609561e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 0,
+  "band": [
+   ".70",
+   ".74"
+  ],
+  "key": "just_d_E3_0_0.7_0.74_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.60870012921765,
+   67.60870012921768
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.001395353203805739,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.2528366613374182,
+  "loss_theirs": 0.0005460505962423694,
+  "loss_mine_upper": 0.0005460505962419654,
+  "loss_diff": -4.0401164961569683e-16,
+  "spectral_d": "-5701/200000",
+  "spectral_nodes": 159085,
+  "spectral_open": 0,
+  "L_record": 68.83109038675502,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109038675502,
+  "margin_record": 2.0259755022425793e-05,
+  "margin_mine": 2.0259755022829804e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 1,
+  "band": [
+   ".70",
+   ".74"
+  ],
+  "key": "just_d_E3_1_0.7_0.74_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.61700431799645,
+   67.61700431799648
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.0013622461713278119,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.2379660278416873,
+  "loss_theirs": 0.0007185436639503951,
+  "loss_mine_upper": 0.0007185436639498636,
+  "loss_diff": -5.315115017939527e-16,
+  "spectral_d": "-21799/1000000",
+  "spectral_nodes": 229341,
+  "spectral_open": 0,
+  "L_record": 68.83109055600285,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109055600286,
+  "margin_record": 2.0429002855652235e-05,
+  "margin_mine": 2.042900285618375e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 0,
+  "band": [
+   ".74",
+   ".76"
+  ],
+  "key": "just_d_Wilson_0_0.74_0.76_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.81422491729131,
+   25.814224917291316
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.0007608645676920983,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.4271706821253426,
+  "loss_theirs": 0.0005140750470593781,
+  "loss_mine_upper": 0.0005140750470589712,
+  "loss_diff": -4.068637483719725e-16,
+  "spectral_d": "-8571/1000000",
+  "spectral_nodes": 132613,
+  "spectral_open": 0,
+  "L_record": 26.2315496598019,
+  "L_record_equals_sum": true,
+  "L_mine": 26.2315496598019,
+  "margin_record": 2.056780190008864e-05,
+  "margin_mine": 2.0567801900495504e-05
+ },
+ {
+  "objective": "Wilson",
+  "orientation": 1,
+  "band": [
+   ".74",
+   ".76"
+  ],
+  "key": "just_d_Wilson_1_0.74_0.76_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   25.805535674693107,
+   25.805535674693115
+  ],
+  "base_width": 7.105427357601002e-15,
+  "scalar_e": -0.000789540883370235,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 0.4374458712284934,
+  "loss_theirs": 0.0002719881187280617,
+  "loss_mine_upper": 0.0002719881187278463,
+  "loss_diff": -2.1539418060773358e-16,
+  "spectral_d": "-1037/100000",
+  "spectral_nodes": 170933,
+  "spectral_open": 0,
+  "L_record": 26.231550016919503,
+  "L_record_equals_sum": true,
+  "L_mine": 26.231550016919503,
+  "margin_record": 2.092491950254988e-05,
+  "margin_mine": 2.0924919502765278e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 0,
+  "band": [
+   ".74",
+   ".76"
+  ],
+  "key": "just_d_E3_0_0.74_0.76_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.5606827396471,
+   67.56068273964713
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.0013961645704127943,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.289507314191194,
+  "loss_theirs": 0.0006680149919848157,
+  "loss_mine_upper": 0.0006680149919842869,
+  "loss_diff": -5.288265867151282e-16,
+  "spectral_d": "-3407/200000",
+  "spectral_nodes": 429047,
+  "spectral_open": 0,
+  "L_record": 68.8310908742759,
+  "L_record_equals_sum": true,
+  "L_mine": 68.8310908742759,
+  "margin_record": 2.0747275902326745e-05,
+  "margin_mine": 2.074727590285557e-05
+ },
+ {
+  "objective": "E3",
+  "orientation": 1,
+  "band": [
+   ".74",
+   ".76"
+  ],
+  "key": "just_d_E3_1_0.74_0.76_145_7_1.0039_tight_conditioned_mesh_area1.00195",
+  "base": [
+   67.59108845793928,
+   67.5910884579393
+  ],
+  "base_width": 2.842170943040401e-14,
+  "scalar_e": -0.001404648856733874,
+  "scalar_e_le_shell_sum": true,
+  "moment_constant": 1.2522831388052076,
+  "loss_theirs": 0.0005061326427570107,
+  "loss_mine_upper": 0.0005061326427566099,
+  "loss_diff": -4.006662322567307e-16,
+  "spectral_d": "-1037/100000",
+  "spectral_nodes": 793731,
+  "spectral_open": 0,
+  "L_record": 68.83109081524499,
+  "L_record_equals_sum": true,
+  "L_mine": 68.83109081524499,
+  "margin_record": 2.0688244995293952e-05,
+  "margin_mine": 2.068824499569462e-05
+ }
+]

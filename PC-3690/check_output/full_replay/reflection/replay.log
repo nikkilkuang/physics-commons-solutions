@@ -1,0 +1,6 @@
+unpacked 34446 files; 38655 files identical to the run, 7 edited text files; 0 problems
+unpacked 56 chart input files from 3 parts; 0 problems
+{"records": 2369, "compiler": "zig", "builds": {"batch_v2": {"executable_sha256": "188568d787c1a4e0ccc9849cd2ad79ca55ba6321d76142b256fefa24f3f23e97", "original_executable": "a9e900a353b955c7135f5e4718069b38fef9017ed02c3a889f696028ec265268", "compile_seconds": 5.1}, "batch_resume": {"executable_sha256": "d3114039084dc0af62b39ac7f9bfae133865b72c688163f5cda5ac1040e9e61f", "original_executable": "c87446a7e54d7dfd0d3501f3b80a89462f7ee4d5f69fc5ab46a383b9ae538c53", "compile_seconds": 3.5}, "batch_rational": {"executable_sha256": "b1813d89dd66b462dce12c36074a89d7116404a97f165c5666288ede93348996", "original_executable": "6a40907d2575d3979c6d2885a23eafd5f694f675b0924ec0899f07e4ce0ec160", "compile_seconds": 3.9}, "batch_vertices": {"executable_sha256": "ad90c39ee22ec06e1cca2f859c3ea443ca412ad426c5077e63a79fcbf137f579", "original_executable": "01bb5a874af01495bb738829050022864d0ed7a795da79f4f11fec9cc139b1c7", "compile_seconds": 3.8}}}
+{"compiler": "zig", "records": 2369, "replayed": 2369, "matched": 2369, "skipped_after_mismatch": 0, "nodes": 566827887, "seconds": 82964.1, "stored_seconds": 91694.3, "wall_seconds": 2941.4, "mismatches": []}
+replay.sh reflection-all: all selected records match
+replay_exit=0 wall_seconds=3103

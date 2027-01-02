@@ -1,0 +1,33 @@
+{
+  "records": 4980,
+  "builds": {
+    "first": 1012,
+    "vertices": 442,
+    "convex7": 2895,
+    "shifted": 213,
+    "pooled": 418
+  },
+  "executables": {
+    "first": "172e7354bb620b6b0dde4cdab4d72f24ce4a59487543ffa331aecc75579e60b1",
+    "vertices": "fd18df0013f5c17e7a643decfabe938aeed8e33a817ab3280b8f9e6a055485b9",
+    "convex7": "03dcfa8badd0771f548601da5ff4c807535f773690514f69c635aa0d033f3c4e",
+    "pooled": "0efa04ab4e7da0aedcf5b9de718b3c776a6484e9f450e2138ddf90da81e096c5",
+    "shifted": "58a797be0cc2f289040db1e030897ae27a87086bcb1e72befc31df29194aa976"
+  },
+  "consumed_inputs": 31053,
+  "nodes": 38496809,
+  "retained_boxes": 31052,
+  "terminal_unjoined": 0,
+  "depth": 102,
+  "leaf_counts": [
+    0,
+    2622,
+    600446,
+    21074,
+    4522224,
+    4620297,
+    9466216,
+    0,
+    31052
+  ]
+}

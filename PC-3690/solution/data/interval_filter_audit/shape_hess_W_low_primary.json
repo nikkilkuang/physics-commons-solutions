@@ -1,0 +1,139 @@
+{
+  "name": "shape_hess_W_low",
+  "method": "primary",
+  "result": {
+    "objective": "Wilson",
+    "upper": 18.000003193158687,
+    "covers": [
+      {
+        "slot": 0,
+        "sector": "axis",
+        "left": 3.632466505713198,
+        "tail": 24,
+        "tail_loss": 5e-324,
+        "count": 35,
+        "least": 0.02778174988734473
+      },
+      {
+        "slot": 0,
+        "sector": "cross",
+        "left": 3.632466505713198,
+        "tail": 24,
+        "tail_loss": 5e-324,
+        "count": 27,
+        "least": 0.017256760592926666
+      },
+      {
+        "slot": 0,
+        "sector": "outside",
+        "left": 3.632466505713198,
+        "tail": 24,
+        "tail_loss": 5e-324,
+        "count": 77,
+        "least": 0.00672873138879575
+      },
+      {
+        "slot": 1,
+        "sector": "axis",
+        "left": 3.632466505713198,
+        "tail": 40,
+        "tail_loss": 6.884582612892688e-07,
+        "count": 35,
+        "least": 0.012610094545276989
+      },
+      {
+        "slot": 1,
+        "sector": "cross",
+        "left": 3.632466505713198,
+        "tail": 40,
+        "tail_loss": 2.412065014463389e-06,
+        "count": 27,
+        "least": 0.03340243977597539
+      },
+      {
+        "slot": 1,
+        "sector": "outside",
+        "left": 3.632466505713198,
+        "tail": 40,
+        "tail_loss": 9.263540939017676e-08,
+        "count": 53,
+        "least": 0.0001001419438896797
+      },
+      {
+        "slot": 2,
+        "sector": "axis",
+        "left": 7.166758241001715,
+        "tail": 24,
+        "tail_loss": 5e-324,
+        "count": 23,
+        "least": 0.0005610736783402818
+      },
+      {
+        "slot": 2,
+        "sector": "cross",
+        "left": 7.166758241001715,
+        "tail": 24,
+        "tail_loss": 5e-324,
+        "count": 15,
+        "least": 0.012019136180333437
+      },
+      {
+        "slot": 2,
+        "sector": "inside",
+        "left": 7.166758241001715,
+        "tail": 24,
+        "tail_loss": 5e-324,
+        "count": 18,
+        "least": 0.05217340883177339
+      },
+      {
+        "slot": 2,
+        "sector": "outside",
+        "left": 7.166758241001715,
+        "tail": 24,
+        "tail_loss": 5e-324,
+        "count": 18,
+        "least": 0.012234320267968276
+      },
+      {
+        "slot": 3,
+        "sector": "axis",
+        "left": 7.166758241001715,
+        "tail": 24,
+        "tail_loss": 5e-324,
+        "count": 10,
+        "least": 0.22768129697844208
+      },
+      {
+        "slot": 3,
+        "sector": "cross",
+        "left": 7.166758241001715,
+        "tail": 24,
+        "tail_loss": 5e-324,
+        "count": 25,
+        "least": 0.0045734951305252645
+      },
+      {
+        "slot": 3,
+        "sector": "inside",
+        "left": 7.166758241001715,
+        "tail": 24,
+        "tail_loss": 5e-324,
+        "count": 24,
+        "least": 0.030920565338998358
+      },
+      {
+        "slot": 3,
+        "sector": "outside",
+        "left": 7.166758241001715,
+        "tail": 24,
+        "tail_loss": 5e-324,
+        "count": 21,
+        "least": 0.011196087861113082
+      }
+    ]
+  },
+  "overlapping_nonexact": {},
+  "max_absolute_upper": 0.0,
+  "seconds": 0.09489013534039259
+}

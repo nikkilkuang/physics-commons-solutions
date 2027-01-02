@@ -1,0 +1,1 @@
+{'total': 59690, 'classes': {'D5': {'rows': 6146, 'basis_witnesses': 11, 'determinant': 4}, 'D5dual': {'rows': 7731, 'basis_witnesses': 18, 'determinant': 256}, 'A5plus2': {'rows': 3561, 'basis_witnesses': 7, 'determinant': 162}, 'A5plus3': {'rows': 42252, 'basis_witnesses': 55, 'determinant': 48}}}

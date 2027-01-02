@@ -1,0 +1,110 @@
+{
+  "area": "327/250",
+  "orthogonal_integer": {
+    "target": "121/100",
+    "closed": true,
+    "counts": {
+      "primal": 682,
+      "dual": 411
+    },
+    "nodes": 2185,
+    "depth": 36,
+    "seconds": 0.09420590475201607
+  },
+  "orthogonal_arb": {
+    "nodes": 2809,
+    "leaves": {
+      "length": 1023,
+      "reduction": 382
+    }
+  },
+  "unit_pairs": [
+    {
+      "low_q": "1270423449/976562500",
+      "high_q": "27/20",
+      "area": "24269/20000",
+      "radius": "113/500",
+      "integer_nodes": 14879,
+      "floating_nodes": 18825
+    },
+    {
+      "low_q": "27/20",
+      "high_q": "69/50",
+      "area": "3017/2500",
+      "radius": "129/500",
+      "integer_nodes": 47723,
+      "floating_nodes": 56839
+    },
+    {
+      "low_q": "69/50",
+      "high_q": "7/5",
+      "area": "120247/100000",
+      "radius": "277/1000",
+      "integer_nodes": 117451,
+      "floating_nodes": 138241
+    },
+    {
+      "low_q": "7/5",
+      "high_q": "11313/8000",
+      "area": "59973/50000",
+      "radius": "29/100",
+      "integer_nodes": 275221,
+      "floating_nodes": 322947
+    }
+  ],
+  "max_distinct_center_distance_upper": 1.1627870091642882,
+  "identity_checks": {
+    "root_gram": [
+      [
+        2,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        2,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        -1,
+        -1,
+        0,
+        2
+      ]
+    ],
+    "dual_congruence": [
+      [
+        -1,
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0
+      ]
+    ]
+  }
+}

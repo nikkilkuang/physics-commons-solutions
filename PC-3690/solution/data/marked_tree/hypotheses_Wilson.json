@@ -1,0 +1,42 @@
+{
+  "objective": "Wilson",
+  "reference": "D5",
+  "comparison_ceiling": "6557882273/250000000",
+  "systole_floor": "159/128",
+  "systole_upper": "11313/8000",
+  "least_area": [
+    "151/128",
+    "327/250"
+  ],
+  "length_rows": 9,
+  "area_rows": 16,
+  "upper_second": 10,
+  "upper_third_at_minimum": 133,
+  "fourth_bounds": [
+    200,
+    149
+  ],
+  "mirror_allowance": "4023/80000",
+  "antecedents": {
+    "marked_tree/comparison_anchors.json": "1a70b02d076daa6b51243096699e9a301021f1d877b022256a20612e923ef1c2",
+    "marked_tree/comparison_anchor_shells.json": "b2bb78eb38e495fe81f05f508a72724937fbf95e25da7035af0a4f91f442117c",
+    "stationary_systole_76.json": "82b807f9ec9b6b63bc5fa36c2a5390b1b6366d4f9b1215ac792e53194d5c5d58",
+    "polar_floor_Wilson.json": "537ac0408c93eeec9fd190a7423b2e0562508587e2a5c7d2cf04463d59d04547",
+    "quotient_heat/census.json": "5dcf78127399903dbf1034ba24fbad7df09c3cc8b583144a1f97c11370c3f442",
+    "least_plane_census.json": "c7d979704ddd455098fbda63cef684175d1e88eaa3a5b1b8f62c820dbfa107c9",
+    "stationary_center_census_8.json": "def14da3ec3e09e535547c9f6599008bee7828281fcfe3b085eeb41108bc6ade",
+    "opposite_trace.json": "bf09440d3f5f276bcb466c384920f7fe2d9bc84fe1fac6e80e491e29c3b8bc10",
+    "product196_check.json": "11be60ed18817bd9e4af12dee3f6f432465182a576f0864daa2e01b76a8fd25d",
+    "paired_sections_census.json": "baaceca8af1d65e77fcc6bac6abe0bbe1baf344a3e484b539ecdd8c4016f6cb6",
+    "frame_lift_bounds_detailed.json": "995c4ecb72224bc5288e35f7d972f5f1a2b70001f806a8af6359cf7e3fab3a77",
+    "frame_lift_bounds_audit.json": "6c94f341cc782ae95e8bb2c15c6cd75969d0055c678c7ef2dbe4c159ad75319f",
+    "frame_projective/census.json": "e5abff0df9268d225e84515c7f2813196d003a3b38e2e2dc826cf8425cbc162c",
+    "interval_filter_audit/Wilson_primary.json": "363535400440d36b8af75165e5b2e3a9b13ff539e71d8c061a406c74bc835389",
+    "interval_filter_audit/thick_Wilson_primary.json": "e836aa7dd17f801ad71ebd63bb5005ff6c187d68d0c6781a8509ec87d9b5e1dc",
+    "interval_filter_audit/min_hess_W_tight_primary.json": "297d3279b9e2c7b9125dfee072080160e954fce25445947929e19cbafd4960b8",
+    "interval_filter_audit/Wilson_independent.json": "553a0bea036f32c659101bc436d4b2838c230808dcdfef125d3c7127443985f6",
+    "interval_filter_audit/thick_Wilson_independent.json": "74d628dd2e8b60f2902f4838ebbfab263a6fb9183b722c321d839f9ff368d744",
+    "interval_filter_audit/min_hess_W_tight_independent.json": "6a7e3519cce126bce2396671c6f99b8cbb039ecf6e345b32afed07fac6d11bfe",
+    "pivot_charts/radius300_input_checks/reflection_transfer.json": "9e52a3f2648c2685eb86704ddbfcad1d7f004b682bb34b30fe56cb1175122790"
+  }
+}

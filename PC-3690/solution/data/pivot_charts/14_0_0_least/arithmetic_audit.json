@@ -1,0 +1,50 @@
+{
+  "boxes": [
+    {
+      "level": 0,
+      "vectors": 528,
+      "direct_norm_checks": 2640
+    },
+    {
+      "level": 12,
+      "vectors": 89,
+      "direct_norm_checks": 445
+    },
+    {
+      "level": 16,
+      "vectors": 85,
+      "direct_norm_checks": 425
+    },
+    {
+      "level": 20,
+      "vectors": 58,
+      "direct_norm_checks": 290
+    },
+    {
+      "level": 24,
+      "vectors": 47,
+      "direct_norm_checks": 235
+    },
+    {
+      "level": 28,
+      "vectors": 45,
+      "direct_norm_checks": 225
+    },
+    {
+      "level": 32,
+      "vectors": 46,
+      "direct_norm_checks": 230
+    },
+    {
+      "level": 36,
+      "vectors": 41,
+      "direct_norm_checks": 205
+    }
+  ],
+  "vector_rows": 939,
+  "direct_norm_checks": 4695,
+  "normalization_rows": 16,
+  "trace_contractions": 16,
+  "corner_inequalities": 217088,
+  "paired_vertex_decisions": 16
+}

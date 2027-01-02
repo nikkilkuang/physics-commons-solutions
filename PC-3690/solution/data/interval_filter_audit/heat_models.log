@@ -1,0 +1,21 @@
+begin polar 217
+polar {'records': 50, 'overlap_cases': 0, 'overlaps': 0}
+polar {'records': 100, 'overlap_cases': 0, 'overlaps': 0}
+polar {'records': 150, 'overlap_cases': 0, 'overlaps': 0}
+polar {'records': 200, 'overlap_cases': 0, 'overlaps': 0}
+finished polar {'records': 217, 'overlap_cases': 0, 'overlaps': 0}
+begin quotient 105
+quotient {'records': 50, 'overlap_cases': 0, 'overlaps': 0}
+quotient {'records': 100, 'overlap_cases': 0, 'overlaps': 0}
+finished quotient {'records': 105, 'overlap_cases': 0, 'overlaps': 0}
+begin plane 40
+finished plane {'records': 40, 'overlap_cases': 0, 'overlaps': 0}
+begin matrix 242
+matrix {'records': 50, 'overlap_cases': 0, 'overlaps': 0}
+matrix {'records': 100, 'overlap_cases': 0, 'overlaps': 0}
+matrix {'records': 150, 'overlap_cases': 0, 'overlaps': 0}
+matrix {'records': 200, 'overlap_cases': 0, 'overlaps': 0}
+finished matrix {'records': 242, 'overlap_cases': 0, 'overlaps': 0}
+begin annular 65
+annular {'records': 50, 'overlap_cases': 0, 'overlaps': 0}
+finished annular {'records': 65, 'overlap_cases': 0, 'overlaps': 0}

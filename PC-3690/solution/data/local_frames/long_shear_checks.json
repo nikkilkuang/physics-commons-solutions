@@ -1,0 +1,15 @@
+{
+  "triangular_forms": 128,
+  "exact_fibres": 384,
+  "nontrivial_fibres": 105,
+  "probability_by_orientation": [
+    [
+      0.0006057925771319807,
+      0.0005828230272909579
+    ],
+    [
+      0.0005767921972874114,
+      0.000553810050166659
+    ]
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "manifests": {
+    "0": {
+      "patch": 7
+    },
+    "1": {
+      "short": 13,
+      "patch": 247,
+      "linear": 3,
+      "D": 1
+    },
+    "2": {
+      "linear": 7,
+      "patch": 530,
+      "short": 62
+    },
+    "3": {
+      "linear": 10,
+      "short": 29,
+      "patch": 256,
+      "D": 1
+    },
+    "4": {
+      "linear": 9,
+      "short": 48,
+      "patch": 626
+    },
+    "5": {
+      "linear": 6,
+      "patch": 9,
+      "D": 1
+    },
+    "6": {
+      "linear": 28,
+      "short": 119,
+      "patch": 1510,
+      "D": 1
+    },
+    "7": {
+      "linear": 15,
+      "short": 111,
+      "patch": 1481
+    }
+  },
+  "patches": 4666,
+  "nodes": 239926,
+  "patch_leaves": {
+    "linear": 310,
+    "D": 1102,
+    "gradient": 85452,
+    "mirror": 9795,
+    "short": 2415,
+    "shear_curvature": 7023,
+    "mean": 2613,
+    "scale_curvature": 13586
+  }
+}

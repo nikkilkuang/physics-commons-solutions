@@ -1,0 +1,262 @@
+{
+  "cutoff": 11,
+  "atlas": {
+    "D5": {
+      "representatives": {
+        "index": 59,
+        "section": 52
+      },
+      "labelled": 84646
+    },
+    "A5": {
+      "representatives": {
+        "section": 18
+      },
+      "labelled": 1941
+    },
+    "A5plus2": {
+      "representatives": {
+        "index": 14,
+        "section": 4
+      },
+      "labelled": 1941
+    }
+  },
+  "representatives": {
+    "index": 73,
+    "section": 74
+  },
+  "individual_sections": [
+    {
+      "section": 4,
+      "lines": 12,
+      "nodes": 186,
+      "leaves": {
+        "geometry": 42,
+        "value": 52
+      },
+      "vertices": 5,
+      "simplices": 2,
+      "vertex_cache": 137,
+      "least_normalized_margin": 0.00043193145360572707,
+      "seconds": 119.67117502167821
+    },
+    {
+      "section": 6,
+      "lines": 12,
+      "nodes": 210,
+      "leaves": {
+        "geometry": 108
+      },
+      "vertices": 8,
+      "simplices": 6,
+      "vertex_cache": 153,
+      "least_normalized_margin": 0.0022632105863901087,
+      "seconds": 0.31180777959525585
+    },
+    {
+      "section": 7,
+      "lines": 12,
+      "nodes": 287,
+      "leaves": {
+        "geometry": 108,
+        "value": 38
+      },
+      "vertices": 7,
+      "simplices": 5,
+      "vertex_cache": 206,
+      "least_normalized_margin": 4.48214164942519e-05,
+      "seconds": 149.4984541963786
+    },
+    {
+      "section": 8,
+      "lines": 12,
+      "nodes": 276,
+      "leaves": {
+        "geometry": 46,
+        "value": 90,
+        "scale": 3
+      },
+      "vertices": 5,
+      "simplices": 2,
+      "vertex_cache": 199,
+      "least_normalized_margin": 0.00035334174689901325,
+      "seconds": 197.1007648203522
+    },
+    {
+      "section": 10,
+      "lines": 12,
+      "nodes": 446,
+      "leaves": {
+        "geometry": 151,
+        "value": 74
+      },
+      "vertices": 6,
+      "simplices": 4,
+      "vertex_cache": 311,
+      "least_normalized_margin": 1.0783721723410566e-05,
+      "seconds": 210.37177432700992
+    },
+    {
+      "section": 11,
+      "lines": 11,
+      "nodes": 6244,
+      "leaves": {
+        "geometry": 2632,
+        "value": 500
+      },
+      "vertices": 14,
+      "simplices": 20,
+      "vertex_cache": 3634,
+      "least_normalized_margin": 3.7676184547549808e-06,
+      "seconds": 203.95524017885327
+    },
+    {
+      "section": 12,
+      "lines": 11,
+      "nodes": 5209,
+      "leaves": {
+        "geometry": 1583,
+        "value": 1026
+      },
+      "vertices": 10,
+      "simplices": 9,
+      "vertex_cache": 3033,
+      "least_normalized_margin": 8.081315807782297e-06,
+      "seconds": 270.9715422382578
+    },
+    {
+      "section": 13,
+      "lines": 11,
+      "nodes": 4202,
+      "leaves": {
+        "geometry": 1100,
+        "value": 1004
+      },
+      "vertices": 9,
+      "simplices": 6,
+      "vertex_cache": 2455,
+      "least_normalized_margin": 9.322353976166383e-06,
+      "seconds": 1788.4619711367413
+    },
+    {
+      "section": 14,
+      "lines": 11,
+      "nodes": 12640,
+      "leaves": {
+        "geometry": 6362
+      },
+      "vertices": 30,
+      "simplices": 84,
+      "vertex_cache": 7157,
+      "least_normalized_margin": 3.098001929002279e-05,
+      "seconds": 9.114015405997634
+    },
+    {
+      "section": 15,
+      "lines": 11,
+      "nodes": 2930,
+      "leaves": {
+        "geometry": 930,
+        "value": 538
+      },
+      "vertices": 9,
+      "simplices": 6,
+      "vertex_cache": 1761,
+      "least_normalized_margin": 6.028998430513411e-06,
+      "seconds": 1308.878406255506
+    },
+    {
+      "section": 16,
+      "lines": 11,
+      "nodes": 5446,
+      "leaves": {
+        "geometry": 1526,
+        "value": 1200
+      },
+      "vertices": 8,
+      "simplices": 6,
+      "vertex_cache": 3161,
+      "least_normalized_margin": 2.1743094104969497e-06,
+      "seconds": 293.82636137865484
+    },
+    {
+      "section": 17,
+      "lines": 11,
+      "nodes": 2572,
+      "leaves": {
+        "geometry": 883,
+        "value": 406
+      },
+      "vertices": 9,
+      "simplices": 6,
+      "vertex_cache": 1518,
+      "least_normalized_margin": 9.189763087121318e-06,
+      "seconds": 144.15387435723096
+    },
+    {
+      "section": 18,
+      "lines": 11,
+      "nodes": 2918,
+      "leaves": {
+        "geometry": 291,
+        "value": 1170
+      },
+      "vertices": 7,
+      "simplices": 4,
+      "vertex_cache": 1731,
+      "least_normalized_margin": 6.37106412954187e-05,
+      "seconds": 203.70527286827564
+    },
+    {
+      "section": 19,
+      "lines": 11,
+      "nodes": 7663,
+      "leaves": {
+        "geometry": 2608,
+        "value": 1234
+      },
+      "vertices": 14,
+      "simplices": 21,
+      "vertex_cache": 4466,
+      "least_normalized_margin": 1.9133817731936328e-05,
+      "seconds": 362.55970458034426
+    },
+    {
+      "section": 20,
+      "lines": 11,
+      "nodes": 4670,
+      "leaves": {
+        "geometry": 1977,
+        "value": 368
+      },
+      "vertices": 14,
+      "simplices": 20,
+      "vertex_cache": 2730,
+      "least_normalized_margin": 1.8594921122499993e-05,
+      "seconds": 121.69542921613902
+    },
+    {
+      "section": 21,
+      "lines": 11,
+      "nodes": 11652,
+      "leaves": {
+        "geometry": 5096,
+        "value": 740,
+        "scale": 1
+      },
+      "vertices": 14,
+      "simplices": 22,
+      "vertex_cache": 6714,
+      "least_normalized_margin": 2.2147480553417487e-06,
+      "seconds": 248.50145428720862
+    }
+  ],
+  "totals": {
+    "geometry": 25443,
+    "value": 8440,
+    "nodes": 67551,
+    "simplices": 223,
+    "scale": 4
+  }
+}

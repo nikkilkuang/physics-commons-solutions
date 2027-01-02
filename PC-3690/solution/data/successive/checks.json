@@ -1,0 +1,42 @@
+[
+  {
+    "objective": "E3",
+    "orientations": [
+      {
+        "orientation": 0,
+        "count": 21381228,
+        "spectrum_discrepancy": 1.887379141862766e-15,
+        "analytic_end_tests": 110592,
+        "physical_sections": 512
+      },
+      {
+        "orientation": 1,
+        "count": 21381228,
+        "spectrum_discrepancy": 1.9984014443252818e-15,
+        "analytic_end_tests": 110592,
+        "physical_sections": 512
+      }
+    ],
+    "bound": 68.08897508655372
+  },
+  {
+    "objective": "Wilson",
+    "orientations": [
+      {
+        "orientation": 0,
+        "count": 21381228,
+        "spectrum_discrepancy": 9.43689570931383e-16,
+        "analytic_end_tests": 110592,
+        "physical_sections": 512
+      },
+      {
+        "orientation": 1,
+        "count": 21381228,
+        "spectrum_discrepancy": 8.326672684688674e-16,
+        "analytic_end_tests": 110592,
+        "physical_sections": 512
+      }
+    ],
+    "bound": 25.960568768718765
+  }
+]

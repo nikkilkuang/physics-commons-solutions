@@ -1,0 +1,100 @@
+Separate re-check of the stationary-centre lemma (solution/stationary_centers.md), PC-3690-astra
+Reviewer code only (scripts/); the run's files were read as untrusted data (copied to data/). None of the run's scripts were executed.
+Date: 2027-01-02. Compute used: about 40 core-minutes on one compute node.
+
+WHAT ONE BAND RECORD CERTIFIES
+Fix an objective F (E3 or Wilson), an orientation rev, and a band [s0,s1].
+  X = det-one positive matrix on the normalised D5* reference, metric X on D5* and X^-1 on D5.
+  rev=0: H=(D5*,X).  rev=1: H=(D5,X^-1).   s(X) = tr(X+X^-1) - 10 in [s0,s1].
+  Tangent: Xdot = X^2 - I - C X with C = tr(X-X^-1)/5 (so log det is constant).
+  Hypotheses: every squared vector length >= 1.0039 and every plane area >= 1.00195 on both H and H^-1,
+  plus the two linear centre gates (this D centre is closer than two other D centres).
+  Claim:  Phi(X) := F(H) + tau * dF/dt  >=  L := B_lo + e + (R_0 - sum_{a!=0} |R_a| b_a) + d.
+  tau is the last 'gradient' multiplier. At a stationary point Phi = F, so F >= L > v+ >= v_D.
+Links in the chain:
+  (I) Phi = B + sum_charges w[f + g ydot/(p y)]. This holds for every X because (J),(K) and their t-derivatives
+      vanish identically. B is an Arb ball computed from the rational heat multipliers.
+  (S) Each of the 47 marked shells satisfies N w[f+g ydot/(py)] >= P(y-1) + ydot Q(y-1) + e_k on the (y,ydot) region
+      from the floors and the conditioned rate envelope. Unmarked charges have f + g ydot/(py) >= 0. The sum of the e_k is e.
+  (M) Taking shell means of the supports gives a0.m.
+      R = a0 + E^t b - h - sum_j M_j^*(L_j L_j^t) is computed exactly (Gram factors rounded to 2^-32).
+      Hence a0.m >= R.m + h(X) >= R_0 - sum|R_a| b_a + h(X).
+  (Sp) h(X) >= d on the band. This is an exact Bernstein certificate on the sorted spectrum.
+Fitted proposals that carry no proof burden: all multipliers (heat a,b; u,v,tau), shell polynomials P,Q,
+the equality multipliers, the Gram factors, h, d and the barrier beta=3/4.
+Certified steps: B (Arb), e (Arb interval B&B), R and loss (exact rationals), d (Bernstein). The solver status is irrelevant.
+
+RIGOROUS CHECKS DONE HERE (all 32 records)
+1. chain.py. The final arithmetic, done exactly: L_record = B_lo + e + moment_lower + d holds exactly for all 32.
+   The moment loss sum |R_a| b_a was re-derived separately from the residuals. This used my own 166 orbit keys
+   (sign-even monomials in T,U up to S5, same indexing convention) and my own Arb size bounds:
+   deg 1 in [0,s1/5]; sup |entry| <= e^h - 1 or (e^h - e^-h)/2 with h = sqrt(4 s1/5);
+   Cauchy-Schwarz with the rms bounds sqrt(H s1/5) and sqrt(H s1/20).
+   My loss is <= the record's loss in every record (by 5e-17 to 2e-12), so the record's moment lower bound is valid given R.
+2. spec_bernstein.py / spec_all.py. h(X) >= d on the full band for all 32 records.
+   Method: separate exact construction of G = (z1z2z3z4)^4 (h - d + beta (s-s0)(s-s1)), then exact rational tensor
+   Bernstein coefficients on my own outward-rounded (2^-12) sorted-log box. Subdivision used float64 de Casteljau
+   with every operation rounded down (nextafter), so stored coefficients stay lower bounds.
+   My exterior test (ordering infeasible, or outward s-enclosure misses the band) is my own and looser than the run's.
+   Result: 3,403,588 nodes, 0 open boxes in every record (the run used 2,475,338). Output: out/spectral_all.json.
+3. phi_cert.py. The scalar offset B, recomputed in Arb from the heat multipliers with the formula of
+   global_bound.md / paired_matrix.md. My ball lies inside the record's [base_lo, base_hi] for all 32 records.
+   In the innermost band |B| reaches 7.2e4 (E3 rev1: -72368.33; Wilson rev0: +11136.8). In bands 2-8, B lies in 25.7..67.7.
+4. Arithmetic checks (moment_numeric.py, shape_distance.py):
+   - Inner ball: 39/1000 < (51/256)^2 = 0.0396881 and sqrt(.039) = 0.1974842 < 51/256 = 0.1992188.
+     Also sum x^2 <= s, since 2(cosh x - 1) >= x^2. The smallest radius in the radial_tensor.md table is 51/256.
+   - Distance: (sqrt5/2) arcosh(1+38/125) = 0.85108136771538... > 0.8510813677153.
+   - s <= (5/2)(cosh(2r/sqrt5) - 1) holds termwise: 2 sum xhat^(2k) <= (4/5)^(k-1) = (5/2)(4/5)^k. Sampled max ratio 0.99999999.
+   - moment_numeric.json: its 'shape_vs_distance' field (1.0000000084) is a float cancellation artefact.
+     shape_distance.json supersedes it.
+
+PER-BAND MARGINS L - v+ (my loss; v+ = 68.831070127 / 26.231529092). All 32 are in out/summary.json.
+  E3     rev0 [.039,.14]  2.001600e-05   (record 2.001599e-05)
+  Wilson rev1 [.44,.56]   2.001711e-05
+  Wilson rev1 [.65,.70]   2.004724e-05
+  E3     rev0 [.56,.65]   2.006659e-05
+  E3     rev0 [.28,.44]   2.008556e-05
+  E3     rev1 [.28,.44]   2.009255e-05
+  E3     rev1 [.039,.14]  2.015748e-05
+  Wilson rev0 [.14,.28]   2.023497e-05
+  The largest margin is 2.0925e-05. Every L exceeds v+ by (2.0016..2.0925)e-5, and the minimum L values exceed
+  68.8310901429 and 26.2315491091 as stated. No discrepancy was found.
+
+NUMERIC (NON-RIGOROUS) CHECKS
+- objective.py: my own E3/Wilson from split sums (A),(B), with closed-form J_u and an analytic flow derivative.
+  It reproduces E3(D5*) = 68.831070126018091 and W(D5) = 26.231529091807776, agreeing with the anchors to 5e-14.
+- band_samples.py (112 points, 14 per band). F - v+ at floor-satisfying points: E3 >= 0.095, Wilson >= 0.034 in
+  [.039,.14]; O(0.1-1.4) in the outer bands. Phi - L >= 0.12. These are not counterexamples either way, since generic
+  band points are not stationary. They only show that L sits far below F and Phi there.
+  Many outer-band samples violate the 1.0039 floor; those points are outside the sublevel anyway.
+- phi_cert.py. The record's kernel sum Phi_cert(X), rebuilt from the multipliers, equals my F + tau dF/dt to
+  2e-7 or better in bands 2-8 (the residual is truncation of the heat polynomial sums).
+  This is not checked in the innermost band: multipliers there are ~1e5 and my truncated sums cannot resolve it.
+- decompose.py (64 record/point pairs, all bands). Every link held at the sample points:
+  marked-charge residual - e_k >= 4.7e-6; unmarked kernels >= 3.5;
+  G = a0.m - h - R.m >= 0.095 (a0.m computed directly from charges, m = my 166 orbit moments);
+  R.m >= moment_lower; h >= d; Phi_cert - L >= 0.22.
+  The near-zero marked slack (~5e-6) shows the shell bounds e_k are tight.
+  In the innermost band, Phi_cert - (F + tau dF) ~ 1e-4 against Phi ~ 1e3, from truncation.
+
+NOT RE-VERIFIED RIGOROUSLY
+(a) The scalar shell bounds e_k and the unmarked half-line sign certificates: the Arb B&B over (y, ydot).
+(b) The conditioned rate envelope from conditional_rates (rectangles, convex-hull lines).
+(c) The exact rational reconstruction of R: the a0 shell-mean tables from D5 charges, the identity rows E and
+    multipliers b, the polynomial bases of the 53-61 Gram blocks, and the gate polynomials (including the two centre gates).
+    Checked only numerically via G(X) >= 0.
+(d) External inputs: the heat identities (J),(K) as theorems (numerically consistent here); the sublevel floors
+    (stability.md); the validity of the centre gates and the nearest-centre reduction (d_center_comparison.md);
+    and the radial positivity on the 51/256 balls (radial_tensor.md).
+
+FILES
+scripts/chain.py         exact chain and separate moment loss          -> out/chain.json
+scripts/spec_bernstein.py, spec_all.py   spectral Bernstein            -> out/spectral_all.json (.log)
+scripts/phi_cert.py      B in Arb, kernel identity numerics             -> out/phi_cert.json
+scripts/objective.py     reviewer F and dF/dt (lattice cache out/lattice_cache.npz)
+scripts/band_samples.py  F, Phi at band points                          -> out/band_samples.json
+scripts/decompose.py     numeric replay of every chain link             -> out/decompose.json
+scripts/moment_numeric.py, shape_distance.py   size-lemma numerics, ball and distance arithmetic
+scripts/summary.py       merged per-record table                        -> out/summary.json
+scripts/spec_numeric.py  exploratory; stopped before finishing, results unused
+out/test2.json, out/test6.json: single-record trial runs of the spectral check

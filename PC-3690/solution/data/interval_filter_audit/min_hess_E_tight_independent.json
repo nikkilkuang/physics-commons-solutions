@@ -1,0 +1,126 @@
+{
+  "name": "min_hess_E_tight",
+  "method": "independent",
+  "result": {
+    "objective": "E3",
+    "tensor_tests": 210,
+    "upper": 29.7,
+    "stats": [
+      {
+        "slot": 0,
+        "sector": "cross",
+        "leaves": 27,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.06737700318360158
+      },
+      {
+        "slot": 0,
+        "sector": "outside",
+        "leaves": 23,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.04743580080310972
+      },
+      {
+        "slot": 0,
+        "sector": "axis",
+        "leaves": 23,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.022691442452289476
+      },
+      {
+        "slot": 1,
+        "sector": "cross",
+        "leaves": 27,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.027171142345826817
+      },
+      {
+        "slot": 1,
+        "sector": "outside",
+        "leaves": 18,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.24581625364021878
+      },
+      {
+        "slot": 1,
+        "sector": "axis",
+        "leaves": 29,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.04701755107990524
+      },
+      {
+        "slot": 2,
+        "sector": "inside",
+        "leaves": 16,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.2653016019804446
+      },
+      {
+        "slot": 2,
+        "sector": "cross",
+        "leaves": 18,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.09840591158107827
+      },
+      {
+        "slot": 2,
+        "sector": "outside",
+        "leaves": 16,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.322077238993776
+      },
+      {
+        "slot": 2,
+        "sector": "axis",
+        "leaves": 19,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.27539947752174637
+      },
+      {
+        "slot": 3,
+        "sector": "inside",
+        "leaves": 16,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.21284979057968798
+      },
+      {
+        "slot": 3,
+        "sector": "cross",
+        "leaves": 19,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.15215593302687871
+      },
+      {
+        "slot": 3,
+        "sector": "outside",
+        "leaves": 16,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.16169255608585087
+      },
+      {
+        "slot": 3,
+        "sector": "axis",
+        "leaves": 11,
+        "T": 27,
+        "tail_upper": 0.0,
+        "least": 0.3383958460502859
+      }
+    ]
+  },
+  "overlapping_nonexact": {},
+  "max_absolute_upper": 0.0,
+  "seconds": 0.03180781286209822
+}
