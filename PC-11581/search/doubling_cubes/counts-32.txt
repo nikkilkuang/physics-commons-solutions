@@ -1,0 +1,3 @@
+depth 5 inputs 32602 angular 12845 ordered 34608 distinct 7379 exact comparisons 1043
+character families of size 1 count 7377
+character families of size 2 count 1

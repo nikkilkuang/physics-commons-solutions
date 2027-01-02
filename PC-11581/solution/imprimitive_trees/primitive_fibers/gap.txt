@@ -1,0 +1,8 @@
+small affine lifts 164 distribution [ [ [ 3, 3, 1, 3 ], 1 ], [ [ 3, 3, 1, 4 ], 1 ], [ [ 3, 3, 1, 5 ], 1 ], [ [ 3, 6, 2, 2 ], 2 ], [ [ 3, 6, 3, 1 ], 9 ], [ [ 3, 6, 4, 1 ], 27 ], [ [ 3, 6, 5, 1 ], 41 ], [ [ 5, 5, 1, 3 ], 1 ], [ [ 5, 5, 1, 4 ], 1 ], [ [ 5, 5, 1, 5 ], 1 ], [ [ 5, 10, 2, 2 ], 2 ], [ [ 5, 10, 3, 1 ], 9 ], [ [ 5, 10, 4, 1 ], 27 ], [ [ 5, 10, 5, 1 ], 41 ] ]
+Fano sectors 3 core data [ 6, 168, 3, 1 ] orbitals [ 3, 3, 3 ]
+Fano sectors 5 core data [ 10, 168, 5, 1 ] orbitals [ 4, 4, 4 ]
+Fano sectors 7 core data [ 14, 168, 7, 1 ] orbitals [ 5, 5, 5 ]
+Fano sectors 11 core data [ 22, 168, 11, 1 ] orbitals [ 7, 7, 7 ]
+degree 7 involution costs [ 2 ] attainable half budgets [ 0, 2 ]
+degree 13 involution costs [ 4 ] attainable half budgets [ 0, 4 ]
+degree 15 involution costs [ 4, 6 ] attainable half budgets [ 0, 4, 6 ]

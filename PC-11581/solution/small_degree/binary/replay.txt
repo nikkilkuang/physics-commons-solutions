@@ -1,0 +1,8 @@
+depth 5 max colors 5 prefix counts [(0, 1), (1, 1), (2, 2), (3, 13), (4, 147), (5, 2788)] feasibilities Counter({'check': 15898})
+depth 5 inputs 32602 angular 12845 ordered 34608 distinct 7379 exact comparisons 1043
+character families of size 1 count 7377
+character families of size 2 count 1
+simultaneous action group order 524288 conjugacy classes 
+584 equal fixed counts, nonisomorphic actions
+2788 rational witnesses replayed
+depth 5 histories 2788 ordered 3448 distinct 1416 isomorphism tests 2205 character tests 173 family sizes 1=1416

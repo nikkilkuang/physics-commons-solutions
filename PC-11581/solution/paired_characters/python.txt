@@ -1,0 +1,5 @@
+dimension 1 maximum 1 transitive matrix subgroups by maximum {1: 1}
+dimension 2 maximum 2 transitive matrix subgroups by maximum {1: 2, 2: 1}
+dimension 3 maximum 1 transitive matrix subgroups by maximum {1: 10}
+turn 3 independent pair flips 16 pairs affording each sign 2
+turn 5 independent pair flips 16 pairs affording each sign 2

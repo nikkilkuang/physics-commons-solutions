@@ -1,0 +1,3 @@
+physical fine tiles 21 seams 20 signed determinant -32768
+physical fine tiles 35 seams 34 signed determinant -33554432
+physical fine tiles 49 seams 48 signed determinant -34359738368

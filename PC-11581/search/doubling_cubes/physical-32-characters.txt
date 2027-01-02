@@ -1,0 +1,1 @@
+depth 5 histories 2788 ordered 3448 distinct 1416 isomorphism tests 2205 character tests 173 family sizes 1=1416

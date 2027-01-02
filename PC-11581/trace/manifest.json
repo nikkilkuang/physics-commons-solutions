@@ -1,0 +1,33 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-11581",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "harness": "Codex CLI 0.177.3",
+  "started": null,
+  "ended": null,
+  "events": 37335,
+  "events_with_time": 0,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": true,
+  "omitted": [
+    "the 2 harness warnings about --dangerously-bypass-hook-trust (stream items item_0, item_1)",
+    "the 20,090 item.started lines (duplicates of item.completed) and the 13 stream-level lines: thread.started, turn.started, turn.completed (token totals are in run.json) and 10 connection-retry notices of the harness",
+    "in 19 command outputs (process listings), the command line of the runner process, which holds the runner prompt and the runner options, replaced by a marker (14 complete, 5 cut at the listing width; 110,062 characters), by codex_pre_prep.py",
+    "by a separate marker pass after codex_pre_prep.py: 499 time notes with clock times (milestone due times and the final-deadline sentence; 248 items) replaced by \"[time note withheld]\"; 2,082 phrases saying who supplied a summary given with the task replaced by \"a summary supplied with the task\", and 1 other mention of the run's operator reworded to \"the operator\" (1,084 items)",
+    "7,887 command outputs over 1000 characters cut to their first and last 500 (74,757,618 characters removed); 996 mostly numeric outputs over 400 characters cut to 400 (6,799,880 characters); 1,520 command strings over 2000 characters cut to 2000 (6,312,174 characters)",
+    "the container path prefix /workspace removed (7,327 occurrences)"
+  ],
+  "removed": {
+    "home directory": 21
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "2459c840d6664ee8658b484fd5937698011213ccf3a888ba6effe75b0aa7d86a",
+      "records": 20488
+    }
+  ]
+}

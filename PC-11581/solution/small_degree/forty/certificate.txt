@@ -1,0 +1,2 @@
+catalogue groups 315842 model-by-model equal sizes [(1, 310507), (2, 5290), (3, 39), (4, 6)]
+involution subgroup indices [(2, 2), (4, 1), (5, 19), (10, 7), (80, 9), (160, 3), (240, 4)] full-group cases 0

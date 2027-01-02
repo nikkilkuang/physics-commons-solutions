@@ -1,0 +1,6 @@
+order 28224 transitive [ true, true, true, true ]
+involutions true
+isomorphisms [ true, true, true, true ]
+equal characters true
+stabilizer orders [ 576, 576, 576, 576 ]
+pairwise conjugate stabilizers [ false, false, false, false, false, false ]

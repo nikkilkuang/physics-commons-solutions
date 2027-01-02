@@ -1,0 +1,3 @@
+dimension 1 odd-character buckets 1 by sizes [ [ 1, 1 ] ] maximum 1
+dimension 2 odd-character buckets 5 by sizes [ [ 1, 4 ], [ 2, 1 ] ] maximum 2
+dimension 3 odd-character buckets 6 by sizes [ [ 1, 6 ] ] maximum 1

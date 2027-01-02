@@ -1,0 +1,4 @@
+propeller 0 tiles 7 tests 4800 odd parity 2464
+propeller 1 tiles 7 tests 4800 odd parity 2456
+imprimitive witness 0 tiles 14 tests 9000 odd parity 4004
+imprimitive witness 1 tiles 14 tests 9000 odd parity 4012

@@ -1,0 +1,10 @@
+primitive 7 5 Sylow2 8 costs [2] one involution class
+primitive 13 7 Sylow2 16 costs [4] one involution class
+primitive 15 72 Sylow2 64 costs [4, 6] perfect axis stabilizer
+primitive 11 5 Sylow2 4 costs [4] three involutions exceed tree budget
+primitive 11 6 Sylow2 16 costs [4] three involutions exceed tree budget
+primitive 23 5 Sylow2 128 costs [8] three involutions exceed tree budget
+nonperiodic binary commutator supports 1200
+donor/marked ports {'small': 1431, 'two-block': 158, 'path': 65, 'primitive seven': 18} total 1672 GAP comparison rows 736
+nonempty odd quotient and no odd fine block, by sign multiplicity {1: 1530}
+odd fine block present, sign multiplicities [3, 5, 7, 9, 12, 15, 21]

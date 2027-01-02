@@ -1,0 +1,1 @@
+triple 0 1 2 nodes 5665 parity 209712 ends 0

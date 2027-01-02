@@ -1,0 +1,7 @@
+degree 7 model 5 order 168 actions 2 full cycle True involution costs [2]
+degree 11 model 5 order 660 actions 2 full cycle True involution costs [4]
+degree 13 model 7 order 5616 actions 2 full cycle True involution costs [4]
+degree 15 model 47 order 2520 actions 2 full cycle False involution costs [6]
+degree 15 model 72 order 20160 actions 2 full cycle True involution costs [4, 6]
+All listed exceptional primitive actions have rank two.
+The two action lists and the independently computed cycle tests agree.

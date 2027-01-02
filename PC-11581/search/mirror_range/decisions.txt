@@ -1,0 +1,73 @@
+32 9317 384 4 [('common smaller types', 4)] 
+32 9318 384 4 [('common smaller types', 4)] 
+32 9322 384 3 [('common smaller types', 1)] 
+32 9338 384 4 [('common smaller types', 4)] 
+32 9370 384 4 [('proper involution subgroup', 4)] ('involutions', 31, 32)
+32 9374 384 3 [('common smaller types', 1)] 
+32 9414 384 4 [('central rotation', 4)] ('center', 4, 384)
+32 9415 384 4 [('central rotation', 4)] ('center', 4, 384)
+32 9462 384 4 [('common smaller types', 4)] 
+32 9463 384 4 [('proper involution subgroup', 4)] ('involutions', 31, 32)
+32 35060 768 4 [('no common planar generating set', 4)] 
+32 96713 1152 4 [('no common planar generating set', 4)] 
+32 96733 1536 4 [('common smaller types', 4)] 
+32 96734 1536 8 [('common smaller types', 8), ('proper involution subgroup', 48)] ('involutions', 127, 512)
+32 96735 1536 4 [('common smaller types', 4)] 
+32 96737 1536 8 [('common smaller types', 8), ('no common planar generating set', 48)] 
+32 96740 1536 4 [('common smaller types', 4)] 
+32 96772 1536 4 [('proper involution subgroup', 4)] ('involutions', 79, 128)
+32 96773 1536 4 [('proper involution subgroup', 4)] ('involutions', 79, 128)
+32 96777 1536 4 [('common smaller types', 4)] 
+32 96779 1536 4 [('common smaller types', 4)] 
+32 96787 1536 4 [('common smaller types', 4)] 
+32 96793 1536 4 [('common smaller types', 4)] 
+32 97734 1920 3 [('common smaller types', 1)] 
+32 97737 1920 3 [('common smaller types', 1)] 
+32 97739 1920 4 [('common smaller types', 4)] 
+32 205520 3072 4 [('no common planar generating set', 4)] 
+32 206250 3072 3 [('proper involution subgroup', 1)] ('involutions', 63, 256)
+32 206274 3072 3 [('proper involution subgroup', 1)] ('involutions', 63, 256)
+32 206306 3072 3 [('proper involution subgroup', 1)] ('involutions', 31, 128)
+32 206309 3072 3 [('proper involution subgroup', 1)] ('involutions', 31, 128)
+32 397180 6144 4 [('common smaller types', 4)] 
+32 397183 6144 4 [('common smaller types', 4)] 
+32 397190 6144 4 [('common smaller types', 4)] 
+32 397203 6144 4 [('common smaller types', 4)] 
+32 397269 6144 4 [('common smaller types', 4)] 
+32 397270 6144 4 [('common smaller types', 4)] 
+32 1120061 24576 4 [('common smaller types', 4)] 
+32 1120069 24576 4 [('common smaller types', 4)] 
+32 1123284 30720 4 [('common smaller types', 4)] 
+32 1123285 30720 4 [('common smaller types', 4)] 
+32 1831726 73728 4 [('common smaller types', 4)] 
+32 2574807 1843200 4 [('common smaller types', 4)] 
+36 269 216 3 [('proper involution subgroup', 1)] ('involutions', 39, 72)
+36 706 432 3 [('proper involution subgroup', 1)] ('involutions', 15, 16)
+36 708 432 3 [('proper involution subgroup', 1)] ('involutions', 15, 16)
+36 884 576 3 [('proper involution subgroup', 1)] ('involutions', 63, 64)
+36 936 576 4 [('proper involution subgroup', 4)] ('involutions', 63, 64)
+36 959 576 3 [('proper involution subgroup', 1)] ('involutions', 63, 64)
+36 1098 648 3 [('proper involution subgroup', 1)] ('involutions', 111, 216)
+36 1446 864 3 [('proper involution subgroup', 1)] ('involutions', 51, 288)
+36 1817 1152 3 [('proper involution subgroup', 1)] ('involutions', 127, 128)
+36 1898 1152 3 [('proper involution subgroup', 1)] ('involutions', 111, 384)
+36 1925 1152 3 [('proper involution subgroup', 1)] ('involutions', 127, 128)
+36 1931 1152 4 [('no common planar generating set', 4)] 
+36 1948 1152 3 [('no common planar generating set', 1)] 
+36 2590 1728 3 [('proper involution subgroup', 1)] ('involutions', 63, 64)
+36 2591 1728 3 [('proper involution subgroup', 1)] ('involutions', 63, 64)
+36 2986 1944 4 [('proper involution subgroup', 4)] ('involutions', 9, 54)
+36 2997 1944 4 [('proper involution subgroup', 4)] ('involutions', 9, 54)
+36 3359 2304 3 [('proper involution subgroup', 1)] ('involutions', 255, 256)
+36 3383 2304 3 [('proper involution subgroup', 1)] ('involutions', 127, 128)
+36 3387 2304 3 [('proper involution subgroup', 1)] ('involutions', 223, 768)
+36 3430 2304 3 [('proper involution subgroup', 1)] ('involutions', 255, 256)
+36 3453 2304 3 [('no common planar generating set', 1)] 
+36 3461 2304 3 [('proper involution subgroup', 1)] ('involutions', 127, 128)
+36 4554 3456 3 [('proper involution subgroup', 1)] ('involutions', 135, 1152)
+36 5436 4608 3 [('proper involution subgroup', 1)] ('involutions', 351, 1536)
+36 5544 4608 3 [('no common planar generating set', 1)] 
+36 6733 5832 4 [('proper involution subgroup', 4)] ('involutions', 9, 54)
+36 6738 5832 4 [('proper involution subgroup', 4)] ('involutions', 9, 54)
+multiple-action models [(32, 43), (36, 28)] decisions [((32, 'central rotation'), 8), ((32, 'common smaller types'), 116), ((32, 'no common planar generating set'), 60), ((32, 'proper involution subgroup'), 68), ((36, 'no common planar generating set'), 7), ((36, 'proper involution subgroup'), 39)]
+explicit common-type checks (degree,fiber size,simultaneous return group) [((32, 16, 192), 98), ((32, 16, 960), 18)]

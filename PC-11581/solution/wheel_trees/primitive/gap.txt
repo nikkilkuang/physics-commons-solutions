@@ -1,0 +1,14 @@
+#I  ReadPackage could not read <factint>/tables/3k2k.g
+
+#I  ReadPackage could not read <factint>/tables/akbk.g
+
+#I  ReadPackage could not read <factint>/tables/factorial.g
+
+#I  ReadPackage could not read <factint>/tables/fibo.g
+
+#I  ReadPackage could not read <factint>/tables/primorial.g
+
+L2(11) order 660 index 11 subgroup classes and largest common character [ 2, 2 ]
+M11 order 7920 index 11 subgroup classes and largest common character [ 1, 1 ]
+M23 index 23 subgroup classes and largest common character [ 1, 1 ]
+84 sheets, contact sectors [ 1, 2, 3 ], normal-closure orbit lengths [ 21, 21, 21, 21 ], pair orbit counts [ 5, 5, 5 ]

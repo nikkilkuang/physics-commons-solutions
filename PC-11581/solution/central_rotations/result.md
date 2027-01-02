@@ -1,0 +1,38 @@
+# A central rotation in a planar transplantation
+
+> **Note added for this submission.** Used by Theorem B for eight degree-32 triples. `drawing.py` (an illustration that imports search modules of results outside this submission) and `flags.py` (a side count) are not included.
+
+**Theorem.** Consider a common whole-mirror tilewise transplantation of connected embedded Dirichlet plane drums, with the hypotheses of the [small-degree theorem](../small_degree/result.md). Use the same reference tile and named segments in each drum. Let the ordinary side permutations on the tiles generate the common effective finite group $G$. Suppose a cyclic subgroup of its center of order $m>1$ acts by plane rotations in one realization. If there are at most 31 orbits of this subgroup on the tiles, the family contains at most **two** noncongruent members. The total number of tiles may exceed 31. In particular a triple with a central half-turn would require at least 64 tiles per drum.
+
+The qualifier “central” is essential to the hypothesis. The rotations are realized by elements of the common group of tile permutations, with a single labeling by side words. A symmetry of the unmarked outline alone supplies no such element.
+
+## The quotient determines the actual drawing
+
+Write $X$ for the finite set of sheets of a drawing, $p_c$ for a side involution and $g_x$ for the physical chart of the tile at $x$. At a genuine seam $g_{p_c x}=g_x r_c$, where $r_c$ is the fixed reference reflection. At an exposed segment the ordinary permutation fixes the sheet. The orientation of the charts gives a bipartition on the edges between distinct sheets. As in the [Dirichlet criterion](../criterion.md), multiplying the signs of the charts into the signed Dirichlet matrices conjugates them to the negatives of the ordinary permutations. A common transplantation gives the same ordinary word character. The kernels agree since the identity alone in an effective action fixes every sheet.
+
+An element $z$ central in $G$ permutes the tiles by a single physical rigid motion. Indeed, align any chart $g_x$ with $g_{zx}$ by left composition. Across a genuine seam the same motion aligns the next charts, because $z$ commutes with that side and maps distinct sheets to distinct sheets. Connectivity proves the assertion for all charts. Distinct sheets have disjoint interiors. No nonidentity central element fixes a sheet, by transitivity and faithfulness. Therefore the motion corresponding to $z$ has exactly its order. A finite-order plane isometry of order larger than two is a rotation, as is seen by fixing the centroid of a finite orbit and considering its orthogonal linear part.
+
+For an involution $z$ the choice between a half-turn and a reflection can also be read from the character. For a half-turn every tile has the same chart orientation as its $z$-mate. If $p_c x=zx$, that edge would change orientation. Hence $\chi(zp_c)=0$ for every $c$. Conversely suppose the motion is reflection in a line $L$. The open interior of a tile misses $L$, or its intersection with the $z$-mate would be nonempty. Each connected tile interior lies on one side of $L$. Both sides occur since $z$ interchanges them. Some actual seam in the connected tile graph joins opposite sides. Its whole positive-length segment lies in $L$, and the side reflection carries the first tile chart to precisely its $z$-mate. That color satisfies $\chi(zp_c)>0$. The two possibilities are therefore the same in every planar member with the common character. In particular a generator of the cyclic subgroup in the theorem is a rotation in every member.
+
+Put $Z=\langle z\rangle$ and $Y=X/Z$. The $Z$-orbits have size $m$ and all the charts in one orbit have the same orientation. If a side fixes $y\in Y$, it must fix every actual sheet in that orbit. Any genuine crossing would change chart orientation. If it moves $y$, all its lifts are genuine crossings. Thus the quotient tells a path exactly when to multiply the current physical chart by $r_c$ and when to leave it in place. No planar embedding of the quotient is needed.
+
+Suppose two quotient diagrams $Y,Y'$ are isomorphic as sets with named side permutations. Align one lift of corresponding roots by a plane isometry. For every word in the side letters, its two quotient paths move or stay at the same steps. Following that word upstairs consequently produces identical physical charts after the alignment. All tiles in each array are reached by words. The two sets of physical charts and the domains are identical under the alignment. This argument also proves uniqueness of the drawing over a fixed labeled quotient when its graph has independent cycles or its rotation center is in a hole.
+
+## Applying the degree-31 obstruction on the quotient
+
+The permutation module on $Y$ consists of the vectors constant on the $Z$-orbits in the module on $X$. Projecting to it by averaging over $Z$ gives the quotient character
+$$
+ \chi_Y(g)=\frac1m\sum_{k=0}^{m-1}\chi_X(gz^k).
+$$
+It is common to the entire family. Its identity trace identifies the common quotient kernel exactly as on the fine tiles. The quotient actions are transitive and have a common effective group generated by their named involutions, some of which may now be identities. In every quotient diagram all genuine edges still reverse the chart orientation on the orbit. It therefore has a compatible bipartition.
+
+The [degree-31 enumeration](../small_degree/result.md#excluding-the-28-multiple-action-inputs) proves a purely combinatorial exclusion for three distinct equal-character transitive actions of degree at most 31 with *simultaneously* bipartite generating involutions. Of 28 multiple-action catalogue inputs, 25 fail involution generation. For the other three, the exact cut enumeration rejects every triple. The cut proof uses only the sheet orientations, without requiring the quotient graphs to develop into the Euclidean plane. Indicators for each quotient can be chosen independently. Thus at least two actions in any proposed triple are isomorphic as labeled diagrams. The preceding chart reconstruction makes those two drums congruent. This proves the theorem.
+
+In the particular split central sign-lift search over the 1,393 selected catalogue inputs, every half-turn has between 16 and 31 quotient sheets. The theorem therefore rejects every three-drum half-turn realization there, with no need for the order, normalizer or angular filters used for reflection lifts. Two computations of its 164 candidate flag triples find 8 with just one base action, 132 with two and 24 with three. The last 24 come from the two order-64 groups whose base actions admit no generating bipartition even individually. Enumeration of flags (not included) · Counts (not included) · [Exact cut counts](../small_degree/verification.txt) · Reflection search scope (not included)
+
+The geometric check develops eight right isosceles triangles around a 45-degree vertex. The two bounding mirror generators act regularly on the eight sectors, and the square of their product exchanges opposite sectors. From the four quotient states the move-or-stay rule recovers all eight original charts. The three traces of $zp_c$ vanish. For the two-triangle reflection they are $2,0,0$. A separate GAP calculation constructs right regular actions and tests the quotient averaging identity at every group element in these examples. Coordinates and chart test (not included) · Python output (not included) · [GAP check](check.g) · [GAP output](gap.txt)
+
+~~~sh
+"$GAP_ROOT/gap" -l "$GAP_ROOT" -A -q solution/central_rotations/check.g
+# drawing.py and flags.py of the run are not included in this package
+~~~

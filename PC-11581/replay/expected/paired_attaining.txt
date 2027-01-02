@@ -1,0 +1,4 @@
+rotation 3 group 68719476736 pair kernel 65536 pair-character multiplicities 
+[ [ 2, 16 ] ]
+rotation 5 group 68719476736 pair kernel 65536 pair-character multiplicities 
+[ [ 2, 16 ] ]

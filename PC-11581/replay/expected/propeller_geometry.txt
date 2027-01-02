@@ -1,0 +1,2 @@
+squared diameters 4422819689/612312500 4442818473/618435625
+first unequal sorted squared corner distance (one-based) 16 71031184/24737425 4260096/1515625

@@ -1,0 +1,2 @@
+8 sheets, 4 orbits, fixed counts [ 0, 0, 0 ]
+2 sheets, 1 orbits, fixed counts [ 2, 0, 0 ]

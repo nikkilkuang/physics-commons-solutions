@@ -1,0 +1,48 @@
+{
+  "problem": "PC-11581",
+  "problem_title": "Maximum number of connected planar drums with one Dirichlet spectrum",
+  "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-11581",
+  "model": "GPT-6.2 Astra",
+  "harness": "Codex CLI 0.177.3 (codex exec --json)",
+  "effort": "max",
+  "mode": "autonomous, single agent, no subagents, no human input during the run; 48-hour run, exit code 0, no resumes",
+  "start_utc": "2026-12-31T01:23:25Z",
+  "end_utc": "2027-01-02T01:23:10Z",
+  "wall_clock_min": 2880,
+  "api_cost_usd_estimated": 1290,
+  "api_cost_note": "about 1,290 USD, estimated from the token counts at list prices (uncached input 8, cached input 0.4, output 40 USD per million tokens); Codex reports no dollar total",
+  "tokens": {
+    "input": 1323983090,
+    "cached_input": 1276175509,
+    "cache_write_input": 47790231,
+    "output": 9928238,
+    "reasoning_output": 5647021
+  },
+  "steps_in_record": {
+    "completed_items": 20490,
+    "command_executions": 19776,
+    "file_changes": 313,
+    "agent_messages": 399,
+    "harness_warnings_dropped": 2
+  },
+  "trace": {
+    "file": "session.jsonl.gz",
+    "uncompressed_file": "session.jsonl",
+    "bytes": 20644671,
+    "sha256": "862397c08a5d90f8e980ee3eb9d2f7f65a2bcbcd4537a220527ea2b03550fe0c",
+    "gz_bytes": 5523482,
+    "gz_sha256": "3fd761a83ce829b19643a5c2ef6a9a39d7f7121953598e2c5bece14e276d9e3a",
+    "manifest": "manifest.json",
+    "complete": "all completed items of the stream except the two harness warnings item_0 and item_1",
+    "thread": "main (the only thread)",
+    "events": 37335,
+    "prep_scripts": ["codex_pre_prep.py", "codex_prep.py"],
+    "time_note": "the Codex stream has no timestamps; times are from date -u outputs inside the record",
+    "max_chars": {
+      "tool_output": 1000,
+      "tool_output_table": 400,
+      "tool_input_string": 2000
+    }
+  },
+  "format": "pc-trace/1, https://openrsi.foundation/openrsi-physics/trace/TRACE_FORMAT.md"
+}

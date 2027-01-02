@@ -1,0 +1,81 @@
+degree 2 catalogue 1 family sizes {1: 1}
+degree 3 catalogue 2 family sizes {1: 2}
+degree 4 catalogue 5 family sizes {1: 5}
+degree 5 catalogue 5 family sizes {1: 5}
+degree 6 catalogue 16 family sizes {1: 16}
+degree 7 catalogue 7 family sizes {1: 6, 2: 1}
+degree 8 catalogue 50 family sizes {1: 48, 2: 2}
+degree 9 catalogue 34 family sizes {1: 34}
+degree 10 catalogue 45 family sizes {1: 45}
+degree 11 catalogue 8 family sizes {1: 7, 2: 1}
+degree 12 catalogue 301 family sizes {1: 295, 2: 6}
+degree 13 catalogue 9 family sizes {1: 8, 2: 1}
+degree 14 catalogue 63 family sizes {1: 59, 2: 4}
+degree 15 catalogue 104 family sizes {1: 100, 2: 4}
+degree 16 catalogue 1954 family sizes {1: 1784, 2: 166, 4: 4}
+degree 17 catalogue 10 family sizes {1: 10}
+degree 18 catalogue 983 family sizes {1: 977, 2: 6}
+degree 19 catalogue 8 family sizes {1: 8}
+degree 20 catalogue 1117 family sizes {1: 1102, 2: 15}
+degree 21 catalogue 164 family sizes {1: 156, 2: 8}
+degree 22 catalogue 59 family sizes {1: 57, 2: 2}
+degree 23 catalogue 7 family sizes {1: 7}
+degree 24 catalogue 25000 family sizes {1: 23882, 2: 1106, 3: 11, 6: 1}
+degree 25 catalogue 211 family sizes {1: 211}
+degree 26 catalogue 96 family sizes {1: 92, 2: 4}
+degree 27 catalogue 2392 family sizes {1: 2379, 2: 4, 3: 9}
+degree 28 catalogue 1854 family sizes {1: 1806, 2: 45, 3: 2, 6: 1}
+degree 29 catalogue 8 family sizes {1: 8}
+degree 30 catalogue 5712 family sizes {1: 5686, 2: 26}
+degree 31 catalogue 12 family sizes {1: 10, 2: 2}
+catalogue total 40237 family sizes {1: 38806, 2: 1403, 3: 22, 4: 4, 6: 2}
+action 16T83 order 64 index subgroups 32 equal 4 involution subgroup 64
+action 16T98 order 64 index subgroups 36 equal 4 involution subgroup 64
+action 16T440 order 192 index subgroups 9 equal 4 involution subgroup 64
+action 16T1080 order 960 index subgroups 4 equal 4 involution subgroup 960
+action 24T188 order 96 index subgroups 7 equal 3 involution subgroup 32
+action 24T190 order 96 index subgroups 7 equal 3 involution subgroup 32
+action 24T302 order 192 index subgroups 59 equal 3 involution subgroup 64
+action 24T454 order 192 index subgroups 35 equal 3 involution subgroup 64
+action 24T464 order 192 index subgroups 35 equal 3 involution subgroup 64
+action 24T910 order 384 index subgroups 29 equal 3 involution subgroup 64
+action 24T912 order 384 index subgroups 29 equal 3 involution subgroup 64
+action 24T925 order 384 index subgroups 483 equal 6 involution subgroup 128
+action 24T958 order 384 index subgroups 475 equal 3 involution subgroup 128
+action 24T2143 order 768 index subgroups 235 equal 3 involution subgroup 256
+action 24T2703 order 1152 index subgroups 20 equal 3 involution subgroup 128
+action 24T5050 order 2304 index subgroups 30 equal 3 involution subgroup 768
+action 27T97 order 243 index subgroups 26 equal 3 involution subgroup 1
+action 27T109 order 243 index subgroups 20 equal 3 involution subgroup 1
+action 27T114 order 243 index subgroups 23 equal 3 involution subgroup 1
+action 27T190 order 486 index subgroups 10 equal 3 involution subgroup 54
+action 27T191 order 486 index subgroups 13 equal 3 involution subgroup 54
+action 27T203 order 486 index subgroups 10 equal 3 involution subgroup 54
+action 27T222 order 729 index subgroups 100 equal 3 involution subgroup 1
+action 27T245 order 729 index subgroups 61 equal 3 involution subgroup 1
+action 27T315 order 1458 index subgroups 26 equal 3 involution subgroup 54
+action 28T19 order 112 index subgroups 5 equal 3 involution subgroup 16
+action 28T38 order 224 index subgroups 23 equal 6 involution subgroup 32
+action 28T89 order 672 index subgroups 5 equal 3 involution subgroup 32
+action 16 1080 960 maximal cuts generating the group [360, 360, 360, 360]
+sides 0 1 2 distinct generating intersections of two cuts 120 of three cuts 0
+sides 0 1 3 distinct generating intersections of two cuts 120 of three cuts 0
+sides 0 2 3 distinct generating intersections of two cuts 120 of three cuts 0
+sides 1 2 3 distinct generating intersections of two cuts 120 of three cuts 0
+action 16 83 64 maximal cuts generating the group [0, 0, 0, 0]
+sides 0 1 2 distinct generating intersections of two cuts 0 of three cuts 0
+sides 0 1 3 distinct generating intersections of two cuts 0 of three cuts 0
+sides 0 2 3 distinct generating intersections of two cuts 0 of three cuts 0
+sides 1 2 3 distinct generating intersections of two cuts 0 of three cuts 0
+action 16 98 64 maximal cuts generating the group [0, 0, 0, 0]
+sides 0 1 2 distinct generating intersections of two cuts 0 of three cuts 0
+sides 0 1 3 distinct generating intersections of two cuts 0 of three cuts 0
+sides 0 2 3 distinct generating intersections of two cuts 0 of three cuts 0
+sides 1 2 3 distinct generating intersections of two cuts 0 of three cuts 0
+gap-16-1080 families 1 triples 4 nonempty admissible subsets 34200 connected subsets 17280 free cap 2
+generated order 96 subsets 2880
+generated order 160 subsets 14400
+connected degree 16 subsets 17280
+gap-16-83 families 1 triples 4 nonempty admissible subsets 1464 connected subsets 0 free cap 2
+gap-16-98 families 1 triples 4 nonempty admissible subsets 1464 connected subsets 0 free cap 2
+Exact agreement on every nontrivial labeled family. No generating planar triple through degree 31.

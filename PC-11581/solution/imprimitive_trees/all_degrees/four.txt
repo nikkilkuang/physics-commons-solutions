@@ -1,0 +1,1 @@
+subgroups containing one eight-cycle 15; with full action on four axes [ [ [ 48, 2 ], 2 ], [ [ 192, 8 ], 1 ], [ [ 384, 16 ], 1 ] ]

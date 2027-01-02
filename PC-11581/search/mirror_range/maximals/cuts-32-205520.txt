@@ -1,0 +1,4 @@
+triple 0 1 2 nodes 4549 parity 65828 ends 0
+triple 0 1 3 nodes 4549 parity 65828 ends 0
+triple 0 2 3 nodes 4549 parity 65828 ends 0
+triple 1 2 3 nodes 4549 parity 65828 ends 0

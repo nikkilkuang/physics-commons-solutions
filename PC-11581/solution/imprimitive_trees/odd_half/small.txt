@@ -1,0 +1,6 @@
+primitive 7 5 order 168 Sylow2 8 involution costs [ 2 ] stabilizer abelianization [ 2 ]
+primitive 13 7 order 5616 Sylow2 16 involution costs [ 4 ] stabilizer abelianization [ 2 ]
+primitive 15 72 order 20160 Sylow2 64 involution costs [ 4, 6 ] stabilizer abelianization [  ]
+primitive 11 5 order 660 Sylow2 4 involution costs [ 4 ] stabilizer abelianization [  ]
+primitive 11 6 order 7920 Sylow2 16 involution costs [ 4 ] stabilizer abelianization [ 2 ]
+primitive 23 5 order 10200960 Sylow2 128 involution costs [ 8 ] stabilizer abelianization [  ]
