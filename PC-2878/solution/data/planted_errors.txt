@@ -1,0 +1,11 @@
+sine/cosine: maxima and minima inside the interval ignored     violations (outer, inner, tide; tiny, wide, mixed): ['0', '0', '0', '17', '10', '0', '11', '7', '0']  detected
+square of an interval containing 0: lower end not 0            violations (outer, inner, tide; tiny, wide, mixed): ['0', '0', '0', '0', '16', '0', '0', '3', '0']  detected
+only the first cell of s used                                  violations (outer, inner, tide; tiny, wide, mixed): ['0', '0', '0', '0', '0', '0', '0', '2', '0']  detected
+lower bound for Q2 too large                                   violations (outer, inner, tide; tiny, wide, mixed): ['0', '0', '214', '0', '0', '205', '1', '0', '208']  detected
+Legendre bound for h too small                                 violations (outer, inner, tide; tiny, wide, mixed): ['0', '0', '514', '38', '0', '510', '35', '0', '512']  detected
+neck lemma: factor 1/2 forgotten                               violations (outer, inner, tide; tiny, wide, mixed): ['811', '0', '0', '361', '0', '0', '532', '0', '0']  detected
+difference quotient: only the end part of the segment          violations (outer, inner, tide; tiny, wide, mixed): ['0', '94', '0', '0', '21', '0', '0', '20', '0']  detected
+sign of the h_phi term in F (outer)                            violations (outer, inner, tide; tiny, wide, mixed): ['378', '0', '0', '47', '0', '0', '124', '0', '0']  detected
+tide derivative e with wrong sign (inner DQ)                   violations (outer, inner, tide; tiny, wide, mixed): ['0', '364', '0', '0', '10', '0', '0', '34', '0']  detected
+coefficient 16P -> 15P in G (outer)                            violations (outer, inner, tide; tiny, wide, mixed): ['1200', '0', '0', '315', '0', '0', '618', '0', '0']  detected
+cut-off radius of the empty test too large                     violations (outer, inner, tide; tiny, wide, mixed): ['25', '0', '0', '13', '0', '0', '21', '0', '0']  detected

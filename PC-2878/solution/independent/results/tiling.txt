@@ -1,0 +1,6 @@
+inner.log proved 2830 no admissible parameter 370 open 0 halved 0 - exact tiling of [0,1]x[0,1/4]: True
+inner_fine.log proved 5564 no admissible parameter 736 open 0 halved 0 - exact tiling of [0,1]x[0,1/4]: True
+outer_p0-0.2.log tasks 8192 of 8192 different 8192 proved 8192 open 0 max depth 8
+outer_p0.2-0.25.log tasks 10240 of 10240 different 10240 proved 10240 open 0 max depth 16
+outer_x_p0.2-0.25.log tasks 21735 of 21735 different 21735 proved 21735 open 0 max depth 15
+outer_xi_p0.12-0.25.log tasks 22755 of 22755 different 22755 proved 22755 open 0 max depth 18

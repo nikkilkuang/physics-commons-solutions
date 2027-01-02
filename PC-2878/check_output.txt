@@ -1,0 +1,55 @@
+Re-runs of the four computer proofs (first proof: the quick sample of reproduce.sh), the two algebra checks and the
+tests of the Arb and numpy programs, from an empty copy of the shipped solution/ (2027-01-02T02:52:07Z to 2027-01-02T03:21:54Z).
+Python 3.12.16 in a fresh virtual environment from solution/code/requirements.txt (mpmath 1.3.0, numba 0.61.2,
+numpy 2.2.6, python-flint 0.9.0, scipy 1.15.3, sympy 1.14.0, ziglang 0.17.1); every Python script run as `python3 -I`
+with only its own folder on sys.path; empty home directory, so the compiler cache was empty and all C++ programs were
+built anew (clang 22.1.8 of ziglang 0.17.1); thread variables 8; bound to 8 cores of one compute node (x86-64 with AVX-512).
+Before the runs, `sha256sum -c data/SHA256SUMS` in the copy: all OK. After the runs, all 106 shipped files of the
+copy are unchanged (the runs wrote 29 new files: programs, logs, caches).
+Each output (stdout and stderr, without the compiler's warnings about the GCC installation of the node) is compared
+line by line with the stored output; differing lines are shown ("new" = this re-run, "stored" = the stored file).
+All 10 commands ended with status 0 and gave the stored results.
+
+$ cd code && ./reproduce.sh quick 8
+    exit 0, 89 s, 7 lines: "ALL OK" (exact algebra, expected by README.md), "total violations: 0" (inclusion test), and five PROVED lines, each byte-identical to a line of the stored logs (data/outer.log line 21, data/outer.log line 39, data/inner.log line 6, data/inner.log line 51, data/inner.log line 100)
+    ALL OK
+    total violations: 0
+    PROVED D[0.5,0.52500000000000002] p[0,0.25] jobs 256: direct 1586746, empty 117125, neck 1103044, split 2806659, min certified bound 1.31e-09
+    PROVED D[0.94999999999999996,0.97499999999999998] p[0,0.25] jobs 256: direct 207499, empty 17575, neck 82946, split 307764, min certified bound 1.23e-08
+    PROVED D[0.050000000000000003,0.059999999999999998] p[0,0.25] parameter boxes 200 (below C_L1: 0), phase boxes 4800 (and 0 in parameter boxes that were halved), min slack 0.0319, max r 0.00241, max delta_T/p^6 0.013, max |u_B|/k 0.00009, max |u_B'|/k 0.00023
+    PROVED D[0.5,0.51000000000000001] p[0,0.25] parameter boxes 178 (below C_L1: 24), phase boxes 94208 (and 8206 in parameter boxes that were halved), min slack 8.45e-08, max r 1.17, max delta_T/p^6 12.027, max |u_B|/k 0.02757, max |u_B'|/k 0.07705
+    PROVED D[0.98999999999999999,1] p[0,0.25] parameter boxes 222 (below C_L1: 35), phase boxes 269994 (and 225802 in parameter boxes that were halved), min slack 1.55e-08, max r 0.909, max delta_T/p^6 18.438, max |u_B|/k 0.02428, max |u_B'|/k 0.06973
+$ cd independent && ./build.sh outer.cpp && ./build.sh inner.cpp && ./outer 1 0 1 32 0 0.2 16 4 results/o1.log 40 8 2 && ./outer 2 0 1 32 0.2 0.25 20 4 results/o2.log 40 8 2 && ./inner 0 1 64 0 0.25 50 4 results/inner.log 5
+    exit 0, 52 s, 9 lines: identical, apart from the times and the numbers of threads, to lines 65 to 74 of the stored independent/results/summary.txt (without the separator line 71; the stored run used 14 threads)
+    line 2: new    smallest certified lower bounds: F/(8p^2) 5.705e-07, 4G/k 4.159e-03, neck brackets F 4.588e-03, G 7.013e-03; volume of accepted+discarded/whole = 1+1.0e-13; time 0.4 s, 4 threads
+    line 2: stored smallest certified lower bounds: F/(8p^2) 5.705e-07, 4G/k 4.159e-03, neck brackets F 4.588e-03, G 7.013e-03; volume of accepted+discarded/whole = 1+1.0e-13; time 0.2 s, 14 threads
+    line 5: new    smallest certified lower bounds: F/(8p^2) 1.825e-07, 4G/k 3.152e-06, neck brackets F 1.759e-05, G 1.122e-03; volume of accepted+discarded/whole = 1+1.8e-13; time 2.0 s, 4 threads
+    line 5: stored smallest certified lower bounds: F/(8p^2) 1.825e-07, 4G/k 3.152e-06, neck brackets F 1.759e-05, G 1.122e-03; volume of accepted+discarded/whole = 1+1.8e-13; time 0.7 s, 14 threads
+    line 8: new    smallest certified margins: F/(8p^2) 4.862e-08, 4G/k 1.375e-03; smallest lower bound of the mean in (T) -16.029 (needed > -24); largest eps 8.62e-02; largest |u_B|/k 0.0178, |u_B'|/k 0.0605, |u_B|/k+|u_B'|/2k 0.0442; time 21.8 s, 4 threads
+    line 8: stored smallest certified margins: F/(8p^2) 4.862e-08, 4G/k 1.375e-03; smallest lower bound of the mean in (T) -16.029 (needed > -24); largest eps 8.62e-02; largest |u_B|/k 0.0178, |u_B'|/k 0.0605, |u_B|/k+|u_B'|/2k 0.0442; time 6.2 s, 14 threads
+$ cd code && python3 algebra_appendix.py
+    exit 0, 5 s, 31 lines: 30 checks, all True; last line "all true: True 30" (the expected last line in README.md)
+$ cd code/arb && python3 algebra_arb.py
+    exit 0, 4 s, 25 lines: byte-identical to lines 2 to 26 of the stored data/arb_test.txt
+$ cd code/numpy_only && python3 theorem4_numpy.py 8
+    exit 0, 144 s, 8 lines: identical, apart from the number of processes and the times, to the stored data/numpy_only.txt (4 processes)
+    line 1: new    Theorem 4 with Python 3.12.16 and numpy 2.2.6, 8 processes
+    line 1: stored Theorem 4 with Python 3.12.16 and numpy 2.2.6, 4 processes
+    line 3: new        (O) is proved; 3083982 boxes, 15 s
+    line 3: stored     (O) is proved; 3083982 boxes, 19 s
+    line 7: new        (E), (T), (I), (A) are proved; 488+108 boxes, 141 s
+    line 7: stored     (E), (T), (I), (A) are proved; 488+108 boxes, 183 s
+$ cd code/arb && python3 theorem4.py 8
+    exit 0, 296 s, 72 lines: identical, apart from the two lines with the CPU and elapsed times, to the stored data/arb.log (14 processes)
+    line 36: new    CPU time 1056 s, time since the start 133 s
+    line 36: stored CPU time 1440 s, time since the start 103 s
+    line 72: new    CPU time 1302 s, time since the start 296 s
+    line 72: stored CPU time 1669 s, time since the start 223 s
+$ cd code/arb && python3 test_theorem4.py 3000 21 13
+    exit 0, 147 s, 32 lines: byte-identical to lines 29 to 60 of the stored data/arb_test.txt
+$ cd code/arb && python3 test_theorem4.py mutate 300 1
+    exit 0, 63 s, 56 lines: byte-identical to lines 63 to 118 of the stored data/arb_test.txt
+$ cd code/numpy_only && python3 test_theorem4_numpy.py mutate 300 1
+    exit 0, 550 s, 141 lines: byte-identical to lines 113 to 253 of the stored data/numpy_only_test.txt
+$ cd code/numpy_only && python3 test_theorem4_numpy.py 2000 21 8
+    exit 0, 436 s, 109 lines: byte-identical to lines 2 to 110 of the stored data/numpy_only_test.txt

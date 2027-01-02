@@ -1,0 +1,8 @@
+Theorem 4 with Python 3.12.16 and numpy 2.2.6, 4 processes
+(O), for each of 32 parts of 0 <= p <= 1/4 the number of boxes: 1344 1344 1344 1344 1344 1344 1748 1954 2138 2326 2486 2730 3014 3570 5118 6780 8250 10666 14498 19242 27474 38688 54860 77264 114442 187230 386534 827218 716134 235586 228414 97554
+    (O) is proved; 3083982 boxes, 19 s
+(E), (T), (I), (A), for each of 16 parts of 0 <= p <= 1/4 the number of boxes of (D, p), accepted + without admissible energy:
+    18+0 18+0 18+0 18+0 18+0 18+0 18+0 18+0 18+0 19+0 19+0 24+0 51+0 176+15 32+78 5+15
+    largest certified values (rounded up): (k T_B/(8 pi)-1)/P^2 <= 23.989, |u_B|/k <= 0.02643, |u_B'|/k <= 0.08106
+    (E), (T), (I), (A) are proved; 488+108 boxes, 183 s
+PROVED for all D in [0, 1] and p in [0, 1/4]

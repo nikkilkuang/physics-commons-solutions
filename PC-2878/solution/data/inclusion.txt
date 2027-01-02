@@ -1,0 +1,50 @@
+tiny outer boxes: 2000; proved 1068; lower bounds compared (F direct, F neck, G direct, G neck) [2000, 935, 2000, 1068]; violations 0; median gap of the direct bounds 1.1e-08, 9.9e-09; smallest gap of all bounds 5.8e-12
+tiny inner boxes: 961 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2885; violations 0; median widths ['2.0e-02', '3.2e-03', '5.2e-03', '8.2e-04', '3.4e-04']
+tiny tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['6.2e-09', '2.9e-08', '7.8e-09', '7.7e-08']
+wide outer boxes: 2000; proved 527; lower bounds compared (F direct, F neck, G direct, G neck) [1994, 436, 1994, 888]; violations 0; median gap of the direct bounds 1.0e-01, 2.8e-02; smallest gap of all bounds 1.8e-09
+wide inner boxes: 961 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2885; violations 0; median widths ['1.8e-01', '4.6e-02', '1.7e-01', '5.0e-02', '4.4e-02']
+wide tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['3.4e-03', '1.5e-02', '9.2e-03', '3.7e-02']
+mixed outer boxes: 2000; proved 800; lower bounds compared (F direct, F neck, G direct, G neck) [1999, 658, 1999, 980]; violations 0; median gap of the direct bounds 1.8e-02, 3.8e-03; smallest gap of all bounds 7.5e-12
+mixed inner boxes: 961 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2885; violations 0; median widths ['1.1e-01', '2.8e-02', '7.3e-02', '2.0e-02', '1.1e-02']
+mixed tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['2.4e-04', '1.1e-03', '4.9e-04', '2.7e-03']
+total violations: 0
+tiny outer boxes: 2000; proved 1076; lower bounds compared (F direct, F neck, G direct, G neck) [2000, 950, 2000, 1076]; violations 0; median gap of the direct bounds 1.0e-08, 1.0e-08; smallest gap of all bounds 6.3e-12
+tiny inner boxes: 958 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2777; violations 0; median widths ['2.1e-02', '3.3e-03', '5.3e-03', '1.1e-03', '4.1e-04']
+tiny tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['7.0e-09', '3.4e-08', '8.9e-09', '8.6e-08']
+wide outer boxes: 2000; proved 558; lower bounds compared (F direct, F neck, G direct, G neck) [1997, 445, 1997, 855]; violations 0; median gap of the direct bounds 9.8e-02, 2.9e-02; smallest gap of all bounds 1.1e-08
+wide inner boxes: 958 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2777; violations 0; median widths ['1.8e-01', '4.5e-02', '1.7e-01', '4.5e-02', '4.2e-02']
+wide tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['4.1e-03', '1.6e-02', '1.1e-02', '3.9e-02']
+mixed outer boxes: 2000; proved 828; lower bounds compared (F direct, F neck, G direct, G neck) [1999, 688, 1999, 972]; violations 0; median gap of the direct bounds 1.8e-02, 3.8e-03; smallest gap of all bounds 6.9e-12
+mixed inner boxes: 958 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2777; violations 0; median widths ['1.1e-01', '2.6e-02', '7.0e-02', '2.0e-02', '1.3e-02']
+mixed tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['3.2e-04', '1.3e-03', '6.1e-04', '3.5e-03']
+total violations: 0
+tiny outer boxes: 2000; proved 1063; lower bounds compared (F direct, F neck, G direct, G neck) [2000, 907, 2000, 1063]; violations 0; median gap of the direct bounds 9.7e-09, 9.7e-09; smallest gap of all bounds 5.3e-12
+tiny inner boxes: 960 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2760; violations 0; median widths ['2.2e-02', '3.5e-03', '4.6e-03', '7.5e-04', '3.0e-04']
+tiny tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['5.5e-09', '2.6e-08', '8.2e-09', '7.0e-08']
+wide outer boxes: 2000; proved 541; lower bounds compared (F direct, F neck, G direct, G neck) [1986, 439, 1986, 869]; violations 0; median gap of the direct bounds 8.8e-02, 2.7e-02; smallest gap of all bounds 3.2e-10
+wide inner boxes: 960 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2758; violations 0; median widths ['1.8e-01', '4.3e-02', '1.4e-01', '4.4e-02', '4.8e-02']
+wide tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['3.4e-03', '1.2e-02', '8.4e-03', '3.4e-02']
+mixed outer boxes: 2000; proved 809; lower bounds compared (F direct, F neck, G direct, G neck) [1997, 652, 1997, 968]; violations 0; median gap of the direct bounds 1.5e-02, 3.3e-03; smallest gap of all bounds 9.8e-12
+mixed inner boxes: 960 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2760; violations 0; median widths ['1.1e-01', '2.5e-02', '5.8e-02', '1.6e-02', '1.1e-02']
+mixed tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['2.5e-04', '1.0e-03', '5.4e-04', '3.0e-03']
+total violations: 0
+tiny outer boxes: 2000; proved 1077; lower bounds compared (F direct, F neck, G direct, G neck) [2000, 945, 2000, 1077]; violations 0; median gap of the direct bounds 9.4e-09, 9.9e-09; smallest gap of all bounds 5.0e-12
+tiny inner boxes: 966 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2700; violations 0; median widths ['2.2e-02', '3.2e-03', '4.9e-03', '9.9e-04', '3.4e-04']
+tiny tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['6.9e-09', '3.5e-08', '8.0e-09', '8.9e-08']
+wide outer boxes: 2000; proved 534; lower bounds compared (F direct, F neck, G direct, G neck) [1993, 415, 1993, 880]; violations 0; median gap of the direct bounds 9.8e-02, 3.1e-02; smallest gap of all bounds 3.7e-15
+wide inner boxes: 966 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2683; violations 0; median widths ['1.9e-01', '4.5e-02', '1.7e-01', '5.4e-02', '4.2e-02']
+wide tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['4.1e-03', '1.7e-02', '1.0e-02', '4.2e-02']
+mixed outer boxes: 2000; proved 811; lower bounds compared (F direct, F neck, G direct, G neck) [1999, 658, 1999, 979]; violations 0; median gap of the direct bounds 1.6e-02, 3.2e-03; smallest gap of all bounds 1.1e-12
+mixed inner boxes: 966 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2700; violations 0; median widths ['1.1e-01', '2.4e-02', '6.8e-02', '2.0e-02', '1.3e-02']
+mixed tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['2.8e-04', '1.3e-03', '5.8e-04', '3.1e-03']
+total violations: 0
+tiny outer boxes: 2000; proved 1065; lower bounds compared (F direct, F neck, G direct, G neck) [2000, 953, 2000, 1065]; violations 0; median gap of the direct bounds 9.1e-09, 9.1e-09; smallest gap of all bounds 6.3e-12
+tiny inner boxes: 946 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2687; violations 0; median widths ['2.0e-02', '3.4e-03', '4.2e-03', '7.8e-04', '3.2e-04']
+tiny tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['6.3e-09', '3.1e-08', '8.4e-09', '8.4e-08']
+wide outer boxes: 2000; proved 525; lower bounds compared (F direct, F neck, G direct, G neck) [1994, 436, 1994, 868]; violations 0; median gap of the direct bounds 8.8e-02, 2.7e-02; smallest gap of all bounds 1.8e-08
+wide inner boxes: 946 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2687; violations 0; median widths ['1.6e-01', '4.3e-02', '1.6e-01', '4.7e-02', '4.3e-02']
+wide tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['3.4e-03', '1.4e-02', '8.4e-03', '3.8e-02']
+mixed outer boxes: 2000; proved 789; lower bounds compared (F direct, F neck, G direct, G neck) [1998, 651, 1998, 963]; violations 0; median gap of the direct bounds 1.8e-02, 3.6e-03; smallest gap of all bounds 3.8e-13
+mixed inner boxes: 946 (no enclosure of B: 0); enclosures of (F_g/8p^2, 4G_g/k, F_W/8p^2, 4G_W/k, Re Xu/(ku)) compared 2687; violations 0; median widths ['9.4e-02', '2.7e-02', '5.5e-02', '1.7e-02', '1.0e-02']
+mixed tide boxes: 2000; enclosures of (a, b, e, Q2) compared 8000; violations 0; median widths ['2.9e-04', '1.3e-03', '5.7e-04', '3.5e-03']
+total violations: 0

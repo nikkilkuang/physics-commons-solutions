@@ -1,0 +1,14 @@
+# Added for the submission: the versions named in ../../README.md ("Reproduction"), pinned.
+# Python 3.12 (tested with 3.12.16). The C++ compiler of the first two proofs is that of the PyPI package ziglang
+# (clang 22.1.8); build.sh calls "python3 -m ziglang c++" unless the variable CXX is set.
+numpy==2.2.6
+scipy==1.15.3
+sympy==1.14.0
+mpmath==1.3.0
+numba==0.61.2
+ziglang==0.17.1
+# python-flint 0.9.0 is needed for the third proof (code/arb/: theorem4.py, test_theorem4.py, algebra_arb.py) and for
+# the tests of the second proof (../independent/run_all.sh, controls.sh). The fourth proof
+# (code/numpy_only/theorem4_numpy.py) needs only numpy.
+python-flint==0.9.0
+# Only for the figure ../data/evidence.png (code/num/figure.py), not installed by us: matplotlib==3.11.2

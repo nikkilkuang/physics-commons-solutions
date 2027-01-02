@@ -1,0 +1,6 @@
+kappa 0.003 p 0.21913 (critical 0.21915): F-margin 0.2466 at s=0.785 t=0.616 chi=4.706 ; G-margin 0.6262 at s=0.005 t=0.605 chi=1.575
+kappa 0.300 p 0.21549 (critical 0.21551): F-margin 0.2252 at s=0.075 t=0.298 chi=4.953 ; G-margin 0.6546 at s=1.568 t=0.308 chi=1.572
+kappa 0.600 p 0.21458 (critical 0.21460): F-margin 0.2506 at s=1.390 t=0.290 chi=4.149 ; G-margin 0.6826 at s=1.569 t=0.494 chi=1.604
+kappa 0.850 p 0.22112 (critical 0.22114): F-margin 0.3344 at s=0.932 t=0.607 chi=5.047 ; G-margin 0.8161 at s=0.063 t=0.597 chi=1.629
+kappa 0.970 p 0.23493 (critical 0.23495): F-margin 0.3847 at s=0.910 t=0.602 chi=4.918 ; G-margin 0.7966 at s=1.570 t=0.603 chi=1.607
+smallest found: F 0.2252 at kappa=0.300, G 0.6262 at kappa=0.003

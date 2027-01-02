@@ -1,0 +1,85 @@
+Tests of portable/immintrin.h, which takes the place of the AVX-512 instructions on processors that do not have them (2026-12-31, 13:30-14:59 UTC; test 1 repeated with the final header at 17:00-17:01 UTC; the file was written
+by the author of the first proof after the second proof was finished; the programs of the second proof were not changed for it; item 5 is later). All on a processor with AVX-512, so that both ways can be compared.
+
+1. portable/compare.sh 200000000 12: every operation against the AVX-512 instruction, 200 million operand triples
+operation                 results     one step wider (*) (*) not kind 7      wrong
+add_sd up               199999968                 853480              0          0
+add_sd down             199999968                 854082              0          0
+sub_sd up               199999968                 853924              0          0
+sub_sd down             199999968                 853647              0          0
+mul_sd up               199999968                2390077              0          0
+mul_sd down             199999968                2392318              0          0
+div_sd up               199999968                3029227              0          0
+div_sd down             199999968                3028859              0          0
+sqrt_sd up              199999968                1173719              0          0
+sqrt_sd down            199999968                 783526              0          0
+add_pd up               199999968                 853480              0          0
+add_pd down             199999968                 854082              0          0
+mul_pd up               199999968                2390077              0          0
+mul_pd down             199999968                2392318              0          0
+fmadd_pd up             199999968                2492964              0          0
+fmadd_pd down           199999968                2493845              0          0
+shuffle 4E              199999968                      0              0          0
+shuffle B1              199999968                      0              0          0
+permute 55              199999968                      0              0          0
+mask_broadcastsd        199999968                      0              0          0
+maskz_broadcastsd       199999968                      0              0          0
+mask_mov                199999968                      0              0          0
+maskz_mov               199999968                      0              0          0
+abs                     199999968                      0              0          0
+mask_abs                199999968                      0              0          0
+broadcastsd             199999968                      0              0          0
+mask_sub                199999968                      0              0          0
+mask_sub_round up       199999968                 145466              0          0
+maskz_mul up            199999968                1195596              0          0
+maskz_mul down          199999968                1196991              0          0
+set1(a)+0 up            199999968                1037792              0          0
+(*) operands, results or (for a*b+c) products a*b outside [2^-900,2^1000], where the portable version takes the next double without looking at the sign (kind 7: arbitrary bit patterns)
+OK: equal results, or one step wider where this is announced
+With six errors planted one at a time in the header (rounding error of the fused operation ignored, wrong sign in the division, next double at 0, exchanged places, rounding in the
+wrong direction, part of the error of a sum lost) the comparison ends with status 1 (four of them) or the self-test of the header stops the program (two of them).
+
+2. The three commands of the second proof in the README of the package (../../../README.md) with 12 threads
+--- normal build (AVX-512)
+mode 1 D [0,1] p [0,0.2]: 512 parameter cells, 0 NOT proved; nodes 26552 (trial evaluations 73440), accepted 15111, discarded 2261, failed 0, psi evaluations 1037539 (outside 0, neck 268), max depth 8
+smallest certified lower bounds: F/(8p^2) 5.705e-07, 4G/k 4.159e-03, neck brackets F 4.588e-03, G 7.013e-03; volume of accepted+discarded/whole = 1+1.0e-13; time 0.3 s, 12 threads
+mode 2 D [0,1] p [0.2,0.25]: 640 parameter cells, 0 NOT proved; nodes 99382 (trial evaluations 355028), accepted 46984, discarded 7827, failed 0, psi evaluations 4383217 (outside 147, neck 46033), max depth 16
+smallest certified lower bounds: F/(8p^2) 1.825e-07, 4G/k 3.152e-06, neck brackets F 1.759e-05, G 1.122e-03; volume of accepted+discarded/whole = 1+1.8e-13; time 1.0 s, 12 threads
+region kappa [0,1] p [0,0.25]: parameter boxes proved 2830, without admissible parameters 370, NOT proved 0; evaluations 5029886, accepted leaves 2922463 (core 776448, annulus 2146015)
+smallest certified margins: F/(8p^2) 4.862e-08, 4G/k 1.375e-03; smallest lower bound of the mean in (T) -16.029 (needed > -24); largest eps 8.62e-02; largest |u_B|/k 0.0178, |u_B|/k+|u_B'|/2k 0.0442; time 9.8 s, 12 threads
+--- PORTABLE=1 ./build.sh FILE -march=haswell      (AVX2 and fused operations, no AVX-512)
+mode 1 D [0,1] p [0,0.2]: 512 parameter cells, 0 NOT proved; nodes 26552 (trial evaluations 73440), accepted 15111, discarded 2261, failed 0, psi evaluations 1037539 (outside 0, neck 268), max depth 8
+smallest certified lower bounds: F/(8p^2) 5.705e-07, 4G/k 4.159e-03, neck brackets F 4.588e-03, G 7.013e-03; volume of accepted+discarded/whole = 1+1.0e-13; time 1.5 s, 12 threads
+mode 2 D [0,1] p [0.2,0.25]: 640 parameter cells, 0 NOT proved; nodes 99382 (trial evaluations 355028), accepted 46984, discarded 7827, failed 0, psi evaluations 4383217 (outside 147, neck 46033), max depth 16
+smallest certified lower bounds: F/(8p^2) 1.825e-07, 4G/k 3.152e-06, neck brackets F 1.759e-05, G 1.122e-03; volume of accepted+discarded/whole = 1+1.8e-13; time 8.0 s, 12 threads
+region kappa [0,1] p [0,0.25]: parameter boxes proved 2830, without admissible parameters 370, NOT proved 0; evaluations 5029886, accepted leaves 2922463 (core 776448, annulus 2146015)
+smallest certified margins: F/(8p^2) 4.838e-08, 4G/k 1.375e-03; smallest lower bound of the mean in (T) -16.029 (needed > -24); largest eps 8.62e-02; largest |u_B|/k 0.0178, |u_B|/k+|u_B'|/2k 0.0442; time 72.6 s, 12 threads
+--- PORTABLE=1 ./build.sh FILE -march=nehalem      (compiled without AVX and without fused operations; fma is then a function of the C library, which uses the FMA instruction
+    of this processor. With GLIBC_TUNABLES=glibc.cpu.hwcaps=-FMA, that is, as on a processor without it, the logs are the same and the run takes 8 to 9 times as long)
+mode 1 D [0,1] p [0,0.2]: 512 parameter cells, 0 NOT proved; nodes 26552 (trial evaluations 73440), accepted 15111, discarded 2261, failed 0, psi evaluations 1037539 (outside 0, neck 268), max depth 8
+smallest certified lower bounds: F/(8p^2) 5.705e-07, 4G/k 4.159e-03, neck brackets F 4.588e-03, G 7.013e-03; volume of accepted+discarded/whole = 1+1.0e-13; time 2.4 s, 12 threads
+mode 2 D [0,1] p [0.2,0.25]: 640 parameter cells, 0 NOT proved; nodes 99382 (trial evaluations 355028), accepted 46984, discarded 7827, failed 0, psi evaluations 4383217 (outside 147, neck 46033), max depth 16
+smallest certified lower bounds: F/(8p^2) 1.825e-07, 4G/k 3.152e-06, neck brackets F 1.759e-05, G 1.122e-03; volume of accepted+discarded/whole = 1+1.8e-13; time 12.9 s, 12 threads
+region kappa [0,1] p [0,0.25]: parameter boxes proved 2830, without admissible parameters 370, NOT proved 0; evaluations 5029886, accepted leaves 2922463 (core 776448, annulus 2146015)
+smallest certified margins: F/(8p^2) 4.838e-08, 4G/k 1.375e-03; smallest lower bound of the mean in (T) -16.029 (needed > -24); largest eps 8.62e-02; largest |u_B|/k 0.0178, |u_B|/k+|u_B'|/2k 0.0442; time 119.5 s, 12 threads
+With 4 threads the haswell build takes 4 min.
+Log files, sorted and without times: all 8194 + 10242 lines for (O) are the same in the three builds. For (E), (T), (I), (A) 3202 lines, 4 of them different (three boxes and the summary line): three margins have other
+last digits, because the approximate orbit is computed without fused operations; if they are allowed (PORTABLE=1 ./build.sh inner.cpp "-march=haswell -ffp-contract=on"), all lines are the same.
+
+3. run_all.sh 12 and controls.sh 12, all programs built for haswell with the header: status 0 both. Compared with summary.txt and controls.txt, apart from times: other randomly chosen boxes in two audits (0 violations),
+other last digits of the smallest margin (4.838e-08, 4.848e-08 without optimisation), 3030 instead of 3461 violations in control A (which must fail); same decisions and the same numbers of boxes everywhere.
+   A reviewer repeated run_all.sh and parts of controls.sh in this way (../../../reviews/2026-12-31_additions2_check.md).
+
+4. The programs also compile and link for ARM64 (zig targets aarch64-linux-musl and aarch64-macos). They were not run there.
+
+5. The three commands again with the programs of 2027-01-01 (tests added after the audit ../../../reviews/2027-01-01_second_proof_audit.md; the header portable/immintrin.h is unchanged), 19:35-19:37 UTC, 14 threads.
+--- PORTABLE=1 ./build.sh FILE -march=haswell      (same numbers of boxes as above and as with AVX-512; all three end with status 0)
+mode 1 D [0,1] p [0,0.2]: 512 parameter cells, 0 NOT proved; nodes 26552 (trial evaluations 73440), accepted 15111, discarded 2261, failed 0, psi evaluations 1037539 (outside 0, neck 268), max depth 8
+smallest certified lower bounds: F/(8p^2) 5.705e-07, 4G/k 4.159e-03, neck brackets F 4.588e-03, G 7.013e-03; volume of accepted+discarded/whole = 1+1.0e-13; time 1.3 s, 14 threads
+PROVED: 8192 of 8192 jobs finished without an open box, the boxes fill the whole domain
+mode 2 D [0,1] p [0.2,0.25]: 640 parameter cells, 0 NOT proved; nodes 99382 (trial evaluations 355028), accepted 46984, discarded 7827, failed 0, psi evaluations 4383217 (outside 147, neck 46033), max depth 16
+smallest certified lower bounds: F/(8p^2) 1.825e-07, 4G/k 3.152e-06, neck brackets F 1.759e-05, G 1.122e-03; volume of accepted+discarded/whole = 1+1.8e-13; time 6.7 s, 14 threads
+PROVED: 10240 of 10240 jobs finished without an open box, the boxes fill the whole domain
+region kappa [0,1] p [0,0.25]: parameter boxes proved 2830, without admissible parameters 370, NOT proved 0; evaluations 5029886, accepted leaves 2922463 (core 776448, annulus 2146015)
+smallest certified margins: F/(8p^2) 4.838e-08, 4G/k 1.375e-03; smallest lower bound of the mean in (T) -16.029 (needed > -24); largest eps 8.62e-02; largest |u_B|/k 0.0178, |u_B'|/k 0.0605, |u_B|/k+|u_B'|/2k 0.0442; time 65.1 s, 14 threads
+PROVED: 3200 of 3200 jobs finished, 0 open boxes, the parameter boxes fill the whole domain

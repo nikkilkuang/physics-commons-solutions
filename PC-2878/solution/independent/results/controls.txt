@@ -1,0 +1,54 @@
+Fri Jan  1 19:32:16 UTC 2027
+=== A. arithmetic test (400 instead of 3000 samples per operation) must fail if directed rounding is replaced by round-to-nearest
+8402 results
+directed rounding effective (constants and volatiles): 0
+violations: 3461  max width of point sin/cos: {'Isin': 1.5654144647214707e-14, 'Icos': 1.5765166949677223e-14}
+the same samples with directed rounding:
+8402 results
+directed rounding effective (constants and volatiles): 1
+violations: 0  max width of point sin/cos: {'Isin': 3.1530333899354446e-14, 'Icos': 3.186340080674199e-14}
+=== B. optimiser: builds without optimisation (-O0) must take the same decisions as the normal builds (ziglang 0.17.1 translates -O1, -O2, -O3 in the same way)
+mode 2 D [0,1] p [0.2,0.25]: 640 parameter cells, 0 NOT proved; nodes 99382 (trial evaluations 355028), accepted 46984, discarded 7827, failed 0, psi evaluations 4383217 (outside 147, neck 46033), max depth 16
+smallest certified lower bounds: F/(8p^2) 1.825e-07, 4G/k 3.152e-06, neck brackets F 1.759e-05, G 1.122e-03; volume of accepted+discarded/whole = 1+1.8e-13; time 9.1 s, 14 threads
+PROVED: 10240 of 10240 jobs finished without an open box, the boxes fill the whole domain
+outer, p in [0.2,0.25], -O0/normal: 10240 task lines identical
+region kappa [0,1] p [0,0.25]: parameter boxes proved 2830, without admissible parameters 370, NOT proved 0; evaluations 5029886, accepted leaves 2922463 (core 776448, annulus 2146015)
+smallest certified margins: F/(8p^2) 4.870e-08, 4G/k 1.375e-03; smallest lower bound of the mean in (T) -16.029 (needed > -24); largest eps 8.62e-02; largest |u_B|/k 0.0178, |u_B'|/k 0.0605, |u_B|/k+|u_B'|/2k 0.0442; time 68.4 s, 14 threads
+PROVED: 3200 of 3200 jobs finished, 0 open boxes, the parameter boxes fill the whole domain
+inner, -O0/normal: 3200 boxes with the same decision and number of leaves; 2 of them with another margin (-O0 builds take sin, cos for the approximate orbit from another library); normal build, then indented -O0:
+P 0.375 0.390625 0.155 0.16 lv 1355 mF 3.444e-05 mG 7.648e-01 T -14.825 eps 3.00e-02
+	P 0.375 0.390625 0.155 0.16 lv 1355 mF 3.445e-05 mG 7.648e-01 T -14.825 eps 3.00e-02
+P 0.484375 0.5 0.20499999999999999 0.20999999999999999 lv 2346 mF 4.862e-08 mG 3.410e-01 T -13.553 eps 5.60e-02
+	P 0.484375 0.5 0.20499999999999999 0.20999999999999999 lv 2346 mF 4.870e-08 mG 3.410e-01 T -13.553 eps 5.60e-02
+=== C. sharpness at p->0: the infimum of F_W/(8p^2) is 3/8; 0.374 must be proved, 0.3751 must fail
+mode 1 D [0,1] p [0,0.004]: 4 parameter cells, 0 NOT proved; nodes 198560 (trial evaluations 704596), accepted 99276, discarded 36, failed 0, psi evaluations 596706 (outside 0, neck 0), max depth 21
+mode 1 D [0,1] p [0,0.004]: 4 parameter cells, 4 NOT proved; nodes 105496 (trial evaluations 387992), accepted 7240, discarded 36, failed 45504, psi evaluations 896690 (outside 0, neck 0), max depth 14
+=== D. neck: the bound of Lemma 5 is multiplied by FAC; FAC=0 switches the neck criterion off (then the proof must fail, because F_W and G_W tend to 0)
+at L_1, D in (0,1): F needs f>0.5998 (D=0.8115), G needs f>0.3810 (D=0.0000); k_c from 4.0000 to 4.6659
+limit D=0, circle R=1, k=4, phi != pi: F needs f>0.4602, G needs f>0.6598
+2
+--- all D, p in [0.2,0.25]: 1 and 0.7 proved, 0 must fail
+FAC=1: mode 2 D [0,1] p [0.2,0.25]: 640 parameter cells, 0 NOT proved; nodes 99382 (trial evaluations 355028), accepted 46984, discarded 7827, failed 0, psi evaluations 4383217 (outside 147, neck 46033), max depth 16
+FAC=0.7: mode 2 D [0,1] p [0.2,0.25]: 640 parameter cells, 0 NOT proved; nodes 105446 (trial evaluations 378826), accepted 49554, discarded 8289, failed 0, psi evaluations 4564219 (outside 147, neck 58345), max depth 18
+FAC=0: mode 2 D [0,1] p [0.2,0.25]: 640 parameter cells, 48 NOT proved; nodes 155334 (trial evaluations 571710), accepted 61444, discarded 15974, failed 5369, psi evaluations 9275157 (outside 147, neck 0), max depth 20
+--- the cell at D=0, k=4 (limit 0.6598): 0.68 proved, 0.65 and 0.6 must fail
+FAC=0.68: mode 2 D [0,0.03125] p [0.2475,0.25]: 1 parameter cells, 0 NOT proved; nodes 814 (trial evaluations 2340), accepted 378, discarded 37, failed 0, psi evaluations 9881 (outside 0, neck 1094), max depth 22
+FAC=0.65: mode 2 D [0,0.03125] p [0.2475,0.25]: 1 parameter cells, 1 NOT proved; nodes 6054 (trial evaluations 17704), accepted 2010, discarded 526, failed 499, psi evaluations 60557 (outside 0, neck 3458), max depth 26
+FAC=0.6: mode 2 D [0,0.03125] p [0.2475,0.25]: 1 parameter cells, 1 NOT proved; nodes 6892 (trial evaluations 20014), accepted 2288, discarded 552, failed 614, psi evaluations 103178 (outside 0, neck 7190), max depth 26
+--- D in [0.80,0.82], p in [0.2,0.25] (limit 0.5998): 0.61 proved, 0.59 must fail
+FAC=0.61: mode 2 D [0.8,0.82] p [0.2,0.25]: 40 parameter cells, 0 NOT proved; nodes 7708 (trial evaluations 28144), accepted 3491, discarded 683, failed 0, psi evaluations 305668 (outside 13, neck 2947), max depth 25
+FAC=0.59: mode 2 D [0.8,0.82] p [0.2,0.25]: 40 parameter cells, 2 NOT proved; nodes 8056 (trial evaluations 29536), accepted 3521, discarded 755, failed 72, psi evaluations 311719 (outside 13, neck 3031), max depth 26
+=== E. p<=0.2 without the neck criterion: plain positivity, and the margins F/(8p^2)>=0.2, 4G/k>=0.5
+mode 1 D [0,1] p [0,0.2]: 512 parameter cells, 0 NOT proved; nodes 26560 (trial evaluations 73472), accepted 15107, discarded 2269, failed 0, psi evaluations 1040501 (outside 0, neck 0), max depth 8
+smallest certified lower bounds: F/(8p^2) 5.705e-07, 4G/k 4.337e-01, neck brackets F 1.000e+09, G 1.000e+09; volume of accepted+discarded/whole = 1+1.0e-13; time 0.2 s, 14 threads
+PROVED: 8192 of 8192 jobs finished without an open box, the boxes fill the whole domain
+mode 1 D [0,1] p [0,0.2]: 512 parameter cells, 0 NOT proved; nodes 52350 (trial evaluations 176624), accepted 27727, discarded 2544, failed 0, psi evaluations 1986250 (outside 2480, neck 0), max depth 13
+smallest certified lower bounds: F/(8p^2) 2.000e-01, 4G/k 5.001e-01, neck brackets F 1.000e+09, G 1.000e+09; volume of accepted+discarded/whole = 1+1.0e-13; time 0.3 s, 14 threads
+PROVED: 8192 of 8192 jobs finished without an open box, the boxes fill the whole domain
+=== F. inner: the margins 0.24, 0.65 are above raw values at admissible parameters (min_margin.py: F 0.2252, G 0.6262; results/min_margin.txt), so they must fail
+region kappa [0,1] p [0,0.25]: parameter boxes proved 2675, without admissible parameters 376, NOT proved 319; evaluations 8161958, accepted leaves 3264328 (core 894066, annulus 2370019)
+=== G. (0.1) for the glued function, raw values at random points
+points 4150 violations 0 smallest ratio X phi/(omega lambda(X)): 0.50509  smallest 1-ratio: 0.0022932
+{'A': ('0.6171', '2.40e-03'), 'O': ('0.6452', '2.29e-03'), 'B': ('0.7506', '2.70e-03'), 'N': ('0.5051', '1.14e-01')}
+Fri Jan  1 19:34:38 UTC 2027
+END

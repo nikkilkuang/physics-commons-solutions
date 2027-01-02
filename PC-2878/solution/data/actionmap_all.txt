@@ -1,0 +1,392 @@
+mu=0.0001 k/k_c=1.0001 k=4.57536 T_B=5.50183869 T_B*k/(8pi)=1.00159751; Newton converged 212; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1934  newton+sym 210
+    1.2761009  lk=1.000  Rmax=0.3314  newton+sym 8
+    1.2775470  lk=1.000  Rmax=0.4567  newton+sym 6
+    1.2793847  lk=1.000  Rmax=0.5055  sym 4
+    2.0000000  lk=B      Rmax=0.1934  sym 2
+mu=0.0001 k/k_c=1.02 k=4.66640 T_B=5.39357880 T_B*k/(8pi)=1.00142667; Newton converged 214; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1857  newton+sym 205
+    1.2490651  lk=1.000  Rmax=0.3017  newton+sym 17
+    2.0000000  lk=B      Rmax=0.1857  sym 2
+mu=0.0001 k/k_c=1.1 k=5.03239 T_B=4.99880057 T_B*k/(8pi)=1.00092250; Newton converged 252; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1591  newton+sym 190
+    1.1747700  lk=1.000  Rmax=0.2226  newton+sym 70
+    2.0000000  lk=B      Rmax=0.1591  sym 2
+mu=0.0001 k/k_c=1.3 k=5.94737 T_B=4.22732487 T_B*k/(8pi)=1.00034759; Newton converged 262; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1134  newton+sym 167
+    1.0907509  lk=1.000  Rmax=0.1352  newton+sym 103
+    2.0000000  lk=B      Rmax=0.1134  sym 2
+mu=0.0001 k/k_c=1.7 k=7.77733 T_B=3.23176654 T_B*k/(8pi)=1.00007105; Newton converged 278; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0662  newton+sym 172
+    1.0365639  lk=1.000  Rmax=0.0711  newton+sym 114
+    2.0000000  lk=B      Rmax=0.0662  sym 2
+mu=0.0001 k/k_c=2.5 k=11.43726 T_B=2.19746074 T_B*k/(8pi)=1.00000711; Newton converged 285; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0306  newton+sym 154
+    1.0109300  lk=1.000  Rmax=0.0313  newton+sym 139
+    2.0000000  lk=B      Rmax=0.0306  sym 2
+    2.0218599  lk=2.000  Rmax=0.0313  sym 2
+mu=0.001 k/k_c=1.0001 k=4.59014 T_B=5.48395357 T_B*k/(8pi)=1.00156704; Newton converged 216; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1921  newton+sym 213
+    1.2713695  lk=1.000  Rmax=0.3271  newton+sym 9
+    1.2716522  lk=1.000  Rmax=0.3975  newton+sym 6
+    1.2741187  lk=1.000  Rmax=0.4943  sym 4
+    2.0000000  lk=B      Rmax=0.1921  sym 2
+mu=0.001 k/k_c=1.02 k=4.68148 T_B=5.37606262 T_B*k/(8pi)=1.00139938; Newton converged 219; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1845  newton+sym 206
+    1.2450225  lk=1.000  Rmax=0.2982  newton+sym 21
+    2.0000000  lk=B      Rmax=0.1845  sym 2
+mu=0.001 k/k_c=1.1 k=5.04865 T_B=4.98261354 T_B*k/(8pi)=1.00090467; Newton converged 253; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1580  newton+sym 191
+    1.1723394  lk=1.000  Rmax=0.2202  newton+sym 70
+    2.0000000  lk=B      Rmax=0.1580  sym 2
+mu=0.001 k/k_c=1.3 k=5.96659 T_B=4.21368234 T_B*k/(8pi)=1.00034077; Newton converged 266; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1127  newton+sym 169
+    1.0896980  lk=1.000  Rmax=0.1340  newton+sym 105
+    2.0000000  lk=B      Rmax=0.1127  sym 2
+mu=0.001 k/k_c=1.7 k=7.80246 T_B=3.22135432 T_B*k/(8pi)=1.00006964; Newton converged 277; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0657  newton+sym 162
+    1.0361849  lk=1.000  Rmax=0.0706  newton+sym 123
+    2.0000000  lk=B      Rmax=0.0657  sym 2
+mu=0.001 k/k_c=2.5 k=11.47421 T_B=2.19038366 T_B*k/(8pi)=1.00000697; Newton converged 284; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0304  newton+sym 162
+    1.0108224  lk=1.000  Rmax=0.0310  newton+sym 130
+    2.0000000  lk=B      Rmax=0.0304  sym 2
+    2.0216448  lk=2.000  Rmax=0.0310  sym 2
+mu=0.01 k/k_c=1.0001 k=4.62088 T_B=5.44708602 T_B*k/(8pi)=1.00149555; Newton converged 205; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1895  newton+sym 208
+    1.2635355  lk=1.000  Rmax=0.4654  newton+sym 5
+    2.0000000  lk=B      Rmax=0.1895  sym 2
+mu=0.01 k/k_c=1.02 k=4.71283 T_B=5.33996008 T_B*k/(8pi)=1.00133535; Newton converged 228; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1819  newton+sym 205
+    1.2369407  lk=1.000  Rmax=0.2906  newton+sym 31
+    2.0000000  lk=B      Rmax=0.1819  sym 2
+mu=0.01 k/k_c=1.1 k=5.08246 T_B=4.94926288 T_B*k/(8pi)=1.00086286; Newton converged 246; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1559  newton+sym 182
+    1.1674453  lk=1.000  Rmax=0.2153  newton+sym 72
+    2.0000000  lk=B      Rmax=0.1559  sym 2
+mu=0.01 k/k_c=1.3 k=6.00654 T_B=4.18558639 T_B*k/(8pi)=1.00032478; Newton converged 264; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1112  newton+sym 167
+    1.0875634  lk=1.000  Rmax=0.1317  newton+sym 105
+    2.0000000  lk=B      Rmax=0.1112  sym 2
+mu=0.01 k/k_c=1.7 k=7.85471 T_B=3.19991558 T_B*k/(8pi)=1.00006633; Newton converged 277; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0649  newton+sym 167
+    1.0354139  lk=1.000  Rmax=0.0696  newton+sym 118
+    2.0000000  lk=B      Rmax=0.0649  sym 2
+mu=0.01 k/k_c=2.5 k=11.55104 T_B=2.17581270 T_B*k/(8pi)=1.00000663; Newton converged 283; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0300  newton+sym 154
+    1.0106032  lk=1.000  Rmax=0.0306  newton+sym 137
+    2.0000000  lk=B      Rmax=0.0300  sym 2
+    2.0212065  lk=2.000  Rmax=0.0306  sym 2
+mu=0.05 k/k_c=1.0001 k=4.65343 T_B=5.40836706 T_B*k/(8pi)=1.00138078; Newton converged 205; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1867  newton+sym 199
+    1.2527269  lk=1.000  Rmax=0.3757  newton+sym 13
+    2.0000000  lk=B      Rmax=0.1867  sym 2
+mu=0.05 k/k_c=1.02 k=4.74602 T_B=5.30206612 T_B*k/(8pi)=1.00123258; Newton converged 232; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1793  newton+sym 205
+    1.2287528  lk=1.000  Rmax=0.2822  newton+sym 35
+    2.0000000  lk=B      Rmax=0.1793  sym 2
+mu=0.05 k/k_c=1.1 k=5.11826 T_B=4.91431681 T_B*k/(8pi)=1.00079586; Newton converged 246; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1537  newton+sym 180
+    1.1624551  lk=1.000  Rmax=0.2103  newton+sym 74
+    2.0000000  lk=B      Rmax=0.1537  sym 2
+mu=0.05 k/k_c=1.3 k=6.04885 T_B=4.15620460 T_B*k/(8pi)=1.00029923; Newton converged 262; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1096  newton+sym 167
+    1.0853757  lk=1.000  Rmax=0.1293  newton+sym 103
+    2.0000000  lk=B      Rmax=0.1096  sym 2
+mu=0.05 k/k_c=1.7 k=7.91004 T_B=3.17751737 T_B*k/(8pi)=1.00006106; Newton converged 277; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0640  newton+sym 166
+    1.0346216  lk=1.000  Rmax=0.0685  newton+sym 119
+    2.0000000  lk=B      Rmax=0.0640  sym 2
+mu=0.05 k/k_c=2.5 k=11.63241 T_B=2.16059307 T_B*k/(8pi)=1.00000610; Newton converged 283; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0296  newton+sym 141
+    1.0103776  lk=1.000  Rmax=0.0302  newton+sym 150
+    2.0000000  lk=B      Rmax=0.0296  sym 2
+    2.0207552  lk=2.000  Rmax=0.0302  sym 2
+mu=0.1 k/k_c=1.0001 k=4.66464 T_B=5.39488828 T_B*k/(8pi)=1.00129224; Newton converged 220; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1857  newton+sym 205
+    1.2492962  lk=1.000  Rmax=0.3150  newton+sym 23
+    2.0000000  lk=B      Rmax=0.1857  sym 2
+mu=0.1 k/k_c=1.02 k=4.75746 T_B=5.28890143 T_B*k/(8pi)=1.00115337; Newton converged 238; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1783  newton+sym 211
+    1.2259099  lk=1.000  Rmax=0.2788  newton+sym 34
+    2.0000000  lk=B      Rmax=0.1783  sym 2
+mu=0.1 k/k_c=1.1 k=5.13059 T_B=4.90225035 T_B*k/(8pi)=1.00074433; Newton converged 255; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1529  newton+sym 188
+    1.1607351  lk=1.000  Rmax=0.2085  newton+sym 75
+    2.0000000  lk=B      Rmax=0.1529  sym 2
+mu=0.1 k/k_c=1.3 k=6.06343 T_B=4.14613191 T_B*k/(8pi)=1.00027965; Newton converged 263; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1091  newton+sym 161
+    1.0846315  lk=1.000  Rmax=0.1285  newton+sym 110
+    2.0000000  lk=B      Rmax=0.1091  sym 2
+mu=0.1 k/k_c=1.7 k=7.92910 T_B=3.16986584 T_B*k/(8pi)=1.00005704; Newton converged 279; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0637  newton+sym 162
+    1.0343536  lk=1.000  Rmax=0.0681  newton+sym 125
+    2.0000000  lk=B      Rmax=0.0637  sym 2
+mu=0.1 k/k_c=2.5 k=11.66044 T_B=2.15539812 T_B*k/(8pi)=1.00000570; Newton converged 284; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0294  newton+sym 155
+    1.0103014  lk=1.000  Rmax=0.0300  newton+sym 137
+    2.0000000  lk=B      Rmax=0.0294  sym 2
+    2.0206027  lk=2.000  Rmax=0.0300  sym 2
+mu=0.3 k/k_c=1.0001 k=4.64439 T_B=5.41703050 T_B*k/(8pi)=1.00103628; Newton converged 224; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1870  newton+sym 208
+    1.2538938  lk=1.000  Rmax=0.3088  newton+sym 22
+    2.0000000  lk=B      Rmax=0.1870  newton+sym 3
+mu=0.3 k/k_c=1.02 k=4.73680 T_B=5.31075260 T_B*k/(8pi)=1.00092458; Newton converged 235; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1797  newton+sym 206
+    1.2299515  lk=1.000  Rmax=0.2809  newton+sym 36
+    2.0000000  lk=B      Rmax=0.1797  sym 2
+mu=0.3 k/k_c=1.1 k=5.10831 T_B=4.92289941 T_B*k/(8pi)=1.00059599; Newton converged 250; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1541  newton+sym 183
+    1.1633820  lk=1.000  Rmax=0.2109  newton+sym 75
+    2.0000000  lk=B      Rmax=0.1541  sym 2
+mu=0.3 k/k_c=1.3 k=6.03710 T_B=4.16397988 T_B*k/(8pi)=1.00022357; Newton converged 261; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1100  newton+sym 168
+    1.0859066  lk=1.000  Rmax=0.1299  newton+sym 101
+    2.0000000  lk=B      Rmax=0.1100  sym 2
+mu=0.3 k/k_c=1.7 k=7.89467 T_B=3.18365318 T_B*k/(8pi)=1.00004555; Newton converged 278; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0642  newton+sym 171
+    1.0348344  lk=1.000  Rmax=0.0688  newton+sym 115
+    2.0000000  lk=B      Rmax=0.0642  sym 2
+mu=0.3 k/k_c=2.5 k=11.60981 T_B=2.16479540 T_B*k/(8pi)=1.00000455; Newton converged 284; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0297  newton+sym 151
+    1.0104395  lk=1.000  Rmax=0.0303  newton+sym 141
+    2.0000000  lk=B      Rmax=0.0297  sym 2
+    2.0208790  lk=2.000  Rmax=0.0303  sym 2
+mu=0.5 k/k_c=1.0001 k=4.57829 T_B=5.49398894 T_B*k/(8pi)=1.00080833; Newton converged 231; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1922  newton+sym 210
+    1.2724184  lk=1.000  Rmax=0.3238  newton+sym 28
+    2.0000000  lk=B      Rmax=0.1922  sym 2
+mu=0.5 k/k_c=1.02 k=4.66939 T_B=5.38633234 T_B*k/(8pi)=1.00072102; Newton converged 232; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1846  newton+sym 205
+    1.2458955  lk=1.000  Rmax=0.2949  newton+sym 35
+    2.0000000  lk=B      Rmax=0.1846  sym 2
+mu=0.5 k/k_c=1.1 k=5.03561 T_B=4.99331845 T_B*k/(8pi)=1.00046443; Newton converged 253; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1584  newton+sym 187
+    1.1732827  lk=1.000  Rmax=0.2202  newton+sym 74
+    2.0000000  lk=B      Rmax=0.1584  sym 2
+mu=0.5 k/k_c=1.3 k=5.95118 T_B=4.22388939 T_B*k/(8pi)=1.00017407; Newton converged 263; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1131  newton+sym 168
+    1.0903875  lk=1.000  Rmax=0.1347  newton+sym 103
+    2.0000000  lk=B      Rmax=0.1131  sym 2
+mu=0.5 k/k_c=1.7 k=7.78231 T_B=3.22958540 T_B*k/(8pi)=1.00003546; Newton converged 276; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0661  newton+sym 166
+    1.0364780  lk=1.000  Rmax=0.0710  newton+sym 118
+    2.0000000  lk=B      Rmax=0.0661  sym 2
+mu=0.5 k/k_c=2.5 k=11.44457 T_B=2.19604799 T_B*k/(8pi)=1.00000354; Newton converged 285; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0305  newton+sym 154
+    1.0109083  lk=1.000  Rmax=0.0312  newton+sym 139
+    2.0000000  lk=B      Rmax=0.0305  sym 2
+    2.0218165  lk=2.000  Rmax=0.0312  sym 2
+mu=0.7 k/k_c=1.0001 k=4.46916 T_B=5.62675025 T_B*k/(8pi)=1.00056084; Newton converged 231; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2013  newton+sym 219
+    1.3095168  lk=1.000  Rmax=0.3575  newton+sym 19
+    2.0000000  lk=B      Rmax=0.2013  sym 2
+mu=0.7 k/k_c=1.02 k=4.55809 T_B=5.51663887 T_B*k/(8pi)=1.00050016; Newton converged 230; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1934  newton+sym 212
+    1.2773073  lk=1.000  Rmax=0.3234  newton+sym 26
+    2.0000000  lk=B      Rmax=0.1934  sym 2
+mu=0.7 k/k_c=1.1 k=4.91558 T_B=5.11451779 T_B*k/(8pi)=1.00032199; Newton converged 249; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1661  newton+sym 190
+    1.1920610  lk=1.000  Rmax=0.2378  newton+sym 67
+    2.0000000  lk=B      Rmax=0.1661  sym 2
+mu=0.7 k/k_c=1.3 k=5.80932 T_B=4.32679776 T_B*k/(8pi)=1.00012063; Newton converged 263; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1187  newton+sym 172
+    1.0985985  lk=1.000  Rmax=0.1434  newton+sym 99
+    2.0000000  lk=B      Rmax=0.1187  sym 2
+mu=0.7 k/k_c=1.7 k=7.59681 T_B=3.30840991 T_B*k/(8pi)=1.00002457; Newton converged 275; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0693  newton+sym 166
+    1.0394370  lk=1.000  Rmax=0.0749  newton+sym 117
+    2.0000000  lk=B      Rmax=0.0693  sym 2
+mu=0.7 k/k_c=2.5 k=11.17178 T_B=2.24966898 T_B*k/(8pi)=1.00000246; Newton converged 283; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0321  newton+sym 150
+    1.0117464  lk=1.000  Rmax=0.0328  newton+sym 141
+    2.0000000  lk=B      Rmax=0.0321  sym 2
+    2.0234928  lk=2.000  Rmax=0.0328  sym 2
+mu=0.95 k/k_c=1.0001 k=4.18997 T_B=5.99912794 T_B*k/(8pi)=1.00013712; Newton converged 210; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2281  newton+sym 211
+    1.4714477  lk=1.000  Rmax=0.6105  newton+sym 5
+    1.4732297  lk=1.000  Rmax=0.5139  sym 4
+    2.0000000  lk=B      Rmax=0.2281  sym 2
+mu=0.95 k/k_c=1.02 k=4.27335 T_B=5.88199874 T_B*k/(8pi)=1.00012226; Newton converged 216; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2193  newton+sym 213
+    1.4063019  lk=1.000  Rmax=0.4416  newton+sym 11
+    2.0000000  lk=B      Rmax=0.2193  sym 2
+mu=0.95 k/k_c=1.1 k=4.60851 T_B=5.45397935 T_B*k/(8pi)=1.00007868; Newton converged 241; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1885  newton+sym 208
+    1.2596177  lk=1.000  Rmax=0.3000  newton+sym 41
+    2.0000000  lk=B      Rmax=0.1885  sym 2
+mu=0.95 k/k_c=1.3 k=5.44642 T_B=4.61467862 T_B*k/(8pi)=1.00002949; Newton converged 257; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1349  newton+sym 179
+    1.1254816  lk=1.000  Rmax=0.1709  newton+sym 86
+    2.0000000  lk=B      Rmax=0.1349  sym 2
+mu=0.95 k/k_c=1.7 k=7.12224 T_B=3.52878906 T_B*k/(8pi)=1.00000602; Newton converged 274; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0789  newton+sym 173
+    1.0487078  lk=1.000  Rmax=0.0867  newton+sym 109
+    2.0000000  lk=B      Rmax=0.0789  sym 2
+mu=0.95 k/k_c=2.5 k=10.47389 T_B=2.39956357 T_B*k/(8pi)=1.00000060; Newton converged 283; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0365  newton+sym 154
+    1.0143270  lk=1.000  Rmax=0.0375  newton+sym 137
+    2.0000000  lk=B      Rmax=0.0365  sym 2
+    2.0286539  lk=2.000  Rmax=0.0375  sym 2
+mu=0.9999 k/k_c=1.0001 k=4.00439 T_B=6.27629218 T_B*k/(8pi)=1.00000036; Newton converged 153; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2495  newton+sym 157
+    1.6169497  lk=1.000  Rmax=0.8375  sym 2
+    1.6170122  lk=1.000  Rmax=0.8377  sym 2
+    1.7542059  lk=1.000  Rmax=0.9095  sym 4
+    1.7545765  lk=1.000  Rmax=0.9109  sym 4
+    1.8129183  lk=1.000  Rmax=0.9314  sym 2
+    1.8131485  lk=1.000  Rmax=0.9347  sym 2
+    1.8444536  lk=1.000  Rmax=0.9403  sym 4
+    1.8451616  lk=1.000  Rmax=0.9460  sym 4
+    1.8633883  lk=1.000  Rmax=0.9436  sym 1
+    1.8637283  lk=1.000  Rmax=0.9524  sym 2
+    1.8751481  lk=1.000  Rmax=0.9436  sym 4
+    1.8760571  lk=1.000  Rmax=0.9561  sym 1
+    1.8827923  lk=1.000  Rmax=0.9425  sym 2
+    1.8831522  lk=1.000  Rmax=0.9575  sym 1
+    1.8874018  lk=1.000  Rmax=0.9378  sym 4
+    1.8882669  lk=1.000  Rmax=0.9527  sym 4
+    1.8903315  lk=1.000  Rmax=0.9363  sym 2
+    1.8905235  lk=1.000  Rmax=0.9430  sym 2
+    1.8915540  lk=1.000  Rmax=0.9219  sym 4
+    1.8919919  lk=1.000  Rmax=0.9240  sym 4
+    1.8920408  lk=1.000  Rmax=0.9050  sym 4
+    2.0000000  lk=B      Rmax=0.2495  sym 2
+mu=0.9999 k/k_c=1.02 k=4.08407 T_B=6.15384271 T_B*k/(8pi)=1.00000032; Newton converged 190; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2398  newton+sym 194
+    1.5569226  lk=1.000  Rmax=0.7688  sym 2
+    1.5569653  lk=1.000  Rmax=0.7690  sym 2
+    1.6052149  lk=1.000  Rmax=0.6194  sym 4
+    2.0000000  lk=B      Rmax=0.2398  sym 2
+mu=0.9999 k/k_c=1.1 k=4.40439 T_B=5.70628987 T_B*k/(8pi)=1.00000021; Newton converged 232; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2062  newton+sym 219
+    1.3325087  lk=1.000  Rmax=0.3661  newton+sym 21
+    2.0000000  lk=B      Rmax=0.2062  sym 2
+mu=0.9999 k/k_c=1.3 k=5.20519 T_B=4.82839850 T_B*k/(8pi)=1.00000008; Newton converged 251; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1476  newton+sym 172
+    1.1500535  lk=1.000  Rmax=0.1953  newton+sym 87
+    2.0000000  lk=B      Rmax=0.1476  sym 2
+mu=0.9999 k/k_c=1.7 k=6.80679 T_B=3.69230451 T_B*k/(8pi)=1.00000002; Newton converged 275; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0863  newton+sym 182
+    1.0566435  lk=1.000  Rmax=0.0964  newton+sym 101
+    2.0000000  lk=B      Rmax=0.0863  sym 2
+mu=0.9999 k/k_c=2.5 k=10.00999 T_B=2.51076703 T_B*k/(8pi)=1.00000000; Newton converged 277; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0399  newton+sym 166
+    1.0164824  lk=1.000  Rmax=0.0412  newton+sym 119
+    2.0000000  lk=B      Rmax=0.0399  sym 2
+    2.0329647  lk=2.000  Rmax=0.0412  sym 2
+mu=0.999 k/k_c=1.0001 k=4.01814 T_B=6.25483841 T_B*k/(8pi)=1.00000351; Newton converged 155; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2478  newton+sym 158
+    1.6068933  lk=1.000  Rmax=0.8278  sym 2
+    1.6074965  lk=1.000  Rmax=0.8303  sym 2
+    1.7288449  lk=1.000  Rmax=0.8827  sym 4
+    1.7321148  lk=1.000  Rmax=0.8969  sym 4
+    1.7727284  lk=1.000  Rmax=0.8879  sym 2
+    1.7743897  lk=1.000  Rmax=0.9184  sym 2
+    1.7886903  lk=1.000  Rmax=0.8712  sym 4
+    1.7920163  lk=1.000  Rmax=0.8857  sym 4
+    1.7933834  lk=1.000  Rmax=0.8153  sym 4
+    2.0000000  lk=B      Rmax=0.2478  sym 2
+mu=0.999 k/k_c=1.02 k=4.09810 T_B=6.13280541 T_B*k/(8pi)=1.00000313; Newton converged 199; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2382  newton+sym 202
+    1.5458359  lk=1.000  Rmax=0.7536  newton+sym 3
+    1.5462235  lk=1.000  Rmax=0.7556  sym 2
+    1.5814958  lk=1.000  Rmax=0.5998  sym 4
+    2.0000000  lk=B      Rmax=0.2382  sym 2
+mu=0.999 k/k_c=1.1 k=4.41951 T_B=5.68677686 T_B*k/(8pi)=1.00000201; Newton converged 233; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2048  newton+sym 216
+    1.3258205  lk=1.000  Rmax=0.3600  newton+sym 25
+    2.0000000  lk=B      Rmax=0.2048  sym 2
+mu=0.999 k/k_c=1.3 k=5.22306 T_B=4.81188206 T_B*k/(8pi)=1.00000076; Newton converged 254; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1466  newton+sym 175
+    1.1479860  lk=1.000  Rmax=0.1932  newton+sym 87
+    2.0000000  lk=B      Rmax=0.1466  sym 2
+mu=0.999 k/k_c=1.7 k=6.83016 T_B=3.67967231 T_B*k/(8pi)=1.00000015; Newton converged 273; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0857  newton+sym 174
+    1.0559954  lk=1.000  Rmax=0.0956  newton+sym 107
+    2.0000000  lk=B      Rmax=0.0857  sym 2
+mu=0.999 k/k_c=2.5 k=10.04435 T_B=2.50217682 T_B*k/(8pi)=1.00000002; Newton converged 283; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0396  newton+sym 158
+    1.0163082  lk=1.000  Rmax=0.0410  newton+sym 133
+    2.0000000  lk=B      Rmax=0.0396  sym 2
+    2.0326163  lk=2.000  Rmax=0.0410  sym 2
+mu=0.99 k/k_c=1.0001 k=4.07492 T_B=6.16786366 T_B*k/(8pi)=1.00003230; Newton converged 193; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2410  newton+sym 194
+    1.5637404  lk=1.000  Rmax=0.7817  newton+sym 5
+    1.5689122  lk=1.000  Rmax=0.8086  sym 2
+    1.6224578  lk=1.000  Rmax=0.7131  sym 4
+    2.0000000  lk=B      Rmax=0.2410  sym 2
+mu=0.99 k/k_c=1.02 k=4.15600 T_B=6.04750869 T_B*k/(8pi)=1.00002880; Newton converged 207; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2316  newton+sym 211
+    1.4986589  lk=1.000  Rmax=0.6727  sym 2
+    1.5006209  lk=1.000  Rmax=0.6783  sym 2
+    1.5055032  lk=1.000  Rmax=0.5320  sym 4
+    2.0000000  lk=B      Rmax=0.2316  sym 2
+mu=0.99 k/k_c=1.1 k=4.48196 T_B=5.60763233 T_B*k/(8pi)=1.00001854; Newton converged 235; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1992  newton+sym 214
+    1.3007579  lk=1.000  Rmax=0.3373  newton+sym 29
+    2.0000000  lk=B      Rmax=0.1992  sym 2
+mu=0.99 k/k_c=1.3 k=5.29687 T_B=4.74486469 T_B*k/(8pi)=1.00000695; Newton converged 255; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1426  newton+sym 175
+    1.1399030  lk=1.000  Rmax=0.1853  newton+sym 88
+    2.0000000  lk=B      Rmax=0.1426  sym 2
+mu=0.99 k/k_c=1.7 k=6.92667 T_B=3.62840587 T_B*k/(8pi)=1.00000142; Newton converged 274; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0834  newton+sym 180
+    1.0534269  lk=1.000  Rmax=0.0925  newton+sym 102
+    2.0000000  lk=B      Rmax=0.0834  sym 2
+mu=0.99 k/k_c=2.5 k=10.18628 T_B=2.46731284 T_B*k/(8pi)=1.00000014; Newton converged 283; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0386  newton+sym 162
+    1.0156146  lk=1.000  Rmax=0.0398  newton+sym 129
+    2.0000000  lk=B      Rmax=0.0386  sym 2
+    2.0312292  lk=2.000  Rmax=0.0398  sym 2
+mu=0.9 k/k_c=1.0001 k=4.27550 T_B=5.87974470 T_B*k/(8pi)=1.00024336; Newton converged 216; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2193  newton+sym 211
+    1.4065110  lk=1.000  Rmax=0.4488  newton+sym 13
+    2.0000000  lk=B      Rmax=0.2193  sym 2
+mu=0.9 k/k_c=1.02 k=4.36058 T_B=5.76488006 T_B*k/(8pi)=1.00021699; Newton converged 230; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.2108  newton+sym 224
+    1.3558754  lk=1.000  Rmax=0.3954  newton+sym 14
+    2.0000000  lk=B      Rmax=0.2108  sym 2
+mu=0.9 k/k_c=1.1 k=4.70258 T_B=5.34520266 T_B*k/(8pi)=1.00013964; Newton converged 247; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1811  newton+sym 202
+    1.2350662  lk=1.000  Rmax=0.2776  newton+sym 53
+    2.0000000  lk=B      Rmax=0.1811  sym 2
+mu=0.9 k/k_c=1.3 k=5.55760 T_B=4.52246890 T_B*k/(8pi)=1.00005232; Newton converged 263; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1296  newton+sym 181
+    1.1161796  lk=1.000  Rmax=0.1615  newton+sym 90
+    2.0000000  lk=B      Rmax=0.1296  sym 2
+mu=0.9 k/k_c=1.7 k=7.26763 T_B=3.45821452 T_B*k/(8pi)=1.00001067; Newton converged 274; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0757  newton+sym 174
+    1.0455706  lk=1.000  Rmax=0.0828  newton+sym 108
+    2.0000000  lk=B      Rmax=0.0757  sym 2
+mu=0.9 k/k_c=2.5 k=10.68769 T_B=2.35156330 T_B*k/(8pi)=1.00000107; Newton converged 284; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0350  newton+sym 154
+    1.0134613  lk=1.000  Rmax=0.0360  newton+sym 138
+    2.0000000  lk=B      Rmax=0.0350  sym 2
+    2.0269226  lk=2.000  Rmax=0.0360  sym 2
+mu=0 k/k_c=1.0001 k=4.56270 T_B=5.51724889 T_B*k/(8pi)=1.00162319; Newton converged 199; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1945  newton+sym 198
+    1.2802527  lk=1.000  Rmax=0.3361  newton+sym 9
+    1.2840157  lk=1.000  Rmax=0.5145  sym 8
+    2.0000000  lk=B      Rmax=0.1945  sym 2
+mu=0 k/k_c=1.02 k=4.65349 T_B=5.40867131 T_B*k/(8pi)=1.00144967; Newton converged 213; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1868  newton+sym 204
+    1.2526201  lk=1.000  Rmax=0.3051  newton+sym 17
+    2.0000000  lk=B      Rmax=0.1868  sym 2
+mu=0 k/k_c=1.1 k=5.01847 T_B=5.01274846 T_B*k/(8pi)=1.00093751; Newton converged 249; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1600  newton+sym 186
+    1.1768957  lk=1.000  Rmax=0.2248  newton+sym 71
+    2.0000000  lk=B      Rmax=0.1600  sym 2
+mu=0 k/k_c=1.3 k=5.93091 T_B=4.23908090 T_B*k/(8pi)=1.00035333; Newton converged 262; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.1140  newton+sym 167
+    1.0916671  lk=1.000  Rmax=0.1362  newton+sym 103
+    2.0000000  lk=B      Rmax=0.1140  sym 2
+mu=0 k/k_c=1.7 k=7.75581 T_B=3.24073922 T_B*k/(8pi)=1.00007224; Newton converged 278; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0665  newton+sym 174
+    1.0368929  lk=1.000  Rmax=0.0715  newton+sym 112
+    2.0000000  lk=B      Rmax=0.0665  sym 2
+mu=0 k/k_c=2.5 k=11.40560 T_B=2.20355941 T_B*k/(8pi)=1.00000723; Newton converged 285; orbits as (action/T_B, lk with B, max R, how, hits):
+    1.0000000  lk=B      Rmax=0.0308  newton+sym 157
+    1.0110233  lk=1.000  Rmax=0.0314  newton+sym 136
+    2.0000000  lk=B      Rmax=0.0308  sym 2
+    2.0220465  lk=2.000  Rmax=0.0314  sym 2

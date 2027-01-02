@@ -1,0 +1,118 @@
+$ python3 code/arb/algebra_arb.py
+(12.1), first line: (6.1) divided by y                                                          True
+(12.1), second line: (6.2) divided by y                                                         True
+Outer.neck: F is the first line with theta in place of q/y                                      True
+Outer.neck: G is the second line with theta in place of q/y                                     True
+tide_rest: fa of (5.9) = Legendre series up to r^4                                              True
+tide_rest: fb of (5.9) = Legendre series up to r^4                                              True
+tide_rest: fe of (5.9) = Legendre series up to r^4                                              True
+tide_rest: sum of r^(n-2) over n > M                                                            True
+tide_rest: sum of n r^(n-2) over n > M                                                          True
+section 12: for M = 8 the two sums are r^7/(1-r) and r^7(9-8r)/(1-r)^2                          True
+(12.2): b0' = i nu b0 + P g0                                                                    True
+(12.2): e0 = -(3/2) c sin 4s, a0 = -(c/2)(3 cos^2 2s-1)                                         True
+(12.2): b0(0) and b0(pi/2) are imaginary                                                        True
+(12.3): f1 = f0 - 64 nu                                                                         True
+(12.3): g0 is the right side of (7.1) for rho = 4, r = 0, b = 0                                 True
+(12.3): G - g0                                                                                  True
+field: G1 + i G2 is the right side of (12.3)                                                    True
+field: rho1 = 4(b2-w)/(1-P b2+P w) is (5.4) for rho = 4+P rho1                                  True
+shoot: nu pi/2 = pi - eta                                                                       True
+shoot: Re e^{i nu pi/2}(i alpha+P I) = -P f(alpha), (7.2)                                       True
+shoot: b' = b0' + i nu(b-b0) + P(G-g0)                                                          True
+(12.4) for t = t'' (here t' = t0, t'' = t1): the mean as in ray                                 True
+ray: |u/k|^2 = t^2+2t along+xx                                                                  True
+ray: fh conj(u/k)/|u/k|^2 = re + i im                                                           True
+all true: True 24
+
+$ python3 code/arb/test_theorem4.py 3000 21 13
+  outer box not empty            117000 comparisons, 0 violations
+  (5.1)                          117000 comparisons, 0 violations
+  |u| >= t_1 k                   117000 comparisons, 0 violations
+  (5.2)                          117000 comparisons, 0 violations
+  (5.3)                          117000 comparisons, 0 violations
+  neck G                          57114 comparisons, 0 violations
+  neck F                          40354 comparisons, 0 violations
+  tide fa                        117000 comparisons, 0 violations
+  tide fb                        117000 comparisons, 0 violations
+  tide fe                        117000 comparisons, 0 violations
+  tide Q2                        113216 comparisons, 0 violations
+  tide E2                        113216 comparisons, 0 violations
+  (1.5)                          117000 comparisons, 0 violations
+  Lemma 5, g_phi                 113013 comparisons, 0 violations
+  tide_rest fa                    67614 comparisons, 0 violations
+  tide_rest fb                    67614 comparisons, 0 violations
+  tide_rest fe                    67614 comparisons, 0 violations
+  (7.1)                            3120 comparisons, 0 violations
+  orbit found for a tiny box        156 comparisons, 0 violations
+  (7.3)                             468 comparisons, 0 violations
+  orbit Re b                      18720 comparisons, 0 violations
+  orbit Im b                      18720 comparisons, 0 violations
+  orbit Re b'                     18720 comparisons, 0 violations
+  orbit Im b'                     18720 comparisons, 0 violations
+  (5.5)                           35820 comparisons, 0 violations
+  (5.6)                           35820 comparisons, 0 violations
+  (5.7) F                         18330 comparisons, 0 violations
+  (5.7) G                         18330 comparisons, 0 violations
+  (5.7) R                         18330 comparisons, 0 violations
+  coverage, outer region          29250 comparisons, 0 violations
+  coverage, inner region          78000 comparisons, 0 violations
+all: 2005259 comparisons, 0 violations
+
+$ python3 code/arb/test_theorem4.py mutate 300 1
+found  'N = (1-D)**2+D**3*(2-D)' -> 'N = (1-D)**2+D**3*(2+D)': 469 violations in outer box not empty, (5.1), (5.2), (5.3), neck F
+found  'RL*RL*(0.5+D*D*g)' -> 'RL*RL*(0.5+D*g)': 372 violations in outer box not empty
+found  'bound:\n        return v\n' -> 'bound:\n        return v/2\n': 617 violations in outer box not empty, (5.1), (5.2), (5.3), neck F, neck G
+found  'b = bound.upper()*UNIT' -> 'b = bound.upper()*UNIT/2': 70 violations in outer box not empty, (5.1), (5.3)
+found  '2*r*(1+C)).max' -> '2*r*(1-C)).max': 533 violations in outer box not empty, (5.1), (5.2), (5.3), neck F
+found  '(3-2*r*C)-j*j' -> '(3-2*r*C)+j*j': 273 violations in (5.1), (5.2), (5.3)
+found  '-m.c*(C*Pi-w)' -> '-m.c*(C*Pi+w)': 257 violations in (5.2), (5.3)
+found  'cut(m.c*S*Pi, bound)' -> 'cut(-m.c*S*Pi, bound)': 326 violations in (5.2), (5.3), neck F
+found  'w*(1-3*S*S/Delta)' -> 'w*(1-2*S*S/Delta)': 521 violations in tide Q2, Lemma 5, g_phi
+found  'Pi+3*(C+r)*w/Delta' -> 'Pi+3*C*w/Delta': 505 violations in tide E2
+found  '(1/R+R*R*(2+tide' -> '(1/R+R*R*(3+tide': 13 violations in neck F, neck G
+found  'low = v if low is None or v < low else low' -> 'low = v': 4 violations in neck G
+found  'C*(m.c-w)/r-7*m.g/20' -> 'C*(m.c-w)/r+7*m.g/20': 13 violations in neck F, neck G
+found  'x2*(1-16*P)+4*x6' -> 'x2*(1-16*P)+2*x6': 536 violations in outer box not empty, (5.1), (5.2), (5.3), neck F, neck G
+found  '-(1-delta)*x6*(1-fb)/32' -> '-(1-delta)*x6*(1+fb)/32': 337 violations in (5.2)
+found  'x2*P/2), P/4' -> 'x2*P/2), P/8': 254 violations in (5.2)
+found  '-64*P*P*x2-32' -> '-32*P*P*x2-32': 379 violations in (5.3)
+found  '(ell+8*x2*P)' -> '(ell+4*x2*P)': 258 violations in (5.3)
+found  '-8*P*P\n' -> '8*P*P\n': 333 violations in (5.3)
+found  'self.fh2*U1-self.fh1*U2' -> 'self.fh2*U1+self.fh1*U2': 691 violations in (5.2), (5.3)
+found  'T1*T1*x2' -> 'T2*T2*x2': 9 violations in |u| >= t_1 k
+found  'R*y*(1+S*S)' -> 'R*y*(2+S*S)': 22 violations in neck F
+found  '(k-6*R)*self.kbar/4' -> '(k-2*R)*self.kbar/4': 69 violations in neck F, neck G
+found  'rest = 2*self.chphi*C' -> 'rest = -2*self.chphi*C': 1 violations in neck F
+found  '-S*(omega/2-2*beta)*R*R+b' -> '-S*(omega/2-beta)*R*R+b': 8 violations in neck F
+found  '(theta-S*R)-b)' -> '(theta+S*R)-b)': 55 violations in neck G
+found  'i/8, (i+1)/8)) for i in range(16)]  #' -> 'i/8, (i+1)/8)) for i in range(15)]  #': 13 violations in coverage, outer region
+found  'if max(height, arc) < 0.1:' -> 'if max(height, arc) < 0.5:\n                    continue\n                if max(height, arc) < 0.1:': 225 violations in coverage, outer region
+found  'for h in halves(box[i])]' -> 'for h in halves(box[i])[:1]]': 177 violations in coverage, outer region
+found  'for h in halves(psi)]' -> 'for h in halves(psi)[1:]]': 5 violations in coverage, outer region
+found  'new = 4/(1-u2+ell*n/2' -> 'new = 4/(1-u2+ell*n': 159 violations in (5.5), (5.6), (5.7) F, (5.7) G, (5.7) R
+found  't = r**(M-1)/(1-r)' -> 't = r**(M+3)/(1-r)': 468 violations in tide_rest fa, tide_rest fb, tide_rest fe
+found  'power *= -r' -> 'power *= r': 1339 violations in tide_rest fa, tide_rest fb, tide_rest fe
+found  'a0, e0, r2 = -c*(3*C*C-1)/2' -> 'a0, e0, r2 = -c*(3*C*C-1)/3': 210 violations in (7.1), (7.3), orbit Re b'
+found  '-64*nu*(2*P*rho1-b2))' -> '-64*nu*(2*P*rho1+b2))': 198 violations in (7.1), orbit Re b'
+found  'G2 = -d*b1*(v+2*b2)' -> 'G2 = -d*b1*(v-2*b2)': 188 violations in (7.1)
+found  '-b1*b1+b2*b2+2*rho*P' -> '-b1*b1-b2*b2+2*rho*P': 182 violations in (7.1)
+found  '24*nu*c*P*(4+l0)/(4-nu)' -> '24*nu*c*P*(4+l0)/(4+nu)': 4215 violations in orbit Re b, orbit Im b, orbit Re b', orbit Im b', (5.5), (5.6), (5.7) R
+found  'I1*eta.cos()+I2*eta.sin()' -> 'I1*eta.cos()-I2*eta.sin()': 25 violations in orbit Re b, orbit Im b, orbit Re b', orbit Im b'
+found  '-nu*x2, 4*(Ap-Am)' -> '+nu*x2, 4*(Ap-Am)': 1090 violations in orbit Re b', (5.5), (5.6)
+found  'rho*ell*(bb/8+r2*(a0+da))' -> 'rho*ell*(bb/4+r2*(a0+da))': 1 violations in (7.3)
+found  'ell*ln*d+2*rl*nu' -> 'ell*ln*d+rl*nu': 226 violations in (5.5), (5.6)
+found  'rho*d*(ell*fb-Q2-2*P' -> 'rho*d*(ell*fb+Q2-2*P': 139 violations in (5.5), (5.6)
+found  '(t0*u+(t1-t0)*v)/t1' -> '(t0*u+t1*v)/(t0+t1)': 233 violations in (5.5), (5.6)
+found  '(1-delta)*P*r2*rho*fb/32' -> '(1-delta)*P*r2*rho*fb/16': 29 violations in (5.5), (5.7) F
+found  '-64*PP*z+16*P*y' -> '-64*PP*z-16*P*y': 14 violations in (5.6), (5.7) G
+found  'DQ[3]*cx-DQ[2]*sx' -> 'DQ[3]*cx+DQ[2]*sx': 157 violations in (5.5), (5.6)
+found  'com+b2/32' -> 'com-b2/32': 80 violations in (5.5)
+found  '-8*P*dh-P*w' -> '-8*P*dh+P*w': 93 violations in (5.6)
+found  'fe*x1-fh1*x2)/t)' -> 'fe*x1+fh1*x2)/t)': 1 violations in (5.7) G
+found  'com+rl*u2/16+im/4' -> 'com+rl*u2/16+im/8': 67 violations in (5.7) F
+found  'u1*(rl*P/2-0.25)' -> 'u1*(rl*P/2+0.25)': 128 violations in (5.7) R
+found  'for j in range(PARTS) for i in range(16)]' -> 'for j in range(PARTS) for i in range(15)]': 32 violations in coverage, inner region
+found  'todo += [(j, h) for h in halves(chi)]' -> 'todo += [(j, h) for h in halves(chi)[:1]]': 21 violations in coverage, inner region
+found  'stack += [(h, p) for h in halves(D)]' -> 'stack += [(h, p) for h in halves(D)[:1]]': 441 violations in coverage, inner region
+planted errors: 55, missed: 0

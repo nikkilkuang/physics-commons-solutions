@@ -1,0 +1,253 @@
+$ python3 code/numpy_only/test_theorem4_numpy.py 2000 21 8
+  decision: Im u < k                 24 comparisons, 0 violations
+  decision: cube root               320 comparisons, 0 violations
+  decision: F and G                8000 comparisons, 0 violations
+  decision: division                 16 comparisons, 0 violations
+  decision: SPLIT                    16 comparisons, 0 violations
+  decision: orbit found               8 comparisons, 0 violations
+  decision: signs of f               16 comparisons, 0 violations
+  decision: I' in E                  96 comparisons, 0 violations
+  decision: (T), (E)                 96 comparisons, 0 violations
+  decision: no admissible energy       80 comparisons, 0 violations
+  decision: rays needed               8 comparisons, 0 violations
+  decision: last level of rays       16 comparisons, 0 violations
+  decision: last level of outer       48 comparisons, 0 violations
+  decision: main                     48 comparisons, 0 violations
+  decision: list of tasks             8 comparisons, 0 violations
+  a+b                              1600 comparisons, 0 violations
+  a-b                              1600 comparisons, 0 violations
+  a*b                              1600 comparisons, 0 violations
+  with numbers                    16000 comparisons, 0 violations
+  a/b                              2798 comparisons, 0 violations
+  a/b undefined                     992 comparisons, 0 violations
+  square                           1600 comparisons, 0 violations
+  square root                      1600 comparisons, 0 violations
+  cube root                        1399 comparisons, 0 violations
+  cut                              1000 comparisons, 0 violations
+  meet, hull                       1951 comparisons, 0 violations
+  cos(pi x)                        9600 comparisons, 0 violations
+  sin(pi x)                        6279 comparisons, 0 violations
+  cos y                           12800 comparisons, 0 violations
+  sin y                           12800 comparisons, 0 violations
+  pi                                  8 comparisons, 0 violations
+  integral                         3200 comparisons, 0 violations
+  parts                           16000 comparisons, 0 violations
+  (1.5) known                     96000 comparisons, 0 violations
+  (1.5)                          480000 comparisons, 0 violations
+  (1.5), midpoint                 96000 comparisons, 0 violations
+  (1.5), derivative               96000 comparisons, 0 violations
+  energy known                    48000 comparisons, 0 violations
+  energy                         240000 comparisons, 0 violations
+  energy, midpoint                48000 comparisons, 0 violations
+  energy, derivative              48000 comparisons, 0 violations
+  length known                    16000 comparisons, 0 violations
+  length                          80000 comparisons, 0 violations
+  length, midpoint                16000 comparisons, 0 violations
+  length, derivative              16000 comparisons, 0 violations
+  phi known                       32000 comparisons, 0 violations
+  phi                            160000 comparisons, 0 violations
+  phi, midpoint                   32000 comparisons, 0 violations
+  phi, derivative                 32000 comparisons, 0 violations
+  psi known                       32000 comparisons, 0 violations
+  psi                            160000 comparisons, 0 violations
+  psi, midpoint                   32000 comparisons, 0 violations
+  psi, derivative                 32000 comparisons, 0 violations
+  largest Gamma                   64000 comparisons, 0 violations
+  x, point                        16000 comparisons, 0 violations
+  R, point                        16000 comparisons, 0 violations
+  (5.1), point                    16000 comparisons, 0 violations
+  (5.2), point                    16000 comparisons, 0 violations
+  (5.3), point                    16000 comparisons, 0 violations
+  (12.1), point                   15666 comparisons, 0 violations
+  box not empty                   80000 comparisons, 0 violations
+  accepted boxes                  80000 comparisons, 0 violations
+  (5.1)                          159483 comparisons, 0 violations
+  (5.2), bound                    80000 comparisons, 0 violations
+  (5.2)                           79483 comparisons, 0 violations
+  (5.3), bound                    80000 comparisons, 0 violations
+  (5.3)                           79483 comparisons, 0 violations
+  neck F                          56907 comparisons, 0 violations
+  neck G                          56907 comparisons, 0 violations
+  index of the neck table         80000 comparisons, 0 violations
+  neck, A > 0                    113814 comparisons, 0 violations
+  derivatives of Y^2             439072 comparisons, 0 violations
+  derivatives of F               417693 comparisons, 0 violations
+  derivatives of G               417693 comparisons, 0 violations
+  derivatives of neck F          417008 comparisons, 0 violations
+  derivatives of neck G          417008 comparisons, 0 violations
+  outside of L: h1                24000 comparisons, 0 violations
+  outside of L: h2                24000 comparisons, 0 violations
+  tide fa                        128000 comparisons, 0 violations
+  tide fb                        128000 comparisons, 0 violations
+  tide fe                        128000 comparisons, 0 violations
+  tide Q2                        127689 comparisons, 0 violations
+  tide E2                        127689 comparisons, 0 violations
+  tide_rest fa                    55595 comparisons, 0 violations
+  tide_rest fb                    55595 comparisons, 0 violations
+  tide_rest fe                    55595 comparisons, 0 violations
+  Lemma 5, g_phi                  48000 comparisons, 0 violations
+  (7.1)                            7680 comparisons, 0 violations
+  orbit found for a tiny box         96 comparisons, 0 violations
+  (7.3)                             276 comparisons, 0 violations
+  (7.3), middle                      96 comparisons, 0 violations
+  orbit Re b                      55200 comparisons, 0 violations
+  orbit Im b                      55200 comparisons, 0 violations
+  orbit Re b'                     55200 comparisons, 0 violations
+  orbit Im b'                     55200 comparisons, 0 violations
+  accepted cells                1394409 comparisons, 0 violations
+  |u| < t_1 k                   1408156 comparisons, 0 violations
+  proved rays                     89802 comparisons, 0 violations
+  points on proved rays           14000 comparisons, 0 violations
+  (5.5)                           13747 comparisons, 0 violations
+  (5.6)                           13747 comparisons, 0 violations
+  (5.7) F                         12963 comparisons, 0 violations
+  (5.7) G                         12963 comparisons, 0 violations
+  (5.7) Re                        12963 comparisons, 0 violations
+  cost                             6815 comparisons, 0 violations
+  cells of t                         16 comparisons, 0 violations
+  coverage, outer region          16000 comparisons, 0 violations
+  coverage, inner region          48000 comparisons, 0 violations
+all: 9282536 comparisons, 0 violations
+
+$ python3 code/numpy_only/test_theorem4_numpy.py mutate 300 1
+found  'lo-(np.abs(lo)*EPS+TINY)' -> 'lo': 168 violations in a+b, a-b, a*b, with numbers, a/b, square, square root, cos(pi x), sin(pi x), cos y, sin y
+found  'hi+(np.abs(hi)*EPS+TINY)' -> 'hi': 181 violations in a+b, a-b, a*b, with numbers, a/b, square, square root, cos(pi x), sin(pi x), cos y, sin y
+found  '2.0**-52, 2.0**-1000' -> '2.0**-52, 0.': 1 violations in square
+found  'out(a.lo*b, a.hi*b) if b >= 0 else out(a.hi*b, a.lo*b)' -> 'out(a.lo*b, a.hi*b)': 21 violations in with numbers
+found  'np.minimum(np.minimum(p, q), np.minimum(r, s))' -> 'np.minimum(p, q)': 35 violations in a*b, sin y
+found  'np.where(b.lo > 0, b.lo, np.nan)' -> 'b.lo': 19 violations in a/b undefined
+found  'np.minimum(a.lo/low, a.lo/high)' -> 'a.lo/high': 26 violations in a/b, a/b undefined
+found  'x*b.v+a.v*y if x and y' -> 'x*b.v-a.v*y if x and y': 1524 violations in (1.5), derivative, energy, derivative
+found  '(x-q*y)/b.v' -> '(x+q*y)/b.v': 1041 violations in (1.5), derivative
+found  'x and -(q*x)/a.v' -> 'x and (q*x)/a.v': 194 violations in (1.5), derivative
+found  '2*(a.v*x)' -> 'a.v*x': 1100 violations in (1.5), derivative, energy, derivative
+found  '0., np.minimum(x, y)), np.maximum(x, y)' -> 'np.minimum(x, y), np.minimum(x, y)), np.maximum(x, y)': 4 violations in square
+found  'x/(2*r)' -> 'x/r': 1276 violations in box not empty, (5.1), derivatives of Y^2, derivatives of F, derivatives of G, derivatives of neck F, derivatives of neck G
+found  'x/(3*sq(r))' -> 'x/(2*sq(r))': 437 violations in (1.5), derivative
+found  'np.fmax(v.lo, -b), np.fmin(v.hi, b)' -> 'np.fmax(v.lo, -b/2), np.fmin(v.hi, b/2)': 6 violations in cut
+found  'np.nextafter(math.pi, 4.)' -> 'math.pi': 1 violations in pi
+found  '1-z*c/(n*(n-1))' -> '1-z*c/(n*(n+1))': 291 violations in cos(pi x), sin(pi x), cos y, sin y
+found  'c+I(-h, h), s+I(-h, h)' -> 'c, s': 256 violations in cos y, sin y
+found  '2*np.ceil((a-1)/2)+1 <= b' -> '2*np.ceil(a/2)+1 <= b': 12 violations in cos(pi x), sin(pi x)
+found  'np.where(2*np.ceil(a/2) <= b, 1., c.hi)' -> 'c.hi': 6 violations in cos(pi x), sin(pi x)
+found  'exact(np.full(2*MID, factor))' -> 'exact(np.ones(2*MID))': 780 violations in energy, derivative
+found  '-(w*s) if i == j' -> 'w*s if i == j': 573 violations in phi, derivative, psi, derivative
+found  'sq(1-D)+D*D*D*(2-D)' -> 'sq(1-D)+D*D*D*(2+D)': 6249 violations in (1.5), (1.5), midpoint, (1.5), derivative
+found  '(0.5+sq(D)*g)' -> '(0.5+D*g)': 6 violations in decision: no admissible energy
+found  'LOW = exact(LEFT/4)' -> 'LOW = exact(RIGHT/4)': 750 violations in largest Gamma
+found  '2*r*(1+C)' -> '2*r*(1-C)': 2536 violations in (5.1), point, (5.2), point, (5.3), point, (12.1), point, box not empty, (5.1), (5.2), bound, (5.2), (5.3), bound, (5.3)
+found  '(3-2*r*C)-sq(j)' -> '(3-2*r*C)+sq(j)': 1798 violations in (5.1), point, (5.2), point, (5.3), point, box not empty, (5.1), (5.2), bound, (5.2), (5.3), bound, (5.3)
+found  'm.g*sq(m.D), 2*m.g*m.D' -> 'm.g*sq(m.D)/2, m.g*m.D': 625 violations in tide fa, tide fb, tide fe
+found  'm.c/low, m.c*(2-r)/sq(low)' -> 'm.c/low/3, m.c*(2-r)/sq(low)/3': 877 violations in (5.2), point, (5.3), point, (12.1), point, box not empty, (5.1), (5.2), bound, (5.2), (5.3), bound, (5.3), neck F, neck G
+found  '-m.c*(CPi-w)' -> '-m.c*(CPi+w)': 770 violations in (5.2), point, (5.3), point, (5.2), bound, (5.2), (5.3), bound, (5.3)
+found  'cut(m.c*SPi, bound)' -> 'cut(-m.c*SPi, bound)': 1132 violations in (5.2), point, (5.3), point, (12.1), point, (5.2), bound, (5.2), (5.3), bound, (5.3), neck F
+found  '(1-3*sq(S)/Delta)' -> '(1-2*sq(S)/Delta)': 1258 violations in tide Q2, Lemma 5, g_phi
+found  '3*S*(C+r)*w/Delta' -> '3*S*C*w/Delta': 1427 violations in tide E2
+found  '(1/R+sq(R)*(2+tide' -> '(1/R+sq(R)*(3+tide': 9 violations in neck F, neck G
+found  'v = np.minimum.accumulate(v[:, :, ::-1], axis=2)[:, :, ::-1]' -> 'pass': 89 violations in neck F, neck G
+found  'np.minimum(table[:, 2*h], table[:, 2*h+1])' -> 'table[:, 2*h]': 3 violations in Lemma 5, g_phi
+found  'np.minimum(table[2*h], table[2*h+1])' -> 'table[2*h]': 3 violations in Lemma 5, g_phi
+found  'C*(m.c-w)/r-7*m.g/20' -> 'C*(m.c-w)/r+7*m.g/20': 5 violations in neck F, neck G
+found  'x2*(1-16*P)+4*x6' -> 'x2*(1-16*P)+2*x6': 1945 violations in (5.1), point, box not empty, (5.1), (5.2), bound, (5.2), (5.3), bound, (5.3), neck F
+found  'x*(1+2*x2*P), x5' -> 'x*(1+x2*P), x5': 699 violations in (5.2), point, (5.3), point, (5.2), bound, (5.2), (5.3), bound, (5.3)
+found  'x2*sq(T1), val' -> 'x2*sq(T2), val': 20 violations in box not empty
+found  '-d*x6*(1-fb)/32' -> '-d*x6*(1+fb)/32': 1076 violations in (5.2), point, (5.2), bound, (5.2)
+found  'x2*P/2), P/4' -> 'x2*P/2), P/8': 588 violations in (5.2), point, (5.2), bound, (5.2)
+found  '-64*sq(P)*x2-32' -> '-32*sq(P)*x2-32': 1070 violations in (5.3), point, (5.3), bound, (5.3)
+found  '(ell+8*x2*P)' -> '(ell+4*x2*P)': 654 violations in (5.3), point, (5.3), bound, (5.3)
+found  '-8*sq(P))' -> '8*sq(P))': 1067 violations in (5.3), point, (5.3), bound, (5.3)
+found  'exact(size(val(fe))))/T1' -> 'exact(size(val(fe))))/T1/4': 49 violations in (5.2), bound, (5.2), (5.3), bound, (5.3)
+found  'b.fh2*U1-b.fh1*U2' -> 'b.fh2*U1+b.fh1*U2': 1880 violations in (5.2), point, (5.3), point, (5.2), bound, (5.2), (5.3), bound, (5.3)
+found  'R*y*(1+sq(si))' -> 'R*y*(2+sq(si))': 345 violations in (12.1), point, neck F
+found  '(k-6*R)*kbar' -> '(k-2*R)*kbar': 374 violations in (12.1), point, neck F, neck G
+found  'rest = 2*sq(R)*fe*co' -> 'rest = -2*sq(R)*fe*co': 246 violations in (12.1), point, neck F
+found  'si*(omega/2-2*beta)*sq(R)+h)' -> 'si*(omega/2-beta)*sq(R)+h)': 292 violations in (12.1), point, neck F
+found  '(theta-si*R)-h)' -> '(theta+si*R)-h)': 357 violations in (12.1), point, neck G
+found  'middle-I(0., t.hi)' -> 'middle-I(0., t.hi/2)': 172 violations in (5.2), bound, (5.3), bound
+found  'Y2+d*I(-w, w) if d' -> 'Y2+d*I(0.*w, w) if d': 1186 violations in box not empty, (5.1), (5.2), bound, (5.3), bound, (5.3)
+found  '(b.R.v.lo > m.RL.v.hi)' -> '(b.R.v.hi > m.RL.v.lo)': 111 violations in box not empty
+found  '(Y2.hi < 0)' -> '(Y2.lo < 0)': 318 violations in box not empty
+found  '< b.Umin.v.lo' -> '< 2*b.Umin.v.hi': 2 violations in box not empty
+found  'new = np.where(A.lo > 0, new, np.nan)' -> 'pass': 178 violations in decision: F and G
+found  'return empty | okF & okG, Y' -> 'return empty | okG, Y': 242 violations in decision: F and G
+found  '2*v+j, v) for i, v in enumerate(h))' -> '2*v, v) for i, v in enumerate(h))': 208 violations in coverage, outer region
+found  'np.where((side == 5) & (j == 1), middle, Y.lo)' -> 'np.where(side == 5, middle, Y.lo)': 29 violations in coverage, outer region
+found  'for j in (0, 1):                                # the two halves' -> 'for j in (0,):': the program stopped: ArithmeticError
+found  '0.*one, np.inf*one' -> '0.*one+2, np.inf*one': 92 violations in coverage, outer region
+found  '4/(1-u2+ell*n/2' -> '4/(1-u2+ell*n': 467 violations in (7.1), (5.5), (5.6), (5.7) F, (5.7) G, (5.7) Re
+found  'rest*(M+1-M*r)/(1-r)' -> 'rest*r': 415 violations in tide_rest fb, tide_rest fe
+found  '-r*power, rest*r' -> 'r*power, rest*r': 2908 violations in tide_rest fa, tide_rest fb, tide_rest fe
+found  'a0, e0, r2 = -c*(3*sq(C)-1)/2' -> 'a0, e0, r2 = -c*(3*sq(C)-1)/3': 828 violations in (7.1), (7.3), (7.3), middle, orbit Re b'
+found  '64*nu*(2*P*rho1-b2))' -> '64*nu*(2*P*rho1+b2))': 861 violations in (7.1), orbit Re b'
+found  'G2 = -d*b1*(v+2*b2)' -> 'G2 = -d*b1*(v-2*b2)': 413 violations in (7.1)
+found  '-sq(b1)+sq(b2)+2*rho' -> '-sq(b1)-sq(b2)+2*rho': 410 violations in (7.1), orbit Re b'
+found  '24*nu*c*P*(4+l0)/(4-nu)' -> '24*nu*c*P*(4+l0)/(4+nu)': 14799 violations in (7.3), middle, orbit Re b, orbit Im b, orbit Re b', orbit Im b', (5.5), (5.6), (5.7) Re, cost
+found  'end1*self.ce+end2*self.se' -> 'end1*self.ce-end2*self.se': 203 violations in orbit Re b, orbit Im b, orbit Re b', orbit Im b'
+found  'self.db0[0]+P*G1-nu*x2' -> 'self.db0[0]+P*G1+nu*x2': 3949 violations in (7.3), middle, orbit Re b', (5.5), (5.6)
+found  't+rho1*d1/8' -> 't+rho1*d1/4': 11 violations in (7.3), middle
+found  'np.minimum(E.lo[:, j], 0.)' -> 'E.lo[:, j]': 4 violations in integral
+found  'v.lo.reshape(n, PARTS, -1).min(axis=2)' -> 'v.lo.reshape(n, PARTS, -1).max(axis=2)': 3645 violations in orbit Re b, orbit Im b, orbit Re b', orbit Im b', (5.5), (5.6)
+found  '(t0*u+(t1-t0)*v)/t1' -> '(t0*u+t1*v)/(t0+t1)': 200 violations in (5.5), (5.6)
+found  'DQ, mean = [hull(u, v) for u, v in zip(mean, new)], new' -> 'DQ, mean = new, new': 9 violations in (5.5)
+found  'ell*ln*d+2*rl*nu' -> 'ell*ln*d+rl*nu': 165 violations in (5.5), (5.6)
+found  'rho*d*(ell*fb-Q2-2*P' -> 'rho*d*(ell*fb+Q2-2*P': 110 violations in (5.5), (5.6)
+found  '(1-delta)*P*r2*rho*fb/32' -> '(1-delta)*P*r2*rho*fb/16': 19 violations in (5.5), (5.7) F
+found  '-64*PP*z+16*P*y' -> '-64*PP*z-16*P*y': 7 violations in (5.6), (5.7) G
+found  'DQ[3]*cx-DQ[2]*sx' -> 'DQ[3]*cx+DQ[2]*sx': 133 violations in (5.5), (5.6)
+found  'com+q.b2/32' -> 'com-q.b2/32': 58 violations in (5.5)
+found  '-8*P*dh-P*w' -> '-8*P*dh+P*w': 88 violations in (5.6)
+found  '(fe*x1-fh1*x2)/t)' -> '(fe*x1+fh1*x2)/t)': 10 violations in (5.7) F, (5.7) G
+found  'com+rl*u2/16+im/4' -> 'com+rl*u2/16+im/8': 98 violations in (5.7) F
+found  'u1*(rl*P/2-0.25)' -> 'u1*(rl*P/2+0.25)': 211 violations in (5.7) Re, cost
+found  'CUT/8*exact(size(Re))' -> 'CUT/16*exact(size(Re))': 31 violations in cost
+found  'inner = n.hi < sq(T1).lo' -> 'inner = n.hi < sq(T2).lo': 118614 violations in |u| < t_1 k
+found  'good = (F.lo > 0) & (G.lo > 0)' -> 'good = (G.lo > 0)': 12954 violations in accepted cells
+found  '((F-cost).lo > 0) &' -> '': 10871 violations in accepted cells
+found  'beyond = n.lo > sq(T2).hi' -> 'beyond = n.lo > sq(T1).hi': 4367 violations in proved rays, points on proved rays
+found  'I(a*a/N**2, b*b/N**2)' -> 'I(a*a/N**2, a*b/N**2)': 63 violations in |u| < t_1 k
+found  '8+np.arange(8), indexing' -> '8+np.arange(7), indexing': 118 violations in coverage, inner region
+found  'np.arange(PARTS), 8+' -> 'np.arange(PARTS-1), 8+': 22 violations in coverage, inner region
+found  '(f.hi[:n] < 0) & ' -> '': 1 violations in decision: signs of f
+found  ' & (f.lo[n:2*n] > 0)' -> '': 1 violations in decision: signs of f
+found  'good = good[:n, 0] & ' -> 'good = ': 4 violations in decision: I' in E
+found  'good[n:2*n, 0] & good[2*n:, 0]' -> 'good[n:2*n, 0]': 4 violations in decision: I' in E
+found  '(E1.lo <= F1.lo) & ' -> '': 3 violations in decision: I' in E
+found  ' & (F2.hi <= E2.hi)' -> '': 3 violations in decision: I' in E
+found  '(-mean.lo < 24) & ' -> '': 2 violations in decision: (T), (E)
+found  '((100*exact(uB)).hi < 3) & ' -> '': 5 violations in decision: (T), (E)
+found  ' & ((10*exact(duB)).hi < 1)' -> '': 4 violations in decision: (T), (E)
+found  'bad = ~(u2.hi < 1)' -> 'bad = u2.hi != u2.hi': 1 violations in decision: Im u < k
+found  'good = (low > 0) & ((exact(low)*exact(low)*exact(low)).hi <= a.lo)' -> 'good = (low > 0)': 20 violations in decision: cube root
+found  ' & ((exact(high)*exact(high)*exact(high)).lo >= a.hi)' -> '': 20 violations in decision: cube root
+found  'if max(v[t].max() for v in h) >= 2**J or depth[t].max() >= 300:' -> 'if False:': the program stopped: MemoryError
+found  'good[i[~proved & (level_of(h) >= 6)]] = False' -> 'pass': the program stopped: IndexError
+found  'if max(hD.max(), hp.max()) >= 2**J:' -> 'if False:': the program stopped: IndexError
+found  'tide(m, r, C, S, large, False)' -> 'tide(m, r, C, S, True, False)': 48 violations in outside of L: h1, outside of L: h2
+found  '0., 1-1/NZ)*NZ)' -> '0., 1-1/NZ)*NZ+.5)': 236 violations in index of the neck table
+found  'np.where(A.lo > 0, new, np.nan)' -> 'np.where(A.hi > 0, new, np.nan)': 219 violations in neck F, neck G, neck, A > 0
+found  'ok[t] |= new > 0' -> 'ok[t] |= ~(new <= 0)': 580 violations in decision: F and G
+found  'if None in counts or' -> 'if': the program stopped: TypeError
+found  '!= 2**(2*J) or' -> '!= -1 and': 1 violations in decision: main
+found  '== {(2**j+a, 2**l+b)' -> '<= {(2**j+a, 2**l+b)': 1 violations in decision: list of tasks
+found  ' or not complete(tasks, 6, 5)' -> '': 1 violations in decision: main
+found  ' or not complete(tasks, 3, 4)' -> '': 1 violations in decision: main
+found  '.hi.max(axis=1))).hi)' -> '.hi.min(axis=1))).hi)': 4 violations in decision: (T), (E)
+found  '(sq(e.P)*exact(' -> '(sq(exact(e.P.lo))*exact(': 1 violations in decision: (T), (E)
+found  '(10*exact(duB)).hi < 1)' -> '(10*exact(duB)).hi < 1.01)': 3 violations in decision: (T), (E)
+found  '< on(MASS, hD).GL.lo' -> '< on(MASS, hD).GL.hi': 10 violations in decision: no admissible energy
+found  'for v in h) >= 2**J or' -> 'for v in h) >= 2**(J+1) or': 6 violations in decision: last level of outer
+found  'okF & okG, Y, middle' -> 'okF, Y, middle': 257 violations in decision: F and G
+found  'okF, okG = F > 0, G > 0' -> 'okF, okG = F >= 0, G >= 0': 183 violations in decision: F and G
+found  'beyond = n.lo > sq(T2).hi' -> 'beyond = n.hi > sq(T2).hi': 2565 violations in proved rays
+found  'inner = n.hi < sq(T1).lo' -> 'inner = n.lo < sq(T1).lo': 22701 violations in |u| < t_1 k
+found  '(F.lo > 0) & (G.lo > 0) & (inner' -> '(F.lo > 0) & (inner': 385 violations in accepted cells
+found  ' & ((G-32*P*cost).lo > 0)' -> '': 78 violations in accepted cells
+found  ' & ((FW-cost).lo > 0)' -> '': 1461 violations in accepted cells
+found  ' & ((GW-32*P*cost).lo > 0)' -> '': 224 violations in accepted cells
+found  'raise ValueError("division by a number <= 0")' -> 'pass': 2 violations in decision: division
+found  'raise ArithmeticError("SPLIT is too large")' -> 'pass': 1 violations in decision: SPLIT
+found  'raise ValueError("SPLIT lies inside a part of p")' -> 'pass': 1 violations in decision: SPLIT
+found  'np.tile([0, 1], len(left))' -> 'np.tile([0, 0], len(left))': 1 violations in decision: last level of rays
+found  'np.where(side, 2*hD+j, hD)' -> 'np.where(side, 2*hD, hD)': 154 violations in coverage, inner region
+found  'hp, 2*hp+j)) for j in (0, 1)]' -> 'hp, 2*hp+j)) for j in (0,)]': 1 violations in decision: (T), (E)
+planted errors: 140, missed: 0

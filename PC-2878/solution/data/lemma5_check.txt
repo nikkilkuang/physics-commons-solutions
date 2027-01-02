@@ -1,0 +1,1 @@
+points on L: 18034, with m_g>0: 18034 (near L1: 11435); smallest q/(sqrt(m_g) y/2) = 1.000789 (Lemma 5: >1); violations 0

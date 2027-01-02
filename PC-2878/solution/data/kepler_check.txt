@@ -1,0 +1,86 @@
+(1) 387000 orbits gamma_m,n and the direct orbits at 400 energies: always action > lk * action(B); for gamma_m,n the smallest action/action(B) is 1.4602, the smallest action/(lk action(B)) 1.0344
+(2) actions in units of action(B) and linking numbers with B: formulas for mu = 1, and the action map at the same k
+mu = 0.9999, k/k_c = 1.0001: 23 orbits from the formulas, 23 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    gamma_3,1    1.6169578 lk=1    map: 1.6169497 lk=1.000
+    gamma_3,1    1.6169578 lk=1    map: 1.6170122 lk=1.000
+    gamma_2,1    1.7542452 lk=1    map: 1.7542059 lk=1.000
+    gamma_2,1    1.7542452 lk=1    map: 1.7545765 lk=1.000
+    gamma_5,3    1.8129108 lk=1    map: 1.8129183 lk=1.000
+    gamma_5,3    1.8129108 lk=1    map: 1.8131485 lk=1.000
+    gamma_3,2    1.8444841 lk=1    map: 1.8444536 lk=1.000
+    gamma_3,2    1.8444841 lk=1    map: 1.8451616 lk=1.000
+    gamma_7,5    1.8633271 lk=1    map: 1.8633883 lk=1.000
+    gamma_7,5    1.8633271 lk=1    map: 1.8637283 lk=1.000
+    gamma_4,3    1.8751359 lk=1    map: 1.8751481 lk=1.000
+    gamma_4,3    1.8751359 lk=1    map: 1.8760571 lk=1.000
+    gamma_9,7    1.8826388 lk=1    map: 1.8827923 lk=1.000
+    gamma_9,7    1.8826388 lk=1    map: 1.8831522 lk=1.000
+    gamma_5,4    1.8873111 lk=1    map: 1.8874018 lk=1.000
+    gamma_5,4    1.8873111 lk=1    map: 1.8882669 lk=1.000
+    gamma_11,9   1.8900217 lk=1    map: 1.8903315 lk=1.000
+    gamma_11,9   1.8900217 lk=1    map: 1.8905235 lk=1.000
+    gamma_6,5    1.8913164 lk=1    map: 1.8915540 lk=1.000
+    gamma_6,5    1.8913164 lk=1    map: 1.8919919 lk=1.000
+    direct       1.8915795 lk=1    map: 1.8920408 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+mu = 0.9999, k/k_c = 1.02: 5 orbits from the formulas, 5 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    gamma_3,1    1.5569290 lk=1    map: 1.5569226 lk=1.000
+    gamma_3,1    1.5569290 lk=1    map: 1.5569653 lk=1.000
+    direct       1.6051991 lk=1    map: 1.6052149 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+mu = 0.9999, k/k_c = 1.1: 3 orbits from the formulas, 3 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    direct       1.3325084 lk=1    map: 1.3325087 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+mu = 0.9999, k/k_c = 1.3: 3 orbits from the formulas, 3 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    direct       1.1500536 lk=1    map: 1.1500535 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+mu = 0.9999, k/k_c = 1.7: 3 orbits from the formulas, 3 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    direct       1.0566435 lk=1    map: 1.0566435 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+mu = 0.9999, k/k_c = 2.5: 4 orbits from the formulas, 4 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    direct       1.0164823 lk=1    map: 1.0164824 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+    direct twice 2.0329647 lk=2    map: 2.0329647 lk=2.000
+mu = 0.9999: largest difference 0.00096 (allowed: 0.001)
+mu = 0.999, k/k_c = 1.0001: 11 orbits from the formulas, 11 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    gamma_3,1    1.6069419 lk=1    map: 1.6068933 lk=1.000
+    gamma_3,1    1.6069419 lk=1    map: 1.6074965 lk=1.000
+    gamma_2,1    1.7291326 lk=1    map: 1.7288449 lk=1.000
+    gamma_2,1    1.7291326 lk=1    map: 1.7321148 lk=1.000
+    gamma_5,3    1.7724315 lk=1    map: 1.7727284 lk=1.000
+    gamma_5,3    1.7724315 lk=1    map: 1.7743897 lk=1.000
+    gamma_3,2    1.7885450 lk=1    map: 1.7886903 lk=1.000
+    gamma_3,2    1.7885450 lk=1    map: 1.7920163 lk=1.000
+    direct       1.7919312 lk=1    map: 1.7933834 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+mu = 0.999, k/k_c = 1.02: 5 orbits from the formulas, 5 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    gamma_3,1    1.5458585 lk=1    map: 1.5458359 lk=1.000
+    gamma_3,1    1.5458585 lk=1    map: 1.5462235 lk=1.000
+    direct       1.5813028 lk=1    map: 1.5814958 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+mu = 0.999, k/k_c = 1.1: 3 orbits from the formulas, 3 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    direct       1.3258038 lk=1    map: 1.3258205 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+mu = 0.999, k/k_c = 1.3: 3 orbits from the formulas, 3 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    direct       1.1479848 lk=1    map: 1.1479860 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+mu = 0.999, k/k_c = 1.7: 3 orbits from the formulas, 3 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    direct       1.0559953 lk=1    map: 1.0559954 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+mu = 0.999, k/k_c = 2.5: 4 orbits from the formulas, 4 in the map
+    B            1.0000000 lk=B    map: 1.0000000 lk=B
+    direct       1.0163082 lk=1    map: 1.0163082 lk=1.000
+    B twice      2.0000000 lk=B    map: 2.0000000 lk=B
+    direct twice 2.0326163 lk=2    map: 2.0326163 lk=2.000
+mu = 0.999: largest difference 0.00347 (allowed: 0.010)

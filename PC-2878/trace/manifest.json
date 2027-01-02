@@ -1,0 +1,37 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-2878",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "harness": "Claude Code 2.1.358",
+  "started": "2026-12-31T01:51:27Z",
+  "ended": "2027-01-02T01:44:19Z",
+  "events": 5567,
+  "events_with_time": 5567,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "The record covers the whole run, 2026-12-31 01:51 UTC to 2027-01-02 01:44 UTC. The session of the main agent of the run is included from its first record (2026-12-31T01:51:25Z) to its last (2027-01-02T01:44:21Z); the run ended at 2027-01-02T01:44:22Z with exit status 0. The runner prompt (the first user message of the session file, 10,515 characters) is not included as a record. The agent reads the public task.md in its first tool calls.",
+    "In the 23 compaction summaries, the section that copies the user messages (the runner prompt and the Stop-hook messages) and the section of the next step, which quotes them, were replaced by markers (304,026 characters); so were the passages that restate the runner prompt: the target paragraph (23), the definitions of the milestones (1), a rule on the claim (2) and the due times of the milestones (9); 12,222 characters. The rest of the summaries (the agent's notes on its work) is kept.",
+    "The \"Why\" and \"How to apply\" lines of the run's memory note pc2878-run.md, which restate rules of the runner prompt, were replaced by a marker wherever the note is written or printed (73 copies in 49 records of the session file, 36,596 characters). In 28 tool outputs (process listings) the command line of the runner process, which holds the runner prompt, was replaced by a marker (190,773 characters). One tool output that prints the beginnings of records of the run's own session file (8,256 characters) was replaced by a marker.",
+    "The text of the 22 messages of the runner's Stop hook (the time remaining and a fixed text: a reminder of the task, 21 times, or a request to finish, 1 time) was replaced by a marker (11,185 characters), and so were the copies of these texts in other records (129 copies, 65,800 characters) and 31 quotations of the first words of the reminder in the agent's own text.",
+    "The 29 subagents that the main agent launched (24 reviewing agents with Claude Opus 5.6, reports in reviews/, and 5 helpers with Claude Haiku 4.5 that only waited) are converted separately, in subagents/ of this folder; their prompts and final reports are also part of this session as tool calls and results.",
+    "To keep the file small, long tool outputs and inputs are cut to their first and last halves, each cut marked '[... N characters cut]': outputs to 1000 characters (1191 outputs, 7,225,740 characters), outputs that are mostly numbers (tables) to 400 characters (221 outputs, 316,985 characters), and string fields of tool inputs (commands, code) to 2000 characters (287 inputs, 908,786 characters). Messages and reasoning are not cut.",
+    "The absolute path of the container working directory of the run was replaced by <run> in all string values (21,450 replacements in 10,238 records of the session file), before the other steps.",
+    "Sentences that point to content of the runner prompt were reworded in all string values, as in the shipped files (materials/EDITS.md, edits 37 to 42: \"reworded a pointer to the run's instructions\"; 101 replacements in 61 records of the session file).",
+    "Dropped before conversion: 9,018 internal records of the session file (copies of API requests with the system prompt and tool listings, call-started copies of tool calls, routing, cost and queue records, and attachments such as environment, listings and reminders); attachments of type queued_command (notifications of finished background commands and subagents) are kept as system notes. 23 status records of type system (stop-hook summaries and similar) are not converted by pc_trace.py.",
+    "Redacted before conversion: keys and tokens, private paths, user and host names, IP addresses, e-mail addresses and file-system names were replaced; encrypted thinking signatures and binary attachments (images, PDF pages) were omitted. Of the 1893 reasoning blocks of the session file, 1505 are stored without text and do not appear; the other 388 are included."
+  ],
+  "removed": {
+    "home directory": 188
+  },
+  "sources": [
+    {
+      "file": "prep.jsonl",
+      "sha256": "3f5ddac38eee23e3a89fea145df37dc0e50b109451fec1ebadc1079d46202745",
+      "records": 7095
+    }
+  ]
+}
